@@ -1,11 +1,13 @@
 ## An Act
 
-for the Relief of Ichabod Weymouth.
+Authorizing the Secretary of the Treasury to Issue a Register to the British bark Fanny, under the name of Golden Mirror.
 
-July 12, 1852.
+Feb. 11, 1853.
 
-That the Secretary of Ichabod Weymouth to be placed on the pension roll at $8 per month, from Jan. 1, 1850.the Interior be, and he is hereby directed to place the name of Ichabod Weymouth upon the roll of invalid pensioners, at the rate of eight dollars per month, to commence from the first day of January, eighteen hundred and fifty, and to continue during his natural life.
+That the Secretary of the Register to issue to the Fanny, under the name of the Golden Mirror.Treasury be and he hereby is, authorized to issue to William White, of Boston, in the State of Massachusetts, a register for the British built bark “Fanny,” under the name of “Golden Mirror,” the said bark having entered Boston in a damaged condition; and was purchased by the said William White, and by him rebuilt or repaired and changed to a ship: Provided, That it shall be proved to the satisfaction of the Proviso.Secretary of the Treasury that the repairs upon said bark shall constitute three fourths of the value of the same when so repaired.
 
-Ichabod Weymouth to be placed on the pension roll at $8 per month, from Jan. 1, 1850.
+Register to issue to the Fanny, under the name of the Golden Mirror.
 
-Approved, July 12, 1852.
+Proviso.
+
+Approved, February 11, 1853.
