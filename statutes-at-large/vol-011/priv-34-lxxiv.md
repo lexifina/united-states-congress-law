@@ -1,15 +1,11 @@
 ## An Act
 
-directing a Settlement of the Account of David Gordon.
+for the Relief of John Huff, of Texas.
 
-August 1, 1856.
+March 2, 1857.
 
-ThatSettlement of accounts of David Gordon. the First Auditor of the Treasury be authorized and required to adjust and settle the account of David Gordon as examining agent of the land-offices in Louisiana and Mississippi, and that he be allowed the per diem specified in his letter of instructions, from the eighth day of December, eighteen hundred and fifty-two, the day upon which he commenced the service at Greensburg, Louisiana, to the eleventh day of June following, when he terminated the service at Jackson, Mississippi, inclusive, and that he be allowed mileage from this city to the offices visited and back, agreeably to a schedule of distances furnished by the General Post-Office Department: Provided,Proviso. That the rate of mileage shall not exceed that specified in his letter of instructions; and that the same be paid out of any fund hitherto subject to be charged for such special or contingent services: And provided further,Proviso. That the sum paid by the Secretary of the Treasury on account of the second service be deducted in the final settlement under this act.
+That the Secretary of the Treasury be and he is hereby authorized and directed to pay, out of $1,556 to be paid to John Huff in full.any moneys in the treasury not otherwise appropriated, to John Huff, of Texas, the sum of fifteen hundred and fifty-six dollars, in full of all demands against the government of the United States, for damages done to his property whilst his house and premises were in possession of a battalion of United States infantry in December, eighteen hundred and forty-eight.
 
-Settlement of accounts of David Gordon.
+$1,556 to be paid to John Huff in full.
 
-Proviso.
-
-Proviso.
-
-Approved, August 1, 1856.
+Approved, March 2, 1857.
