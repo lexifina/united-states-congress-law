@@ -1,13 +1,11 @@
 ## An Act
 
-for the relief of Elizabeth Pearce and Mary M, Telfair, daughters and heirs of Israel Pearce.
+for the relief if William De Buys, postmaster at New Orleans.
 
-June 4, 1842.
+Feb. 18, 1843.
 
-That the Secretary of War is authorized, and he is hereby required, to issue to Elizabeth Pearce and Mary M. Telfair,Seven military bounty land warrants to be issued. jointly, seven United States military land bounty warrants, of one hundred acres each, which appear to be due to the following named individuals, for their services as private soldiers in a Rhode Island regiment, in the war of the revolution, and their right to which they, each and all 830 TWENTY-SEVENTH CONGRESS. Sess. II. Ch. 41. 1842. of them, assigned, in April, seventeen hundred and eighty-four, to Israel Pearce, father of the aforesaid Elizabeth Pearce and Mary M. Telfair, namely: Robert Allen, Marks Barrons, Casar Finch, Ichabod Howard, Joseph Wheeler, Hugh McDugal, and Jabez Remington, who each and all appear to be entitled to land bounty, but who assigned their right, Proviso.as aforesaid, to Israel Pearce: Provided, The said Elizabeth Pearce and Mary M. Telfair shall, on the delivery to them of the land warrants aforesaid, execute and lodge with the Secretary of War their joint bond, with approved security, to indemnify the United States against the legal claim of all other persons to the said warrants.
+That William De Buys, postmaster at New Orleans,To be reimbursed his expenses for repairs. be, and he is hereby, authorized to retain, out of any sums in his hands, or which may come to his hands on account of rents arising from boxes or other private receptacles for letters, in his office, the sum of six hundred and forty-eight dollars and seventy-two cents, to reimburse him for money expended by him in repairs and fixtures for the post office in the city of New Orleans, between the twenty-sixth of July, one thousand eight hundred and forty-one, and the first of January, one thousand eight hundred and forty-two.
 
-Seven military bounty land warrants to be issued.
+To be reimbursed his expenses for repairs.
 
-Proviso.
-
-Approved, June 4, 1842.
+Approved, February 18, 1843.
