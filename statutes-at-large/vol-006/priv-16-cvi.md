@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of E. R. Shubrick, of the United States Navy.
+to increase the pension of Jacob Slough.
 
-March 3, 1835.
+June 15, 1836.
 
-Payment for extra services.That there be paid, out of any moneys not otherwise appropriated, to E. R. Shubrick, a master commandant in the navy of the United States, the sum of one thousand three hundred dollars, being a reimbursement of extra and unavoidable expenses incurred by him while commanding the sloop of war Vincennes.
+That the Secretary of War be, and he hereby is, directed toplace the name of Jacob Slough, late a captain in the army$30 per month allowed him. of the United States, on the pension list, at the rate of thirty dollars per month, to commence on the eighteenth day of April, eighteen hundred and thirty-six, and to continue during his life, in lieu of the pension to which he is now entitled by law.
 
-Payment for extra services.
+$30 per month allowed him.
 
-Approved, March 3, 1835.
+Approved, June 15, 1836.
