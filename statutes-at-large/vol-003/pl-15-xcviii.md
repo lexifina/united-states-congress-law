@@ -1,55 +1,15 @@
 ## An Act
 
-to increase the duties on certain manufactured articles imported into the United States.(a)(a) See notes to act of July 4, 1789, ch. 2, vol. i. 24.
+providing for the correction of errors in making entries of land at the land offices.
 
-April 20, 1818.
+March 3, 1819.
 
-That, from and after the thirtieth Act of April 27, 1816, ch. 107. Act of May 22, 1824, ch. 136. Duties now in force upon the articles described to cease after the 30th June, 1818. Duties in lieu, &c. Articles from copper. Silver plated saddlery, &c. Cut glass, &c.day of June, one thousand eight hundred and eighteen, the duties now in force upon the articles hereinafter enumerated and described, at their importation into the United States, shall cease; and that, in lieu thereof, there shall be thenceforth laid, levied, and collected, upon the said articles, at their importation, the several and respective rates or duties following, that is to say: on articles manufactured from copper, or of which copper is the material of chief value, twenty-five per centum ad valorem; on silver-plated saddlery, coach and harness furniture, twenty-five per centum ad valorem; on cut glass, thirty per centum ad valorem: on tacks, brads, and sprigs, not exceeding sixteen ounces to the thousand, five cents on every thousand thereof; and on tacks, brads, and sprigs, exceeding sixteen ounces to the thousand, the same duty as on nails; brown Russia sheetings, not exceeding fifty-two archines in each piece, one dollar and sixty cents per piece; white Russia sheetings, not exceed-FIFTEENTH CONGRESS. Sess. I. Ch. 101. 1818.459ing fifty-two archines in each piece, two dollars and fifty cents per piece.
+That in every case of a Act of May 24, 1824, ch. 138. Purchasers making entries different from what they intended, may make application to the register of the land office.purchaser of public lands, at private sale, having entered, at the land office, a tract different from that he intended to purchase, and being desirous of having the error in his entry corrected, he shall make his application, for that purpose, to the register of the land office; and if it shall appear, from testimony satisfactory to the register and receiver of public moneys, that an error in the entry has been made, and that the same was occasioned by original incorrect marks made by the surveyor, or by the obliteration, or change, of the original marks and numbers at corners of the tract of land; or that it has, in any otherwise, arisen from mistake or error of the surveyor, or officers of the land office; the said register and receiver of public moneys, shall report the case, with the testimony, and their The Secretary of the Treasury may allow the entries to be withdrawn, and the moneys paid to be applied to other purchases of land.opinion thereon, to the Secretary of the Treasury, who shall have power to direct, if in his opinion it shall be proper, that the purchaser shall be at liberty to withdraw the entry so erroneously made, and that the moneys which have been paid, shall be applied in the purchase of other lands in the same district, or credited in the payment for other lands which shall have been purchased at the same office.
 
-Act of April 27, 1816, ch. 107.
+Act of May 24, 1824, ch. 138.
 
-Act of May 22, 1824, ch. 136.
+Purchasers making entries different from what they intended, may make application to the register of the land office.
 
-Duties now in force upon the articles described to cease after the 30th June, 1818.
+The Secretary of the Treasury may allow the entries to be withdrawn, and the moneys paid to be applied to other purchases of land.
 
-Duties in lieu, &c.
-
-Articles from copper.
-
-Silver plated saddlery, &c.
-
-Cut glass, &c.
-
-And be it further enacted, That an addition of ten per centum, Addition of 10 per cent, if the articles are imported in foreign vessels. Proviso. 1816, ch. 107, sec. 3. 1818, ch. 107. 1832, ch. 207. 1832, ch.227, sec. 10. 1824, ch. 4. 1828, ch.111. 1842, ch.270, sec. 11.shall be made to the several rates of duties above specified and imposed, in respect to all such goods, wares, and merchandise, which, after the said thirtieth day of June, one thousand eight hundred and eighteen, shall be imported in ships or vessels not of the United States: Provided,That this additional duty shall not apply to goods, wares, and merchandise, imported in ships or vessels not of the United States, entitled by treaty, or by any act or acts of Congress, to be entered in the ports of the United States, on the payment of the same duties as are paid on goods, wares, or merchandise, imported in ships or vessels of the United States.
-
-Addition of 10 per cent, if the articles are imported in foreign vessels.
-
-Proviso.
-
-1816, ch. 107, sec. 3.
-
-1818, ch. 107.
-
-1832, ch. 207.
-
-1832, ch.227, sec. 10.
-
-1824, ch. 4.
-
-1828, ch.111.
-
-1842, ch.270, sec. 11.
-
-And be it further enacted, That there shall be allowed a drawback of the duties, by this act imposed, on goods, wares, and merchandise, Drawback of the duties if the goods are exported within the time, &c. prescribed, &c. April 27, 1816, ch. 107.imported into the United States, upon the exportation thereof within the time, and in the manner, prescribed in the fourth section of the act, entitled “An act to regulate the duties on imports and tonnage,” passed on the twenty-seventh day of April, one thousand eight hundred and sixteen.
-
-Drawback of the duties if the goods are exported within the time, &c. prescribed, &c.
-
-April 27, 1816, ch. 107.
-
-And be it further enacted, That the existing laws shall extend to, and be in force for, the collection of the duties imposed by this act, on The existing laws in force for the collection of the duties imposed, &c. and for the allowance of drawbacks.goods, wares, and merchandise, imported into the United States: and for the recovery, collection, distribution, and remission, of all fines, penalties, and forfeitures; and for the allowance of the drawbacks by this act authorized, as fully and effectually as if every regulation, restriction, penalty, forfeiture, provision, clause, matter, and thing, in the existing laws contained, had been inserted in, and re-enacted by this act. And that all acts Acts, &c. contrary to this act repealed.and parts of acts, which are contrary to this act, shall be, and the same are hereby, repealed.
-
-The existing laws in force for the collection of the duties imposed, &c. and for the allowance of drawbacks.
-
-Acts, &c. contrary to this act repealed.
-
-Approved, April 20, 1818.
+Approved, March 3, 1819.
