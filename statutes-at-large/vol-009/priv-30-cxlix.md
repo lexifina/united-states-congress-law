@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Catharine Hoffman.
+for the Relief of Polly Dameron, Widow of Charles Dameron, deceased.
 
-Aug. 7, 1848.
+March 3, 1849.
 
-A pension of $20 per month allowed to Catharine Hoffman.
+A pension of $80 per annum to be paid to Polly Dameron.
 
-That the Secretary of War be, and he is hereby, required to place the name of Catharine Hoffman, of Baltimore, State of Maryland, widow of the late Lieutenant-Colonel William Hoffman, on the roll of invalid pensions, and pay to her the sum of twenty dollars per month, from the first day of January, eighteen hundred and forty-eight, and to continue during her natural life.
+That the Secretary of War be, and he is hereby, required to place the name of Polly Dameron, widow of Charles Dameron, deceased, upon the revolutionary pension roll, under the act of seventh July, one thousand eight hundred and thirty-eight; and that he pay her at the rate of eighty dollars per annum for and during her natural life; said pension to commence on the fourth of September, one thousand eight hundred and forty-seven.
 
-Approved, August 7, 1848.
+Approved, March 3, 1849.
