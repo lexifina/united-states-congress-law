@@ -1,183 +1,77 @@
 ## An Act
 
-fixing the military peace establishment of the United States.
+supplementary to the “act concerning Consuls and Vice-Consuls, and for the further protection of American Seamen.”(a)(a) See note to act of April 14, 1792, chap. 24, vol. i. p. 254.
 
-March 16, 1802.
+Feb. 28, 1803.
 
-Military peace establishment.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That before a clearance beAct of April 14, 1792, ch. 24. Act of May 1, 1810, ch. 44. Act of February 28, 1811, ch. 23. Act of March 3, 1817, ch. 40.Masters of vessels to deliver lists to the collectors of the ports whence they go from the U. States of their ship’s compa nies, containing descriptions of their persons, &c.Certified copies to be delivered to the masters : fees to be paid for them.Masters to enter into bonds, for what conditioned.Provisions in favor of the captains.Proofs of persons discharged in foreign ports, or persons dying to be exhibited to collectors. granted to any vessel bound on a foreign voyage, the master thereof shall deliver to the collector of the customs, a list, containing the names, places of birth and residence, and a description of the persons who compose his ship’s company, to which list the oath or affirmation of the captain shall be annexed, that the said list contains the names of his crew, together with the places of their birth and residence, as far as he can ascertain them, and the said collector shall deliver him a certified copy thereof, for which the collector shall be entitled to receive the sum of twenty-five cents; and the said master shall moreover enter into bond with sufficient security, in the sum of four hundred dollars, that he shall exhibit the aforesaid certified copy of the list to the first boarding officer, at the first port in the United States, at which he shall arrive on his return thereto, and then and there also produce the persons named therein, to the said boarding officer, whose duty it shall be to examine the men with such list, and to report the same to the collector, and it shall be the duty of the collector at the said port of arrival, (where the same is different from the port from which the vessel originally sailed) to transmit a copy of the list so reported to him, to the collector of the port from which said vessel originally sailed : Provided, that the said bond shall not be forfeited on account of the said master not producing to the first boarding officer, as aforesaid, any of the persons contained in the said list, who may be discharged in a foreign country with the consent of the consul, vice-consul, commercial agent, or vice-commercial agent there residing, signified in writing, under his hand and official seal, to be produced to the collector with the other persons composing the crew as aforesaid ; nor on account of any such person dying or absconding, or being forcibly impressed into other service, of which satisfactory proof shall be then also exhibited to the collector.
 
-Act of March 3, 1815, ch. 78. Act of March 3, 1817, ch. 106. Act of April 14, 1818, ch. 56. Act of March 2, 1821, ch. 12.
+Act of April 14, 1792, ch. 24. Act of May 1, 1810, ch. 44. Act of February 28, 1811, ch. 23. Act of March 3, 1817, ch. 40.
 
-That the military peace establishment of the United States from and after the first of June next, shall be composed of one regiment of artillerists and two regiments of infantry, with such officers, military agents, and engineers, as are herein after mentioned.
+Masters of vessels to deliver lists to the collectors of the ports whence they go from the U. States of their ship’s compa nies, containing descriptions of their persons, &c.
 
-And be it further enacted, That the regiment of artillerists shall consist of one colonel, one lieutenant-colonel, four majors, one ad-133 SEVENTH CONGRESS. Sess. I. Ch. 9. 1802. jutant, and twenty companies, each company to consist of one captain,How composed.One regiment of artillerists—its complement of officers, privates, &c.To be formed into battalions:Certain lieutenants may be retained in service, with their present grade—new appointments in case of vacancies.Two regiments of infantry, their complements of officers and privates, &c.One brigadier-general, &c. to be appointed.Paymasters. one first lieutenant, one second lieutenant, two cadets, four sergeants, four corporals, four musicians, eight artificers, and fifty-six privates; to be formed into five battalions: Provided always, that it shall be lawful for the President of the United States to retain, with their present grade, as many of the first lieutenants, now in service, as shall amount to the whole number of lieutenants required; but that in proportion as vacancies happen therein, new appointments be made to the grade of second lieutenants until their number amount to twenty: and each regiment of infantry shall consist of one colonel, one lieutenant-colonel, one major, one adjutant, one sergeant-major, two teachers of music, and ten companies; each company to consist of one captain, one first and one second lieutenant, one ensign, four sergeants, four corporals, four musicians, and sixty-four privates.
+Certified copies to be delivered to the masters : fees to be paid for them.
 
-How composed.
+Masters to enter into bonds, for what conditioned.
 
-One regiment of artillerists—its complement of officers, privates, &c.
+Provisions in favor of the captains.
 
-To be formed into battalions:
+Proofs of persons discharged in foreign ports, or persons dying to be exhibited to collectors.
 
-Certain lieutenants may be retained in service, with their present grade—new appointments in case of vacancies.
+And be it further enacted, That it shall be the duty of everyMasters of vessels belonging to U. States arriving in foreign ports to deliver to the consuls, &C. there certain papers.Penalty for not doing it.Act of March 3, 1817, ch. 40. master or commander of a ship or vessel, belonging to citizens of the United States, who shall sail from any port of the United States, after the first day of May next, on his arrival at a foreign port, to deposit his register, sea letter, and Mediterranean passport with the consul, vice-consul, commercial agent, or vice-commercial agent, (if any there be at such port ;) that in case of refusal or neglect of the said master or commander, to deposit the said papers as aforesaid, he shall forfeit and pay five hundred dollars, to be recovered by the said consul, vice-consul, commercial agent, or vice-commercial agent, in his own name, for the benefit of the United States, in any court of competent jurisdiction ; and it shall be the duty of such consul, vice-consul, commercial agent, or vice-commercial agent, on such master or commander producing to him a clearance from the proper officer of the port, where his ship or vessel may be, to deliver to the said master or commander all of his said papers : Provided, such master or commander shall have complied with the provisions contained in this act, and those of the act to which this is a supplement.
 
-Two regiments of infantry, their complements of officers and privates, &c.
+Masters of vessels belonging to U. States arriving in foreign ports to deliver to the consuls, &C. there certain papers.
 
-One brigadier-general, &c. to be appointed.
+Penalty for not doing it.
 
-Paymasters.
+Act of March 3, 1817, ch. 40.
 
-And be it further enacted, That there shall be one brigadier-general, with one aid-de-camp, who shall be taken from the captains or subalterns of the line; one adjutant and inspector of the army, to be taken from the line of field officers; one paymaster of the army, seven paymasters and two assistants, to be attached to such districts as the President of the United States shall direct, to be taken from the line of commissioned officers, who, in addition to their other duties, shall have charge of the clothing of the troops; three military agents, and suchMilitary agents. number of assistant military agents as the President of the United States shall deem expedient, not exceeding one to each military post; which assistants shall be taken from the line; two surgeons; twenty-five surgeons’ mates, to be attached to garrisons or posts, and not to corps.
+And be it further enacted, That whenever a ship or vesselActs to be done upon the discharge of American seamen in foreign ports.Lists of the ship’s company to be furnished to the consul. belonging to a citizen of the United States, shall be sold in a foreign country, and her company discharged, or when a seaman or mariner, a citizen of the United States, shall, with his own consent, be discharged in a foreign country, it shall be the duty of the master or commander to produce to the consul, vice-consul, commercial agent, or vice-commercial agent, the list of his ship’s company, certified as aforesaid ; and to pay204 to such consul, vice-consul, commercial agent, or vice-commercial agent,Three months pay for every seaman discharged to be paid to the consul, two thirds of which to be paid by the consul to the seaman.Residue to be retained by the consul to create a fund for the payment of the passages of seamen to the U. States. for every seaman or mariner so discharged, being designated on such list as a citizen of the United States, three months pay, over and above the wages which may then be due to such mariner or seaman, two thirds thereof to be paid by such consul, or commercial agent, to each seaman or mariner so discharged, upon his engagement on board of any vessel to return to the United States, and the other remaining third to be retained for the purpose of creating a fund for the payment of the passages of seamen or mariners, citizens of the United States, who may be desirous of returning to the United States, and for the maintenance of American seamen who may be destitute, and may be in such foreign port, and the several sums retained for such fund shall be accounted for with the treasury every six months by the persons receiving the same.
 
-Military agents.
+Acts to be done upon the discharge of American seamen in foreign ports.
 
-And be it further enacted, That the monthly pay of theMonthly pay to the officers, non-commissioned officers, privates, &c. officers, non-commissioned officers, musicians, and privates, be as follows, to wit: to the brigadier-general, two hundred and twenty-five dollars, which shall be his full and entire compensation, without a right to demand or receive any rations, forage, travelling expenses, or other perquisite or emolument whatsoever, except such stationery as may be requisite for the use of his department; to the adjutant and inspector of the army, thirty-eight dollars in addition to his pay in the line, and such stationery as shall be requisite for his department; to the paymaster of the army, one hundred and twenty dollars, without any other emolument, except such stationery as may be requisite in his department and the use of the public office now occupied by him; to the aid-de-camp, in addition to his pay in the line, thirty dollars; to each paymaster attached to districts, thirty dollars, and each assistant to such paymaster, ten dollars, in addition to his pay in the line; to each military agent, seventy-six dollars and no other emolument; to each assistant military agent, eight dollars, in addition to his pay in the line, except the assistant military agents at Pittsburg and Niagara, who shall receive sixteen dollars, each, in addition to their pay in the line; to each colonel, seventy-five dollars; to each lieutenant-colonel, sixty dollars; to each major, fifty dollars; to each surgeon, forty-five dollars; to each surgeon’s mate, thirty dollars; to each adjutant, ten dollars, in addition to his pay in the line; to each captain, forty dollars; to each first lieutenant, thirty dollars; to each second lieutenant, twenty-five dollars; to each ensign, twenty dollars; to each cadet, ten dollars; to each sergeant-major, nine dollars; to each sergeant, eight dollars; to each corporal, seven dollars; to each teacher of music, eight dollars; to each musician, six dollars; to each artificer, ten dollars; and to each private, five dollars.
+Lists of the ship’s company to be furnished to the consul.
 
-Monthly pay to the officers, non-commissioned officers, privates, &c.
+Three months pay for every seaman discharged to be paid to the consul, two thirds of which to be paid by the consul to the seaman.
 
-And be it further enacted, That the commissioned officersRations to be furnished in proportion to rank. aforesaid, shall be entitled to receive, for their daily subsistence, the following number of rations of provisions: a colonel, six rations; a lieutenant-colonel, five rations; a major, four rations; a captain, three rations; a lieutenant, two rations; an ensign, two rations; a surgeon 134 SEVENTH CONGRESS. Sess. I. Ch. 9. 1802. three rations; a surgeon’s mate, two rations; a cadet, two rations or money in lieu thereof at the option of the said officers and cadets at the posts respectively, where the rations shall become due; and if at such post supplies arc not furnished by contract, then such allowance as shall be deemed equitable, having reference to former contracts, and the position of the place in question: and each non-commissioned officer, musician and private, one ration; to the commanding officers of each separate post, such additional number of rations as tire President of the United States shall, from time to time, direct, having respect to the special circumstances of each post; to the women who may be allowed to any particular corps not exceeding the proportion of four to a company, one ration each; to such matrons and nurses as maybe necessarily employed in the hospital, one ration each; and to every commissioned officer who shall keep one servant, not a soldier of the line, one additional ration.
+Residue to be retained by the consul to create a fund for the payment of the passages of seamen to the U. States.
 
-Rations to be furnished in proportion to rank.
+And be it further enacted, That it shall be the duty of theConsuls, &c. to provide for destitute seamen, &c. subsistence and passages to the U. States, subject to the instructions of the Secretary of Slate.Commanders of vessels required to take such on board if not more than two to every hundred tons.On terms not exceeding ten dollars each.Seamen, &c. to do duty if able.Penalty on the refusal of the captain or master. consuls, vice-consuls, commercial agents, vice-commercial agents of the United States, from time to time, to provide for the mariners and seamen of the United States, who may be found destitute within their districts respectively, sufficient subsistence and passages to some port in the United States, in the most reasonable manner, at the expense of the United States, subject to such instructions as the Secretary of State shall give ; and that all masters and commanders of vessels belonging to citizens of the United States, and bound to some port of the same, are hereby required and enjoined to take such mariners or seamen on board of their ships or vessels, at the request of the said consuls, vice-consuls, commercial agents or vice-commercial agents respectively, and to transport them to the port in the United States to which such ships or vessels may be bound, on such terms not exceeding ten dollars for each person, as may be agreed between the said master and consul, or commercial agent. And the said mariners or seamen shall, if able, be bound to do duty on board such ships or vessels according to their several abilities : Provided, that no master or captain of any ship or vessel shall be obliged to take a greater number than two men to every one hundred tons burthen of the said ship or vessel, on any one voyage ; and if any such captain or master shall refuse the same on the request or order of the consul, vice-consul, commercial agent or vice-commercial agent, such captain or master shall forfeit and pay the sum of one hundred dollars for each mariner or seaman so refused, to be recovered for the benefit of the United States in any court of competent jurisdiction. And theAct of February 28, 1811, ch. 28. certificate of any such consul or commercial agent, given under his hand and official seal, shall be prima facie evidence of such refusal in any court of law having jurisdiction for the recovery of the penalty aforesaid.
 
-Component parts of a ration.
+Consuls, &c. to provide for destitute seamen, &c. subsistence and passages to the U. States, subject to the instructions of the Secretary of Slate.
 
-And be it further enacted, That each ration shall consist of one pound and a quarter of beef, or three quarters of a pound of pork, eighteen ounces of bread or flour, one gill of ruin, whiskey or brandy, and at the rate of two quarts of salt, four quarts of vinegar, four pounds of soap, and one pound and a half of candles to every hundred rations.
+Commanders of vessels required to take such on board if not more than two to every hundred tons.
 
-Certain officers to receive money in lieu of forage, when not furnished by the public, and how much.
+On terms not exceeding ten dollars each.
 
-And be it further enacted, That the following officers shall, whenever forage is not furnished by the public, receive at the rate of the following sums per month, in lieu thereof: each colonel, twelve dollars; each lieutenant-colonel, eleven dollars; each major, ten dollars; each adjutant, six dollars; each surgeon, ten dollars; and each surgeon’s mate, six dollars.
+Seamen, &c. to do duty if able.
 
-The troops to be furnished with uniform clothing.
+Penalty on the refusal of the captain or master.
 
-And be it further enacted, That every non-commissioned officer, musician and private of the artillery and infantry, shall receive annually, the following articles of uniform clothing, to wit: one hat, one coat, one vest, two pair of woollen and two pair of linen overalls, one coarse linen frock and trowsers for fatigue clothing, four pair of shoes, four shirts, two pair of socks, two pair of short stockings, one blanket, one The Secretary of War may supply surplus clothing, to be furnished the men at contract prices.stock and clasp, and one pair of half gaithers; and the Secretary of War is hereby authorized to cause to be furnished to the paymasters of the respective districts, such surplus of clothing as he may deem expedient, which clothing shall, under his direction, be furnished to the soldiers, when necessary, at the contract prices, and accounted for by them out of their arrears of monthly pay.
+Act of February 28, 1811, ch. 28.
 
-The Secretary of War may supply surplus clothing, to be furnished the men at contract prices.
+And be it further enacted, That the seventh and eighth sectionSeventh and eighth sections of the act of April 14, 1792, ch. 24,concerning consuls and vice-consuls repealed.Secretary of Stale to reimburse the consuls, &c. of the act, intituled “An act concerning consuls and vice-consuls,” be and the same are hereby repealed ; and that the Secretary of State be authorized to reimburse the consuls, vice-consuls, commercial agents or vice-commercial agents, such reasonable sums as they may heretofore have advanced for the relief of seamen, though the same should exceed the rate of twelve cents a man per diem.
 
-The new corps to be arranged out of the corps now in service.
+Seventh and eighth sections of the act of April 14, 1792, ch. 24,concerning consuls and vice-consuls repealed.
 
-And be it further enacted, That the President of the United States cause to be arranged, the officers, non-commissioned officers, musicians and privates of the several corps of troops now in the service of the United States, in such a manner as to form and complete, out of Supernumeraries to be discharged, and when.the same, the corps aforesaid; and cause the supernumerary officers, non-commissioned officers, musicians and privates to be discharged from the service of the United States from and aller the first day of April next, or as soon thereafter as circumstances may permit.
+Secretary of Stale to reimburse the consuls, &c.
 
-Supernumeraries to be discharged, and when.
+And be it further enacted, That it shall and may be lawfulConsuls. &c. may receive fifty cents for a certificate of discharge and two and a half per cent, on paying and receiving the wages of discharged seamen in foreign ports. for every consul, vice-consul, commercial agent and vice-commercial agent of the United States, to take and receive for every certificate of discharge of any seaman or mariner in a foreign port fifty cents; and for commission on paying and receiving the amount of wages payable on the discharge of seamen in foreign ports, two and a half per centum.
 
-The corps to be governed by the articles and rules of war now in force—and such others as may be made;—sentences of general courts martial, with their proceedings, to be laid before the President, in certain cases.
+Consuls. &c. may receive fifty cents for a certificate of discharge and two and a half per cent, on paying and receiving the wages of discharged seamen in foreign ports.
 
-And be it further enacted, That the officers, non-commissioned officers, musicians and privates of the said corps, shall be governed by the rules and articles of war, which have been established by the United States in Congress assembled, or by such rules and articles as may be hereafter, by law, established: Provided nevertheless, that the sentence of general courts martial, extending to the loss of life, the dismission of a commissioned officer, or which shall respect the general officer, shall, with the whole of the proceedings of such cases, respectively, be laid before the President of the United States, who is hereby authorized to direct the same to be carried into execution, or otherwise, as he shall judge proper
+And be it further enacted, That if any consul, vice-consul, commercial agent, or vice-commercial agent, shall falsely and knowingly certify, that property belonging to foreigners is property belonging to citizens of the United States, he shall, on conviction thereof, in anySEVENTH CONGRESS. Sess. II. Ch. 10. 1803.205 court of competent jurisdiction, forfeit and pay a fine not exceeding tenConsuls, &c. giving false certificates subject to fine and imprisonment.If for false passports, &c. subject to fines. thousand dollars, at the discretion of the court, and be imprisoned for any term not exceeding three years.
 
-Compensation to recruiting officers for each recruit, of a par-
+Consuls, &c. giving false certificates subject to fine and imprisonment.
 
-And be it further enacted, That the commissioned officers who shall be employed in the recruiting service, to keep up by voluntary enlistment, the corps as aforesaid, shall be entitled to receive for every 135 SEVENTH CONGRESS. Sess. I. Ch. 9. 1802. effective able-bodied citizen of the United States, who shall be dulyticular description. enlisted by him for the term of five years, and mustered, of at least five feet six inches high, and between the ages of eighteen and thirty-fiveThis regulation not to extend to musicians and soldiers re-enlisted;—no one to be enlisted but with the consent of the person having the legal care of him. years, the sum of two dollars: Provided nevertheless, that this regulation, so far as respects the height and age of the recruit, shall not extend to musicians or to those soldiers who may re-enlist into the service: And provided also, that no person under the age of twenty-one years shall be enlisted by any officer, or held in the service of the United States, without the consent of his parent, guardian or master first had and obtained, if any he have; and if any officer shall enlist any person contrary to the true intent and meaning of this act,—for every such offence, he shall forfeit and pay the amount of the bounty and clothing whichPenalty for infringing this provision. the person so recruited may have received from the public, to be deducted out of the pay and emoluments of such officer.
+If for false passports, &c. subject to fines.
 
-ticular description.
+And be it further enacted, That if any consul, vice-consul, commercial agent or vice-commercial agent, shall grant a passport or other paper certifying that any alien, knowing him or her to be such, is a citizen of the United States, he shall, on conviction thereof, in any court of competent jurisdiction, forfeit and pay a fine not exceeding one thousand dollars.
 
-This regulation not to extend to musicians and soldiers re-enlisted;—no one to be enlisted but with the consent of the person having the legal care of him.
+And be it further enacted, That all powers of attorneyPowers of attorney, &c. executed in foreign countries to be verified by consuls, &c. who may receive fifty cents on each.Repealed March 27, 1804. executed after the thirtieth day of June next in a foreign country for the transfer of any stock of the United States, or for the receipt of interest thereon, shall be verified by the certificate and seal of a consul, vice-consul, commercial agent or vice-commercial agent, if any there be at the place where the same shall be executed, for which the person giving the certificate shall receive fifty cents.
 
-Penalty for infringing this provision.
+Powers of attorney, &c. executed in foreign countries to be verified by consuls, &c. who may receive fifty cents on each.
 
-And be it further enacted, That there shall be allowedBounty to a recruit. and paid to each effective able-bodied citizen, recruited as aforesaid, to serve for the term office years, a bounty of twelve dollars; but the paymentPayment, part to be deferred. of six dollars of the said bounty shall be deferred until he shall be mustered and have joined the corps in which he is to serve.
+Repealed March 27, 1804.
 
-Bounty to a recruit.
-
-Payment, part to be deferred.
-
-And be it further enacted, That the said corps shall be paidArrears of pay not exceed two months if avoidable. in such manner, that the arrears shall, at no time, exceed two months, unless the circumstances of the case shall render it unavoidable.
-
-Arrears of pay not exceed two months if avoidable.
-
-And be it further enacted, That if any officer, non-commissionedOfficers and privates may be placed on the pension list in certain cases, at specified rates. officer, musician or private, in the corps composing the peace establishment shall be disabled by wounds or otherwise, while in the line of his duty in public service, he shall be placed on the list of invalids of the United States, at such rate of pay, and under such regulations, as may be directed by the President of the United States for the time being: Provided always,the compensation to be allowed for such wounds or disabilities, to a commissioned officer, shall not exceed for the highestNot to be exceeded. rate of disability half the monthly pay of such officer, at the time of his being disabled or wounded; and that no officer shall receive more than the half pay of a lieutenant-colonel; and that the rate of compensation to non-commissioned officers, musicians and privates, shall not exceed five dollars per month: And provided also, that all inferior disabilitiesInferior disabilities to entitle to proportionate allowances.Provision for the widow, or children under sixteen, of a commissioned officer, who dies from wounds received in the service of the U. States.In case of the death or marriage of the widow to enure to the benefit of the children: determinable with their deaths.Paymaster to act according to the directions of the President.To give bond, with sureties for the faithful discharge of his office.To take an oath of office shall entitle the person so disabled to receive an allowance proportionate to the highest disability.
-
-Officers and privates may be placed on the pension list in certain cases, at specified rates.
-
-Not to be exceeded.
-
-Inferior disabilities to entitle to proportionate allowances.
-
-Provision for the widow, or children under sixteen, of a commissioned officer, who dies from wounds received in the service of the U. States.
-
-In case of the death or marriage of the widow to enure to the benefit of the children: determinable with their deaths.
-
-Paymaster to act according to the directions of the President.
-
-To give bond, with sureties for the faithful discharge of his office.
-
-To take an oath of office
-
-And be it further enacted, That if any commissioned officer in the military peace establishment of the United States, shall, while in the service of the United States, die, by reason of any wound received in actual service of the United States, and leave a widow, or if no widow, a child or children under sixteen years of age, such widow, or if no widow, such child or children shall be entitled to and receive half the monthly pay, to which the deceased was entitled at the time of his death, for and during the term of five years. But in case of the death or intermarriage of such widow, before the expiration of the said term of five years, the half pay, for the remainder of the time, shall go to the child or children of such deceased officer: Provided always, that such half pay shall cease on the decease of such child or children.
-
-And be it further enacted, That the paymaster shall perform the duties of his office, agreeably to the direction of the President of the United States, for the time being; and before he enters on the duties of the same, shall give bonds, with good and sufficient sureties, in such sums as the President shall direct, for the faithful discharge of bis said office; and shall take an oath to execute the duties thereof with fidelity: and it shall, moreover, be his duty to appoint from the line, with the approbation of the President of the United States, the several paymasters to districts and assistants prescribed by this act; and he is hereby authorized to require the said paymaster to districts, and assistants, to enter 136 SEVENTH CONGRESS. Sess. I. Ch. 9. 1802. To appoint certain paymasters from the line, with the President’s approbation.Authorized to require them to give bonds with sureties.Duties of military agents prescribed.They shall account with the department of war.into bonds, with good and sufficient surety, for the faithful discharge of their respective duties.
-
-To appoint certain paymasters from the line, with the President’s approbation.
-
-Authorized to require them to give bonds with sureties.
-
-Duties of military agents prescribed.
-
-They shall account with the department of war.
-
-Anti be it further enacted, That it shall be the duty of the military agents, designated by this act, to purchase, receive, and forward to their proper destination, all military stores, and other articles for the troops in their respective departments, and all goods and annuities for the Indians, which they may be directed to purchase, or which shall be ordered into their care by the department of war. They shall account with the department of war, annually, for all the public property which may pass through their hands, and all the monies which they may expend in discharge of the duties of their offices, respectively: previous to their entering on the duties of their offices, they shall give bonds, with sufficient sureties, in such sums as the President of the United States shall direct, for the faithful discharge of the trust reposed in them; and shall take an oath faithfully to perform the duties of their respective offices.
-
-Additional penalty to noncommissioned officers, &c. for desertion.
-
-They may be tried and punished, if apprehended after the term for which enlisted.
-
-Persons concerned in procuring or assisting in the desertion of soldiers, or who shall purchase their uniform clothing, may be fined or imprisoned at the discretion of certain courts.
-
-And be it further enacted, That if any non-commissioned officer, musician or private, shall desert the service of the United States, he shah, in addition to the penalties mentioned in the rules and articles of war, be liable to serve, for and during such a period, as shall, with the time he may have served previous to his desertion, amount to the full term of his enlistment; and such soldier shall and may be tried by a court martial, and punished, although the term of his enlistment may have elapsed previous to his being apprehended or tried.
-
-And be it further enacted, That every person who shall procure or entice a soldier in the service of the United States to desert, or who shall purchase from any soldier, his arms, uniform clothing, or any part thereof; and every captain or commanding officer of any ship or vessel, who shall enter on board such ship or vessel, as one of his crew, knowing him to have deserted, or otherwise carry away any such soldier, or shall refuse to deliver him up to the orders of his commanding officer, shall, upon legal conviction, be fined at the discretion of any court having cognizance of the same, in any sum not exceeding three hundred dollars, or be imprisoned any term not exceeding one year.
-
-Oath to be taken by officers, musicians and privates.
-
-And be it further enacted, That every officer, non-commissioned officer, musician and private, shall take and subscribe the following oath or affirmation, to wit: “I, A. B. do solemnly swear or affirm, (as the case may be J that I will bear true faith and allegiance to the United States of America, and that I will serve them honestly and faithfully against their enemies or opposers, whomsoever; and that I will observe and obey the orders of the President of the United States, and the orders of the officers appointed over me, according to the rules and In case of a general court martial the President may appoint a judge advocate.An additional allowance to the judge advocate.Brigadier-general to appoint in cases that the President does not.Provision to commissioned officers for extra expenses in travelling to and sitting on general courts martial.Non-commis-articles of war.”
-
-In case of a general court martial the President may appoint a judge advocate.
-
-An additional allowance to the judge advocate.
-
-Brigadier-general to appoint in cases that the President does not.
-
-Provision to commissioned officers for extra expenses in travelling to and sitting on general courts martial.
-
-Non-commis-
-
-And be it further enacted, That whenever a general court martial shall be ordered, the President of the United States may appoint some fit person to act as judge advocate, who shall be allowed, in addition to his other pay, one dollar and twenty-five cents for every day he shall be necessarily employed in the duties of the said court; and in cases where the President shall not have made such appointment, the brigadier-general or the president of the court may make the same.
-
-And be it further enacted, That where any commissioned officer shall be obliged to incur any extra expense in travelling and sitting on general courts martial, he shall be allowed a reasonable compensation for such extra expense actually incurred, not exceeding one dollar and twenty-five cents per day, to officers who are not entitled to forage, and not exceeding one dollar per day to such as shall be entitled to forage.
-
-And be it further enacted, That no non-commissioned officer, musician or private shall be arrested, or subject to arrest, or to be taken 137 SEVENTH CONGRESS. Sess. I. Ch. II. 1802. in execution for any debt under the sum of twenty dollars, contractedsioned officers and privates to be free from arrests for debts under twenty dollars, contracted before enlistment, and for all while in service.Allowance to officers and soldiers, upon being discharged except by way of punishment.Additional allowance to officers deranged by this act. before enlistment, nor for any debt contracted after enlistment.
-
-sioned officers and privates to be free from arrests for debts under twenty dollars, contracted before enlistment, and for all while in service.
-
-Allowance to officers and soldiers, upon being discharged except by way of punishment.
-
-Additional allowance to officers deranged by this act.
-
-And be it further enacted, That whenever any officer or soldier shall be discharged from the service, except by way of punishment for any offence, he shall be allowed his pay and rations, or an equivalent in money, for such term of time as shall be sufficient for him to travel from the place of discharge to the place of his residence, computing at the rate of twenty miles to a day.
-
-And be it further enacted, That to each commissioned officer, who shall be deranged by virtue of this act, there shall be allowed and paid, in addition to the pay and emoluments to which they will be entitled by law at the time of their discharge—to each officer whose term of service in any military corps of the United States shall not have exceeded three years, three months’ pay; to all other officers so deranged, one month’s pay of their grades, respectively, for each year of past service in the army of the United States, or in any regiment or corps now or formerly in the service thereof.
-
-And be it further enacted, That the President of the UnitedPresident may organize a corps of engineers. States is hereby authorized and empowered, when he shall deem it expedient, to organize and establish a corps of engineers, to consist of one engineer, with the pay, rank and emoluments of a major; two assistantOf whom it shall consist. engineers, with the pay, rank and emoluments of captains; two other assistant engineers, with the pay, rank and emoluments of first lieutenants; two other assistant engineers, with the pay, rank and emoluments of second lieutenants; and ten cadets, with the pay of sixteen dollarsPay of cadets.President may make promotions therein within certain limitations. per month, and two rations per day: and the President of the United States is, in like manner, authorized, when he shall deem it proper, to make such promotions in the said corps, with a view to particular merit, and without regard to rank, so as not to exceed one colonel, one lieutenant-colonel, two majors, four captains, four first lieutenants, four second lieutenants, and so as that the number of the whole corps shall, atCorps of engineers to be stationed at West Point, and to form a military academy, but to go to and do duty in other places as the President shall direct.The principal engineer, and in his absence the next in rank, to superintend the military academy.The secretary of war to procure the necessary books, &c.Repeal of laws within the purview of this.Saving clause. no time, exceed twenty officers and cadets.
-
-President may organize a corps of engineers.
-
-Of whom it shall consist.
-
-Pay of cadets.
-
-President may make promotions therein within certain limitations.
-
-Corps of engineers to be stationed at West Point, and to form a military academy, but to go to and do duty in other places as the President shall direct.
-
-The principal engineer, and in his absence the next in rank, to superintend the military academy.
-
-The secretary of war to procure the necessary books, &c.
-
-Repeal of laws within the purview of this.
-
-Saving clause.
-
-And be it further enacted, That the said corps, when so organized, shall be stationed at West Point in the state of New York, and shall constitute a military academy; and the engineers, assistant engineers, and cadets of the said corps, shall be subject, at all times, to do duty in such places, and on such service, as the President of the United States shall direct.
-
-And be it further enacted, That the principal engineer, and in his absence the next in rank, shall have the superintendence of the said military academy, under the direction of the President of the United States; and the Secretary of War is hereby authorized, at the public expense, under such regulations as shall be directed by the President of the United States, to procure the necessary books, implements and apparatus for the use and benefit of the said institution.
-
-And be it further enacted, That so much of any act or acts, now in force, as comes within the purview of this act, shall be, and the same is hereby repealed; saving, nevertheless, such parts thereof, as relate to the enlistments or term of service of any of the troops, which, by this act, are continued on the present military establishment of the United States.
-
-Approved, March 16, 1802.
+Approved, February 28, 1803.
