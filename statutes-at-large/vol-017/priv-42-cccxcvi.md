@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of F. and E. Reed, of Bath, Maine.
+granting a Pension to Harper Smith.
 
-June 8, 1872.
+March 3, 1873.
 
-Payment to F. & E. Reed.
+That the Secretary of the Interior Pension to Harper Smith.be, and he is hereby, authorized and directed to place upon the pension roll, subject to the provisions and limitations of the pension 778 FORTY-SECOND CONGRESS. Sess. III. Ch. 397–402. 1873.laws, the name of Harper Smith, late a private in company B, twenty-third regiment Pennsylvania volunteers, commencing from the passage of this act.
 
-That the Secretary of the Treasury be, and he hereby is, authorized and directed to pay to F. and E. Reed, of Bath, Maine, owners and agents of the ship William M. Reed, out of any money in the treasury not otherwise appropriated, the sum of twelve hundred dollars in full satisfaction of all claims in behalf of the owners of said ship William M. Reed, for her arrest and detention in the port of Valencia, Spain, by the American consul, in October, eighteen hundred and sixty-nine, for the protection of American citizens.
+Pension to Harper Smith.
 
-Approved, June 8, 1872.
+Approved, March 3, 1873.
