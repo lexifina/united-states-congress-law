@@ -1,13 +1,13 @@
 ## An Act
 
-for finishing the Lighthouse on Baldhead at the mouth of Cape Fear river in the State of North Carolina.
+for repealing the several impost laws of the United States, so far as they may be deemed to impose a duty on useful beasts imported for breed.
 
-April 2, 1792.
+Feb. 27, 1793.
 
-[Obsolete.]Be it enacted by the Senate and House of Representatives of the Secretary of Treasury to finish the lighthouse on Baldhead in North Carolina.United States of America in Congress assembled, That the Secretary of the Treasury, under the direction of the President of the United States, be authorized, as soon as may be, to cause to be finished in such manner as shall appear advisable, the lighthouse heretofore begun under the authority of the state of North Carolina, on Baldhead at the mouth of Cape Fear river in the said state: And that a sum, not exceeding four thousand dollars, be appropriated for the same, out of any monies heretofore appropriated, which may remain unexpended, after satisfying the purposes for which they were appropriated, or out of any other monies, which may be in the treasury, not subject to any prior appropriation.
+Duty on beasts imported for breed, to be repealed.Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That the several laws of the United States, imposing duties on goods, wares and merchandise imported into the United States, so far as they may be deemed to impose 1799, ch. 22, sec. 94.a duty on horses, cattle, sheep, swine or other useful beasts, imported into the United States, for breed, shall be repealed.
 
-[Obsolete.]
+Duty on beasts imported for breed, to be repealed.
 
-Secretary of Treasury to finish the lighthouse on Baldhead in North Carolina.
+1799, ch. 22, sec. 94.
 
-Approved, April 2, 1792.
+Approved, February 27, 1793.
