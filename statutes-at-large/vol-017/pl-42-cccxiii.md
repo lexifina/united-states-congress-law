@@ -1,11 +1,15 @@
 ## An Act
 
-making a Transfer of a Pension Appropriation from one Fund to another.
+to confer Jurisdiction on the Court of Claims to hear and determine the Suit of Carondelel versus the United States
 
-June 5, 1872.
+March 3, 1873.
 
-That the Secretary of the TreasuryTransfer of pension appropriation. be, and he is hereby, authorized to transfer from the appropriations for pensions “for widows and dependent relatives and soldiers of the war of eighteen hundred and twelve,” for the fiscal year ending June thirtieth, eighteen hundred and seventy-two, such an amount as may be necessary to meet any deficiency that may arise in the appropriation for invalid pensions for that year.
+Preamble.
 
-Transfer of pension appropriation.
+ThatCourt of claims may hear, &c., the suit of Carondelet against the United States.Depositions. jurisdiction be and hereby is, granted to the court of claims to hear and determine said cause, and the matters in controversy therejp, subject to the right of appeal by either party to the Supreme Court of the United States; and that the depositions heretofore taken in said cause may be read at the trial thereof with the same effect as if taken after the passage of this act.
 
-Approved, June 5, 1872.
+Court of claims may hear, &c., the suit of Carondelet against the United States.
+
+Depositions.
+
+Approved, March 3, 1873.
