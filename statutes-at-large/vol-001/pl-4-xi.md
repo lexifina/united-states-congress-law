@@ -1,15 +1,31 @@
 ## An Act
 
-to continue in force “An act to ascertain the fees in Admiralty proceedings in the District Courts of the United States, and for other purposes.”
+repealing in part, the “Act concerning the Duties on spirits distilled within the United States,” passed the eighth of May, one thousand seven hundred and ninety-two; and imposing certain Duties on the capacity of Stills of a particular description.
 
-March 31, 1796.
+March 3, 1797.
 
-[Expired.]
+1792, ch. 32.
 
-Be it enacted by the Senate and House of Representatives of the UnitedMarch 1, 1793, ch. 20. States of America in Congress assembled, That the act, intituled “An actContinued in force two years, to ascertain the fees in admiralty proceedings in the district courts of the United States, and for other purposes,” be, and is hereby continued in force, for the term of two years from the passing of this act, and from FOURTH CONGRESS. Sess. I. Ch. 12, 13. 1796.452thence to the end of the next session of Congress thereafter, and no longer.
+Repealed April 6, 1802.
 
-March 1, 1793, ch. 20.
+Option respecting certain duties on distilled spirits abolished.
 
-Continued in force two years,
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That in respect to stills employed in distilling spirits from materials of the growth and produce of the United States, at any other place than a city, town or village, or at any distillery in a city, town, or village, at which there are one or more stills, which singly, if only one, or together, if more than one, are of less capacity than four hundred gallons, the option and alternative of paying a duty of seven cents for every gallon of spirits distilled FOURTH CONGRESS. Sess. II. Ch. 12. 1797.505in such stills, as secured and allowed by the first section of the act, intituled “an act concerning the duties on spirits distilled within the United States, passed on the eighth day of May, one thousand seven hundred and ninety-two, be, and the same is hereby, declared to be abolished, from and after the thirtieth day of June, ensuing.
 
-Approved, March 31, 1796.
+And be it further enacted, That in lieu of the option andDuties according to capacity of stills established. alternative aforesaid, the proprietor, or possessor of any such still or stills, as are above mentioned, shall and may, after the first day of July, ensuing, be charged with, and shall pay the following duties, to wit: For a license for the employment of each and every such still, for and during the term of two weeks, six cents per gallon, according to the capacity or content of every such still, including the head thereof: For a license, for and during the term of one month, ten cents per gallon, as aforesaid: For a license, for and during the term of two months, eighteen cents per gallon, as aforesaid: For a license, for and during the term of three months, twenty-four cents per gallon, as aforesaid: For a license, for and during the term of four months, thirty cents per gallon, as aforesaid: For a license, for and during the term of five months, thirty-six cents per gallon, as aforesaid: And for a license, for and during the term of six months, forty-two cents per gallon, as aforesaid.
+
+Duties according to capacity of stills established.
+
+And be it further enacted, That upon the sale or transfer ofTransfers. any still licensed, according to this act, the right and privilege of using such still, during the time for which such license may remain in force, shall accrue to the new proprietor, or possessor, due entry of the sale or transfer being previously made, with the proper officer of inspection.
+
+Transfers.
+
+And be it further enacted, That every distiller, as aforesaid,Penalty for distilling without license. who shall commence any distillation, prior to obtaining a license therefor, shall pay a duty equal to that demandable, in consequence of a license for six months; and no new license shall be granted for any still, until all duties, which have accrued thereon, shall have been paid and discharged.
+
+Penalty for distilling without license.
+
+And be it further enacted, That the several provisions andDrawbacks. clauses of the acts heretofore passed, and remaining in force, for laying, securing, and collecting duties on spirits distilled within the United States, and on stills; for regulating the exportation of such spirits, and for making an allowance to the exporters of the same, by way of drawback, shall extend to, and remain in full force, with respect to the several provisions and clauses of this act, subject only to the alterations hereby made.
+
+Drawbacks.
+
+Approved, March 3, 1797.
