@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Thomas Buford.
+for the relief of the legal representatives of Daniel McIntire, deceased.
 
-March 25, 1830.
+March 2, 1831.
 
-That the sum of six hundred dollars be paid toPayment for services as deputy quartermaster general. Thomas Buford, out of any money in the treasury not otherwise appropriated, for his services as a Deputy Quartermaster-General, from the twenty-ninth day of June, one thousand eight hundred and twelve, to the third day of July, one thousand eight hundred and thirteen.
+Payment of amount due D. McIntire.
 
-Payment for services as deputy quartermaster general.
+That the Secretary of War be directed to pay to the legal representatives of Daniel McIntire, late an invalid pensioner, deceased, the sum due said pensioner at his death.
 
-Approved, March 25, 1830.
+Approved, March 2, 1831.
