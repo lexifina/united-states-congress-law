@@ -1,11 +1,15 @@
 ## An Act
 
-to surrender to the State of Illinois the Cumberland Road in said State.
+authorizing the establishing of a Navy Depot on Blythe Island, at Brunswick, on the Coast of Georgia, and for other Purposes.
 
-May 9, 1856.
+Jan. 28, 1857.
 
-That so much of the CumberlandSo much of the Cumberland Road as is in Illinois, with materials, surrendered to that State. Road as lies within the State of Illinois, and all the interest of the United States in the same, together with all the stone, timber, and other materials belonging to the United States, and procured for the purpose of being used in the construction of the same, and all the rights and privileges of every kind belonging to the United States, as connected with said road, in said State, be, and the same are hereby, transferred and surrendered to the said State of Illinois.
+A site on Blythe Island (Ga.) to be purchased for a naval depot.Buildings.That the President of the United States be and he is hereby authorized to purchase a site for a navy depot on Blythe Island, on the coast of Georgia, and to erect such buildings and make such improvements as may be necessary for the repair of United Appropriation.States vessels of war, and afford refuge therefor, and that the sum of two hundred thousand dollars be appropriated for effecting that object, out of any moneys in the treasury not otherwise appropriated.
 
-So much of the Cumberland Road as is in Illinois, with materials, surrendered to that State.
+A site on Blythe Island (Ga.) to be purchased for a naval depot.
 
-Approved, May 9, 1856.
+Buildings.
+
+Appropriation.
+
+Approved, January 28, 1857.
