@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of William East.
+for the relief of John H. Jacocks.
 
-Feb. 6, 1839.
+April 10, 1840.
 
-That the Secretary of the Treasury pay to William East,Payment for horse-shoes. out of any money in the treasury not otherwise appropriated, the sum of fifty-six dollars, for one hundred and twelve pairs of horseshoes furnished Captain Hodge’s command of mounted volunteer gunmen, in General Coffee’s brigade of Tennessee volunteers, in the month of February, eighteen hundred and fifteen.
+That there be paid to John H. Jacocks, out ofPayment for services as inspector of the customs. any money in the treasury not otherwise appropriated, the sum of four hundred and thirty dollars, for services rendered as inspector of the customs at the port of New Haven, in the state of Connecticut, from the first of April, eighteen hundred and thirty-four, to the fifteenth of February, eighteen hundred and thirty-five.
 
-Payment for horse-shoes.
+Payment for services as inspector of the customs.
 
-Approved, February 6, 1839.
+Approved, April 10, 1840.
