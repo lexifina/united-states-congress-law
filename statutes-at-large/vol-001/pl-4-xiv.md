@@ -1,27 +1,15 @@
 ## An Act
 
-supplementary to an act entitled “An act to provide a Naval Armament.”
+to authorize the receipt of evidences of the Public Debt, in payment for the Lands of the United States.
 
-April 20, 1796.
+March 3, 1797.
 
 [Obsolete.]
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That theAct of March 27, 1794, ch. 12. President of the United States be authorized to continue thePresident to continue the construction and equipment of three frigates. construction and equipment (with all convenient expedition) of two frigates of forty-four, and one frigate of thirty-six guns, any thing in the act, entitled “An act to provide a naval armament,” to the contrary notwithstanding.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,Stock of the United States received in payment for western lands. That the evidences of the public debt of the United States, shall be receivable in payment for any of the lands which may be hereafter sold in conformity to the act, intituled “An act providing for the sale of the lands of the United States, in the territory northwest of the river Ohio, and above the mouthAnte, p. 464. of Kentucky river,” at the following rates, viz.: the present foreign debt of the United States, and such debt, or stock, as, at the time of payment, shall bear an interest of six per centum per annum, shall be received at their nominal value; and the other species of debt, or stock, of the United States, shall be received at a rate bearing the same proportion to their respective market price, at the seat of government, at the time of payment, as the nominal value of the above mentioned six per centum stock shall, at the same time, bear to its market price at the same place; the Secretary of the Treasury, in all cases, determining what such market price is.
 
-Act of March 27, 1794, ch. 12.
+Stock of the United States received in payment for western lands.
 
-President to continue the construction and equipment of three frigates.
+Ante, p. 464.
 
-And be it further enacted, That so much of the sum of sixAnte, p. 394. hundred and eighty-eight thousand eight hundred and eighty-eight dol-FOURTH CONGRESS. Sess. I. Ch. 15. 1796.454lars Appropriation therefor.and eighty-two cents, which, by the act of June the ninth, one thousand seven hundred and ninety-four, was appropriated (to defray the expenses to be incurred pursuant to the act to provide a naval armament) as remains unexpended, as well as the sum of eighty thousand dollars which was appropriated for a provisional equipment of gallies, by the before recited act, be appropriated for the said purposes.
-
-Ante, p. 394.
-
-Appropriation therefor.
-
-Certain materials to be sold:
-
-And be it further enacted, That the President of the United States be, and he is hereby authorized, to cause to be sold, such part of the perishable materials as may not be wanted for completing the three others to be preserved.frigates, and to cause the surplus of the other materials to be safely kept for the future use of the United States.
-
-others to be preserved.
-
-Approved, April 20, 1796.
+Approved, March 3, 1797.
