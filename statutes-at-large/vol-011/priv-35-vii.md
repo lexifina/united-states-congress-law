@@ -1,15 +1,11 @@
 ## An Act
 
-to amend “An Act for the Relief of Whitemarsh B. Seabrook and others.”
+for the Relief of Joseph Hardy and Alton Long.
 
-February 27, 1858.
+Jan. 12, 1859.
 
-That the act entitled “An act 1857, ch. 65. Ante, p. 601.for the relief of Whitemarsh B. Seabrook and others,” approved the second day of March, eighteen hundred and fifty-seven, be so amended as that the payments therein authorized to be made to “the heirs of those Payments to he made to administrators, &c.deceased,” shall be made to the administrators and executors of those deceased.
+That the Secretary of the Treasury Money paid by Joseph Hardy to U. S. to be repaid to him and Alton Long.be instructed to ascertain, as in the case of John P. B. and Henry Gratiot, what amount, if any, of rent was exacted by the United States agents of lead mines from Joseph Hardy, for lead mined and smelted upon the lands of the Ottowa , Pottawatomie, Chippewa, Winnebago, or other tribes of Indians, prior to the purchase thereof by the United States, and pay such amount as may be legally proved to have been actually paid by said Joseph Hardy to such agents of the United States, to Joseph Hardy and Alton Long, out of any moneys in the treasury not otherwise appropriated.
 
-1857, ch. 65.
+Money paid by Joseph Hardy to U. S. to be repaid to him and Alton Long.
 
-Ante, p. 601.
-
-Payments to he made to administrators, &c.
-
-Approved, February 27, 1858.
+Approved, January 12, 1859.
