@@ -1,19 +1,13 @@
 ## An Act
 
-for the Relief of George G. Bishop, and the Legal Representatives of John Arnold, deceased.
+for the Relief of C. E. Greneaux.
 
-March 28, 1854.
+Jan. 12, 1855.
 
-That the letters-patent The letters-patent granted to John Arnold renowed and extended 14 years from date of this act. The letters-patent granted to John Arnold and G. G. Bishop renewed and extended 14 years from date of this act.granted to John Arnold, (a citizen of the United States,) dated the fifteenth day of July, in the year one thousand eight hundred and twenty-nine, for a new and useful improvement in the machine for forming a web of cloth, of wool, hair, or other suitable substances, without spinning or weaving; and also, the letters-patent granted to the said Arnold and George G. Bishop, (also a citizen of the United States,) dated the twentieth day of October, in the year one thousand eight hundred and thirty-six, for a new and useful improvement in the machine for forming a web of cloth, of wool, hair, or other suitable substance, without spinning or weaving, be, and the same is hereby, renewed, revived, and extended for the term of fourteen years, from and after the passage of this act; and the Commissioner of Patents is hereby directed, upon the presentation of the said patents, to renew, revive, and extend the said patents, by Certificates of said renewal to be issued to representatives of said Arnold and Bishop.making a certificate on each, or upon certified copies thereof, of such extension (the lawful fees being first paid therefor) in the name of the legal representatives of the said John Arnold and the said George G. Bishop; and the said Commissioner of Patents is hereby directed to cause the same to be entered of record in the Patent Office; and the said Effect of said renewal. Proviso.patents so renewed, revived, and extended, shall have the same effect in law, as if originally granted for terms extending to the end of the term to which they are extended by this act: Provided, however, That such renewed or extended patents, respectively, shall be open to legal inquiry THIRTY-THIRD CONGRESS. Sess. I. Ch. 34, 36, 37, 88. 1854. 777and decision, in the same manner as if issued under the general law regulating the granting of patents: And provided further, That all persons now enjoying the lawful use of the said invented machine, or any part thereof, so patented, and the purchaser of any such machine or any part thereof, may continue to use the same notwithstanding the provisions of this act.
+That the Secretary of the Treasury be, and he hereby is, authorized to examine into the claim of the Settlement of claim on C. E. Greneaux.United States against C. E. Greneaux, one of the sureties of Benoist Laurents, late a receiver of public moneys at the land-office at Natchitoches, in Louisiana, and the circumstances of said Greneaux, and to settle and discharge said claim upon such terms as he shall judge most for the interest of the United States, the same relief having been allowed in behalf of his co-sureties, by an act entitled “An Act for the relief of 1847, ch. 122.the estates of Benjamin Metoyer and Francois Gariennie, deceased,” passed March third, eighteen hundred and forty-seven.
 
-The letters-patent granted to John Arnold renowed and extended 14 years from date of this act.
+Settlement of claim on C. E. Greneaux.
 
-The letters-patent granted to John Arnold and G. G. Bishop renewed and extended 14 years from date of this act.
+1847, ch. 122.
 
-Certificates of said renewal to be issued to representatives of said Arnold and Bishop.
-
-Effect of said renewal.
-
-Proviso.
-
-Approved, March 28, 1854.
+Approved, January 12, 1855.
