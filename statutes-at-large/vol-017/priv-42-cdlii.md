@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of John W. Phelps, of Vermont.
+for the Relief of Francis A. Gibbons.
 
-June 10, 1872.
+March 3, 1873.
 
-Payment to John W. Phelps.
+That the Secretary of the Treasury Payment to Francis A. Gibbons.be, and he is hereby, directed to pay to Francis A. Gibbons the sura of twenty thousand dollars, in full satisfaction and discharge of his claim for additional compensation for the construction of a building for the use of the Agricultural Department; and the said sum is hereby appro priated, to be paid out of any money in the treasury not otherwise appropriated.
 
-That the Secretary of the Treasury be, and he is hereby, authorized to pay, out of any money in the treasury not otherwise appropriated, the sum of five hundred and fifty-five dollars, to John W. Phelps, of Vermont, in full for the rent of certain lands owned by said Phelps in Alexandria, Virginia, occupied by the Com- 700 FORTY-SECOND CONGRESS. Sess. II. Ch. 452–456. 1872. missary department for a bakery, from eighteen hundred and sixty-two to eighteen hundred and sixty-five.
+Payment to Francis A. Gibbons.
 
-Approved, June 10, 1872.
+Approved, March 3, 1873.
