@@ -1,11 +1,11 @@
 ## An Act
 
-to direct the Secretary of the Treasury to issue American Registers to certain Vessels.
+to regulate the Duties of the Clerk of the House of Representatives in preparing for the Organization of the House.
 
-June 18, 1862
+March 3, 1863.
 
-Register to issue to the “North Star” and “Dolphin.”
+ThatDuty of clerk in organizing the House of representatives. before the first meeting of the next Congress, and of every subsequent Congress, the clerk of the next preceding House of Representatives shall make a roll of the representatives elect, and place thereon the names of all persons and of such persons only, whose credentials show that they were regularly elected in accordance with the laws of their states respectively, or the laws of the United States.
 
-That the Secretary of the Treasury is hereby directed to issue American registers to the vessels “North Star” and “Dolphin,” of the Oswego collection district, in the State of New York, the same being Canadian-built vessels but now owned by American citizens.
+Duty of clerk in organizing the House of representatives.
 
-Approved, June 18, 1862.
+Approved, March 3, 1863.
