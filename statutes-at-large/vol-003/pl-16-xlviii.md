@@ -1,17 +1,11 @@
 ## An Act
 
-relative to the Arkansas territory.(a)(a) See notes to act of March 2, 1819, ch. 49.
+to establish a part of entry in the district of Sandusky, in the state of Ohio, and for other purposes.
 
-April 21, 1820.
+March 3, 1821.
 
-Act of 4th June, 1812, providing for the government of Missouri, &c. in force in the territory of Arkansas, &c.
+That, from and after the first Portland to be the port of entry after 1st May, 1821.day of May next, the town of Portland in the district of Sandusky, in the state of Ohio, shall be the port of entry for that district; and that from and after that time the present port of entry established at Danbury shall cease to be the port of entry for said district.
 
-Act of June 4, 1812, ch. 95.
+Portland to be the port of entry after 1st May, 1821.
 
-Act of April 29, 1816, ch. 155.
-
-Act of March 2, 1819, ch. 49.
-
-That the act of Congress passed on the fourth day of June, one thousand eight hundred and twelve, providing for the government of the territory of Missouri, as modified by the act of Congress passed on the twenty-ninth day of April, one thousand eight hundred and sixteen, entitled an act to alter certain parts of the act aforesaid, shall be considered as applicable to the government of the territory of Arkansas, and shall have reference to the proceedings of the said territory, in the organization of the second grade of the territorial government assumed, by said territory, under an act of Congress of the second of March, one thousand eight hundred and nineteen, establishing the territory of Arkansas; and all and every step taken under the last-mentioned act, shall be considered valid, if not inconsistent with the three before-recited acts taken together.
-
-Approved, April 21, 1820.
+Approved, March 3, 1821.
