@@ -1,13 +1,9 @@
 ## An Act
 
-to provide for the Widows and Orphans of certain deceased Officers.
+authorizing the establishment of Docks.
 
-March 14, 1798.
+Feb. 25, 1799.
 
-[Obsolete.]Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That the provisions for widows and orphans of commissioned officers of troops of the United States, Ante, p. 390.contained in the first section of the law passed on the seventh day of June, one thousand seven hundred and ninety-four, intituled “An act in addition to the act making further and more effectual provision for the protection of the frontiers of the United States,” be and the same are hereby extended to the widows and orphan children of commissioned officers of the troops of the United States, and of the militia, who have died by reason of wounds received since the fourth day of March, one thousand seven hundred and eighty-nine, in the actual service of the United States: Provided, application shall be made within two years after the end of the present session of Congress.
+That two docks, for the convenience of repairing the public ships and vessels, be erected in suitable places, under the direction of the President of the United States, and that the sum of fifty thousand dollars be appropriated towards effecting this object, to be paid out of any monies in the treasury of the United States, not otherwise appropriated.
 
-[Obsolete.]
-
-Ante, p. 390.
-
-Approved, March 14, 1798.
+Approved, February 25, 1799.
