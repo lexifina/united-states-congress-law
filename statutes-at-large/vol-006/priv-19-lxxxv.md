@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of William P. Gould.
+for the relief of Pedro Miranda.
 
-May 20, 1826.
+March 3, 1827.
 
-That there be paid to William P. Gould, of Alabama, out of any unappropriated money in the treasury of the UnitedTo be paid for his services in land office at Tuscaloosa. States, the sum of one hundred and sixty-eight dollars and forty cents, as a compensation for the services of the said William P. Gould, in the land office at Tuscaloosa, in the state of Alabama, from the sixteenth day of October, eighteen hundred and twenty-three, to the fourteenth day of January, eighteen hundred and twenty-four.
+That the Secretary of the Treasury be, and he is Certain duties to be refunded.hereby, authorized and directed to refund and pay over to Pedro Miranda, the sum of two hundred and three dollars and sixty-three cents, out of any money in the treasury not otherwise appropriated; it being the amount of duties illegally demanded of him, and paid by the said Pedro Miranda, on a quantity of sugar and molasses, at the port of Savannah, which was of the growth and manufacture of the United States, and saved from a wreck on the coast of Florida.
 
-To be paid for his services in land office at Tuscaloosa.
+Certain duties to be refunded.
 
-Approved, May 20, 1826.
+Approved, March 3, 1827.
