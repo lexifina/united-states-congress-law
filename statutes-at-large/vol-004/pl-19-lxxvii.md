@@ -1,21 +1,11 @@
 ## An Act
 
-authorizing the payment of interest due to the state of Delaware.
+for altering the times of holding the district court of the United States for the eastern district of Virginia, holden at the city of Richmond.(a)(a) See notes to the act of Feb. 4, 1819, ch. 12, for a list of the acts relating to the district courts in Virginia.
 
-May 20, 1826.
+March 3, 1827.
 
-[Obsolete.]
+Terms of the district court for the eastern district, changed.
 
-The claims of Delaware against the United States, to be settled.
+That the terms of the district court of the United States for the eastern district of Virginia, now directed to be holden in the city of Richmond, on the second day of April, and the fifteenth day of October, in every year, shall, in future, be held in the said city on the fifteenth day of May, and on the fifteenth day of November, annually; and that all suits, actions, and proceedings of whatever kind, now depending in, or returnable to, said court, shall be taken to be continued or returnable to the terms herein established.
 
-That the proper accounting officers of the Treasury Department, be, and they are hereby, authorized and directed to liquidate and settle the claim of the state of Delaware against the United States, for interest upon loans or moneys borrowed, and actually expended by her, for the use and benefit of the United States, during the late war with Great Britain.
-
-And be it further enacted, That, in ascertaining the amountRules adopted to govern the case. of interest as aforesaid, due to the state of Delaware, the following rules shall be understood as applicable to, and governing the case, to wit: First, that interest shall not be computed on any sum which Delaware has not expended for the use and benefit of the United States, as evidenced by the amount refunded or repaid to Delaware by the United States. Second, that no interest shall be paid on any sum on which she has not paid interest. Third, that, when the principal, or any part of it, has been paid or refunded by the United States, or money placed in the hands of Delaware for that purpose, the interest on the sum or sums so paid or refunded, shall cease and not be considered as chargeable to the United States, any longer than up to the time of the repayment as aforesaid.
-
-Rules adopted to govern the case.
-
-And be it further enacted, That the amount of interest,Amount of interest, when ascertained, to be paid from the treasury. when ascertained as aforesaid, shall be paid out of any money in [the] treasury not otherwise appropriated.
-
-Amount of interest, when ascertained, to be paid from the treasury.
-
-Approved, May 20, 1826.
+Approved, March 3, 1827.
