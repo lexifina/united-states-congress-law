@@ -1,11 +1,13 @@
 ## An Act
 
-to alter the Time for the next Meeting of Congress.
+further to provide for the Payment of the Invalid Pensioners of the United States.
 
-Sept. 29, 1789.
+July 16, 1790.
 
-[Expired.]
+Be it enacted by the Senate and House of Representatives of the UnitedMilitary pensions to be paid from 4th March, for one year, and under what regulations. States of America in Congress assembled, That the military pensions which have been granted and paid by the states respectively, in pursuance of former acts of the United States in Congress assembled, and such as by acts passed in the present session of Congress, are or shallAct of March 3, 1791, ch. 24. be declared to be due to invalids who were wounded and disabled during FIRST CONGRESS. Sess. II. Ch. 28. 1790.130the late war, shall be continued and paid by the United States from the fourth day of March last, for the space of one year, under such regulations as the President of the United States may direct.
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That after the adjournment of the present session, the next meeting of Congress shall be on the first Monday in January next.
+Military pensions to be paid from 4th March, for one year, and under what regulations.
 
-Approved, September 29, 1789.
+Act of March 3, 1791, ch. 24.
+
+Approved, July 16, 1790.
