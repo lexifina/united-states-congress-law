@@ -1,29 +1,37 @@
 ## An Act
 
-the revision of former confirmations, and for confirming certain claims to land in the District of Kaskaskia.
+regulating pensions to persons on board private armed ships.
 
-Feb. 20, 1812.
+Feb. 13, 1813.
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, Act of April 16, 1814, ch. 61.Act of Feb. 27, 1815, ch. 63. That the register and re-678TWELFTH CONGRESS. Sess. I. Ch. 23. 1812.Register and receiver of the land-office at Kaskaskia to inquire into validity of certain claims to land.A clerk to be employed by them.Report to be made to Secretary of the Treasury, which is to be laid before Congress.ceiver of public monies of the land-office at Kaskaskia, and such other person as the President of the United States shall appoint for that purpose, be, and they are hereby authorized to examine and inquire into the validity of claims to land in the district of Kaskaskia, which are derived from confirmations made, or pretended to have been made, by the governors of the North West and Indiana territory, respectively. They shall employ a clerk, and shall, in relation to the claims aforesaid, have, in every respect, the same powers which had been vested in the commissioners appointed to ascertain the claims to land in the said district. And they shall report to the Secretary of the Treasury, to be by him laid before Congress at their next session, their opinion on each of the claims aforesaid.
+1812, ch. 107.
 
-Act of April 16, 1814, ch. 61.
+1813, ch. 58.
 
-Act of Feb. 27, 1815, ch. 63.
+Act of March 4, 1814. ch. 20.
 
-Register and receiver of the land-office at Kaskaskia to inquire into validity of certain claims to land.
+Act of March 3, 1817, ch. 60.
 
-A clerk to be employed by them.
+Act of April 16, 1818, ch. 60.
 
-Report to be made to Secretary of the Treasury, which is to be laid before Congress.
+Act of Jan. 22, 1824, ch. 15. Act of June 30, 1834, ch. 134.
 
-Decisions of commissioners, when to be confirmed.
+Act of March 3, 1837, ch. 40.
 
-And be it further enacted, That the commissioners and clerk, appointed by this act, and such agent, as may be appointed on behalf of the United States by the Secretary of the Treasury, shall each receive five hundred dollars in full for the services performed by them under this act; which compensation, and also the contingent charges for office rent, fuel, stationery and summoning witnesses on the part of the United States, shall be paid out of the monies appropriated by law for surveying the public lands of the United States.
+The two per cent, reserved in the hands of the collectors and consuls, to be paid into the treasury, to constitute a fund, &c.
 
-Proviso as to decisions in other cases.
+Secretary of the Navy to place certain persons on the pension list.
 
-And be it further enacted, That the decisions made by the commissioners, heretofore appointed for the purpose of examining the claims of persons to lands in the district of Kaskaskia, in favour of such claimants to town or village lots, out lots or rights in common, to commons and commonfields, as entered in the transcripts of decisions, bearing date the thirty-first day of December, one thousand eight hundred and nine, which have been transmitted by the said commissioners to the Secretary of the Treasury, according to law, be confirmed to all such Commissioners, clerk and agent; their compensation; how to be paid.rightful claimants according to their respective rights thereto: Provided, that nothing herein contained, shall be construed to confirm any particular decision, heretofore made in favour of any individual, or to affect the right of any other individual claiming the same land; but such conflicting claims shall be decided according to law by the proper tribunal.
+That the two per centum reserved in the hands of the collectors and consuls by the act of June, eighteen hundred and twelve, entitled “An act concerning letters of marque, prizes, and prize goods/’ shall be paid to the treasury, under the like regulations provided for other public money, and shall constitute a fund for the purposes provided for by the seventeenth section of the before mentioned act.
 
-Commissioners, clerk and agent; their compensation; how to be paid.
+And be it further enacted, That the Secretary of the Navy be authorized and required to place on the pension list, under the like regulations and restrictions, as are used in relation to the navy of the United States, any officer, seaman or marine, who, on board of any private armed ship or vessel bearing a commission of letter of marque, shall have been wounded or otherwise disabled in any engagement with the enemy; allowing to the captain a sum not exceeding twenty dollars per month; to lieutenants and sailing master a sum not exceeding twelve dollars each per month; to marine officer, boatswain, gunner, carpenter, master’s mate and prize masters, a sum not exceeding ten dollars each per month; to all other officers a sum not exceeding eight dollars each per month, for the highest rate of disability, and so in proportion; and to a seaman, or acting as a marine, the sum of six dollars per month, for 800 TWELFTH CONGRESS. Sess. II. Ch. 23. 1813. the highest rate of disability, and so in proportion; which several pensions shall be paid, by direction of the Secretary of the Navy, out of the fund above provided, and from no other.
 
-Approved, February 20, 1812.
+Commanding officers to enter the names, &c. of wounded persons in a journal.
+
+And be it further enacted, That the commanding officer of every vessel having a commission, or letters of marque and reprisal, shall enter in his journal the name and rank of any officer, and the name of any seaman, who, during his cruise, shall have been wounded or disabled as aforesaid, describing the manner and extent, as far as practicable, of such wound or disability.
+
+Collectors to transmit a transcript of such journals to the Secretary of the Navy, &c.
+
+And be it further enacted, That every collector shall transmit quarterly to the Secretary of the Navy, a transcript of such journals as may have been reported to him, so far as it gives a list of the officers and crew, and the description of wounds and disabilities, the better to enable the secretary to decide on claims for pensions.
+
+Approved, February 13, 1813.
