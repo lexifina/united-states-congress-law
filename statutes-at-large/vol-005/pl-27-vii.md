@@ -1,31 +1,17 @@
 ## An Act
 
-to repeal the act entitled “An act to provide for the collection, safe-keeping, transfer, and disbursement of the public revenue,” and to provide for the punishment if embezzlers of public money, and for other purposes.
+supplementary to an act entitled “An act to amend the act approved May thirteenth, one thousand eight hundred, entitled An act to amend an act entitled an act to establish the judicial courts of the United States.”
 
-Aug. 13, 1841.
+March 19, 1842.
 
-That the act entitled Act of 4th July 1840, ch. 41, repealed.“An act to provide for the collection, safe-keeping, transfer, and disbursement of the public revenue,” approved on the fourth day of July A. D. one thousand eight hundred and forty, be, and the same is hereby, repealed: Provided, always, That, for any offences which may have Proviso.been committed against the provisions of the seventeenth section of the said act, the offenders may be prosecuted and punished according to those provisions; and that all bonds executed under the provisions of Bonds, &c. not affected by the repeal.said act, and all civil rights and liabilities which have arisen or accrued under said act, and the remedies therefor, shall remain and continue as if said act had not been repealed; any thing herein contained to the contrary notwithstanding.
+Act of May 13, 1800, ch. 61.
 
-Act of 4th July 1840, ch. 41, repealed.
+That the judges of Act of March 3, 1841, ch. 38. Commission’rs to select persons to serve as jurors.the courts of the United States in the State of Pennsylvania be, and they hereby are, authorized to appoint, when they deem it necessary, one or more commissioners in the different cities and counties, or any of them, of the districts in which their Courts are held, who shall have power, by virtue of such appointment, to select from the taxable citizens residing within the limits of the said counties and cities, a number (to be designated from time to time by the said judges) of sober, judicious, and intelligent persons, to serve as jurors in the said courts; and the commissioners so appointed shall return the names by them selected to Names of those selected to be returned to the marshals.the marshal of the proper district; whereupon, the said courts shall, by due appointments, rules and regulations, conform the further designation and the empannelling of juries in substance to the laws and usages which may be in force in such State.
 
-Proviso.
+Act of March 3, 1841, ch. 38.
 
-Bonds, &c. not affected by the repeal.
+Commission’rs to select persons to serve as jurors.
 
-And be it further enacted, That if any officer charged with Felony, for officers charged with safe-keeping, transfer, or disbursement of public moneys, &c. to use public moneys.the safe-keeping, transfer, or disbursement of public moneys, or connected with the Post Office Department, shall convert to his own use, in any way whatever, or shall use by way of investment in any kind of property or merchandise, or shall loan, with or without interest, any portion of the public moneys entrusted to him for safe-keeping, transfer, disbursement, or for any other purpose, every such act shall be deemed and adjudged to be an embezzlement of so much of the said moneys as shall he thus taken, converted, invested, used, or loaned, which is here by declared to be a felony; and the neglect or refusal to pay over on Neglect or refusal to pay over, transfer, or disburse such moneys, prima facie evidence of such use.demand any public moneys in his hands, upon the presentation of a draft, order, or warrant drawn upon him, and signed by the Secretary of the Treasury, or to transfer or disburse any such moneys promptly according to law, on the legal requirement of a superior officer, shall be prima facie evidence of such conversion to his own use of so much of the public moneys as may be in his hands. Any officer or agent of the 440TWENTY-SEVENTH CONGRESS. Sess. I. Ch. 8, 9. 1841.Punishment for said offence, &c.United States, and all persons advising, or knowingly and willingly participating in such embezzlement, upon being convicted thereof before any court of the United States of competent jurisdiction, shall, for every such offence, forfeit and pay to the United States a fine equal to the amount of the money embezzled, and shall suffer imprisonment for a term not less than six months nor more than five years.
+Names of those selected to be returned to the marshals.
 
-Felony, for officers charged with safe-keeping, transfer, or disbursement of public moneys, &c. to use public moneys.
-
-Neglect or refusal to pay over, transfer, or disburse such moneys, prima facie evidence of such use.
-
-Punishment for said offence, &c.
-
-Act of June 23, 1836, ch. 115, excepting 13th and 14th secs., repealed.
-
-And be it further enacted, That the act entitled “An act to regulate the deposits of the public money,” approved on the twenty- third day of June, eighteen hundred and thirty-six, excepting the thirteenth and fourteenth sections thereof, be and the same hereby is re pealed.
-
-So much of act of 14lh April 1836, ch. 52, as prohibits the payment by the U. S. of bank notes under certain denominations, repealed.
-
-And be it further enacted, That so much of an act, passed the fourteenth of April, eighteen hundred and thirty-six, entitled “An act making appropriations for the payment of the Revolutionary and other pensioners of the United States, for the year eighteen hundred and thirty-six,” as provides that no bank note of less denomination than ten dollars, and after the third day of March, eighteen hundred and thirty-seven, no bank note of less denomination than twenty dollars, shall be offered in payment in any case whatsoever, in which money is to be paid by the United States, or the Post Office Department, be, and the same hereby is, repealed.
-
-Approved, August 13, 1841.
+Approved, March 19, 1842.
