@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Lydia Frazee, Widow and Administratrix of John Frazee, late of the City of New York.
+granting a Pension to Eliza Reeves.
 
-April 11, 1860.
+January 26, 1861.
 
-That the Secretary of the Treasury be, and he hereby is, directed, out of any money in the treasury not$2,868 to be paid Lydia Frazee. otherwise appropriated, to pay to Lydia Frazee, widow and administratrix of John Frazee, late of the city of New York, the sum of two thousand eight hundred and sixty-eight dollars; being in full for the services of the said John Frazee, as architect and superintendent of the New York custom-house, from the third day of March, Anno Domini eighteen hundred and forty-one, to the twenty-first day of May, Anno Domini eighteen hundred and forty-two.
+That the Secretary of the InteriorPension to Eliza Reeves during widowhood. be, and he is hereby, authorized and directed to place the name of Eliza Reeves on the invalid pension rolls of the United States, at the rate of nine dollars per month, to commence on the first day of January, eighteen hundred and sixty, and to continue during her widowhood.
 
-$2,868 to be paid Lydia Frazee.
+Pension to Eliza Reeves during widowhood.
 
-Approved, April 11, 1860.
+Approved, January 26, 1861.
