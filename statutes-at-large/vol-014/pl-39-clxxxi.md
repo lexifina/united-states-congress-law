@@ -1,15 +1,9 @@
 ## An Act
 
-to extend the Benefits of Section four of an Act making Appropriations for the Support of the Army for the year ending June thirtieth, eighteen hundred and sixty-six, approved March third, eighteen hundred and sixty-five.
+authorizing the Secretary of the Navy to transfer the United States iron-clad “Onondaga,” to George Quintard, of New York.
 
-July 13, 1866.
+That the Secretary of the NavyThe iron-clad Onondaga may be transferred to George Quintard. be, and he is hereby, authorized and directed to deliver to George Quiutard, of New York, for his own use and behoof, the United States ironclad Onondaga, upon payment by said Quintard, his heirs and assigns, to the treasury of the United States, the sum of seven hundred and fifty-nine thousand six hundred and seventy-three dollars.
 
-1865, ch. 81, § 4.
+The iron-clad Onondaga may be transferred to George Quintard.
 
-Vol. xiii. p. 497.
-
-That section four of an act entitledThree months’ pay to officers of volunteers below the rank of brigadier-general. “An act making appropriations for the support of the army for the year ending June thirtieth, eighteen hundred and sixty-six,” be to construed as to entitle to the three months’ pay proper, provided for therein, all officers of volunteers below the rank of brigadier-general who were in service on the third day of March, eighteen hundred and sixty-five, and whose resignations were presented and accepted, or who were mustered out at their own request, or otherwise honorably discharged from the service after the ninth day of April, eighteen hundred and sixty-five.
-
-Three months’ pay to officers of volunteers below the rank of brigadier-general.
-
-Approved, July 13, 1866.
+Approved, March 2, 1867.
