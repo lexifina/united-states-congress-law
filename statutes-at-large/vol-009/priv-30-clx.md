@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Samuel Cony.
+for the Relief of Noah A. Phelps.
 
-Aug. 11, 1848.
+March 3, 1849.
 
-A pension of $8 per month allowed to Samuel Cony.
+Noah A. Phelps to be paid $416 13, it being the sum awarded him by the District Court of the U. S. for district of Connecticut.
 
-That the Secretary of War be, and he hereby is, directed to place on the pension roll the name of Samuel Cony, of Augusta, State of Maine, and to pay him a pension at the rate of eight dollars per month, from the first day of January, eighteen hundred and forty-five, to continue during his natural life.
+That the Secretary of the Treasury be, and he is hereby, authorized and directed to pay, out of any money in the treasury not otherwise appropriated, to Noah A, Phelps, of Connecticut, the sum of four hundred and sixteen dollars and thirteen cents, it being the sum awarded to him by the District Court of the United States for the district of Connecticut, on the fourth Tuesday of May, eighteen hundred and forty-six.
 
-Approved, August 11, 1848.
+Approved, March 3, 1849.
