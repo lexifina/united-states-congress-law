@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief if Primus Hall, alias Trask.
+for the relief of Isaac Conly.
 
-June 28, 1838.
+March 3, 1839.
 
-That the Secretary of War cause the name of Primus Hall, alias Trask, of Massachusetts, a free coloured man, to beTo be placed on pension roll. placed on the roll of revolutionary pensioners, and that he be paid at the rate of sixty dollars per annum during his natural life; the first payment to commence on the fourth day of March, anno Domini eighteen hundred and thirty-one.
+That the Secretary of War be, and he hereby is,To be placed on pension roll. directed to place the name of Isaac Conly, of Tennessee, upon the pen 770 TWENTY-FIFTH CONGRESS. Sess. III. Ch. 140, 141, 142, 143, 144, 145. 1839. sion roll, and pay him the sum of six dollars per month during life; commencing on the first day of January, anno Domini eighteen hundred and thirty-eight.
 
 To be placed on pension roll.
 
-Approved, June 28, 1838.
+Approved, March 3, 1839.
