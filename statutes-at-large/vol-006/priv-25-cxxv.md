@@ -1,13 +1,15 @@
 ## An Act
 
-for the relief of James A. Williams.
+for the relief of the heirs of William Graham, deceased.
 
-June 28, 1838.
+March 3, 1839.
 
-That James A. Williams, of Blount county, Alabama,May surrender land certificate, and receive another therefor. be, and he hereby is, authorized to surrender the certificate which heretofore issued to him from the land office at Huntsville, in said state, for the east half of the north-west quarter of section twenty-one, in township eleven, of range two, west of the basis meridian of said land district, which was entered and paid for by him through mistake; and upon such surrender of said certificate, or, if a patent shall have issued for said land, upon surrendering the same, and filing his relinquishment in said land office, the said James A. Williams shall be entitled to a certificate from the register of said land office for the amount which was paid thereon; which shall be received in payment for any other Proviso.land in said land district, subject to private entry: Provided, That said tract of land so entered shall not have been sold and transferred, or shall not be subject to be disposed of by execution for the payment of the debts of the said Williams.
+That the [Secretary of the] Treasury be, and he is hereby,Land patent to be issued. authorized to cause a patent to be issued to the heirs and legal representatives of William Graham, deceased, for a certain lot or quarter section of land, situated on lake Providence, in the state of Louisiana, being lot number sixteen, in township twenty-one, of range twelve east; the said William Graham, deceased, having heretofore paid to the receiver of public moneys for the district of lands north of Red river, the full amount for the above described quarter section of land, the administrators of the public schools and the citizens of the township having given their assent thereto.
 
-May surrender land certificate, and receive another therefor.
+Land patent to be issued.
 
-Proviso.
+And be it further enacted, That the Secretary of the Treasury causeOther land to be selected for use of schools. to be selected in the same district a section of land for the use of schools in lieu of section numbered sixteen, in the first section of this act above mentioned.
 
-Approved, June 28, 1838.
+Other land to be selected for use of schools.
+
+Approved, March 3, 1839.
