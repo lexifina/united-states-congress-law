@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Isaac Body and Samuel Fleming.
+for the Relief of James A. Glanding.
 
-June 5, 1858.
+March 3, 1859.
 
-That Isaac Body be allowed to enter at the land-office at Springfield, Illinois, at the minimum price, at Isaac Body and Samuel Fleming may enter at land office at Springfield, Ill., within a year a quarter section of land each.any time within one year after the date of this act, the southeast quarter of section number nineteen of township number twenty-six north, of range 540 THIRTY-FIFTH CONGRESS. Sess. I. Ch. 90, 97, 98, 99, 100. 1858.twelve west; and that Samuel Fleming be allowed to enter, at the same land-office, and on the same terms and conditions, the northwest quarter of section twenty, township twenty-six north, range twelve west: Provided, however, That this act shall only operate as a relinquishment of title on the part of the United States.
+That the Secretary of the Interior James A. Glanding to have pension of $8 a month from Dec. 3, 1855.be authorized and directed to place the name of James A. Glanding, of Pennsylvania, on the list of invalid pensioners, at the rate of eight dollars per month, commencing on the third day of December, eighteen hundred and fifty-five, to continue during his natural life.
 
-Isaac Body and Samuel Fleming may enter at land office at Springfield, Ill., within a year a quarter section of land each.
+James A. Glanding to have pension of $8 a month from Dec. 3, 1855.
 
-Approved, June 5, 1858.
+Approved, March 3, 1859.
