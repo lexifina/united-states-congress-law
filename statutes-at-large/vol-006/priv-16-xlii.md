@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Walter Channing.
+granting to the borough of Michillimakinac, certain grounds for public purposes.
 
-April 11, 1820.
+March 3, 1835.
 
-Certain duties to be repaid.
+That there be, and there is hereby, granted toA lot of eight acres granted for public purposes. the Corporation of the borough of Michillimakinac, for public purposes exclusively, a lot of ground, containing by estimation eight acres, heretofore used as a common, by the inhabitants of said borough, lying between a lot of land the property of Doctor David Mitchell, and another lot of land, the property of the heirs of Ezekiel Solomon, deceased.
 
-That the Secretary of the Treasury shall cause to be repaid to Walter Channing, such sum or sums of money as were SIXTEENTH CONGRESS. Sess. I. Ch. 43, 44, 49, 55. 1820. 241 paid into the treasury by the said Walter Channing, or by Gibbs and Channing, as, and for, duties upon saltpetre, imported into the United States in the year one thousand eight hundred and three.
+A lot of eight acres granted for public purposes.
 
-Approved, April 11, 1820.
+Approved, March 3, 1835.
