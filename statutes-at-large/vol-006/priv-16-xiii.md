@@ -1,13 +1,11 @@
 ## An Act
 
-for the relief of Robert Haile.
+for the relief of the heirs of Thomas F. Townsley.
 
-Jan. 27, 1835.
+Feb. 17, 1836.
 
-That the Secretary of War be, and is hereby, authorized to issue to Robert Haile a land warrant for three hundredLand warrant to be issued. and twenty acres of land in lieu of warrant number sixteen, issued on the sixth March eighteen hundred and seven, in favor of Thomas F.Act of March 3, 1807. ch. 32. Howard under the act of third March, eighteen hundred and seven, 606TWENTY-THIRD CONGRESS. Sess. II. Ch. 14, 15, 16, 18. 1835entitled “An act making compensation to Messrs. Lewis and Clark and their companions,” which warrant was afterwards assigned to Robert Haile, and appears to have been lost.
+That the Secretary of the Treasury pay, to the Payment for damages on certain drafts.heirs of Thomas F. Townsley, seven hundred and ninety-nine dollars eighty-one cents, for damages paid by the said Thomas F. Townsley, on drafts drawn by Lieutenant Graham, in favor of said Townsley, on George Gibson, Commissary General of Subsistence, which were pro-tested, and afterwards paid; said drafts were for supplies furnished at New Orleans, and necessary for the troops of the United States.
 
-Land warrant to be issued.
+Payment for damages on certain drafts.
 
-Act of March 3, 1807. ch. 32.
-
-Approved, January 27, 1835.
+Approved, February 17, 1836.
