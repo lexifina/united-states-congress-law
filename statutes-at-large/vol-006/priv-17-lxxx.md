@@ -1,13 +1,17 @@
 ## An Act
 
-for the relief of Henry Bee.
+for the relief of James Morrison, of Kentucky.
 
-May 7, 1822.
+March 3, 1823.
 
-That there be refunded and paid to Henry Lee, of Boston, in the state of Massachusetts, out of any moneys in the treasuryAmount of an export bond refunded. not otherwise appropriated, the sum of two hundred and forty-three dollars and seventy-five cents, it being the amount of an export bond, given on the exportation of four bales of India piece goods in the schooner Industry, from the district of Charleston to the Havana, and paid by said Lee to the collector of said district: Provided, however,Proviso. That the said Lee prove, to the satisfaction of the Comptroller of the Treasury, the “loss by sea” of said goods.
+That in settling the accounts of James Morrison, the accounting officers of the treasury department be, and theyCredits to be allowed to James Morrison. are hereby authorized and directed to allow to the said Morrison, such credits as he may prove that he is entitled to, under his contract of the thirteenth of November, one thousand eight hundred and ten, by the best evidence which the nature of the case will admit of, and which it may be in his power to produce; Provided,Proviso. That no allowance, made as aforesaid, shall exceed the sum of eight thousand four hundred and thirty-nine dollars and three cents.
 
-Amount of an export bond refunded.
+Credits to be allowed to James Morrison.
 
 Proviso.
 
-Approved, May 7, 1822.
+And be it further enacted, That any balance which may beAny balance due him to be paid. found due to the said Morrison, in settling his accounts as aforesaid, shall be paid out of any money in the treasury not otherwise appropriated.
+
+Any balance due him to be paid.
+
+Approved, March 3, 1823.
