@@ -1,311 +1,103 @@
 ## An Act
 
-making appropriations for the support of government, for the year one thousand eight hundred and sixteen.
+to provide for the prompt settlement of public accounts.(a)(a) The comptroller of the treasury has a right to direct the marshal to whom he shall pay money received upon executions, and a payment according to such directions is good; and it seems he may avail himself of it upon the trial without having submitted it as a claim to the accounting officers of the treasury. United States v. Giles, 9 Cranch, 212; 3 Cond. Rep. 377. No debtor to the United States can at the trial set off a claim for a debt due to him by the United States, unless such claim shall have been submitted to the accounting officers of the treasury, and by them rejected, except in cases provided for by the statute. Ibid. The rules prescribed by the Treasury Department for the adjustment of claims against the government, will, if reasonable, be respected; but if these rules go to a complete denial of justice, the court, if it have jurisdiction of the subject, cannot disregard the rights of parties. United States v. Mann, 2 Brockenb. C. C. R. 96. A transcript from the treasury which contains sums charged in gross as balances, is not evidence as to such balances. The United States v. Edwards, 1 M’Lean’s C. C. R. 467. By the act of 1817, ch. 38, § 5, the above act is made to take effect from its date.
 
-April 16, 1816.
+The comptroller of the treasury has a right to direct the marshal to whom he shall pay money received upon executions, and a payment according to such directions is good; and it seems he may avail himself of it upon the trial without having submitted it as a claim to the accounting officers of the treasury. United States v. Giles, 9 Cranch, 212; 3 Cond. Rep. 377.
 
-[Obsolete.]
+No debtor to the United States can at the trial set off a claim for a debt due to him by the United States, unless such claim shall have been submitted to the accounting officers of the treasury, and by them rejected, except in cases provided for by the statute. Ibid.
 
-That for the expenditure of the civil list in the present year, including the contingent expenses of the several departments and offices; for the compensation of the several loan officers and their clerks, and for books and stationery for the same; for the payment of annuities and grants; for the support of the mint establishment; for the expenses of intercourse with foreign nations; for the support of light-houses, beacons, buoys, and public piers; for surveying the coast of the United States; for making the Cumberland Road; for ascertaining the titles to lands in Louisiana; for providing certificates of registry and lists of crews; and for satisfying certain miscellaneous claims, the following sums be, and the same are hereby respectively appropriated, that is to say:
+The rules prescribed by the Treasury Department for the adjustment of claims against the government, will, if reasonable, be respected; but if these rules go to a complete denial of justice, the court, if it have jurisdiction of the subject, cannot disregard the rights of parties. United States v. Mann, 2 Brockenb. C. C. R. 96.
 
-For compensation granted by law to the members of the Senate and Specific appropriations. Senate and House of Representatives. House of Representatives, their officers, and attendants, five hundred and ninety-five thousand two hundred and fifty dollars, and the deduction to be made on account of the absence of members or delegates for any part of the present session, shall be in the proportion which the days of their absence respectively bear to the whole number of the days of the session.
+A transcript from the treasury which contains sums charged in gross as balances, is not evidence as to such balances. The United States v. Edwards, 1 M’Lean’s C. C. R. 467.
 
-Specific appropriations.
+By the act of 1817, ch. 38, § 5, the above act is made to take effect from its date.
 
-Senate and House of Representatives.
+March 3, 1817.
 
-For the expense of firewood, stationery, printing, and all other contingent expenses of the two Houses of Congress, forty-seven thousand dollars.
+Act of March 3, 1797, ch. 20.
 
-For the expenses of the library of Congress, including the librarian’s Library of Congress. allowance for the year one thousand eight hundred and sixteen, eight hundred dollars.
+Act of Feb. 24, 1819, ch. 43.
 
-Library of Congress.
+Act of May 7, 1822, ch. 90.
 
-For compensation to the President of the United States, twenty-five President of the United States. thousand dollars.
+Act of March 1, 1823, ch. 20.
 
-President of the United States.
+That, from and after the third day of March next, the offices of accountant and additional accountant of the Department of War, the office of accountant of the navy, and the office of superintendent general of military supplies, be, and they are hereby abolished.
 
-For rent and repairs of the tenement occupied by the President of the United States since August, one thousand eight hundred and fourteen, three thousand five hundred and fifty dollars.
+And be it further enacted, That, from and after the said third Accountants’ offices of the War and Navy Departments, and office of superintendent general of military supplies, abolished. day of March next, all claims and demands whatever, by the United States or against them, and all accounts whatever, in which the United States are concerned, either as debtors or as creditors, shall be settled and adjusted in the Treasury Department.
 
-For compensation to the Secretary of State, five thousand dollars.
+Accountants’ offices of the War and Navy Departments, and office of superintendent general of military supplies, abolished.
 
-For compensation to the clerks employed in the Department of State, Compensation to officers of the departments. being the sum appropriated for the service of the year one thousand eight hundred and fifteen, eleven thousand three hundred and fifty dollars and fifty cents.
+And be it further enacted, That, from and after the third day of March next, in addition to the officers in the Treasury Department, already established by law, there shall be the following officers, namely, All accounts to be settled in the Treasury Department. four auditors and one comptroller.
 
-Compensation to officers of the departments.
+All accounts to be settled in the Treasury Department.
 
-For compensation to the messenger in said department and in the patent office, six hundred and sixty dollars.
+And be it further enacted, That it shall be the duty of the first auditor to receive all accounts accruing in the Treasury Department, Four auditors and one comptroller additional, in the Treasury Department. Duty of the first auditor. Duty of the second auditor. Duty of the third auditor. and, after examination, to certify the balance and transmit the accounts, with the vouchers and certificate to the first comptroller for his decision thereon; that it shall be the duty of the second auditor to receive all accounts relative to the pay and clothing of the army, the subsistence of officers, bounties, and premiums, military and hospital stores, and the contingent expenses of the War Department; that it shall be the duty of the third auditor to receive all accounts relative to the subsistence of the army, the quartermaster’s department, and generally all accounts of the War Department other than those provided for; and it shall be the duty of the fourth auditor to receive all accounts accruing in the navy department, Duty of the fourth auditor. or relative thereto, and the second, third, and fourth auditors, aforesaid, shall examine the accounts respectively, and certify the balance, and transmit the accounts, with the vouchers and certificate, to the second comptroller for his decision thereon; and it shall be the duty of the fifth auditor to receive all accounts accruing in, or relative to, the Duty of the fifth auditor. department of state, the general post office, and those arising out of Indian affairs, and examine the same, and thereafter certify the balance, and transmit the accounts, with the vouchers and certificate, to the first comptroller for his decision thereon: Provided, That the President of the Proviso; as to the accounts of the additional accountant. United States may assign to the second or third auditor the settlement of the accounts which are now confided to the additional accountant of the War Department.
 
-For the incidental and contingent expenses of the said department, including the expense of printing and distributing ten thousand four hundred copies of the laws of the first session of the fourteenth Congress, and printing the laws in newspapers, sixteen thousand nine hundred and thirty dollars.
+Four auditors and one comptroller additional, in the Treasury Department.
 
-For compensation to the Secretary of the Treasury, five thousand dollars.
+Duty of the first auditor.
 
-For compensation to the clerks employed in the office of the Secretary of the Treasury, being the sum appropriated for the service of the year one thousand eight hundred and fifteen, ten thousand four hundred and thirty-three dollars and twenty-eight cents.
+Duty of the second auditor.
 
-For compensation to the messenger and assistant messenger in the Specific appropriations. office of the Secretary of the Treasury, seven hundred and ten dollars.
+Duty of the third auditor.
 
-Specific appropriations.
+Duty of the fourth auditor.
 
-For expense of translating foreign languages, allowance to the person employed in transmitting passports and sea letters, and for stationery and printing in the office of the Secretary of the Treasury, one thousand one hundred dollars.
+Duty of the fifth auditor.
 
-For defraying the expenses of issuing treasury notes, a sum not exceeding thirty thousand dollars.
+Proviso; as to the accounts of the additional accountant.
 
-For stating and printing the public accounts, for the years one thousand eight hundred and fifteen, and one thousand eight hundred and sixteen, two thousand four hundred dollars.
+And be it further enacted, That it shall be the duty of the Further duties of the auditors. auditors, charged with the examination of the accounts of the War and Navy Departments, to keep all accounts of the receipts and expenditures of the public money in regard to those departments, and of all debts due to the United States on moneys advanced relative to those departments; to receive from the second comptroller the accounts which shall have been finally adjusted, and to preserve such accounts, with their vouchers and certificates, and to record all warrants drawn by the secretaries of those departments, the examination of the accounts of which has been assigned to them by the preceding section. And it shall be the duty of the said auditors to make such reports on the business assigned to them, as the Secretaries of the War and Navy Departments may deem necessary, and require, for the services of those departments.
 
-For compensation to the comptroller of the treasury, three thousand five hundred dollars.
+Further duties of the auditors.
 
-For compensation to the clerks employed in the office of the comptroller of the treasury, being the sum appropriated for the service of the year one thousand eight hundred and fifteen, thirteen thousand three hundred and sixteen dollars and five cents.
+And be it further enacted, That the said auditors shall annually, Auditors to report to the Secretary of the Treasury. on the first Monday in November, report to the Secretary of the Treasury the application of the money appropriated for the Military and Naval Departments, for the preceding year, which shall be laid before Congress by him, with the annual statement of the public expenditure.
 
-For compensation to the messenger in said office, four hundred and ten dollars.
+Auditors to report to the Secretary of the Treasury.
 
-For compensation to additional clerks to be employed in the office of the comptroller of the treasury, two thousand two hundred dollars.
+And be it further enacted, That the Treasurer of the United The treasurer to disburse all moneys ordered for the use of the War and Navy Departments, &c. States shall disburse all such moneys as shall have been previously ordered for the use of the War and Navy Departments by warrants from the treasury, which disbursements shall be made pursuant to warrants drawn by the Secretary of the War and Navy Departments respectively, countersigned by the second comptroller, and registered by the auditors respectively.
 
-For expense of stationery, printing, and contingent expenses in the comptroller’s office, eight hundred dollars.
+The treasurer to disburse all moneys ordered for the use of the War and Navy Departments, &c.
 
-For compensation to the auditor of the treasury, three thousand dollars.
+And be it further enacted, That it shall be the duty of the Duty of the first comptroller. first comptroller to examine all accounts settled by the first and fifth auditors, and certify the balances arising thereon to the register; to countersign all warrants drawn by the Secretary of the Treasury, which shall be warranted by law; to report to the secretary the official forms to be issued in the different offices for collecting the public revenue, and the manner and form of keeping and stating the accounts of the several persons employed therein; he shall also superintend the preservation of the public accounts, subject to his revision, and provide for the regular payment of all moneys which may be collected.
 
-For compensation to the clerks employed in the auditor’s office, being the sum appropriated for the service of the year one thousand eight hundred and fifteen, ten thousand one hundred and thirty-two dollars and sixty-five cents, and the further sum of two thousand five hundred dollars.
+Duty of the first comptroller.
 
-For compensation to the messenger in said office, four hundred and ten dollars.
+And be it further enacted, That it shall be the duty of the Duty of the second comptroller. second comptroller to examine all accounts settled by the second, third, and fourth auditors, and certify the balances arising thereon to the secretary of the department in which the expenditure has been incurred; to countersign all warrants drawn by the Secretaries of the War and Navy Departments, which shall be warranted by law; to report to the said secretaries the official forms to be issued in the different offices for disbursing the public money in those departments, and the manner and form of keeping, and stating, the accounts of the persons employed therein; and it shall also be his duty to superintend the preservation of the public accounts subject to his revision.
 
-For compensation to additional clerks to be employed in the office of the auditor, four thousand dollars.
+Duty of the second comptroller.
 
-For expense of stationery, printing, and contingent expenses in the auditor’s office, eight hundred dollars.
+And be it further enacted, That it shall be the duty of First comptroller to superintend the recovery of all debts, &c. Act of May 7, 1822, ch. 90. the first comptroller to superintend the recovery of all debts to the United States; to direct suits and legal proceedings, and to take all such measures as may be authorized by the laws, to enforce prompt payment of all debts to the United States.
 
-For compensation to the treasurer, three thousand dollars.
+First comptroller to superintend the recovery of all debts, &c.
 
-For compensation to the clerks employed in the treasurer’s office, being the sum appropriated for the service of the year one thousand eight hundred and fifteen, four thousand two hundred and forty dollars and four cents.
+Act of May 7, 1822, ch. 90.
 
-For compensation to the messenger in said office, four hundred and ten dollars.
+And be it further enacted, That the provision contained The provision contained in the second section of the act of March 3, 1797, ch. 20, extended, in regard to the accounts of the War and Navy Departments, &c. in the second section of the act, passed the third March, one thousand seven hundred and ninety-seven, entitled “An act to provide more effectually for the settlement of accounts between the United States and receivers of public money,” which directs that in every case where suit has been, or shall be, instituted, a transcript from the books and proceedings of the treasury, certified by the register, shall be admitted as evidence, be extended, in regard to the accounts of the War and Navy 368FOURTEENTH CONGRESS. Sess. II. Ch. 49. 1817. Departments, to the auditors respectively charged with the examination of those accounts, and that certificates, signed by them, shall be of the same effect as that directed to be signed by the register.Act 1797, ch. 20.
 
-For compensation to additional clerks to be employed in the treasurer’s office, one thousand two hundred dollars.
+The provision contained in the second section of the act of March 3, 1797, ch. 20, extended, in regard to the accounts of the War and Navy Departments, &c.
 
-For expenses of stationery, printing, and contingent expenses in the treasurer’s office, eight hundred dollars.
+Act 1797, ch. 20.
 
-For compensation to the Commissioner of the General Land Office, three thousand dollars.
+And be it further enacted, That the auditors of the public Auditors empowered to administer oaths, &c. accounts shall be empowered to administer oaths or affirmations to witnesses in any case in which they may deem it necessary for the due examination of the accounts with which they shall be charged.
 
-For compensation to the clerks employed in the office of the Commissioner of the General Land Office, ten thousand two hundred and fifty dollars.
+Auditors empowered to administer oaths, &c.
 
-For compensation to the messenger in said office four hundred and ten dollars.
+And be it further enacted, That it shall be the duty of the Secretary of the Treasury to cause all accounts of the expenditure of public money to be settled within the year, &c. Secretary of the Treasury to cause all accounts of the expenditure of public money to be settled within the year, except where the distance of the places where such expenditure occurs may be such as to make further time necessary; and, in respect to expenditures at such places, the Secretary of the Treasury, with the assent of the President, shall establish fixed periods at which a settlement shall be required. And it shall be the duty of the first comptroller to lay before Congress annually, during the first week of their session, a list of such officers as shall have failed in that year to make the settlement required by law.
 
-For stationery, printing, and contingent expenses in the General Land Office, including vellum for land patents, three thousand seven hundred dollars.
+Secretary of the Treasury to cause all accounts of the expenditure of public money to be settled within the year, &c.
 
-For arrears of compensation due to the chief clerk in the office of the said commissioner, three hundred and twelve dollars and fifty cents.
+And be it further enacted, That in the annual statement of The comptroller to distinguish between balances, &c. all accounts on which balances appear to have been due more than three years, which the comptroller is now required by law to make, he shall hereafter distinguish those accounts, the balances appearing on which shall, in his opinion, be owing to difficulties of form, which he may think it equitable shall be removed by an act of Congress; and where the debtors, by whom such balances shall have been due more than three years, shall be insolvent, and have been reported to Congress for three successive years as insolvent, the comptroller shall not be required in such case to continue to include such balances in the statement above mentioned.
 
-For compensation to the Commissioner of the Revenue, three thousand Specific appropriations. dollars.
+The comptroller to distinguish between balances, &c.
 
-Specific appropriations.
+And be it further enacted, That the salary of the comptroller, Salary of the second comptroller and auditors $3000. appointed by virtue of this act, shall be three thousand dollars per annum, and that of the auditors, each, three thousand dollars per annum.
 
-For compensation to the clerks employed in the office of the Commissioner of the Revenue, being the sum appropriated for the service of the year one thousand eight hundred and fifteen, nine thousand dollars.
+Salary of the second comptroller and auditors $3000.
 
-For compensation to the messenger in said office, four hundred and ten dollars.
+And be it further enacted, That all letters and packages Letters, &c. to and from the second comptroller and auditors, free. to and from the comptroller, and auditors, herein before mentioned, be conveyed free of postage, under the same regulations that are provided by law for other officers of government; and the Secretary of the Treasury is hereby authorized to assign the several sums appropriated for clerk hire in the offices of the accountant, additional accountant, superintendent general of military supplies, and accountant of the navy, to the officers hereby created, to which their respective duties shall be assigned.
 
-For stationery, printing, and contingent expenses, including the paper, printing and stamping of licenses, in the office of said commissioner, three thousand two hundred dollars.
+Letters, &c. to and from the second comptroller and auditors, free.
 
-For compensation to the register of the treasury, two thousand four hundred dollars.
-
-For compensation to the clerks employed in the office of the register of the treasury, being the sum appropriated for the service of the year one thousand eight hundred and fifteen, sixteen thousand two hundred and twenty-eight dollars and thirty-two cents.
-
-For compensation to the messenger in said office, four hundred and ten dollars.
-
-For compensation to additional clerks to be employed in the office of the register of the treasury, eight hundred dollars.
-
-For expense of stationery, including books for the public stocks, printing the public accounts, and other contingent expenses of the register’s office, two thousand eight hundred and ninety dollars.
-
-For fuel and other contingent expenses of the treasury department, including rent of the buildings now occupied by the department, expense of removing the records during the late war, transporting the same to the building preparing for them, cost of furniture for the offices, cases for the fire proof, and compensation to a superintendent and two watchmen employed for the security of the treasury buildings, fifteen thousand dollars.
-
-For the purchase of books, maps, and charts for the treasury department, one thousand dollars.
-
-For compensation to the secretary to the commissioners of the sinking fund, two hundred and fifty dollars.
-
-For cost of vellum for patents for military bounty lands, printing them, and record books and wheels for military bounty lottery, in the office of the Commissioner of the General Land Office, seventeen thousand three hundred dollars.
-
-For compensation to two clerks to be employed in the said office, to write and record the patents, seventeen hundred dollars.
-
-For compensation to the Secretary of War, four thousand five hundred dollars.
-
-For compensation to the clerks employed in the office of the Secretary of War, being the sum appropriated for the service of the year one thousand eight hundred and fifteen, fifteen thousand two hundred and thirty dollars.
-
-For compensation to the messenger and his assistants in said office, seven hundred and ten dollars.
-
-For expense of fuel, stationery, printing, and other contingent expenses in the office of the Secretary of War, three thousand dollars.
-
-For compensation to the accountant of the war department, two thousand dollars.
-
-For compensation to the clerks employed in the office of the accountant of the war department, being the sum appropriated for the service of the year one thousand eight hundred and fifteen, fourteen thousand seven hundred and seventy-five dollars.
-
-For compensation to the messenger in said office, four hundred and ten dollars.
-
-For compensation for additional clerks to be employed in the office 280 of the accountant of the war department, six thousand five hundredSpecific appropriations. dollars.
-
-Specific appropriations.
-
-For expense of fuel, stationery, printing, and other contingent expenses in said office, two thousand dollars.
-
-For compensation to the paymaster of the army, two thousand dollars.
-
-For compensation to the clerks employed in the paymaster’s office, being the sum appropriated for the service of the year one thousand eight hundred and fifteen, thirteen thousand three hundred dollars.
-
-For additional compensation of fifteen per cent. to the clerks employed in said office, on the sum hereinbefore appropriated, one thousand nine hundred and ninety-five dollars.
-
-For compensation to the messenger in said office, four hundred and ten dollars.
-
-For expense of fuel, stationery, printing, and other contingent expenses of the office of the paymaster, two thousand dollars.
-
-For compensation to the superintendent general of military supplies, three thousand dollars.
-
-For compensation to the clerks employed in the office of the superintendent general of military supplies, being the sum appropriated for the service of the year one thousand eight hundred and fifteen, seven thousand dollars.
-
-For compensation to the messenger in said office, four hundred and ten dollars.
-
-For expenses of fuel, stationery, printing and other contingent expenses in the office of the superintendent general of military supplies, six hundred dollars.
-
-For compensation to the commissary general of purchases, three thousand dollars.
-
-For compensation to the clerks employed in the office of the said commissary, being the sum appropriated for the service of the year one thousand eight hundred and fifteen, two thousand eight hundred dollars.
-
-For contingent expenses in the said office of commissary general of purchases, nine hundred and thirty dollars.
-
-For compensation to the clerks in the adjutant and inspector general’s office, one thousand eight hundred dollars.
-
-For compensation to the Secretary of the Navy, four thousand five hundred dollars.
-
-For compensation to the clerks employed in the office of the Secretary of the Navy, being the sum appropriated for the service of the year one thousand eight hundred and fifteen, seven thousand two hundred and thirty-five dollars.
-
-For compensation to the messenger in said office, four hundred and ten dollars.
-
-For expense of fuel, stationery, printing and other contingent expenses in said office, two thousand five hundred dollars.
-
-For compensation to the accountant of the navy, two thousand dollars.
-
-For compensation to the clerks employed in the office of the accountant of the navy, being the sum appropriated for the service of the year one thousand eight hundred and fifteen, twelve thousand two hundred dollars.
-
-For compensation to the messenger in said office, four hundred and ten dollars.
-
-For compensation to additional clerks to be employed in the office of said accountant, two thousand five hundred dollars.
-
-For contingent expenses of the office of said accountant, one thousand two hundred and fifty dollars.
-
-For compensation of the commissioners of the navy board, ten thousand five hundred dollars.
-
-For compensation to the secretary of the navy board, two thousand Specific appropriations. dollars.
-
-Specific appropriations.
-
-For compensation of the clerks employed in the office of the navy board, including the sum of two hundred and fifty dollars for the service of the preceding year, two thousand five hundred dollars.
-
-For compensation of the messenger, including the sum of three hundred and seven dollars and fifty cents for the service of the preceding year, seven hundred and seventeen dollars and fifty cents.
-
-For the contingent expenses of the navy board, including the sum of one thousand five hundred dollars for the service of the preceding year, four thousand dollars.
-
-For compensation to the Postmaster General, three thousand dollars.
-
-For compensation to the assistant postmaster general one thousand seven hundred dollars.
-
-For compensation to the second assistant postmaster general, one thousand six hundred dollars.
-
-For compensation to the clerks employed in the General Post-office, being the amount appropriated for the service of the year one thousand eight hundred and fifteen, fifteen thousand one hundred dollars.
-
-For compensation to additional clerks, four thousand two hundred and five dollars.
-
-For deficiency in appropriation for clerk hire for the year one thousand eight hundred and fifteen, nine hundred and thirty-five dollars.
-
-For compensation to the messenger and assistant messenger, six hundred and sixty dollars.
-
-For contingent expenses of the General Post-office, three thousand six hundred dollars.
-
-For compensation to the several commissioners of loans, and for allowance to certain commissioners of loans in lieu of clerk hire, fourteen thousand five hundred and fifty dollars.
-
-For compensation to the clerks of sundry commissioners of loans, and to defray the authorized expenses of the several loan officers, thirteen thousand seven hundred dollars.
-
-For compensation to the surveyor general and his clerks, four thousand one hundred dollars.
-
-For compensation to the surveyor of lands south of Tennessee, and his clerks, and for the contingent expenses of his office, three thousand two hundred dollars.
-
-For compensation to the officers and clerks of the mint, nine thousand six hundred dollars.
-
-For wages to persons employed in the different operations of the mint, including the sum of six hundred dollars allowed to an assistant engraver, five thousand dollars.
-
-For repairs of furnaces, cost of iron and machinery, rents and other contingent expenses of the mint, two thousand four hundred and eighty dollars.
-
-For allowance for wastage in the gold and silver coinage, one thousand five hundred dollars.
-
-For the purchase of copper to coin into cents, fifteen thousand dollars.
-
-For compensation to the governor, judges and secretary of the Indiana territory, six thousand six hundred dollars.
-
-For stationery, office rent, and other contingent expenses of said territory, three hundred and fifty dollars.
-
-For compensation to the governor, judges and secretary of the Mississippi territory, nine thousand dollars.
-
-For stationery, office rent, and other contingent expenses of said territory, three hundred and fifty dollars.
-
-For compensation to the governor, judges and secretary of the Missouri territory, seven thousand eight hundred dollars.
-
-For stationery, office rent, and other contingent expenses of said territory, Specific appropriations. three hundred and fifty dollars.
-
-Specific appropriations.
-
-For compensation to the governor, judges and secretary of the Michigan territory, six thousand six hundred dollars.
-
-For stationery, office rent, and other contingent expenses of said territory, three hundred and fifty dollars.
-
-For compensation to the governor, judges and secretary of Illinois territory, six thousand six hundred dollars.
-
-For stationery, office rent, and other contingent expenses of said territory, three hundred and fifty dollars.
-
-For defraying the expenses incurred by printing the laws of said territory, one thousand one hundred and seventy-six dollars and twenty-five cents.
-
-For the discharge of such demands against the United States on account of the civil department, not otherwise provided for, as shall have been admitted in due course of settlement, at the treasury, two thousand dollars.
-
-For compensation granted by law to the chief justice, the associate judges and district judges of the United States, including the chief justice and associate judges of the District of Columbia, sixty thousand dollars.
-
-For compensation to the attorney general of the United States, three thousand dollars.
-
-For the compensation of sundry district attorneys and marshals, as granted by law, including those in the several territories, seven thousand eight hundred and fifty dollars.
-
-For defraying the expenses of the supreme, circuit and district courts of the United States, including the district of Columbia, and of jurors and witnesses, in aid of the funds arising from fines, penalties and forfeitures, and for defraying the expenses of prosecutions for offences against the United States, and for the safe keeping of prisoners, forty thousand dollars.
-
-For the payment of sundry pensions granted by the late government, eight hundred and sixty dollars.
-
-For the payment of the annual allowance to the invalid pensioners of the United States, one hundred and twenty thousand dollars.
-
-For making the road from Cumberland, in the state of Maryland, to the state of Ohio, three hundred thousand dollars, to be repaid out of the fund reserved for laying out and making roads to the state of Ohio, by virtue of the seventh section of an act, passed on the thirtieth of April, one thousand eight hundred and two, entitled “An act to enable the people of the eastern division of the territory north-west of the river 1802, ch. 40. Ohio to form a constitution and state government, and for the admission of such state into the Union, on an equal footing with the original states, and for other purposes.”
-
-1802, ch. 40.
-
-For the maintenance and support of light-houses, beacons, buoys, and public piers, stakeages of channels, bars and shoals, including the purchase and transportation of oil, keepers’ salaries, repairs and improvements, and contingent expenses, ninety-seven thousand four hundred and sixty-four dollars.
-
-To replace the amount heretofore appropriated for defraying the expense of surveying the coasts of the United States, which was carried to the surplus fund on the thirty-first of December, one thousand eight hundred and fourteen, twenty-nine thousand seven hundred and twenty dollars and fifty-seven cents.
-
-For defraying the expense of ascertaining and adjusting land titles in Louisiana, five thousand dollars.
-
-For defraying the expense of surveying the public lands within the several territories of the United States, including the expense of surveys 283FOURTEENTH CONGRESS. Sess. I. Ch. 46. 1816. of private claims in Louisiana; for ascertaining the boundaries of the Specific appropriations. state of Ohio; of surveying the township lines in the Creek purchase, and of the salaries of two principal deputies in the state of Louisiana, one hundred and sixty-three thousand four hundred dollars.
-
-Specific appropriations.
-
-For defraying the expense of printing certificates of registry and other documents for vessels, five thousand seven hundred and fifty dollars.
-
-For the discharge of such miscellaneous claims against the United [States,] not otherwise provided for, as shall have been admitted in due course of settlement at the treasury, four thousand dollars.
-
-For the salaries, allowances and contingent expenses of ministers to foreign nations, and of secretaries of legation, one hundred and fourteen thousand dollars.
-
-For the contingent expenses of intercourse between the United States and foreign nations, fifty thousand dollars.
-
-For the expenses necessary during the present year for carrying into effect the fourth, sixth and seventh articles of the treaty of peace concluded with his Britannic Majesty at Ghent, on the twenty-fourth December, one thousand eight hundred and fourteen, including the compensation of the commissioners appointed under those articles, twenty-three thousand three hundred and thirty-two dollars.
-
-For the salaries of the agents of claims on account of captures at London, Paris, and Copenhagen, at two thousand dollars each, six thousand dollars.
-
-For replacing the sum of twenty-five thousand dollars, heretofore appropriated and carried to the surplus fund in the year one thousand eight hundred and fifteen, for objects in relation to the intercourse with the Barbary states, twenty-five thousand dollars.
-
-For making good a deficiency in the appropriation of last year for the intercourse with foreign nations, arising from the difference in the exchange in transmitting the money to Europe, and in the drafts of ministers and agents there upon bankers, and to meet similar expenses the present year, fifty thousand dollars.
-
-To replace the sum of two thousand dollars, being part of an appropriation of five thousand dollars, appropriated by an act of the third of March, one thousand eight hundred and eleven, to discharge claims on account of depredations committed by the Osage Indians, and since carried to the surplus fund, two thousand dollars.
-
-For the expenses of intercourse with the Barbary powers, forty-seven thousand dollars.
-
-For the relief of distressed American seamen for the present year, and to make good a deficiency in the preceding year, fifty thousand dollars.
-
-And be it further enacted, That the several appropriations herein before made, shall be paid and discharged out of the fund of six hundred thousand dollars, reserved by the act making provision for the Act of Aug. 4, 1790, ch. 39. debt of the United States, and out of any moneys in the treasury not otherwise appropriated.
-
-Act of Aug. 4, 1790, ch. 39.
-
-Approved, April 16, 1816.
+Approved, March 3, 1817.
