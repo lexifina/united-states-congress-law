@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to Sarah E. Pickell.
+for the Relief of John Gestiger.
 
-June 25, 1868.
+March 1, 1869.
 
-That the Secretary of the InteriorPension to Sarah E. Pickell. be, and he is hereby, authorized and directed to place on the pension rolls, subject to the provisions and limitations of the pension laws, the name of Sarah E. Pickell, widow of John Pickell, late of the thirteenth regiment New York volunteers, at the rate of seventeen dollars per month, commencing April sixth, eighteen hundred and sixty-six.
+That the Secretary of the InteriorPension to John Gestiger. be, and he is hereby, authorized and directed to place the name of John Gestiger, late a private in company F, nineteenth regiment Wisconsin volunteers, subsequently transferred as a private of company C, ninth regiment veteran reserve corps, on the pension roll, at the rate of fifteen dollars per month, to commence December twelfth, anno Domini eighteen hundred and sixty-four.
 
-Pension to Sarah E. Pickell.
+Pension to John Gestiger.
 
-Approved, June 25, 1868.
+Approved, March 1, 1869.
