@@ -1,21 +1,67 @@
 ## An Act
 
-further extending the term of half pay pensions to the widows and children of officers, seamen, and marines, who died in the public service.
+making appropriations for certain fortifications of the United States, for the year one thousand eight hundred and twenty-five.
 
-January 22, 1824.
+March 2, 1825.
 
-[Expired.]
+[Obsolete.]
 
-ThatAct of March 4, 1814, ch. 20.The term of half pay pensions, to the widows, &c. of officers, &c. who died in the public service, extended. in all cases where provision has been made by law for five years’ half pay to the widows and children of officers, seamen, and marines, who were killed in battle, or who died in the naval service of the United States, during the late war; and, also, in all cases where provision has been made for extending the term for five years, in addition to the first term of five years, the said provision shall be further extended for an additional term of five years, to commence at the end of the second term of five years, in each case, respectively, making the provision equal to fifteen years’ half pay; which shall be paid out of the fund heretofore provided by law; and the said pensions shall cease, for the causes mentioned in the laws providing the same respectively.
+Specific appropriations for certain fortifications.
 
-Act of March 4, 1814, ch. 20.
+That the following sums be, and the same are hereby, appropriated, to wit: For fortifications, to each specifically, as follows:
 
-The term of half pay pensions, to the widows, &c. of officers, &c. who died in the public service, extended.
+Brenton’s point.For Brenton’s Point, sixty thousand dollars.
 
-And be it further enacted, ThatAct of March 3, 1817, ch. 60, repealed. from and after the passing of this act, the act, entitled “An act to amend and explain an act giving pensions to the orphans and widows of persons slain in the public or private armed vessels of the United States,” passed March the third, one thousand eight hundred and seventeen, be, and the same is hereby, repealed:Proviso. Provided, however, That nothing in this act contained shall be construed to prevent the payment of any pension already granted, until the full expiration of the period thereof: nor to affect or impair the rights of any person or persons which may have accrued during the existence of the act hereby repealed, as aforesaid.
+Brenton’s point.
 
-Act of March 3, 1817, ch. 60, repealed.
+Utrecht point.For New Utrecht Point, forty thousand dollars.
+
+Utrecht point.
+
+Fort Delaware.For fort Delaware, seventy-one thousand six hundred and seventy-nine dollars and fifty cents.
+
+Fort Delaware.
+
+Fort Monroe.For fort Monroe, one hundred thousand dollars.
+
+Fort Monroe.
+
+Fort Calhoun.For fort Calhoun, seventy thousand dollars.
+
+Fort Calhoun.
+
+Mobile Point.For the fort at Mobile Point, one hundred thousand dollars.
+
+Mobile Point.
+
+At Chef Menteur.For the fort at Chef Monteur, [Menteur] one hundred thousand dollars.
+
+At Chef Menteur.
+
+Fort Jackson.For fort Jackson, on the Mississippi, one hundred thousand dollars.
+
+Fort Jackson.
+
+At Beaufort.For a fort at Beaufort, in North Carolina, thirty thousand dollars.
+
+At Beaufort.
+
+Cape Fear.For forts at Cape Fear, fifty thousand dollars.
+
+Cape Fear.
+
+Repairs and contingencies.For repairs and contingencies, eight thousand three hundred and twenty dollars and fifty cents.
+
+Repairs and contingencies.
+
+For the preservation of the islands in Boston harbour.Proviso.For the preservation of the islands in Boston harbour, necessary to the security of that place, fifty-two thousand nine hundred and seventy-two dollars and fifty-six cents, Provided, however, That the right of soil of said islands shall be first vested in the United States.
+
+For the preservation of the islands in Boston harbour.
 
 Proviso.
 
-Approved, January 22, 1824.
+Armament of new fortifications.For the armament of new fortifications, one hundred thousand dollars.
+
+Armament of new fortifications.
+
+Approved, March 2, 1825.
