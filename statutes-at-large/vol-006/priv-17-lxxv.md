@@ -1,11 +1,11 @@
 ## An Act
 
-authorizing the issuing of Letters Patent to Joshua Garsed.
+for the relief of Eleanor Lawrence.
 
-May 7, 1822.
+March 3, 1823.
 
-Letters patent to be issued for his improvement on a machine for the formation of the sliver in spinning flax and hemp, &c.
+That there be paid to Eleanor Lawrence, out of any money in treasury not otherwise appropriated, the sum of one Damages to be paid for occupation of her farm.thousand and seventy dollars, being in full for damages, occasioned by the military occupation of her farm on Long Island, in the state of New York, from the year one thousand eight hundred and thirteen, to the year one thousand eight hundred and twenty-one.
 
-That the Secretary of State do issue letters patent to Joshua Garsed, of the city of New York, for his invention of a new and useful improvement on a machine for the formation of the sliver in spinning of flax and hemp, upon his complying with all the provisions of the several acts relative to the issuing of letters patent for improvements and inventions, except so far as the said acts require a residence of two years in the United States, in like manner as if the said Joshua Garsed were a citizen of the United States.
+Damages to be paid for occupation of her farm.
 
-Approved, May 7, 1822.
+Approved, March 3, 1823.
