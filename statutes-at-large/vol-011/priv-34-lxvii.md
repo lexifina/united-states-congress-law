@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Elizabeth V. Lomax, only surviving Child of Captain William Lindsay, of the Revolution.
+for the Relief of Richard Phillips.
 
-July 30, 1856.
+March 2, 1857.
 
-ThatEliz. V. Lomax to be paid $5,675, being arrears of pension of Capt. Wm. Lindsay. the proper accounting officers of the treasury be and they are hereby required to pay to Elizabeth V. Lomax the sum of five thousand six hundred and seventy-five dollars, out of any money in the treasury not otherwise appropriated; the same being the arrears of pension due Captain William Lindsay, from the first of October, seventeen hundred and seventy-eight, to the first of September, seventeen hundred and ninety-seven.
+That the Secretary of the Richard Phillips to be placed on the pension roll at $8 per month from Dec. 3, 1856, for life.Interior be and he is hereby authorized and directed to place the name of Richard Phillips, of the State of Massachusetts, on the invalid pension roll, at the rate of eight dollars per month, to commence on the third day of December, eighteen hundred and fifty-five, and to continue during his natural life.
 
-Eliz. V. Lomax to be paid $5,675, being arrears of pension of Capt. Wm. Lindsay.
+Richard Phillips to be placed on the pension roll at $8 per month from Dec. 3, 1856, for life.
 
-Approved, July 30, 1856.
+Approved, March 2, 1857.
