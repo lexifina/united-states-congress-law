@@ -1,13 +1,13 @@
-## A Resolution
+## Joint Resolution
 
-for the Compensation of Rev. R. R. Richards late Chaplain to the United States Penitentiary in the District of Columbia.
+authorizing the proper Accounting Officers of the Treasury to revise and adjust the Account of John Randolph Clay, United States Minister to Peru.
 
-April 19, 1860.
+February 20, 1861.
 
-Resolved by the Senate and House of Representatives of the United States of America in Congress assembled,
+Resolved by the Senate and House of Representatives of the UnitedAccount of John Randolph Clay to be adjusted. States of America in Congress assembled,
 
-That the sum of three hundredPay of Rev. R. R. Richards, chaplain, &c. dollars be paid to Reverend R. R. Richards, late Chaplain to the United States Penitentiary, out of any money in the treasury not otherwise appropriated, in full for his half year’s salary, ending June thirtieth, eighteen hundred and fifty seven, and the same is hereby appropriated.
+Account of John Randolph Clay to be adjusted.
 
-Pay of Rev. R. R. Richards, chaplain, &c.
+That the proper accounting officers of the Treasury be authorized and required to revise and adjust the account of John Randolph Clay, as minister to Peru.
 
-Approved, April 19, 1860.
+Approved, February 20, 1861.
