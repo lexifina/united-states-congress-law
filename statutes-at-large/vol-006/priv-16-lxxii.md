@@ -1,13 +1,11 @@
 ## An Act
 
-for the relief of Thomas C. Withers.
+for the relief of Stephen Gatlin.
 
-May 8, 1820.
+March 3, 1835.
 
-That there be paid to Thomas C. Withers the sum of three hundred and seventy dollars; the same being due for four horses,To be paid for horses, &c. impressed. a wagon, and gear, impressed into the service of the United States during the late war; and that the aforesaid sum be paid out of any money in the treasury, not otherwise appropriated: Provided, however,Proviso. That there shall be deducted from the aforesaid sum, whatever amount the claimant may have received for the use of his wagon, team, and gear, as aforesaid.
+That Stephen Gatlin, of the county of Greene, inTo be placed on pension roll. the state of Georgia, be placed on the roll of invalid pensioners, and be paid at the rate of eight dollars per month, commencing on the first day of January, eighteen hundred and thirty-four.
 
-To be paid for horses, &c. impressed.
+To be placed on pension roll.
 
-Proviso.
-
-Approved, May 8, 1820.
+Approved, March 3, 1835.
