@@ -1,27 +1,47 @@
 ## An Act
 
-to vacate and sell the present Indian Reservations in Utah Territory, and to settle the Indians of said Territory in the Uinta Valley.
+to provide Ways and Means for the Support of the Government.
 
-May 5, 1864.
+March 3, 1865.
 
-That the Secretary of the InteriorIndian reservations in Utah Territory to be surveyed and sold. be, and he is hereby, authorized and required to cause I he several Indian reservations heretofore made, or occupied as such, in the territory of Utah, excepting Uinta valley, to be surveyed into tracts or lots, not exceeding eighty acres each, under the direction of the commissioner ofUinta valley excepted. the general land-office, and upon the completion of such Surveys shall cause said tracts or lots to be sold, upon sealed bids, to be duly invited byMode of sale. public advertisement, for a period not less than three months, in a news-paper of general circulation published in the territory of Utah, and also a newspaper published in Washington, to the highest and best bidder; said bids may be filed with the governor of said territory at the seat of government thereof, and with the Secretary of the Interior in Washing-ton; such bids as may be received by said governor shall, without opening the same, be forwarded to the Secretary of the Interior, when the same, with the bids filed with him, shall be opened in the presence of the Secretary of the Interior, the commissioner of public lands, and the commissioner of Indian affairs, and any bidders who may choose to be present at the opening thereof; and the Secretary of the Interior shall apply the proceeds of such sales to the construction of improvements upon theProceeds of sales, how to be applied. reservations which may be established under the provisions of this act, or by other lawful authority, or to the purchase of stock, agricultural implements, or such other useful articles as to him may seem best adapted to the wants and requirements of the Indians: Provided, That no tract ofMinimum price. land shall be sold under the provisions of this section for less than its appraised value in cash, to be duly ascertained by commissioners appointed by the Secretary of the Interior for that purpose.
+That the Secretary of the Treasury may borrow not over $600,000,000, and issue bonds, &c.Treasury be, and he is hereby, authorized to borrow, from time to time, on the credit of the United States, in addition to the amounts heretofore authorized, any sums not exceeding in the aggregate six hundred millions of dollars, and to issue therefor bonds or treasury notes of the United Bonds, and when redeemable.States, in such form as he may prescribe; and so much thereof as may be issued in bonds shall be of denominations not less than fifty dollars, and may be made payable at any period not more than forty years from date of issue, or may be made redeemable, at the pleasure of the government, at or after any period not less than five years nor more than forty years from date, or may be made redeemable and payable as aforesaid, as may be expressed upon their face; and so much thereof as may be issued in Treasury notes.treasury notes may be made convertible into any bonds authorized by this act, and may be of such denominations—not less than fifty dollars—and bear such dates and be made redeemable or payable at such periods as in the opinion of the Secretary of the Treasury may be deemed expedient. Interest.And the interest on such bonds shall be payable semi-annually; and on treasury notes authorized by this act the interest may be made payable Principal and interest how payable. Rate of interest.semi-annually, or annually, or at maturity thereof; and the principal, or interest, or both, may be made payable i n coin or in other lawful money: Provided, That the rate of interest on any such bonds or treasury notes, when payable in coin, shall not exceed six per centum per annum; and when not payable in coin shall not exceed seven and three ten th per centum per annum; and the rate and character of interest shall be ex pressed on all such bonds or treasury notes: And provided, further, That 1884, ch. 172. Ante, p. 218.the act entitled “An act to provide ways and means for the support of the government, and for other purposes,” approved June thirtieth, eighteen hundred and sixty-four, shall be so construed as to authorize the issue of bonds of any description authorized by this act. And any treasury notes or other obligations bearing interest, issued under any act of congress, may, at the discretion of the Secretary of the Treasury, and with the Convertible.consent of the holder, be converted into any description of bonds authorized by this act; and no bonds so authorized shall be considered a part of the amount of six hundred millions hereinbefore authorized.
 
-Indian reservations in Utah Territory to be surveyed and sold.
+Treasury may borrow not over $600,000,000, and issue bonds, &c.
 
-Uinta valley excepted.
+Bonds, and when redeemable.
 
-Mode of sale.
+Treasury notes.
 
-Proceeds of sales, how to be applied.
+Interest.
 
-Minimum price.
+Principal and interest how payable.
 
-And be it further enacted, That the superintendent of IndianThe Indians in the territory to be settled in Uinta valley. affairs for the territory of Utah be, and lie is hereby, authorized and required to collect and settle all or so many of the Indians of said territory as may be found practicable in the Uinta valley, in said territory, which is hereby set apart for the permanent settlement and exclusive occupation of such of the different tribes of Indians of said territory as may be induced to inhabit the same.
+Rate of interest.
 
-The Indians in the territory to be settled in Uinta valley.
+1884, ch. 172.
 
-And be it further enacted, That, for the purpose of makingAppropriation for agricultural improvement therein. agricultural improvements in the Uinta valley for the comfort of the Indians who may inhabit the same, and to enable them to become self-sustaining by means of agriculture, there is hereby appropriated, out of any money in the treasury not otherwise appropriated, the sum of thirty thousand dollars, which sum shall be expended by the superintendent of Indian affairs for said territory, under the instruction of the Secretary of the Interior.
+Ante, p. 218.
 
-Appropriation for agricultural improvement therein.
+Convertible.
 
-Approved, May 5, 1864.
+Bonds, where may be disposed of and at what rates.
+
+And be it further enacted, That the Secretary of the Treasury may dispose of any of the bonds or other obligations issued under this act, either in the United States or elsewhere, in such manner, and at such rates, and under such conditions, as he may think advisable, for coin, or for other lawful money of the United States, or for any treasury notes, certificates of indebtedness, or certificates of deposit, or other representa tives of value, which have been or may be issued under any act of con-THIRTY-EIGHTH CONGRESS. Sess. II. Ch. 77, 78. 1885. 469gress; and may, at his discretion, issue bonds or treasury notes authorized Bonds may be issued for supplies.by this act, in payment for any requisitions for materials or supplies which shall have been made by the appropriate department or offices upon the treasury of the United States, on receiving notice in writing through the department or office making the requisition, that the owner of the claim for which the requisition is issued desires to subscribe for an amount of loan that will cover said requisition, or any part thereof; and all bonds or other obligations issued under this act shall be exempt from taxation by Exempt from taxation.or under state or municipal authority.
+
+Bonds may be issued for supplies.
+
+Exempt from taxation.
+
+And be it further enacted, That all the provisions of the act Form of notes, &c. 1864. ch. 172. Ante, p. 218.entitled “An act to provide ways and means for the support of the government, and for other purposes,” approved June thirtieth, eighteen hundred and sixty-four, in relation to forms, inscriptions, devices, and the printing, attestation, sealing, signing, and counterfeiting thereof, with such others as are applicable, shall apply to the bonds and other obligations issued under this act: Provided, That nothing herein contained shall be construed as Legal tenders not authorized hereby.authorizing the issue of legal-tender notes in any form; and a sum, not exceeding one per centum of the amount of bonds and other obligations issued under this act, is hereby appropriated to pay the expense of preparing Appropriation for expensesand issuing the same, and disposing thereof.
+
+Form of notes, &c.
+
+1864. ch. 172.
+
+Ante, p. 218.
+
+Legal tenders not authorized hereby.
+
+Appropriation for expenses
+
+Approved, March 3, 1865.
