@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Jacob Brown, confirming his purchases of certain land in Arkansas.
+for the relief of Stephen P. IP. Douglass.
 
-July 5, 1838.
+March 3, 1839.
 
-That the entries of the following described tracts or parcels of land permitted to be made by the registers and receiversLand entries confirmed, and patents to issue. of the Little Rock and Helena land districts, under the belief that said tracts of land had been proclaimed and offered at public sale, and under circumstances which satisfied said officers that said tracts of land were in market, and legally liable to be so entered, to wit: The east fractional half of the south-east quarter of section thirty-six; the south-east quarter of the north-east quarter of section thirty-six; the north-east quarter of section thirty-six; the west half of the south-east quarter of section thirty-six; the south-east quarter of section twenty-five, and the north-east quarter of section twenty-five, of fractional township ten, south of range one west, in the state of Arkansas, be, and the same are hereby, confirmed; and patents shall issue to the purchasers as in other cases, any law to the contrary notwithstanding.
+That on application of Stephen P. W. Douglass, a citizen of the state of New York, for a patent for a machine denominatedPart of the oath required in obtaining a patent may be dispensed with. a “maintaining power,” of which said machine said Douglass claims to be the inventor, assisted by one Hazard Knowles, the Commissioner of patents be, and he is hereby, empowered to dispense with that clause of the oath or affirmation required by law of said Douglass “that he does verily believe that he is the original and first inventor of said machine,” for which he solicits a patent; he, the said Douglass first causing to be recorded in the said Patent Office a deed, duly executed by said Hazard Knowles, bearing date the eighteenth day of January anno Domini, eighteen hundred and thirty-eight, by which deed the said Hazard Knowles did give, grant and convey all his right, title and interest to said Douglass, which he the said Hazard Knowles had, or might acquire to said invention.
 
-Land entries confirmed, and patents to issue.
+Part of the oath required in obtaining a patent may be dispensed with.
 
-Approved, July 5, 1838.
+Approved, March 3, 1839.
