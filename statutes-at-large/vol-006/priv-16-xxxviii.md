@@ -1,13 +1,13 @@
 ## An Act
 
-authorizing payment to be made for certain Muskets impressed into the Service of the United States.
+to authorize the city council of St. Augustine to widen a, street in the town of St. Augustine.
 
-April 7, 1820.
+March 3, 1835.
 
-That there be paid to David Henley, agent of $228 to be paid for muskets impressed for U.S.Edward Fox, out of any money in the treasury not otherwise appropriated, the sum of two hundred and twenty-eight dollars, it being the value of nineteen muskets, impressed into the service of the United Proviso.States: Provided, That the said David Henley shall first give security to indemnify the United States against the claim of any other individual, for the value of said muskets.
+That the city council of St. Augustine, in theStreet leading to the bridge over the St. Sebastian’s may be widened. Territory of Florida, be, and they are hereby, authorized to cause to be opened to a convenient width, for the passage of carriages, the street leading from the public square in said city, to the new bridge constructed by the United States over the St. Sebastian’s river, and now the main approach to the town of St. Augustine, and the United States hereby relinquish for that object so much of any public lot as may border upon said street, and may be indispensable to make it of convenient width; Provided, Such change, and widening said street, shallProviso. not extend to the removal or injury of any building situated on ground belonging to the United States, and that the width of said street shall not exceed eighty feet.
 
-$228 to be paid for muskets impressed for U.S.
+Street leading to the bridge over the St. Sebastian’s may be widened.
 
 Proviso.
 
-Approved, April 7, 1820.
+Approved, March 3, 1835.
