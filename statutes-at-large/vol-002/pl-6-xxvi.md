@@ -1,15 +1,13 @@
 ## An Act
 
-to fix the compensation of the Paymaster-General, and Assistant to the Adjutant-General.
+authorizing the remission of duties on certain Teas destroyed by fire, while under the care of the officers of the customs, in Providence, Rhode Island.
 
-April 22, 1800.
+March 3, 1801.
 
-[Repealed.]
+[Obsolete.]
 
-Act of March 16, 1802, ch. 9.
+Duties on goods destroyed by fire remitted.
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That the paymaster-general of the army of the United States shall receive one hundred and twenty dollars per month, with the rations and forage of a major, in full compensation for his services and travelling expenses, to 39 SIXTH CONGRESS. Sess. I. Ch. 27, 28, 29, 30. 1800. be computed from the commencement of the time of his actual residence at the seat of government, any thing in the “Act for the better organizing of the troops of the United States, and for other purposes,” to the contrary notwithstanding.
+That the collector of the district of Providence, in the state of Rhode Island, be, and he is hereby authorized and directed to remit the duties on such part of a certain quantity of teas, imported into the port of Providence, in the ship called the Resource, on the twenty-ninth day of July, one thousand eight hundred, by Thomas Lloyd Halsey, John Coriis, William F. Megee, and Henry Smith, of the town of Providence, merchants, and on such part of a certain quantity of teas, imported into the said port, in the ship called the Ann and Hope, on the twenty-second day of August, in the same year, by John Innes Clark, of the said town, merchant, as remained deposited to secure the payment of duties, under the care of the officers of the customs, on the twenty-first day of January last, in the aforesaid town of Providence, and shall be proved, to the satisfaction of the said collector, to have been burned and destroyed.
 
-And be it further enacted, That the pay of the assistant of the adjutant-general, in addition to his pay and other emoluments in the line of the army, shah be forty dollars per month, which shall be in full compensation tor his extra services and travelling expenses, to be computed from the time of his entering upon actual service.
-
-Approved, April 22, 1800.
+Approved, March 3, 1801.
