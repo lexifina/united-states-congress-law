@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of John Dixon.
+granting a Pension to Jane Yates.
 
-June 9, 1860.
+March 2, 1861.
 
-That the Secretary of the Interior be, and he is hereby, directed to issue a bounty land-warrant for oneBounty land-warrant to issue to John Dixon. hundred and sixty acres, to John Dixon, of Dixon’s Ferry, in the State of Illinois, for services rendered in the Black Hawk war.
+That the Secretary of the InteriorPension to Jane Yates, from Jan. 1, 1860. be, and he is hereby, authorized and directed to place the name of Jane Yates on the invalid pension rolls of the United States, at the rate of four dollars per month; said pension to commence on the first day of January, eighteen hundred and sixty, and to continue during her widowhood.
 
-Bounty land-warrant to issue to John Dixon.
+Pension to Jane Yates, from Jan. 1, 1860.
 
-Approved, June 9, 1860.
+Approved, March 2, 1861.
