@@ -1,13 +1,19 @@
 ## An Act
 
-for carrying into effect a Contract between the United States and the State of Pennsylvania.
+to continue in force for a limited time, and to amend the act intituled “An act providing the means of intercourse between the United Stales and foreign nations.”
 
-January 3, 1792.
+Feb. 9, 1793.
 
-For duly conveying to the state of Pennsylvania a certain tract of land, the right to the government and jurisdiction whereof was relinquished to the said state by a resolution of Congress of the fourth day of September, in the year one thousand seven hundred and eighty-eight, and whereof the right of soil has been sold by virtue of a previous resolution of Congress of the sixth day of June in the said year;
+Be it enacted by the Senate and House ofAct providing intercourse with foreign nations continued. Representatives of the United States of America in Congress assembled, That the act, intituled “An act providing the means of intercourse between the United States and foreign nations,” which would expire at the end ofJuly 1, 1790, ch. 22. the present session of Congress, be, and the same hereby is, together1796, ch. 41.SECOND CONGRESS. Sess. II. Ch. 5. 1793.300with this act, continued in force for the space of one year, from the passing of this act, and from thence until the end of the session of Congress then, or next thereafter holden, and no longer.
 
-Tract of land conveyed to Pennsylvania on certain conditions.
+Act providing intercourse with foreign nations continued.
 
-That the President of the United States be authorized, on fulfilment of the terms stipulated on the part of the state of Pennsylvania, to issue letters patent, in the name and under the seal of the United States, granting and conveying to the said state forever the said tract of land, as the same was ascertained by a survey made in pursuance of the resolution of Congress of the sixth day of June one thousand seven hundred and eighty-eight.
+July 1, 1790, ch. 22.
 
-Approved, January 3, 1792.
+1796, ch. 41.
+
+Accounts thereof how and when furnished and settled.
+
+And be it further enacted, That in all cases, where any sum or sums of money have issued, or shall hereafter issue, from the treasury, for the purposes of intercourse or treaty, with foreign nations, in pursuance of any law, the President shall be, and he hereby is authorized to cause the same to be duly settled annually with the accounting officers of the treasury, in manner following, that is to say; by causing the same to be accounted for, specifically, in all instances, wherein the expenditure thereof may, in his judgment, be made public; and by making a certificate or certificates, or causing the Secretary of State to make a certificate or certificates of the amount of such expenditures, as he may think it advisable not to specify; and every such certificate shall be deemed a sufficient voucher for the sum or sums therein expressed to have been expended.
+
+Approved, February 9, 1793.
