@@ -1,21 +1,35 @@
 ## An Act
 
-defining additional Causes of Challenge and prescribing an additional Oath for Grand and Petit Jurors in the United States Courts.
+to incorporate the Institution for the Education of Colored Youth in the District of Columbia.
 
-June 17, 1862.
+March 3, 1863.
 
-Additional causes of challenge of grand and petit jurors in the United States courts.
+That“The Institution for the Education of Colored Youth” incorporated. Henry Addison, John C. Underwood, George C. Abbott, William H. Channing, Nancy M. Johnson, of the District of Columbia, and Myrtella Miner, of California, and their associates and successors, are hereby constituted and declared to be a body politic and corporate, by the name and title of “The Institution for the Education of Colored Youth,” to be located in the District of Columbia;Objects. the objects of which institution are to educate and improve the moral and intellectual condition of such of the colored youth of the nation asName and power. may be placed under its care and influence, and by that name shall have perpetual succession, with power to sue and be sued, to plead and be impleaded in any court of the United States, to collect subscriptions, make by-laws, rules and regulations, as may be needful for the Government of said institution, and the same to alter, amend, and abrogate at pleasure;Common seal. to have a common seal, the same to break, alter, and renew at will;Officers. to appoint such officers as may be required for the management of the institution, and to assign them their duties, and generally to provide for the transaction of all business appertaining to said institution. And the by-laws,By-laws.Proviso. rules, and regulations which may be so adopted, shall be as valid as if they were made a part of this act: Provided, They shall notTHIRTY-SEVENTH CONGRESS. Sess. III. Ch. 103, 104. 1863.797 be inconsistent herewith, nor repugnant to the laws of the District of Columbia.
 
-That, in addition to the existing causes of disqualification and challenge of grand and petit jurors in the courts of the United Slates, the following are hereby declared and established, namely; without duress and coercion to have taken up arms, or to have joined any insurrection and rebellion, against the United States; to have adhered to any rebellion, giving it aid and comfort; to have given, directly or indirectly, any assistance in money, arms, horses, clothes, or any thing whatever, to or for the use or benefit of any person or persons whom the person giving such assistance knew to have joined, or to be about to join, any insurrection or rebellion, or to have resisted, or to be about to resist with force of arms, the execution of the laws of the United States, or whom he had good ground to believe had joined, or was about to join, any insurrection or rebellion, or had resisted, or was about to resist, with force of arms, the execution of the laws of the United States, and to have counselled and advised any person or persons to join any insurrection and rebellion, or to resist with force of arms the laws of the United States.
+“The Institution for the Education of Colored Youth” incorporated.
 
-Additional oath for grand and petit jurors.And be it further enacted, That at each and every term of any court of the United States, the district attorney, or other person acting for and on behalf of the United States in said court, may move, and the court in their discretion may require the clerk to tender to each and every person who may be summoned to serve as a grand or petit juror or venireman or talesman in said court, the following oath or affirmation, viz: “You do solemnly swear (or affirm, as the case may be) that you will support the Constitution of the United States of America; that you have not, without duress and constraint, taken up arms, or joined any insurrection or rebellion against the United States; that you have not adhered to any insurrection or rebellion, giving it aid and comfort; that you have not, directly or indirectly, given any assistance in money, or any other thing, to any person or persons whom you knew, or had good ground to believe, had joined, or was about to join, said insurrection and rebellion, or had resisted, or was about to resist, with force of arms, the execution of the laws of the United States; and that you have not counselled oi advised any person or persons to join any rebellion against, or to resist Persons declining to take such oath shall be discharged.with force of arms, the laws of the United States.” Any person or persons declining to take said oath shall be discharged by the court from serving on the grand or petit jury, or venire, to which he may have been summoned.
+Objects.
 
-Additional oath for grand and petit jurors.
+Name and power.
 
-Persons declining to take such oath shall be discharged.
+Common seal.
 
-And be it further enacted, That each and every person whoSwearing falsely in taking the oath, to be perjury. shall take the oath herein prescribed, and who shall swear falsely to any matter of fact embraced by it, shall be held to have committed the crime of perjury, and shall be subject to the pains and penalties declared against that crime.
+Officers.
 
-Swearing falsely in taking the oath, to be perjury.
+By-laws.
 
-Approved, June 17, 1862.
+Proviso.
+
+And be it further enacted, ThatReal estate and other property. said corporation may have, hold, and receive, for the purposes of said institution and for no other, real, personal, and mixed estate, by purchase, gift, or devise, not to exceed one hundred thousand dollars; to use, lease, sell, or convey the same for the purposes and benefit of said institution;Teachers. may appoint such teachers as may be necessary, and fix their compensation.
+
+Real estate and other property.
+
+Teachers.
+
+And be it further enacted, ThatLimit of corporate powers. said corporation shall not be engaged in any banking or commercial business, nor shall it issue any note, check, or other evidence of debt intended to be used as a circulation;This act may be altered or repealed. and Congress may have the right to alter or repeal this act at any time hereafter.
+
+Limit of corporate powers.
+
+This act may be altered or repealed.
+
+Approved, March 3, 1863.
