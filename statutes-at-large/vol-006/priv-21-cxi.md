@@ -1,13 +1,11 @@
 ## An Act
 
-for the relief of Payson Perrin.
+for the relief of John Nicholson.
 
-May 26, 1830.
+March 3, 1831.
 
-That the Collector of the Customs for the district of Boston and Charlestown, be authorized to issue certificates of debentureCertificates of debenture to be issued. to Payson Perrin, for the amount of drawback of duties on one hundred and five bales and thirty half bales of Bengal cotton, shipped on board the ship Tartar, of which the said Payson Perrin was master, at Boston, in September, one thousand eight hundred and eighteen, for Havre, in France; which shipment was entered at the custom-house for exportation, but the oath required by law was not taken, nor the bond given within the time prescribed by law: Provided, That said PaysonProviso. Perrin shall, in all other respects, comply with the law, to entitle him to the said debenture.
+That the proper officers of the Treasury settle and Allowance for maintenance of Africans, &c.pay to John Nicholson, Marshal of the eastern district of Louisiana, such sums as may reasonably be due, or may hereafter become due, to him, for the care, custody, maintenance and clothing of such Africans as may have been brought into the port of New Orleans, and legally TWENTY-FIRST CONGRESS. Sess. II. Ch. 112, 113, 114. 1831. 467 committed to his custody by order of the court of the United States for the said district, and that such payment be made out of any funds in the treasury not otherwise appropriated.
 
-Certificates of debenture to be issued.
+Allowance for maintenance of Africans, &c.
 
-Proviso.
-
-Approved, May 26, 1830.
+Approved, March 3, 1831.
