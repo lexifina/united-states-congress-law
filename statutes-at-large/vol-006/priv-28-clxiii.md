@@ -1,11 +1,13 @@
 ## An Act
 
-for the relief of Daniel Penhallow.
+for the relief of Joseph Campau.
 
-March 3, 1843.
+June 17, 1844.
 
-That the Secretary of War be, and he is hereby,To be placed on pension roll. directed to place the name of Daniel Penhallow upon the roll of invalid pensioners, and cause to be paid to him at the rate of four dollars per month, from and after the fourth day of March, eighteen hundred and forty-two, out of any moneys not otherwise appropriated.
+That it shall be the duty of the register of the landPatent to issue to him for certain land. office at Detroit, in the state of Michigan, on being fully satisfied of the justice of the claim of Joseph Campau to a certain tract of land on the border of Lake St. Clair, in said state, designated on the plat of private land claims, surveyed under the authority of the United States by Aaron Greely, as lot number seven hundred and thirty-six, containing about seventy-five acres, to grant to said Joseph Campau a patent certificate for said tract, upon which a patent may be issued in the usual manner in which patents have heretofore been issued to claimants under the actAct of March 3, 1807, ch, 34. of the third of March, one thousand eight hundred and seven, entitled “An act regulating the grants of land in the Territory of Michigan.”
 
-To be placed on pension roll.
+Patent to issue to him for certain land.
 
-Approved, March 3, 1843.
+Act of March 3, 1807, ch, 34.
+
+Approved, June 17, 1844.
