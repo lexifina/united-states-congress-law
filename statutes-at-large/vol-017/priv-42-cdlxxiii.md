@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of A. G. Booth, late assistant Assessor in the twenty-first Revenue District of Pennsylvania.
+for the Relief of John Paine.
 
-June 10, 1872.
+March 3, 1873.
 
-Payment to A. G. Booth.
+That the Secretary of the Treasury Payment to John Paine.be, and he is hereby, authorized and required to pay, out of any moneys not otherwise appropriated in the treasury, to John Paine the sum of four hundred and ten dollars, which has been found to be due to him by reason of the unjust seizure and detention of twenty thousand five hundred cigars, and which were consumed by accidental fire while in the care and custody of the internal-revenue officers who made the seizure aforesaid.
 
-That the Secretary of the Treasury is hereby authorized and directed to pay, out of any money in the treasury not otherwise appropriated, to A. G. Booth, late assistant assessor in the twenty-first revenue district of Pennsylvania, the compensation payable to assessors in said district, from the fifteenth day of January, eighteen hundred and sixty-eight, until the eighth day of April, eighteen hundred and sixty-nine, being the period during which he acted as assessor, after deducting the amount paid him as assistant assessor during the same period.
+Payment to John Paine.
 
-Approved, June 10, 1872.
+Approved, March 3, 1873.
