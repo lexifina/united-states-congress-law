@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of John Redman Coxe.
+for the relief of the legal representatives ef John J. Yarnall, deceased.
 
-Feb. 28, 1816.
+March 1, 1817.
 
-That the duties which have been secured to be Duties on philosophical apparatus refunded.paid by John Redman Coxe to the United States, on the importation into the same of a philosophical apparatus, and of a collection of mineral substances, to be used by him as professor of Chemistry in the University of Pennsylvania, be, and the same are hereby remitted, on sufficient proof being made to the Comptroller of the Treasury that the articles above mentioned have been imported by the said Coxe, to be used for the purposes aforementioned.
+That the Secretary of the Navy be, and he is Accounts to be settled, &c.hereby, required to adjust and settle the accounts of John J. Yarnall, deceased, late a lieutenant in the navy of the United States, upon principles of equity and justice, and to make such allowances therein as, under the circumstances of the case, shall appear reasonable.
 
-Duties on philosophical apparatus refunded.
+Accounts to be settled, &c.
 
-Approved, February 28, 1816.
+Approved, March 1, 1817.
