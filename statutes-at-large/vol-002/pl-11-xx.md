@@ -1,13 +1,15 @@
 ## An Act
 
-making an appropriation for the purpose of trying the practical use of the Torpedo or Submarine Explosion.
+making a further distribution of such laws of the United States, as respect the Public Lands.
 
-March 30, 1810.
+Feb. 18, 1811.
 
-[Obsolete.]
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,Act of April 27, 1810, ch. 33.Distribution of the land law. That the copies of the laws prepared and printed under the authority of “An act providing for printing and distributing of such laws of the United States as respect the public lands,” passed the twenty-seventh day of April, one thousand eight hundred and ten, not otherwise disposed of, shall be distributed in the manner following, that is to say: The President and Vice PresidentHow to be distributed. of the United States, the members of the Senate and House of Representatives, the secretaries of the state, treasury, war and navy departments, the attorney-general, the comptroller and register of the treasury, the judges of the supreme and district courts of the United States, the governors and judges of the territories, the surveyor-general of the United States, and the surveyor of the lands of the United States south of Tennessee, shall each receive one copy; the clerks in each of the departments of state, treasury and war, employed on land business, five copies; the secretary of the Senate, to be placed on his table for the use of the Senate, five copies; the clerk of the House of Representatives, to be placed on his table, for the use of the House of Representatives, ten copies; two hundred and fifty copies shall be placed in the library, and remain there under the same regulations as the other laws of the United States; one hundred copies shall be deposited in the treasury department for the use of the land boards, and offices which may hereafter be established; and the remainder shall be placed in the library, and each member of Congress hereafter elected, shall, so long as any remain, exclusive of the two hundred and fifty copies before mentioned, be entitled to, one copy at the commencement of that session of Congress next succeeding his election.
 
-Appropriation to defray the expenses of experiments with the torpedo as an engine of war.
+Act of April 27, 1810, ch. 33.
 
-That a sum not exceeding five thousand dollars be, and the same is hereby appropriated, payable out of any money in the treasury not otherwise appropriated, to defray the expense which shall be incurred in any actual experiments, when the President of the United States shall deem it expedient to cause such experiments to be made, which shall be made under the immediate direction of the Secretary of the Navy, for the purpose of ascertaining with precision how far the torpedo or submarine explosions may be use-fully employed as engines of war, who is hereby directed to report to Congress the result of the experiment with his opinion thereon.
+Distribution of the land law.
 
-Approved, March 30, 1810.
+How to be distributed.
+
+Approved, February 18, 1811.
