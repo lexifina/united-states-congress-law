@@ -1,17 +1,21 @@
 ## An Act
 
-to authorize the appointment by the President of certain officers during the recess of the Senate.(a)(a) Act of January 29, 1813, chap. 15. Act of July 5, 1813, chap. 4.
+for the relief of the inhabitants of the late county of New Madrid, in the Missouri territory, who suffered by earthquakes.(a)(a) The holder of a New Madrid certificate had a right to locate it on “public lands which had been authorized to be sold.” As it was located on lands reserved from sale at the time of the issuing of the patent, the patent is void. Stoddard et al. v. Chambers, 2 Howard, 284.
 
-August 2, 1813.
+Feb. 17, 1815.
 
-[Obsolete.]
+Act of April 26, 1822, ch. 40.
 
-The President to appoint officers of the five regiments in the recess of the Senate.
+Lands granted to persons having lands in the county of New Madrid, which were injured by earthquakes, on the 10th Nov., 1812.
 
-That it shall be lawful for the President of the United States, in the recess of the Senate, to appoint such of the officers of the five regiments authorized by the THIRTEENTH CONGRESS. Sess. I. Ch . 48, 49, 59, 51. 1813. 75 act, entitled “An act in addition to the act, entitled ‘An act to raise anAct of January 29, 1813, ch. 15.Act of July 5, 1813, ch. 4. additional military force, and for other purposes,’ ” and the act supplementary thereto, passed the fifth day of July, one thousand eight hundred and thirteen, as may not be appointed during the present session; which appointments shall be submitted to the Senate at their next session for their advice and consent.
+That any person or persons owning lands in the county of New Madrid, in the Missouri territory, with the extent the said county had on the tenth day of November, one thousand eight hundred and twelve, and whose lands have been materially injured by earthquakes, shall be, and they hereby are authorized to locate the like quantity of land on any of the public lands of the said territory, the sale of which is authorized by law : Provided, That no person shall be permitted to locate a greater quantity of land under this act, than the quantity confirmed to him, except the owners of lots of ground or tracts of land of less quantity than one hundred and sixty acres, who are hereby authorized to locate and obtain any quantity of land not exceeding one hundred and sixty acres, nor shall any person be entitled to locate more than six hundred and forty acres, nor shall any such location include any lead mine or salt spring: And provided also, That in every case where such location shall be made according to the provisions of this act, the title of the person or persons to the land injured as aforesaid, shall revert to, and become absolutely vested in, the United States.
 
-Act of January 29, 1813, ch. 15.
+And be it further enacted, That whenever it shall appear to the recorder of land titles for the territory of Missouri, by the oath or affirmation of a competent witness, or witnesses, that any person or persons are entitled to a tract or tracts of land under the provisions of this act, it shall be the duty of the said recorder to issue a certificate thereof to the claimant or claimants; and upon such certificate being issued, and the location made on the application of the claimants, by the principal deputy surveyor for said territory, or under his direction, whose duty it 212 THIRTEENTH CONGRESS. Sess. III Ch. 48, 51. 1815. Manner in which lands shall be located.shall be, to cause a survey thereof to be made, and to return a plat of each location made to the said recorder, together with a notice in writing, designating the tract or tracts thus located, and the name of the claimant on whose behalf the same shall be made; which notice and plat the said recorder shall cause to be recorded in his office, and shall receive from the claimant for his services on each claim, the sum of two dollars, for receiving the proof, issuing the certificate, and recording the notice and plat as aforesaid; and the surveyor shall be entitled to the same compensation for his services from the party applying, as is allowed for surveying the public lands of the United States.
 
-Act of July 5, 1813, ch. 4.
+Manner in which lands shall be located.
 
-Approved, August 2, 1813.
+A report of his proceedings shall be made to the land office by the recorder.
+
+And be it further enacted, That it shall be the duty of the recorder of land titles, to transmit a report of the claims allowed, and locations made under this act, to the commissioner of the general land office, and shall deliver to the party a certificate, stating the circumstances of the case, and that he is entitled to a patent for the tract therein designated, which certificate shall be filed with the said recorder within twelve months after date, and the recorder shall thereupon issue a certificate in favour of the party, which certificate being transmitted to the commissioner of the general land office, shall entitle the party to a patent, to be issued in like manner as is provided by law for other public lands of the United States.
+
+Approved, February 17, 1815.
