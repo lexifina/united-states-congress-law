@@ -1,29 +1,13 @@
-## An Act
+## Resolution
 
-making appropriations for the payment of the revolutionary and other pensioners of the United States.
+expressive of the sense of Congress of the gallant conduct of Lieutenant Duncan, of the United States’ Navy.
 
-Jan. 18, 1826.
+May 13, 1826.
 
-[Obsolete.]
+Resolved by the Senate and House of Representatives of the United States of America, in Congress assembled,
 
-Appropriations for the military service of the year 1826, &c.
+Resolutions expressive of the sense of Congress of the gallant conduct of Capt. Thomas McDonough, &c., extended to Lt. Duncan.
 
-That the following sums be, and they are hereby, respectively appropriated towards the military service of the year one thousand eight hundred and twenty-six, and for the objects following; that is to say:
+That the provisions of the joint resolutions of Congress, passed October twentieth, eighteen hundred and fourteen, entitled “Resolutions expressive of the sense of Congress of the gallant conduct of Captain Thomas McDonough, the officers, seamen, and marines, and infantry serving as marines, on board of the United States squadron on Lake Champlain,” be so construed and extended as to include the name of Silas Duncan, a lieutenant in the navy of the United States, in testimony of the sense which is entertained by both houses of Congress, of the distinguished gallantry and good conduct of the said Lieutenant Duncan, in an action with the enemy’s forces, on the sixth of September, eighteen hundred and fourteen, on the same Lake.
 
-For the pensions to the revolutionary pensioners of the United States,For pensions to revolutionary pensioners. one million three hundred and fifty-two thousand seven hundred and ninety dollars.
-
-For pensions to revolutionary pensioners.
-
-For the invalid and half pay pensioners, in addition to an unexpendedFor the invalid and half pay pensioners. balance of one hundred and fifty thousand dollars, sixty-seven thousand five hundred dollars.
-
-For the invalid and half pay pensioners.
-
-For pensions to the widows and orphans, twelve thousand dollars.For pensions to the widows and orphans.To be paid from the treasury.
-
-For pensions to the widows and orphans.
-
-To be paid from the treasury.
-
-And be it further enacted, That the said sums, respectively, shall be paid out of any money in the treasury not otherwise appropriated.
-
-Approved, January 18, 1826.
+Approved, May 13, 1826.
