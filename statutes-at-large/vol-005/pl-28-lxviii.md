@@ -1,13 +1,23 @@
 ## An Act
 
-to provide for the erection of a marine hospital at Key West, in the Territory of Florida.
+for the construction and improvement of certain roads in the Territory of Wisconsin.
 
-June 15, 1844.
+March 3, 1845.
 
-That the sum of To be expended under direction of Sec. of Treasury. Proviso. twenty-five thousand dollars be, and is hereby appropriated for the erection and furnishing of a marine hospital at Key West, to be expended under the direction of the Secretary of the Treasury: Provided, That the said Secretary shall be able to cause a suitable hospital to be erected, and properly furnished for the amount hereby appropriated.
+Appropriations for roads fromThat the following sums be, and the same are hereby appropriated, out of any money in the treasury not otherwise appropriated, for the construction and improvement of the following roads in the Territory of Wisconsin, to be expended under the direction of the Secretary of War, to wit:
 
-To be expended under direction of Sec. of Treasury.
+Appropriations for roads from
 
-Proviso.
+Sheboygan to Fox river.For the construction and improvement of the road from Sheboygan, by way of Taychudah and Fond du Lac, to the Fox river, in the vicinity of “Green lake,” three thousand dollars;
 
-Approved, June 15, 1844.
+Sheboygan to Fox river.
+
+Fort Howard to Fond du Lac.For repairing the United States’ military road between Fort Howard and Fond du Lac, the sum of two thousand dollars;
+
+Fort Howard to Fond du Lac.
+
+Southport to Beloit.For the improvement of the road from Southport, by way of Geneva, to the town of Beloit, five thousand dollars.
+
+Southport to Beloit.
+
+Approved, March 3, 1845.
