@@ -1,11 +1,13 @@
 ## An Act
 
-for the relief of James Smith, of Arkansas.
+to revive the act for the relief of Mary Pucher.
 
-April 14, 1842.
+January 28, 1843.
 
-That James Smith, of the state of Arkansas, be, and he is hereby, authorized to enter without payment, in lieu of oneAuthorized to enter certain land, in lieu of land sold him by mistake. fractional quarter and two half quarters of land, which the register and receiver of the land office at Little Rock sold to him through mistake, and upon which he made valuable improvements, but which lands were subsequently sold and patented by the United States to James Brown, three hundred and twenty acres of the unappropriated and unimproved lands of the United States in the Helena land district, in the state of Arkansas.
+That the act for the relief of Mary Tucker, approved on the twenty-seventh day of February, eighteen hundred andAct of Feb. 27, 1841, ch. 10, revived and continued for 12 months. forty-one, be, and the same is hereby, revived and continued in force for the term of twelve months from the passage of this act: Provided, It shall appear to the satisfaction of the Commissioner of the General Land Office, that the said Mary Tucker was not advised of the limitationProviso. of said act, until after the six months within which she was required by said act to enter the land occupied by her had expired.
 
-Authorized to enter certain land, in lieu of land sold him by mistake.
+Act of Feb. 27, 1841, ch. 10, revived and continued for 12 months.
 
-Approved, April 14, 1842.
+Proviso.
+
+Approved, January 28, 1843.
