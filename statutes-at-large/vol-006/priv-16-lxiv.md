@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Thomas Ball.
+for the relief of Jesse Sykes.
 
-March 3, 1835.
+May 14, 1836.
 
-That the Secretary of War be, and he is hereby,$4 per month allowance authorized, empowered, and directed to inscribe on the invalid pension roll of the United States, Thomas Ball, of Georgetown, in the District o Columbia, at the rate of four dollars per month commencing on the 610TWENTY-THIRD CONGRESS. Sess. II. Ch. 65, 66, 67, 68, 69. 1835.fourth day of March, one thousand eight hundred and twenty-three, and ending on the twenty-seventh day of December, one thousand eight hundred and thirty-one, in addition to the pension now received by him, and for arrears thereof.
+That there be paid to Jesse Sykes, annually, for the term of his natural life, out of any money in the treasury not otherwiseA pension granted. appropriated, the sum of twenty dollars, to commence on the fourth day of March, one thousand eight hundred and thirty-one.
 
-$4 per month allowance
+A pension granted.
 
-Approved, March 3, 1835.
+Approved, May 14, 1836.
