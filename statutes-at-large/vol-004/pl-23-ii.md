@@ -1,47 +1,15 @@
-## An Act
+## Resolution
 
-making appropriations for the current expenses of the Indian department for the year one thousand eight hundred and thirty-five.
+presenting a gold medal to George Croghan, and a sword to each of the officers under his command, for their gallantry and good conduct, in the defence of Fort Stephenson, in eighteen hundred and thirteen.
 
-Jan. 27, 1835.
+Feb. 13, 1835.
 
-[Obsolete.]
+Resolved by the Senate and House of Representatives of the United States of America, in Congress assembled,
 
-That the following sums be, Appropriation for the Indian department.and they are hereby appropriated, to be paid out of any money in the treasury not otherwise appropriated, for the current expenses of the Indian department for the year one thousand eight hundred and thirty-five, viz:
+That the President of the Gold medal to be presented to Col. Croghan.United States be requested to cause a gold medal to be struck, with suitable emblems and devices, and presented to Colonel Croghan, in testimony of the high sense entertained by Congress of his gallantry and good conduct in the defence of fort Stephenson, and that he pre sent a sword to each of the following officers engaged in that affair; Swords to be presented other officers.to Captain James Hunter, to the eldest male representative of Lieutenant Benjamin Johnston, and to Lieutenants Cyrus A. Baylor, John Meek, Ensign Joseph Duncan, and the nearest male representative of Ensign Edmund Shipp, deceased.
 
-Appropriation for the Indian department.
+Gold medal to be presented to Col. Croghan.
 
-Superintendent and agents.
+Swords to be presented other officers.
 
-1834, ch. 162.
-
-For the pay of the superintendent of Indian affairs, and the several Indian agents, as provided for by the act of thirtieth of June, one thousand eight hundred and thirty-four, fifteen thousand dollars.
-
-Sub-agents.
-
-For the pay of sub-agents, allowed by the same act, ten thousand five hundred dollars.
-
-Interpreters.
-
-For the pay of interpreters allowed by the same act, seven thousand five hundred dollars.
-
-Presents.
-
-For presents to Indians, authorized by the same act, five thousand dollars.
-
-Provisions.
-
-For the purchase of provisions for Indians, at the distribution of annuities, while on visits of business with the superintendents and agents, and when assembled on public business, eleven thousand eight hundred dollars.
-
-Buildings.
-
-For the necessary buildings required at the several agencies and repairs thereof, two thousand dollars.
-
-Postage, &c. 1834, ch. 162.
-
-For postage, stationery, and rent and fuel for offices, as authorized by the act of June thirtieth, one thousand eight hundred and thirty-four, three thousand dollars.
-
-Contingencies.
-
-For contingencies of the Indian department, four thousand dollars.
-
-Approved, January 27, 1835.
+Approved, February 13, 1835.
