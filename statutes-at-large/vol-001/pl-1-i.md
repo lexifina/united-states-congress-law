@@ -1,15 +1,11 @@
-## An Act
+# Statutes at Large Vol. 1, Item 105
 
-supplementary to the act intitled “An act making further provision for the payment of the debts of the United States.”
+Resolved Feb. 18, 1791.Andrew Brown or any other printer under direction of the Secretary of State to print the laws.by the Senate and House of Representatives of the United States of America in Congress assembled,
 
-Dec. 27, 1790.
+Feb. 18, 1791.
 
-[Obsolete.]
+Andrew Brown or any other printer under direction of the Secretary of State to print the laws.
 
-Recital.
+That Andrew Brown, or any other printer, be permitted, under the direction of the Secretary of State, to collate with, and correct by the original rolls, the laws, resolutions and treaties of the United States, to be by him printed. And that a certificate of their having been so collated and corrected be annexed to the said edition. Provided, That such collation and correction be at the expense of the said Andrew Brown, or such other printer, and that the person or persons to be by him or them employed in that service, be approved by the Secretary of State.
 
-Therefore, Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, Provisions of the act for collection of duties, extended to the act making further provision for the payment of the debts of the United States.That the act, intitled “An act to provide more effectually for the collection of the duties imposed by law on goods, wares and merchandise imported into the United States, and on the tonnage of ships or vessels,” doth and shall extend to, and be in force for the collection of the duties specified and laid in and by the act, intitled “An act making further provision for the payment of the debts of the United States,” as fully and effectually, as if every regulation, restriction, penalty, provision, clause, matter and thing therein contained, had been inserted in and re-enacted by the act last aforesaid.
-
-Provisions of the act for collection of duties, extended to the act making further provision for the payment of the debts of the United States.
-
-Approved, December 27, 1790.
+Approved, February 18, 1791.
