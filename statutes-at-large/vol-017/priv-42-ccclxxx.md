@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Albert D. Pierce, Postmaster at Sumnerville, Ottawa County, Kansas.
+for the Relief of Aaron B. Fryrear.
 
-June 8, 1872.
+March 3, 1873.
 
-Credit to be allowed Albert D. Pierce.
+That the Secretary of the Treasury Payment to Aaron B. Fryrear.be, and he is hereby, authorized and directed to pay to Aaron B. Fryrear, of Ashland, Illinois, out of any money in the treasury now appropriated or that may hereafter be appropriated for the support of the army, the sum of five hundred dollars in full payment of all moneys due him for services rendered in the secret service of the United States, be tween the first day of November, anno Domini, eighteen hundred and sixty-two, and the first day of April, anno Domini eighteen hundred and sixty-three, under orders of Major-General Curtis.
 
-That the auditor of the treasury for the Post-office Department be, and is hereby, authorized and directed to credit the account of Albert D. Pierce, postmaster at Sumnerville, Ottawa county, Kansas, with the sum of twenty-five dollars and fifty cents, being the value of stamps and stamped envelopes stolen or destroyed by hostile Indians on the twelfth day of June, eighteen hundred and sixty-nine.
+Payment to Aaron B. Fryrear.
 
-Approved, June 8, 1872.
+Approved, March 3, 1873.
