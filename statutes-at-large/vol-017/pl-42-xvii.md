@@ -1,21 +1,23 @@
 ## An Act
 
-to create a Port of Delivery at Potomac, Virginia, and for other Purposes.
+to quiet the Title to certain Lands in the State of Missouri.
 
-April 19, 1871.
+Dec. 27, 1872.
 
-ThatPortion of the Tappahannock collection district annexed to that of Alexandria. all the waters, shores, bays, harbors, creeks, and inlets on the south side of the river Potomac, comprehended between Boyd’s Hole and Cockpit Point, now a part of the collection district of Tappahannock, Virginia, be, and the same are hereby, annexed to the collection district of Alexandria, Virginia.
+Preamble.
 
-Portion of the Tappahannock collection district annexed to that of Alexandria.
+1850, ch. 84.
 
-ThatPotomac made a port of delivery. Potomac, in the State of Virginia, shall be, and is hereby, constituted and created a port of delivery within the collection district of Alexandria, and there shall be appointed, at a compensation not exceeding the rate of one thousand dollars per annum, a deputy collectorFORTY-SECOND CONGRESS. Sess. I. Ch. 17, 18, 19, 21. 1871.5 of customs,Deputy collector salary, duties, &c. to reside at said port, who shall perform such duties as may be conferred upon him, in pursuance of law, by the Secretary of the Treasury.
+Vol. ix. p. 519.
 
-Potomac made a port of delivery.
+1860, ch. 5, § 2.
 
-Deputy collector salary, duties, &c.
+Vol. xii. p. 3.
 
-ThatPort of delivery at Dumfries abolished. all acts and parts of acts establishing at Dumfries, in the collection district of Tappahannock, Virginia, a port of delivery be, and the same are hereby, repealed.
+Certain swamp, &c. lands granted to Scott county, Missouri.
 
-Port of delivery at Dumfries abolished.
+That the lands above referred to be, and the same are hereby, granted to the county of Scott, in the State of Missouri, which lands, in the aggregate, amount to four thousand four hundred and ten and seventy-one hundredths acres, and described as follows: Parts of sections one, two, three, eleven, twelve, thirteen, twenty-four, and twenty-five, all in township number twenty-seven, range twelve: Provided, That nothing in this act shall prejudice the rights of any homesteadExisting rights not affected. or other entry made, by any person whatsoever, under the laws of the United States on said lands.
 
-Approved, April 19, 1871.
+Existing rights not affected.
+
+Approved, December 27, 1872.
