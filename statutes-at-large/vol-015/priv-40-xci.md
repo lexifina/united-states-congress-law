@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to Mary Graham.
+granting a Pension to Jacob Huggins.
 
-June 25, 1868.
+March 1, 1869.
 
-That the Secretary of the InteriorPension to Mary Graham. be, and he is hereby, authorized and directed to place on the pension rolls, subject to the provisions and limitations of the pension laws, the name of Mary Graham, mother of John Graham, alias Patrick Ryan, late of company A, eighteenth United States infantry, commencing September tenth, eighteen hundred and sixty-six.
+That the Secretary of the InteriorPension to Jacob Huggins. be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of Jacob Huggins, late a private in company A, of the ninth regiment of Pennsylvania volunteer calvary, and pay him a pension, commencing May twenty-ninth, eighteen hundred and sixty-five.
 
-Pension to Mary Graham.
+Pension to Jacob Huggins.
 
-Approved, June 25, 1868.
+Approved, March 1, 1869.
