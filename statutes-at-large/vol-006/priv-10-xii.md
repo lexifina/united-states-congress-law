@@ -1,13 +1,11 @@
 ## An Act
 
-to provide for the payment of certain expenses incurred in the impeachment of Samuel Chase.
+for the relief of Edmund Beamont.
 
-Jan. 21, 1808.
+Feb. 1, 1809.
 
-That the accounting officers of the Treasury be, Expenses incurred in the impeachment of Judge Chase to be settled and paid.and they are hereby directed to audit and settle the accounts of all persons who may have claims against the United States, for expenses incurred in the inquiry into the conduct, and in the impeachment of Samuel Chase; which expenses may have been authorized by the committee Proviso.of inquiry, or the managers of the said impeachment: Provided, That the said accounts shall have been first certified by the chairman of the said committee, or managers; and the same shall be paid out of any moneys in the Treasury not otherwise appropriated.
+That Edmund Beamont, now imprisoned in the state of Connecticut, shall be, and hereby is released and dischargedTo be discharged from imprisonment. from all claim and demand of the United States, to a certain judgment for a penalty of four hundred dollars recovered, with costs, at their suit before the district court for the district of Connecticut, holden at New Haven, in the month of August, eighteen hundred and six; saving and reserving, nevertheless, the right and interest, if any there be, which belongs to any third person.
 
-Expenses incurred in the impeachment of Judge Chase to be settled and paid.
+To be discharged from imprisonment.
 
-Proviso.
-
-Approved, January 21, 1808.
+Approved, February 1, 1809.
