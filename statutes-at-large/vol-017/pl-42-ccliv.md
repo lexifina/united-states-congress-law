@@ -1,17 +1,17 @@
 ## An Act
 
-to provide for the issue of Bonds in Lieu of destroyed or defaced Bonds of the United States.
+relating to the fractional Parts of a Barrel containing fermented Liquors.
 
-June 1, 1872.
+March 3, 1873.
 
-That whenever it shall appear toBonds of the United States may be issued in lieu of those destroyed or defaced. the Secretary of the Treasury, by clear and unequivocal proof, that any interest-bearing bond of the United States has, without bad faith upon the part of the owner, been destroyed, wholly or in part, or so defaced as to impair its value to the holder, and which bond shall be identified by number and description, the Secretary of the Treasury shall, under such regulations and with such restrictions as to time and retention for security or otherwise as he may prescribe, issue a duplicate of such bond, having the same time to run, bearing like interest as the bond so proved to have been destroyed or defaced, and so marked as to show the original number of the bond destroyed and the date thereof: Provided, That where such destroyedCalled bonds to be paid. or defaced bonds shall appear to have been of such a class or series as has been or may, before such application, be called in for redemption, instead of issuing duplicates thereof they shall be paid, with such interest only as would have been paid if presented in accordance with such call.
+ThatIn computing the internal tax on fermented liquors, fractional parts of barrels to be what; section eighteen of the act entitled An act to reduce duties on imports and to reduce internal taxes, and for other purposes,” approved June sixth, eighteen hundred and seventy-two, be amended by striking out the proviso to said section, and inserting in lieu thereof the following:—“In estimating and computing the internal tax on all beer, lager beer, ale, porter and other fermented liquors by whatever name such liquors may be called, the fractionalwhat to constitute such fractional part of a barrel.1872, ch. 315, § 18.Ante, p. 245. parts of a barrel shall be halves, thirds, quarters, sixths, and eighths; and any fractional part of a barrel containing less than one-eighth, shall be accounted one-eighth; more than one-eighth, and not more tlian one-sixth, shall be accounted one-sixth; more than one-sixth, and not more than one-fourth, shall be accounted one-fourth; more than one-fourth, and not more than one-third, shall be accounted one-third; more than one-third, and not more than one-half, shall be accounted one-half; more than one-half, and not more than one barrel, shall be accounted one barrel; and more than one barrel, and not more than sixty-three gallons, shall be accounted two barrels, or a hogshead.
 
-Bonds of the United States may be issued in lieu of those destroyed or defaced.
+In computing the internal tax on fermented liquors, fractional parts of barrels to be what;
 
-Called bonds to be paid.
+what to constitute such fractional part of a barrel.
 
-That the owner of such destroyed or defaced bond shall surrenderOwners of destroyed, &c., bonds, to give bond of indemnity with sureties. the same, or so much thereof as may remain, and shall file in the treasury a bond in a penal sum double the amount of said destroyed or defaced bond, and the interest which would accrue thereon until the principal thereof is due and payable, with two good and sufficient sureties, residents of the United States, to be approved by the Secretary of the Treasury, with condition to indemnify and save harmless the United States from any claim upon the said destroyed or defaced bond.
+1872, ch. 315, § 18.
 
-Owners of destroyed, &c., bonds, to give bond of indemnity with sureties.
+Ante, p. 245.
 
-Approved, June 1, 1872.
+Approved, March 3, 1873.
