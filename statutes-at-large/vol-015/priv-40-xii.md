@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Captain C. P. Johnson.
+to relieve William H. Bagley, of Wake County, North Carolina.
 
-Feb. 21, 1868.
+Jan. 18, 1869.
 
-That the Secretary of War be,Payment to C. P. Johnson. and he is hereby, authorized and directed to pay to C. P. Johnson, late a captain in the seventeenth Iowa infantry, the amount by law allowed to a captain of infantry in the regular army, upon the retired list, said pay to commence from the time of his muster out from the said seventeenth Iowa infantry.
+William H. Bagley relieved from political disabilities.
 
-Payment to C. P. Johnson.
+That all political disabilities imposed by the third section of the fourteenth article of the amendments to the Constitution of the United States be, and the same are hereby, removed from William H. Bagley, of the county of Wake, in the State of North Carolina.
 
-Approved, February 21, 1868.
+Approved, January 18, 1869.
