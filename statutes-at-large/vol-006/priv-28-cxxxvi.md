@@ -1,11 +1,11 @@
 ## An Act
 
-granting a pension to Israel Thomas.
+to refund the fine imposed on the tale Anthony Haswell, under the sedition law, to his legal hairs and representatives.
 
-March 3, 1843.
+June 17, 1844.
 
-That the Secretary of War is hereby directed toTo be placed on pension list. place the name of Israel Thomas, of Lewis county, in the state of Kentucky, upon the list of invalid pensioners, and pay him a pension of eight dollars per month, commencing on the fourth day of September, Anno Domini one thousand eight hundred and forty-two, continuing during his life.
+That the Secretary of the Treasury be, and he isPayment to them. hereby, authorized and directed to pay to the legal heirs and representatives of Anthony Haswell, out of any money in the treasury not otherwise appropriated, the sum of two hundred and sixty-two dollars and thirty-three cents, with interest thereon from the ninth day of July, eighteen hundred, to the present day.
 
-To be placed on pension list.
+Payment to them.
 
-Approved, March 3, 1843.
+Approved, June 17, 1844.
