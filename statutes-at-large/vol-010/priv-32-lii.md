@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of William S. Payne.
+for the Relief of Colonel James R. Creecy.
 
-June 19, 1852.
+Feb. 3, 1853.
 
-That the Secretary of $50 to be paid to William S. Payne.the Treasury is hereby authorized and directed to pay to William S. Payne, of the State of Virginia, out of any money in the treasury not otherwise appropriated, the sum of fifty dollars, being the amount of fine imposed on him, and by him paid to the collector at Tappahannock, for neglecting to renew the license on the vessel William Page, in the year eighteen hundred and forty-nine.
+That the sum of five hundred and fifty-two dollars and fifty cents to be paid to Colonel James R. Colonel James R. Creecy to be paid $552 50.Creecy, out of any moneys in the Treasury not otherwise appropriated in consideration of money expended and services rendered by him in raising a regiment for the Mexican war.
 
-$50 to be paid to William S. Payne.
+Colonel James R. Creecy to be paid $552 50.
 
-Approved, June 19, 1852.
+Approved, February 3, 1853.
