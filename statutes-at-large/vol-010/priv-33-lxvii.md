@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Captain E. A. F. Lavallette, of the United States Navy.
+for the Relief of E. J. McLane.
 
-June 22, 1854.
+Feb. 10, 1855.
 
-That the sum of two hundred Elias A. F. Lavallette to be paid $246.67.and forty-six dollars and sixty-seven cents be paid to Elias A. F. Lavallette, a Captain of the United States Navy, out of any money in the treasury of the United States not otherwise appropriated, the said sum being the amount paid by the said Captain Lavallette to Lawrence Cardona, who acted as interpreter to the forces under Captain Lavallette while he was discharging the duties of Civil and Military Governor of Mazatlan, in Mexico, from October, eighteen hundred and forty-seven, to June, eighteen hundred and forty-eight.
+That the proper accounting officers of the Treasury be, and they are hereby, authorized and required toE. J. McLane or his representative to be paid $1,692.45 for services and expenses. pay to E. J. McLane, or his legal representative, the sum of one thousand six hundred and ninety-two dollars and forty-five cents, being compensation for his services and expenses, as inspector of the customs in the collection district of Brazos de St. Jago, in the State of Texas, while seizing and detaining horses and mules smuggled into the United States from Mexico: Provided, He shall produce before the accounting officers satisfactory vouchers for the same, or to allow and pay such part as shall be so vouched.
 
-Elias A. F. Lavallette to be paid $246.67.
+E. J. McLane or his representative to be paid $1,692.45 for services and expenses.
 
-Approved, June 22, 1854.
+Approved, February 10, 1855.
