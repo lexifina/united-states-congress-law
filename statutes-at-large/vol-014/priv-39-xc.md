@@ -1,11 +1,11 @@
 ## An Act
 
-[for] the Relief of Francis A. Gibbons.
+for the Relief [of] Charles Appleton.
 
-May 22, 1866.
+Feb. 25, 1867.
 
-That the Secretary of the TreasuryPayment to Francis A. Gibbons. be, and he is hereby, authorized to pay, out of any money in the treasury not otherwise expended, the sum of five hundred and sixty-three dollars and nineteen cents to Francis A. Gibbons, the same being money paid by him for property purchased at a quartermaster’s sale in the city of Baltimore, Maryland, on the fifteenth day of February, eighteen hundred and sixty-three, under the direction of Colonel Belger, assistant quartermaster, which was not delivered to the purchaser.
+Pension of Charles Appleton increased.
 
-Payment to Francis A. Gibbons.
+That the Secretary of the Interior be, and be is hereby, authorized and directed to increase the pension of Charles Appleton, late a soldier in the United States army, from eight dollars per month to fifteen dollars per month, and to pay him such increased pension from the passage of this act.
 
-Approved, May 22, 1866.
+Approved, February 25, 1867.
