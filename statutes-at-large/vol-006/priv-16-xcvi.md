@@ -1,15 +1,11 @@
 ## An Act
 
-for the relief of the children of Dominick Lynch.
+for the relief of Samuel W. Ruff.
 
-March 3, 1835.
+June 14, 1836.
 
-Certain estate to be released and assigned to them.That the Secretary of the Treasury be, and he is hereby, authorized, on behalf of the United States, to cause to be released and assigned to the children of Dominick Lynch the interest in the estate of his father, heretofore assigned by the said Dominick Act of March 2, 1831, ch. 62.for the use of the United States, upon obtaining the benefit of the act for the relief of certain insolvent debtors of the United States, passed the Act of July 14, 1832, ch. 230.second of March, eighteen hundred and thirty-one, and the act in addition thereto, passed the fourteenth of July, eighteen hundred and thirty-two.
+That the proper accounting officers of the treasuryAllowed pay of a surgeon, in lieu of pay of assistant surgeon, &c. be, and they are hereby, authorized to audit and settle the account of Samuel W. Ruff, a surgeon in the navy of the United States, and to allow him the pay and emoluments of a surgeon, in lieu of the pay and emoluments of an assistant surgeon, from the fourth day of April, one thousand eight hundred and thirty-one, up to the time of his appointment as surgeon in the year one thousand eight hundred and thirty-four; and that the amount due to the said Samuel W. Ruff, upon such settlement and allowance, be paid out of any money in the treasury not otherwise appropriated.
 
-Certain estate to be released and assigned to them.
+Allowed pay of a surgeon, in lieu of pay of assistant surgeon, &c.
 
-Act of March 2, 1831, ch. 62.
-
-Act of July 14, 1832, ch. 230.
-
-Approved, March 3, 1835.
+Approved, June 14, 1836.
