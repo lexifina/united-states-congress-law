@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to David Van Nordstrand.
+granting a Pension to Henry Riemann.
 
-June 25, 1868.
+March 1, 1869.
 
-That the Secretary of the InteriorPension to David Van Nordstrand. is hereby authorized and directed to place the name of David Van Nordstrand, late of company H, of the one hundred and twenty-seventh372FORTIETH CONGRESS. Sess. II. Ch. 105, 106, 107, 108, 109, 110. 1868. regiment of Indiana volunteer infantry, on the pension roll, at the rate of fifteen dollars per month, from and after the ninth day of October, eighteen hundred and sixty-four.
+That the Secretary of the InteriorPension to Henry Riemann. be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of Henry Riemann, late a private in company G, of the twelfth regiment of Maine volunteers, commencing July thirty-first, eighteen hundred and sixty-five.
 
-Pension to David Van Nordstrand.
+Pension to Henry Riemann.
 
-Approved, June 25, 1868.
+Approved, March 1, 1869.
