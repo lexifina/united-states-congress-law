@@ -1,63 +1,39 @@
 ## An Act
 
-making appropriations for the support of the Navy of the United States, during the year one thousand eight hundred and four.
+making appropriations for the support of the Navy of the United States, during the year one thousand eight hundred and five.
 
-Jan. 31, 1804.
+Jan. 25, 1805.
 
-That for defraying the expensesNavy appropriations. of the navy of the United States, during the year one thousand eight hundred and four, the following sums be, and the same hereby are, respectively appropriated, that is to say :
+Specific appropriations.
 
-Navy appropriations.
+That for defraying the expenses of the navy of the United States, during the year one thousand eight hundred and five, the following sums be, and the same are hereby respectively appropriated, that is to say:
 
-For the pay and subsistence of the officers, and the pay of the seamen, Pay. two hundred and thirty-four thousand, three hundred and twenty-eight dollars.
+For the pay and subsistence of the officers, and the pay of the seamen, four hundred and fifteen thousand five hundred and seventy-eight dollars.
 
-Pay.
+For provisions, two hundred and twenty-seven thousand seven hundred and eighty-six dollars, and forty cents.
 
-For provisions, one hundred and twenty-five thousand, five hundredProvision. and eighteen dollars, and seventy-two cents.
+For medicine, instruments, hospital stores, and all expenses on account of the sick, ten thousand seven hundred and fifty dollars.
 
-Provision.
+For repairs of vessels, store rent, and other contingent expenses, four hundred and eleven thousand nine hundred and fifty-one dollars, and two cents.
 
-For medicine, instruments, hospital stores and all expenses on accountMedical aid. of the sick, four thousand eight hundred and seventy-five dollars.
+For the pay and subsistence of the marine corps, including provisions for those on shore, and forage for the staff, eighty-two thousand five hundred and ninety-three dollars, and sixty cents.
 
-Medical aid.
+For clothing for the same, sixteen thousand five hundred and thirty-six dollars and ninety-eight cents.
 
-For repairs of vessels, store rent, and other contingent expenses, oneRepairs. hundred and forty-four thousand dollars.
+For military stores for the same, one thousand six hundred and thirty-five dollars.
 
-Repairs.
+For medicine, medical services, hospital stores, and all expenses on 311EIGHTH CONGRESS. Sess. II. Ch. 10, 11. 1805. account of the sick belonging to the marine corps, one thousand two Specific appropriations. hundred and fifty dollars.
 
-For the purchase of ordnance, and other military stores, five thousandOrdnance. dollars.
+Specific appropriations.
 
-Ordnance.
+For quartermaster’s and barrack master’s stores, officers’ travelling expenses, armorer’s and carpenters’ bills, fuel, premium for enlisting, music, and other contingent expenses, eight thousand four hundred and nineteen dollars.
 
-For the expense of navy yards, docks and other improvements, theDocks pay of superintendents, store-keepers, clerks and labourers, fifty-two thousand dollars.
+For the expense of navy yards, docks, and other improvements, the pay of superintendents, storekeepers, clerks and labourers, sixty thousand dollars.
 
-Docks
+For completing the marine barracks at the city of Washington, three thousand five hundred dollars.
 
-For the pay and subsistence of the marine corps, including provisionsMarine corps. for those on shore, and forage for the staff, fifty-seven thousand five hundred and forty-one dollars and eighty cents.
+And be it further enacted, That the several sums herein specifically appropriated, and amounting altogether to the sum of one million two hundred and forty thousand dollars, shall be paid, first, out of the monies accruing at the end of the year one thousand eight hundred and five, from the duties laid by the act passed on the twenty-fifth day of Act of March 25, 1804, ch. 46. March, one thousand eight hundred and four, intituled “An act further to protect the commerce and seamen of the United States against the Barbary powers,” provided that the sum to be paid from the proceeds of the said duties shall not exceed five hundred and ninety thousand dollars; secondly, out of any balance remaining unexpended of former appropriations for the support of the navy, and lastly, out of any monies in the treasury, not otherwise appropriated.
 
-Marine corps.
+Act of March 25, 1804, ch. 46.
 
-For clothing for the same, twelve thousand eight hundred and fifty-twoClothing. dollars and seventy-six cents.
-
-Clothing.
-
-For military stores for the same, four hundred and fifty-two dollars.Military stores.
-
-Military stores.
-
-For medicine, medical services, hospital stores, and all expenses onMedical aid. account of the sick belonging to the marine corps, one thousand dollars.
-
-Medical aid.
-
-For quartermasters and barrack-masters’ stores, officers’ travellingBarracks, &c. expenses, armorers and carpenters’ bills, fuel, and other contingent expenses, eight thousand eight hundred and forty-seven dollars.
-
-Barracks, &c.
-
-For completing the marine barracks at the city of Washington, threeCompletion of the marine barracks at Washington.Funds to pay. thousand five hundred and eighty-four dollars and seventy-two cents.
-
-Completion of the marine barracks at Washington.
-
-Funds to pay.
-
-And be it further enacted, That the several sums herein specifically appropriated, shall be paid, first, out of any balance remaining unexpended of former appropriations, for the support of the navy, and secondly, out of any monies in the treasury not otherwise appropriated.
-
-Approved, January 31, 1804.
+Approved, January 25, 1805.
