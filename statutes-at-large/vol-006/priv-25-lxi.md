@@ -1,11 +1,13 @@
 ## An Act
 
-for the relief of H. W. Russel.
+for the relief of Thomas McClelland and James Smith.
 
-April 20, 1838.
+March 2, 1839.
 
-That the Secretary of the Treasury pay to H. W. Payment for forage purchased.Russel, late acting assistant quartermaster at Tallassee, out of any money not otherwise appropriated, one thousand four hundred and ninety-six dollars and fifty-eight cents, for forage purchased by him at Tallassee, and issued for the benefit of the military service, between the fourth of May and the thirtieth of June, 1836.
+That Thomas McClelland and James Smith,Sureties of S. Smith, receiver of public moneys, released from their liabilities.Proviso. sureties of the late Samuel Smith, receiver of public moneys at Saint Stephen’s, in an official bond, bearing date the fifth day of August, eighteen hundred and twelve, be, and they are hereby, released from their said liabilities: Provided, That nothing in this act contained shall be held to discharge the estate of the said Samuel Smith from the payment of any balance which may be due the United States for moneys received by him while receiver as aforesaid.
 
-Payment for forage purchased.
+Sureties of S. Smith, receiver of public moneys, released from their liabilities.
 
-Approved, April 20, 1838.
+Proviso.
+
+Approved, March 2, 1839.
