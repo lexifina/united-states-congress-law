@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of A. G. S. Wight.
+respecting the heirs of Agness Dundas.
 
-May 27, 1840.
+March 3, 1841.
 
-That the payment of two hundred and fifty-six dollars and sixty-three cents, together with the interest thereon, part ofPart of a judgment against him to be released, on payment of balance, &c. a judgment which was obtained December fourth, one thousand eight hundred and thirty-seven, for the sum of five hundred and ninety-nine dollars and twenty-seven cents principal, and eighty-seven dollars and twenty-five cents interest, against A. G. S. Wight’ as surety of Samuel Smoker, late postmaster at Galena, Illinois, be released, and shall not be collected, upon payment of the balance of said judgment, interest, and costs of suit.
+That from and after the passing of this act, whatever interest in law or equity the United States may have to the houses, Interest of the U. S. in certain houses and lota in Alexandria, released.and lot on which said houses stand, being on the north side of King street, between Pitt and Royal streets, in the town of Alexandria, in the District of Columbia, with all the back buildings and warehouses, to Hooff’s alley, and in and to the mesne profits arising from the same, shall be, and the same is hereby, released to Nancy M. Keene, Sophia Peyton, Eliza Dundas, John Dundas, Thomas Dundas, William H. Dundas, and Henry T. Dundas, claiming to be the lawful heirs of Agness Dundas,deceased, late of the District of Columbia.
 
-Part of a judgment against him to be released, on payment of balance, &c.
+Interest of the U. S. in certain houses and lota in Alexandria, released.
 
-Approved, May 27, 1840.
+Approved, March 3, 1841.
