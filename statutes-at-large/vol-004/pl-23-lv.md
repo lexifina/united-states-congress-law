@@ -1,0 +1,15 @@
+## An Act
+
+further to extend the term of certain pensions chargeable on the privateer pension fund.
+
+June 19, 1834.
+
+Pensions given under acts of March 4, 1814, ch. 20, and of April 16, 1818, ch. 65, continued for five years longer.
+
+That the pensions of all widows who now are or have been heretofore in the receipt thereof, under the provision of the act entitled “An act giving pensions to the orphans and widows of persons slain in the public or private armed vessels of the United States,” passed the fourth day of March, one thousand eight hundred and fourteen, and the act entitled “An act in addition to an act giving pensions to the orphans and widows of persons slain in the public or private armed vessels of the United States,” passed the sixteenth day of April, one thousand eight hundred and eighteen, or either of said acts, so far as regards persons receiving pensions from the fund arising from captures and salvage made by the private armed vessels of the United States, be, and the same are hereby, continued, under the restrictions and regulations in the said acts contained, for and during the additional term of five years from and after the period of the expiration of the said pensions, respectively: Provided, however, That the said Proviso. pensions shall be paid from the proceeds of the privateer pension fund, and without recourse to the United States, for any deficiency which may hereafter arise thereon, if any such there be: And provided further,Proviso. That no such pension shall be paid to any widow after her intermarriage, had or to be had.
+
+Proviso.
+
+Proviso.
+
+Approved, June 19, 1834.
