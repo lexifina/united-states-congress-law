@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of the Heirs of John B. Hand.
+for the Relief of Kennedy O’Brien.
 
-June 1, 1858.
+Feb. 28, 1859.
 
-That the Secretary of the $1,340 to be paid heirs of John B. Hand.Treasury be, and he is hereby, directed and required to pay to the heirs of John B. Hand, out of any money in the treasury not otherwise appropriated, the sum of thirteen hundred and forty dollars.
+That the Secretary of the Interior be, and he hereby is, directed to place the name of Kennedy O’Brien Kennedy O’Brien to have pension at $8 a month from Jan. 1, 1854.on the list of invalid pensioners, and that said O’Brien be paid a pension, at the rate of eight dollars per month, from the first day of January, one thousand eight hundred and fifty-four.
 
-$1,340 to be paid heirs of John B. Hand.
+Kennedy O’Brien to have pension at $8 a month from Jan. 1, 1854.
 
-Approved, June 1, 1858.
+Approved, February 28, 1859.
