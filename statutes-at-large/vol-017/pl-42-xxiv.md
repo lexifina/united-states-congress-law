@@ -1,15 +1,25 @@
 ## An Act
 
-concerning the Compensation of the Collector of Customs for the District of Willamette, in the State of Oregon.
+to set apart a certain Tract of Land lying near the Headwaters of the Yellowstone Biver as « public Park.
 
-April 20, 1871.
+March 1, 1872.
 
-ThatPay of collector of customs in Willamette collection district, Oregon.1870, ch. 127, § 1.Vol. xvi. p. 150. section one of the act approved June fourteenth, eighteen hundred and seventy, entitled “An act to establish the collection district of Willamette, in the State of Oregon,” shall be, and is hereby, amended as follows: Strike out all of said section after the words “to reside at Portland,” and insert in lieu thereof, “and said collector shall be allowed a salary at the rate of one thousand dollars per annum, with the fees allowed by law, and a commission on all customs money collected and accounted for by him, such salary, fees, and commissions not to exceed at the rate of three thousand dollars per annum.”
+ThatPublic park established near the head-waters of the Yellow-stone River.Boundaries. the tract of land in the Territories of Montana and Wyoming, lying near the Headwaters of the Yellowstone river, and described as follows, to wit, commencing at the junction of Gardiner’s river with the Yellowstone river, and running east to the meridian passing ten miles to the eastward of the most eastern point of Yellowstone lake; thence south along said meridian to the parallel of latitude passing ten miles south of the most southern point of Yellowstone lake; thence west, along said parallel to the meridian passing fifteen miles west of the most western point of Madison lake; thence north along said meridian to the latitude of the junction of the Yellowstone and Gardiner’s rivers; thence east to the place of beginning, is hereby reserved and withdrawn from settlement, occupancy, or sale under the laws of the United States,Certain persons locating, &c., thereon, to be trespassers. and dedicated and set apart as a public park or pleasuritigground for the benefit and enjoyment of the people; and all persons who shall locate or settle upon or occupy the same, or any part thereof, except as hereinafter provided, shall be considered trespassers and removed therefrom.
 
-Pay of collector of customs in Willamette collection district, Oregon.
+Public park established near the head-waters of the Yellow-stone River.
 
-1870, ch. 127, § 1.
+Boundaries.
 
-Vol. xvi. p. 150.
+Certain persons locating, &c., thereon, to be trespassers.
 
-Approved, April 20, 1871.
+ThatSecretary of the Interior to have control of the park; said public park shall lie under the exclusive control of the Secretary of the Interior, whose duty it shall be, as soon as practi-FORTY-SECOND CONGRESS. Sess. II. Ch. 24, 25, 28. 1872.33cable,to make rules or its care;may grant certain leases and expend proceeds thereof;shall prevent the wanton destruction of fish and game, and remove trespassers. to make and publish such rules and regulations as he may deem necessary or proper for the care and management of the same. Such regulations shall provide for the preservation, from injury or spoliation, of all timber, mineral deposits, natural curiosities, or wonders within said park, and their retention in their natural condition. The secretary may in his discretion, grant leases for building purposes for terms not exceeding ten years, of small parcels of ground, at such places in said park as shall require the erection of buildings for the accommodation of visitors; all of the proceeds of said leases, and all other revenues that may be derived from any source connected with said park, to be expended under his direction in the management of the same, and the construction of roads and bridle-paths therein. He shall provide against the wanton destruction of the fish and game found within said park, and against their capture or destruction for the purposes of merchandise or profit. He shall also cause all persons trespassing upon the same after the passage of this act to be removed therefrom, and generally shall be authorized to take all such measures as shall be necessary or proper to fully carry out the objects and purposes of this act.
+
+Secretary of the Interior to have control of the park;
+
+to make rules or its care;
+
+may grant certain leases and expend proceeds thereof;
+
+shall prevent the wanton destruction of fish and game, and remove trespassers.
+
+Approved, March 1, 1872.
