@@ -1,31 +1,45 @@
 ## An Act
 
-supplementary to the Act entitled “An Act providing for the taking of the seventh and subsequent Censuses of the United States, and to fix the Number of the Members of the House of Representatives, and to provide for their future Apportionment among the several States.”
+to limit the Liability of Ship-Owners, and for other Purposes.(b)(b) See the case of New Jersey Steam Navigation Co. v. Merchants Bank, 6 Howard, R. 344.
 
-August 30, 1850.
+March 3, 1851.
 
-1850, ch. 11.
+That no owner or Owners not liable for damage by fire not caused by their neglect. owners of any ship or vessel shall be subject or liable to answer for or make good to any one or more person or persons any loss or damage which may happen to any goods or merchandise whatsoever, which shall be shipped, taken in, or put on board any such ship or vessel, by reason or by means of any fire happening to or on board the said ship or vessel, unless such fire is caused by the design or neglect of such owner or owners; Provided, That nothing in this act contained shall prevent Parties may vary their liabilities by contract. the parties from making such contract as they please, extending or limiting the liability of ship-owners.
 
-That the Secretary Compensation for taking the census in California, etc., increased. of the Interior be, and he is hereby, authorized to increase the compensation allowed the marshals or agents, and their assistants, for taking the seventh census in California, Oregon, Utah, and New Mexico, so as to secure the prompt and faithful execution of the work.
+Owners not liable for damage by fire not caused by their neglect.
 
-Compensation for taking the census in California, etc., increased.
+Parties may vary their liabilities by contract.
 
-And be it further enacted, That in enumerating persons residing Persons removed from any State or Territory of United States prior to June 1, 1850, and residing in California, etc., to be enumerated. in California, Oregon, Utah, and New Mexico, the several assistant marshals or agents shall include those who may have removed from their residence in any State or Territory of the United States prior to the first day of June, one thousand eight hundred and fifty, and settled subsequent to that date in either of the said countries.
+And be it further enacted, That if any shipper or shippers Owners not liable for certain valuable articles, unless notice is given, &c. of platina, gold, gold dust, silver, bullion, or other precious metals, coins, jewelry, bills of any bank or public body, diamonds or other precious stones, shall lade the same on board of any ship or vessel, without, at the time of such lading, giving to the master, agent, owner or owners of the ship or vessel receiving the same, a note in writing of the true character and value thereof, and have the same entered on the bill of lading therefor, the master and owner or owners of the said vessel shall not be liable, as carriers thereof, in any form or manner. Nor shall any such master or owners be liable for any such valuable Limit of liability in case of such notice. goods beyond the value and according to the character thereof so notified and entered.
 
-Persons removed from any State or Territory of United States prior to June 1, 1850, and residing in California, etc., to be enumerated.
+Owners not liable for certain valuable articles, unless notice is given, &c.
 
-And be it further enacted, That each assistant marshal or agent shall be paid for making out and returning complete copies of Compensation for making complete copies of census returns.1850, ch. 11. the original census returns, as required in the eleventh section of the act to which this is a supplement, eight cents for each page of the two copies of the original census returns required to be furnished by the eleventh section of the act to which this is a supplement.
+Limit of liability in case of such notice.
 
-Compensation for making complete copies of census returns.
+And be it further enacted, That the liability of the owner Liability of owners for certain losses not to exceed the value of their interest in the vessel. or owners of any ship or vessel, for any embezzlement, loss, or destruction, by the master, officers, mariners, passengers, or any other person or persons, of any property, goods, or merchandize, shipped or put on board of such ship or vessel, or for any loss, damage, or injury by collision, or for any act, matter, or thing, loss, damage, or forfeiture, done, occasioned, or incurred, without the privity or knowledge of such owner or owners, shall in no case exceed the amount or value of the interest of such owner or owners respectively, in such ship or vessel, and her freight then pending.
 
-1850, ch. 11.
+Liability of owners for certain losses not to exceed the value of their interest in the vessel.
 
-And be it further enacted, That in any of the districts of the United States where causes beyond the control of the marshal shall have tended to delay the taking of the census, so that the same could not be taken, and return thereof made, within the time prescribed by Extension of time granted.1850, ch. 11.Proviso. the act of twenty-third May, the Secretary of the Interior may, if he sees proper, extend the time to any day not later than the first January, eighteen hundred and fifty-one: Provided, That the said Secretary may extend the time for completing the census in California, Oregon, Utah, and New Mexico, to such time as, in his discretion, may be deemed advisable.
+And be it further enacted, That if any such embezzlement, 636THIRTY-FIRST CONGRESS. Sess. II. Ch. 44. 1851. loss, or destruction, shall be suffered by several freighters or owners of Proceedings where there are several shippers, and the loss exceeds the value of the ship and her freight. goods, wares, or merchandize, or any property whatever, on the same voyage, and the whole value of the ship or vessel, and her freight for the voyage, shall not be sufficient to make compensation to each of them, they shall receive compensation from the owner or owners of the ship or vessel, in proportion to their respective losses; and for that purpose the said freighters and owners of the property, and the owner or owners of the ship or vessel, or any of them, may take the appropriate proceedings in any court, for the purpose of apportioning the sum for which the owner or owners of the ship or vessel may be liable amongst the parties entitled thereto. And it shall be deemed a sufficient Owner may abandon his interest to a trustee appointed by court for the benefit of the losers. compliance with the requirements of this act, on the part of such owner or owners, if he or they shall transfer his or their interest in such vessel and freight, for the benefit of such claimants, to a trustee, to be appointed by any court of competent jurisdiction, to act as such trustee for the person or persons who may prove to be legally entitled thereto, from and after which transfer, all claims and proceedings against the owner or owners shall cease.
 
-Extension of time granted.
+Proceedings where there are several shippers, and the loss exceeds the value of the ship and her freight.
 
-1850, ch. 11.
+Owner may abandon his interest to a trustee appointed by court for the benefit of the losers.
 
-Proviso.
+And be it further enacted, That the charterer or charterers Charterers, in certain cases, to be deemed the owners. of any ship or vessel, in case he or they shall man, victual and navigate such vessel at his or their own expense, or by his or their own procurement, shall be deemed the owner or owners of such vessel within the meaning of this act; and such ship or vessel, when so chartered, shall be liable in the same manner as if navigated by the owner or owners thereof.
 
-Approved, August 30, 1850.
+Charterers, in certain cases, to be deemed the owners.
+
+And be it further enacted, That nothing in the preceding Remedies against masters, &c., for misconduct, &c., not taken away. sections shall be construed to take away or affect the remedy to which any party may be entitled, against the master, officers, or mariners, for or on account of any embezzlement, injury, loss, or destruction of goods, wares, merchandize, or other property, put on board any ship or vessel, or on account of any negligence, fraud, or other malversation of such master, officers, or mariners, respectively, nor shall any thing herein contained lessen or take away any responsibility to which any master or mariner of any ship or vessel may now by law be liable, notwithstanding such master or mariner may be an owner or part owner of the ship or vessel.
+
+Remedies against masters, &c., for misconduct, &c., not taken away.
+
+That any person or persons shipping Penalty for shipping oil of vitriol, &c., without giving notice. oil of vitriol, unslacked lime, inflammable matches, or gunpowder, in a ship or vessel taking cargo for divers persons on freight, without delivering, at the time of shipment, a note in writing, expressing the nature and character of such merchandize, to the master, mate, officer, or person in charge of the lading of the ship or vessel, shall forfeit to the United States one thousand dollars.
+
+Penalty for shipping oil of vitriol, &c., without giving notice.
+
+This act shall not apply to the owner or owners of any canal boat, Act not to apply to canal boats, &c., or to vessels employed in river navigation. barge, or lighter, or to any vessel of any description whatsoever, used in rivers or inland navigation.
+
+Act not to apply to canal boats, &c., or to vessels employed in river navigation.
+
+Approved, March 3, 1851.
