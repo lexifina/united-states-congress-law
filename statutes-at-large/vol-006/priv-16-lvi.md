@@ -1,11 +1,13 @@
 ## An Act
 
-or passing to the credit of Nathaniel Mien certain moneys by him disbursed in the public service.
+for the relief of Abraham E. Boutwell and David Pearson.
 
-March 3, 1821.
+March 3, 1835.
 
-That the accounting officers of the treasury department be, and are hereby, directed, in the settlement of the accountsCredit allowed for certain moneys disbursed by him to the militia. of Nathaniel Allen, late district paymaster of the militia in the state of New York, to pass to his credit all such sums of money as shall appear to have been by him disbursed in payments to the said militia, for clothing, in obedience to orders received from his commanding officers.
+Certain names to be placed on pension roll.
 
-Credit allowed for certain moneys disbursed by him to the militia.
+That the Secretary of War be, and he hereby is, authorized, directed, and empowered to place the names of the following persons on the invalid pension roll of the United States, that is to say:
 
-Approved, March 3, 1821.
+Abraham E. Boutwell, at the rate of six dollars per month, commencing on the first day of January, eighteen hundred and thirty-four, and that he pay him at that rate during his natural life; and David Pearson, at the rate of five dollars and thirty-three cents per month, commencing on the. first day of January, eighteen hundred and thirty-four, and that he pay him at that rate during his natural life.
+
+Approved, March 3, 1835.
