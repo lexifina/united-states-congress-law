@@ -1,11 +1,19 @@
 ## An Act
 
-for the relief of William P. Zantzinger, Purser in the Navy of the United States.
+for the relief of James Tilford.
 
-Jan. 27, 1835.
+Feb. 17, 1836.
 
-That the proper accounting officers of the treasury department, be and they hereby are, authorized and required toAllowance to him on account of loss on ship stores. allow to said Zantzinger, on settlement of his account, an additional credit of two thousand five hundred and seventy dollars and seventy-six cents, being the difference between the cost of certain purser’s stores left on the hands of said Zantzinger on the fourth of October, one thousand eight hundred and twenty-nine, when he was suspended from duty on board the United States ship Natchez, and the net amount of sales of the same stores at Norfolk, after the arrival of said ship at that port.
+That the Third Auditor of the Treasury be, and Claim to be settled for property destroyed.is hereby, authorized to settle the claim of James Tilford on the United States, in his individual and representative character, in the same manner as if said claim had been presented, and remained, on the ninth day of April, one thousand eight hundred and eighteen, unsettled on the files of the office of Commissioner of Claims, established by virtue of the Act of April 9, 1816, ch. 40.act entitled “An act to authorize the payment of property lost, captured, or destroyed by the enemy, while in the military service of the United Act of March 3, 1817, ch. 110.States, and for other purposes/’ passed ninth April, one thousand eight hundred and sixteen, and the act amendatory thereof, passed third March, one thousand eight hundred and seventeen.
 
-Allowance to him on account of loss on ship stores.
+Claim to be settled for property destroyed.
 
-Approved, January 27, 1835.
+Act of April 9, 1816, ch. 40.
+
+Act of March 3, 1817, ch. 110.
+
+Appropriation.
+
+And be it further enacted, That whatever sum of money shall be found to be due and owing from the United States to the said James Tilford, on the liquidation of his claims thereon, shall be paid out of any money in the treasury not otherwise appropriated.
+
+Approved, February 17, 1836.
