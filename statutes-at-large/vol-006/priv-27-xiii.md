@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Margaret Barnes, widow of Elijah Barnes.
+for the relief of Isaac and Thomas S. Winslow.
 
-March 19, 1842.
+January 20, 1843.
 
-That the Secretary of War cause the name of Margaret Barnes, widow of Elijah Barnes, a soldier of the revolution,To be placed on pension roll. Act of July 4, 1836, ch. 362. to be entered on the pension roll, in conformity to the act of Congress of July fourth, eighteen hundred and thirty-six, and pay her at the rate of twenty dollars per annum, commencing on the fourth day of March, eighteen hundred and thirty-one, as is required in other cases by the provisions of the aforesaid act.
+That the collector of the port of New York be,To be indemnified for duties exacted on certain gin. and he is hereby, required to pay to Isaac and Thomas S. Winslow seven hundred and fifty-four dollars and ninety-one cents, to indemnify them for duties exacted from them upon a quantity of gin which was improperly landed by the custom-house officers, from the brig Amphitrite, on the first day of June, eighteen hundred and thirty-seven, at the port of New York, and which was destroyed by fire a few hours thereafter, before the same was entered at the custom-house, and while in the custody of said officers, and upon which the insurance against loss by fire was prevented by the irregular conduct of said officers.
 
-To be placed on pension roll. Act of July 4, 1836, ch. 362.
+To be indemnified for duties exacted on certain gin.
 
-Approved, March 19, 1842.
+Approved, January 20, 1843.
