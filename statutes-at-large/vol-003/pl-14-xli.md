@@ -1,13 +1,13 @@
 ## An Act
 
-to repeal the act, entitled “An act to provide additional revenues for defraying the expenses of government and maintaining the public credit, by laying duties on household furniture and on gold and silver watches.
+to provide for furnishing the house of the President of the United States.
 
-April 9, 1816.
+March 3, 1817.
 
-So much of the act of Jan. 18, 1815, as lays duties on household furniture, and on watches, &c. repealed.
+[Obsolete.]
 
-Act of Jan. 18, 1815, ch. 23.
+Decayed furniture to be sold, and the proceeds and 20,000 dolls. additional appropriated for furnishing the President’s house anew.
 
-That so much of the act, entitled “An act to provide additional revenue for defraying the expenses of government and maintaining the public credit, by laying duties on household furniture and on gold and silver watches,” as lays a duty on household furniture, and on watches kept for use, in the year one thousand eight hundred and sixteen, and in succeeding years, shall be, and the same is hereby, repealed.
+That after the third day of March, one thousand eight hundred and seventeen, the President of the United States be, and he is hereby, authorized and empowered, to cause to be sold such articles furnished by the United States for the President’s household, as may be decayed, out of repair, or unfit for use; and that the proceeds of sales, and so much of a sum not exceeding twenty thousand dollars, in addition thereto, out of any money in the treasury not otherwise appropriated, as the President of the United States may judge necessary, be, and hereby are, appropriated for the accommodation of 363FOURTEENTH CONGRESS. Sess. II. Ch. 42, 43, 44. 1817. the household of the President, to be laid out and expended for such articles of furniture as he shall direct.
 
-Approved, April 9, 1816.
+Approved, March 3, 1817.
