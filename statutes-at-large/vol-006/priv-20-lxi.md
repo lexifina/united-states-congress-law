@@ -1,13 +1,11 @@
 ## An Act
 
-for the benefit of John B. Dupuis.
+for the relief of the representatives of James A. Harper, deceased.
 
-May 19, 1828.
+March 3, 1829.
 
-That a location of a Madrid certificate, made on the twenty-second day of April, in the year one thousand eight hundredLocation of a Madrid certificate for land confirmed. and twenty-three, for six hundred and forty acres, in the state of Missouri, being the south-west quarter of section twenty-two, the north-east quarter of section twenty-eight, and the northern half of section twenty-seven, in township fifty-two north, range seventeen west, in the name of John B. Dupuis, be, and the same is hereby, confirmed, and that a patent for the same shall issue to the said John B. Dupuis, upon the presentation of a plat and certificate of the survey thereof, at the proper office: Provided, however, That it shall operate as a relinquishmentProviso. only on the part of the United States.
+That the Secretary of the Treasury pay, to the legal representatives of James A. Harper, deceased, out of any moneyPayment for money expended in recruiting service. not otherwise appropriated, the sum of two hundred fifty-two dollars and ninety-three cents, for money expended by the said Harper, in the recruiting service of the United States during the late war, and which is now due to said representatives, as it appears by a statement from the treasury department.
 
-Location of a Madrid certificate for land confirmed.
+Payment for money expended in recruiting service.
 
-Proviso.
-
-Approved, May 19, 1828.
+Approved, March 3, 1829.
