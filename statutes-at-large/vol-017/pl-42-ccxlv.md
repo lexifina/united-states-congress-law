@@ -1,11 +1,15 @@
 ## An Act
 
-conferring upon the Court of Claims Pouter to hear and determine the Claim of J. W. Parish and Company for Damages for the alleged Violation of their Contract with the United States for the Delivery of Ice.
+to regulate the Taking of Testimony in certain Cases.
 
-May 31, 1872.
+March 3, 1873.
 
-That authority is hereby given Court of claims may hear and determine claim of J. W. Parish and company.to J. W. Parish and Company to commence a suit against the United States in the court of claims for the recovery of such damages as shall appear to have been sustained by them by reason of the alleged violation by agents of the United States of the contract entered into on the fifth day of March, eighteen hundred and sixty-three, by and between Henry Johnson, medical storekeeper United States army, and acting medical purveyor, and the said J. W. Parish and Company, for the delivery by said firm of the whole amount of ice required to be consumed at Nashville, Saint Louis, Cairo, and Memphis during the remainder of that year; and said court is hereby invested with full power arid authority to hear and determine the validity of said claim, and the amount, if any, of the damages of said J. W. Parish and Company, resulting solely from the violation of the contract, in the refusal of the government to receive the entire thirty thousand tons named in said contract.
+Witnesses not compelled to appear or testify before commissioner to take testimony, under letters rogatory from foreign court, when, &c., except, &c.;
 
-Court of claims may hear and determine claim of J. W. Parish and company.
+That no witness shall be compelled to appear or to testify before any commissioner or officer appointed to take testimony under letters rogatory, issued or to lie issued from any court in any foreign country, in any suit or proceeding in which the government of such foreign country shall be a party of record or in interest, except for the purpose of answering specific written interrogatories issued with and accompanying such letters rogatory, and addressed to such witness. Provided, That when counsel for all the parties attend the examination, they may consent that questions in addition to those accompanying the letters rogatory may be put to the witness, unless the letters rogatory exclude such additional interrogatories.
 
-Approved, May 31, 1872.
+That no witness shall be required, on such examination, or anynor to make disclosures tending to criminate themselves. other under letters rogatory, to make any disclosure or discovery which shall tend to criminate him either under the laws of the State or Territory within which such examination is had, or any other, or any foreign State.
+
+nor to make disclosures tending to criminate themselves.
+
+Approved, March 3, 1873.
