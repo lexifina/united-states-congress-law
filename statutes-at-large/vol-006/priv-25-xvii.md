@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Albion T. Crow.
+for the relief of Elisha Town.
 
-March 2, 1838.
+Feb. 6, 1839.
 
-That the Secretary of the Treasury pay to Albion T. Crow,Payment for property destroyed. out of any money not otherwise appropriated, three hundred and fifteen dollars twenty cents, the value of a stable occupied by the mounted Illinois volunteers while in the military service of the United States, in July, eighteen hundred and thirty-two, by order of Colonel Strode, and accidentally burnt while in said occupation, and in consequence thereof.
+That the Secretary of the Treasury be, and he hereby is, directed to pay to Elisha Town, out of any money in the An over-payment by him to be refunded.treasury not otherwise appropriated, the sum of thirty dollars, being the amount of an over-payment, made by him into the treasury, for a patent for his improved crane stove.
 
-Payment for property destroyed.
+An over-payment by him to be refunded.
 
-Approved, March 2, 1838.
+Approved, February 6, 1839.
