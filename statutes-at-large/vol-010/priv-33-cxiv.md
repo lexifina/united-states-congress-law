@@ -1,17 +1,13 @@
 ## An Act
 
-for the Relief of John W. Killy.
+for the Relief of Zachariah Lawrence, of Ohio.
 
-July 27, 1854.
+Feb. 17, 1855.
 
-That the Postmaster-General be, and he is hereby, authorized and directed to have the accounts John W. Kelly’s account for carrying the mail, to be settled at the contract price.of John W. Kelly, late a contractor on route number three thousand five hundred and forty, from Bainbridge, Georgia, to Apalachicola, Florida, audited and settled by the proper accounting officers, and to allow the said John W. Kelly the contract price stipulated to be paid him, to wit: the sum of two thousand four hundred dollars per annum, from the first September, eighteen hundred and fifty-two, to the thirtieth of June, eighteen hundred and fifty-five, the day on which his contract would have expired, deducting therefrom the payments heretofore made the said John W. Kelly on account thereof; and the sum when so ascertained Received in full of all claim of damages for breach of contract.and paid shall be in full of all claims which the said John W. Kelly may have for damages in consequence of the annulment of his said contract on the twenty-first day of February, eighteen hundred and fifty-three, by the Post-Office Department.
+Zachariah Lawrence to be paid $2,645.40 for prize money for capture of the Venture.
 
-John W. Kelly’s account for carrying the mail, to be settled at the contract price.
+That there be paid to Zachariah Lawrence, of Morgan county, in the State of Ohio, out of any money in the treasury not otherwise appropriated, the sum of twenty-six hundred and forty-five dollars and forty cents, his portion of the prize money for capturing and taking into the port of Passamaquoddy, in eighteen hundred Payment to others on proof of claim.and thirteen, the British sloop “Venture.” And there shall be paid to each of the other persons composing the boat’s crew, severally, or to their legal representatives, the sum of thirteen hundred and twenty-two dollars and seventy cents, as the share of each in the capture of the said sloop “Venture,” on satisfactory proof being made to the Secretary of the Treasury of their being such persons, or their legal representatives.
 
-Received in full of all claim of damages for breach of contract.
+Payment to others on proof of claim.
 
-And be it further enacted, That the amount ascertained to be Appropriation.due the said John W. Kelly be paid out of any money in the treasury not otherwise appropriated.
-
-Appropriation.
-
-Approved, July 27, 1854.
+Approved, February 17, 1855.
