@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Daniel Davis.
+for the relief of John Whitsitt.
 
-March 28, 1838.
+March 2, 1839.
 
-That the Secretary of the Treasury pay to Daniel Davis, out of any money not otherwise appropriated, fifty-five dollars, Payment for a mare lost.the value of a mare he lost when in the military service of the United States, by reason of his being dismounted and separated from her, by order of bis commanding company officer.
+That John Whitsitt be, and he is hereby, authorized to enter at private sale, at the minimum price of the public lands, the north-east quarter of section four, in township fifty north ofAuthorized to enter land at private sale. the base line, of range twenty-five west of the filth principal meridian; and that such sum as has heretofore been paid on said quarter section, and forfeited, be deducted from the amount of purchase money.
 
-Payment for a mare lost.
+Authorized to enter land at private sale.
 
-Approved, March 28, 1838.
+Approved, March 2, 1839.
