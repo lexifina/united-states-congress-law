@@ -1,13 +1,11 @@
 ## An Act
 
-to amend the Act of third March, eighteen hundred and sixty jive, providing for the Construction of certain Wagon Roads in Dakota Territory.
+to provide for the Execution of Judgments in Capital Cases.
 
-July 13, 1868.
+March 3, 1869.
 
-That1865, ch. 99. Vol. xiii. p. 516.Unexpended balance to be used to complete bridge over the Dakota river, &c. so much of the unexpended balance of an appropriation made March third, eighteen hundred and sixty-five, for the construction of certain wagon roads in the Territory of Dakota, as shall not exceed the sum of six thousand five hundred dollars, be, and the same is hereby, applied to the completion of the bridge over the Dakota river, on the line of the government road leading90FORTIETH CONGRESS. Sess. II. Ch. 142, 143. 1868. from Sioux City, in the State of Iowa, to the mouth of the Cheyenne river, in Dakota Territory.
+Judgments in capital cases in courts of the United States, how to be executed.
 
-1865, ch. 99. Vol. xiii. p. 516.
+That whenever a judgment of death has been, or shall hereafter be, rendered in any court of the United States, and the case has been, or shall hereafter be, carried to the Supreme Court of the United States by appeal or writ of error, in pursuance of law, it shall be the duty of the court rendering such judgment, by order of court, to postpone the execution thereof from time to time and from term to term until the mandate of the Supreme Court in such case shall have been received and entered upon the records of the lower court; and in case such judgment is affirmed by the Supreme Court, it shall be the duty of the court rendering the original judgment to appoint a day for the execution thereof; and in case of reversal by the Supreme Court, such further proceedings shall be had in the lower court as the Supreme Court may direct.
 
-Unexpended balance to be used to complete bridge over the Dakota river, &c.
-
-Approved, July 13, 1868.
+Approved, March 3, 1869.
