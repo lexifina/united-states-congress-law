@@ -1,13 +1,15 @@
 ## An Act
 
-for the relief of James Wolcott, and Mary his wife, of the State of Ohio.
+for the relief of Polly Bell, alias Polly Collins.
 
-May 18, 1826.
+March 2, 1827.
 
-That the Secretary of the Treasury be, and hePayment to them in full satisfaction for a tract of land sold by mistake. is hereby, authorized and required to pay, out of any money in the treasury not otherwise appropriated, unto James Wolcott, and Mary his wife, of the state of Ohio, late Mary Wells, a half blooded Indian, of the Miami nation, the sum of nineteen hundred and twenty dollars, in lieu of, and in full satisfaction for, a section of land, which was reserved to her by the treaty held at St. Mary’s in the state of Ohio, on the sixth of October, one thousand eight hundred and eighteen, between the United States and the Miami nation of Indians, and which is described in said treaty, as “lying at the mouth of Stony Creek, on the south-east side of the Wabash river, the centre of which was to be at the mouth of said creek, running with the meanders thereof, up and down said river, one half mile, and thence back, for quantity:” about two hundred acres of 344 NINETEENTH CONGRESS. Sess. I. Ch . 69, 70, 71. 1826. which said section of land has since been sold, by mistake of the officers of the Government of the United States, at the Land Office at Crawfordsville, Proviso.in the state of Indiana: Provided, however, That, before the payment of the said sum of nineteen hundred and twenty dollars, or any part thereof, to the said James Wolcott, and Mary his wife, they shall execute a release, conveying all their interest in and to said section of land to the United States, which they shall deposit with the Commissioner of the General Land Office.
+That Polly Bell, otherwise called Polly Collins, or, in case of her decease, her legal representative, be, and hereby is, authorizedMay enter a section of land in Mississippi. to enter with the Register of the Land Office for the Choctaw District, in the state of Mississippi, one section of land, in said district, of any lands within the same, which have not been offered at public sale: Provided, That the said Polly Bell, otherwise Polly Collins, shallProviso. release to the Governor of the state of Mississippi, for the use and benefit of a seminary of learning, all her right, title, and interest, in section numbered thirty-two, of township nine, and range four west, in said Choctaw District, which section has been heretofore entered by the Governor of said state for the use aforesaid: And provided, also, ThatProviso. the said Polly Bell, otherwise Polly Collins, actually resided upon the 362 NINETEENTH CONGRESS. Sess. II. Ch. 69, 70, 71, 72. 1827. said section of land upon the day the same was entered by the Governor of said state with the Register of the Land Office.
 
-Payment to them in full satisfaction for a tract of land sold by mistake.
+May enter a section of land in Mississippi.
 
 Proviso.
 
-Approved, May 18, 1826.
+Proviso.
+
+Approved, March 2, 1827.
