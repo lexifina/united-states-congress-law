@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of B. O. Tayloe.
+for the Relief of John Savage.
 
-Aug. 12, 1848.
+March 3, 1849.
 
-The claims of B. O. Tayloe referred to the Solicitor of the Treasury to ascertain whether the buildings rented by him to the Post-Office Department were returned to him “in a good and tenant able condition;” if not, to pay him the amount of damage sustained.
+A pension of $4 per month allowed John Savage.
 
-That the claims of B. O. Tayloe, as set forth in the report of the Committee of Claims of the House of Representatives of July twenty-four, eighteen hundred and forty-six, be referred to the Solicitor of the Treasury to ascertain, from the proof to be submitted by said Tayloe and by the government, whether the buildings were returned to B. O. Tayloe by the Post-Office Department “in a good and tenantable condition;” and if not, to ascertain the amount of damage sustained by said B. O. Tayloe, and the amount so ascertained to have been sustained by said B. O. Tayloe (if any) the Secretary of the Treasury is hereby directed to pay out of any moneys in the treasury not otherwise appropriated.
+That the name of John Savage, a soldier in the army during the war with Great Britain, be placed on the roll of invalid pensioners, at the rate of four dollars a month, commencing on the first day of January, one thousand eight hundred and forty-eight, to continue during his natural life.
 
-Approved, August 12, 1848.
+Approved, March 3, 1849.
