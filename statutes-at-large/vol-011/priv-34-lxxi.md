@@ -1,33 +1,11 @@
 ## An Act
 
-for the Relief of the. Owners and Sharesmen of the Fishing Schooners Wanderer, Mary, Olive Branch, Two Brothers, and Brothers.
+for the Relief of Jesse Morrison, of Illinois.
 
-July 30, 1856.
+March 2, 1857.
 
-Payment of certain fishing bounties.
+That there be paid to Jesse $500 to be paid to Jesse Morrison.Morrison, of Illinois, the sum of five hundred dollars, out of any money in the treasury not otherwise appropriated, the same being in full for damage in being dispossessed of his storehouse at Fort Jackson, Michigan Terri-504THIRTY-FOURTH CONGRESS. Sess. III. Ch. 72, 73, 74, 75, 76. 1857.tory, for use of the United States military force, and for rent of the said storehouse by the government during the Black Hawk war.
 
-To theOwners of the Sch. Wanderer, of Bristol. owners of the schooner Wanderer, of Bristol, Maine, one hundred and thirty-six dollars, as bounty for eighteen hundred and forty-eight.
+$500 to be paid to Jesse Morrison.
 
-Owners of the Sch. Wanderer, of Bristol.
-
-To theSch. Mary, of Brooksville. owners of the schooner Mary, of Brooksville, Maine, one hundred and thirty-seven dollars and eighty-one cents, as bounty for eighteen hundred and fifty-two.
-
-Sch. Mary, of Brooksville.
-
-To theSch. Olive Branch, of Sedgewick, Me. owners of the schooner Olive Branch, of Sedge wick, Maine, one hundred and fifty-four dollars and ninety cents, as bounty for eighteen hundred and fifty-two.
-
-Sch. Olive Branch, of Sedgewick, Me.
-
-To theSch. Two Brothers, of Sedgewick, Me. owners of the schooner Two Brothers, of Sedgewick, Maine, one hundred and twenty-six dollars and thirty-five cents, as bounty for eighteen hundred and fifty-two.
-
-Sch. Two Brothers, of Sedgewick, Me.
-
-To theSch. Brothers, of Lyme, Conn. schooner Brothers, of Lyme, Connecticut, three hundred and sixty dollars, as bounty for eighteen hundred and fifty-three.
-
-Sch. Brothers, of Lyme, Conn.
-
-SaidSaid amounts how to be divided. sums to be divided among the owners and sharesmen of said schooners, respectively, as now provided by existing laws.
-
-Said amounts how to be divided.
-
-Approved, July 30, 1856.
+Approved, March 2, 1857.
