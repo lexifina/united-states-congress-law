@@ -1,21 +1,45 @@
 ## An Act
 
-for the better Organization of the Marine Corps.
+making Appropriations for the Support of the Military Academy for the Year ending the thirtieth of June, eighteen hundred and sixty-three.
 
-July 25, 1861.
+February 10, 1862
 
-That, from and after (he passage of this act, the United States Marine Corps shall consist of the following officers, non-commissioned officers, musicians, and privates, viz.: OneMarine Corps to consist of, &c. colonel commandant, one colonel, two lieutenant-colonels, four majors, one adjutant and inspector, one paymaster, one quartermaster, two assistant quartermasters, twenty captains, thirty first lieutenants, thirty second lieutenants, one sergeant-major, one quartermaster-sergeant, one drum-major, one principal musician, two hundred sergeants, two hundred and twenty corporals, thirty musicians for band, sixty drummers, sixty lifers, and twenty-five hundred privates.
+That the following sums be,Military Academy appropriation. and the same are hereby appropriated, out of any money in the Treasury not otherwise appropriated, for the support of the Military Academy for the year ending the thirtieth of June, eighteen hundred and sixty-three;—
 
-Marine Corps to consist of, &c.
+Military Academy appropriation.
 
-And be it further enacted, Thai the commissions of the officersCommissions of present officers not vacated. now in the marine corps shall not be vacated by this act; and that the President of the United States may, during die recess of the Senate, first by promotions, and then by selections, appoint the officers hereby authorized,Appointments. which appointments shall be submitted to the Senate, at their next session, for their advice and consent.
+For pay of officers, instructors, cadets, and musicians, one hundredPay, &c. thousand dollars.
 
-Commissions of present officers not vacated.
+Pay, &c.
 
-Appointments.
+For commutation of subsistence, four thousand one hundred and sixty-one dollars.
 
-And be it further enacted, That the appointment of commissionedOfficers appointed to be between 20 and 25 years of age, and to be examined. officers to be made under the provisions of this act shall be of persons between the ages of twenty and twenty-five years, and [they] shall be subjected, under the direction of the Secretary of the Navy, to an examination as to their qualifications for the service to which they are to be appointed.
+For forage for officers’ horses, one thousand four hundred and forty dollars.
 
-Officers appointed to be between 20 and 25 years of age, and to be examined.
+For pay in lieu of clothing to officers’ servants, sixty dollars.
 
-Approved, July 25, 1861.
+For current and ordinary expenses, as follows: repairs and improvements, fuel and apparatus, forage, postage, stationery, transportation, printing, clerks, miscellaneous and incidental expenses, and departments of instruction, thirty-five thousand dollars.
+
+For gradual increase and expense of library, one thousand dollars.
+
+For expenses of the board of visitors, one thousand five hundred dollars.
+
+For forage of artillery and cavalry horses, five thousand dollars.
+
+For supplying horses for artillery and cavalry practice, one thousand dollars.
+
+For repairs of officers’ quarters, one thousand five hundred dollars.
+
+For targets and batteries for artillery exercise, one hundred and fifty dollars.
+
+For furniture for hospital for "cadets, one hundred dollars.
+
+For annual repairs of gas pipes and retorts, three hundred dollars.
+
+For warming apparatus for academie and other buildings, three thousand dollars.
+
+For kitchen of cadets’ mess hall, one thousand dollars.
+
+For latrines at cadets’ camp ground, one thousand dollars.
+
+Approved, February 10, 1862.
