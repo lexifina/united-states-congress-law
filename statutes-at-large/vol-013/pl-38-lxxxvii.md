@@ -1,119 +1,113 @@
 ## An Act
 
-to establish a Postal Money-Order System.
+further to amend an Act entitled “An Act for the Collection of direct Tares in the insurrectionary Districts within the United States, and for other Purposes,” approved fine seven, eighteen hundred and sixty-two.
 
-May 17, 1864.
+March 3, 1865.
 
-1865, ch. 89, § 11.Post, p. 508.Money-order offices established at designated post-offices.That to promote public convenience, and to insure greater security in the transfer of money through the United States mails, the Postmaster-General is hereby authorized to establish, under such rules and regulations as he may find expedient and necessary, a uniform money-order system at all post-offices which he may deem suitable therefor, and which shall be designated and known as “Money-Order Offices;” and Orders for money may be issued.it shall be the duty of the deputy post-master at every money-order office to issue, in such manner and form as the Postmaster-General may prescribe, an order for a sum Notice to drawee.of money payable by the deputy postmaster of any other money-order office which the person applying therefor may select; and the deputy postmaster who issues such Amount of order and fees to be first deposited.order shall be required to send through the mails, without delay, to the deputy postmaster on whom it is drawn, due notice thereof, and he shall not deliver such order to the applicant therefor until the latter shall first have deposited with him the amount of money for which such order is drawn, together with the proper charge or fee Penalty.therefor, as hereinafter provided. And it shall not be lawful for any deputy post-master to issue a money-order on any other deputy postmaster without having previously received the money therefor; and any person who shall violate this provision shall be deemed guilty of misdemeanor, and on conviction thereof shall be fined in any sum not less than fifty nor more than five hundred dollars.
+1862, ch. 98.
 
-1865, ch. 89, § 11.
+Vol. xii. p. 422
 
-Post, p. 508.
+That in any case in which a sale Tax commissioners, after sale of lands, &c., and certificate, may issue writ to put purchaser in possession.of lands or tenements has been or shall be made by a board of tax commissioners, appointed pursuant to the act of which this is an amendment, and a certificate of sale issued by the board to the purchaser or purchas ers of said lands or tenements, it shall and may be lawful for the tax com missioners to issue, in such form as the Secretary of the Treasury shall prescribe, a writ, directed to the marshal of the district in which said lauds or tenements are situated, commanding him to put the said purchaser or purchasers forthwith into possession of the said lands or tenements, and to make return of his proceedings under the said writ within thirty days to Return.the commissioners, who shall keep a record of their proceedings iu the matter, and who may, in case of any failure on the part of the said marshal Alias and pluries writs. If marshal is unable to execute writ, who may do so.to execute the first writ, issue alias and plurals writs, os the circumstances] may to [them] seem to require. In case the marshal of the district shall be unable, either by himself or by deputy, to execute such writ, or to case there shall be no marshal of the United States within the said district at the time of the issuing of said writ, the same may be executed and returned by any fit person, to be specially appointed by the said board of tax commissioners for the purpose, which appointment shall be in writing and indorsed in the said writ: Provided, That where the lands or Issuing ot writ to be suspended if lands are occupied by the United States. Purchasers to receive rent.tenements so sold shall, at the time of such sale, be occupied by the United States authorities for hospital or other purposes, the issuing of such writ shall be suspended during such occupancy, and the purchaser or purchasers of such lands or tenements shall be entitled to and receive such rent or compensation for the use of such lands or tenements as the Secretary of the Treasury, under regulations prescribed by him, shall order or direct.
 
-Money-order offices established at designated post-offices.
+Tax commissioners, after sale of lands, &c., and certificate, may issue writ to put purchaser in possession.
 
-Orders for money may be issued.
+Return.
 
-Notice to drawee.
+Alias and pluries writs.
 
-Amount of order and fees to be first deposited.
+If marshal is unable to execute writ, who may do so.
 
-Penalty.
+Issuing ot writ to be suspended if lands are occupied by the United States.
 
-And be it further enacted, Order to be written on a prepared blank form.That a money-order shall not be valid or payable unless it be drawn on a printed or engraved form, which shall be furnished to the money-order offices by the Postmaster-General; and it shall be the duty of the latter to Applications,supply such offices also with the blank forms of application for money-orders, one of which the deputy postmaster shall hand to each applicant for a money-order, who shall be required to enter, or cause to be entered, therein his own name and the name and address of the to be filed and preserved.party to whom the order is to be paid, together with the amount thereof and the date of application. and all such applications, when filled up and delivered to the deputy postmaster, shall be preserved on file at his office for such length of time as the Postmaster-General may prescribe.
+Purchasers to receive rent.
 
-Order to be written on a prepared blank form.
+And be it further enacted, That after the time allowed for the Patents when to issue for the lands purchased.redemption of any lands or tenements which have been or shall be sold by a board of tax commissioners shall have passed, and after the purchase money shall have been fully paid, the President is authorized and required to cause a patent or patents to be issued to any such person as may be the bona fide purchaser, owner, assignee, or transferee of such lands or tene ments under and by virtue of any certificates of sale, or under and by virtue of any assignment or transfer of such certificate: Provided, That Proviso.in case of an assignment or transfer of a certificate of sale, the person applying for such patent shall give satisfactory proof to the commissioner of the general land-office of the preceding transfers or assignments.
 
-Applications,
-
-to be filed and preserved.
-
-And be it further enacted, Orders not to be issued for less than $1 nor more than $30.Fees for orders.That no money-order shall be issued for any sum less than one or more than thirty dollars; and all per-sons who receive money-orders shall be required to pay therefor the fol-lowing charges or fees, viz: For an order for one dollar, or for any larger sum. but not exceeding fen dollars, a fee of ten cents shall be charged and exacted by the postmaster giving such order; for an order of more titan ten and not exceeding twenty dollars, the charge shall be fifteen cents; and for every order exceeding twenty dollars a fee of twenty cents shall be charged.
-
-Orders not to be issued for less than $1 nor more than $30.
-
-Fees for orders.
-
-And be it further enacted, Orders may be changed, when, &c.That if the purchaser of a money-order, from having made an error in stating the name of the office of payment, or the name of the payee, or for other reasons, be desirous that the said money-order be modified or changed, it Amount when repaid.shall be the duty of the deputy postmaster from whom he received it to take back, at his request, the first order, and issue another in lieu thereof, for which a new fee shall be charged and exacted; and it shall also be the duty of a deputy postmaster to repay the amount of any money-order to the person who obtained it. if the latter apply for such repayment and return the money-order; but the charge or tee paid therefor shall not in any case be refunded.
-
-Orders may be changed, when, &c.
-
-Amount when repaid.
-
-And be it further enacted, Order to be presented for payment in ninety days.That if any money-order be not presented to the deputy postmaster on whom it is drawn within ninety days after its date, it shall not be valid or payable; but the Postmaster-General shall be, and he is hereby, authorized, on application of the 77payee of such money-order, to cause, a new order in lieu thereof to be issued in his favor, for which a second fee shall be exacted. And the Postmaster-General is further authorized, whenever a money-order shall have been lost, to cause a duplicate thereof to be issued, for which a second fee shall be paid on application of the remitter or of theDuplicate order to issue in case of loss.Oath. payee of such order, provided the party losing the original shall furnish a statement, under oath or affirmation, setting forth the loss or destruction there-of and a certificate from the postmaster by whom it was payable that it had not been paid, and that it would not thereafter be paid.
-
-Order to be presented for payment in ninety days.
-
-Duplicate order to issue in case of loss.
-
-Oath.
-
-And be it further enacted, That the payee of aOrder may be once endorsed to another person, &c. money-order may, by his written endorsement thereon, direct it to be paid to any other person, and it shall be the duty of the deputy postmaster on whom it is ordered to pay the amount thereof to the person thus designated, provided the person to whom the money-order is endorsed shall furnish such proof as the Postmaster-General may require that the written endorsement is genuine, and that he is the person thereby empowered to receive payment of theProof of genuineness of endorsement order; but such second person shall not be at liberty to endorse the same order to a third party, and more than one endorsement shall render any order invalid, and not payable, and the holder thereof, in order to obtain the amount of the order shall be required to apply in writing to the Postmaster-General for a new order in lieu thereof, for which new order a second fee shall be charged:Proviso. Provided, however, That in all cases, under this section, the original order shall be returned, and such proof shall be made of the genuineness of the endorsement thereon as the Postmaster-General may require.
-
-Order may be once endorsed to another person, &c.
-
-Proof of genuineness of endorsement
+Patents when to issue for the lands purchased.
 
 Proviso.
 
-And be it further enacted, That, deputyCompensation to postmasters for issuing money-orders. postmasters, at money-order offices, may be allowed by the Postmaster-General, as a compensation for the issuing and paying of money-orders, not exceeding one third of the whole amount of fees on money-orders issued, and, at the option of the Postmaster-General, one eighth of one per centum on the gross amount of orders paid at theirProviso. offices: Provided, That all emoluments arising from such rates of compensation shall be subject to the provisions of the forty-first section of the act of third of March, eighteen1825, ch. 64, §41.Vol. iv. p. 113. hundred and twenty-five, entitled “An act to reduce into one the several acts establishing the Post-Office Department.”
+Majority of board of tax commissioners may act.
 
-Compensation to postmasters for issuing money-orders.
+And be it further enacted, That a majority of a board of tax commissioners shall have full authority to transact all business and to per form all duties required by law to be performed by such board, and no proceeding of any board of tax commissioners shall be void or invalid in consequence of the absence of any one of said commissioners.
+
+Lien creditors, if loyal, &c., may be paid from proceeds of sale, if, &c.
+
+And be it further enacted, That any lien creditor (being a loyal citizen of the United States from the commencement of this rebellion, or alien subject of a friendly nation who shall not have taken part against the United States in this rebellion) of a person whose lands or tenements shall have been sold by a board of tax commissioners and not redeemed, shall, after the period of redemption has elapsed, be entitled to payment out of the balance of the proceeds of side of such lands and tenements, after the same shall have been paid into the treasury of the United States, of the amount of his lien, if a sufficient sum shall be left for such purpose, after the payment of all claims of the United States, together with the costs and expenses of sale, and the payment of all prior liens, under such rules and regulations, and after exhibiting such proof of his right, as the Secretary of the Treasury shall prescribe.
+
+Tax commissioners to file transcript of their proceedings, &c., with treasury department.
+
+Copies may bo used in evidence.
+
+And be it further enacted, That each board of tax commission ers shall file in the department of the treasury a transcript of its pro ceedings from time to time as the said proceedings shall occur, and dupli cates of all orders, resolutions, documents and papers, drafts, plats, and maps of surveys, made or issued by them, and as often and under such regulations as the Secretary of the Treasury shall prescribe; and copies of any such orders, resolutions, documents, papers, or proceedings, duly certified to be full and correct copies, under the hand of the said Secre tary or of the officer having custody of the said transcripts and duplicates, under the seal of the treasury, shall be evidence with the same effect as the originals.
+
+Expenses of board, how paid.
+
+And be it further enacted, That the expenses caused by or incident to the proceedings of any board of tax commissioners shall be paid by the commissioners out of the proceeds of the sales which have been or shall be made by them of any lands or tenements: Provided, however, Proviso.That the bills of such expenses shall be first submitted to and approved by the Secretary of the Treasury.
 
 Proviso.
 
-1825, ch. 64, §41.
+Principal and interest of purchase-money to be repaid, it land is redeemed.
 
-Vol. iv. p. 113.
+And be it further enacted, That in any case in which lands shall be redeemed after sale made by the board of commissioners, and after the money received by them on the sale of such lands has been paid into the treasury, by the owner complying with all the provisions of the law relating to redemption necessary to be complied with on his part, the said board shall certify to the Secretary of the Treasury the fact that such lands have been redeemed, the amount of the purchase-money paid by the purchaser, and when the said purchase-money was paid, together with such other circumstances as the Secretary, by general regulation or special instructions shall require, and the Secretary, on being satisfied that the lands have been duly redeemed, shall repay, by draft drawn on the treasury of the United States, the said purchaser the principal and Purchaser to put the owner in possession. Owner not to be put in possession unless he makes oath, &c.interest of the said purchase-money; and the purchaser shall forthwith deliver possession to the owner so redeeming as aforesaid: Provided, however, That no owner shall be entitled to redeem unless, in addition to the oath prescribed by existing laws, he shall swear that he has not taken part with the insurgents in the present rebellion, or in any way given them aid or comfort, and shall satisfy the board of commissioners that the Proviso. Tenants at will or by sufferance.said oath is true: Provided, also, That a tenant, at sufferance or at will, shall not be allowed to redeem, nor shall a tenant for years be allowed to redeem, unless he shall satisfy the board of commissioners, in addition to the other requirements of the law, that the owner of the reversionary estate has been loyal and not in any manner engaged in this rebellion, nor in giving aid or comfort to rebels.
 
-And be it further enacted, That it shall be thePostmasters to give new bonds. duty of the Postmaster General to require all postmasters who may be authorized to issue and pay money-orders, to execute new official bonds conditioned for the faithful performance of all duties and obligations imposed by this act, in addition to those required of them by existing laws as postmasters; and it shall be the duty of the Postmaster-General to direct all payments or transfers to or from money-Payments and troupers.order offices. He may direct transfers of money-order funds from one postmaster to another, and he may require and direct transfers or payments to be made from the funds received for money-orders to creditors of the Post-Office Department, to be replaced by equivalent transfers from the funds of said department arising from postages; and he may require and direct transfers of payments to be made from the funds of the Post-Office Department in the bands of any postmaster arising from postages to the money-order offices. And it shall be thePostmasters to account for transfers and payments. further duty of the Postmaster-General to require each postmaster to render to the auditor of the treasury for the Post-Office Department weekly, semi-weekly, or daily accounts of all money-orders issued and paid, and of all fees received for issuing them, of all transfers, or payments made from funds received for money-orders, and of all moneys received to be applied to the payment of money-orders, or on account of money-order offices.
+Purchaser to put the owner in possession.
 
-Postmasters to give new bonds.
+Owner not to be put in possession unless he makes oath, &c.
 
-Payments and troupers.
+Proviso.
 
-Postmasters to account for transfers and payments.
+Tenants at will or by sufferance.
 
-And be it further enacted, Transfers to pay moneyorders.That out of the moneys paid into the treasury for the service of the Post-Office Department Lite Postmaster-General shall have power to transfer to the deputy postmaster of any 78money-order office such sum as may be required, over and above the current revenue thereof to pay money-orders drawn on the latter; and such transfers shall be made by warrant on the treasury by the Postmaster-General, and countersigned and registered by the auditor of the treasury for the Post-Office Department.
+And be it further enacted, That when lands, tenements, parcels, Preemption rights.or lots of land, which have been selected under direction of the President for government use, or which have been purchased at any sale made by a board of tax commissioners for the United States, have been entered upon by persons claiming preemption rights therein, with the consent or by the authority of the board of tax commissioners, and in accord ance with instructions heretofore issued by the President of the United States, such persons shall be taken and deemed to have acquired rights of preemption in said lands; and all certificates that have been issued or that shall shall hereafter be issued by the said board of commissioners to such persons shall be valid and effectual, as though issued pursuant to the act of which this is amendatory.
 
-Transfers to pay moneyorders.
+Preemption rights.
 
-And be it further enacted, Auditor to audit and settle accounts of postmasters.That it shall be the duty of the auditor of the treasury for the Post-Office Department to receive all accounts arising in the money-order offices, or relative thereto, and to audit and settle the same, and to certify their balances to the Postmaster-General as often as fie Accounts of money-order offices to be kept separate.may require. He shall keep and preserve all accounts arising in said offices, and shall report to the Postmaster-General all delinquencies of postmasters in rendering their money-order accounts, or in paying over money-order funds. He shall keep the accounts of the money-order offices separately from the accounts for postages, and in such manner as to show the number and amount of money-orders issued by each postmaster, and the number and amount of money-Dues to the United States to be collected.orders paid, the amount of fees received, and all the expenses of the establishment. And it shall be the further duty of the auditor to superintend the collection of all debts due to the United States, or to the Post-Office Department, by present or late postmasters, or other persons who are, or may have been, employed in the money-order offices. He shall direct suits and legal proceedings, and take all such measures as may be authorized by law to enforce the payment of such debts, or for the recovery of any penalties arising under the provisions of this act.
+And be it further enacted, That boards of tax commissioners Tax commissioners to give notice of sales of lands.shall give such notice, by advertisements, of sales of lands to be made by them, by authority of law, as the commissioner of internal revenue, under direction of the Secretary of the Treasury, shall order and direct.
 
-Auditor to audit and settle accounts of postmasters.
+Tax commissioners to give notice of sales of lands.
 
-Accounts of money-order offices to be kept separate.
+And be it further enacted, That section seven of the act 1863, ch. 21, § 7. Vol. xii. p. 640. Amendment of former act.entitled “An act to amend an act entitled ‘An act for the collection of direct taxes in insurrectionary districts within the United States, and for other purposes,’” be amended by striking therefrom the following words, that is to say: “or request the same to be struck off to a purchaser for aless sum than two thirds of the assessed value of said [several] lots or parcels of ground.”
 
-Dues to the United States to be collected.
+1863, ch. 21, § 7.
 
-And be it further enacted, Moneys received to be deemed moneys of the United States.That all moneys received for the sale of money-orders, including all fees received for selling the same, all moneys transferred from the funds of the Post-Office De part meat to the money-order offices, all funds transferred or paid from the money-order offices to the use and service of the Post-Office Department, and all transfers of funds from one postmaster to another for the use of the money-order offices, shall be deemed and taken to be the moneys in the treasury of the United States. And if any postmaster, assistant, What shall be deemed embezzlement thereof; penalty therefor.clerk, or other person employed in or connected with the business or operations of the money-order offices, shall convert to his own use, in any way whatever, or shall use by way of investment in any kind of property or merchandise, or shall loan, with or without interest, or shall deposit in any bank, or shall exchange for other funds, any portion of such moneys, every such act shall be deemed and adjudged to be an embezzlement of so much of said moneys as shall be thus taken, converted, used, loaned, deposited, or exchanged, which is hereby declared to be a felony; and any failure to pay over or to produce the moneys intrusted to Evidence of embezzlement.such person for the use of the money-order offices shall be held and taken to be prima facie evidence of such embezzlement. And any postmaster, assistant, clerk, or other person employed in or connected with the business of the money-order offices, and all other persons advising or participating in such act, on being convicted thereof before any court of the United States of competent jurisdiction, shall be sentenced to imprisonment for a term of not less than six months Certified transcript to be evidence of receipt of money.nor more than ten years, and to a fine equal to the amount of the money embezzled. And upon the trial of any indictment against any person for embezzling public money under the provisions of this act, it shall be prima facie evidence for the purpose of showing a balance against such person to produce a transcript from the money-order account books of the auditor of the treasury for the Post-Office Department; and such transcript, when certified by said auditor under his seal of office, shall be admitted as evidence in the courts of the United States.
+Vol. xii. p. 640.
 
-Moneys received to be deemed moneys of the United States.
+Amendment of former act.
 
-What shall be deemed embezzlement thereof; penalty therefor.
+And be it further enacted, That in case application is made to Tax may be apportioned.pay tax on a part of any tract or tracts, lot or lots of land embraced in one valuation, it shall be competent for the commissioners, whether the valuation shall have been made by them or by the state authorities, to apportion such valuation and tax in such manner as they ma y deem just and reasonable, and the tax so apportioned and fixed shall be a lien upon Lien.the different parts or parcels, the same as if each bad been thus originally valued or assessed.
 
-Evidence of embezzlement.
+Tax may be apportioned.
 
-Certified transcript to be evidence of receipt of money.
+Lien.
 
-And be it further enacted, Penalty for forging, &c., money-orders.That if any person shall falsely make, forge, counterfeit, engrave, or print, or cause or procure to be falsely made, forged, counterfeited, engraved, or printed, or willingly aid, or assist in falsely making, forging, counterfeiting, engraving, or printing THIRTY-EIGHTH CONGRESS. Sess. I. Ch. 89. 1864.79any order in imitation of orPenalty for altering, purporting to be a money-order issued by one postmaster upon another postmaster; or shall falsely alter, or cause or procure to be altered, or willingly aid, or assist infor knowingly uttering. falsely altering, any money-order issued as aforesaid; or shall pass, utter, or publish, or attempt to pass, utter, or publish, as true, any false, forged, or counterfeited order, purporting to be a money-order as aforesaid, knowing the same to be falsely forged or counterfeited; or shall pass, utter, or publish, or at-tempt to pass, utter, or publish, as true, any falsely altered money-order, issued as aforesaid, knowing the same to be falsely altered, with an intent to defraud, every such person shall be deemed and adjudged guilty of felony, and being thereof convicted, shall be sentenced to be imprisoned and kept at hard labor for a period of not less than three years, nor more than ten years, and be fined in a sum not exceeding five thousand dollars.
+And be it further enacted, That each tax commissioner is Commissioners may administer oaths. Penalty for false swearing.hereby authorized and empowered to administer oa the or affirmations in all cases where the same may be required under this act, and any person who shall wilfully take a false oath or affirmation in any such case shall, upon conviction thereof, be liable to the punishment and penalties pro vided by the laws of the United States for the crime of perjury, and shall moreover forfeit the sum of five hundred dollars.
 
-Penalty for forging, &c., money-orders.
+Commissioners may administer oaths.
 
-Penalty for altering,
+Penalty for false swearing.
 
-for knowingly uttering.
+And be it further enacted, That purchasers at any sale, persons Fees for certificates of sale, writs, &c.redeeming or in whose behalf writs of possession may be issued, shall pay to the board of tax commissioners for their use the sum of two dollars for each certificate of sale, certificate of redemption, or writ, delivered, provided that the fees thus received, together with the salary of the commissioners Commissions and salaries not to exceed, &c. Excess, how applied.for any district, shall not exceed the sum of four thousand dollars to each of said commissioners, and that any excess that may be received over that amount shall be applied in payment of clerks or other persons employed by Said commissioners in pursuance of this act, so far its may be necessary, and the balance, if any, paid as the proceeds of the sale? of lands sold by them are required to be paid.
 
-And be it further enacted, That for the purpose ofSuperintendent of money-order system and clerks may be appointed.Salary. carrying on the business of the money-order offices, and keeping and settling their accounts, the Postmaster-General may appoint, in his department, one superintendent of the money-order system, at an annual salary of twenty-five hundred dollars, and three clerks, to wit: one of class four and two of class three. And the Secretary of the Treasury may, from time to time, appoint to the office of the auditor of the treasury for the post-office department, the necessary clerks, in all not to exceed six, to wit: one of class four and five of class two. And to provide forAppropriation. the compensation of the said superintendent and clerks for the fiscal year ending June thirtieth, eighteen hundred and sixty-five, the sum of seventeen thousand dollars, or so much thereof as may be necessary, is hereby appropriated, out of any money in the treasury not otherwise appropriated. And the Postmaster-General is furtherAdditional clerks. authorized to cause such additional clerks to be employed in the money-order offices as he may find necessary for conducting the operations of the money-order system, whose compensation shall be paid out of the proceeds ofAppropriation. the money-order business: Provided, however, That to meet any deficiency that may arise in the amount of such proceeds during the first year, the sum of one hundred thousand dollars, or so much thereof as may be necessary, is hereby appropriated, out of any money in the treasury not otherwise appropriated.
+Fees for certificates of sale, writs, &c.
 
-Superintendent of money-order system and clerks may be appointed.
+Commissions and salaries not to exceed, &c.
 
-Salary.
+Excess, how applied.
 
-Appropriation.
+And be it further enacted, That any board of tax commissioners Clerks, surveyors, and assistants.may employ the requisite number of clerks, surveyors, and assistants, who shall receive such compensation as the Secretary of the Treas ury may prescribe; and that any clerk appointed by said board may be Clerks may collect moneys due for taxes.specially empowered by the said Secretary to receive and collect moneys due for direct taxes, and rents for lands leased, and to pay them over to the said board: Provided, however, That he first give security in such sum and with such conditions as the said Secretary may direct, with sureties to be approved by him; and each tax commissioner shall be held to have Tax commissioners enter upon their offices when, &c.entered on the discharge of his duties when he shall have given approved 504 THIRTY-EIGHTH CONGRESS. Sess. II. Ch. 87, 88, 89. 1865security, taken the required oath, received his commission, and reported at the office of the Secretary of the Treasury for duty, unless the said Secretary shall in any particular case direct otherwise.
 
-Additional clerks.
+Clerks, surveyors, and assistants.
 
-Appropriation.
+Clerks may collect moneys due for taxes.
 
-Approved, May 17, 1864.
+Tax commissioners enter upon their offices when, &c.
+
+Lands held in severalty and sold for taxes may be redeemed by any owner, if, &c.
+
+And be it further enacted, That where lands or tenements have been, or shall hereafter be, sold under the provisions of the several acts of congress relating to the sale of lands for direct taxes in insurrectionary districts, in tracts which, at the time of sale, were held by two or more freehold owners, in severalty, any one of these owners, being otherwise entitled to redeem, shall be allowed to redeem for the piece or parcel of land held by him as a freehold owner, as aforesaid, on paying his proportionable part of the tax, penalty, costs, expenses, and interest—the said proportionable part to be ascertained by the said commissioners. Option of purchaser in such cases.And it shall be optional with the purchaser either to retain the residue of the tract purchased, after a redemption of a part, or to surrender his certificate of purchase to the commissioners, and receive back from them the amount of the purchase-money paid, with interest: and in case be shall elect to retain the piece or parcel unredeemed, he shall surrender his certificate for the whole tract purchased, and the said board shall issue a new certificate for the piece or certificate for the piece or parcel of land retained.
+
+Option of purchaser in such cases.
+
+Approved, March 3, 1865.
