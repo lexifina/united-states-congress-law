@@ -1,11 +1,15 @@
 ## An Act
 
-for the Relief of J. W. Todd, a Lieutenant of Ordnance in the United States Army.
+to authorize the Legal Representatives of Pascal L. Cerre to enter certain Lands in the State of Missouri.
 
-August 23, 1856.
+Jan. 26, 1857.
 
-That the proper accounting officer of the treasury of the United States be and he is hereby directed to give credit to J. W. Todd, a lieutenant of ordnance in the United Allowance of $2,450 in accounts of J. W. Todd.States army, in the sum of two thousand four hundred and fifty dollars, the same being the amount placed in his hands by the United States, and charged to him as disbursing officer, which was irrecoverably lost whilst in his charge and custody by the burning and sinking of the steamboat Gipsey on the Mississippi River, between Baton Rouge and New Orleans, on the seventh of December, eighteen hundred and fifty-four.
+That the legal representatives Representatives of Pascal L. Cerre authorized to locate certain land in Missouri.of Pascal L. Cerre be and they are hereby authorized to locate, free of costs, on any of the public lands of the United States in the State of Missouri, agreeably to the United States surveys, subject to sale at private entry, at the minimum price, the quantity of seven thousand and fifty-six arpens of land, less such quantity of lands as they may have already ac-quired under and by virtue of the confirmatory act of eighteen hundred and thirty-six, entitled “An act confirming claims to lands in the State of Missouri, and for other purposes,” approved July fourth, eighteen hundred 1836, ch. 361.and thirty-six; and the Commissioner of the General Land-Office, upon the receipt of the proper certificate or certificates, and upon being satisfied Vol. v. p. 126.that such claimants are such legal representatives, shall cause a patent or patents to be issued as in other cases.
 
-Allowance of $2,450 in accounts of J. W. Todd.
+Representatives of Pascal L. Cerre authorized to locate certain land in Missouri.
 
-Approved, August 23, 1856.
+1836, ch. 361.
+
+Vol. v. p. 126.
+
+Approved, January 26, 1857.
