@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Reuben Colburn.
+for the relief of Peter Harmony, of New York.
 
-May 14, 1836.
+March 3, 1837.
 
-That the Collector at Bath, in the state of Maine, be, and he is hereby, authorized to pay to Reuben Colburn, captain ofA certain fine to be refunded. the brig Billow, of Hallowell, fifty dollars, it being the amount of a fine paid by him to the Collector at New Orleans, for departing from Bath in said brig Billow, without a clearance, in October, eighteen hundred and thirty-three. It being in evidence that it was altogether a mistake and not with a design to defraud the revenue.
+That the collector of the port of New York be, Allowance of drawback on playing cards.and he is hereby, authorized to permit Peter Harmony, of New York, to export, with the benefit of drawback, certain cases or packages of Spanish playing cards, imported by him into that port, upon his com-plying with the forms and requisitions required by existing laws relating to the exportation of merchandise with the benefit of drawback.
 
-A certain fine to be refunded.
+Allowance of drawback on playing cards.
 
-Approved, May 14, 1836.
+Approved, March 3, 1837.
