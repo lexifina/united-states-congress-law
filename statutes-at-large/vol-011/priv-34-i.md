@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of John Connolly, late a Private in Company A, Sixth Infantry, United States Army.
+for the Relief of George K. McGunnegle, surviving Partner of the late firm of Hill and McGunnegle, of St. Louis, Missouri.
 
-August 23, 1856.
+Dec. 26, 1856.
 
-That the name of John John Connolly to be placed on pension roll, at $10 per month.Connolly, late a Private in Company A, Sixth Regiment Infantry United States Army, be placed upon the pension roll by the Secretary of the Interior, at the rate of ten dollars per month.
+That the sum of two thousand $2282.67 to be paid to Hill and McGunuegle.two hundred and eighty-two dollars and sixty-seven cents be, and the same is hereby, appropriated for the payment of a balance due by the United States, to Hill and McGunnegle, for commissary and other supplies furnished for the use of the Illinois militia, in eighteen hundred and thirty-two; and that the Secretary of the Treasury be directed to pay over the said sum to the said Hill and McGunnegle or their assigns.
 
-John Connolly to be placed on pension roll, at $10 per month.
+$2282.67 to be paid to Hill and McGunuegle.
 
-Approved, August 23, 1856.
+Approved, December 26, 1856.
