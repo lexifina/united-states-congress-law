@@ -1,15 +1,11 @@
 ## An Act
 
-to amend an Act entitled “An Act to amend an Act entitled ‘An Act to incorporate a National Military and Naval Asylum for the Retief of the totally disabled Officers and Men of the Volunteer Forces of the United States,’” approved March twenty-one, eighteen hundred and sixty-six.
+granting a certain Right of Way to the Hudson River West Shore Railroad Company.
 
-March 12, 1867.
+Dec. 14, 1867.
 
-1866, ch. 21, § 3.
+That the consent of the United Right of way to Hudson, &c. R. R. Co. over government property at West Point, New York.States is hereby given to the Hudson River West Shore Railroad Company to locate, construct, and operate its railroad on the Shore line, across the property belonging to the government at West Point, in the State of New York, upon such location and under such regulations as shall be approved by the Secretary of War.
 
-Vol. xiv. p. 10
+Right of way to Hudson, &c. R. R. Co. over government property at West Point, New York.
 
-That section third of the act to Members of Congress may be elected managers of the National Asylum for Disabled Volunteer Soldiers. incorporate a national asylum for disabled officers and men of the volunteer forces of the United States, approved March twenty-first, eighteen hundred and sixty-six, be amended by striking out the words “not members of Congress.”
-
-Members of Congress may be elected managers of the National Asylum for Disabled Volunteer Soldiers.
-
-Approved, March 12, 1867.
+Approved, December 14, 1867.
