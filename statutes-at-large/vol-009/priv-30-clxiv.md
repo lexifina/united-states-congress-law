@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of John Farnham.
+for the Relief of Satterlee Clark.
 
-Aug. 11, 1848.
+March 3, 1849.
 
-A pension of $5 per month allowed to John Farnham.
+$15,632 61 to be paid Satterlee Clark.
 
-That the Secretary of War be, and he is hereby, directed to place the name of John Farnham, of Woolwich, in the county of Lincoln, and State of Maine, on the roll of invalid pensions, and that he pay to him the sum of five dollars per month, to commence on the first day of January, eighteen hundred and forty-eight, to continue during his natural life.
+That the Secretary of the Treasury be, and he is, authorized to pay to Satterlee Clark, out of any money in the treasury not otherwise appropriated, the sum of fifteen thousand six hundred and thirty-two dollars and sixty-one cents.
 
-Approved, August 11, 1848.
+Approved, March 3, 1849.
