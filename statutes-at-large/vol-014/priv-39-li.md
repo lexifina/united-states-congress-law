@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to Mrs. Isabella Fogg, of the State of Maine.
+granting an additional Pension to Samuel Dowming, one of the last surviving Soldiers of the Revolutionary War.
 
-April 17, 1866.
+Feb. 18, 1867.
 
-That the Secretary of the Interior be, and is hereby, authorized and directed to place the name of Mrs.Pension to Isabella Fogg. Isabella Fogg, of the State of Maine, on the pension roll, at the rate of eight dollars per month, to commence from and after the passage of this act, and to continue during her natural life; she, the said Isabella Fogg, having been totally disabled while acting as nurse on board the United States hospital boat near Louisville, in the State of Kentucky.
+That the Secretary of the InteriorAdditional pension to Samuel Downing. be, and he is hereby, directed to place upon the pension roll the name of Samuel Downing, one of the last surviving soldiers of the revolutionary war, for an additional pension, at the rate of five hundred dollars per annum, from the third day of September, anno Domini eighteen hundred and sixty-six, and to continue during the remainder of his life.
 
-Pension to Isabella Fogg.
+Additional pension to Samuel Downing.
 
-Approved, April 17, 1866.
+Approved, February 18, 1867.
