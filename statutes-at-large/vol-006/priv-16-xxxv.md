@@ -1,9 +1,11 @@
 ## An Act
 
-for the relief of Jennings O’Bannon.
+for the relief of Abner Stilson.
 
-April 5, 1820.
+Feb. 17, 1836.
 
-That the proper accounting officers of the treasury department be, and they are hereby, authorized and directed equitably to settle the account of expenses incurred by Jennings O’Bannon, in a suit erroneously instituted against him on behalf of the United States, on the exhibtion of proper vouchers; and the sum which shall be found due shall be paid to the said Jennings O’Bannon, out of any moneys in the treasury, not otherwise appropriated.
+That the Secretary of the Treasury be, and he is hereby, directed to pay to Abner Stilson, out of any money in the treasuryPayment for carrying an express, &c. not otherwise appropriated, the sum of sixty dollars, for carrying an express from the settlers of Elkhart, in the state of Indiana, to Governor Noble, and for carrying his reply back to the said settlers, during the Indian disturbances, in the year eighteen hundred and thirty-two.
 
-Approved, April 5, 1820.
+Payment for carrying an express, &c.
+
+Approved, February 17, 1836.
