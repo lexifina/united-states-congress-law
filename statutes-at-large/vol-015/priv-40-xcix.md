@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to Michael Mellon.
+granting a Pension to Mary Ann Shurlock.
 
-June 25, 1868.
+March 1, 1869.
 
-That the Secretary of the InteriorPension to Michael Mellon. be, and he is hereby, authorized and directed to place on the pension rolls, subject to the provisions and limitations of the pension laws, the name of Michael Mellon, late of company H, sixty-second Illinois volunteers, commencing May thirteenth, eighteen hundred and sixty-three.
+Pension to Mary Ann Shurlock.
 
-Pension to Michael Mellon.
+That the Secretary of the Interior be, and he is hereby, authorized and directed to place on the pension roll the name of Mary Ann Shurlock, dependent sister of Samuel Shurlock, late of the eighty-first regiment of Pennsylvania volunteers, and pay her a pension at the rate of ten dollars per month.
 
-Approved, June 25, 1868.
+Approved, March 1, 1869.
