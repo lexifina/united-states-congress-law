@@ -1,75 +1,191 @@
 ## An Act
 
-to repeal the Internal Taxes.
+making appropriations for the support of Government, for the year one thousand eight hundred and three.
 
-April 6, 1802.
+March 2, 1803.
 
 [Obsolete.]
 
-Repeal of the acts imposing duties on certain things after 30th June, 1802.
+That for the expenditure ofSpecific appropriations. the civil list in the present year, including the contingent expenses of the several departments and officers ; for the compensation of the several loan officers and their clerks, and for books and stationery for the same ; for the payment of annuities and grants; for the support of the mint establishment; for the expenses of intercourse with foreign nations: for211 the support of lighthouses, beacons, buoys, and public piers ; and forSpecific appropriations. satisfying certain miscellaneous claims, the following sums be, and hereby are appropriated ; that is to say :
 
-That from and after the thirtieth day of June next, the internal duties on stills and domestic distilled spirits, on refined sugars, licenses to retailers, sales at auction, carriages for the conveyance of persons, and stamped vellum, parchment and paper, shall be discontinued, and all acts and parts of acts relative thereto shall, from and after the said thirtieth day of June next, be Provisions of these acts still to be in force with respect to the recovery of what may be due under them.repealed: Provided, that for the recovery and receipt of such duties as shall have accrued, and on the day aforesaid remain outstanding, and for the payment of drawbacks or allowances on the exportation of any of the said spirits or sugars legally entitled thereto, and for the recovery and distribution of hues, penalties, and forfeitures, and the remission thereof, which shall have been incurred before and on the said day, the provisions of the aforesaid acts shall remain in full force and virtue.
+Specific appropriations.
 
-Provisions of these acts still to be in force with respect to the recovery of what may be due under them.
+Specific appropriations.
 
-The office of superintendent of stamps abolished, and when.
+For compensations granted by law to the members of the Senate and House of Representatives, their officers and attendants, estimating for sixty-two days continuance in the present session, and for twenty-seven days in the first session of the eighth Congress, one hundred and twenty-five thousand three hundred and forty-eight dollars.
 
-The commissioner of revenue to perform certain duties under this act.
+For the expense of firewood, stationery, printing, and all other contingent expenses of the two houses of Congress, nineteen thousand dollars.
 
-Collectors of the internal duties to be continued till their collections are complete, unless sooner discontinued by the President.
+For the compensation to the President and Vice-President of the United States, thirty thousand dollars.
 
-And be it further enacted, That the office of superintendent of stamps shall cease and he discontinued from and after the thirtieth day of April, one thousand eight hundred and two; after which day the commissioner of the revenue shall perform all the duties by law enjoined on the said superintendent of stamps, which may be required in pursuance of this act; that the office of collectors of the internal duties shall continue in each collection district, respectively, until the collection of the duties above mentioned shall have been completed in such district, and no longer, unless sooner discontinued by the President of the United States, who shall be and hereby is empowered, whenever the collection of the said duties shall have been so far completed in any district as to render, in his opinion, that measure expedient, to discontinue any of the said collectors, and to unite into one collection district any two or more 149 SEVENTH CONGRESS. Sess. I. Ch. 19. 1802. collection districts, lying and being in the same state: that the office ofSupervisors to continue in office in the same manner. supervisor shall continue in each state or district, respectively, until the collection of the duties above mentioned, together with the collection of the direct tax, shall have been completed in such state or district, and no longer; unless sooner discontinued by the President of the United States, who shall be and hereby is empowered, whenever the collection of the said duties and tax shall have been so far completed in any state or district, as in his opinion, to render that measure expedient, to dis-continue any of the said offices; in which case the collectors thereafterCertain collectors may be appointed by the President, and made removeable at his pleasure.They are to be accountable to the treasury department.President may make an additional allowance for the collection of outstanding duties.Allowance limited to five per cent.Office of commissioners of the revenue to be discontinued and when; it may be sooner discontinued by the President.Provision in case of its discontinuance.Stamped bonds, &c. not stamped according to law, may be rendered valid, and how. employed in the collection of the said duties and tax in such state or district shall be appointed and removeable by the President alone, and shall be immediately accountable to the officers of the treasury department, under such regulations as may be established by the Secretary of the Treasury: that for the promoting of the collection of any of the above-mentioned duties or tax which may be outstanding after the said thirtieth day of June next, the President of the United States shall be, and be hereby is empowered at any time thereafter, to make such allowance as he may think proper, in addition to that now allowed by law to any of the collectors of the said duties and tax, and the same from time to time to vary: Provided, that such additional allowance shall, in no in-stance, exceed, in the aggregate, five per cent, of the gross amount of the duties and tax, outstanding on that day: and the office of commissioner of the revenue shall cease and be discontinued whenever the collection of the duties and tax above mentioned shall be completed, unless sooner discontinued by the President of the United States, who shall be, and hereby is empowered, whenever the collection of the said duties and tax shall have been so far completed as, in his opinion, to render that measure expedient, to discontinue the said office, in which case the immediate superintendence of the collection of such parts of the said duties and taxes as may then remain outstanding, shall be placed in such officer of the treasury department as the secretary, for the time being, may designate: Provided, however, that all bonds, notes or other instruments which have been charged with the payment of a duty, and which shall, at any time prior to the said thirtieth day of June, have been written or printed upon vellum, parchment or paper, not stamped or marked according to law, or upon vellum, parchment or paper stamped or marked at a lower rate of duty than is, by law, required for such bond, note or other instrument, may be presented to any collector of the customs within the state; and where there is no such collector, to the marshal of the district, whose duty it shall be, upon the payment of the duty with which such instrument was chargeable, together with the additional sum of ten dollars, for which duty and additional sum, the said collector or marshal shall be accountable to the treasury of the United States, to endorse upon some part of such instrument his receipt for the same; and thereupon, the said bond, note or other instrument shall be, to all intents and purposes, as valid and available to the person holding the same as if it had been or were stamped, counterstamped, or marked as by law required; any thing in any act to the contrary, notwithstanding.
+For compensation to the Secretary of State, clerks, and persons employed in that department, eleven thousand three hundred and sixty dollars.
 
-Supervisors to continue in office in the same manner.
+For the incidental and contingent expenses in the said department, twelve thousand nine hundred and fifty dollars.
 
-Certain collectors may be appointed by the President, and made removeable at his pleasure.
+For compensation to the Secretary of the Treasury, clerks and persons employed in his office, eleven thousand two hundred and forty-nine dollars and eighty-one cents.
 
-They are to be accountable to the treasury department.
+For expenses of translating foreign languages, allowance to the person employed in receiving and transmitting passports and sea letters, stationery and printing, eight hundred dollars.
 
-President may make an additional allowance for the collection of outstanding duties.
+For compensation to the comptroller of the treasury, clerks and persons employed in his office, twelve thousand nine hundred and seventy-seven dollars and eight cents.
 
-Allowance limited to five per cent.
+For expense of stationery and printing in the comptroller’s office, eight hundred dollars.
 
-Office of commissioners of the revenue to be discontinued and when; it may be sooner discontinued by the President.
+For compensation to the auditor of the treasury, clerks and persons employed in his office, twelve thousand two hundred and twenty dollars and ninety-three cents.
 
-Provision in case of its discontinuance.
+For expense of stationery and printing in the office of the auditor, five hundred dollars.
 
-Stamped bonds, &c. not stamped according to law, may be rendered valid, and how.
+For compensation to the treasurer, clerks and persons employed in his office, six thousand two hundred and twenty-seven dollars and forty-five cents.
 
-And be it further enacted, That owners of stills, whoseOwners of stills, &c. to pay according to their option, in certain cases. licenses to distil shall not have expired on the thirtieth day of June next, shall, at their option, pay either the whole duty which would have accrued on their stills on account of such licenses, or the duty which would have accrued on said stills, on the day aforesaid, if they had taken licenses ending on that day; that owners of snuff-mills, whose licenses had notOwners of snuff mills. expired on the first day of June, one thousand seven hundred and ninety-six, shall be allowed a deduction from the duties incurred on the same, proportionate to the time thus remaining unexpired on such licenses: that the several banks, which may have agreed to pay the annual 150 SEVENTH CONGRESS. Sess. I. Ch. 20. 1802. Banks to pay one per cent, per annum, in lieu of stamp duties until 30th June, 1822.Retailers of wines and spirits.composition of one per cent, on their dividends, in lieu of the stamp duty on the notes issued by them, shall pay only at the rate of one per cent, per annum, on such dividends, to the thirtieth day of June next: that retailers of wines and spirits, who may take licenses after the passing of this act, shall pay for such licenses only in proportion to the time which may intervene between the obtaining of such licenses and the thirtieth day of June next: and that the owners of carriages for the conveyance of persons, who may enter the same after the passing of this act, and before the thirtieth day of June next, shall pay the duty for the same only to the said thirtieth day of June.
+For expense of stationery and printing in the treasurer’s office, three hundred dollars.
 
-Owners of stills, &c. to pay according to their option, in certain cases.
+For compensation to the commissioner of the revenue, clerks and persons employed in his office, six thousand two hundred and fifty-three dollars and six cents.
 
-Owners of snuff mills.
+For the expense of stationery and printing in the office of the commissioner of the revenue, four hundred dollars.
 
-Banks to pay one per cent, per annum, in lieu of stamp duties until 30th June, 1822.
+For compensation to the register of the treasury, clerks and persons employed in his office, sixteen thousand and fifty-two dollars.
 
-Retailers of wines and spirits.
+For expense of stationery and printing, (including books for the public stocks, and for the arrangement of the marine papers) in the register’s office, two thousand eight hundred dollars.
 
-Supervisor of the Northwest district allowed an annual salary, in addition to his commission for clerk hire.
+For compensation to the secretary of the commissioners of the sinking fund, two hundred and fifty dollars.
 
-And be it further enacted, That the supervisor of the North-west district shall, in addition to the same commissions on the product of all the internal duties collected in his district, as heretofore have been allowed to the supervisor of Ohio, be allowed an annual salary of five hundred dollars, and at the rate of three hundred dollars per annum for clerk hire.
+For compensation of clerks employed for the purpose of making drafts of the several surveys of lands in the territory of the United States northwest of the river Ohio, and in keeping the books of the treasury in relation to the sales of lands at the several loan offices, two thousand dollars.
 
-Extra allowances for clerk hire to certain supervisors.
+For fuel, and other contingent expenses of the treasury department, four thousand dollars.
 
-And be it further enacted, That the following extra allowances for clerk hire, shall be made for one year, to the supervisors of the fol-lowing districts, as a full compensation for the additional duties arising from the settlement of accounts of certain inspectors of the internal revenues, whose offices have been suppressed by the President of the United States, that is to say, to each of the supervisors of Massachusetts, Pennsylvania, Maryland, North Carolina and South Carolina, the sum of eight hundred dollars, and to the supervisor of Virginia, the sum of five hundred dollars.
+For defraying the expense incident to the stating and printing the212 public accounts for the year one thousand eight hundred and three, oneSpecific appropriations. thousand two hundred dollars.
 
-Annual entries of stills to be no longer made.
+Specific appropriations.
 
-Certain certificates to be furnished by collectors, designated by the Secretary of the Treasury.
+For the purchase of books, maps and charts for the use of the treasury department, four hundred dollars.
 
-And the inspectors to whom delivered, to account to them for all such.
+For compensation to a superintendent employed to secure the buildings and records in the treasury department, during the present year, including the expense of two watchmen, and for the repair of fire engines, buckets, and so forth, one thousand four hundred dollars.
 
-Allowance to the collectors for preparing and delivering certificates.
+For compensation to the Secretary of War, clerks and persons employed in his office, eleven thousand two hundred and fifty dollars.
 
-Stamped paper on hand, upon which a duty has been paid, may be given up, and the money paid, refunded.
+For expenses of fuel, stationery, printing, and other contingent expenses in the office of the Secretary of War, one thousand dollars.
 
-And be it further enacted, That so much of any act, as directs an annual entry of stills to be made, he, and the same hereby is repealed.
+For compensation to the accountant of the war department, clerks and persons employed in his office, ten thousand nine hundred and ten dollars.
 
-And be it further enacted, That the certificates accompanying foreign distilled spirits, wines and teas, which are now furnished by the supervisors to the inspectors of the ports shall, from and after the aforesaid thirtieth day of June, be furnished by such collectors of the customs, as may be designated by the Secretary of the Treasury. And it shall be the duty of the inspectors to account with such collectors, for the application of such certificates, in like manner, and under the same regulations, as heretofore they have accounted with the supervisors.
+For contingent expenses in the office of the accountant of the war department, one thousand dollars.
 
-And be it further enacted, That for preparing and issuing the certificates, the collectors performing that duty shall be entitled to, and receive the same compensation as heretofore has been allowed to the supervisors, respectively.
+For compensation of clerks employed in the paymaster’s office, one thousand eight hundred dollars.
 
-And be it further enacted, That all persons who shall, on or after the thirtieth day of June next, have any blank vellum, parchment or paper, which has been stamped by the superintendent of stamps and counterstamped by the commissioner of the revenue, and on which a duty has been paid to the use of government, shall be entitled to receive from such collector or collectors of the customs, or other revenue officer in the respective states or districts as may be designated for that purpose by the Secretary of the Treasury, the value of the said stamps, after deducting, in all cases, seven and an half per cent., and the said officers are hereby authorized to pay the same: Provided, the said blank vellum, parchment or paper, be presented within four months after the thirtieth day of June next.
+For fuel in the said office, ninety dollars.
 
-Approved, April 6, 1802.
+For compensation to the purveyor of public supplies, clerks and persons employed in his office, including a sum of seven hundred dollars, for compensations to his clerks, in addition to the sum allowed by the act of the second day of March, one thousand seven hundred and ninety-nine, and for expense of stationery and fuel in the said office, three thousand eight hundred dollars.
+
+For compensation to the Secretary of the Navy, clerks and persons employed in his office, including a compensation of five hundred and sixty-one dollars and fourteen cents to the clerk of the navy pension fund for the years one thousand eight hundred, one thousand eight hundred1799, ch. 40. and one, and one thousand eigh hundred and two, nine thousand six hundred and seventy-one dollars and fourteen cents.
+
+1799, ch. 40.
+
+For expense of fuel, stationery, printing, and other contingent expenses in the office of the Secretary of the Navy, two thousand seven hundred dollars.
+
+For compensation to the accountant of the navy, clerks and persons employed in his office, including the sum of one thousand one hundred dollars, for compensation to his clerks, in addition to the sum allowed by the act of the second of March, one thousand seven hundred and ninety-nine, ten thousand four hundred dollars.
+
+For contingent expenses in the office of the accountant of the navy, seven hundred and fifty dollars.
+
+For compensation to the Postmaster-General, assistant Postmaster General, clerks and persons employed in the Postmaster-General’s office, including a deficiency of three hundred and forty-five dollars in the last1799, ch. 40. year’s appropriation, and a sum of three thousand seven hundred and ninety-five dollars for compensation to his clerks, in addition to the sum allowed by the act of the second of March, one thousand seven hundred and ninety-nine, thirteen thousand five hundred dollars.
+
+1799, ch. 40.
+
+For expenses of fuel, candles, rent of a house for the messenger, stationery, chests, &c. exclusive of expenses of prosecution, portmanteaus, mail locks, and other expenses incident to the department at large (these being paid for by the Postmaster-General, out of the funds of the office,) two thousand dollars.
+
+For compensation to the several loan officers, thirteen thousand two hundred and fifty dollars.
+
+For compensation to the clerks of the commissioners of loans, and an allowance to certain loan officers, in lieu of clerk hire, and to defray the authorized expenses of the several loan offices, thirteen thousand dollars.213
+
+For defraying the expense of clerk hire in the office of the commissionerSpecific appropriations. of loans for the state of Pennsylvania, in consequence of the removal of the offices of the treasury department, in the year one thousand eight hundred, to the permanent seat of government, two thousand dollars.
+
+Specific appropriations.
+
+For extra expenses occasioned by the removal of the loan office of Pennsylvania to Germantown, during the prevalence of the yellow fever in Philadelphia, in the summer of one thousand eight hundred and two, four hundred and ninety-four dollars.
+
+For extra expenses occasioned by the removal of the office of purveyor of public supplies from Philadelphia, during the prevalence of the yellow fever, in the year one thousand eight hundred and two, one hundred and thirteen dollars and fifty cents.
+
+For compensation to the surveyor-general and the clerks employed by him, and for expense of stationery and other contingencies of the surveyor-general’s office, three thousand two hundred dollars.
+
+For completing certain surveys of the lands of the United States, authorized by acts of Congress, including an allowance of five hundred dollars for transcribing plats of surveys near Vincennes, six thousand five hundred and forty-three dollars.
+
+For compensation to the following officers of the mint, ten thousand six hundred dollars, that is to say—
+
+To the director, two thousand dollars.
+
+The treasurer, one thousand two hundred dollars.
+
+The assayer, one thousand five hundred dollars.
+
+The chief coiner, one thousand five hundred dollars.
+
+The melter and refiner, one thousand five hundred dollars.
+
+The engraver, one thousand two hundred dollars.
+
+One clerk, at seven hundred dollars.
+
+And two, at five hundred dollars each.
+
+For the wages of persons employed at the different branches of melting, coining, carpenter’s, millwright’s, and smith’s work, including the sum of eight hundred dollars per annum, allowed to an assistant coiner and die forger, who also oversees the execution of the iron work, six thousand five hundred dollars.
+
+For repairs of furnaces, cost of rollers and screws, timber, bar iron, lead, steel, potash, and for all other contingencies of the mint, two thousand nine hundred dollars.
+
+For compensation to the governor, judges and secretary of the Mississippi territory, five thousand one hundred and fifty dollars.
+
+For expenses of stationery, office rent, and other contingent expenses in the said territory, three hundred and fifty dollars.
+
+For compensation to the governor, judges and secretary of the Indiana territory, five thousand one hundred and fifty dollars.
+
+For expenses of stationery, office rent, and other contingent expenses in the said territory, three hundred and fifty dollars.
+
+For the discharge of such demands against the United States, on account of the civil department, not otherwise provided for, as shall have been admitted in a due course of settlement at the treasury, and which are of a nature according to the usage thereof, to require payment in specie, two thousand dollars.
+
+For additional compensation to the clerks of the several departments of state, treasury, war and navy, and of the genera] post-office, not17S9, ch. 40. exceeding for each department, respectively, fifteen per centum, in addition to the sums allowed by the act, intituled “An act to regulate and fix the compensation of clerks,” eleven thousand eight hundred and eighty-five dollars.
+
+17S9, ch. 40.
+
+For the compensation granted by law to the chief justice, associate judges, and district judges of the United States, including the chief214 justice and two associate judges of the district of Columbia, and to theSpecific appropriations. attorney-general, fifty-two thousand nine hundred dollars.
+
+Specific appropriations.
+
+For the like compensations granted to the several district attornies of the United Slates, two thousand eight hundred dollars.
+
+For compensation to the marshals of the districts of Maine, New Hampshire, Vermont, Kentucky, east and west Tennessee, and Ohio, one thousand four hundred dollars.
+
+For defraying the expenses of the supreme, circuit, and district courts of the United Stales, including the district of Columbia, and of jurors and witnesses, in aid of the funds arising from lines, forfeitures and penalties; and likewise, for defraying the expenses of prosecution for offences against the United States, and for safe keeping of prisoners, including an additional appropriation of three thousand seven hundred and two dollars and sixty-six cents, for completing the gaol in the city of Washington, forty-three thousand seven hundred and two dollars and sixty-six cents.
+
+For the payment of sundry pensions granted by the late government, nine hundred dollars.
+
+For payment of the annuity granted to the children of the late Colonel John Harding, and Major Alexander Trueman, by an act of Congress, passed the fourteenth of May, one thousand eight hundred, six hundred dollars.
+
+For payment of the annual allowance to the invalid pensioners of the United States, from the fifth of March, one thousand eight hundred and three, to the fourth of March, one thousand eight hundred and four, ninety-three thousand dollars.
+
+For the maintenance and support of lighthouses, beacons, buoys and public piers, and stakeage of channels, bars and shoals, and for occasional improvement in the construction of lanterns and lamps, and other contingent expenses, fifty thousand nine hundred and seventy dollars and eighty-two cents.
+
+For rebuilding the lighthouse on the eastern end of New Castle island, in addition to the sum heretofore appropriated for that object, five hundred dollars.
+
+For the erection of the lighthouse on Smith’s Point, in addition to the sum heretofore appropriated for that object, three hundred and fifty dollars.
+
+For the payment of a balance due on contracts for building the lighthouse on Cape Hatteras, and beacon on Shell Castle island, and for a compensation to the persons who superintend and inspect the execution of the work, the balance of the former appropriation being carried to the credit of the surplus fund, one thousand dollars.
+
+For the erection of a lighthouse on New Point Comfort, in addition to the sum heretofore appropriated for that purpose, three thousand five hundred dollars.
+
+For erecting lighthouses and placing buoys in the sound between Long Island and the Main, in addition to the sum heretofore appropriated for that purpose, one thousand dollars.
+
+For the discharge of such miscellaneous demands against the United States, not otherwise provided for, as shall have been admitted in due course of settlement at the treasury, and which are of a nature, according to the usage thereof, to require payment in specie, four thousand dollars.
+
+For the expenses of intercourse with foreign nations, seventy-five thousand five hundred and sixty-two dollars.
+
+For the salaries of the commissioners under the seventh article of the treaty of amity, commerce, and navigation, between the United States and Great Britain, including half the compensation of the fifth commissioner, the salary of the assessor to the commissioners, the half of ex-SEVENTH CONGRESS. Sess. II. Ch. 20. 1803.215penses of the board, and the contingent expenses of the commissionersSpecific appropriations. of the United States, twenty-five thousand five hundred and sixty-six dollars and sixty-seven cents.
+
+Specific appropriations.
+
+For salaries of the agents of the United States in London and Paris, expenses of prosecuting claims and appeals in the courts of Great Britain, relative to captures of the vessels of the United States, and of defending American causes elsewhere, twenty-nine thousand dollars.
+
+For intercourse between the United States and Algiers, and other Barbary powers, one hundred thousand dollars.
+
+For the relief and protection of distressed American seamen, five thousand dollars.
+
+And be it further enacted, That for the purpose of obtaining further cessions of land from the Indian tribes, the sum of ten thousand dollars be, and the same is hereby appropriated.
+
+And be it further enacted, That the several appropriations herein before made, shall be paid and discharged out of the fund of six hundred thousand dollars, reserved by the act “making provision for the debt of the United States,” and out of any money which may be in the treasury, not otherwise appropriated.
+
+Approved, March 2, 1803.
