@@ -1,27 +1,37 @@
 ## An Act
 
-to authorize the President of the United States during the recess of the present Congress, to cause to be purchased or built a number if Vessels to be equipped as Galleys, or otherwise, in the service of the United States.
+making further appropriations for the Military and Naval establishments, and for the support of Government.
 
-June 5, 1794.
+March 3, 1795.
 
 [Obsolete.]
 
-President of U.S. may cause ten vessels to be built.
+Additional appropriations for the military establishment.
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That the President of the United States be, and he is hereby authorized, during the recess of the present Congress, if the same shall appear to him necessary for the protection of the United States, to cause a number of vessels, not exceeding ten, to be built or purchased, and to be How to be fitted out, manned, &c.fitted out, manned, armed and equipped as galleys or otherwise in the service of the United States, the officers and men to be on the same Pay and subsistence.pay, and to receive the same subsistence as officers of the same rank and men are entitled to, in the navy of the United States.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That including the appropriation of five hundred thousand dollars, made for the military establishment for the year one thousand seven hundred and ninety-five, by an act of the present session, there be appropriated for the said military establishment, a sum not exceeding one million four hundred and sixty-nine thousand four hundred and thirty-nine dollars, and twenty-nine cents; that is to say:—For the pay of the legion of the United States, three hundred and four thousand five hundred and forty-eight dollars: For the pay of the corps of artillery, fifty-six thousand eight hundred and sixty-eight dollars: For subsistence of the legion and artillery, three hundred and sixty-one thousand seven hundred and nineteen dollars and thirty cents: For forage and cavalry, thirty-three thousand seven hundred and twenty dollars: For clothing, one hundred and twenty thousand four hundred and forty dollars: For equipments for the cavalry, seven thousand three hundred and fourteen dollars: For horses for the cavalry, twenty-four thousand dollars: For bounty, five thousand dollars: For the hospital department, twenty thousand dollars: For the ordnance department, eleven thousand three hundred and sixty-five dollars and ninety-nine cents: For the Indian department, eighty thousand dollars: For the quartermaster’s department, one hundred and fifty thousand dollars: For contingencies of the war department, thirty thousand dollars: For the defensive protection of the frontiers, one hundred and thirty thousand dollars: For the completion of the fortifications, fifty thousand dollars: For additional pay and bounty to the legion and artillery, pursuant to an act of the present session, seventy-seven thousand four hundred and sixty-four dollars.
 
-How to be fitted out, manned, &c.
+And be it further enacted, That for defraying the expense ofDetachment of militia under General Morgan. six months pay and subsistence of a detachment of militia under the command of major general Morgan, pursuant to an act of the present session, there be appropriated the sum of one hundred thousand six hundred and eighty-two dollars; that is to say: For the general staff, four thousand one hundred and thirty-four dollars: For major Brooke’s battalion, nineteen thousand eight hundred and forty-eight dollars: For major Lynn’s battalion, twenty-one thousand three hundred dollars: For cavalry, twenty-three thousand four hundred dollars: For subsistence, twenty-four thousand dollars: For forage for officers and cavalry, eight thousand dollars.
 
-Pay and subsistence.
+Detachment of militia under General Morgan.
 
-President to appoint the officers, &c.
+And be it further enacted, That the surplus which maySurplus of appropriation to the naval department. remain unexpended of the sum of six hundred and eighty-eight thousand, eight hundred and eighty-eight dollars and eighty-two cents, which was appropriated for the use of the naval department, in the year one thousand seven hundred and ninety-four, by an act passed the ninth day of1794. ch. 63. June last, shall be, and the same is hereby appropriated to the use of the said naval department, for the year one thousand seven hundred and ninety-five.
 
-And be it further enacted, That the said officers shall be appointed, and commissioned by the President of the United States, and the said galleys or vessels be stationed in such parts of the United States, as he may direct.
+Surplus of appropriation to the naval department.
 
-Appropriation therefor.
+1794. ch. 63.
 
-And be it further enacted, That there be appropriated for the purpose aforesaid, the sum of eighty thousand dollars to be paid out of the proceeds of any revenue of the United States, which now are, or hereafter during the present session, shall be provided, not being otherwise President authorized to borrow $80,000.appropriated. And that the President of the United States be authorized to take on loan of the Bank of the United States, or of any other body politic or corporate, person or persons, the said sum of eighty thousand dollars, to be reimbursed, principal and interest, out of the said proceeds, appropriated as aforesaid, according to such contract or contracts, which shall be made concerning the same.
+And be it further enacted, That there be appropriated theMilitary pensions, and contingent purposes of government. several sums following, to wit: For the payment of military pensions, for the year one thousand seven hundred and ninety-five, eighty-five thousand three hundred and fifty-seven dollars and four cents; and a sum not exceeding ten thousand dollars for the contingent purposes of government, subject to the disposition of the President of the United States.
 
-President authorized to borrow $80,000.
+Military pensions, and contingent purposes of government.
 
-Approved, June 5, 1794.
+And be it further enacted, That the several appropriationsOut of what funds these appropriations are payable. herein before made, shall be paid and discharged out of the funds following, to wit: First the surplus of the sum of six hundred thousand dollars, reserved by the act “making provision for the debt of the United States,” and which will accrue during the year one thousand seven1790, ch. 34. hundred and ninety-five: Secondly, the surplus of revenue and income beyond the appropriations heretofore charged thereupon, to the end of the year one thousand seven hundred and ninety-five: And thirdly, the surplus which shall remain unexpended of the monies appropriated to the use of the war department for the year one thousand seven hundred and ninety-four.
+
+Out of what funds these appropriations are payable.
+
+1790, ch. 34.
+
+And be it further enacted, That the President of the UnitedPresident may borrow to the amount of these appropriations. States be empowered to borrow, on behalf of the United States, of the Bank of the United States, which is hereby authorized to lend the same, or of any other body or bodies politic, person or persons, any sum or sums not exceeding in the whole, the sums herein appropriated, and to be applied to the purposes aforesaid, and to be reimbursed as well interest as principal out of the funds aforesaid.
+
+President may borrow to the amount of these appropriations.
+
+Approved, March 3, 1795.
