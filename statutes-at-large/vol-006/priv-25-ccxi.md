@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Mary A. Patrick.
+for the relief of Joseph Jackson.
 
-July 7, 1838.
+March 3, 1839.
 
-That the proper accounting officers of the treasury be,Account to be settled, and allowance made. and they hereby are, required to settle the account of Captain Matthew Alexander Patrick, late captain first regiment United States artillery, and to allow to Mary A. Patrick, his widow, the pay and emoluments of a captain, from the eleventh of August, eighteen hundred and thirty, to the fourth of February, eighteen hundred and thirty-three, to be paid to the said Mary A. Patrick, out of any money in the treasury not otherwise appropriated
+That the Secretary of the Treasury cause to be audited and settled the claim of Joseph Jackson, for a horse lost in thePayment for a horse lost. service of the United States, in Florida, for want of forage, upon the principles stated in the report of the Committee of Claims accompanying this bill.
 
-Account to be settled, and allowance made.
+Payment for a horse lost.
 
-Approved, July 7, 1838.
+Approved, March 3, 1839.
