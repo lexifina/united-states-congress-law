@@ -1,113 +1,71 @@
 ## An Act
 
-for laying a Duty on Goods, Wares, and Merchandises imported into the United States.(a)(a)Duty Acts. Act of July 4, 1789, chap. 2; act of August 4, 1790, chap. 35; act of June 5, 1794, chap. 51; act of January 29, 1795, chap. 17; act of March 3, 1797, chap. 10; act of May 13, 1800, chap. 66; act of March 27, 1804, chap. 57; act of June 7, 1794, chap. 54; act of January 29, 1795, chap. 17; act of March 27, 1804, chap. 46; act of July 8, 1797, chap. 15; act of May 7, 1800, chap. 43; act of March 27, 1804, chap. 57; act of July 1, 1812, chap. 112; act of February 25, 1813, chap. 30; act of August 2, 1813, chap. 38; act of April 27, 1816, chap. 107; act of January 14, 1817, chap. 3; act of April 20, 1818, chap. 105; act of April 20, 1818, chap. 93; act of May 21, 1824, chap. 136; act of May 19, 1828, chap. 55; act of May 24, 1828, chap. 102; act of May 28, 1830, chap. 147; act of July 14, 1832, chap. 227; act of March 2, 1833, chap. 62; act of September 11, 1841, chap. 24; act of August 30, 1842, chap. 270.
+providing fur the enumeration of the Inhabitants of the United States.(a)(a)The acts providing for taking a census of the inhabitants of the United States, subsequent to this act, have been : 1800.—Act of February 28, 1800, chap. 12; act of April 12, 1800, chap. 23. 1810.—Act of March 26, 1810, chap. 17; act of May 1, 1810; act of March 2, 1811, chap. 34; act of March 3, 1811, chap. 44. 1820.—Act of March 14, 1820. 1830.—Act of March 23, 1830, chap. 39. 1840.—Act of March 3, 1839, chap. 79; act of February 26, 1840, chap. 3; act of Jan. 14, 1841, chap. 3; act of September 1, 1841, chap. 15; resolution September 1, 1841.
 
-July 4, 1789.
+March 1, 1790.
 
-[Repealed.]
+[Obsolete.]
 
-Act of August 10, 1790, ch. 38, sec. 1 and 2.
+Be it enacted by the Senate and House, of RepresentativesMarshals in the several districts of the U. States to take the enumeration. of the United States of America in Congress assembled, That the marshals of the several districts of the United States shall be, and they are hereby authorized and required to cause the number of the inhabitants within their respective districts to be taken; omitting in such enumeration Indians not taxed, and distinguishing free persons, including thoseMode of enumeration. bound to service for a term of years, from all others; distinguishing also the sexes and colours of free persons, and the free males of sixteen years and upwards from those under that age; for effecting whichMay appoint assistants. purpose the marshals shall have power to appoint as many assistants within their respective districts as to them shall appear necessary; assigning to each assistant a certain division of his district, which division shall consist of one or more counties, cities, towns, townships, hundreds or parishes, or of a territory plainly and distinctly bounded by water courses, mountains, or public roads. The marshals and their assistants shallMarshals and assistants to take an oath. respectively take an oath or affirmation, before some judge or justice of the peace, resident within their respective districts, previous to their entering on the discharge of the duties by this act required. The oathForm of the oath. or affirmation of the marshal shall be, “I, A. B. marshal of the district of do solemnly swear (or affirm) that I will well and truly cause to be made, a just and perfect enumeration and description of all persons resident within my district, and return the same to the President of the United States, agreeably to the directions of an act of Congress, intituled ‘An act providing for the enumeration of the inhabitants of the United States,’ according to the best of my ability.” The oath or affirmation of an assistant shall be, “I, A. B. do solemnly swear (or affirm) that I will make a just and perfect enumeration and description of all persons resident within the division assigned to me by the marshal of the district of and make due return thereof to the said marshal, agreeably to the directions of an act of Congress, intituled ‘An act providing for the enumeration of the inhabitants of the United States,’ according to the best of my ability.” The enumeration shallThe enumeration, to commence on the first Monday in August, 1790, and close in nine months. commence on the first Monday in August next, and shall close within nine calendar months thereafter. The several assistants shall, within the said nine months, transmit to the marshals by whom they shall be respectively appointed, accurate returns of all persons, except Indians not taxed, within their respective divisions, which returns shall be madeReturns to be by schedule. in a schedule, distinguishing the several families by the names of their master, mistress, steward, overseer, or other principal person therein, in manner following, that is to say:
 
-Specific duties on certain enumerated articles.
+Marshals in the several districts of the U. States to take the enumeration.
 
-On all teas imported from China or India, in ships built in the UnitedOn teas imported from India or China. States, and belonging to a citizen or citizens thereof, or in ships or vessels built in foreign countries, and on the sixteenth day of May last wholly the property of a citizen or citizens of the United States, and so continuing until the time of importation, as follows:
+Mode of enumeration.
 
-On all teas imported from Europe in ships or vessels built in theOn teas imported from Europe. United States, and belonging wholly to a citizen or citizens thereof, or in ships or vessels built in foreign countries, and on the sixteenth day of May last wholly the property of a citizen or citizens of the United States, and so continuing until the time of importation, as follows:
+May appoint assistants.
 
-On all teas imported, in any other manner than as above mentioned, as follows:—
+Marshals and assistants to take an oath.
 
-On all other goods imported from India or China, 12½ per centum ad valorem.On all goods, wares, and merchandise, other than teas, imported from China or India, in ships not built in the United States, and not wholly the property of a citizen or citizens thereof, nor in vessels built in foreign countries, and on the sixteenth day of May last wholly the property of a citizen or citizens of the United States, and so continuing until the time of importation, twelve and a half percent ad valorem.
+Form of the oath.
 
-On all other goods imported from India or China, 12½ per centum ad valorem.
+The enumeration, to commence on the first Monday in August, 1790, and close in nine months.
 
-On other enumerated articles, 10 per centum ad valorem.On all looking-glasses, window, and other glass (except black quart bottles),
+Returns to be by schedule.
 
-On other enumerated articles, 10 per centum ad valorem.
+The number of persons within my division, consisting of appears in a schedule hereto annexed, subscribed by me this day of 179
 
-On all China, stone, and earthenware,
+A. B. assistant to the marshal of
 
-On gunpowder,
+Form of the schedule.Schedule of the whole Number of Persons within the Division allotted to A. B.
 
-On all paints ground in oil,
+Form of the schedule.
 
-On shoe and knee buckles,
+Assistant failing to make a return, or making false return, penalty on.
 
-On gold and silver lace, and
+And be it further enacted, That every assistant failing to make return, or making a false return of the enumeration to the marshal, within the time by this act limited, shall forfeit the sum of two hundred dollars.
 
-On gold and silver leaf,
+Marshals to file return with the clerks of the district courts, and transmit the aggregate amount thereof to the President, on or before the 1st of Sept. 1791;
 
-Ten per centum ad valorem
+And be it further enacted, That the marshals shall file the several returns aforesaid, with the clerks of their respective district courts, who are hereby directed to receive and carefully preserve the same: And the marshals respectively shall, on or before the first day of September, one thousand seven hundred and ninety-one, transmit to the President of the United States, the aggregate amount of each description of persons within their respective districts. And every marshal failing to file the returns of his assistants, or any of them, with the clerks of their respective district courts, or failing to return the aggregate penalty for failing so to do.amount of each description of persons in their respective districts, as the same shall appear from said returns, to the President of the United States, within the time limited by this act, shall, for every such Forfeitures how recoverable,offence, forfeit the sum of eight hundred dollars; all which forfeitures shall be recoverable in the courts of the districts where the offences shall be committed, or in the circuit courts to be held within the same, by action of debt, information or indictment; the one half thereof to the use of the United States, and the other half to the informer; but where the prosecution shall be first instituted on behalf of the United States, and discovered.the whole shall accrue to their use. And for the more effectual discovery of offences, the judges of the several district courts, at their next sessions to be held after the expiration of the time allowed for making the returns of the enumeration hereby directed, to the President of the United States, shall give this act in charge to the grand juries, in their respective courts, and shall cause the returns of the several assistants to be laid before them for their inspection.
 
-On other enumerated articles, 7 ½ per ct. ad valorem.On all blank books,
+penalty for failing so to do.
 
-On other enumerated articles, 7 ½ per ct. ad valorem.
+Forfeitures how recoverable,
 
-On all writing, printing, or wrapping paper, paper-hangings, and pasteboard,
+and discovered.
 
-On all cabinet wares,
+Assistants, rate of compensation to.
 
-On all buttons,
+And be it further enacted, That every assistant shall receive at the rate of one dollar for every one hundred and fifty persons by him returned, where such persons reside in the country; and where such persons reside in a city, or town, containing more than five thousand persons, such assistant shall receive at the rate of one dollar for every three hundred persons; but where, from the dispersed situation of the inhabitants in some divisions, one dollar for every one hundred and fifty persons shall be insufficient, the marshals, with the approbation of the judges of their respective districts, may make such further allowance to the assistants in such divisions as shall be deemed an adequate compensation, provided the same does not exceed one dollar for every fifty persons Marshals, their compensation.by them returned. The several marshals shall receive as follows: The marshal of the district of Maine, two hundred dollars; the marshal of the district of New Hampshire, two hundred dollars; the marshal of the district of Massachusetts, three hundred dollars; the marshal of the district of Connecticut, two hundred dollars; the marshal of the district of New York, three hundred dollars; the marshal of the district of New Jersey, two hundred dollars; the marshal of the district of Pennsylvania, three hundred dollars; the marshal of the district of Delaware, one hundred dollars; the marshal of the district of Maryland, three hundred dollars; the marshal of the district of Virginia, five hundred dollars; the marshal of the district of Kentucky, two hundred and fifty dollars; the marshal of the district of North Carolina, three hundred and fifty dol-FIRST CONGRESS. Sess. II. Ch. 3. 1790.103lars; the marshal of the district of South Carolina, three hundred dollars; the marshal of the district of Georgia, two hundred and fifty dollars And to obviate all doubts which may arise respecting the persons o be returned, and the manner of making returns,
 
-On all saddles,
+Marshals, their compensation.
 
-On all gloves of leather,
+Be it enacted, That every person whose usual place of abodeRules for ascertaining residence. shall be in any family on the aforesaid first Monday in August next, shall be returned as of such family; and the name of every person, who shall be an inhabitant of any district, but without a settled place of residence, shall be inserted in the column of the aforesaid schedule, which is allotted for the heads of families, in that division where he or she shall be on the said first Monday in August next, and every person occasionally absent at the time of the enumeration, as belonging to that place in which he usually resides in the United States.
 
-On all hats of beaver, fur, wool, or mixture of either,
+Rules for ascertaining residence.
 
-On all millinery ready made,
+And be it further enacted, That each and every person moreWhat person of a family shall render an account of the numbers therein, than sixteen years of age, whether heads of families or not, belonging to any family within any division of a district made or established within the United States, shall be, and hereby is, obliged to render to such assistant of the division, a true account, if required, to the best of his or her knowledge, of all and every person belonging to such family respectively, according to the several descriptions aforesaid, on pain of forfeiting twenty dollars, to be sued for and recovered by such assistant, the oneand penalty for refusing. half for his own use, and the other half for the use of the United States.
 
-On all castings of iron, and upon slit and rolled iron,
+What person of a family shall render an account of the numbers therein,
 
-On all leather tanned or tawed, and all manufacture of leather, except such as shall be otherwise rated.
+and penalty for refusing.
 
-On canes, walking sticks, and whips,
+And be it further enacted, That each assistant shall, previousCopies of the schedule in each division to be set up at public places, and when. to making his return to the marshal, cause a correct copy, signed by himself, of the schedule, containing the number of inhabitants within his division, to be set up at two of the most public places within the same, there to remain for the inspection of all concerned; for each of which copies the said assistant shall be entitled to receive two dollars, providedExtended to Rhode Island by act of July 5, 1790, ch. 25. proof of a copy of the schedule having been so set up and suffered to remain, shall be transmitted to the marshal, with the return of the number of persons; and in case any assistant shall fail to make such proofTo the state of Vermont, March 2, 1791, ch. 12. to the marshal, he shall forfeit the compensation by this act allowed him.
 
-On clothing ready made,
+Copies of the schedule in each division to be set up at public places, and when.
 
-On all brushes,
+Extended to Rhode Island by act of July 5, 1790, ch. 25.
 
-On gold, silver, and plated ware, and on jewelry and paste work,
+To the state of Vermont, March 2, 1791, ch. 12.
 
-On anchors, and on all wrought, tin, and pewter ware,
-
-On playing cards, per pack, ten cents.
-
-Seven and a half per centum ad valorem
-
-On every coach, chariot, or other four-wheel carriage, and on every chaise, solo, or other two-wheel carriage, or parts thereof,
-
-fifteen per centum ad valorem
-
-On all other goods, except certain articles, 5 per cent, on the value at the time and place of importation.On all other goods, wares, and merchandise, five per centum on the value thereof at the time and place of importation, except as follows: saltpeter, tin in pigs, tin plates, lead, old pewter, brass, iron and brass wire, copper in plates,(a)(a)Round copper in bars, and copper plates turned up at the edges, are not subject to duty under this act, or under the act of August 10, 1790, and the act of May 2, 1792; by which “copper in plates, and copper in pigs and bars,” is exempted from duty. United States v. Kidd & Watson, 4 Cranch, 1; 2 Cond. Rep. 1. wool, cotton, dyeing woods, and dyeing drugs, raw hides, beaver, and all other furs, and deer skins.
-
-On all other goods, except certain articles, 5 per cent, on the value at the time and place of importation.
-
-Duty on hemp and cotton imported after the 1st Dec. 1790.
-
-And be it further enacted by the authority aforesaid, That from and after the first day of December, which shall be in the year one thousand seven hundred and ninety, there shall be laid a duty on every one hundred and twelve pounds, weight of hemp imported as aforesaid, of sixty cents; and on cotton per pound, three cents.
-
-Drawback allowed for the duties on goods exported within 12 months.
-
-And be it [further] enacted by the authority aforesaid, That all the duties paid, or secured to be paid upon any of the goods, wares, and merchandises as aforesaid, except on distilled spirits, other than brandy and geneva, shall be returned or discharged upon such of the said goods, FIRST CONGRESS. Sess. I. Ch. 3. 1789. 27wares, or merchandises, as shall within twelve months after payment made, or security given, be exported to any country without the limits of the United States, as settled by the late treaty of peace; except oneExcept one per cent. per centum on the amount of the said duties, in consideration of the expense which shall have accrued by the entry and safe-keeping thereof.
-
-Except one per cent.
-
-Allowance in lieu of a draw, back on dried and pickled fish and salted provisions exported.
-
-And be it [further] enacted by the authority aforesaid, That there shall be allowed and paid on every quintal of dried, and on every barrel of pickled fish, of the fisheries of the United States, and on every barrel of salted provision of the United States, exported to any country without the limits thereof, in lieu of a drawback of the duties imposed on the importation of the salt employed and expended therein, viz:
-
-On every quintal of dried fish, five cents.
-
-On every barrel of pickled fish, five cents.
-
-On every barrel of salted provision, five cents.
-
-And be it further enacted by the authority aforesaid, That a discount of ten per cent, on all the duties imposed by this act, shallDiscount on duties for goods imported in vessels of citizens. be allowed on such goods, wares and merchandises, as shall be imported in vessels built in the United States, and which shall be wholly the property of a citizen or citizens thereof, or in vessels built in foreign countries, and on the sixteenth day of May last, wholly the property of a citizen or citizens of the United States, and so continuing until the time of importation.
-
-Discount on duties for goods imported in vessels of citizens.
-
-And be it further enacted by the authority aforesaid, That this act shall continue and be in force until the first day of June, whichContinuance of the act. shall be in the year of our Lord one thousand seven hundred and ninety-six, and from thence until the end of the next succeeding session of Congress which shall be held thereafter, and no longer.
-
-Continuance of the act.
-
-Approved, July 4, 1789.
+Approved, March 1, 1790.
