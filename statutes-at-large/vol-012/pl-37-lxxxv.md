@@ -1,23 +1,15 @@
 ## An Act
 
-to amend an Act entitled “An Act making Appropriations far the Service of the Post Office Department during the fiscal Year ending the thirtieth of June, eighteen hundred and sixty-three,” approved April seventeenth, eighteen hundred and sirty-two.
+concerning Letters of Marque, Prizes, and Prize Goods.
 
-May 26, 1862.
+March 3, 1863.
 
-1862, ch. 58.
+That in all domestic and foreignPresident may issue letters of marque, &c. wars the President of the United States is authorized to issue to private armed vessels of the United States, commissions, or letters of marque and general reprisal in such form as he shall think proper, and under the seal of the United States, and make all needful rules and regulations for the government and conduct thereof, and for the adjudicationRules for adjudication, &c., of prizes.Authority, when to cease. and disposal of the prizes and salvages made by such vessels: Provided, That the authority conferred by this act shall cease and terminate at the end of three years from the passage of this act.
 
-Ante, p. 381.
+President may issue letters of marque, &c.
 
-That the provision of the first Payment to twenty-five additional clerks to be made from what fund.section of the act entitled “An act making appropriations for the service of the Post Office Department during the fiscal year ending the thirtieth of June, eighteen hundred and sixty-three,” approved April seventeenth, eighteen hundred and sixty-two, which appropriates the sum of eight thousand eight hundred dollars “for compensation of twenty-five additional 1862, ch. 8.Ante, p. 332.clerks in the Post Office Department, authorized by the ‘Act to promote the efficiency of the dead letter office,’ approved January twenty-first, eighteen hundred and sixty-two, from the date of their appointment to the thirtieth of June, eighteen hundred and sixty-two,” be and the same is hereby so amended, that the said sum of eight thousand eight hundred dollars shall be payable out of the appropriation made out of any money in the Treasury not otherwise appropriated, to supply deficiencies in the revenue of the Post Office Department for the year ending the thirtieth of June, eighteen hundred and sixty-two, contained in theTHIRTY-SEVENTH CONGRESS. Sess. II. Ch. 85, 86. 1862.409 third section of the act entitled “An act making appropriations for the1861, ch. 73, § 3.Ante, p. 205. service of the Post Office Department during the fiscal year ending the thirtieth of June, eighteen hundred and sixty-two,” approved March second, eighteen hundred and sixty-one.
+Rules for adjudication, &c., of prizes.
 
-Payment to twenty-five additional clerks to be made from what fund.
+Authority, when to cease.
 
-1862, ch. 8.
-
-Ante, p. 332.
-
-1861, ch. 73, § 3.
-
-Ante, p. 205.
-
-Approved, May 26, 1862.
+Approved, March 3, 1863.
