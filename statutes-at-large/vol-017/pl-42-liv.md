@@ -1,11 +1,13 @@
 ## An Act
 
-authorizing the President of the United States to re-establish the Monroe Land District in the State of Louisiana.
+authorizing the Secretary of War to contract for the Construction of a light draught Snag-boat to ply on the Mississippi, Missouri, and Arkansas Rivers.
 
-March 16, 1872.
+Jan. 23, 1873.
 
-ThatMonroe land district in Louisiana re-established. the President of the United States be, and he is hereby, authorized, if in his judgment the public interests would be subserved thereby, to re-establish the Monroe land district in the State of Louisiana, with the same boundaries that existed before the consolidation of said land district with the land district at New Orleans.
+Construction of A light-draught snag-boat may be contracted for.
 
-Monroe land district in Louisiana re-established.
+Cost, and from what appropriation.
 
-Approved, March 16, 1872.
+That the Secretary of War be, and is hereby, authorized to contract for the construction of a light-draught snag-boat to ply on the Mississippi, Missouri, and Arkansas rivers: Provided, That said contract shall not require more than twenty-five thousand dollars over and above the amount available for such purpose, to be taken from the next appropriation made for the improvement of said rivers.
+
+Approved, January 23, 1873.
