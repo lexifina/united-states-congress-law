@@ -1,15 +1,23 @@
 ## An Act
 
-to authorize the appointment of a marshal for the northern district of the state of Alabama.
+to amend an act, entitled “An act to grant a quantity of land to the stale of Illinois, for the purpose of aiding in opening a canal to connect the waters of Illinois river with those of Lake Michigan,” and to allow further time to the state of Ohio for commencing the Miami canal from Dayton to Lake Erie.(a)(a) An act to authorize the state of Illinois to open a canal through the public lands to connect the Illinois river with Lake Michigan, March 30, 1822, ch. 14. An act to authorize the selection of certain Wabash and Erie Canal lands in the state of Ohio, June 30, 1834, ch. 137. An act to grant certain lands to the state of Indiana, the better to enable the said state to extend and complete the Wabash and Erie Canal from Terre Haute to the Ohio river, March 3, 1845, ch. 42.
 
-May 5, 1830.
+An act to authorize the state of Illinois to open a canal through the public lands to connect the Illinois river with Lake Michigan, March 30, 1822, ch. 14.
 
-Marshal created for North Alabama.
+An act to authorize the selection of certain Wabash and Erie Canal lands in the state of Ohio, June 30, 1834, ch. 137.
 
-That a marshal shall be appointed for the northern district of the state of Alabama, whose duties shall be the same, in every respect, within said district, as those required by law to be performed by the present marshal.
+An act to grant certain lands to the state of Indiana, the better to enable the said state to extend and complete the Wabash and Erie Canal from Terre Haute to the Ohio river, March 3, 1845, ch. 42.
 
-And be it further enacted, That when a marshal shall be appointedSalary, fees. for said northern district, he shall be entitled to a salary of two hundred dollars per annum, besides the fees of office fixed by law. And the salary of the present marshal be two hundred dollars per annum, instead of the sum heretofore allowed. The sum allowed, by law, to the marshal of Alabama, for taking the fifth census, shall be divided between the marshals of south and north Alabama, according to the number of souls enumerated in each district; and so soon as the marshal for the northern district shall be appointed under this act, the duties of the present marshal shall cease and determine in said district.
+March 2, 1833.
 
-Salary, fees.
+Act of March 2, 1827, ch. 56.
 
-Approved, May 5, 1830.
+Lands granted to Illinois.
+
+That the lands granted to the state of Illinois by the act to which this is an amendment, may be used and disposed of by said state, for the purpose of making a railroad instead of a canal as in said act contemplated; and that the time for commencing and completing said canal or railroad, whichever the state of Illinois may choose to make, be and is extended five years; Provided, That if a railroad is made in place of a canal, the state of Illinois shall be subject to the same duties and obligations, and the government of the United States shall be entitled to, and have the same privileges on said railroad, which they would have had through the canal, if it had been opened.
+
+Ohio canal.And be it further enacted, That the further time of five years be allowed the state of Ohio to commence the Miami canal from Dayton to Lake Erie, in addition to the time now allowed therefor by law.
+
+Ohio canal.
+
+Approved, March 2, 1833.
