@@ -1,11 +1,13 @@
 ## An Act
 
-for the Relief of Philip Miller.
+granting a Pension to Mrs. Elizabeth V. Lomax.
 
-March 19, 1852.
+Jan. 13, 1853.
 
-That the Secretary of Philip Miller to be placed on pension roll at 88 per month from May 1, 1848.the Interior be required to place the name of Philip Miller, of Kentucky, upon the roll of invalid pensioners, and that the said Philip Mil-728 THIRTY-SECOND CONGRESS. Sess. I. Ch. 18, 21, 22, 23. 1852.ler be entitled to receive the sum of eight dollars per month during his natural life, to commence on the first day of May, eighteen hundred and forty-eight.
+That the Secretary of the Interior Elizabeth V. Lomax to be placed on the pension roll.be, and he is hereby directed to place the name of Mrs. Elizabeth V. Lomax, widow of Mann Page Lomax, deceased, late Major of the Ordnance Corps, United States Army, on the pension roll, at the rate of one half the monthly pay to which her husband was entitled at the time of his death, commencing on the first day of January, A. D. eighteen 1853, ch. 83.hundred and fifty, and to continue for and during the term of five years.
 
-Philip Miller to be placed on pension roll at 88 per month from May 1, 1848.
+Elizabeth V. Lomax to be placed on the pension roll.
 
-Approved, March 19, 1852.
+1853, ch. 83.
+
+Approved, January 13, 1853.
