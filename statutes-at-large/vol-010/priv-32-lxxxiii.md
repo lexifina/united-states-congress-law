@@ -1,13 +1,13 @@
 ## An Act
 
-for the Relief of Monmouth B. Hart, Joel Kelly, and William Close, Securities for the late Benjamin F. Hart, a Purser in the United States Navy.
+for the Relief of Mary W. Thompson, and Mrs. Elizabeth V. Lomax, and Mrs. A. M. Dade.
 
-August 16, 1852.
+Feb. 26, 1853.
 
-That the proper accounting Adjustment of the accounts of the late Benjajamin F. Hart.officers of the treasury be, and they are hereby authorized and directed in the adjustment of the account of the late purser Benjamin F. Hart, to credit him with the amount of the loss of his private stores occasioned by the wreck of the United States ship Concord, to which he was attached, as nearly as the same can be ascertained; and, also, with the difference between the amount of public stores received by him as purser of the said vessel and the aggregate amount of those issued and those which came to the hands of his successor; and to make such other allowances as the said accounting officers may deem equitable under the circumstances of the case: Provided, however, That the said Proviso.credits and allowances shall not exceed the balance which was found due to the United States upon the last settlement of the account of said purser.
+That the Secretary of the Interior Pensions of Mary W. Thompson, Elizabeth V. Lomax, A. M. Dade.be directed to place the name of Mary W. Thompson, widow of Lieutenant-Colonel Alexander Thompson, upon the pension roll, and pay THIRTY-SECOND CONGRESS. Sess. II. Ch. 84, 85, 86. 1853. 757to her, during her widowhood, the pension heretofore allowed to her, to commence on the first day of January, one thousand eight hundred and fifty-two; and the pension heretofore allowed to Mrs. Elizabeth V. Lomax, Ante, p. 743.widow of Mann P. Lomax, late Major of the Ordnance Corps, shall commence on the twenty-seventh day of March, eighteen hundred and forty-two, and continue for and during her widowhood. And, that the Secretary of the Interior be directed to place the name of A. M. Dade, widow of Major F. L. Dade, deceased, late of the United States army, on the pension roll, from the twenty-eighth December, eighteen hundred and forty, for and during her natural life, at the same rate of pension she has heretofore received.
 
-Adjustment of the accounts of the late Benjajamin F. Hart.
+Pensions of Mary W. Thompson, Elizabeth V. Lomax, A. M. Dade.
 
-Proviso.
+Ante, p. 743.
 
-Approved, August 16, 1852.
+Approved, February 26, 1853.
