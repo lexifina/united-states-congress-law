@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of John Nash.
+to authorize the Postmaster-General to execute a Contract with Messrs. Garman, Wigle, and Benford, for carrying the Mail from Cumberland, Maryland, to Greensburg, Pennsylvania.
 
-August 23, 1856.
+Jan. 13, 1857.
 
-That the Secretary of the Treasury be and he is hereby directed to pay to John Nash, owner of the John Nash to be paid $100.schooner L. J. Bowden, the sum of one hundred dollars, out of any moneys in the treasury not otherwise appropriated, the same being one moiety of the penalty collected of the master of the said vessel by the collector of the port of Fredericksburg, in the year eighteen hundred and fifty-three, for a breach of the revenue laws, it having been made to appear that the said penalty was incurred without any design to violate the law.
+That the Postmaster-General Contract to be made with Garman, Wigle, and Benford, for mail service.be and he is hereby authorized to execute a contract with Messrs. Garman, Wigle, and Benford, accepted bidders at the late lettings of mail contracts on route number three thousand three hundred and thirty-one, from Cumberland, Maryland, to Greensburg, Pennsylvania, at the sum of forty-three hundred and twenty dollars per annum.
 
-John Nash to be paid $100.
+Contract to be made with Garman, Wigle, and Benford, for mail service.
 
-Approved, August 23, 1856.
+Approved, January 13, 1857.
