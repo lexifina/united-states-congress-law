@@ -1,87 +1,11 @@
 ## An Act
 
-concerning invalid pensioners.
+authorizing the discharge of Edward Martinfrom imprisonment.
 
-April 18, 1814.
+March 3, 1815.
 
-That the secretary of war be, and he is herebySecretary of War to place certain persons on the list of invalid pensioners, at certain rates.Act of April 10, 1806, ch. 25. directed to place the following named persons, (whose claims have been transmitted to Congress pursuant to a law passed tenth April, one thousand eight hundred and six,) on the pension-list of invalid pensioners, according to the rates, and to commence at the times herein mentioned, that is to say:
+To be discharged from imprisonment.
 
-Secretary of War to place certain persons on the list of invalid pensioners, at certain rates.
+That the marshal of the district of Rhode Island be, and he hereby is, authorized and directed, to discharge from imprisonment Edward Martin of Newport, in the state of Rhode Island, now confined in jail at Newport, in said district, at the suit of the United States: Provided, That the said Edward Martin shall remain liable to the United States for the amount of the bond executed by Andrew Oburg, captain of the Swedish schooner Lichlighten, as principal, and by the said Martin and George W. Martin, sureties, and renew his obligation to the United States for said amount, payable in two years from the day of his discharge, in such form as the attorney of the United States for the district aforesaid shall think proper.
 
-Act of April 10, 1806, ch. 25.
-
-Samuel C. Arickson, at the rate of five dollars per month, to commencePensioners and their rates. the tenth June, one thousand eight hundred and thirteen.
-
-Pensioners and their rates.
-
-Alexander Barr, at the rate of one dollar twenty-five cents per month, to commence twenty-ninth July, one thousand eight hundred and thirteen.
-
-Ezra Bellows, at the rate of five dollars per month, to commence from twentieth June, one thousand eight hundred and twelve.
-
-Daniel Dodd, at the rate of two dollars fifty cents per month, to commence on the eighteenth of May, one thousand eight hundred and thirteen.
-
-Joel Terrell, at the rate of three dollars thirty-three cents per month, to commence on the eighteenth December, one thousand eight hundred and thirteen.
-
-George Dugan, at the rate of two dollars fifty cents per month, to commence on tenth February, one thousand eight hundred and fourteen.
-
-Joseph King, at the rate of two dollars fifty cents per month, to commence the nineteenth October, one thousand eight hundred and thirteen.
-
-Andrew Green, at the rate of one dollar sixty-seven cents per month, to commence on the fourteenth day of October, one thousand eight hundred and thirteen.
-
-Hugh Barns, at the rate of five dollars per month, to commence fifteenth June, one thousand eight hundred and thirteen.
-
-Enoch Ducker, at the rate of five dollars per month, to commence the second February, one thousand eight hundred and fourteen.
-
-Samuel Hawkins, at the rate of three dollars and thirty-three cents per month, to commence on the fourth February, one thousand eight hundred and fourteen.
-
-Darby Marrs, at the rate of five dollars per month, to commence the twenty-fifth December, one thousand eight hundred and thirteen.
-
-Benjamin Daniels, at the rate of twenty-five dollars per month, to commence the twenty-second February, one thousand eight hundred and fourteen.
-
-Robert M’Cullock, at the rate of two dollars fifty cents per month, to commence the fourteenth February, one thousand eight hundred and fourteen.
-
-John Gilbert, at the rate of five dollars per month, to commence the thirtieth June, one thousand eight hundred and thirteen.
-
-Pensioners.Henry Brenneman, at the rate of five dollars per month, to commence the fourth February, one thousand eight hundred and fourteen.
-
-Pensioners.
-
-William Blanchard, at the rate of five dollars per month, to commence the thirtieth July, one thousand eight hundred and thirteen.
-
-John Kersenar, at the rate of three dollars thirty-three cents per month, to commence the first March, one thousand eight hundred and fourteen.
-
-Robert Neil, at the rate of five dollars per month, to commence the fifth of March, one thousand eight hundred [and] fourteen.
-
-John Berry, at the rate of five dollars per month, to commence the thirty-first March, one thousand eight hundred and fourteen.
-
-Jonathan Willard, at the rate of ten dollars per month, to commence on March the seventh, one thousand eight hundred and fourteen.
-
-Levi Bishop, of New York, at the rate of five dollars per month, to commence the twelfth of October, one thousand eight hundred and twelve.
-
-John Fain, at the rate of four dollars per month, to commence on the tenth day of September, one thousand eight hundred and thirteen.
-
-Increased pensions.
-
-And be it further enacted, That the pensions of the following named persons, already placed on the pension-list of the United States, whose claims for an increase of pension have been transmitted Act of April 10, 1806, ch. 25.to Congress, pursuant to the act aforesaid, be increased to the sums herein respectively annexed to their names; the said increase to commence at the times herein mentioned, that iS to say:
-
-Act of April 10, 1806, ch. 25.
-
-Benjamin Jenkins, five dollars per month, to commence on the sixteenth of February, one thousand eight hundred and fourteen.
-
-Abner Rose, five dollars per month, to commence on the fourth of March, one thousand eight hundred and fourteen.
-
-Richard Fairbrother, five dollars per month, to commence thirtieth September, one thousand eight hundred and thirteen.
-
-Joseph Cutler, ten dollars per month, to commence on the twenty-eighth February, one thousand eight hundred and twelve.
-
-Thomas Monday, five dollars per month, to commence on the thirtieth January, one thousand eight hundred and fourteen.
-
-Hezekiah Bailey, ten dollars per month, to commence on the thirtieth December, one thousand eight hundred and thirteen.
-
-Elisha Reynolds, three dollars thirty-three cents per month, to commence on the sixth April, one thousand eight hundred and twelve.
-
-Depositions substantiating facts, &c. how taken.
-
-And be it further enacted, That depositions substantiating the facts necessary to entitle any person to be placed on the pension list, or to an increase of pension, may hereafter be taken before any judge of any of the courts of the state or territory in which such person may reside, and the certificate of the clerk of the court, whereof the said judge is a member, shall be a sufficient authentication of his being such a judge.
-
-Approved, April 18, 1814.
+Approved, March 3, 1815.
