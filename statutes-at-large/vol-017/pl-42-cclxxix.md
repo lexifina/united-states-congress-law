@@ -1,17 +1,39 @@
 ## An Act
 
-to authorize the Appointment of certain Officers in the Quartermaster’s Department.
+to provide for the Sale of the Lands of the United States containing Coal.
 
-June 3, 1872.
+March 3, 1873.
 
-That the President be, andCertain officers may be appointed in the quartermaster’s department of the army, &c.1866, ch. 299, § 13.Vol. xiv. p. 334.No officer to be reduced from present grade. hereby is, authorized to nominate, and by and with the advice and consent of the Senate to appoint, certain officers of the quartermaster’s department to the grade they would have held in said department, respectively, had the vacancies created therein by the act of July twenty-eighth, eighteen hundred and sixty-six, from the rank of major to the rank of colonel, both inclusive, been filled by promotion by seniority: Provided, That no officer shall be deprived of his relative rank or reduced from his present grade by this act, and that the officers whose appointments are herein authorized shall take rank and receive pay only from the date of their confirmation.
+ThatVacant coal lands of the United States, not otherwise appropriated, may be entered by whom, in what quantities, and at what price. any person above the age of twenty-one years, who is a citizen of the United States, or who has declared his intention to become such, or any association of persons severally qualified as above, shall, upon application to the register of the proper landolfice, have the right to enter, by legal subdivisions, any quantity of vacant coal lands of the United States not otherwise appropriated or reserved by competent authority, not exceeding one hundred and sixty acres to such individual person, or three hundred and twenty acres to such association, upon payment to the receiver of not less than ten dollars per acre for such lands, where the same shall be situated more than fifteen miles from any completed railroad, and not less than twenty dollars per acre for such lands as shall be within fifteen miles of such road.
 
-Certain officers may be appointed in the quartermaster’s department of the army, &c.
+Vacant coal lands of the United States, not otherwise appropriated, may be entered by whom, in what quantities, and at what price.
 
-1866, ch. 299, § 13.
+ThatPersons actually in possession of coal minea opened by themselves, to have preference in making entry; any person or association of persons severally qualified as above, who have opened and improved, or shall hereafter open and improve, any coal mine or mines upon the public lands, and shall be in actual possession of the same, shall be entitled to a preference right of entry, under the foregoing provisions, of the mines so opened and improved: Provided, That when any association of not less than four persons, severally qualified as in section one of this act, shall have expended not less than five thousand dollars in working and improving any suchwhen may enter 640 acres. mine or mines, such association may enter not exceeding six hundred and forty acres, including such mining improvements.
 
-Vol. xiv. p. 334.
+Persons actually in possession of coal minea opened by themselves, to have preference in making entry;
 
-No officer to be reduced from present grade.
+when may enter 640 acres.
 
-Approved, June 3, 1872.
+ThatClaims to bo presented to register within sixty days of actual possession.Provisos. all claims under section two of this act must lie presented to the register of the proper land-district within sixty days after the date of actual possession and the commencement of improvements on the land, by the filing of a declaratory statement therefor: Provided, That when the township plat is not on file at the date of such improvement, filing must be made within sixty days from the receipt of such plat at the district office; And provided further, That where the improvements shall have been made prior to the expiration of three months from the passage of this act, sixty days from the expiration of said three months shall be allowed for the filing of a declaratory statement, and no sale under the provisions of this act shall be allowed until the expiration of six months from the date hereof.
+
+Claims to bo presented to register within sixty days of actual possession.
+
+Provisos.
+
+ThatOnly one entry to be made by same person, &c. this act shall be held to authorize only one entry by the same person or association of persons under its provisions; and no association of persons, any member of which shall have taken the benefit of this act either as an individual or as a member of any other association shall enter or hold any other lands under the provisions of this act; and no member of any association which shall have taken the benefit of this act shall enter or hold any other lands under its provisions;Claimants under section two to pay for lands within a year from, &c. and all persons claiming under section two hereof, shall be required to prove their respective rights and pay for the lands filed upon within one year from the time608FORTY-SECOND CONGRESS. Sess. III. Ch. 280–282. 1873. prescribed for filing their respective claims; and upon failure to File the proper notice, or to pay for the land within the required period, the same shall be subject to entry by any other qualified applicant.
+
+Only one entry to be made by same person, &c.
+
+Claimants under section two to pay for lands within a year from, &c.
+
+ThatIn ease of conflicting claims, priority of possession, &c., to determine.Where improvements are already made. in case of conflicting claims upon lands where the improvements shall be hereafter commenced, priority of possession and improvement, followed by proper filing and continued good faith, shall determine the preference right to purchase. And also where improvements have already been made at the date of the passage of this act, division of the land claimed may be made by legal subdivisions, to include, as near as may be, the valuable improvements of the respective parties; and the commissioner of the general land-office shall be, and is hereby, authorized to issue ail needful rules and regulations for carrying into effect the provisions of this act.
+
+In ease of conflicting claims, priority of possession, &c., to determine.
+
+Where improvements are already made.
+
+ThatExisting rights not impaired. nothing in this act shall be construed to destroyer impair any rights which may have attached prior to its passage, or to authorize the sale of lands valuable for mines of gold, silver, or copper.
+
+Existing rights not impaired.
+
+Approved, March 3, 1873.
