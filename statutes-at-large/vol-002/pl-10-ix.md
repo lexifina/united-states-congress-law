@@ -1,25 +1,29 @@
 ## An Act
 
-extending the right of suffrage in the Mississippi territory; and for other purposes.(a)(a) By the act of March 1, 1817, chap. 23, Mississippi was admitted into the Union as a State.
+supplemental to an act intituled “An act for extending the terms of credit on revenue bonds in certain cases, and for other purposes.”
 
-Jan. 9, 1808.
+Jan. 12, 1809.
 
 [Obsolete.]
 
-That every free white male person Qualifications of electors of representatives to the general assembly of the Mississippi territory. 1804, ch. 57, sec. 7.in the Mississippi territory, above the age of twenty-one years, having been a citizen of the United States, and resident in the said territory, one year next preceding an election of representatives, and who has a legal or equitable title to a tract of land, by virtue of any act of Congress, or who may become the purchaser of any tract of land from the United States of the quantity of fifty acres, or who may hold in his own right a town lot of the value of one hundred dollars within the said territory, shall be entitled to vote for representatives to the general assembly of said territory.
+Payment of duties in certain cases suspended.
 
-Qualifications of electors of representatives to the general assembly of the Mississippi territory.
+That the payment of all bonds given, subsequent to the date of the act to which this act is a supplement, for duties on coffee, sugar, pepper, indigo, cocoa, and wine paying a duty of twenty-three cents per gallon, and which remain unpaid, or for the same articles which may arrive hereafter in any of the ports of the United States, and whilst the act intituled “An act laying an embargo1807, ch. 5. on all ships and vessels in the ports and harbors of the United States,” shall continue in force, may be suspended, subject however in all respects to the conditions and provisions made and provided in the act of the tenth of March, one thousand eight hundred and eight, to which this1808, ch. 30. act is a supplement: Provided, that nothing herein contained shall beThis act not to extend to vessels despatched under permission from the President of the U. States under the embargo acts. construed to extend to importations made in vessels despatched under permissions granted by the President of the United States in pursuance of powers in him vested by the seventh section of the act, intituled “An act in addition to the act intituled, An act supplementary to the act intituled, An act laying an embargo on all ships and vessels in the ports and harbors of the United States.”
 
-1804, ch. 57, sec. 7.
+1807, ch. 5.
 
-And be it further enacted, That the general assembly of the General assembly may apportion representatives. Not more than 12 nor less than 10 representatives until there shall be six thousand free inhabitants in the territory.territory aforesaid, shall have power to apportion the representatives of the several counties therein, or which may hereafter be established there in, according to the number of free white male inhabitants above the age of twenty-one years in such counties: Provided, that there be not more than twelve, nor less than ten of the whole number of representatives; any act or acts to the contrary notwithstanding, until there shall be six thousand free male white inhabitants of full age, in said territory; after which time the number of representatives shall be regulated agreeably to the ordinance for the government thereof.
+1808, ch. 30.
 
-General assembly may apportion representatives.
+This act not to extend to vessels despatched under permission from the President of the U. States under the embargo acts.
 
-Not more than 12 nor less than 10 representatives until there shall be six thousand free inhabitants in the territory.
+And be it further enacted, That if the amount of any bondMonies to be refunded.In what cases. given for the payment of duties on the importation of coffee, sugar, pepper, indigo, cocoa, or wine paying a duty of twenty-three cents per gallon, made subsequent to the passage of the act to which this is a supplement, and which bond would by virtue of this act have been entitled to1808, ch. 33. an extension of credit, shall have been previously paid, the money so paid shall, by the proper collector, be refunded to the person or personsConditions. who shall have paid the same, or to his, her, or their agent or agents, on his or their giving a bond with sureties, in the same manner and on the same terms, conditions and restrictions, and on a compliance of the person or persons receiving the indulgence hereby granted, with all the provisions of the act to which this is a supplement
 
-And be it further enacted, That the citizens of the said territory, A delegate to Congress to be elected at the time of the general election.entitled to vote for representatives to the general assembly thereof, shall, at the time of electing their representatives to the said general assembly, also elect one delegate from the said territory to the Congress of the United States, who shall possess the same powers heretofore granted to the delegates from the several territories of the United States; any thing in the ordinance for the government of said territory, to the contrary notwithstanding.
+Monies to be refunded.
 
-A delegate to Congress to be elected at the time of the general election.
+In what cases.
 
-Approved, January 9, 1808.
+1808, ch. 33.
+
+Conditions.
+
+Approved, January 12, 1809.
