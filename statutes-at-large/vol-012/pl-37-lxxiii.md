@@ -1,133 +1,131 @@
 ## An Act
 
-to incorporate the Washington and Georgetown Railroad Company.
+to provide Ways and Means for the Support of the Government.
 
-May 17, 1862.
+March 3, 1863.
 
-Washington and Georgetown Railroad Company incorporated.
+March 3, 1863.
 
-That Eliab Kingman, Franklin Tenney, J. J. Coombs, Sayles J. Bowen, Charles H. Upton, Henry Addison, Halett Kilbourn, and their associates and assigns, be and they are hereby created a body corporate, under the name of the “Washington and Georgetown Railroad Company,” with authority to construct andTHIRTY-SEVENTH CONGRESS. Sess. II. Ch. 73. 1862.389 lay down a double track railway, with the necessary switches and turnouts,Power of corporation. in the cities of Georgetown and Washington, in the District of Columbia, through and along the following aventies and streets: CommencingLine of track. on Bridge Street, at the intersection with High Street, or at such point on said Bridge Street east thereof, in the city of Georgetown, as may be designated hereafter by the corporate authorities thereof, along said Bridge Street to its intersection with the street running to the tubular bridge over Rock Creek to Pennsylvania Avenue, in the city of Washington; along said avenue to Fifteenth Street West; along said street south to said avenue; along said avenue to the foot of the Capitol grounds; thence around the southern boundary of the Capitol grounds; and along their southern boundary easterly to Pennsylvania Avenue; along said Pennsylvania Avenue to Eighth Street East, or Garrison Street; and along said street south to the navy-yard gate, with a lateral road running along the eastern front of the Capitol from the southern to the northern gate, and thence by “A” street to the depot of the Baltimore and Ohio Railroad: and thence from said depot through First Street West to Pennsylvania Avenue, so as to intersect with said main road; also, a double or single track branch railway, commencing at Boundary Street North and running down Seventh Street West to Pennsylvania Avenue and to the Potomac; also, a railway commencing at Boundary Street and running down Fourteenth Street West and New York Avenue to Pennsylvania Avenue to a point of intersection with said first-mentioned railway, with the right to run public carriages thereon drawn by horse power,Horse power.Fare. receiving therefor a rate of fare not exceeding five cents a passenger for any distance between the termini of either of the said main railway, or between the termini of either of said branch railways, or between either terminus of said main railway and the terminus of either of said branch railways: Provided, That the use and maintenance of said road shall beUse of road subject to municipal regulations. subject to the municipal regulations of the cities of Washington and Georgetown, respectively, within their several corporate limits, and that whenever the Capitol grounds shall be enlarged, then the said routes shall be made to conform thereto.
+The Secretary of Treasury may borrow not over $300,000,000 for this year, and $600,000,000 for the next.
 
-Power of corporation.
+That the Secretary of the Treasury be, and he is hereby, authorized to borrow, from time to time, on the credit of the United States, a sum not exceeding three hundred millions of dollars for the current fiscal year, and six hundred millions for the710THIRTY-SEVENTH CONGRESS. Sess. III. Ch. 73. 1863. next fiscal year, and to issue therefor coupon or registered bonds, payableBonds. at the pleasure of the Government after such periods as may be fixed by the Secretary, not less than ten nor more than forty years from date, in coin, and of such denominations not less than fifty dollars as he mayDenominations.Interest on, rate of, and payable in coin. deem expedient, bearing interest at a rate not exceeding six per centum per annum, payable on bonds not exceeding one hundred dollars, annually, and on all other bonds semi-annually, in coin; and he may, in his discretion, dispose of such bonds at any time, upon such terms as he mayBonds may be disposed of. deem most advisable, for lawful money of the United States, or for any of the certificates of indebtedness or deposit that may at any time be unpaid, or for any of the treasury notes heretofore issued or which may be issued under the provisions of this act. And all the bonds and treasuryTo be exempt from taxation. notes or United States notes issued under the provisions of this act shall be exempt from taxation by or under state or municipal authority: Provided, That there shall be outstanding of bonds, treasury notes, andAmount outstanding not to exceed $900,000,000. United States notes, at any time, issued under the provisions of this act, no greater amount altogether than the sum of nine hundred millions of dollars.
 
-Line of track.
+Bonds.
 
-Horse power.
+Denominations.
 
-Fare.
+Interest on, rate of, and payable in coin.
 
-Use of road subject to municipal regulations.
+Bonds may be disposed of.
 
-And be it further enacted, That said roads shall be deemedRoads to be deemed real estate.Taxation. real estate, and they, together with other real property and the personal property of said body corporate, shall be liable to taxation as other real estate and personal property in the cities aforesaid, except as hereinafter provided.
+To be exempt from taxation.
 
-Roads to be deemed real estate.
+Amount outstanding not to exceed $900,000,000.
 
-Taxation.
+And be it further enacted, That the Secretary of the TreasurySecretary may issue $400,000,000 in treasury notes.When payable, and rate of interest. be, and he is hereby, authorized to issue, on the credit of the United States, four hundred millions of dollars in treasury notes, payable at the pleasure of the United States, or at such time or times not exceeding three years from date as may be found most beneficial to the public interests, and bearing interest at a rate not exceeding six per centum per annum, payable at periods expressed on the face of said treasury notes; and the interest on the said treasury notes and on certificates of indebtednessInterest payable in lawful money.Denominations, and how disposed of. and deposit hereafter issued, shall be paid in lawful money. The treasury notes thus issued shall be of such denomination as the Secretary may direct, not less than ten dollars, and may be disposed of on the best terms that can be obtained, or may be paid to any creditor of the United States willing to receive the same at par. And said treasury notes mayHow a legal tender, &c.For what exchangeable. be made a legal tender to the same extent as United States notes, for their face value excluding interest; or they may be exchangeable under regulations prescribed by the Secretary of the Treasury, by the holder thereof at the treasury in the city of Washington, or at the office of any assistant treasurer or depositary designated for that purpose, for United States notes equal in amount to the treasury notes offered for exchange, together with the interest accrued and due thereon at the date of interest payment next preceding such exchange. And in lieu of any amount of said treasury notes thus exchanged, or redeemed or paid atOther notes may be issued for those exchanged. maturity, the Secretary may issue, an equal amount of other treasury notes; and the treasury notes so exchanged, redeemed, or paid, shall be cancelled and destroyed as the Secretary may direct. In order to secure certain and prompt exchanges of United States notes for treasury notes when required as above provided, the Secretary shall have power$150,000,000 of Notes may be issued for exchanges. to issue United States notes to the amount of one hundred and fifty millions of dollars, which may be used if necessary for such exchanges; but no part of the United States notes authorized by this section shall be issued for or applied to any other purposes than said exchanges; and whenever any amount shall have been so issued and applied, the sameWhen issued and applied, how replaced. shall be replaced as soon as practicable from the sales of treasury notes for United States notes.
 
-And be it further enacted, That the said railway shall be laidRailway how to be laid. in the centre of the avenues and streets, as near as may be, without interfering with or passing over the water or gas pipes, in the most approved manner adapted for street railways, with rails of the most approved patterns, to be determined by the Secretary of the Interior, laid upon an even service with the pavement of the streets; and the space between the two tracks shall not be less than four feet nor more, than six feet, and the carriages shall not be less than six feet in width, the gauge to correspond with that of the Baltimore and Ohio railroad.
+Secretary may issue $400,000,000 in treasury notes.
 
-Railway how to be laid.
+When payable, and rate of interest.
 
-And be it further enacted, That the said corporation, herebyCorporation to keep tracks and part of street in repair. created, shall be bound to keep said tracks, and for the space of two feet beyond the outer rail thereof and also the space between the tracks, at all times well paved and in good order, without expense to the United States or to (he cities of Georgetown and Washington.
+Interest payable in lawful money.
 
-Corporation to keep tracks and part of street in repair.
+Denominations, and how disposed of.
 
-And be it further enacted, That nothing in this act shall preventGrades, &c., of streets may be altered by authorities. the Government, at any time, at their option, from altering the grade or otherwise improving Pennsylvania Avenue, and such other avenues and streets as may be occupied by said roads, or the cities of Washington and Georgetown from so altering or improving such streets and avenues as may be under their respective authority and control, and in such event it shall be the duty of said company to change their saidCorporation to alter its tracks. railroad so as to conform to such altered grade and pavements.
+How a legal tender, &c.
 
-Grades, &c., of streets may be altered by authorities.
+For what exchangeable.
 
-Corporation to alter its tracks.
+Other notes may be issued for those exchanged.
 
-This act may be changed or repealed, &c.And be it further enacted, That this act may at any time be altered, amended, or repealed by the Congress of the United States.
+$150,000,000 of Notes may be issued for exchanges.
 
-This act may be changed or repealed, &c.
+When issued and applied, how replaced.
 
-Corporation cannot issue notes, scrip, &c., as currency.And be it further enacted, That nothing in this act shall be so construed as to authorize said body corporate to issue any note, token, device, scrip, or other evidence of debt to be used as a currency.
+And be it further enacted, That the Secretary of the TreasuryThe Secretary, if necessary to pay the army, &c., may issue $150,000,000 in notes without interest. be, and he is hereby, authorized, if required by the exigencies of the public service, for the payment of the army and navy, and other creditors of the government, to issue on the credit of the United States the sum of one hundred and fifty millions of dollars of United States notes, including the amount of such notes heretofore authorized by the joint resolution approved January seventeen, eighteen hundred and sixty-711three, in such form as he may deem expedient, not bearing interest, payable to bearer, and of such denominations, not less than one dollar, as heDenominations.Legal tender, except for duties and interest. may prescribe, which notes so issued shall be lawful money and a legal tender in payment of all debts, public and private, within the United States, except for duties on imports and interest on the public debt; and any of the said notes, when returned to the treasury, may be reissuedReissue. from time to time as the exigencies of the public service may require. And in lieu of any of said notes, or any other United States notes, returnedIssues in lieu of notes cancelled. to the treasury, and cancelled or destroyed, there may be issued equal amounts of United States notes, such as are authorized by this act. AndRepeal of part of 1862, ch. 33, 1862, ch. 142, (Ante, pp. 345, 532) restricting negotiation to market value. so much of the act to authorize the issue of United States notes, and for other purposes, approved February twenty-five, eighteen hundred and sixty-two, and of the act to authorize an additional issue of United States notes, and for other purposes, approved July eleven, eighteen hundred and sixty-two, as restricts the negotiation of bonds to market value, is hereby repealed. And the holders of United States notes, issued underWhen former notes must be presented for exchange. and by virtue of said acts, shall present the same for the purpose of exchanging the same for bonds, as therein provided, on or before the first day of July, eighteen hundred and sixty-three, and thereafter the right so to exchange the same shall cease and determine.
 
-Corporation cannot issue notes, scrip, &c., as currency.
+The Secretary, if necessary to pay the army, &c., may issue $150,000,000 in notes without interest.
 
-Capital, Par value of shares.And be it further enacted, That the capital stock of said company shall be not less than three nor more than five hundred thousand dollars, and that the stock shall be divided into shares of fifty dollars each, Stock, how transferable.and shall be deemed personal property transferable in such manner as the by-laws of said company may direct.
+Denominations.
 
-Capital, Par value of shares.
+Legal tender, except for duties and interest.
 
-Stock, how transferable.
+Reissue.
 
-First-class cars to be used.And be it further enacted, That the said company shall place first-class cars on said railways, with all the modern improvements for the convenience and comfort of passengers, and shall run cars thereon during the day as often as every five minutes, except as to Seventh and Fourteenth Times of running.streets, and on these once in fifteen minutes each way, and until twelve o’clock at night as often as every half hour; and throughout day and night as much oftener as public convenience may require.
+Issues in lieu of notes cancelled.
 
-First-class cars to be used.
+Repeal of part of 1862, ch. 33, 1862, ch. 142, (Ante, pp. 345, 532) restricting negotiation to market value.
 
-Times of running.
+When former notes must be presented for exchange.
 
-Passenger-rooms, depots, &c.And be it further enacted, That said company shall procure such passenger rooms, ticket offices, stables, and depots at such points as the business of the railroad and the convenience of the public may require. Tracks between stables and depots.And the said company is hereby authorized to lay such rails through transverse or other streets as may be necessary for the exclusive purpose of connecting the said stables and depots with the main tracks. And the said company is hereby authorized to purchase or lease such Land for stables, depots, &c.lands or buildings as may be necessary for the passenger rooms, ticket offices, stables, and depots above mentioned.
+And be it further enacted, That in lieu of postage and revenueIn lieu of postage currency fractional notes may be issued. stamps for fractional currency, and of fractional notes, commonly called postage currency, issued or to be issued, the Secretary of the Treasury may issue fractional notes of like amounts in such form as he may deem expedient, and may provide for the engraving, preparation, and issue thereof in the treasury department building. And all such notes issuedFor what exchangeable and payable. shall be exchangeable by the assistant-treasurers and designated depositaries for United States notes, in sums not less than three dollars, and shall be receivable for postage and revenue stamps, and also in payment of any dues to the United States less than five dollars, except duties on imports, and shall be redeemed on presentation at the treasury of the United States in such sums and under such regulations as the Secretary of the Treasury shall prescribe: Provided, That the whole amountIssue not to exceed $50,000,000. of fractional currency issued, including postage and revenue stamps issued as currency, shall not exceed fifty millions of dollars.
 
-Passenger-rooms, depots, &c.
+In lieu of postage currency fractional notes may be issued.
 
-Tracks between stables and depots.
+For what exchangeable and payable.
 
-Land for stables, depots, &c.
+Issue not to exceed $50,000,000.
 
-Articles of value left in cars.And be it further enacted, That all articles of value that may be inadvertently left in any of the cars or other vehicles of the said company shall be taken to their principal depot and entered in a book of record of unclaimed goods, which book shall be open to the inspection of the public at all reasonable hours of business.
+And be it further enacted, That the Secretary of the TreasurySecretary may receive gold on deposit and issue certificates therefor. is hereby authorized to receive deposits of gold coin and bullion with the treasurer or any assistant-treasurer of the United States, in sums not less than twenty dollars, and to issue certificates therefor, in denominations of not less than twenty dollars each, corresponding with the denominations of the United States notes. The coin and bullion deposited for or representing the certificates of deposit shall be retained in the treasury for the payment of the same on demand. And certificates representingSuch certificates may be issued to pay interest on the public debt and duties.Limit of amount. coin in the treasury may be issued in payment of interest on the public debt, which certificates, together with those issued for coin and bullion deposited, shall not at any time exceed twenty per centum beyond the amount of coin and bullion in the treasury; and the certificates for coin or bullion in the treasury shall be received at par in payment for duties on imports.
 
-Articles of value left in cars.
+Secretary may receive gold on deposit and issue certificates therefor.
 
-Government may transport freight cars over tracks.And be it further enacted, That said corporation shall, on demand of the President of the United States, Secretary of War, or Secretary of the Navy, cause to be transported over said railway any freight cars laden with freight for the use of the United States; the officers causing Pay therefor.such service to be done shall pay a reasonable compensation therefor.
+Such certificates may be issued to pay interest on the public debt and duties.
 
-Government may transport freight cars over tracks.
+Limit of amount.
 
-Pay therefor.
+And be it further enacted, That the coupon or registered bonds,Secretary to determine form of bonds and notes.What to be printed thereon. treasury notes, and United States notes authorized by this act shall be in such form as the Secretary of the Treasury may direct, and shall have printed upon them such statements, showing the amount of accrued or accruing interest, the character of the notes, and the penalties or punishment for altering or counterfeiting them, as the Secretary of the Treasury may prescribe, and shall bear the written or engraved signatures ofHow signed. the treasurer of the United States and the register of the treasury, and also, as evidence of lawful issue, the imprint of a copy of the seal ofTo have imprint of seal. the Treasury Department, which imprint shall be made, under the direc-712tion of the Secretary, after the said notes or bonds shall be received from the engravers and before they are issued, or the said notes and bonds shall be signed by the treasurer of the United States, or for the treasurerSignature. by such persons as may be specially appointed by the Secretary of the Treasury for that purpose, and shall be countersigned by the register of the treasury, or for the register by such persons as the Secretary of the Treasury may specially appoint for that purpose. And all the provisions of the act entitled “An act to authorize the issue of treasuryProvisions of act 1857, ch. 1, revived.Vol. xi. p. 257. notes,” approved the twenty-third day of December, eighteen hundred and fifty-seven, so far as they can be applied to this act, and not inconsistent therewith, are hereby revived and reenacted.
 
-Books of subscription to be opened in five lays, &c.And be it further enacted, That within five days after the passage of this act the corporators named in the first section, or a majority of them, or if any refuse or neglect to act, then a majority of the remainder, shall cause books of subscription to the capital stock of said company to be opened and kept open, in some convenient and accessible place in the city of Washington, from nine o’clock in the forenoon till five o’clock in the afternoon, tor a period to be fixed by said corporators, not less than two days, and said corporators shall give public notice, by advertisement Advertisement.in the daily papers published in the city of Washington, of the time when and the place where said books shall be opened, and subscribers upon said books to the capital stock of the company shall be held to Subscription to be null and void unless twenty-five per cent, is paid at time of subscription.be stockholders: Provided, That every subscriber shall pay at the time of subscribing twenty-five per centum of the amount by him subscribed to the treasurer appointed by the corporators, or his subscription shall be null and void. If at the end of two days a larger amount than the capital stock of said company shall have been subscribed, the books shall be closed, and the said corporators named in the first section shall forthwith Apportionment of stock.proceed to apportion said capital stock aiming the subscribers pro rata, and make public proclamation of the number of shares allotted to each, which shall be done and completed on the same day that the books are What to be received in payment of twenty-five per cent.closed: Provided, further, That nothing shall be received in payment of the twenty-five per centum at the time of subscribing except money or checks or certificates of deposit endorsed “good” by the president or391 cashier of some good solvent bank or banks. And when the books of subscription to the capital stock of said company shall be closed, the corporators named in the first section, or a majority of them, and in case any of them refuse or neglect to act, then a majority of the remainder, shall, within twenty days thereafter, call the first, meeting of the stockholdersFirst meeting of stockholders. of said company, to meet within ten days thereafter, for the choice of directors, of which public notice shall be given for five days in two public newspapers, published daily in the city of Washington, or by written personal notice to each stockholder by the clerk of the corporation; and in all meetings of the stockholders each share shall entitle the holder Io one vote, to be given in person or by proxy.
+Secretary to determine form of bonds and notes.
 
-Books of subscription to be opened in five lays, &c.
+What to be printed thereon.
 
-Advertisement.
+How signed.
 
-Subscription to be null and void unless twenty-five per cent, is paid at time of subscription.
+To have imprint of seal.
 
-Apportionment of stock.
+Signature.
 
-What to be received in payment of twenty-five per cent.
+Provisions of act 1857, ch. 1, revived.
 
-First meeting of stockholders.
+Vol. xi. p. 257.
 
-And be it further enacted, That the government and direction of the affairs of the company shall be vested in the board of directors,Directors. seven in number, who shall be stockholders, and who shall hold their office for one year and till others are duly elected and qualified to take their places as directors; and the said directors (a majority of whom, the president being one, shall be a quorum) shall elect one of their number to be president of the board, who shall also be president of the company; andPresident they shall also choose a treasurer, who shall give bonds with surety toTreasurer’s bond. said company, in such sum as the said directors may require, for the faithful discharge of his trust. In case of a vacancy in the board of directorsVacancies. by the death, resignation, or otherwise, of any director, the vacancy occasioned thereby shall be filled by the remaining directors.
+And be it further enacted, That all banks, associations, corporations,Duty on bank circulation after April 1, 1863. or individuals, issuing notes or bills for circulation as currency, shall be subject to and pay a duty of one per centum each half year from and after April first, eighteen hundred and sixty-three, upon the average amount of circulation of notes or bills as currency issued beyond the amount hereinafter named, that is to say: banks, associations, corporations, or individuals, having a capital of not over one hundred thousand dollars, ninety per centum thereof; over one hundred thousand and not over two hundred thousand dollars, eighty per centum thereof; over two hundred thousand and not over three hundred thousand dollars, seventy per centum thereof; over three hundred thousand and not over five hundred thousand dollars, sixty per centum thereof; over five hundred thousand and not over one million of dollars, fifty per centum thereof; over one million and not over one million and a half of dollars, forty per centum thereof; over one million and a half, and not over two millions of dollars, thirty per centum thereof; over two millions of dollars, twenty-five per centum thereof. In the case of banks with branches, the dutyBanks with branches. herein provided for shall be imposed upon the circulation of the notes or bills of such branches severally, and not upon the aggregate circulation of all; and the amount of capital of each branch shall be considered to be the amount allotted to or used by such branch; and all such banks, associations,Additional tax on banks. corporations, and individuals shall also be subject to and pay a duty of one half of one per centum each half year from and after April first, eighteen hundred and sixty-three, upon the average amount of notes or bills not otherwise herein taxed and outstanding as currency during the six months next preceding the return hereinafter provided for; and the rates of tax or duty imposed on the circulation of associations which may be organized under the act “to provide a national currency, secured by a pledge of United States stocks, and to provide for the circulation and1863, ch. 58.Ante, p. 665. redemption thereof” approved February twenty-fifth, eighteen hundred and sixty-three, shall be the same as that hereby imposed on the circulation and deposits of all banks, associations, corporations, or individuals, but shall be assessed and collected as required by said act; all banks, associations, or corporations, and individuals issuing or reissuing notes orCirculation of fractional notes. bills for circulation as currency after April first, eighteen hundred and sixty-three, in sums representing any fractional part of a dollar, shall be subject to and pay a duty of five per centum each half year thereafter upon the amount of such fractional notes or bills so issued. And all banks, associations, corporations, and individuals receiving deposits ofDuty on deposits. money subject to payment on check or draft, except savings institutions, shall be subject to a duty of one eighth of one per centum each half year from and after April first, eighteen hundred and sixty-three, upon the average amount of such deposits beyond the average amount of their circulating notes or bills lawfully issued and outstanding as currency. And a list or return shall be made and rendered within thirty days afterReturns by banks. the first day of October, eighteen hundred and sixty-three, and each six months thereafter, to the commissioner of internal revenue, which shall contain a true and faithful account of the amount of duties accrued, or713THIRTY-SEVENTH CONGRESS. Sess. III. Ch. 73, 74. 1863. which should accrue, on the full amount of the fractional note circulation and on the average amount of all other circulation and of all such deposits, for the six months next preceding. And there shall be annexed toTo be under oath. every such list or return a declaration, under oath or affirmation, to be made in form and manner as shall be prescribed by the commissioner of internal revenue, of the president, or some other proper officer of said bank, association, corporation, or individual, respectively, that the same contains a true and faithful account of the duties which have accrued, or which should accrue, and not accounted for; and for any default in the delivery of such list or return, with such declaration annexed, the bank, association, corporation, or individual making such default, shall forfeit, as a penalty, the sum of five hundred dollars. And such bank, association,Duties to be paid on rendering the return. corporation, or individual shall, upon rendering the list or return as aforesaid, pay to the commissioner of internal revenue the amount of the duties due on such list or return, and in default thereof shall forfeit, as a penalty, the sum of five hundred dollars; and in case of neglect or refusalPenalty for neglect. to make such list or return as aforesaid, or to pay the duties as aforesaid, for the space of thirty days after the time when said list should have been made or rendered, or when said duties shall have become due and payable, the assessment and collection shall be made according to the general provisions prescribed in an act entitled “An act to provide internal revenue1862, ch. 119.Ante, p. 432. to support the Government and to pay interest on the public debt,” approved July one, eighteen hundred and sixty-two.
 
-Directors.
+Duty on bank circulation after April 1, 1863.
 
-President
+Banks with branches.
 
-Treasurer’s bond.
+Additional tax on banks.
 
-Vacancies.
+1863, ch. 58.
 
-And be it further enacted, That the directors shall have fullBy-laws. power to make and prescribe such by-laws, rules, and regulations, as they shall deem needful and proper touching the disposition and management of the stock, property, estate, and effects of the company, not contrary to the charier, or to the laws of the United States, and the ordinances of the cities of Washington and Georgetown.
+Ante, p. 665.
 
-By-laws.
+Circulation of fractional notes.
 
-And be it further enacted, That there shall be an annualAnnual meeting of stockholders. meeting of the stockholders for choice of directors, to be holden at such time and place, under such conditions, and upon such notice, as the said company in their by-laws may prescribe; and said directors shall annually make a report in writing of their doings to the stockholders and to Congress.
+Duty on deposits.
 
-Annual meeting of stockholders.
+Returns by banks.
 
-And be it further enacted, That the Mayor, Common Council,Officers of cities of Washington and Georgetown not to obstruct, railroad. and the several officers of the Corporations of the cities of Georgetown or Washington, and the said Corporations are hereby prohibited from doing any act or thing to hinder, delay, or obstruct the construction or operation of said railroad, as herein authorized.
+To be under oath.
 
-Officers of cities of Washington and Georgetown not to obstruct, railroad.
+Duties to be paid on rendering the return.
 
-And be it further enacted, That the said company shall haveObstruction of passage over road, &c,, how punished. at all times the free and uninterrupted use of their road-way, and if any person or persons shall wilfully and unnecessarily obstruct or impede the passage on or over said railway, or any part thereof, or shall injure or destroy the cars, depot stations, or any property belonging to said railway company, the person or persons so offending shall forfeit and pay forPenalty. every such offence the sum of five dollars to said company, and shall remainDamages. liable, in addition to said penalty, for any loss or damage occasioned by his, her, or their act, as aforesaid; but no suit shall be brought unlessSuits to be brought within 60 days. commenced within sixty days after such offence shall have been committed.
+Penalty for neglect.
 
-Obstruction of passage over road, &c,, how punished.
+1862, ch. 119.
 
-Penalty.
+Ante, p. 432.
 
-Damages.
+And be it further enacted, That, in order to prevent and punishPenalties of former act against counterfeiting, &c., made applicable.1862, ch. 33, §§ 6, 7.Ante, p. 347. counterfeiting and fraudulent alterations of the bonds, notes, and fractional currency authorized to be issued by this act, all the provisions of the sixth and seventh sections of the act entitled ”An act to authorize the issue of United States notes, and for the redemption or funding thereof, and for funding the floating debt of the United States,” approved February twenty-fifth, eighteen hundred and sixty-two, shall, so far as applicable, apply to the bonds, notes, and fractional currency hereby authorized to be issued, in like manner as if the said sixth and seventh sections were hereby adopted as additional sections of this act. And the provisions and penalties of said sixth and seventh sections shall extend and apply to all persons who shall imitate, counterfeit, make, or sell any paper such as used, or provided to be used, for the fractional notes prepared, or to be prepared, in the treasury department building, and to all officials of the treasury department engaged in engraving and preparing the bonds, notes, and fractional currency hereby authorized to be issued, and to all official and unofficial persons in any manner employed under the provisions of this act. And the sum of six hundredAppropriation for expenses of this act. thousand dollars is hereby appropriated, out of any money in the treasury not otherwise appropriated, to enable the Secretary of the Treasury to carry this act into effect.
 
-Suits to be brought within 60 days.
+Penalties of former act against counterfeiting, &c., made applicable.
 
-And be it further enacted, That unless said corporation shallUnless railroad is completed within, &c., act to be void. make and complete their said railways between the Capitol and Georgetown within sixty working days from and after the company shall have been organized, and from the Capitol to the Navy Yard within sixty days thereafter, and on said Seventh Street, and from said Boundary Street, on Fourteenth Street, to the point of intersection as aforesaid, within six months from the approval of this act, then this act shall be null and void and no rights whatsoever shall be acquired under it.
+1862, ch. 33, §§ 6, 7.
 
-Unless railroad is completed within, &c., act to be void.
+Ante, p. 347.
 
-Repeal of inconsistent laws.And be it further enacted, That all acts and parts of acts heretofore passed, which are inconsistent with any of the provisions of this act, are, for the purposes of this act, hereby repealed, so far as the same are inconsistent herewith.
+Appropriation for expenses of this act.
 
-Repeal of inconsistent laws.
-
-Approved, May 17, 1862.
+Approved, March 3, 1863.
