@@ -1,11 +1,19 @@
 ## An Act
 
-authorizing an American Register to the, British Brig “Isadora,” owned by Edwin M. Eowle, of Newton, Massachusetts.
+to authorize the Erection of a public Building at Evansville, Indiana.
 
-March 5, 1872.
+Jan. 16, 1873.
 
-ThatRegister to issue to the brig “Isadora.” the Secretary of the Treasury be, and he hereby is, authorized and directed to issue an American register to the British brig “Isadora,” owned by Edwin M. Fowle, of Newton, Massachusetts.
+See Post, p. 541.
 
-Register to issue to the brig “Isadora.”
+Building for a custom-house, post-office, courts, &c., to be erected at Evansville, Indiana.
 
-Approved, March 5, 1872.
+That the Secretary of the Treasury be, and he is hereby, authorized and directed to cause to be erected at Evansville, in the State of Indiana, a suitable brick building for the accommodation of the custom-house, post-office, United States courts, and other offices of the United States, on plans to be determined by him, and at a cost, including the cost of the site thereof, of notCost with site, not to exceed, &c.Extent of site. exceeding two hundred thousand dollars, and such site shall be of such extent as to leave the building independent and unexposed to fire from any and all adjoining buildings: Provided, That no appropriations forNo money to be used until the United States has title and the right to tax is relinquished. this purpose shall be used or expended until a valid title to said site shall be vested in the United States, and until the State of Indiana shall duly release and relinquish its right to tax said site and the property of the United States that may be and remain thereon, and its jurisdiction over the same.
+
+Cost with site, not to exceed, &c.
+
+Extent of site.
+
+No money to be used until the United States has title and the right to tax is relinquished.
+
+Approved, January 16, 1873.
