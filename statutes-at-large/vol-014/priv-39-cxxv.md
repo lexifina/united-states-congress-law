@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Mrs. Abigail Ryan.
+for the Relief of George W. Knabb.
 
-June 15, 1866.
+Feb. 28, 1867.
 
-Pension to Abigail Ryan.
+Pension to George W. Knabb.
 
-That the Secretary of the Interior be, and he is hereby, authorized and directed to place the name of Sirs. Abigail Ryan, widow of Thomas A. Ryan, late a sergeant in company E, seventeenth regiment West Virginia infantry volunteers, on the pension roll, at the rate of eight dollars per month, to commence from the twenty-seventh day of March, eighteen hundred and sixty-five, and to continue during her widowhood.
+That the Secretary of the Interior be, and he is hereby, authorized and directed to pay, or cause to be paid, to the legally appointed trustee of Captain George W. Knabb, late of company A, eighty-eighth Pennsylvania volunteers, a pension at the rate of twenty dollars per month from the date of his discharge from the service of the United States to the time when he commenced receiving a pension from the government.
 
-Approved, June 15, 1866.
+Approved, February 28, 1867.
