@@ -1,13 +1,11 @@
 ## An Act
 
-authorizing the Secretary of the Treasury to grant a Register to the Barque Sarah and Eliza.
+for the Relief of Hugh Riddle.
 
-Jan. 24, 1848.
+Jan. 8, 1849.
 
-That there be issued,A register to be issued. under the direction of the Secretary of the Treasury, a register for the barque Surah and Eliza, formerly a British vessel, but now owned by Joshua T. Jones, Charles H. Jones, and Thomas Bell, citizens of the State of New York; and which said vessel, having been wrecked and condemned on the coast of Maryland, was purchased by them, got off, and towed to New York, repaired, and refitted for sea: Provided,Proviso as to cost of repairs. It shall be proved to the satisfaction of the Secretary of the Treasury that the cost thereof, after the purchase of the said vessel by the present owners, exceeds three fourths of the original cost of building a vessel of the same tonnage in the United States.
+A pension of $8 per month allowed Hugh Kiddle.
 
-A register to be issued.
+That the name of Hugh Riddle, of the city and county of Schenectady, and State of New York, be placed on the roll of invalid pensions, and that the Secretary of War be, and he is hereby, directed to pay to the said Hugh Riddle the sum of eight dollars per month, to commence on the first day of January, A. D. one thousand eight hundred and forty-five, during his natural life.
 
-Proviso as to cost of repairs.
-
-Approved, January 24, 1848.
+Approved, January 8, 1849.
