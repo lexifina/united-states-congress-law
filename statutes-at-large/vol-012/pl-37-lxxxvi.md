@@ -1,67 +1,85 @@
 ## An Act
 
-to reduce the Expenses of the Survey and Sale of the Public Lands in the United States.
+further to regulate Proceedings in Prize Cases, and to amend various Acts of Congress in Relation thereto.
 
-May 30, 1862.
+March 3, 1863.
 
-That contracts for the surveyContracts for surveys of public lands not to be binding until &c. of the public lands shall not become binding upon the United States until approved by the Commissioner of the General Land Office, except in such cases as said Commissioner shall otherwise specially order.
+ThatSale of prize property, when court to order. whenever any prize property shall be condemned in any district or circuit court, or shall at any stage of the proceedings be found by the court to be perishing, perishable, or liable to deteriorate or depreciate, or whenever the costs of keeping the same shall be disproportionate to its value, or whenever ail the parties in interest who have appeared in the case shall agree thereto, it shall be the duly of the court to order a sale thereof, and no appeal shall operateAppeal not to prevent.Proceeds of sale. to prevent the making or execution of such order. And upon any sale, it shall be the duty of the marshal forthwith to deposit the gross proceeds of the sale with the assistant treasurer of the United States nearest to the place of sale, and subject to the order of the court in the particular one; and the court may at any time order the payment from such deposit of the expenses and disbursements necessarily incurred in the custody,Payment of expenses and disbursements. preservation, and sale of said property, audited and allowed by the court in the manner provided by law. And when a decree of condemnationCosts, fees, and charges. shall be made in any cause, the court may, in like manner, order the payment from said deposit, of the costs, fees, and charges decreed in the cause. And on a final decree of distribution, after the payment of such costs, fees, and expenses, the residue of the deposit shall, by order of the court, be paid into the treasury of the United States for distributionResidue to be paid into the treasury.Clerk to transmit copies of final decree.Costs, how paid when decree is for restitution without costs.Those in naval sendee entitled to the prize-money to be credited therewith. according to the decree. And the clerk of the court shall forthwith transmit to the Secretary of the Treasury and the Secretary of the Navy certified copies of said final decree of distribution; and in case the final decree shall be for restitution without costs, the costs, fees, and disbursements allowed by the court and unpaid shall be a charge upon the fund for defraying the expenses of suits in which the United States is a party or interested. And the Treasury Department shall credit the Navy Department with the amount held for distribution; and the several officers, marines, sailors, and other persons in the naval service entitled to share in the prize money, shall be credited in their accounts with the Navy Department with the amount to which they are respectively entitled.
 
-Contracts for surveys of public lands not to be binding until &c.
+Sale of prize property, when court to order.
 
-And be it further enacted, That the printed manual of instructionsCertain instructions to be deemed part of contract. relating to the public surveys, prepared at the General Land Office, and bearing date February twenty-second, eighteen hundred and fifty-five, the instructions of the Commissioner of the General Land Office, and the special instructions of the surveyor general, when not in conflict with said printed manual, or the instructions of said Commissioner, shall be taken and deemed to be a part of every contract for surveying the public lands of the United States.
+Appeal not to prevent.
 
-Certain instructions to be deemed part of contract.
+Proceeds of sale.
 
-And be it further enacted, That the Commissioner of the GeneralPrices of surveys to be established. Land Office shall have power, and it shall be his duty, to fix the prices per mile for public surveys, which shall in no case exceed the maximum established by law; and that, under instructions to be prepared by said Commissioner, an accurate account shall be kept by each surveyorAccounts to be kept. general of the cost of surveying and platting private bind claims, to be reported to the General Land Office, with the map of such claim, and that patents shall not issue for any such private claim until the cost ofPatents not to issue until, &c. survey and platting shall have been paid into the Treasury of the United States by the claimant.
+Payment of expenses and disbursements.
 
-Prices of surveys to be established.
+Costs, fees, and charges.
 
-Accounts to be kept.
+Residue to be paid into the treasury.
 
-Patents not to issue until, &c.
+Clerk to transmit copies of final decree.
 
-And be it further enacted, That from and after the first day ofUtah and Colorado to make one surveying district. July next, and upon the recommendation of the Commissioner of the General Land Office, approved by the Secretary of the Interior, the President may order that the Territories of Utah and Colorado shall constitute one surveying district, the duties of surveyor general in said districtSurveyor general. to be performed by the surveyor general of Colorado; and the surveying district of Nevada shall be united to that of California, the dutiesDistrict of Nevada to be united to that of California. of the surveyor general of the former to be transferred to the surveyor general of California; and the transfer of the effects and archives of the offices to be made under the instructions of the Commissioner of theSurveyor general, &c. General Land Office.
+Costs, how paid when decree is for restitution without costs.
 
-Utah and Colorado to make one surveying district.
+Those in naval sendee entitled to the prize-money to be credited therewith.
 
-Surveyor general.
+And be it further enacted, ThatCaptured vessels, arms, &c., may be taken for government use.Proceedings in such cases. the Secretary of the Navy or the Secretary of War shall be, and they or either of them are hereby, authorized to take any captured vessel, any arms or munitions of war, or other material, for the use of the Government; and when the same shall have been taken, before being sent in for adjudication, or afterwards, the department for whose use it was taken shall deposit the value of the same in the treasury of the United States, subject to the order of the court in which prize proceedings shall be taken in the case; and when there is a final decree of distribution in the prize court, or if no proceedings in prize shall be taken, the money shall Ire credited to the Navy Department to be distributed according to law.
 
-District of Nevada to be united to that of California.
+Captured vessels, arms, &c., may be taken for government use.
 
-Surveyor general, &c.
+Proceedings in such cases.
 
-And be it further enacted, That upon the recommendation ofDiscontinuance of land offices. the Commissioner of the General Land Office, approved by the Secretary of the Interior, the President may order the discontinuance of any land office, and the transfer of its business and archives to any other land office within the same State or Territory.
+And be it further enacted, ThatSecretary of the Navy to employ auctioneers to sell prize goods under the direction of the marshal.Pay.Advertisement.Collusion, &c., in sale to defrand captors., &c., made a felony, and how punished the Secretary of the Navy shall employ an auctioneer or auctioneers of established reputation in that branch of merchandise, to make sales of all prize goods, under the direction of the marshal? of the district in which the property shall be ordered to be sold, and at a rate of compensation not to exceed in any case one and one fourth per centum upon the gross amount of the sales; and such sales shall be advertised in the fullest and most conspicuous manner, and to the satisfaction of the Secretary of the Navy; and any fraud, collusion, or combination, or any act or fraudulent device or contrivance in the sale and disposition of any prize property, by which the captors or the Government are or may be defrauded, shall be, and is hereby, declared to be a felony; and any public officer or agent, or any other person engaged therein, upon conviction thereof by or before any court of competent juris-760THIRTY-SEVENTH CONGRESS. Sess. III. Ch. 86, 87. 1863.diction, shall be liable to a fine not exceeding twenty thousand dollars, and to imprisonment not exceeding ten years, or to both, in the discretion of the court.
 
-Discontinuance of land offices.
+Secretary of the Navy to employ auctioneers to sell prize goods under the direction of the marshal.
 
-And be it further enacted, That from and after the first dayPay of registers and receivers. of July next the compensation of registers and receivers in all the land offices in the United States shall be an annual salary of five hundred dollars to each, with the fees and commissions now prescribed by law, and, to be paid by claimants, an additional fee in donation cases of five dollars for each final certificate for one hundred and sixty acres, ten dollars for three hundred and twenty acres, and fifteen dollars for six hundred and forty acres; to be accounted for in the same manner as fees and commissions in warrant and preemption locations, with limitations as to maximum of salary prescribed by existing laws, and in accordance with such instructions as shall be given by the Commissioner of the General [Land] Office.
+Pay.
 
-Pay of registers and receivers.
+Advertisement.
 
-Settlements upon unsurveyed lands.And be it further enacted, That in regard to settlements which by existing laws are authorized in certain States and Territories upon California.unsurveyed lands, which privilege is hereby extended to California, the preemption claimant shall be, and is hereby, in all cases, required, from and after the first day of September, eighteen hundred and sixty-two, to Declaratory statement.file his declaratory statement within three months from the date of the receipt at the district land office of the approved plat of the township Mineral lands exempted.embracing such preemption settlement: Provided, The provisions of this section shall not be held to authorize preemption and settlement of mineral lands, which are hereby exempted from the provisions of this act.
+Collusion, &c., in sale to defrand captors., &c., made a felony, and how punished
 
-Settlements upon unsurveyed lands.
+And be it further enacted, ThatCounsel to captors.1862, ch. 50, § 3.Ante, p. 375. the third section of the act of twenty-fifth March, eighteen hundred and sixty-two, entitled “An act to facilitate evidence and proceedings in and adjudications upon captured property of prize,” he, and the same is hereby, amended, so that the compensation of counsel to the captors to be adjusted and determined by the court,Compensation. and paid and allowed as costs, shall be confined to compensation for such services as may be rendered necessary by reason of the captors having interests conflicting with those of the United States, and proper in the opinion of the court to be represented by separate counsel from those representing1862, ch. 204, § 12.Ante, p. 608.Authority of Secretary of Navy to employ counsel repealed. the United States. And so much of the twelfth section of the act of July seventeen, eighteen hundred and sixty-two, entitled “An act for the better government of the navy of the United States,” as authorizes the Secretary of the Navy to employ an agent or counsel for the captors and to fix his compensation, is hereby repealed.
 
-California.
+Counsel to captors.
 
-Declaratory statement.
+1862, ch. 50, § 3.
 
-Mineral lands exempted.
+Ante, p. 375.
 
-Surveyor general of New Mexico to act as register and receiver.And be it further enacted, That from and after the first day of July next, and until otherwise ordered by the President, the duties of the register and receiver of New Mexico shall be transferred to and devolve So in other districts.upon the surveyor general of that Territory, and it shall and may be lawful for the President, in like manner, to transfer the duties of register and receiver in any district to the surveyor general where the public interest may require such transfer.
+Compensation.
 
-Surveyor general of New Mexico to act as register and receiver.
+1862, ch. 204, § 12.
 
-So in other districts.
+Ante, p. 608.
 
-Salaries of surveyors general of California, Oregon, Washington, Utah, Nevada.And be it further enacted, That from and after the first day of July next the salary of the surveyor general of California shall not exceed three thousand dollars per annum, and [the] salaries of the surveyor general of Oregon and Washington shall not exceed two thousand five hundred dollars each per annum, and should the surveying districts of Utah and Nevada be hereafter established by order of the President, each as an independent district, the salaries of the surveyor general shall not exceed three thousand dollars each for said districts.
+Authority of Secretary of Navy to employ counsel repealed.
 
-Salaries of surveyors general of California, Oregon, Washington, Utah, Nevada.
+And be it further enacted, ThatCommissioners of prize not to exceed two to any district.One to be retired naval officer.Salaries.Counsel fees, the commissioners in prize shall not exceed two in any district of the courts of the United States, to be appointed by the district court of each district, one of whom shall be a retired naval officer, to be appointed by the court and approved by the Secretary of the Navy; and the annual salaries in each district of both commissioners shall not exceed six thousand dollars; and all counsel fees in prize eases in the supreme court of the United States, which have been or may be incurred or authorized by any department of the Government shall be audited and allowed by the Attorney-General and solicitor ofhow paid. the treasury, and shall be a charge upon and paid out of the fund appropriated for defraying the expenses of suits in which the United States are parties or interested.
 
-Settlers in townships may have a survey thereof when, &c.And be it further enacted, That when the settlers in any township or townships, not mineral or reserved by Government, shall desire a survey made of the same, under the authority of the surveyor general of the United States, and shall file an application therefor in writing, and deposit in a proper United States depository, to the credit of the United States, a sum sufficient to pay for such survey, together with all expenses incident thereto, without cost or claim for indemnity on the United States, it shall and may be lawful for said surveyor general, under such instructions as may be given him by the Commissioner of the General Land Office, and in accordance with existing laws and instructions, to survey such township or townships, and make return thereof to Proviso.the general and proper local land office: Provided, The townships so proposed to be surveyed are within the range of the regular progress of the public surveys embraced by existing standard lines or bases for the township and sub-divisional surveys.
+Commissioners of prize not to exceed two to any district.
 
-Settlers in townships may have a survey thereof when, &c.
+One to be retired naval officer.
 
-Proviso.
+Salaries.
 
-Approved, May 30, 1862.
+Counsel fees,
+
+how paid.
+
+And be it further enacted, ThatWitness fees, how paid. when the court shall allow witnesses’ fees to any witness in a prize cause, and the court, has no' money subject Io its order in the cause, the same shall be paid by the marshal as in the case of witnesses in causes in which the United States is a party, and shall be repaid from any money deposited to the order of the court in said cause.
+
+Witness fees, how paid.
+
+And be it further enacted, ThatAppeals from district courts to be directly to supreme court, and within thirty days, unless, &c.In what cases appeals may be claimed. appeals from the district courts of the United States in prize causes shall be directly to the supreme court, and shall be made within thirty days of the rendering of the decree appealed from, unless the court shall previously have extended the time for cause shown in the particular ease; and the supreme court shall always be open for the entry of such appeals. Such appeals may be claimed whenever the amount in controversy exceeds two thousand dollars, and in other cases on the certificate of the district judge that the adjudication involves a question of difficulty and general importance.
+
+Appeals from district courts to be directly to supreme court, and within thirty days, unless, &c.
+
+In what cases appeals may be claimed.
+
+And be it further enacted, ThatRepealing clause. all provisions of law which are inconsistent with those of this act shall be, and are hereby, repealed.
+
+Repealing clause.
+
+Approved, March 3, 1863.
