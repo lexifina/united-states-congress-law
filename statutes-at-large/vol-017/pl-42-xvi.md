@@ -1,13 +1,17 @@
 ## An Act
 
-to authorize the Payment of duplicate Checks of disbursing Officers.
+to exempt the Iron Steam Iceboats constructed by the City of Philadelphia from the Inspection required by the Act of February liecntyeighih, eighteen hundred and seocntyone, entitled “An Act to provide for the better Security of Life on Board of Vessels propelled in Whole or in Part by Steam, and for other Purposes.”
 
-April 19, 1871.
+Feb. 6, 1872.
 
-ThatDuplicate checks for pensions may be issued in place of original cheeks of not over $ 500 lost or destroyed.Bonds of indemnity. in place of original cheeks issued for pensions, when lost, stolen, or destroyed, disbursing officers and agents of the United States are hereby authorized, after the expiration of six mouths from the date of such checks, to issue duplicate checks, and the treasurer, assistant treasurers, and designated depositories of the United States are directed to pay such cheeks, drawn in pursuance of law by such officers or agents, upon notice and proof of the loss of the original check or checks, under such regulations in regard to their issue and payment, and upon the execution of such bonds, with sureties, to indemnify the United States, as the Secretary of the Treasury shall prescribe: Provided, That this act shall not apply to any cheek exceeding in amount the sum of five hundred dollars.
+That1871, ch. 100.Vol. xvi. p. 440.Certain iron steam ice-boats exempted from inspection under act 1871, ch. 100. the iron steam Iceboats, constructed by the city of Philadelphia for the purpose of keeping open the navigation of the rivers Delaware and Schuylkill during the winter months, be, and they are hereby, exempt from the inspection required by the act approved twenty-eighth of February, eighteen hundred and seventy-one, entitled “An act to provide for the better security of life on board of vessels propelled in whole or in part by steam, and for other purposes:”When this act expires. Provided, That this act shall expire at the end of six months from and after its passage.
 
-Duplicate checks for pensions may be issued in place of original cheeks of not over $ 500 lost or destroyed.
+1871, ch. 100.
 
-Bonds of indemnity.
+Vol. xvi. p. 440.
 
-Approved, April 19, 1871.
+Certain iron steam ice-boats exempted from inspection under act 1871, ch. 100.
+
+When this act expires.
+
+Approved, February 6, 1872.
