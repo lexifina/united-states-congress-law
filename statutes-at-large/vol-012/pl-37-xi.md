@@ -1,61 +1,25 @@
 ## An Act
 
-making additional Appropriations for sundry Civil Expenses of the Government for the year ending the thirtieth of June, eighteen hundred and sixty-two, and Appropriations of Arrearages for the Year ending thirtieth of June, eighteen hundred and sixty-one.
+amending the Provisions of the second Section of the Act of January twenty-fourth, eighteen hundred and fifty-seven, enforcing the Attendance of Witnesses before Committees of either House of Congress.
 
-July 24, 1861.
+January 24, 1862.
 
-That the following sums be, andCivil expenses.Appropriations. the same are hereby, appropriated, for the objects hereafter expressed, for 272THIRTY-SEVENTH CONGRESS. Sess. I. Ch. 12, 13. 1861.the fiscal year ending the thirtieth of June, eighteen hundred and sixty-two, viz.:
+1867, ch. 19, § 2.
 
-Civil expenses.
+Vol. xi. p. 156.
 
-Appropriations.
+That the provisions of the secondTestimony of witness before committees, &c., not to be used against him, &c. section of the net entitled “An act more effectually to enforce the attendance of witnesses on the summons of either House of Congress, and to compel them to discover testimony,” approved January twenty-fourth, eighteen hundred and fifty-seven, be amended, altered, and repealed, So as to read as follows: That the testimony of a witness examined and testifying before either House of Congress, or any committee of either House of Congress, shall not he used as evidence in any criminal proceeding against such witness in any court of justice: Provided, however,Proviso.Official paper or record.Witness not privileged, &c. That no official paper or record, produced by such witness on such examination, shall be held or taken to be included within one privilege of said evidence so to protect such witness from any criminal proceeding as aforesaid; and no witness shall hereafter be allowed to refuse to testify to any fact, or to produce any paper touching which he shall be examined by either House of Congress, or any committee of either House, for the reason that his testimony touching such fact, or the production of such paper, may tend to disgrace him or otherwise render him infamous: Provided,Proviso.Witness may be punished for perjury. That nothing in this act shall be construed to exempt any witness from prosecution and punishment for perjury committed by him in testifying as aforesaid.
 
-Steam or sailing revenue cutters.For purchase or construction of steam or sailing revenue cutters, equipping the same, and expenses connected therewith, four hundred and fifty thousand dollars.
+Testimony of witness before committees, &c., not to be used against him, &c.
 
-Steam or sailing revenue cutters.
+Proviso.
 
-Repair bridges, &c.For repair of the Potomac, Navy Yard, and upper bridges, and the roads appurtenant thereto, ten thousand dollars.
+Official paper or record.
 
-Repair bridges, &c.
+Witness not privileged, &c.
 
-Repairs of Capitol.For annual repairs of the Capitol water-closets, public stables, water-pipes, broken glass, and locks, one thousand dollars.
+Proviso.
 
-Repairs of Capitol.
+Witness may be punished for perjury.
 
-Fuel.For fuel, in part, of the President’s House, six hundred dollars.
-
-Fuel.
-
-Executive Office.For contingent expenses of the executive office, including stationery therefor, one thousand dollars.
-
-Executive Office.
-
-That the following sums be, and they ore hereby, appropriated, in like manner:
-
-Foreign intercourse.For contingent expenses of foreign intercourse, twenty thousand dollars.
-
-Foreign intercourse.
-
-For contingent expenses of all the missions abroad, twenty-five thousand dollars.
-
-Publication of Laws.For publication in pamphlet, form and in the newspapers of the States and Territories the laws of the first session of the Thirty-seventh Congress, nine thousand dollars, or so much thereof as may be necessary.
-
-Publication of Laws.
-
-Arrearages for year ending June 30, 1801.
-
-That the following sums be, and the same are hereby appropriated, in like manner, for the year ending the thirtieth of June, eighteen hundred and sixty-one:
-
-Lighting Capitol, &c.For lighting the Capitol and President’s House, the public grounds around them, and around the executive offices, eight thousand dollars.
-
-Lighting Capitol, &c.
-
-Executive office.For contingent expenses of the executive office, including stationery therefor, four hundred dollars.
-
-Executive office.
-
-Asbury Dickins to be credited with certain sum.
-
-And be it further enacted, That the proper accounting officers of the Treasury are hereby directed to allow to Asbury Dickens, late Secretary of the Senate, in the settlement of his accounts, credit for a payment to Mrs. E. A. Richardson, of four hundred dollars, under a resolution of the Senate of the second of March, one thousand eight hundred and sixty-one.
-
-Approved, July 24, 1861.
+Approved, January 24, 1862.
