@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to James A. Guthrie.
+granting a Pension to Mrs. Naomi Adams.
 
-June 19, 1868.
+March 1, 1869.
 
-That the Secretary of the InteriorPension to James A. Guthrie. is hereby authorized and directed to place on the pension rolls the name of James A. Guthrie, of Iowa, who was a private in company A, sixteenth regiment Illinois volunteers, in the war with Mexico, and allow and pay him a pension at the rate of fifteen dollars per month from the sixth day of June, eighteen hundred and sixty-six, to continue during his natural life.
+That the Secretary of the InteriorPension to Mrs Naomi Adams. cause the name of Mrs. Naomi Adams, mother of G. W. Adams, late a private in company G, thirty-ninth Missouri infantry volunteers, to be placed on the pension rolls at the rate of eight dollars per month, to commence September twenty-seventh, eighteen hundred and sixty-four, and to continue during her widowhood.
 
-Pension to James A. Guthrie.
+Pension to Mrs Naomi Adams.
 
-Approved, June 19, 1868.
+Approved, March 1, 1869.
