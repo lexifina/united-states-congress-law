@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of William Gump.
+for the Relief of the legal Representatives of William Bunce, deceased.
 
-Aug. 8, 1846.
+March 3, 1847.
 
-Wm. Gump allowed a pension of $3 per month.
+That the SecretaryRepresentatives of Wm. Bunce to be paid $1000 for damages sustained to the burning of buildings on Palm Island, Florida. of the Treasury be, and he is hereby, authorized and directed to pay, out of any moneys in the treasury not otherwise appropriated, to the legal representatives of William Bunce, deceased, one thousand dollars, they giving a receipt in full for the damage sustained by the deceased aforesaid in the burning of his buildings on Palm Island, Florida, by the order of Brigadier-General Armistead, of the United States army.
 
-That the Secretary of Winbe authorized and directed to place the name of William Gump on the roll of invalid pensioners, and that he be paid at the rate of eight dollars per month during his life, to commence on the sixth day of July, eighteen hundred and forty-three.
+Representatives of Wm. Bunce to be paid $1000 for damages sustained to the burning of buildings on Palm Island, Florida.
 
-Approved, August 8, 1846.
+Approved, March 3, 1847.
