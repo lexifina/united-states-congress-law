@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Samuel Crapin.
+for the relief of Snow Y. Sears.
 
-March 19, 1842.
+January 20, 1843.
 
-That the Secretary of WarTo be placed on pension roll. be directed to place the name of Samuel Crapin on the pension roll, and pay him a pension at the rate of eight dollars per month, from the twenty-first day of March, one thousand eight hundred and thirty-eight, during his natural life.
+That the Secretary of the Treasury be, and he is hereby, authorized and directed to pay to Snow Y. Sears, of Barnstable,Amount of a certain line to be refunded. in the state of Massachusetts, master mariner, or his attorney, the sum of four hundred dollars, on account of a fine of that amount remitted to said Sears, by the Secretary of the Treasury, on the twenty-fourth day of September, eighteen hundred and forty-one, and which was paid into the treasury before the remission of the same could take effect.
 
-To be placed on pension roll.
+Amount of a certain line to be refunded.
 
-Approved, March 19, 1842.
+Approved, January 20, 1843.
