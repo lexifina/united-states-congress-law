@@ -1,15 +1,19 @@
 ## An Act
 
-to authorize the judges of the courts of the United States to take bail of the claimants of property seized, and perform other acts in vacation.
+to improve the navigation of the Potomac river between Georgetown and Alexandria, and for other purposes.
 
-April 5, 1832.
+March 2, 1833.
 
-Judge authorized, &c. to deliver vessel, &c. to claimant.
+Appropriation to citizens of Georgetown to improve navigation of Potomac, &c.
 
-That in any cause of admiralty and maritime jurisdiction, or other case of seizure, depending in any court of the United States, any judge of the said court, in vacation, shall have the same power and authority to order any vessel, or cargo, or other property, to be delivered to the claimants, upon bail or bond, under the statute, as the case may be, or to be sold when necessary, as the said court now has in term lime, and to appoint appraisers, and exercise every other incidental power necessary to the complete execution of the authority herein granted; and the said recognisance of bail or bond,Bond to be executed before clerk, &c. under such order, may be executed before the clerk upon the party’s producing the certificate of the collector of the district, of the sufficiency of the security offered; and the same proceedings shall be had in case504TWENTY-SECOND CONGRESS. Sess. I. Ch. 67, 69. 1832. of said order of delivery, or of sale, as are now had in like cases when Proviso.ordered in term time: Provided, That upon every such application, either for an order of delivery or of sale, the collector and the attorney of the district shall have reasonable notice in cases of the United States, and the party or counsel in all other cases.
+That, in order to aid the citizens of Georgetown in removing the obstruction to their navigation, by causing the cut already made through the bar, below the town, to be enlarged and deepened; and for the further purpose of enabling them to make a free turnpike road to the district line on the Virginia side of the river, and to purchase of the present proprietors, and make for ever free, the bridge over the Little Falls of Potomac river, the sum of one hundred and fifty thousand dollars be, and the same is hereby, appropriated, to be paid out of any money in the treasury not otherwise appropriated.
 
-Bond to be executed before clerk, &c.
+How to be paid.And be it further enacted, That the said sum shall be paid, from time to time, by the Secretary of the Treasury, to the order of the corporation of Georgetown, in such sums as to enable the said corporation to effect the purposes aforesaid.
 
-Proviso.
+How to be paid.
 
-Approved, April 5, 1832.
+Condition.And be it further enacted, That before the said sum be paid over to the said corporation, it shall pass an ordinance to make said road and bridge free, and to be kept in repair by said corporation for ever.
+
+Condition.
+
+Approved, March 2, 1833.
