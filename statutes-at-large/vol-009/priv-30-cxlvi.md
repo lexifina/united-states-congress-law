@@ -1,15 +1,13 @@
 ## An Act
 
-for the Relief of certain Tennessee Volunteers.
+for the Relief of Doctor Adolphus Wislizenus.
 
-Aug. 7, 1848.
+March 3, 1849.
 
-Certain mounted Tennessee volunteers to be
+Secretary of the Treasury to ascertain and pay Dr. Adolphus Wislizenus the value of certain medicines furnished by him to the army of the U. S. in Mexico.
 
-That the Secretary of the Treasury be, and he is hereby, authorized and directed to pay,THIRTIETH CONGRESS. Sess. I. Ch. 148, 149, 157. 1848.733 out of any moneys in the treasury not otherwise appropriated, to thepaid each 40 cents per day for the use and risk of his horse, and 15 cents per day for forage, from 1 st November, 1836, till the date of their discharge. mounted Tennessee volunteers who served in the companies of Captains Gillespie, Peake, and Vernon, and Rogers, in eighteen hundred and thirty-six, to each the sum of forty cents per day for the use and risk of his horse, and fifteen cents per day for forage, from the first day of November, eighteen hundred and thirty-six, the date of the order of General Wool, until the day they were finally discharged, according to law, from the public service: Provided, Said allowancesProviso. shall be made by the accounting officers upon the same principles and upon like proofs as are required in other cases where similar allowances are made by law.
+Also to pay him at the rate of $90 per month for the time he acted as assistant surgeon.
 
-paid each 40 cents per day for the use and risk of his horse, and 15 cents per day for forage, from 1 st November, 1836, till the date of their discharge.
+That the Secretary of the Treasury be, and he is hereby, directed to ascertain what was the value at Chihuahua, in Mexico, on the third day of April, anno Domini eighteen hundred and forty-seven, of the medicines furnished to the army of the United States by Doctor Adolphus Wislizeuus, as certified by Lieutenant Kribben, by the direction of his superior officer, approved by Colonel A. W. Doniphan, and specified in a schedule annexed to House report number four hundred and four, first session, thirtieth Congress, and marked “B—1,” and to pay to Doctor Wislizenus the amount so ascertained, out of any moneys in the treasury not otherwise appropriated; also, out of the same funds, to pay the aforesaid Doctor Adolphus Wislizenus, at the rate of ninety dollars per month, the amount due to him for the time during which he acted as assistant surgeon, under a contract with Colonel D. D. Mitchell, of the United States army.
 
-Proviso.
-
-Approved, August 7, 1848.
+Approved, March 3, 1849.
