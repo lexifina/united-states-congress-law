@@ -1,23 +1,15 @@
 ## An Act
 
-to establish an auxiliary watch for the protection of public and private property in the city of Washington.
+to test the practicability of establishing a system of electro-magnetic telegraphs by the United States.
 
-Aug. 23, 1842.
+March 3, 1843.
 
-That there shall be Guard to be established.established an auxiliary guard or watch for the protection of public and private property against incendiaries, and for the enforcement of the police regulations of the city of Washington, consisting of a captain, To consist of a captain and fifteen others—their pay.to be appointed by the Mayor of the said city, at an annual salary of one thousand dollars; and fifteen other persons, to be employed by the captain, five of whom shall receive a compensation of thirty-five dollars per month, and the remaining ten, a compensation of thirty dollars per month.
+That the sum of thirty Appropriation for constructing electro-magnetic telegraph.thousand dollars be, and is hereby, appropriated, out of any moneys in the treasury not otherwise appropriated, for testing the capacity and usefulness of the system of electro-magnetic telegraphs invented by Samuel F. B. Morse, of New York, for the use of the Government of the United States, by constructing a line of said electro-magnetic telegraphs, under the superintendence of Professor Samuel F. B. Morse, of such length, and between such points, as shall fully test its practicability and utility, and that the same shall be expended, under the direction of the Secretary of the Treasury, upon the application of said Morse.
 
-Guard to be established.
+Appropriation for constructing electro-magnetic telegraph.
 
-To consist of a captain and fifteen others—their pay.
+Payment of Prof. Morse, and others.
 
-And be it further enacted, That the said auxiliary guard shall Place of rendezvous.occupy, as a rendezvous, such building or part of a building belonging to the United States, or furnished by the corporation of Washington, as shall be directed by the President of the United States, and shall be subject to such rules and regulations as may be prescribed by a board Rules to be prescribed, how.to consist of the mayor of the city of Washington, the attorney of the United States for the District of Columbia, and the attorney of the corporation of the said city of Washington, with the approbation of the President of the United States.
+And be it further enacted, That the Secretary of the Treasury be, and he is hereby, authorized to pay, out of the aforesaid thirty TWENTY-SEVENTH CONGRESS. Sess. III. Ch. 85, 86. 1843.619thousand dollars, to the said Samuel F. B. Morse, and the persons employed under him, such sums of money as he may deem to be a fair compensation for the services of the said Samuel F. B. Morse, and the persons employed under him, in constructing and in superintending the construction of the said line of telegraphs authorized by this act.
 
-Place of rendezvous.
-
-Rules to be prescribed, how.
-
-And be it further enacted, That, for the compensation of said Appropriation.auxiliary guard, and for the purchase of the necessary and proper implements to distinguish them in the discharge of their duties, the sum of seven thousand dollars is hereby appropriated, to be paid out of any money in the Treasury not otherwise appropriated.
-
-Appropriation.
-
-Approved, August 23, 1842.
+Approved, March 3, 1843.
