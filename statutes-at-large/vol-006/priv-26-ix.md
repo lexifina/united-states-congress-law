@@ -1,13 +1,15 @@
 ## An Act
 
-for the relief of Sullen Stephens.
+supplementary to an act entitled “An act to encourage the introduction, and promote the cultivation of tropical plants,” approved seventh July, eighteen hundred and thirty-eight.
 
-April 27, 1840.
+February 18, 1841.
 
-That all the right, title, and interest which might accrue or revert to the United States to a certain tract of land in JacksonRight, &c. of U.S. to a certain tract, relinquished to him, &c. county, Alabama, reserved to Sutten Stephens under a treaty made and concluded between the United States and the Cherokee tribe of Indians, on the eighth day of July, eighteen hundred and seventeen, be, and the same are hereby, relinquished, and vested in the said Sutten Stephens and his heirs: Provided, That no conveyance or deed of theProviso. said tract of land shall be valid or effectual, until such conveyance or deed shall be submitted to one of the district attorneys of Alabama for his approbation; and if, after inquiry into the facts and circumstances attending the contract for the sale of said land, or any part thereof, he shall be satisfied that said contract is fair, and that the consideration paid or agreed to be paid therefor is adequate, he shall endorse his approbation on such deed or conveyance so approved, and thereafter the same shall be deemed valid and effectual.
+Preamble.
 
-Right, &c. of U.S. to a certain tract, relinquished to him, &c.
+Act of July 7, 1838, ch. 188.
 
-Proviso.
+That Mrs. Ann F. Perrine, the widow of the said Henry Perrine, and Sarah Ann Perrine, Hester M. S. Perrine, and Widow and children of Dr. Perrine entitled to the rights, &.c. vested in him, &c.Henry E. Perrine, his surviving children, are herebv declared to be entitled to all the rights and privileges vested in and granted to the said Doctor Henry Perrine, by the act to which this is a supplement, and that the time limited by the said act in which every section of said grant should be occupied to prevent the forfeiture of the same to the United States, be, and the same is hereby, extended to eight years from and after the time when the present Indian war in Florida shall cease and determine.
 
-Approved, April 27, 1840.
+Widow and children of Dr. Perrine entitled to the rights, &.c. vested in him, &c.
+
+Approved, February 18, 1841.
