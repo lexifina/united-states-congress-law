@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Jacob Hampton.
+for the relief of Thomas Collins.
 
-May 20, 1826.
+March 3, 1827.
 
-That the Commissioner of the General Land OfficePatent for a fractional section of land to be issued. be, and he is hereby, authorized and required to make out and deliver, or cause to be delivered, to Jacob Hampton, of Wayne county, in the state of Indiana, a patent, in due form, for the fractional section number seven, in township number fourteen, and range one west, of the lands directed to be sold at Cincinnati, agreeably to the final receipt given to the said Jacob Hampton for the said fractional section, when the same shall be demanded.
+That Thomas Collins be exonerated from the Exonerated from payment of a balance against him.payment of two hundred dollars sixty-seven cents, a balance charged against him by the accounting officers of the treasury department, in the settlement of his accounts as captain in the service of the United NINETEENTH CONGRESS. Sess. II. Ch. 102. 1827. 369 States, in the late war, and that a judgment recovered against him, for the same, in the District Court for the Western District of Pennsylvania, be released.
 
-Patent for a fractional section of land to be issued.
+Exonerated from payment of a balance against him.
 
-Approved, May 20, 1826.
+Approved, March 3, 1827.
