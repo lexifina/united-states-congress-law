@@ -1,27 +1,23 @@
 ## An Act
 
-respecting the late officers and crew of the sloop of war Wasp.
+to fix the peace establishment of the marine corps.
 
-April 20, 1816.
+March 3, 1817.
 
 [Obsolete.]
 
-Fifty thousand dollars to be distributed as prize money.
+Number of officers and men.
 
-That there be allowed and paid to the representatives of Captain Johnson Blakely, and of each of the officers and crew aforesaid, as is hereinafter directed, twelve months’ wages; and that there be paid to the aforesaid representatives, 296FOURTEENTH CONGRESS. Sess. I. Ch. 67, 68. 1816. and to the survivors of said officers and crew, if such there be, the sum Fifty thousand dollars to be distributed as prize money. of fifty thousand dollars, to be distributed as prize money for the capture and destruction, by said sloop of war, of the British armed vessels Reindeer and Avon.
+That the peace establishment of the marine corps shall consist of the following officers, non-commis-377FOURTEENTH CONGRESS. Sess. II. Ch. 67, 69, 85. 1817.sioned officers, musicians and privates, viz.: one lieutenant colonel commandant, Act of April 16, 1814, ch. 58. nine captains, twenty-four first lieutenants, sixteen second lieutenants, one adjutant and inspector, one paymaster and one quartermaster, to be taken from the said captains and lieutenants, seventy-three corporals, forty-two drums and fifes, and seven hundred and fifty privates.
 
-Fifty thousand dollars to be distributed as prize money.
+Act of April 16, 1814, ch. 58.
 
-And be it further enacted, That the distribution of said wages How the distribution is to be made. and compensation shall be as follows, viz: one third to the widow, and two third parts to the children of the deceased; and in case there be no child, the whole to the widow; and if there be no widow, then to the child or children; and if there be neither widow nor child, then to the parent or parents; and if there be no parent, then to the brothers and sisters; and if there be neither brother nor sister, then such share or Shares not called for to go into the navy pension fund. shares not claimed as aforesaid, shall be and remain part of the navy pension fund; and the sums aforesaid shall be paid out of any moneys in the treasury not otherwise appropriated: Provided, that in all cases in Proviso. which there shall be only one child, the widow shall have an equal share with the child.
+And be it further enacted, That the President of the United States cause the provisions of this act to be carried into effect on the first day of April next, or as soon thereafter as circumstances will admit, and Supernumerary officers to be discharged, &c. cause any supernumerary officers to be discharged from the service of the United States; and to all persons so discharged, there shall be paid three months’ additional pay.
 
-How the distribution is to be made.
+Supernumerary officers to be discharged, &c.
 
-Shares not called for to go into the navy pension fund.
+And be it further enacted, That the President of the United The President may appoint any of the officers in the recess. States may, in the recess of the Senate, appoint any of the officers authorized by this act, which appointments shall be submitted to the Senate at their next session, for their advice and consent.
 
-Proviso.
+The President may appoint any of the officers in the recess.
 
-And be it further enacted, That the Secretary of the Navy be, Prize agent to be appointed under this act. and he is hereby authorized and required to appoint a prize agent, whose duty it shall be to disburse the moneys aforesaid, or to refund any balance thereof, under such rules and regulations as the said secretary may prescribe; and that all moneys not claimed by virtue of this act within two years from the day when said sums shall be put at the disposal of the said prize agent, shall be deemed and held a part of the navy pension fund.
-
-Prize agent to be appointed under this act.
-
-Approved, April 20, 1816.
+Approved, March 3, 1817.
