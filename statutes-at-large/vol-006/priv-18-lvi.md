@@ -1,13 +1,11 @@
 ## An Act
 
-for the relief of the legal representatives of Firman Le Sieur.
+for the relief of Mary Miller, administratrix of Amos Miller, deceased.
 
-May 5, 1824.
+March 3, 1825.
 
-To enter one section of land in any land office in Missouri.
+That the Secretary of the Treasury be, and he is hereby, authorized to pay to Mary Miller, administratrix of Amos Miller,To receive $450 for a keel boat impressed into the service of the U. States in 1812. deceased, out of any money in the treasury not otherwise appropriated, the sum of four hundred and fifty dollars, the value of a keel-boat impressed into the service of the United States, in the autumn of eighteen hundred and twelve, and not returned, belonging to the estate of said Amos.
 
-Proviso.
+To receive $450 for a keel boat impressed into the service of the U. States in 1812.
 
-That the legal representatives of Firman Le Sieur, late of the state of Missouri, be, and they are hereby, authorized to enter one section of land, in any of the land offices in the state of Missouri, the sale of which is authorized by law, in full satisfaction for a like quantity, patented to them by the United States, on the third day of July, one thousand eight hundred and twenty: Provided, said representatives of Firman Le Sieur shall first release to the United States all claim by virtue of the said patent, and surrender the same to the Commissioner of the General Land Office; and shall confine such entry to lands which have been heretofore offered for public sale, and conformably to the lines of the public surveys.
-
-Approved, May 5, 1824.
+Approved, March 3, 1825.
