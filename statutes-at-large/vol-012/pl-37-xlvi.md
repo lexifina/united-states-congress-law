@@ -1,21 +1,15 @@
 ## An Act
 
-authorizing Floats to issue in Satisfaction of Claims against the United States for Lands sold by them within the Las Ormigas and La Nana Grants, in the State of Louisiana.
+concerning Pardons and the Remission of Penalties and Forfeitures in Criminal Cases.
 
-March 17, 1862.
+Feb. 20, 1863.
 
-That it shall be the duty ofCertificates may be issued to owners of the Las Ormigas and La Nana tracts of land. the Commissioner of the General Land Office to issue and deliver to the respective owner or owners of the Las Ormigas and La Nana tracts of land, formerly situate in the parish of Natchitoches, now parishes of Sabine and De Soto, in the State of Louisiana, or to his or their assigns or other legal representatives, certificates or floats, in the usual form, for so much land as may have been at any time heretofore sold, lonated, granted, or reserved by the United States within said tracts of land or either of them; and which certificates or floats may be locatedHow located. by the owner or holder thereof on any lands belonging to the United States, and subject to private entry at a price not exceeding one dollar and twenty-five cents per acre, and which certificates or floats shall be in full satisfaction of all claims against the United States for lands so sold, donated, granted, or reserved: Provided, That as a conditionTitle to be first shown. precedent to the issuing of the floats hereinbefore authorized, the claimant, or claimants, shall present to the Commissioner of the General Land Office satisfactory evidence of title thereto, and that such claimants have been and continue to be loyal to the Government of the United States: And provided further, That such certificates and floatsCertificates not to exceed a certain amount. shall not exceed in gross seventeen thousand four hundred and seventy-seven and sixty-two hundredths acres.
+That (to remove doubts as toPardons and remission of penalties in criminal cases. the true meaning of former laws) hereafter, whenever by the judgment of any court or judicial officer of the United States, in any criminal657THIRTY-SEVENTH CONGRESS. Sess. III. Ch. 46, 47, 49, 50. 1863. proceeding, any person shall be sentenced, or shall have been sentenced heretofore, to two kinds of punishment, the one pecuniary and the other corporal, the President shall have full discretionary power to pardon or remit, in whole or in part, either one of the two kinds, without in any manner impairing the legal validity of the other kind, or of any portion of either kind, not pardoned or remitted.
 
-Certificates may be issued to owners of the Las Ormigas and La Nana tracts of land.
+Pardons and remission of penalties in criminal cases.
 
-How located.
+And be it further enacted, That in all criminal cases in whichFines and penalties may be collected on execution. there has been or shall be a judgment or sentence against any person, as a fine or penalty, whether alone or along with any other kind of punishment, the same shall be deemed a judgment debt, and (unless pardoned or remitted by the President) may be collected on execution in the common form of law.
 
-Title to be first shown.
+Fines and penalties may be collected on execution.
 
-Certificates not to exceed a certain amount.
-
-And be it further enacted, That this act shall take effect immediately.When act to take effect.
-
-When act to take effect.
-
-Approved, March 17, 1862.
+Approved, February 20, 1863.
