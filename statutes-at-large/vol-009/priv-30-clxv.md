@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Francis M. Holton.
+for the Relief of John Campbell.
 
-Aug. 11, 1848.
+March 3, 1849.
 
-A pension of $3 per month allowed to Francis M. Holton.
+John Campbell to be paid $288 for arrears of pension.
 
-That the Secretary of the Navy be, and he is hereby, required to place the name of Francis M. Holton on the roll of invalid pensions, at the rate of eight dollars per month; and that he be paid at that rate during his natural life, to commence from the first day of January, eighteen hundred and forty-six.
+That there be paid to John Campbell, of Penobscot county, Maine, the sum of two hundred and eighty-eight dollars, out of any money in the treasury not otherwise appropriated, it being for arrears of pension from January, eighteen hundred and forty, to January, eighteen hundred and forty-six.
 
-Approved, August 11, 1848.
+Approved, March 3, 1849.
