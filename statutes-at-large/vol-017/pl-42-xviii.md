@@ -1,11 +1,13 @@
 ## An Act
 
-for the Restoration of Commander George A. Stevens, United States Navy, to the active from the retired List.
+establishing certain Post-roads in Vermont.
 
-April 19, 1871.
+Feb. 12, 1872.
 
-ThatCommander George A. Stevens restored to the active list of the navy. the President of the United States be, and is hereby, authorized to nominate, and by and with the advice and consent of the Senate appoint, George A. Stevens to the active list of the navy, with the rank of lieutenant-commander.
+Post-roads established in Vermont.
 
-Commander George A. Stevens restored to the active list of the navy.
+From the station on the Portland and Ogdensburgh railroad, in Greensboro’, via Greensboro,’ East Craftsbury, and Craftsbury, to North Craftsbury.
 
-Approved, April 19, 1871.
+Also, from the station on the same railroad at South Hardwick, to North Craftsbury.
+
+Approved, February 12, 1872.
