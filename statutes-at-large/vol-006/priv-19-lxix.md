@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of James Cook.
+for the relief of Isaac Delawder.
 
-May 18, 1826.
+March 2, 1827.
 
-That the Secretary of the Treasury pay unto Payment to him for supplies furnished U. S. troops in 1813.James Cook, out of any money in the treasury not otherwise appropriated, the sum of one hundred and forty-eight dollars and forty cents, the balance due him as assignee of James McLaughlin, for supplies furnished the troops of the United States, in the years one thousand eight hundred and thirteen, and one thousand eight hundred and fourteen, under a contract made with Lieutenant Fuller.
+That Isaac Delawder be, and he is hereby, permittedMay enter a tract of land in Ohio. and allowed to enter one half quarter section of any land liable to entry, at private sale, in the Chillicothe Land District, in the state of Ohio, for which he shall be entitled to a patent, on his releasing to the United States the east half of the south-east quarter of section number ten, township four, range seventeen, in the Chillicothe District, and which was entered by the said Delawder by mistake, by reason of the Surveyor’s marks upon the corner trees of said last named quarter section having become obliterated and rendered illegible, by time and accident.
 
-Payment to him for supplies furnished U. S. troops in 1813.
+May enter a tract of land in Ohio.
 
-Approved, May 18, 1826.
+Approved, March 2, 1827.
