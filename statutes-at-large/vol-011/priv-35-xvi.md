@@ -1,11 +1,15 @@
 ## An Act
 
-to authorize a Register to be issued to the Steamer “Fearless.”
+for the Relief of Mistress Henry R. Schoolcraft.
 
-April 19, 1858.
+Jan. 25, 1859.
 
-That the Secretary of the Register to steamer “Fearless,” on proof, &c.Treasury be, and he is hereby, authorized and directed to cause a register to be issued for the steamer “Fearless” under that name, a foreign-built vessel, but now owned in part by J. M. Estell. of San Francisco, on proof satisfactory to the Secretary of the Treasury, that the said steamer is wholly owned by a citizen or citizens of the United States, and that the repairs put upon her in the United States, while owned as aforesaid, are equal to three fourths of said steamer’s cost when so repaired.
+That the Secretary of the Interior be, and he is hereby, required to cause a copyright to issue securing Copyright to be renewed to Mrs. H. R. Schoolcraft.to Mistress Henry R. Schoolcraft, to her heirs, assigns, and legal representatives, the exclusive right to republish the book entitled “History, Statistics, Condition, and Prospects of the Indian Tribes of the United States,” heretofore published under order of Congress, and to make and publish any abridgment or compilation thereof for the term of fourteen years from the passage of this act; and he is further required to transfer and deliver to said Mistress Schoolcraft all the plates, the property of the Plates to be delivered to her.United States, used in the printing and illustration of said book: 558Pro-THIRTY-FIFTH CONGRESS. Sess. II. Ch. 20, 24, 25, 29. 1859Proviso—to be accepted, in full satisfaction, &c.vided, That the same be accepted in full satisfaction of all manner of claim for compensation for work, time, or money expended in the collection of materials for said book by Henry R. Schoolcraft.
 
-Register to steamer “Fearless,” on proof, &c.
+Copyright to be renewed to Mrs. H. R. Schoolcraft.
 
-Approved, April 19, 1858.
+Plates to be delivered to her.
+
+Proviso—to be accepted, in full satisfaction, &c.
+
+Approved, January 25, 1859.
