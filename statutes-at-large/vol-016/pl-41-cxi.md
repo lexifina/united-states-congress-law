@@ -1,27 +1,27 @@
 ## An Act
 
-to incorporate the Trustees of the Corcoran Gallery of Art, and for other Purposes.
+relating to Records of the Courts of the United States.
 
-May 24, 1870.
+March 3, 1871.
 
-Trustees of Corcoran Gallery of Art incorporated.
+That whenever the record ofLost records of judgments, &c. of United States courts may be supplied by certified copy. any judgment, or decree, or other proceeding of any judicial court of the United States shall have been or shall hereafter be lost or destroyed, any party or person interested therein may, on application to such court, and on showing to the satisfaction of such court that the same has been lost or destroyed without fault or neglect of the party or person making such application, obtain an order from such court authorizing such defect to be supplied by a duly certified copy of such original record, where the same475FORTY-FIRST CONGRESS. Sess. III. Ch. 111, 112, 113. 1871. can be obtained, which certified copy shall thereafter have the same effect as such original record would have had in all respects.
 
-That James M. Carlisle, James C. Hall, George W. Riggs, Anthony Hyde, James G. Berret, James C. Kennedy, Henry D. Cooke, and James C. McGuire, of the city of Washington, and of Georgetown, District of Columbia, and William T. Walters, of the city of Baltimore, State of Maryland, and their successors, be, and they are hereby, created and constituted a body politic and corporate in law, by the name and style of the Trustees of the Corcoran Gallery of Art, and by that name may sue and be sued, implead and be impleaded,Powers of corporation. have perpetual succession, and shall and may take, hold, manage, and dispose of, at all times, real and personal estate, and shall and may do and perform all other acts and things necessary or appropriate for the execution of the trusts created and conferred on them in and by a certain deed from William W. Corcoran, to them, the said parties hereinbefore named, Which is dated the tenth day of May, eighteen hundred and sixty-nine, and was recorded on the eighteenth of the same month in liber D, number eight, folio two hundred and ninety-four, et sequitur, one of the land records of Washington county, District of Columbia, to which reference is hereby made for greater certainty; the intent of this charter ofIntent of charter. incorporation being that the same shall be in execution of the trusts in the said deed declared and set forth, and not to any other intent or purpose whatever.
+Lost records of judgments, &c. of United States courts may be supplied by certified copy.
 
-Powers of corporation.
+That whenever the loss or destruction of any such record shallProceedings to supply such loss when certified copies cannot be had. have happened, or shall hereafter happen, and such defect cannot be supplied as provided in the next preceding section, any party or person interested therein may make a written application to the court to which such record belonged, verified by affidavit or affidavits, showing the loss or destruction thereof, and that certified copies thereof cannot be obtained by the party or person making such application,Application and notice. and the substance of the record so lost or destroyed, and that such loss or destruction occurred without the fault or neglect of the party or person making such application, and that the loss or destruction of such record, unless supplied, will or may result in damage to the party or person making such application, said court shall cause said application to be entered of record in said court, and due notice thereof shall be given by personal service of a copy thereof upon each and every person interested therein, other than the party or person making such application, together with written notice that on a day certain, not less than sixty days after such service, said application will be heard by said court; and if upon such hearing said courtOrder of the court. shall be satisfied that the statements contained in said written application are true, said court shall make an order reciting what was the substance and effect of said lost or destroyed record; which order shall be enteredEffect of order. of record in said court, and have the same effect, subject to intervening rights, which said original record would have had if the same had not been lost or destroyed, so far as concerns the party or person making such application and the persons who shall have been personally served as provided for in this section.
 
-Intent of charter.
+Proceedings to supply such loss when certified copies cannot be had.
 
-And be it further enacted, That the Secretary of War, thePay for the use of certain ground and buildings to he determined and the amount paid to the corporation. Secretary of the Treasury, and the Secretary of State be, and they are hereby, authorized and directed to ascertain and settle, upon principles of justice, a fair and just compensation for the use of the ground and buildings described in the before-mentioned deed, while the same were occupied by the United States for the public service; and that the sum so ascertained and settled by them, or a majority of them, shall, upon their certificate and award thereof, be paid to the corporation hereinbefore created, out of any money in the treasury not otherwise appropriated.
+Application and notice.
 
-Pay for the use of certain ground and buildings to he determined and the amount paid to the corporation.
+Order of the court.
 
-And be it further enacted, That any tax which may be claimedTax remitted. or due to the United States, by reason of the transfer of the property above mentioned, or the execution and delivery of the said deed from the said William W. Corcoran to the above-named trustees, be, and the same is hereby, remitted and released.
+Effect of order.
 
-Tax remitted.
+That in all causes which have been removed, or shall hereafterIn causes removed to the Supreme Court copy of record of Supreme Court may be filed in the court below.Effect of copy. be removed, to the Supreme Court of the United States, a duly certified copy of the record of such cause remaining in the said Supreme Court may be filed in the court from which said cause was removed, on motion of any party or person claiming to be interested therein; and the copy so filed shall have the same effect as the original record would have had if the same had not been lost or destroyed.
 
-And be it further enacted, That the aforesaid buildings andBuildings, &c. exempt from taxes. grounds connected therewith, together with all the works of art that may be contained therein, shall be free from all taxes and assessments by the municipal authorities, or by the United States, so long as the same shall be held and used for the purpose hereinbefore set forth.
+In causes removed to the Supreme Court copy of record of Supreme Court may be filed in the court below.
 
-Buildings, &c. exempt from taxes.
+Effect of copy.
 
-Approved, May 24, 1870.
+Approved, March 3, 1871.
