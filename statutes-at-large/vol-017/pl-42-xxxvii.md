@@ -1,11 +1,15 @@
 ## An Act
 
-to authorize the fairing o f a Certificate of Registry to the Brig “Michael and Anna.”
+to amend an Act entitled “An Act relating to Members of Congress, Heads of Departments, and other Of leers of the Government,” approved June eleventh, eighteen hundred and sixty-four.
 
-March 5, 1872.
+Jan. 16, 1873.
 
-ThatCertificate of registry to issue to the brig “Michael and Anne.” the Secretary of the Treasury be, and he is hereby, authorized to issue a certificate of registry to the brig “Michael and Anne,” the property of T. B. Marshall and Brother, of the city of Savannah, State of Georgia.
+1864, ch. 119.
 
-Certificate of registry to issue to the brig “Michael and Anne.”
+Vol. xiii. p. 123.
 
-Approved, March 5, 1872.
+Delegates in Congress not to receive pay for services in any matter before any bureau, &c., where the United States is interested.
+
+That the provisions of an act entitled “An act relating to members of Congress, heads of Departments, and other officers of the government,” approved June eleventh, eighteen hundred and sixty-four, be so extended as to apply in all respects to Delegates from the Territories, and the District or Territory of Columbia.
+
+Approved, January 16, 1873.
