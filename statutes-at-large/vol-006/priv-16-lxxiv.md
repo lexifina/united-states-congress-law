@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Peter Doxtator and Jacob Weaver.
+for the relief of George F. Strother.
 
-May 14, 1836.
+March 3, 1837.
 
-That the Secretary of War be authorized and required to place the names of Peter Doxtator and Jacob Weaver, onTo be placed on pension list. the list of revolutionary pensioners, and pay to each of them the sum of eighty dollars, per annum, commencing on the fourth day of March, eighteen hundred and thirty-one, and to continue during their natural lives.
+That the proper accounting officers of the treasury be, and they are hereby, authorized and empowered to settle theHis accounts as receiver, &c. to be settled. accounts of George F. Strother, late receiver of public moneys at St. Louis, Missouri, according to the principles of justice and equity.
 
-To be placed on pension list.
+His accounts as receiver, &c. to be settled.
 
-Approved, May 14, 1836.
+Approved, March 3, 1837.
