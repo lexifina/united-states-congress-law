@@ -1,15 +1,11 @@
 ## An Act
 
-for the Relief of Thomas K. Glenn.
+to change the Name of the Schooner “Henry Plantagenet” to that of “A. G. Brown.”
 
-July 20, 1854.
+Feb. 13, 1855.
 
-That the Postmaster-General T. K. Glenn’s account for carrying the mail to be settled and paid so as to correct a mistake in his proposals.be, and hereby is, authorized to cause the account of Thomas K. Glenn, for carrying the mail from Raleigh to Roxboro, in North Carolina, from the first day of July, eighteen hundred and fifty-one, during the time he has been engaged, and to the termination of his contract, to be settled and paid in such manner as to correct an alleged mistake made in his proposals: Proviso.Provided, The Postmaster-General be satisfied of the existence of such mistake, and that the difference to be paid to the said Thomas K. Glenn, with what he has already received, shall not exceed the amount Amount to be paid.of the next lowest bid, or the rate of two hundred and seventy-five dollars per annum for the term of the contract, or the actual performance of the service.
+Register to issue to The Henry Plantagenet under name of The A. G. Brown.
 
-T. K. Glenn’s account for carrying the mail to be settled and paid so as to correct a mistake in his proposals.
+That the Secretary of the Treasury be, and is hereby, authorized and directed to admit to register, under the name of “A. G. Brown,” the American-built schooner now owned by Ebenezer Clark, of Jackson county, in the State of Mississippi, and known as the “Henry Plantagenet.”
 
-Proviso.
-
-Amount to be paid.
-
-Approved, July 20, 1854.
+Approved, February 13, 1855.
