@@ -1,11 +1,13 @@
 ## An Act
 
-for the Relief of Sampson Brown.
+for the Relief of William B. Keene.
 
-July 15, 1846.
+March 2, 1847.
 
-That the SecretaryPension of $6 per month allowed Sampson Brown. of War be, anti he is hereby, required to place upon the roll of invalid pensions the name of Sampson Brown, and that he pay him at the rate of six dollars per month for and during his natural life, commencing on the first day of January, eighteen hundred and forty-six.
+That the entryEntry of a certain tract of land made by William B. Keene, confirmed. heretofore made at the land office at Ouachita, in the State of Louisiana, of the east half of the south-east quarter of section twenty-six, in township twenty north, of range twelve east, by certificate number four thousand eight hundred and seventeen, be, and the same is hereby, confirmed, and a patent shall be issued therefor in the samePatent to issue. manner as for other lands entered at the same office.
 
-Pension of $6 per month allowed Sampson Brown.
+Entry of a certain tract of land made by William B. Keene, confirmed.
 
-Approved, July 15, 1846.
+Patent to issue.
+
+Approved, March 2, 1847.
