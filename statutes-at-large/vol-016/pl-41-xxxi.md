@@ -1,13 +1,13 @@
 ## An Act
 
-relating to Acknowledgments of Deeds or other Instruments of Writing in the District of Columbia.
+for the Relief of Arnton Smith.
 
-March 25, 1870.
+Jan. 31, 1871.
 
-That from and after the passage of this act the acknowledgment of any deed, contract, bond, or power ofAcknowledgments of deeds, &c. of land in attorney, concerning lands in the District of Columbia, hereafter made78FORTY-FIRST CONGRESS. Sess. II. Ch. 31, 32, 33. 1870. the District of Columbia, how may hereafter be made.before one justice of the peace only, either in said District or any State or Territory of the United States, shall be held and deemed as valid and effectual for all purposes, as though such acknowledgment had been made before two or more justices of the peace.
+Application of Arnton Smith for extension of patent may be made and granted, if, &c.
 
-Acknowledgments of deeds, &c. of land in
+That Arnton Smith have leave to make a new application to the commissioner of patents for the extension of the letters-patent granted to him for an improvement in plows on the sixteenth day of January, eighteen hundred and fifty-five, for fourteen years from said date, in the same manner as he could have done at least ninety days before the expiration of said patent, and that the commissioner of patents be authorized to consider and determine said application in the same manner, and with the same effect, as if it had been filed ninety days before the expiration of said patent: Provided, ThatProviso. any such extension of said patent shall not affect the rights to continue to use such improvement in plows of any person who, since the sixteenth day of January, eighteen hundred and sixty-nine, and prior to the approval of this act, may have procured, and at the time of such approval shall be using, said improvement in plows.
 
-the District of Columbia, how may hereafter be made.
+Proviso.
 
-Approved, March 25, 1870.
+Approved, January 31, 1871.
