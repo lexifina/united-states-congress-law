@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Samuel Milligan.
+for the relief of the legal representatives of Charles S. Walsh.
 
-April 6, 1838.
+March 2, 1839.
 
-That the collector of the District of Champlain, in the state of New York, be, and he is hereby, directed to permit SamuelDrawback on certain merchandise allowed to him. Milligan, of Montreal, to export, with the benefit of drawback, certain merchandise imported by him into the district aforesaid from the Province of Lower Canada, upon his complying with the forms and regulations required by existing laws relating to the exportation of merchandise with the benefit of drawback.
+That the proper accounting officer of the treasury do allow and pay to the legal representatives of Charles S. Walsh,Allowed the difference between the pay of a secretary of legation, and that of a charge. out of any money in the treasury not otherwise appropriated, a sum of money, in addition to the pay of secretary of legation, sufficient to make up to said Charles S. Walsh the salary of chargé d’affaires at the Court of Spain, from the twenty-seventh day of July, one thousand eight hundred and twenty-nine, to the ninth day of December, of the same year.
 
-Drawback on certain merchandise allowed to him.
+Allowed the difference between the pay of a secretary of legation, and that of a charge.
 
-Approved, April 6, 1838.
+Approved, March 2, 1839.
