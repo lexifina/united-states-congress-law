@@ -1,11 +1,15 @@
 ## An Act
 
-for the Relief of Samuel H. Hempstead.
+for the Relief of Amos Knapp.
 
-July 27, 1854.
+March 2, 1855.
 
-That the sum of eighteen hun-802 THIRTY-THIRD CONGRESS. Sess. I. Ch. 160, 161. 1854.dred Samuel H. Hempstead to be paid 8$1,800 for extra services.dollars be, and the same is hereby, appropriated out of any money in the treasury not otherwise appropriated, to pay Samuel H. Hempstead, for extra services rendered by him in defending the title of the United States to certain lands situated in the State of Arkansas.
+That the Secretary of the Interior be, and he is hereby, directed to pay to Amos Knapp, out of anyPayment to Amos Knapp. money in the treasury not otherwise appropriated, a sum equal to eleven dollars per month from the first day of July, eighteen hundred and forty-eight, to the date of approval of this act; and that his pension, granted by act of July twelve, eighteen hundred and fifty-two, is hereby declared to be increased to the rate of eleven dollars per month, to continue duringHis pension increased. his natural life: Provided, That any sum which the said Knapp may have received under the act approved July twelve, eighteen hundred and fifty-two, shall be deducted from the amount required to be paid by the1852, ch. 63. provisions of this act.
 
-Samuel H. Hempstead to be paid 8$1,800 for extra services.
+Payment to Amos Knapp.
 
-Approved, July 27, 1854.
+His pension increased.
+
+1852, ch. 63.
+
+Approved, March 2, 1855.
