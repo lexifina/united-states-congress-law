@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of J. P. and E. B. Penny.
+for the relief of Alexander Donelson.
 
-March 15, 1832.
+Feb. 27, 1833.
 
-That the Secretary of the Treasury of the United Statescertain duty and penalty to be refunded. refund to J. P. and E. B. Penny, merchants in the city of Mexico, or their agent or factors, the excess of duty on one hundred and five bales of jalap root, which was appraised in New York in June, one thousand eight hundred and twenty-nine, at twenty-eight dollars per quintal, instead of twenty-four dollars, the actual and invoice price, as also the fifty per centum penalty imposed thereon, out of any money in the treasury not otherwise appropriated.
+That the Third Auditor of the Treasury ascertain the amount due to Alexander Donelson, assignee of David G. Claim for loss of a horse, &c. to be ascertained and paid. Howard, for the loss of a horse for the want of forage during the Seminole campaign, and for his horse equipments; on the same principles that the like cases have heretofore been decided by him; and the 537TWENTY-SECOND CONGRESS. Sess. II. Ch. 51, 52, 53. 1833. amount thus ascertained, the Secretary of the Treasury is directed to pay to the said Alexander Donelson, out of any money in the treasury not otherwise appropriated.
 
-certain duty and penalty to be refunded.
+Claim for loss of a horse, &c. to be ascertained and paid.
 
-Approved, March 15, 1832
+Approved, February 27, 1833.
