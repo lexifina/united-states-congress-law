@@ -1,11 +1,11 @@
 ## An Act
 
-to reimburse the State of Vermont the Expenses incurred by her in paying her Militia called out in eighteen hundred and thirty-eight and eighteen hundred and thirty-nine to preserve the Neutrality of the Country.
+providing for the Construction of a Military Road between Fort Steilacoom and Bellingham Bay, in the Territory of Washington.
 
-Aug. 16, 1856.
+March 3, 1857.
 
-That the Secretary of theReimbursement to Vermont of certain expenses in preserving neutrality. Treasury be and he is hereby authorized and directed to pay to the State of Vermont, out of any moneys in the treasury not otherwise ap-44THIRTY-FOURTH CONGRESS. Sess. I. Ch. 121, 122. 1856.propriated, the sum of four thousand and nine dollars and eighteen cents, the same being the amount expended by said State in paying and subsisting her militia called out to preserve the neutrality of the United States, then involved in the troubles on the Canada frontier.
+That the sum of thirty-five Appropriation for a military road in Washington Territory.thousand dollars be and the same is hereby appropriated, out of any moneys in the treasury not otherwise appropriated, for the purpose of constructing a military road between Fort Steilacoom and Bellingham Bay, in the Territory of Washington; the said road to be constructed under the direction of the Secretary of War, pursuant to contracts to be made by him.
 
-Reimbursement to Vermont of certain expenses in preserving neutrality.
+Appropriation for a military road in Washington Territory.
 
-Approved, August 16, 1856.
+Approved, March 3, 1857.
