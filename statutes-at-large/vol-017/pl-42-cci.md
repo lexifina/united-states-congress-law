@@ -1,13 +1,13 @@
 ## An Act
 
-to provide for holding the United States District Court in the City of Toledo.
+to enforce the Stipulations of the Convention with Venezuela, of April twenty-fifth, eighteen hundred and sixty-six, and the Payment of adjudicated Claims.
 
-May 23, 1872.
+Feb. 25, 1873.
 
-That there shall be two termsTerms of United States of the United States district court for the northern district of Ohio heldFORTY-SECOND CONGRESS. Sess. II. Ch. 201-204. 1872.158district court to be held at Toledo.in the city of Toledo, Ohio, in each year from and after the passage of this act, the time and the length of the terms to be fixed by the judge of said court.
+Vol. xvi. p. 713.
 
-Terms of United States
+Adjudication of claims by the convention with Venezuela held valid against that republic.
 
-district court to be held at Toledo.
+That the adjudication of claims by the convention with Venezuela of April twenty-fifth, eighteen hundred and sixty-six, pursuant to the terms of said convention, is hereby recognized as final and conclusive, and to be held as valid and subsisting against the republic of Venezuela.
 
-Approved, May 23, 1872.
+Approved, February 25, 1873.
