@@ -1,15 +1,11 @@
 ## An Act
 
-extending to the State of Nebraska the Provisions of an Act relating to Agricultural Colleges.
+making Appropriations for the Payment of Salaries and contingent Expenses of the Patent Office for January and February, eighteen hundred and sixty-nine.
 
-March 30, 1867.
+Feb. 9, 1869.
 
-That the grant made by law Land granted to Nebraska for agricultural colleges.of the second day of July, eighteen hundred and sixty-two, to each State, of land equal to thirty thousand acres for each of its senators and representatives 1862, ch. 130. Vol. xii. p. 503.in Congress, for the purpose of establishing agricultural colleges, 1866, ch. 209. Vol. xiv. p. 208.is extended to the State of Nebraska in the same manner as if Nebraska had been a State of the Union at the date of the passage of said law.
+That there be appropriated, out Appropriation for salaries and contingent expenses of the patent office.of any money in the treasury not otherwise appropriated, the sum of fifty-four thousand seven hundred and sixty-six dollars for the payment of the salaries of the officers and employees of the patent office, and for the ordinary contingent expenses of said office, for the months of January and February, eighteen hundred and sixty-nine.
 
-Land granted to Nebraska for agricultural colleges.
+Appropriation for salaries and contingent expenses of the patent office.
 
-1862, ch. 130. Vol. xii. p. 503.
-
-1866, ch. 209. Vol. xiv. p. 208.
-
-Approved, March 30, 1867.
+Approved, February 9, 1869.
