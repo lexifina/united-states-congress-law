@@ -1,11 +1,15 @@
 ## An Act
 
-to authorize the issuing of a Register to the Barque Jehu.
+recognizing the Assignment on Land Warrant Number Thirty-five Thousand Nine Hundred and Fifty-six, (35,956,) issued to John Davis, as valid.
 
-January 23, 1858.
+Dec. 21, 1858.
 
-That there be issued, under the direction of the Secretary of the Treasury, a register to the barque Jehu, Register to barque Jehu, late the Naiad Queen.a Dominican vessel, lately called the “Naiad Queen,” which vessel was sold to Daniel Draper and Son, of Boston, to pay for expenses and repairs incurred on her in the United States.
+That the assignment upon land Assignment of land warrant to John Davis recognized. 1850, ch. 85. Vol. ix. p. 520.warrant number thirty-five thousand nine hundred and fifty-six, (35,956,) issued to John Davis, under the act of September twenty-eight, eighteen hundred and fifty, for forty acres, be, and is hereby recognized, as valid.
 
-Register to barque Jehu, late the Naiad Queen.
+Assignment of land warrant to John Davis recognized.
 
-Approved, January 23, 1858.
+1850, ch. 85.
+
+Vol. ix. p. 520.
+
+Approved, December 21, 1858.
