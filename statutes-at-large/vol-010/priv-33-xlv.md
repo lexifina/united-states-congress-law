@@ -1,11 +1,13 @@
 ## An Act
 
-for the Relief of Madison Parton.
+to authorize the Secretary of the Treasury to issue a Register to the Barque Martha.
 
-April 15, 1854.
+Jan. 25, 1855.
 
-That the accounting officers Payment to be made to Madison Parton.of the Treasury be, and they are hereby, directed to ascertain whether Madison Parton has been paid for all the military services rendered by him to the United States from the eighth day of August, one thousand eight hundred and thirty-seven, till the eighth day of February, one thousand eight hundred and thirty-eight, by examining the proper officers and other persons, as well as the proper rolls of the company to which he belonged; and the Secretary of the Treasury is directed to pay, out of any money in the treasury not otherwise appropriated, to said Parton, such sum of money as may be found to be his due.
+That there be issued, under the Register to issue to the Aquatic under the name of the Martha.direction of the Secretary of the Treasury, a register for the barque “Martha,” of Charleston, in the State of South Carolina, formerly a British vessel, called the “Aquatic,” but now owned by John W. Caldwell, a citizen of the State of South Carolina, the said vessel having been brought into the port of Charleston in a disabled condition, and condemned as unseaworthy and sold, and which he caused to be repaired and refitted Proviso.for sea: Provided, It shall be proved to the satisfaction of the Secretary of the Treasury that the cost of the repairs made in the United States, after the purchase of the said vessel by the present owner, exceeds three fourths of the original cost of building a vessel of the same tonnage in the United States.
 
-Payment to be made to Madison Parton.
+Register to issue to the Aquatic under the name of the Martha.
 
-Approved, April 15, 1854.
+Proviso.
+
+Approved, January 25, 1855.
