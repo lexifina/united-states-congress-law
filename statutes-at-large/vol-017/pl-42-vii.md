@@ -1,13 +1,17 @@
 ## An Act
 
-to re-establish the Office of Surveyor at Eastport, Maine.
+to establish Post-roads.
 
-March 30, 1871.
+Jan. 16, 1872.
 
-ThatOffice of surveyor of East-port, Me., re-established;by what name to be known. the office of surveyor at the port of Eastport, formerly existing by law and abolished by the Secretary of the Treasury, be, and is hereby, re-established and created, and shall hereafter exist, subject to the same laws and restrictions that appertained to the same before it was abolished; but it shall hereafter be known as the office of surveyor of Eastport and the district of Passamaquoddy bay.
+Post-roads established in
 
-Office of surveyor of East-port, Me., re-established;
+## PENNSYLVANIA.
 
-by what name to be known.
+Pennsylvania.
 
-Approved, March 30, 1871.
+From Lebanon, via Fontana, Colebrook, Mastersonville, Old Line, and Sporting Hill, to Manheim.
+
+From Annville, via Bellview and Water Works, to Jonestown.
+
+Approved, January 16, 1872.
