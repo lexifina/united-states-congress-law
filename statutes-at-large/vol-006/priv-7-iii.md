@@ -1,13 +1,11 @@
 ## An Act
 
-authorizing the discharge of Lawrence Erb from his confinement.
+for the relief of Henry Messonnier.
 
-Feb. 3, 1802.
+Feb. 10, 1803.
 
-That the marshal ofTo be discharged from confinement. the district of Pennsylvania be authorized and directed to discharge Lawrence Erb, late a collector of the revenue of the United States, in the county of Northampton, in the district of Pennsylvania, from confinement, upon a judgment obtained against him in favor of the United States: Provided, That he take so much of an oath imposed upon persons imprisoned for debt by the second section of the act, entitled, “An act for the relief of persons imprisoned for debt,” as relates to his not1800, ch. 4. having transferred his property with an intent to defraud the United States; and that he shall assign and convey all the estate, real and personal, which he may now own, or be entitled to, to some person or persons for the use and benefit of the United States, under the direction of the Secretary of the Treasury: Provided, also, That the said judgment shall remain in full force against any estate, real or personal, which the said Lawrence Erb may hereafter acquire, and that process may, at any time, be thereupon issued against the same.
+That there be paid to Henry Messonnier, from any money in the Treasury not heretofore appropriated by law, the sumCertain duties refunded. of six hundred and fifty-five dollars and ninety cents, being the amount of duties paid by him on fourteen hogsheads of coffee imported in the ship Pacareau, Captain Latour, and entered at the port of Baltimore, on the eighteenth day of February, one thousand seven hundred and ninety-four, which sum had also been paid on the same fourteen hogsheads of coffee, by Champaign and Deyme.
 
-To be discharged from confinement.
+Certain duties refunded.
 
-1800, ch. 4.
-
-Approved, February 3, 1802.
+Approved, February 10, 1803.
