@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of the heirs of Joseph Nibert, deceased.
+to authorize the issuing of a register to Anthony C. Menegbetty for the sloop Sarah.
 
-March 28, 1838.
+March 2, 1839.
 
-That certain lots of land, numbered nineteen, twenty, and twenty-one, in township number twenty, range number thirteen east, containing four hundred and eighty-eight acres and sixtyAuthorized to patent certain land. hundredths, in the district north of Red river, in the state of Louisiana, which has been heretofore sold, and paid for by Job Bass, deceased, be, and the same is hereby, authorized to be patented to the heirs and legal representatives of Joseph Nibert, deceased, assignee of said Job Bass, in the same manner as other lands granted to purchasers from the United States, upon condition that the Secretary of the Treasury shall first cause to be surveyed in said district, for the use and benefit of schools in said township, lands equal in value to the above described tracts of land sold to the said Job Bass, deceased.
+That there be issued, under the direction of the Secretary of the Treasury, a register for the sloop called the Sarah,A register for the sloop Sarah to be issued. built in Sierra Leone, but now owned by Anthony C. Menegbetty, a citizen of the United States, and lying at the port of Wilmington, North Carolina, unseaworthy, whenever the said Anthony C. Mencghetty shall furnish the Secretary of the Treasury with satisfactory proof that the said sloop has been repaired in the United States, and that the cost of repairing her by her present owner exceeds three-fourths of the original cost of building a vessel of the same tonnage in the United States.
 
-Authorized to patent certain land.
+A register for the sloop Sarah to be issued.
 
-Approved, March 28, 1838.
+Approved, March 2, 1839.
