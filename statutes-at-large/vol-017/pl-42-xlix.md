@@ -1,15 +1,15 @@
 ## An Act
 
-to authorise the Sale of public Property at Houlton, Maine.
+establishing Post-routes in the State of Maine.
 
-March 14, 1872.
+Jan. 23, 1873.
 
-ThatPublic property at Houlton, Me., to be sold, if, &c.Reservation to the county of Aroostook;limit. the Secretary of War be, and he is hereby, authorized to sell and convey the land and building belonging to the United States at Holdton, Maine, known as Hancock barracks, if, in his opinion, it shall be for the interest of the government to sell the same, reserving to the county of Aroostook so much of said land as shall be necessary for the monuments thereon erected, by the consent of the War Department, to establish a meridian line, which land shall be granted to said county: Provided, That the land so granted shall not exceed in value the sum of five hundred dollars.
+Post-roads established in Maine.
 
-Public property at Houlton, Me., to be sold, if, &c.
+See Post, p. 592.
 
-Reservation to the county of Aroostook;
+That the following be established as post-roads:
 
-limit.
+Maine: From East Baldwin, via North Baldwin, Sebago, and South Bridgeton, to Bridgeton. From Gray Depotto Gray Corner, in the county of Cumberland.
 
-Approved, March 14, 1872.
+Approved, January 23, 1873.
