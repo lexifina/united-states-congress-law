@@ -1,13 +1,13 @@
 ## An Act
 
-to increase the Pension of John Richmond.
+granting an Invalid Pension to John Lee, of the State of Maine.
 
-May 24, 1858.
+Feb. 23, 1859.
 
-That the two third pension heretofore John Richmond grunted a full pension from Jan. 1, 1855.allowed to John Richmond, of the State of Massachusetts, a private in the war of eighteen hundred and twelve, be, and the same is hereby, raised to a full pension.
+That the name of John Lee be John Lee to have pension at $8 a month from Dec. 22, 1857.placed upon the pension list of the United States, at the rate of eight dollars per month, from the twenty-second of December, eighteen hundred and fifty-seven.
 
-John Richmond grunted a full pension from Jan. 1, 1855.
+John Lee to have pension at $8 a month from Dec. 22, 1857.
 
-And be it further enacted by the authority aforesaid, That the benefits accruing to the said John Richmond under and by virtue of this act shall commence January one, eighteen hundred and fifty-five, and continue for and during his natural life.
+And be it further enacted, That the Secretary of the Interior be, and he is hereby, authorized and directed to pay the said John Lee the said sum of eight dollars per month, to be estimated and computed from and after December twenty-second, eighteen hundred and fifty-seven, and to continue during life.
 
-Approved, May 24, 1858.
+Approved, February 23, 1859.
