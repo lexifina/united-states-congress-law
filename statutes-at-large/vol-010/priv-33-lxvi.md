@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Thomas Frazer.
+for the Relief of the Heirs-at-Law of William Van Wart, deceased.
 
-June 22, 1854.
+Feb. 10, 1855.
 
-That the Secretary of the Inteterior Pension of Thomas Frazer increased to $8 per month from April 1, 1853, for his natural life.is hereby directed to increase the pension of Thomas Frazer, of Hartford, Maine, whose name is now on the roll of invalid pensioners, and to pay to him during his natural life eight dollars per month from the first day of April, one thousand eight hundred and fifty-three, instead of two dollars and sixty-six cents monthly, which he now draws.
+That the Secretary of thePayment to children of Wm. Van Wart. Interior be, and he is hereby, directed to pay to the children of William Van Wart, deceased, late a pensioner of the United States, a sum equal to forty dollars per annum, from the fourth day of March, eighteen hundred and thirty-one, to the date of the death of said deceased.
 
-Pension of Thomas Frazer increased to $8 per month from April 1, 1853, for his natural life.
+Payment to children of Wm. Van Wart.
 
-Approved, June 22, 1854.
+Approved, February 10, 1855.
