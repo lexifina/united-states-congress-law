@@ -1,17 +1,13 @@
-# Statutes at Large Vol. 1, Item 228
+## An Act
 
-April 2, 1794.[Obsolete.]Resolved by the Senate and House of Representatives of the Vessels sailing during the embargo to give bond to reland their cargoes in the U. States.United States of America in Congress assembled,
+to amend and explain the twenty-second section of “the act establishing the Judicial Courts of the United States.”
 
-April 2, 1794.
+Dec. 12, 1794.
 
-[Obsolete.]
+Act of Sep. 24, 1789.
 
-Vessels sailing during the embargo to give bond to reland their cargoes in the U. States.
+Security to be taken on signing citation on writ of error, &c.Be it enacted and declared by the Senate and House of Representatives of the United States of America in Congress assembled, That the security to be required and taken on the signing of a citation on any writ of error, which shall not be a supersede as and stay execution, shall be only to such an amount, as in the opinion of the justice or judge taking the same, shall be sufficient to answer all such costs as, upon an affirmance of the judgment or decree, may be adjudged or decreed to the respondent in error.
 
-That during the continuance of the present embargo, no registered vessel, having on board goods, wares or merchandise, shall be allowed to depart from one port of the United States to any other port within the same, unless the master, owner, consignee or factor shall first give bond with one or more sureties, to the collector of the district from which she is about to depart, in a sum of double the value of the vessel and cargo, that the said goods, wares or merchandise shall be relanded in some port of the United States : which bond, and also a certificate from the collector of the district, where the same may be relanded, shall by the collectors, respectively, be transmitted to the Secretary of the Treasury. That the several collectors be prohibited Foreign armed vessels not sub-from granting a clearance to any foreign ship or vessel, in any case whatever, during the continuance of the present embargo; and all 401armed vessels, possessing public commissions from any foreign power,ject to the embargo (letters of marque excepted) are to be considered as not liable to the embargo.
+Security to be taken on signing citation on writ of error, &c.
 
-Foreign armed vessels not sub-
-
-ject to the embargo
-
-Approved, April 2, 1794.
+Approved, December 12, 1794.
