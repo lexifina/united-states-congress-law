@@ -1,11 +1,17 @@
 ## An Act
 
-to authorize the secretary of state to liquidate certain claims therein mentioned.
+for the relief of the heirs of James Hynum.
 
-April 18, 1814.
+March 1, 1815.
 
-That the secretary of state be, and he is hereby,The secretary of state directed to liquidate, according to principles of justice and equity, all claims of the inhabitants of West Florida, &c. for advances by them made for the use of the U. States, prior &c. directed to liquidate, according to principles of justice and equity, all the claims of the inhabitants of the late province of West Florida, now included within the limits of the state of Louisiana, or of the Mississippi territory, for advances by them made for the use and benefit of the United States, prior to, and since, the taking of possession of the said portion of the said late province of West Florida by the United States.
+That the heirs of James Hynum, of the MississippiDonation of land. territory, shall be entitled to a donation of two hundred and twenty-six acres of land, according to the provisions of an act of Congress, passed the third day of March, in the year one thousand eight hundred and three, entitled “An act regulating the grants of land, and providing forAct of March 3, 1803, ch. 27. the disposal of the lands of the United States south of the State of Tennessee,” to be located, surveyed, and granted, in the manner prescribed in the said recited act; and to be subject to the dower of the widow of the said James Hynum, as fully and completely as if the title to the said land had been vested in the said James Hynum.
 
-The secretary of state directed to liquidate, according to principles of justice and equity, all claims of the inhabitants of West Florida, &c. for advances by them made for the use of the U. States, prior &c.
+Donation of land.
 
-Approved, April 18, 1814.
+Act of March 3, 1803, ch. 27.
+
+And be it further enacted by the authority aforesaid, ThatPayments on said land to be refunded. all sums of money paid by Margaret Hynum, widow of the said James Hynum, since the death of the said James, as part of the price of the said land, in contemplation of a purchase thereof, shall be refunded to the said Margaret; and the receiver of public moneys in the land dis- 152 THIRTEENTH CONGRESS. Sess. III. Ch. 70, 71, 75, 76. 1815. trict west of Pearl river, is hereby directed to pay the same to the said Margaret, out of any public money now in his hands, or which may hereafter come to his hands.
+
+Payments on said land to be refunded.
+
+Approved, March 1, 1815.
