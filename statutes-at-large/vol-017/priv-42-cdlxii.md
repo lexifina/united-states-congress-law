@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of William F. Barker, Postmaster at Northville, Fulton County, New York.
+granting a Pension to Martha E. Orich, Mary J. Orich, and John J. Orich, minor Children of John C. Orich, deceased.
 
-June 10, 1872.
+March 3, 1873.
 
-Credit to be allowed William F. Barker in settlement of accounts.
+That the Secretary of the Interior Pension to minor children of John C. Orich.be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the names of Martha E. Orich, Mary J. Orich, and John J. Orich, minor children of John C. Orich, late a private in the first regiment Missouri cavalry volunteers, the pensions hereby granted to be paid to the guardian of said minor children, and to commence at the passage of this act.
 
-That the Auditor of the Treasury for the Post-office Department be, and hereby is, authorized and directed to credit William F. Barker, postmaster at Northville, in the county of Fulton, and State of New York, in his account, with the sum of two hundred dollars, being the value of postage stamps stolen from the safe of said office by burglars on the night of the thirtieth day of December, eighteen hundred and seventy, without fault or negligence on the part of said postmaster.
+Pension to minor children of John C. Orich.
 
-Approved, June 10, 1872.
+Approved, March 3, 1873.
