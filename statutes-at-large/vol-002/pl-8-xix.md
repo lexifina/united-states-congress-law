@@ -1,19 +1,19 @@
 ## An Act
 
-to allow drawbacks of duties, on goods, wares and merchandise transported by land, in the cases therein mentioned.(a)(a) See as to Drawbacks, vol. i. p. 680, 687.
+to continue in force “An act declaring the consent of Congress to an act of the state of Maryland, passed the twenty-eighth day of December, one thousand seven hundred and ninety-three, for the appointment of a health officer.”
 
-March 3, 1804.
+March 1, 1805
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That all goods, wares and merchandiseGoods imported into certain ports and transported by inland conveyance to others, and thence exported, entitled to drawbacks. duly imported into either of the districts of Boston and Charlestown, Salem and Beverly, Newburyport, Ipswich or Marblehead, in the state of Massachusetts, which shall be transported by inland conveyance along the turnpike or other main road into another of the said districts, and be therefrom exported to any foreign port or place, shall be entitled to the benefit of a drawback of the duties upon such exportation, under the same provisions, regulations, restrictions and limitations, as if the goods, wares and merchandise were transported coastwise from one to another of the said districts, and also upon the conditions specified inAct of March 2, 1799, ch. 22. the seventy-ninth section of the act, intituled “An act to regulate the collection of duties on imports and tonnage.”
+[Expired.]
 
-Goods imported into certain ports and transported by inland conveyance to others, and thence exported, entitled to drawbacks.
+Act of Feb. 27, 1801, ch. 12.
 
-Act of March 2, 1799, ch. 22.
+Assent of Congress given to a law of Maryland, enabling the state to collect a duty on vessels coming from a foreign voyage.
 
-And be it further enacted, That all goods, wares and merchandiseGoods imported into the district of Delaware entitled to drawbacks as in cases of exportation, from Philadelphia, &c.Act of March 2, 1799, ch. 22, sec. 79, vol, i, 686. duly imported into the district of Delaware, may be transported to the same places, in the same manner, and on the same conditions with goods, wares and merchandise duly imported into the districts of Philadelphia, New York or Baltimore; and shall, in like manner, be entitled to the benefit of a drawback of the duties thereon, upon exportation to any foreign port or place, agreeably to the provisions contained in the seventy-ninth section of an act, intituled “An act to regulate the collection of duties on imports and tonnage:” and that all goods, wares and merchandise, which being duly imported into the districts of Philadelphia, New York or Baltimore, shall be exported from the district of Delaware, shall also be entitled to the benefit of a drawback of the duties on the same, in the same manner, and on the same conditions which are prescribed by the said seventy-ninth section of the act aforesaid, for goods, wares and merchandise, which being duly imported into Baltimore or New York, shall be exported from Philadelphia.
+That the consent of Congress be, and is hereby granted and declared to the operation of an act of the general assembly of Maryland, passed the twenty-eighth day of December, one thousand seven hundred and ninety-three, intituled “An act to appoint a health officer for the port of Baltimore, in Baltimore county,” so far as to enable the state aforesaid to collect a duty of one cent per ton on all vessels coming into the district of Baltimore, from a foreign voyage, for the purposes in said act intended.
 
-Goods imported into the district of Delaware entitled to drawbacks as in cases of exportation, from Philadelphia, &c.
+And be it further enacted, That this act shall be in force for Limitation of the operation of this act. nine years from the passing thereof, and from thence to the end of the next session of Congress thereafter, and no longer.
 
-Act of March 2, 1799, ch. 22, sec. 79, vol, i, 686.
+Limitation of the operation of this act.
 
-Approved, March 3, 1804.
+Approved, March 1, 1805.
