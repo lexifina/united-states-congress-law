@@ -1,11 +1,11 @@
 ## An Act
 
-to change the Name of the American built Vessel named Amelia, and to grant a Register in her Name.
+for the Relief of Jim Capers.
 
-June 10, 1852.
+Feb. 3, 1853.
 
-That the collector of Name of the Amelia changed to “Harbinger.”the customs for the port of Baltimore be, and he is hereby authorized, under the direction of the Secretary of the Treasury, to admit to register, under the name and title of the “Harbinger,” the schooner now owned by Joseph Weathers, and known as the “Amelia.”
+That the Secretary of the Interior Jim Capers to be placed on roll of revolutionary pensioners at $8 per month.be required to place the name of Jim Capers upon the list of revolutionary pensioners, and to pay him a pension at the rate of eight dollars per month; said pension to commence on the first day of August, one thousand eight hundred and fifty.
 
-Name of the Amelia changed to “Harbinger.”
+Jim Capers to be placed on roll of revolutionary pensioners at $8 per month.
 
-Approved, June 10, 1852.
+Approved, February 3, 1853.
