@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Ira Day, of Vermont.
+for the Relief of Abraham Ausman.
 
-June 29, 1854.
+Feb. 13, 1855.
 
-That the Postmaster-General is hereby authorized and required to pay to Ira Day, of Vermont, or his Ira Day or his representatives to be paid $1,008.90.legal representatives, one thousand and eight dollars and ninety cents, out of the funds of the Post-Office Department, in full for the balance due to him for transporting the mail from Royalton to Burlington, in the State of Vermont, from January, eighteen hundred and thirty-three, to July, eighteen hundred and thirty-seven.
+That the Secretary of the InteriorPension of Abraham Ausman increased to $8 per month from Jan. 1, 1854. is hereby directed to increase the pension of Abraham Ausman, whose name is now on the rolls at six dollars, to the rate of eight dollars per month, to commence on the first of January, eighteen hundred and fifty-four.
 
-Ira Day or his representatives to be paid $1,008.90.
+Pension of Abraham Ausman increased to $8 per month from Jan. 1, 1854.
 
-Approved, June 29, 1854.
+Approved, February 13, 1855.
