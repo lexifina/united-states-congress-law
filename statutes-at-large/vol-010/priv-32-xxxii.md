@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Jane Irwin.
+for the Relief of Jacob J. Storer.
 
-May 6, 1852.
+Jan. 25, 1853.
 
-That out of any money Payment to Jane Irwin.in the treasury not otherwise appropriated, there shall be allowed and paid to Jane Irwin, the only child of Colonel Jared Irwin, who served in the Georgia State troops from the beginning to the close of the Revolutionary war, as an equivalent for services rendered and losses sustained by him, the half-pay of a captain for the period of thirty-five years, without interest.
+That the Secretary of the Jacob J. Storer to be paid $1,381 82.Treasury be, and he hereby is, directed to pay to Jacob J. Storer, late acting purser of the United States brig Perry, the sum of thirteen hundred and sixty-one dollars and eighty-two cents, out of any money in the Treasury not otherwise appropriated, it being the amount of pay and rations to which a purser of the navy would have been entitled while performing the same duties.
 
-Payment to Jane Irwin.
+Jacob J. Storer to be paid $1,381 82.
 
-Approved, May 6, 1852.
+Approved, January 25, 1853.
