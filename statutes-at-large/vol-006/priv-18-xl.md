@@ -1,15 +1,11 @@
 ## An Act
 
-to repeal an act, approved the third March, one thousand eight hundred and twenty-three, entitled “An act for the relief of John B. Hogan.
+for the relief of Craven P. Luckett and William Reynolds.
 
-April 22, 1824.
+March 3, 1825.
 
-That the act approved on the third of March, one thousand eight hundred and twenty-three, entitled “An act for theAct of 3d March, 1823, ch. 76, repealed, &c. relief of John B. Hogan,” be, and the same is hereby, repealed, and that the accounting officers of the government be authorized to take such judicial measures or otherwise as may be necessary to compel a settlement of his accounts.
+That the proper officers of the treasury be, and $500 to be paid to each of them.they are hereby, authorized and required to allow and pay unto Craven P. Luckett, one of the commissioners for ascertaining the rights of persons claiming lands in the territory of Florida, the sum of five hundred dollars, as a full compensation for having brought to the seat of govern- EIGHTEENTH CONGRESS. Sess. II. Ch. 41, 42, 43, 44, 47. 1825. 325 ment the report of the said commissioners, and to William Reynolds, the sum of five hundred dollars, as a full compensation for having brought to the seat of government the report of the commissioners for the settlement of land claims in East Florida; and the said sums shall be paid out of any money in the treasury, not otherwise appropriated.
 
-Act of 3d March, 1823, ch. 76, repealed, &c.
+$500 to be paid to each of them.
 
-And be it further enacted, That the proper accounting officerAmount paid to be credited on treasury books. of the treasury department be, and the same is hereby, directed to carry to the credit of the said Hogan, the amount paid by him, on account of clothing, to the Tennessee militia volunteer gunmen.
-
-Amount paid to be credited on treasury books.
-
-Approved, April 22, 1824.
+Approved, March 3, 1825.
