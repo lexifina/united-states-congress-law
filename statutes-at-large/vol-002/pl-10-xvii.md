@@ -1,201 +1,83 @@
 ## An Act
 
-making appropriations for the support of Government during the year one thousand eight hundred and eight.
+to incorporate a company for opening the Canal in the City of Washington.
 
-Feb. 10, 1808.
+Feb. 16, 1809.
 
-That for the expenditures Specific appropriations.of the civil list in the year one thousand eight hundred and eight, including the contingent expenses of the several departments and offices; for the compensation of the several loan officers and their clerks, and for books and stationery for the same; for the payment of annuities and grants; for the support of the mint establishment; for the expenses of intercourse with foreign nations; for the support of lighthouses, beacons, buoys, and public piers; for defraying the expenses of surveying the public lands, and for satisfying certain miscellaneous claims, the following sums be, and the same hereby are respectively appropriated, that is to say:
+Commissioners, &c. appointed for receiving subscriptions.
 
-Specific appropriations.
+That Robert Brent, Samuel N. Smallwood, Daniel Carroll of Duddington, John Law, William Brent, Frederick May, Elias B. Caldwell, James D. Barry, Griffith Coombe, and George Blagden, or any five of them be, and they are hereby appointed commissioners to open, or cause to be opened, a book for receiving and entering subscriptions for raising a capital stock not exceeding one hundred thousand dollars, in shares of one hundred dollars each, for the purpose of opening the canal to communicate from the Potomac river to the Eastern Branch thereof, through a part of the city of Washington, and that one month’s notice be given in one of the newspapers printed in Washington, Georgetown, and Alexandria, of the time and place of opening the said subscription book, and that the same be kept open until the sum of forty thousand dollars be subscribed: Provided, that no subscription shall be received unless the sum of ten dollars be paid into the hands of the persons authorized to receive the same, on each share subscribed for.
 
-For compensation granted by law to the members of the Senate and House of Representatives, their officers and attendants, estimated for a session of four months and a half continuance, two hundred and one thousand four hundred and twenty-five dollars.
+And be it further enacted, That as soon as the aforesaid sumStockholders to have a meet of forty thousand dollars be subscribed, the said commissioners, or any 518 TENTH CONGRESS. Sess. II. Ch. 17. 1809. ing and appoint directors, &c.five of them, shall call a meeting of the stockholders at the city of Washington, by advertisement in one of the newspapers printed io Washington, Georgetown, and Alexandria, appointing a fit and convenient time and place of meeting; and the said stockholders shall proceed in person, or by proxy, to the election, by ballot, of a president and six directors for conducting the said undertaking, and managing the business of the company, for and during the term of one year from the time of their appointment.
 
-For the expense of firewood, stationery, printing, and all other con tingent expenses of the two houses of Congress, twenty-nine thousand two hundred dollars.
+Stockholders to have a meet
 
-For all contingent expenses of the library of Congress, and the librarian’s allowance for the year one thousand eight hundred and eight, eight hundred dollars.
+ing and appoint directors, &c.
 
-For compensation to the President and Vice President of the United States, thirty thousand dollars.
+Style of the company.
 
-For compensation to the Secretary of State, clerks and persons employed in that department, thirteen thousand dollars.
+And be it further enacted, That the said stockholders and their successors, from the time of the said first meeting, shall be, and they are hereby declared to be, incorporated by the name of the “Washington Canal Company,” and by that name may sue and be sued, implead and be impleaded, answer and be answered, and may make all necessary by-laws and regulations for the proper management of the business of Proviso.the company: Provided, that the same be not contrary to the laws of the United States, or the laws in force in the district of Columbia.
 
-For the incidental and contingent expenses of the said department, four thousand two hundred dollars.
+Proviso.
 
-For printing and distributing copies of the laws of the first session of the tenth Congress, and printing the laws in newspapers, eight thousand two hundred and fifty dollars.
+Term of service of the directors, &c. &c.
 
-For special messengers charged with despatches, two thousand dollars.463TENTH CONGRESS. Sess. I. Ch. 17. 1808.
+And be it further enacted, That the said president and directors shall continue in office one year from the time of their election, and the directors may fill any vacancy which may happen in their own body during the term for which they were elected, and in case of the death, resignation or disqualification of the president, they may elect a president to serve for the residue of the term; and the said stockholders, in one year after the day on which the election of president and directors shall be first made, and on the same day in every year thereafter, (except the same shall happen on Sunday, in that case on the day succeeding) shall elect by ballot from among the stockholders one person as president, and six persons as directors; and the president and directors, for the time being, shall give public notice in one of the newspapers printed in Washington, Georgetown, and Alexandria, for a new election, at least ten days previous to the expiration of the time for which they were elected; and each stockholder shall be allowed one vote for every share by him or her held at the time in said company; and any stockholder, by a written authority, under his or her hand, and executed in the presence of two witnesses, may depute any other stockholder to vote and act as proxy for him or her at any general meeting.
 
-For compensation to the Secretary of the Treasury, clerks and persons Specific appropriations.employed in his office, sixteen thousand seven hundred dollars.
+Powers of the directors of the Washington Canal Company.
 
-Specific appropriations.
+And be it further enacted, That the said president and directors so elected, and their successors, shall be, and they are hereby authorized and empowered to agree with any person or persons, on behalf of said company, to cut the canal, as laid down on the plan of the city of Washington, erect such locks, and perform such other works as they shall judge necessary, for opening the canal aforesaid, and the forks thereof; arid out of the monies arising from subscriptions, wharfage and tolls, to pay for the same; and to repair and improve the said canal, locks, and other works necessary thereto, and to defray all incidental charges, and also to appoint a treasurer, clerk, and such other officers, toll-gatherers, managers and servants, as they shall judge requisite, and to settle their respective wages.
 
-For the expense of translating foreign languages, allowance to the person employed in receiving and transmitting passports and sea letters, stationery and printing, one thousand dollars.
+Treasurer of the company to give bond, &c.
 
-For compensation to the comptroller of the treasury, clerks and persons employed in his office, twelve thousand nine hundred and seventy-seven dollars.
+And be it further enacted, That the treasurer of the said company shall, before he acts as such, give bond to the company in such penalty, and with such security as the said president and directors shall direct, conditioned for the faithful performance of the duties of his office.
 
-For expense of stationery, printing, and incidental and contingent expenses of the comptroller’s office, eight hundred dollars.
+Stockholders to pay up the remaining nine tenths of their shares, &c. &c.
 
-For compensation to the auditor of the treasury, clerks and persons employed in his office, twelve thousand two hundred and twenty-one dollars.
+And be it further enacted, That the said president and directors so elected, and their successors, shall have full power and authority to demand and receive of the stockholders, in equal proportions, the remaining nine tenths of the shares, from time to time, as they shall judge necessary; and if any of the stockholders shall neglect or refuse to pay their proportions, within one month after the same shall have been ordered, the share or shares of such defaulter shall be forfeited; Pro-519 TENTH CONGRESS. Sess. II. Ch. 17. 1809. vided, that notice shall be given, by advertisement, in one of the newspapersProviso. printed in Washington, Georgetown, and Alexandria, of the time when the same shall be ordered to be paid.
 
-For expense of stationery, printing, and incidental and contingent expenses in the office of the auditor of the treasury, five hundred dollars.
+Proviso.
 
-For compensation to the treasurer, clerks and persons employed in his office, six thousand two hundred and twenty-seven dollars and forty-five cents.
+And be it further enacted, That the said company shall notWhen tolls shall be receivable. begin to collect wharfage or tolls, until the canal is made, navigable for boats and scows drawing three feet water to pass through the same, from the Potomac river to the eastern branch thereof: And if at any time the said canal shall become obstructed, so that boats and scows drawing three feet water cannot pass through the same, from the Potomac river to the Eastern branch thereof, it shall not be lawful for the said company to collect any wharfage or tolls, until such obstruction shall have been removed.
 
-For expense of stationery, printing, and incidental and contingent expenses in the treasurer’s office, three hundred dollars.
+When tolls shall be receivable.
 
-For compensation to the register of the treasury, clerks and persons employed in his office, sixteen thousand and fifty-two dollars and two cents.
+And be it further enacted, That every president and director,President and directors to be sworn. before he acts as such, shall take an oath or affirmation that he will well and faithfully discharge the duties of his office; and any four of the directors, with the president, shall constitute a quorum for transacting any business of the company.
 
-For expense of stationery and printing in the register’s office, (including books for the public stocks, and for the arrangement of the marine papers,) two thousand eight hundred dollars.
+President and directors to be sworn.
 
-For purchasing books, maps and charts, for the use of the treasury department, four hundred dollars.
+And be it further enacted, That the shares in the said companyShares to be personal property—made liable to executions, as such. shall be deemed personal and not real property, and transferable in such manner as the company shall direct, and that the shares held by any individual shall he liable to be attached or taken by fieri facias, to satisfy the debts due from any such individual, in like manner as other personal property may be.
 
-For fuel and other contingent expenses of the treasury department, four thousand dollars.
+Shares to be personal property—made liable to executions, as such.
 
-For defraying the expenses of stating and printing the public accounts for the year one thousand eight hundred and eight, one thousand two hundred dollars.
+And be it further enacted, That there shall be a generalAnnual meetings to be held of the stockholders. meeting of the stockholders on the first Monday in June, and the first Monday in December, in every year, in the city of Washington, to which meeting the president and directors shall make a report, and render distinct and just accounts of all their proceedings; and on finding them justly and fairly stated, the stockholders then present, or a majority of them, shall give a certificate thereof; and at such half yearly general meetings, after leaving in the hands of the treasurer such sum as shall be judged necessary for repairs, improvements or contingent charges, an equal dividend of all the nett profits arising from the wharfage and tollsDividends to be made. hereby granted, shall be ordered, and made to and among all the stockholders of the said company, in proportion to their several shares: Provided, that if the nett profits shall, in any year, exceed fifteen per centumProviso. on the sum actually expended by the said company, in opening the said canal, and completing the same, the fifteen per centum only of the nett profits shall be divided among the stockholders, and the excess shall be paid to the mayor and city council of the city of Washington, for the use of the said city.
 
-For compensation to a superintendent employed to secure the buildings and records of the treasury, during the year one thousand eight hundred and eight, including the expense of two watchmen, and for the repair of two fire engines, buckets, lanterns, and other incidental expenses, one thousand one hundred dollars.
+Annual meetings to be held of the stockholders.
 
-For compensation to the secretary of the commissioners of the sinking fund, two hundred and fifty dollars.
+Dividends to be made.
 
-For compensation to the Secretary of War, clerks and persons employed in his office, eleven thousand two hundred and fifty dollars.
+Proviso.
 
-For expense of fuel, stationery, printing, and other contingent expenses of the office of the Secretary of War, one thousand dollars.
+And be it further enacted, That for and in consideration ofTolls. the expenses the said stockholders shall incur in cutting the canal, erecting locks, and in maintaining and keeping the same in repair, and in the enlargement and improvement of the same, the said company is hereby authorized to collect on all articles and materials landed on each side of the canal, from on board any boat or scow, or placed on either side of the said canal, for the purpose of being taken therefrom by any boat or scow, according to such rates as the president and directors may, from time to time, by their by-laws, order and direct: Provided, thatProviso. the said rates shall, at no time hereafter, and in no particular, exceed the rates which are, or may be established by the owners of wharves in the city of Washington. And it shall and may be lawful for the said company to demand and receive, at the most convenient place, for all articles carried through the said canal, tolls not exceeding the following rates, that is to say; for each unloaded boat or scow twenty-five cents; for each barrel of flour two cents; for each barrel of beef or pork two cents; for each barrel of whiskey or brandy three cents; for each hogs-head or pipe six cents; and upon all other articles, packages and com-520 TENTH CONGRESS. Sess. II. Ch. 18. 1809. modities, one sixth part of the amount of tolls allowed by law to be received by the Potomac Company, at the Great Falls of the river Potomac. And the said company shall also have the exclusive right to establish a packet boat or boats upon the said canal for carrying passengers, and no other packet boat or boats, but such as are established or permitted by them, shall be allowed to carry passengers through the same for hire.
 
-For compensation to the accountant of the war department, clerks and persons employed in his office, ten thousand nine hundred and ten dollars.
+Tolls.
 
-For contingent expenses in the office of the accountant of the war department, one thousand dollars.
+Proviso.
 
-For compensation to clerks employed in the paymaster’s office, one thousand eight hundred dollars.
+Public property free of toll.
 
-For fuel in the said office, ninety dollars.
+Provided always, and be it further enacted, That all public property shall pass through the said canal free of toll, and also, that in case the said canal and one of the forks thereof, shall not be completedLimitation of the time when the canal shall be finished. within the term of seven years from the passage of this act, in such manner as to admit boats and scows drawing three feet water to pass through the same, that the said canal shall revert to the United States, and all right and authority hereby granted to the said company shall cease and determine.
 
-For compensation to the purveyor of public supplies, clerks and per sons employed in his office, and for expense of stationery, store rent, and fuel for the said office, four thousand six hundred dollars.
+Limitation of the time when the canal shall be finished.
 
-For compensation to the Secretary of the Navy, clerks and persons employed in his office, nine thousand eight hundred and ten dollars.
+Bridges may be erected over the canal.
 
-For expense of fuel, stationery, printing, and other contingent expenses in the office of Secretary of the Navy, two thousand dollars.464TENTH CONGRESS. Sess. I. Ch. 17. 1808.Specific appropriations.
+And be it further enacted, That the said company shall, from time to time, whenever and wherever the mayor and city council shall order and direct, suffer bridges to be erected across the canal, and Proviso.shall suffer the same when erected to be repaired: Provided, that every bridge so erected, shall be at least six feet above high water mark.
 
-Specific appropriations.
+Proviso.
 
-For compensation to the accountant of the navy, clerks and persons employed in his office, ten thousand four hundred and ten dollars.
+Annual statement of the receipts and expenditures to be laid before Congress.
 
-For contingent expenses in the office of the accountant of the navy, five hundred dollars.
+And be it further enacted, That the president and directors of said company, after the said canal shall be opened and made passable for boats and scows drawing three feet water, shall annually, in the month of January, lay before the Congress of the United States, a just and true account of their receipts and expenditures, with a statement of the clear profits thereof.
 
-For compensation to the Postmaster-General, to the assistant Post master-General, clerks and persons employed in the Postmaster-General’s office, sixteen thousand dollars.
-
-For expense of fuel, candles, house rent for the messenger, stationery, chests, &c. two thousand five hundred dollars.
-
-For compensation to the several loan officers, thirteen thousand two hundred and fifty dollars.
-
-For compensation to the clerks of the several commissioners of loans, and for an allowance to certain loan officers, in lieu of clerk hire, and to defray the authorized expenses of the several loan offices, fifteen thou sand dollars.
-
-For compensation to the surveyor-general, and for his clerks, three thousand two hundred dollars.
-
-For compensation to the surveyor of lands south of the state of Tennessee, clerks employed in his office, stationery and other contingencies, three thousand two hundred dollars.
-
-For compensation to the officers of the mint:
-
-The director, two thousand dollars.
-
-The treasurer, one thousand two hundred dollars.
-
-The assayer, one thousand five hundred dollars.
-
-The chief coiner, one thousand five hundred dollars.
-
-The melter and refiner, one thousand five hundred dollars.
-
-The engraver, one thousand two hundred dollars.
-
-One clerk at seven hundred dollars.
-
-And two clerks at five hundred dollars each.
-
-For the wages of persons employed in the different branches of melting, coining, carpenter’s, millwright’s, and smith’s work, including the sum of one thousand dollars per annum, allowed to an assistant coiner and die forger, who also oversees the execution of the iron works, eight thousand and fifty dollars.
-
-For the repairs of furnaces, cost of rollers and screws, timber, bar iron, lead, steel, potash, and for all other contingencies of the mint, two thousand eight hundred and fifty dollars.
-
-For compensation to the governor, judges, and secretary of the territory of Orleans, thirteen thousand dollars.
-
-For incidental and contingent expenses of the executive officers of the said territory, and for express hire, and compensation of an Indian interpreter, two thousand eight hundred and fifty dollars.
-
-For compensation to the governor, judges, and secretary of the Mississippi territory, including additional compensation allowed the judges for the year one thousand eight hundred and seven, nine thousand four hundred dollars.
-
-For expense of stationery, office rent, and other contingent expenses in said territory, including a deficiency in the appropriation for these objects in the year one thousand eight hundred and seven, six hundred and fifty dollars.
-
-For compensation to the governor, judges, and secretary of the Indiana territory, including additional compensation allowed to the judges for the year one thousand eight hundred and seven, seven thousand eight hundred dollars.
-
-For expense of stationery, office rent, and other contingent expenses of the said territory, three hundred and fifty dollars.
-
-For compensation to the governor, judges, and secretary of the Michigan territory, including additional compensation allowed to the judges for the year one thousand eight hundred and seven, seven thousand eight hundred dollars.465
-
-For expenses of stationery, office rent, and other contingent expenses Specific appropriations.of the said territory, three hundred and fifty dollars.
-
-Specific appropriations.
-
-For compensation to the governor, judges, and secretary of the Louisiana territory, including additional compensation allowed to the judges for the year one thousand eight hundred and seven, seven thousand eight hundred dollars.
-
-For expense of stationery, office rent, and other contingent expenses of the said territory, three hundred and fifty dollars.
-
-For the discharge of such demands against the United States, on account of the civil department, not otherwise provided for, as shall have been admitted in a due course of settlement at the treasury, two thousand dollars.
-
-For additional compensation to the clerks of the several departments 1808, ch. 41.of state, treasury, war, and navy, and of the general post-office, not exceeding, for each department respectively, fifteen per centum, in addition to the sums allowed by the act, intituled “An act to regulate and fix the compensation of clerks, and to authorize the laying out certain public roads, and for other purposes,” thirteen thousand two hundred and sixty-nine dollars and thirty-three cents.
-
-1808, ch. 41.
-
-For compensation granted by law to the chief justice, associate judges, and district judges of the United States, including the chief justice, and two associate judges of the district of Columbia; to the attorney general, and to the district judge of the territory of Orleans, fifty-nine thousand four hundred dollars.
-
-For the like compensation granted to the several district attornies of the United States, three thousand four hundred dollars.
-
-For compensation to the marshals of the districts of Maine, New Hampshire, Vermont, Kentucky, Ohio, East and West Tennessee, and Orleans, one thousand six hundred dollars.
-
-For defraying the expenses of the supreme, circuit, and district courts of the United States, including the district of Columbia, and of jurors and witnesses, in aid of the funds arising from fines, forfeitures, and penalties, and likewise for defraying the expenses of prosecutions for offences against the United States, and for safe keeping of prisoners, forty thousand dollars.
-
-For the payment of sundry pensions granted by the late government, eight hundred and sixty dollars.
-
-For the payment of the annual allowance to the invalid pensioners of the United States, from the fifth of March one thousand eight hundred and eight, to the fourth of March one thousand eight hundred and nine, ninety-eight thousand dollars.
-
-For the maintenance and support of lighthouses, beacons, buoys, and public piers, stakeages of channels, bars, and shoals, and certain con tingent expenses, including repairs and raising Newport lighthouse, eighty-five thousand dollars.
-
-For erecting lighthouses at the mouth of the Mississippi river, and at or near the pitch of Cape Look-out, in North Carolina, a former appropriation of twenty thousand dollars for those objects, having been carried to the surplus fund, twenty thousand dollars.
-
-For erecting a lighthouse on the south point of Cumberland island, in the state of Georgia, a former appropriation of four thousand dollars for that object having been carried to the surplus fund, four thousand dollars.
-
-For erecting a lighthouse on Cape Hatteras, and beacon on Shell castle island, in addition to the sums heretofore appropriated for those objects, one thousand one hundred and forty-five dollars, and forty-four cents.
-
-For erecting the following lighthouses, in addition to the sums heretofore appropriated for them respectively, that is to say; for erecting a 466TENTH CONGRESS. Sess. I. Ch. 18. 1808.Specific appropriations.lighthouse on New-Point Comfort, in Virginia, one hundred and seventy-seven dollars and twenty cents.
-
-Specific appropriations.
-
-For erecting lighthouses on Long Island sound, one thousand dollars.
-
-For erecting a lighthouse on Wood Island or Fletcher’s neck, one hundred dollars.
-
-For erecting a double lighthouse at or near Chatham harbor, on the back of Cape Cod, two thousand dollars.
-
-For placing buoys and beacons in or near the rocks and shoals in the channel leading into the harbor of Salem, in Massachusetts, in addition to the sum heretofore appropriated for that object, five thousand dollars.
-
-For the expenses of the boards formed in the territories of Orleans and Louisiana, for investigating and adjusting titles and claims to land, in addition to the sum heretofore appropriated for that object, thirty-three thousand three hundred dollars.
-
-For carrying on the surveys of the public lands in the several territories, twenty-one thousand one hundred and seventy-four dollars.
-
-For the contingent expenses of government, the balance of former appropriations for that object having been carried to the surplus fund, twenty thousand dollars.
-
-For expenses of intercourse with foreign nations, thirty-three thousand and fifty dollars.
-
-For contingent expenses of intercourse with foreign nations, twenty thousand dollars.
-
-For expenses of intercourse with the Barbary powers, fifty thousand dollars.
-
-For contingent expenses of intercourse with the Barbary powers, fifty thousand dollars.
-
-For the relief and protection of distressed American seamen, five thousand dollars.
-
-For expenses of prosecuting claims in relation to captures, twelve thousand five hundred dollars.
-
-For the discharge of such miscellaneous claims against the United States, not otherwise provided for, as shall have been admitted in due course of settlement at the treasury, four thousand dollars.
-
-And be it further enacted, That the several appropriations herein before made, shall be paid and discharged out of the fund of six 1790, ch. 34.hundred thousand dollars, reserved by an act making provision for the debt of the United States, and out of any monies in the treasury, not otherwise appropriated.
-
-1790, ch. 34.
-
-Approved, February 10, 1808.
+Approved, February 16, 1809.
