@@ -1,13 +1,15 @@
 ## An Act
 
-for the relief of Mrs. Harrison, widow of the late President of the United States.
+to authorize an issue of Treasury notes.(a)(a) See notes of the acts which have been passed relative to the issuing and reimbursement of treasury notes, vol. 2, 766.
 
-June 30, 1841.
+Jan. 31, 1842.
 
-That the Secretary of the Appropriation to Mrs. Harrison.Treasury pay, out of any money in the Treasury not otherwise appropriated, to Mrs. Harrison, widow of William Henry Harrison, late President of the United States, or, in the event of her death before payment, then to the legal representatives of the said William Henry Harrison, the sum of twenty-five thousand dollars: Provided always, That any Proviso.sum of money which shall have been paid to the personal representatives 437438 TWENTY-SEVENTH CONGRESS. Sess. I. Ch. 3, 4. 1841. of the said William Henry Harrison since his death, on account of his salary as President of the United States, shall be deducted from the said sum of twenty-five thousand dollars.
+[Obsolete.]
 
-Appropriation to Mrs. Harrison.
+That the President An emission of not exceeding 85,000,000 at any one time outstanding, authorized.of the United States is hereby authorized to cause Treasury notes to be issued for such sum or sums as the exigencies of the Government may require, and in place of such of the same as may be redeemed to cause others to be issued, but not exceeding the sum of five millions of dollars of this emission outstanding at any one time, and to be issued under the limitations and other provisions contained in the act entitled “An act to To be issued under the provisions of the act of 12th October 1837, ch. 2.authorize the issuing of Treasury notes,” approved the twelfth of October, one thousand eight hundred and thirty-seven, except that the authority hereby given to issue Treasury notes shall expire at the end of one year from the passage of this act.
 
-Proviso.
+An emission of not exceeding 85,000,000 at any one time outstanding, authorized.
 
-Approved, June 30, 1841.
+To be issued under the provisions of the act of 12th October 1837, ch. 2.
+
+Approved, January 31, 1842.
