@@ -1,25 +1,49 @@
 ## An Act
 
-to set apart a certain Tract of Land lying near the Headwaters of the Yellowstone Biver as « public Park.
+supplemental to and amendatory of an Act entitled “An Act to prescribe the Mode of obtaining Evidence in Cases of contested Elections,” approved February nineteen, eighteen hundred and fifty-one.
 
-March 1, 1872.
+Jan. 10, 1873.
 
-ThatPublic park established near the head-waters of the Yellow-stone River.Boundaries. the tract of land in the Territories of Montana and Wyoming, lying near the Headwaters of the Yellowstone river, and described as follows, to wit, commencing at the junction of Gardiner’s river with the Yellowstone river, and running east to the meridian passing ten miles to the eastward of the most eastern point of Yellowstone lake; thence south along said meridian to the parallel of latitude passing ten miles south of the most southern point of Yellowstone lake; thence west, along said parallel to the meridian passing fifteen miles west of the most western point of Madison lake; thence north along said meridian to the latitude of the junction of the Yellowstone and Gardiner’s rivers; thence east to the place of beginning, is hereby reserved and withdrawn from settlement, occupancy, or sale under the laws of the United States,Certain persons locating, &c., thereon, to be trespassers. and dedicated and set apart as a public park or pleasuritigground for the benefit and enjoyment of the people; and all persons who shall locate or settle upon or occupy the same, or any part thereof, except as hereinafter provided, shall be considered trespassers and removed therefrom.
+1851, ch. 11.
 
-Public park established near the head-waters of the Yellow-stone River.
+Vol. ix. p. 568.
 
-Boundaries.
+In contested election cases testimony to be taken within ninety days, and in what order.
 
-Certain persons locating, &c., thereon, to be trespassers.
+That in all contested election cases the time allowed for taking testimony shall be ninety days, and the testimony shall be taken in the following order: The contestant shall take testimony during the first forty days; the returned member during the succeeding forty days; and the contestant may take testimony in rebuttal only during the remaining ten days of said period. Such testimony in Notice, and places.rebuttal may be taken on five days’ notice. Testimony may be taken at two or more places at the same time.
 
-ThatSecretary of the Interior to have control of the park; said public park shall lie under the exclusive control of the Secretary of the Interior, whose duty it shall be, as soon as practi-FORTY-SECOND CONGRESS. Sess. II. Ch. 24, 25, 28. 1872.33cable,to make rules or its care;may grant certain leases and expend proceeds thereof;shall prevent the wanton destruction of fish and game, and remove trespassers. to make and publish such rules and regulations as he may deem necessary or proper for the care and management of the same. Such regulations shall provide for the preservation, from injury or spoliation, of all timber, mineral deposits, natural curiosities, or wonders within said park, and their retention in their natural condition. The secretary may in his discretion, grant leases for building purposes for terms not exceeding ten years, of small parcels of ground, at such places in said park as shall require the erection of buildings for the accommodation of visitors; all of the proceeds of said leases, and all other revenues that may be derived from any source connected with said park, to be expended under his direction in the management of the same, and the construction of roads and bridle-paths therein. He shall provide against the wanton destruction of the fish and game found within said park, and against their capture or destruction for the purposes of merchandise or profit. He shall also cause all persons trespassing upon the same after the passage of this act to be removed therefrom, and generally shall be authorized to take all such measures as shall be necessary or proper to fully carry out the objects and purposes of this act.
+Notice, and places.
 
-Secretary of the Interior to have control of the park;
+Depositions may be taken, before whom;Depositions of witnesses residing outside of the district and beyond the reach of a subpoena may be taken before any officer authorized by law to take testimony in contested election cases in the district in which the witness to be examined may reside.
 
-to make rules or its care;
+Depositions may be taken, before whom;
 
-may grant certain leases and expend proceeds thereof;
+notice to the opposite party to slate what and how to be served.That the party desiring to take a deposition or depositions under the provisions of this act, or of the act to which this is an amendment, shall give the opposite party notice, in writing, of the time and place, when and where, the same will be taken, as well as of the name of the witness or witnesses to be examined, and of the name of an officer before whom the same will be taken. The notice shall be personally served upon the opposite party, or upon any agent or attorney of his authorized by him to take testimony or cross-examine witnesses in the matter of such contest, if, by the use of reasonable diligence, such personal service can be made; but if, by the use of such diligence, personal service cannot be made, the service may be made by leaving a duplicate of the notice at the usual place of abode of the opposite party. The notice shall be served so as to allow the opposite party sufficient time by the usual route of travel to attend, and one day for preparation, exclusive of Sundays Adjournments of taking testimony.Notice, &c., to be attached to deposition.Party notified may select an officer to officiate with the one named in the notice.Proceedings in such cases.Parties may consent in writing to take depositions without notice;or before certain officers.and the day of service. And the taking of the testimony may, if so stated in the notice, be adjourned from day to day. The notice, with the proof or acknowledgment of the service thereof, shall be attached to the depositions when completed. The party notified as aforesaid, his agent or attorney, may, if he see fit, select an officer (having authority to take depositions in such cases) to officiate, with the officer named in the notice, in the taking of the depositions; and if both such officers attend, the deposition shall be taken before them both, sitting together, and be certified by them both. But it only one of such officers attend, the depositions may be taken before and certified by him alone. It shall be competent for the parties, their agents, or attorneys authorized to act in the premises, by consent in writing, to take depositions without notice; and it shall also be competent for them, by such written consent, to take depositions (whether upon or without notice) before any officer or officers authorized to take depositions in common law, or civil actions, or in chancery, by either the laws of the United States or of the State it) which the same may be taken, and to waive proof of the official character of such officer or officers. Any The written consent to be returned with the deposition.written consent given as aforesaid shall be returned with the depositions; and every such officer so chosen by the parties, their agents or attorneys, and officiating, shall have all the powers in the premises that are conferred by the act to which this is an amendment upon the officers named therein. At the taking of any deposition under this act, or the act to which this isFORTY-SECOND CONGRESS. Sess. III. Ch. 25, 32, 33. 1873.409 an amendment, either party may appear and act in person, or by agent or attorney.Parties may appear personally or by attorney.
 
-shall prevent the wanton destruction of fish and game, and remove trespassers.
+notice to the opposite party to slate what and how to be served.
 
-Approved, March 1, 1872.
+Adjournments of taking testimony.
+
+Notice, &c., to be attached to deposition.
+
+Party notified may select an officer to officiate with the one named in the notice.
+
+Proceedings in such cases.
+
+Parties may consent in writing to take depositions without notice;
+
+or before certain officers.
+
+The written consent to be returned with the deposition.
+
+Parties may appear personally or by attorney.
+
+All officers taking testimony to be used in a contested electionOfficers taking testimony to send the same when completed, by mail, under seal, to the clerk of the House of Representatives, with indorsement. case, whether by deposition or otherwise, shall, when the taking of the same is completed, and without unnecessary delay, certify the same, and carefully seal and immediately forward the same by mail addressed to the clerk of the House of Representatives of the United Slates, Washington, D. C.; and shall also endorse upon the envelope containing such deposition or testimony the name of the case in which it is taken, together with the name of the party in whose behalf it is taken, and shall subscribe such endorsement. Upon the written request of either party the clerk of theDepositions, how to be opened, &c.Copies. House of Representatives shall open any deposition at any time after he shall have received the same, and he may furnish either party with a copy thereof.
+
+Officers taking testimony to send the same when completed, by mail, under seal, to the clerk of the House of Representatives, with indorsement.
+
+Depositions, how to be opened, &c.
+
+Copies.
+
+Approved, January 10, 1873.
