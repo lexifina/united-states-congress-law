@@ -1,13 +1,11 @@
 ## An Act
 
-for the Relief of D. C. Farrell, of Peoria, Illinois.
+granting a Pension to Durant T. Hunt
 
-June 8, 1872.
+March 3, 1873.
 
-Preamble.
+That the Secretary of the Interior Pension to Durant T. Hunt.be, and he is hereby, authorized and directed to place upon the pension roll, subject to the provisions and limitations of the pension laws, the name of Durant T. Hunt late a private of company A, fourth regiment Iowa cavalry volunteers.
 
-That the commissioner of internal revenue be, and he is hereby, authorized to inquire into and determine the amount of high wines or distilled spirits contained in the said warehouse of D. C. Farrell on the said twenty-seventh day of July, eighteen hundred and seventy, and which were destroyed on said day by said fire, Direct tax on certain distilled spirits, &c., be abated to D. C. Farrell, except, &c.and that the said commissioner be, and he is hereby, authorized to abate and remit the direct tax of fifty cents per gallon due and unpaid upon all such distilled spirits or high wines as he shall find were destroyed by said fire on said day, except so far as the owner may be indemnified against said tax by a valid claim for insurance.
+Pension to Durant T. Hunt.
 
-Direct tax on certain distilled spirits, &c., be abated to D. C. Farrell, except, &c.
-
-Approved, June 8, 1872.
+Approved, March 3, 1873.
