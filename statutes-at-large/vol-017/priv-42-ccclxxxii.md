@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Thomas B. Stewart and Alexander McConn, of West Virginia.
+for the Relief of Captain Charles McClure.
 
-June 8, 1872.
+March 3, 1873.
 
-That the Secretary of the TreasuryPayment to Thomas B. Stewart and Alexander McConn, to reimburse them for expenses of suit. is hereby directed and required to pay Thomas B. Stewart and Alexander McConn, of West Virginia, the sum of one thousand four hundred and forty-three dollars and thirty-six cents, which sum is hereby appropriated for the purpose, to reimburse them for moneys actually expended and paid out by them in defence of a suit brought against them by Carlton Creighton for acts done by them in May, eighteen hundred and sixty-three, as members of the loyal militia of Virginia, in obedience to orders from their commanding officers, while the said militia were in the actual service of the United States, and aiding in the suppression of the late rebellion; which suit was lately depending in and determined in their favor by the circuit court of the United States for the district of West Virginia.
+That the proper accounting Credit to be allowed Charles McClure in settlement of accounts.officers, in set th ng and adjusting the accounts of Charles McClure, cap tain and commissary of subsistence, United States army, are hereby directed to credit said McClure with the sum of eight hundred and forty-four dollars and sixty-three cents, on account of loss of that amount in eighteen hundred and sixty-nine, and eighteen hundred and seventy, by the embezzlement of a clerk in bis employ, the amount being lost without neglect or fault of said McClure.
 
-Payment to Thomas B. Stewart and Alexander McConn, to reimburse them for expenses of suit.
+Credit to be allowed Charles McClure in settlement of accounts.
 
-Approved, June 8, 1872.
+Approved, March 3, 1873.
