@@ -1,13 +1,13 @@
-## Resolution
+## An Act
 
-authorizing the President of the United States to employ a skilful assistant in the corps of engineers.
+making a partial appropriation for the subsistence of the army during the year one thousand eight hundred and seventeen.
 
-April 29, 1816.
+Jan. 22, 1817.
 
-Resolved by the Senate and House of Representatives of the United An assistant in the corps of engineers to be employed. States of America, in Congress assembled,
+[Obsolete.]
 
-An assistant in the corps of engineers to be employed.
+40,000 dolls, appropriated.
 
-That the President of the United States be, and he is hereby, authorized to employ, in addition to the corps of engineers as now established, a skilful assistant, whose compensation shall be such as the President of the United States shall think proper, not exceeding the allowance to the chief officer of that corps.
+That towards the subsistence of the army for the year one thousand eight hundred and seventeen, there be appropriated the sum of four hundred thousand dollars, to be paid out of any money in the treasury not otherwise appropriated.
 
-Approved, April 29, 1816.
+Approved, January 22, 1817.
