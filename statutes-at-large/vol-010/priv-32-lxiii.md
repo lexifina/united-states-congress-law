@@ -1,13 +1,11 @@
 ## An Act
 
-for the Relief of Amos Knapp.
+for the Relief of Asenath M. Elliot.
 
-July 12, 1852.
+Feb. 11, 1853.
 
-That Amos Knapp, 1855, ch. 158. Amos Knapp to be placed on the pension-roll, at $3 per month.from and after the passage of this act, shall be placed upon the roll of invalid pensioners, and shall receive eight dollars per month, the pension of a common soldier.
+That the Secretary of the Interior Asenath M. Elliot to be placed on pension roll from January 5, 1849, during her life.be directed to place upon the list of pensioners, the name of Asenath M. Elliot, widow of the late Captain Edward G. Elliot, United States army, and pay to her a pension, at the rate of one-half the pay per month to which her husband, the said Edward G. Elliot, was entitled at the time of his death; said pension to commence on the fifth day of January, one thousand eight hundred and forty-nine, and to continue during her natural life or widowhood.
 
-1855, ch. 158.
+Asenath M. Elliot to be placed on pension roll from January 5, 1849, during her life.
 
-Amos Knapp to be placed on the pension-roll, at $3 per month.
-
-Approved, July 12, 1852.
+Approved, February 11, 1853.
