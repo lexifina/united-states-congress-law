@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Isaac Carpenter.
+for the Relief of Robinson Gammon.
 
-May 24, 1858.
+Feb. 23, 1859.
 
-That the Secretary of the Interior Isaac Carpenter granted a pension of $8 a month, from June 10, 1858.be, and he is hereby, authorized and directed to place the name of Isaac Carpenter, of the State of New York, upon the invalid pension list, at the rate of eight dollars per month, commencing on the tenth day of June, one thousand eight hundred and fifty-six, to continue during his natural life.
+That the Secretary of the Interior Robinson Gammon to have pension at $8 a month from Dec. 3, 1856.be, and he is hereby, authorized and required to place the name of Robinson Gammon, of Roxbury, in the county of Oxford, and State of Maine, upon the roll of invalid pensions, at the rate of eight dollars per month, from the third day of December, in the year eighteen hundred and fifty-six, during his life.
 
-Isaac Carpenter granted a pension of $8 a month, from June 10, 1858.
+Robinson Gammon to have pension at $8 a month from Dec. 3, 1856.
 
-Approved, May 24, 1858.
+Approved, February 23, 1859.
