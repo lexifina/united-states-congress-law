@@ -1,15 +1,81 @@
 ## An Act
 
-to legalize certain Land Sales made at Chocchuma and Columbus, in the State of Mississippi, and to indemnify the Chickasaws therefor.
+making Appropriations for the Service of the Post-Office Department for the Year ending the thirtieth of June, eighteen hundred and forty-eight.
 
-July 15, 1846.
+March 2, 1847.
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That it may andPatents to is-sue for such sales of land at Chocchuma and Columbus, Miss., as may be found to be within the Chickasaw cession of 1834—said sales being confirmed and legalized.Appropriation for indemnifying the Chickasaws. shall be lawful for patents to be issued, as in ordinary cases, for such 38TWENTY-NINTH CONGRESS. Sess. I. Ch. 38, 56, 60. 1846.of the sales of land made in the land offices at Chocchuma and Columbus, in the State of Mississippi, as may be found, by the definitively-established line of the Chickasaw cession of one thousand eight hundred and thirty-four, to be, in whole or part, within that cession, and the said sales are hereby confirmed and legalized; and for the purpose of indemnifying the Chickasaw tribe of Indians for said sales, there is hereby appropriated, out of any moneys in the treasury not otherwise appropriated, a sum of money equal to all which has been received upon said sales, to the fund created by the treaty with said Chickasaw Proviso.tribe, and of right to them belonging: Provided, nevertheless, That this act shall not extend to any sale where the purchase money may have been refunded to the purchaser.
+Appropriations from revenues of the Post-Office Department.
 
-Patents to is-sue for such sales of land at Chocchuma and Columbus, Miss., as may be found to be within the Chickasaw cession of 1834—said sales being confirmed and legalized.
+ForTransportation. transportation of the mails within the United States, two million four hundred and forty-one thousand three hundred and ninety-one dollars.
 
-Appropriation for indemnifying the Chickasaws.
+Transportation.
+
+ForTransportation by steam-ships. transportation by steam-ships between New-York and Bremen, according to the contract with Edward Mills, authorized by the “Act to provide for the Transportation of the Mail between the United States and foreign Countries,” approved March third, eighteen hundred and forty-five, two hundred1845, ch. 69. and fifty-eight thousand six hundred and nine dollars.
+
+Transportation by steam-ships.
+
+1845, ch. 69.
+
+ForPostmasters.Proviso as to compensation of deputy-postmasters. compensation to postmasters, one million and fortytwo thousand dollars: Provided, That it shall not be lawful for the Postmaster-General to make any allowance or compensation to any deputy-post-master, in addition to his commissions, except the special allowance made by law to the postmasters at New Orleans and the city ofTWENTY-NINTH CONGRESS. Sess. II. Ch. 38. 1847.153 Washington, and excepting, also, the allowance to which postmasters are entitled by law, from the income from boxes: And provided, further,Franking privilege of deputy-postmasters. That each deputypostmaster, whose compensation for the last preceding year did not exceed two hundred dollars may send through the mail all letters written by himself, and receive through the mail all written communications addressed to himself, on his private business, which shall not exceed in weight one half ounce, free of postage.
+
+Postmasters.
+
+Proviso as to compensation of deputy-postmasters.
+
+Franking privilege of deputy-postmasters.
+
+ForLetters. ship, steamboat, and way letters, seventeen thousand dollars.
+
+Letters.
+
+ForPaper. wrapping paper, sixteen thousand dollars.
+
+Paper.
+
+ForFurniture. office furniture, (for the offices of postmasters,) three thousand dollars.
+
+Furniture.
+
+ForAdvertising. advertising, thirty thousand dollars.
+
+Advertising.
+
+ForMail bags. mail bags, twenty thousand dollars.
+
+Mail bags.
+
+ForBlanks. blanks, seventeen thousand dollars.
+
+Blanks.
+
+ForLocks. mail locks, keys, and stamps, four thousand dollars.
+
+Locks.
+
+ForDepredations & special agentsProviso. mail depredations and special agents, thirteen thousand dollars: Provided, That the Postmaster-General be, and he is hereby, authorized to employ, when the service may require it, the assistant postmasters-general as special agents, and to make them compensation and allowance therefor, not to exceed the amount expended by said agents as necessary travelling expenses while so employed.
+
+Depredations & special agents
 
 Proviso.
 
-Approved, July 15, 1846.
+ForClerks. clerks for offices, (in the offices of postmasters,) two hundred and twenty-five thousand dollars.
+
+Clerks.
+
+ForMiscellaneous. miscellaneous, fifty thousand dollars.
+
+Miscellaneous.
+
+And be it further enacted, ThatAny deficiency of revenue to be supplied from the treasury. in case the revenues of the department referred to in the first section of this act, shall prove insufficient to meet the foregoing appropriations, then any deficiency that may thus arise shall be paid out of any moneys in the treasury not otherwise appropriated.
+
+Any deficiency of revenue to be supplied from the treasury.
+
+And be it further enacted, ThatSalary of assistant messengers. the assistant messengers, of the Post Office-Department shall be entitled to an annual salary of four hundred and fifty dollars.
+
+Salary of assistant messengers.
+
+And be it further enacted, ThatHowland and Aspinwall to be paid $5000 with interest, &c. the Secretary of the Treasury be, and he is hereby, authorized and directed to pay to Howland and Aspinwall, of the city of New York, the sum of five thousand dollars, with interest from the first day of November, eighteen hundred and thirty-five, out of any money in the treasury not otherwise appropriated, being the amount of a draft drawn by James Reeside, on the Post-Office Department, dated the eighteenth day of April, eighteen hundred and thirty-five, payable on the first day of November, eighteen hundred and thirty-five, to the order of the said Reeside, and accepted by the treasurer of the Post-Office Department, and by the said Reeside indorsed to the order of H. H. Williams, of Baltimore, and by the said Williams indorsed in blank, and which draft is the property of the said Howland and Aspinwall.
+
+Howland and Aspinwall to be paid $5000 with interest, &c.
+
+Approved, March 2, 1847.
