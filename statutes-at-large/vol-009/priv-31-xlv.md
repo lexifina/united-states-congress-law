@@ -1,11 +1,13 @@
 ## An Act
 
-for the Relief of Camfield Averill.
+for the Relief of the American Colonization Society.
 
-Aug. 30, 1850.
+March 3, 1851.
 
-A pension of $8 per month allowed Camfield Averill.
+Settlement of claim of the American Colonization Society for Africans of the barque Pons.
 
-That the name of Camfield Averill, a drafted militia man, of the State of New York, in the service of the United States, during the war with Great Britain, be placed on the roll of invalid pensions, at the rate of eight dollars a month, commencing July first, eighteen hundred and forty-eight, to continue during his natural life.
+That the Secretary of the Treasury be, and is hereby, authorized and required, upon equitable principles, to settle the claim of the American Colonization Society for the support and maintenance, in Liberia, of the Africans recaptured on board the barque Pons, and for all supplies furnished them of every description, and for medical attention, and to pay the amount which he may find so to be due to the said society, out of any Proviso.money in the treasury not otherwise appropriated, provided the same shall not exceed fifty dollars per head.
 
-Approved, August 30, 1850.
+Proviso.
+
+Approved, March 3, 1851.
