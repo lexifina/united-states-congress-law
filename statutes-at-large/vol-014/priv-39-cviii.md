@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Christina Elder.
+for the Relief of Henry P. Blanchard.
 
-June 6, 1866.
+Feb. 28, 1867.
 
-That the Secretary of the Interior,Arrears of pension to Christina Elder. is hereby directed to pay to Christina Elder, of the city of New York, the arrears of pension to which Jessie Elder, mother of the said Christina Elder and of Alexander B. Elder, late lieutenant-colonel of the tenth regiment of New York volunteers, would have been entitled, had the certificate of W. T. Otto, acting Secretary of the Interior, comi-588THIRTY-NINTH CONGRESS. Sess. I. Ch. 108, 109, 112, 113, 118. 1866.tersigned by Joseph H. Barrett, Commissioner of Pensions, and bearing date on the twenty-fifth day of November, in the year one thousand eight hundred and sixty-five, in favor of the said Jessie Elder, been granted in his lifetime.
+Payment to Henry P. Blanchard.
 
-Arrears of pension to Christina Elder.
+That the Secretary of the Treasury be. and he is hereby, directed, out of any money in the treasury not otherwise appropriated, to pay to Henry P. Blanchard, for his services as marshal at the port of Canton, in China, from February twenty-second, one thousand eight hundred and fifty-eight, to the first of July, one thousand eight hundred and sixty, the sum of two thousand three hundred and fifty-four dollars and twenty-four cents.
 
-Approved, June 6, 1866.
+Approved, February 28, 1867.
