@@ -1,11 +1,21 @@
 ## An Act
 
-to amend Section thirty-five of an Act entitled “An Act to reduce internal Taxes, and for other Purposes.”
+to authorize the Employment of Keepers, and Crews of Surfmen for the life-saving Stations on the Coasts of Cape Cod, and Block Island, and for other Purposes.
 
-March 5, 1872.
+Jan. 11, 1873.
 
-ThatPrivileges of act 1870, ch. 255, vol. xvi., p 271, extended to Toledo. the privileges of the act entitled “An act to reduce internal taxes, and for other purposes,” approved July fourteen, eighteen hundred and seventy, be, and are hereby, extended to the port of Toledo, in the State of Ohio.
+Secretary of the Treasury to appoint keepers and crews tor the life-saving stations on Cape Cod and Block Island:
 
-Privileges of act 1870, ch. 255, vol. xvi., p 271, extended to Toledo.
+their pay.
 
-Approved, March 5, 1872.
+That the Secretary of the Treasury be, and hereby is, authorised to appoint a keeper for each of the ten life-saving stations on the coasts of Cape Cod, Massachusetts, and Block Island, Rhode Island, whose compensation shall be at the rate of two hundred dollars per annum, and to employ crews of experienced surfmen at such stations and for such periods as he may deem necessary and proper, and at such compensation as he may deem reasonable, not to exceed forty dollars per month for each person to be employed.
+
+Stations to be under whose supervision.That the life-saving stations at Narragansett Pier, and Block Island, Rhode Island, are hereby placed under the supervision of the superintendent of life-saving stations for the coast of Long Island.
+
+Stations to be under whose supervision.
+
+Appropriation.That the sum of two thousand dollars is hereby appropriated, out of any money in the treasury not otherwise appropriated, to carry out the provisions of this act during the current fiscal year.
+
+Appropriation.
+
+Approved, January 11, 1873.
