@@ -1,13 +1,11 @@
 ## An Act
 
-for the relief of William Coffin, and others.
+for the relief of John Moore.
 
-May 4, 1820.
+March 3, 1835.
 
-That the Secretary of the Treasury be, and he Drawback allowed on whale oil exported.hereby is, authorized and directed to allow the drawback on so much of a quantity of whale and sea-elephant oil, imported into the United States by William Coffin, and others, in the brig Bonif, in the year one thousand eight hundred and seventeen, as shall appear to have been exported Proviso.from the United States: Provided, That it shall appear, to his satisfaction, that all the requisites of the existing laws respecting drawbacks have been complied with: And that the same be paid out of any money in the treasury not otherwise appropriated.
+To be placed on pension roll. That the Secretary of War be, and he is hereby, authorized, empowered, and directed to inscribe the name of John Moore, who was disabled in the service of the United States, while a private in the volunteer militia of the state of New York, on the invalid pension roll of the United States, at the rate of four dollars per month, to commence from the twelfth day of November, eighteen hundred and thirty-two; which said sum of four dollars per month shall be paid to said John Moore for and during his natural life, at such times and in such manner as other pensioners of the United States are paid.
 
-Drawback allowed on whale oil exported.
+To be placed on pension roll.
 
-Proviso.
-
-Approved, May 4, 1820.
+Approved, March 3, 1835.
