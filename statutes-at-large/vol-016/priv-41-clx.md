@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to Mary Fryer, of Philadelphia.
+granting a Pension to Elizabeth Ravenscroft.
 
-June 23, 1870.
+March 3, 1871.
 
-That the Secretary of the InteriorPension to Mary Fryer. be, and is hereby, authorized and directed to place upon the pension roll the name of Mary Fryer, widow of John Fryer, deceased, late644FORTY-FIRST CONGRESS. Sess. II. Ch. 160–163, 172, 173. 1870. a seaman in the United States navy, and that she be paid at the rate of eight dollars per month, commencing from and after the passage of this act.
+That the Secretary of the InteriorPension to Elizabeth Ravenscroft. be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of Elizabeth Ravenscroft, widow of John Ravenscroft, late a second master in Mississippi marine brigade, and to pay her a pension from and after the passage of this act, during her widowhood.
 
-Pension to Mary Fryer.
+Pension to Elizabeth Ravenscroft.
 
-Approved, June 23, 1870.
+Approved, March 3, 1871.
