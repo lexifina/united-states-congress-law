@@ -1,15 +1,11 @@
 ## An Act
 
-for the relief of the legal representatives of Samuel Keep.
+for the relief of Sarah Carr, widow of Richard Carr, deceased.
 
-March 15, 1832.
+Feb. 20, 1833.
 
-That the proper accounting officers of the treasuryAccounts to be settled and paid. be, and they are hereby, authorized and required to adjust and settle, upon the principles of justice and equity, the accounts and claims of the legal representatives of Samuel Keep, relative to a certain contract made on the eighth of September, one thousand eight hundred and twenty-six, by the Board of Navy Commissioners of the one part, and the said Samuel Keep of the other part.
+That the proper officers of the department of war be, and they are hereby, directed to issue to, and perfect for, Sarah Warrant and patent for military bounty land to be issued. Carr, widow of Richard Carr, deceased, late a private soldier of the twenty-fourth regiment of United States’ infantry, the warrant and patent to which the said Richard Carr was entitled for military bounty lands; there being no heir or heirs of the said Richard, living within the United States, to whom the same can issue.
 
-Accounts to be settled and paid.
+Warrant and patent for military bounty land to be issued.
 
-Appropriation.
-
-And be it further enacted, That all moneys allowed to the legal representatives of the said Samuel Keep on such adjustment and settlement, shall be paid out of any money in the treasury not otherwise appropriated.
-
-Approved, March 15, 1832.
+Approved, February 20, 1833.
