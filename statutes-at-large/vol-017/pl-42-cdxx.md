@@ -1,0 +1,13 @@
+## An Act
+
+to prevent and punish the Obstruction of the Administration of Justice in the Courts of the United States.
+
+June 10, 1872.
+
+That if any person or personsPenalty for corruptly, or by force, or threats, &c., endeavoring to influence any grand or petit juror of any United States court in the discharge of his duty, or, &c.; shall corruptly, or by threats or force, or by threatening letters, or any threatening communications, endeavor to influence, intimidate, or impede any grand or petit jury or juror of any court of the United States, in the discharge of his or their duty, or shall corruptly, or by threats or force, or by threatening letters, or any threatening communications, influence, obstruct, or impede, or endeavor to influence, obstruct, or impede, the due administration of justice therein, such person or persons so offending shall be liable to prosecution therefor by indictment, and shall, on conviction thereof, be punished by fine not exceeding one thousand dollars, or by imprisonment not exceeding one year, or by both, according to the aggravation of the offence. And if any person or persons shall attemptfor attempting to influence any juror in a matter pending before the jury, by, &c. to influence the action or decision of any grand or petit juror upon any issue or matter pending before such juror, or before the jury of which he is a member, or pertaining to his or their duties, by writing or sending to him any letter or letters, or any communication in print or writing in relation to such issue or matter, without the order previously obtained of the court before which the said juror is summoned, such person or persons so offending shall be deemed guilty of a misdemeanor, and shall be liable to prosecution therefor by indictment or information, and shall, on conviction thereof, be punished by fine not exceeding one thousand dollars, or by imprisonment not exceeding six months, or by both such fine and imprisonment, according to the aggravation of the offence.
+
+Penalty for corruptly, or by force, or threats, &c., endeavoring to influence any grand or petit juror of any United States court in the discharge of his duty, or, &c.;
+
+for attempting to influence any juror in a matter pending before the jury, by, &c.
+
+Approved, June 10, 1872.
