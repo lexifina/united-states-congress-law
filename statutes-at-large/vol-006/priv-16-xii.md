@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of the heirs of Anthony Burk.
+for the relief of Humphrey B. Gwathmey.
 
-Feb. 18, 1820.
+Jan. 27, 1835.
 
-That the heirs of Anthony Burk be authorized to enter, within twelve months from the passage of this act, with the RegisterAuthorized to enter a tract of land without payment. of the Land Office at Chillicothe, without payment, two quarter sections, within the boundaries of the district of Chillicothe.
+That the collector of the port of Baltimore be authorized and required to issue a certificate of debenture to HumphreyA certificate of debenture to be issued. B. Gwathmey, of the firm of Roy and Gwathmey, for the amount of drawback of duties on one hundred and eighty-two bales of cotton, imported into the port of Baltimore on the twenty-fifth day of October, eighteen hundred and thirty-three, in the schooner Silas Wood, from Santa Martha, and shipped for exportation to Liverpool, in the following month of November, on board the British barque Grace.
 
-Authorized to enter a tract of land without payment.
+A certificate of debenture to be issued.
 
-Approved, February 18, 1820.
+Approved, January 27, 1835.
