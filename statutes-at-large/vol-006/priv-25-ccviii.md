@@ -1,11 +1,11 @@
 ## An Act
 
-to for the relief of the legal representatives of Captain Charles Snead, deceased.
+for the relief of Ezekiel Jones.
 
-July 7, 1838.
+March 3, 1839.
 
-That the proper accounting officers of the treasury be,Allowed five years’ half pay of a captain. and they are hereby, required to adjust and settle the account of the late Captain Charles Snead, of the Virginia line on continental establishment, and allow his legal representatives five years’ full pay of a captain of infantry, in commutation of half pay for life, promised by the resolutions of Congress, to be paid out of any money in the treasury not otherwise appropriated.
+That the proper accounting officers of the Treasury be, and they are hereby, authorized to allow to Ezekiel Jones, forAllowed compensation as commander of revenue cutter Washington. his services as commander of the revenue cutter “Washington,” while acting in conjunction with the navy of the United States in eighteen hundred and thirty-six, the same amount of pay as a lieutenant in the navy would be entitled to receive for like services, deducting therefrom the sum which he has already received therefor.
 
-Allowed five years’ half pay of a captain.
+Allowed compensation as commander of revenue cutter Washington.
 
-Approved, July 7, 1838.
+Approved, March 3, 1839.
