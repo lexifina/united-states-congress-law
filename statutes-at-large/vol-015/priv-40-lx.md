@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to Mary Atkinson.
+to confirm an Entry of Land by Moses F. Shinn.
 
-June 11, 1868.
+March 1, 1869.
 
-That the Secretary of the InteriorPension to Mary Atkinson. is hereby authorized and directed to place on the pension roll the name of Mary Atkinson, mother of Andrew B. Atkinson, late a quartermaster in the United States navy, who died in the service of the United States and in the line of duty, and allow and pay her a pension at the rate of twenty dollars per month, to commence from the passage of this act, and to continue during her natural life; said pension to be paid out of the naval pension fund.
+Entry of land by Moses F. Shinn confirmed.
 
-Pension to Mary Atkinson.
+That the entry by Moses F. Shinn, of the northeast quarter of section sixteen, in township fifteen, north of range thirteen east, in the district of lands subject to sale at Omaha, Nebraska, made on the twenty-second day of August, eighteen hundred and sixty-six, by cash certificate number one thousand nine hundred and thirty-one, be and the same is hereby confirmed.
 
-Approved, June 11, 1868.
+Approved, March 1, 1869.
