@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Eber Hubbard.
+for the relief of Crosby Arey.
 
-March 7, 1832.
+Feb. 19, 1833.
 
-That the Secretary of the Treasury pay to Eber Payment for a boat captured by the enemy.Hubbard, out of any money not otherwise appropriated, the sum of seven hundred dollars, the value of a boat captured by the enemy during the late war, on the return of said boat from Ogdensburg to Sackett’s Harbor, having been employed to transport a cargo of provisions and munitions of war from the latter to the former place, by the order of General Dodge.
+That the Collector of the Customs for the district of Penobscot, in Maine, is hereby authorized to pay to Crosby Allowance to fishing schooner lost at sea. Arey, owner of a fishing schooner, called the Burr, of twenty-one tons burthen, and to the persons composing her late crew, such allowance, 535TWENTY-SECOND CONGRESS. Sess. II. Ch. 37, 38, 44, 45. 1833. to be distributed according to law, as they would have been entitled to receive had she completed her fishing term; the said schooner having been cast away, after having been employed more than two months of the term required by law.
 
-Payment for a boat captured by the enemy.
+Allowance to fishing schooner lost at sea.
 
-Approved, March 7, 1832.
+Approved, February 19, 1833.
