@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Abraham Kintdng.
+for the Relief of Henry Stewart.
 
-August 18, 1856.
+March 3, 1857.
 
-ThatPayment to Abraham Khitzing. there be paid out of any money in the treasury not otherwise appropriated, to Abraham Kintzing, late special examiner of drugs at Philadelphia, the sum of three hundred and nineteen dollars and fifty cents, being the difference between his salary as special examiner, and that of the assistant appraiser, for three months and twenty-five days, the period during which he performed the duties of the latter office, in addition to his own, in consequence of the death of its incumbent.
+That the name of Henry Henry Stewart to be placed on pension roll at $8 per month, from Dec. 1, 1865, for life.Stewart be placed on the roll of invalid pensioners, at the rate of eight dollars per month, commencing the first of December, eighteen hundred and fifty-five, and to continue during his natural life.
 
-Payment to Abraham Khitzing.
+Henry Stewart to be placed on pension roll at $8 per month, from Dec. 1, 1865, for life.
 
-Approved, August 18, 1856.
+Approved, March 3, 1857.
