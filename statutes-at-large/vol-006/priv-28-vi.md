@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of John Mullings.
+for the relief of James Ritchie.
 
-March 26, 1844.
+Feb. 13, 1845.
 
-Land title confirmed.
+That the Secretary of the Treasury be authorizedAccounts to be settled. and required to settle the accounts of James Ritchie, as hospital surgeon at the port of New Orleans during the years one thousand eight hundred and forty-two, and one thousand eight hundred and forty-three, on the same principles as were applied to the settlement of similar accounts before the order of December twelve, one thousand eight hundred and forty, was issued.
 
-That the title to the south-east quarter of section twenty, the whole of section twenty-one, and the north-west quarter of section twenty-eight, in township seventeen north, range fifteen east, of the Columbus land district, of Mississippi, heretofore located to satisfy the claim of Alabatcha, the wife of John Mullings, be, and the same is hereby confirmed to the said John Mullings, to have and to hold the same right and interest in the same as he would have held had he been returned in Ward’s register: and that the President is hereby directed to cause to be issued a patent to the said Juhn Mullings for the above described lands, as in other cases.
+Accounts to be settled.
 
-Approved, March 26, 1844.
+Approved, February 13, 1845.
