@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Charles C. McCreary.
+granting a Pension to Mary J. Pearson.
 
-May 6, 1870.
+Feb. 27, 1871.
 
-That the paymaster-general ofPayment to Charles C. McCreary. the army be, and he is hereby, directed to pay, out of any money appropriated for the pay of the army, to Charles C. McCreary, of Indiana, the pay and emoluments of a second lieutenant of cavalry for the period from the first day of October, eighteen hundred and sixty-four, to the sixteenth day of June, eighteen hundred and sixty-five, deducting therefrom the pay and emoluments received by him for said period as a sergeant of cavalry, in the fourth regiment of Indiana cavalry.
+That the Secretary of thePension to Mary J. Pearson. Interior be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of Mary J. Pearson, widow of Daniel Pearson, late a private in company C, nineteenth regiment Massachusetts volunteers, and to pay her a pension from and after the passage of this act, during her widowhood.
 
-Payment to Charles C. McCreary.
+Pension to Mary J. Pearson.
 
-Approved, May 6, 1870.
+Approved, February 27, 1871.
