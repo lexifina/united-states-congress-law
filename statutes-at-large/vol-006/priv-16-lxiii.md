@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Benedict Alford, and Robert Brush.
+for the relief of the legal representatives of Isaac Williams, deceased.
 
-May 14, 1836.
+March 3, 1837.
 
-That the Secretary of War be required to place the names of Benedict Alford and Robert Brush on the list of revolutionaryTo be placed on pension list. pensioners, who shall be entitled to and receive, pensions at the rates following: The said Benedict Alford at the rate of sixty dollars, and the said Robert Brush at the rate of forty dollars, per annum, from the fourth day of March, eighteen hundred and thirty-one, and to continue during their natural lives.
+That the legal representatives of Isaac Williams, deceased, of the county of Wilkinson, in the state of Mississippi, be,Authorized to re-enter certain land. and they are hereby, authorized to re-enter, at any time within six months after the passage of this act, so much of fractional sections numbers thirty-nine and forty-one, in township number one, of range number one west, in the district of lands subject to sale at Washington, in said state, as remains unsold, and that the sums of money heretofore paid by Isaac Bush and Isaac Williams, or either of them, on said fractional sections, be passed to the credit of the said representatives, in part payment for the said fractional sections.
 
-To be placed on pension list.
+Authorized to re-enter certain land.
 
-Approved, May 14, 1836.
+Approved, March 3, 1837.
