@@ -1,13 +1,11 @@
 ## An Act
 
-for the Relief of William Harris, of Georgia.
+for the Relief of Charles W. Carroll.
 
-July 27, 1854.
+March 2, 1855.
 
-That the proper accounting William Harris’ claim to be settled and paid. Proviso.officers of the Treasury be, and they are hereby, authorized and directed to settle the claim of William Harris, of Georgia, and pay him for his services in the United States army: Provided, The same shall not exceed the pay and emoluments of a sergeant of infantry from the eighteenth of April, eighteen hundred and fourteen, to the twenty-fifth of November, eighteen hundred and sixteen.
+That there be, and there isCharles Carroll to be paid hereby, appropriated the sum of five thousand dollars, to be paid to Charles W. Carroll, out of any money in the treasury not otherwise appropriated, as compensation and damages for injuries sustained by him by reason of his wrongful arrest and imprisonment as a deserter from the army of the United States.
 
-William Harris’ claim to be settled and paid.
+Charles Carroll to be paid
 
-Proviso.
-
-Approved, July 27, 1854.
+Approved, March 2, 1855.
