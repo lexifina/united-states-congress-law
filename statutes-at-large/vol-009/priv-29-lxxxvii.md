@@ -1,13 +1,11 @@
 ## An Act
 
-for the Relief of Harriet Ward.
+for the Relief of the Heirs of Sergeant-Major John Champe.
 
-Aug. 6, 1846.
+March 3, 1847.
 
-Pension of $9.50 per month allowed to Harriet Ward.
+That the properCommutation pay of an ensign to be paid to heirs of Jonn Champe. accounting officers of the treasury pay, out of any money in the treasury not otherwise appropriated, the full amount of five years’ commutation pay of an ensign of infantry in the army of the Revolution to the children of Sergeant-Major John Champe, late of the army of the Revolution, (Lee’s legion;) and in case of the death of any of the children of said Sergeant-Major John Champe, leaving a child or children now living, then to such surviving child or children, in the same proportion their said deceased parent would have taken if living.
 
-1817, ch. 60.
+Commutation pay of an ensign to be paid to heirs of Jonn Champe.
 
-That the Secretary of the Navy cause the name of Harriet Ward to be placed upon the naval pension roll, under the act of third of March, eighteen hundred and seventeen, at the rate of nine dollars and fifty cents per month, commencing on the first day of January, anno Domini eighteen hundred and forty-six.
-
-Approved, August 6, 1846.
+Approved, March 3, 1847.
