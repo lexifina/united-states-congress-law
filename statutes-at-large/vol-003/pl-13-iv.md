@@ -1,13 +1,13 @@
-## Resolution
+## An Act
 
-relative to the brilliant achievement of Captain James Lawrence, in the capture of the British vessel of war, the Peacock.
+to amend the seventh section of the act, entitled “An act to lay and collect a direct tax within the United States.”
 
-Jan. 11, 1814.
+Jan. 17, 1814.
 
-Resolved, by the Senate and House of Representatives of the United States of America, in Congress assembled,
+[Obsolete.]
 
-Brilliant achievement of Capt. James Lawrence.
+Where the legislature of a state shall not meet before January 1, 1814, such state to be allowed until February to make payment of the quota of the state of the direct tax.
 
-That the President of the United States be requested to present to the nearest male relative of Captain James Lawrence, a gold medal, and a silver medal to each of the commissioned officers who served under him in the sloop of war Hornet, in her conflict with the British vessel of war, the Peacock, in testimony of the high sense entertained by Congress of the gallantry and good conduct of the officers and crew in the capture of that vessel; and the President is also requested to communicate to the nearest relative of Captain Lawrence the sense which Congress entertains of the loss which the naval service of the United States has since sustained in the death of that distinguished officer.
+That in every case where the legislature of a state shall not convene prior to the first day of January, one thousand eight hundred and fourteen, no notice of the assumption of the quota of such state of the direct tax shall be deemed necessary; and such state shall be allowed until the twentieth of February next for making payment, and shall receive thereon the same deduction as if such payment had been made on the tenth day of February.
 
-Approved, January 11, 1814.
+Approved, January 17, 1814.
