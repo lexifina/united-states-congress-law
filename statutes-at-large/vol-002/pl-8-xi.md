@@ -1,57 +1,53 @@
 ## An Act
 
-making appropriations for the support of the Military establishment of the United States, in the year one thousand eight hundred and four.(a)(a) The acts relating to the army of the United States, passed before February 10, 1804 were: Act of September 29, 1789, chap. 25. Repealed. Vol. i. page 95. Act of April 30, 1790, chap. 10. Repealed. ″ ″ 119. Act of March 3, 1791, chap. 28. Repealed. ″ ″ 222. Act of March 5, 1792, chap. 9. Obsolete. ″ ″ 241. Act of May 8, 1794, chap. 24. Obsolete. ″ ″ 366. Act of June 7, 1794, chap. 52. Obsolete. ″ ″ 390. Act of March 3, 1795, chap. 44. Obsolete. ″ ″ 430. Act of May 30, 1796, chap. 39. Expired. ″ ″ 483. Act of March 3, 1797, chap. 16. Repealed. ″ ″ 507. Act of April 27, 1798, chap. 33. Obsolete. ″ ″ 552. Act of May 28, 1798, chap. 47. Repealed. ″ ″ 558. Act of June 22, 1798, chap. 57. Obsolete. ″ ″ 569. Act of March 2, 1799, chap. 31. Obsolete. ″ ″ 725. Act of March 3, 1799, chap. 48. Obsolete. ″ ″ 749.
+to provide for completing the valuation of lands and dwelling-houses, and the enumeration of slaves in South Carolina, and for other purposes.
 
-Feb. 10, 1804.
+Jan. 30, 1805.
 
-That for defraying the expenseMilitary appropriation.250 EIGHTH CONGRESS. Sess. I. Ch. 12. 1804. of the military establishment of the United States, for the year one thousand eight hundred and four, for the Indian department, and for the expense of fortifications, arsenals, magazines and armories, the following sums be, and the same hereby are respectively appropriated, that is to say:
+Act of July 9, 1798, ch. 70.
 
-Military appropriation.
+Act of Jan. 2, 1800, ch. 3.
 
-For the pay of the army of the United States, three hundred and onePay. thousand four hundred and seventy-six dollars.
+Secretary of the treasury to employ clerks, upon such terms as may be reasonable, for completing, &c. the abstracts of the valuation of lands, &c. &c. in the state of South Carolina, under the direction of the supervisor.
 
-Pay.
+That the Secretary of the Treasury be, and he is hereby authorized and directed to employ clerks, for such compensation as he shall judge reasonable, to complete, register, and record, under the direction of the supervisor of the district of South Carolina, the lists and abstracts of the valuation of lands and dwelling-houses, and of the enumeration of slaves within the state of South Carolina; and under the direction of the supervisor aforesaid, to add to, or to deduct from the valuations aforesaid, of each individual, such a rate per centum as has been determined by the commissioners appointed for the said state, under the act, intituled “An act to provide for the valua-312EIGHTH CONGRESS. Sess. II. Ch. 11. 1805.tion of lands and dwelling-houses, and the enumeration of slaves within the United States,” agreeably to the provisions of the said act, The clerks, under the direction of the supervisor, to make the proper additions to or deductions from the valuations. Lists and abstracts, when finished, to have the same force and effect as if they had been completed, &c. &c. agreeably to the provisions of the acts quoted in this law. An additional per diem allowance to the supervisor. Proviso. of the act intituled “An act, supplementary to the act, intituled An act to provide for the valuation of lands and dwelling-houses, and the enumeration of slaves within the United States,” and of the act intituled “An act to provide for equalizing the valuation of unseated lands:” which lists and abstracts, thus completed in conformity with the revisions and equalizations made by the commissioners aforesaid, shall have the same force and effect as if they had been completed, registered, and recorded, under the direction of the commissioners aforesaid, agreeably to the provisions of the above-mentioned acts. The supervisor aforesaid, shall be allowed, in addition to his annual compensation, at the rate of three dollars per diem, for each and every day employed by him, in completing or superintending the completion of the lists and abstracts aforesaid: Provided, that the whole amount of the said additional allowance shall not exceed five hundred dollars, and the said allowance, as well as the compensation of the clerks employed by virtue of this section, shall be paid out of the monies appropriated, or which may hereafter be appropriated for defraying the expenses incident to the valuation of houses and lands, and the enumeration of slaves within the United States.
 
-For forage, four thousand and fifty-six dollars.Forage.
+The clerks, under the direction of the supervisor, to make the proper additions to or deductions from the valuations.
 
-Forage.
+Lists and abstracts, when finished, to have the same force and effect as if they had been completed, &c. &c. agreeably to the provisions of the acts quoted in this law.
 
-For the subsistence of the officers of the army and corps of engineers,Subsistence. twenty-eight thousand and eighty-two dollars and eighty-three cents, and one half of a cent.
+An additional per diem allowance to the supervisor.
 
-Subsistence.
+Proviso.
 
-For the subsistence of non-commissioned officers, musicians and privates, one hundred and sixty-three thousand eight hundred and thirty-nine dollars and thirty-seven cents, and one halt of a cent.
+And be it further enacted, That the supervisor of the district Act of July 14, 1798, ch. 75. Supervisor of S. Carolina to appoint one or more surveyors, when the assessment of the direct tax therein is completed. The surveyors to make out the lists of the sums payable. The lists to have the effect of lists made by distinct surveyors of revenue. Powers, and duties; compensation. of South Carolina be, and he is hereby authorized and directed, as soon as the assessment of the direct tax to be levied and collected in the state of South Carolina, by virtue of the act, intituled “An act to lay and collect a direct tax, within the United States,” shall have been completed, to appoint for the whole of the said state, one or more surveys of the revenue; who shall be authorized to make out the lists containing the sums payable, according to such assessment, for every dwelling-house, tract, or lot of land and slave within the said state; which lists shall have the same force and effect, as if they had been made for each assessment district, by a distinct surveyor of the revenue: the surveyor or surveys of the revenue, thus appointed for the whole state of South Carolina, shall likewise perform all the other duties, exercise all the powers, and receive the same compensation, which, by virtue of the provisions still in force in any former act or acts, were directed to be performed, exercised, and received by the surveyors of the revenue for the several assessment districts; and so much of any act, or acts, as directed the appointment of one surveyor of the revenue for each assessment district, is, so far as relates to the state of South Carolina, hereby repealed.
 
-For clothing, eighty thousand dollars.Clothing.
+Act of July 14, 1798, ch. 75.
 
-Clothing.
+Supervisor of S. Carolina to appoint one or more surveyors, when the assessment of the direct tax therein is completed.
 
-For bounties and premiums, fourteen thousand dollars.Bounties and premiums.
+The surveyors to make out the lists of the sums payable.
 
-Bounties and premiums.
+The lists to have the effect of lists made by distinct surveyors of revenue.
 
-For the medical and hospital department, ten thousand dollars.Medical.
+Powers, and duties; compensation.
 
-Medical.
+And be it further enacted, That the several supervisors, or Supervisors, with the approbation of the treasury may unite several assessment districts into one district. officers acting as supervisors, may, with the approbation of the Secretary of the Treasury, unite, whenever such measure shall be thought expedient for the better collection of the direct tax, two or more assessment districts into one district, and appoint only one collector of the said tax for the assessment districts, thus united; any thing in any former act or acts to the contrary notwithstanding.
 
-For camp equipage, fuel, tools, expense of transportation and otherField equipage. contingent expenses of the war department, seventy-one thousand dollars.
+Supervisors, with the approbation of the treasury may unite several assessment districts into one district.
 
-Field equipage.
+And be it further enacted, That the accounting officers of Settlement of the accounts of the commissioners and assessors. 1798, ch. 70. the treasury be, and they are hereby authorized to settle the accounts of any of the commissioners or assessors employed in making the valuations, and enumerations above mentioned in the state of South Carolina, although the same may not have been presented to, and certified by the commissioners aforesaid, in conformity with the provisions of the act, intituled “An act to provide for the valuation of lands and dwelling-houses, and the enumeration of slaves within the United States.”
 
-For fortifications, arsenals, magazines, and armories, one hundredFortifications and armories. and nine thousand eight hundred and ninety-six dollars and eighty-eight cents.
+Settlement of the accounts of the commissioners and assessors.
 
-Fortifications and armories.
+1798, ch. 70.
 
-For purchasing maps, plans, books, and instruments for the war department and military academy, one thousand dollars.Maps, &c.
+And be it further enacted, That any of the commissioners Allowance to the commissioners. aforesaid, who shall, on the request of the Secretary of the Treasury, attend for the purpose of assisting the supervisor of the district of South Carolina, in completing the lists and abstracts of the valuations, and enumerations in the manner provided by the first section of this act, 313EIGHTH CONGRESS. Sess. II. Ch. 14. 1805. shall be allowed the same rate of compensation, as is provided by law for attending a meeting of the board of commissioners.
 
-Maps, &c.
+Allowance to the commissioners.
 
-For the Indian department, seventy-five thousand five hundred dollars.Indian Department.
+And be it further enacted, That a sum not exceeding thirteen Appropriation thousand five hundred and ninety-three dollars, and twenty-three cents, to be paid out of any monies in the treasury, not otherwise appropriated, be, and the same is hereby appropriated, for defraying the further expenses incident to the valuation of houses and lands, and the enumeration of slaves within the United States.
 
-Indian Department.
+Appropriation
 
-And be it further enacted, That the several appropriations,Funds how provided. herein before made, shall be paid and discharged, first, out of any balance remaining unexpended of former appropriations for the support of the military establishment, and secondly, out of any monies in the treasury not otherwise appropriated.
-
-Funds how provided.
-
-Approved, February 10, 1804.
+Approved, January 30, 1805.
