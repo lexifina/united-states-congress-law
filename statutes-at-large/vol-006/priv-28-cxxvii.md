@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Elizabeth Powers.
+for the relief of Lathrop Foster.
 
-March 3, 1843.
+June 17, 1844.
 
-That the Secretary of War be, and he is hereby,To be placed on pension roll. directed to place the name of Elizabeth Powers, widow of Timothy Powers, deceased, on the roll of revolutionary pensioners, and that she be paid, during her natural life, at the rate of eighty dollars per annum, commencing on the fourth day of March, A. D. one thousand eight hundred and thirty-one.
+That the Secretary of War be directed to placeTo be placed on pension roll. the name of Lathrop Foster on the roll of invalid pensioners, at the rate of one-half the pay of a private, from the first of January, one thousand eight hundred and forty-four.
 
 To be placed on pension roll.
 
-Approved, March 3, 1843.
+Approved, June 17, 1844.
