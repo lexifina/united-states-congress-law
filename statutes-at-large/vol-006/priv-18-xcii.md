@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Mareen Duval.
+for the relief of the representatives of Frederick Goetz and Charles W. Westfall.
 
-May 18, 1824.
+March 3, 1825.
 
-That the Secretary of the Treasury be, and he is hereby authorized and directed to pay Mareen Duval, or his representative,Payment to him for provisions, &c. out of any money in the treasury not otherwise appropriated, the sum of fifty-seven dollars eighteen cents, in full for provisions purchased by said Duval, of Joseph Harris, in the year one thousand eight hundred and twelve, and furnished to a regiment of Ohio militia, at their rendezvous, at Steubenville, commanded by said Duval.
+That the proper accounting officers of the treasuryClaim for the manufacture of muskets to be settled. department settle and adjust the claim of the representatives of Frederick Goetz and Charles W. Westfall, for the manufacturing of one thousand and nineteen muskets for the United States, under a contract with Tench Coxe, entered into on the thirteenth day of July, one thousand eight hundred and eight, and make them such further allowance as shall be equal to that allowed to others who contracted about the same time to manufacture arms for the United States, and who have had their contracts settled under special acts of Congress, keeping in view the quality of the arms delivered, with the additional labor bestowed, more than would have been necessary to have made muskets equal to the pattern gun; and such allowance, so made, shall be paid out of any money in the treasury not otherwise appropriated: Provided, That, before the representatives of Frederick Goetz and Charles W. Westfall be entitled to receive any money under the provisions of this act, they shall exhibit to the said officers satisfactory proof of their appointment.
 
-Payment to him for provisions, &c.
+Claim for the manufacture of muskets to be settled.
 
-Approved, May 18, 1824.
+Approved, March 3, 1825.
