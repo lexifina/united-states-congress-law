@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Sylvester Phelps and the heirs or legal representatives of Charles Landon, deceased.
+for the relief of Horace Wetherall.
 
-August 1, 1842.
+March 3, 1843.
 
-That the Secretary of the Treasury pay, out ofPayment for a house destroyed. any money in the treasury not otherwise appropriated, to Sylvester Phelps and to the heirs or legal representatives of Charles Landon, the sum of two thousand one hundred dollars, the value of a house situate in South Hero, Vermont, and destroyed by fire in consequence of its occupation by United States’ troops during the late war with Great Britain.
+That Horace Wetherall, an invalid pensioner, be paid, out of any money in the treasury not otherwise appropriated, atPayment to him. the rate of eight dollars per month from the first day of August, in the year eighteen hundred and thirty-nine, to the thirtieth day of October, in the year eighteen hundred and forty.
 
-Payment for a house destroyed.
+Payment to him.
 
-Approved, August 1, 1842.
+Approved, March 3, 1843.
