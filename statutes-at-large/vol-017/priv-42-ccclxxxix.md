@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to Calvin A. Laws.
+granting a Pension to Ann Woods
 
-June 8, 1872.
+March 3, 1873.
 
-Pension to Calvin. A. Laws.
+That the Secretary of the Interior Pension to Ann Woods.be, and he is hereby, authorized and directed to place upon the pension roll, subject to the provisions and limitations of the pension laws, the name of Ann Woods, widow of Bernard Woods, late a private in company D, twenty-eighth regiment of Massachusetts volunteers, to take effect from and after the passage of this act—
 
-That the Secretary of the Interior be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of Calvin A. Laws, late captain company K, one hundred and thirty-second regiment Illinois volunteers, and to pay him a captain’s pension from the passage of this act.
+Pension to Ann Woods.
 
-Approved, June 8, 1872.
+Approved, March 3, 1873.
