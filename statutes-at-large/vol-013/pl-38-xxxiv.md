@@ -1,73 +1,73 @@
 ## An Act
 
-making Appropriations for the Service of the Post-Office Department during the Fiscal Year ending the thirtieth of June, eighteen hundred and sixty-five.
+to incorporate the National Union Insurance Company of Washington.
 
-March 16, 1864.
+Feb. 14, 1865.
 
-That the following sums be, andAppropriations for Post-Office Department. the same are hereby, appropriated, for the service of the Post-Office Department for the year ending June thirtieth, eighteen hundred and sixty-five, out of any moneys in the treasury arising from the revenues of the said department, in conformity to the act of the second of July, eighteen hundred and thirty-six:—
+That James Harper, Thomas National Union Insurance Company of Washington incorporated.Patton, C. H. Moody, John W. Magill, John M. Reilly, B. F. Guy, Valentine Blanchard, Thomas J. Fisher, Hudson Taylor, Augustus F. Perry, D. Walker, James Montgomery, Joseph J. May, or any five of the flo, be, and they are hereby, authorized and empowered to receive subscriptions to the capital stock of a company to be denominated “The National Union Insurance Company of Washington,” who shall open a book for that purpose in the city of Washington, at the time and place to be by them designated, of which they shall give ten days’ notice in two or more of the Amount of capital and value of shares. Membership.daily papers of said city, and shall keep the same open until twenty thousand shares of fifty dollars a share each shall have been subscribed; and any person of lawful age, and a citizen of the United States, shall be permitted to subscribe upon paying five dollars on each share at the time of Seal, powers, &c.subscribing. And it shall be lawful for the said corporation to hare a common seal, sue and be sued, plead and be impleaded, and have and exercise all the rights, privileges, and immunities for the purposes of the corporation hereby created.
 
-Appropriations for Post-Office Department.
+National Union Insurance Company of Washington incorporated.
 
-For transportation of the mails, (inland,) seven million eight hundredTransportation of mails. and forty-nine thousand dollars.
+Amount of capital and value of shares.
 
-Transportation of mails.
+Membership.
 
-For foreign mail transportation, two hundred and fifty thousand dollars.Ship, &c., letters.
+Seal, powers, &c.
 
-Ship, &c., letters.
+Directors, how and when elected.
 
-For ship, steamboat, and way letters, eight thousand dollars.
+And be it further enacted, That the affairs of the company stall be managed by nine directors, to be elected annually by ballot on the second Monday of July by the stockholders or by their legally empowered Votes.agents; and each share of stock shall entitle the holder thereof to one vote; the election to be held at the office of the company at a general Notice of meeting.meeting of the stockholders convened for that purpose, by ten days’ public notice in two or more of the daily papers of the city of Washington: First election.Provided, That the first election for directors shall be held pursuant to ten days’ notice given in one or more of the daily papers of the city of Washington by the persons named in the first section of this act, or any five of them, who shall designate the time when and the place where said election shall be held; and the stockholders shall then and there elect nine directors to serve until the next ensuing election as provided for in this Directors to elect a president. Term of office; quorum. Failure to hold election at appointed time.act. And at the first ensuing meeting of the directors after every election, they shall appoint one of their number as president, who, together with themselves, shall hold office until the next ensuing election as herein provided for; and five members of said board shall compose a quorum. And in case that an election for directors should not be made when pursu ant to this act it should have been made, the company for that cause shall not be dissolved; and it shall be lawful, within forty days thereafter, to hold and make an election for directors in such manner as the by-laws of the company may prescribe, and the president and directors for the time being shall be continued in office, until such election take place. And in Vacancies in office.the event of death, resignation, or removal of any director from office, his place for the remainder of his term may be filled by the president and directors for the time being, in such manner as the by-laws may prescribe.
 
-For compensation to postmasters, three million one hundred thousandPostmasters. dollars.
+Votes.
 
-Postmasters.
+Notice of meeting.
 
-For clerks for post offices, one million one hundred and sixty-eightClerks. thousand dollars.
+First election.
 
-Clerks.
+Directors to elect a president.
 
-For payments to letter-carriers, six hundred and forty thousand dollars.Letter-carriers.
+Term of office; quorum.
 
-Letter-carriers.
+Failure to hold election at appointed time.
 
-Wrapping-paper, twine, &c.For wrapping-paper, eighty-eight thousand dollars.
+Vacancies in office.
 
-Wrapping-paper, twine, &c.
+Appointment of officers, agents, &c.
 
-For twine, sixteen thousand dollars.
+And be it further enacted, That the president and directors shall have power to appoint a secretary and such other officers, agents, and clerks as may to them appear proper, to fix their compensation and pay the same.
 
-For office stamps, five thousand dollars.
+Capital stock, how called in.
 
-For letter balances, two thousand five hundred dollars.
+And be it further enacted, That the capital stock shall be called in, and paid in such instalments and proportions, and at such times and place, as the president and directors for the time being may require and designate, who shall give fifteen days’ notice thereof in two or more Delinquent subscribers.daily papers of the city of Washington. And if any stockholder, sub scriber, their assignee or transferee, shall refuse or neglect to pay such proportion or instalment, at the time and place appointed, such stockholder, subscriber, transferee, or assignee shall, at the option of the president and THIRTY-EIGHTH CONGRESS. Sess. II. Ch. 34, 35. 1865. 429directors, forfeit to the use of the company all his, her, or their right, title, and interest in and to every share on which such instalment has not been duly made; and fresh subscriptions may be opened for the same, in such manner as the by-laws may prescribe, or the president and directors may, at their option, commence suit for the same and recover against the holder of said stock for the amount of the instalment or proportion so unpaid: Provided, That no stockholder or subscriber shall be permitted to vote at Delinquent stockholders not to vote.any election for directors, or at any general or special meeting of the company, on whose shares any instalments or arrearages may he due more than fifteen days previous thereto.
 
-Blank agents, &c.For compensation to blank agents and assistants, six thousand five hundred dollars.
+Delinquent subscribers.
 
-Blank agents, &c.
+Delinquent stockholders not to vote.
 
-For office furniture, two thousand dollars.
+And be it further enacted, That the president and directors for By-laws.the time being shall have power to ordain, establish, and put in execution such rules, regulations, ordinances, and by-laws as they may deem essential for the well government of the institution, not contrary to the laws General powers of directors.and Constitution of the United States, or of this act, and generally to do and perform all acts, matters, and things which a corporation may or can lawfully do.
 
-For advertising, thirty-five thousand dollars.
+By-laws.
 
-Postage stamps and stamped envelopes, mail-bags and looks, &c.For postage stamps and stamped envelopes, ninety thousand dollars.
+General powers of directors.
 
-Postage stamps and stamped envelopes, mail-bags and looks, &c.
+And be it further enacted, That the president and directors are Corporation may insure against loss by fire, &c.hereby empowered and fully authorized, on behalf of the company, to make insurance against losses by fire on any house, building, tenement, manufactories, mills, or other buildings; on goods, wares, chattels, and effects of all kinds therein, or otherwise; upon grain, produce, and implements, and upon vessels ^building on the stocks, in port or at moorings; and, generally, upon all and every sort and description of property, of whatever kind soever, on land or water; and to make, execute, perfect, Policies, how, executed.and conclude so many contracts, bargains, agreements, policies, and other instruments as the nature of the case shall or may require; and all such instruments, bargains, contracts, policies, or agreements shall be in print or in writing, and shall be signed by the president and secretary, or such other persons as the managers may appoint for such purpose, and shall be under the seal of the company: Provided, That said president and directors Premiums.may, at their option and discretion, make insurance on such terms and conditions as to them may appear equitable, reserving the premiums, or appropriating and returning such portions thereof to the insured as may to them appear conducive to the interest of the company and the insured, in such manner and on such conditions as may appear to them just and proper.
 
-For mail depredations and special agents, sixty thousand dollars.
+Corporation may insure against loss by fire, &c.
 
-For mail-bags, sixty thousand dollars.
+Policies, how, executed.
 
-For mail locks and keys, ten thousand dollars.
+Premiums.
 
-Foreign balances.For payment of balances due to foreign countries, two hundred thousand dollars.
+And be it further enacted, That the president and directors Yearly dividend of profits.shall, on the third Monday in June of each and every year, divide so much of the profits of said company as to them may appear advisable, first deducting all expenses, and pay the same to the respective stock-holders or their agents, duly empowered, in ten days thereafter; but the money received as premiums upon risks which remain outstanding and undetermined at the time of declaring such dividend, shall not then be considered as part of the profits; and if the capital stock paid in shall be lessened by losses, no subsequent dividend shall he made or declared until a sum equal to said diminution shall have been added to the capital stock.
 
-Foreign balances.
+Yearly dividend of profits.
 
-Miscellaneous.For miscellaneous payments, two hundred thousand dollars.
+And be it further enacted, That the stock of said company Transfer of stock.shall be transferred on the books of the company in such manner only as the by-laws of the company shall direct.
 
-Miscellaneous.
+Transfer of stock.
 
-And be it further enacted, That if the revenues of the Post-Office Deficiency appropriation, if necessary.Department shall be insufficient to meet the appropriations of this act, then the sum of one million five hundred thousand dollars, or so much thereof as may be necessary, be, and the same is hereby, appropriated, to be paid out of any money in the Treasury not otherwise appropriated, to supply deficiencies in the revenue of the Post-Office Department for the year ending the thirtieth of June, eighteen hundred and sixty-five.
+And be it further enacted, That nothing in this act shall be Act may be altered, Sec.construed as making it perpetual, but congress may at any time alter, amend, or repeal the same.
 
-Deficiency appropriation, if necessary.
+Act may be altered, Sec.
 
-Approved, March 16, 1864.
+Approved, February 14, 1865.
