@@ -1,11 +1,11 @@
 ## An Act
 
-to change the Name of Photius Kavasales to that of Photius Fisk.
+for the Relief of Elizabeth Mays.
 
-May 3, 1848.
+Jan. 26, 1849.
 
-That Photius Kavasales,Photius Kavasales may take the name of Photius Fisk. a chaplain in the navy of the United States, of the District of Columbia, be, and he is hereby, authorized, from and after the passage of this act, to take and use the name of Photius Fisk; and Chat the name of said Photius Kavasales be hereafter Photius Fisk: by which name all acts and engagements done or made by him may be enforced, and have the same effect and operation in law, as if his name had originally been Photius Fisk.
+A pension of $114 allowed Elizabeth Mays.
 
-Photius Kavasales may take the name of Photius Fisk.
+That a pension of one hundred and fourteen dollars per annum be allowed and paid, in half yearly payments, out of any money in the treasury not otherwise appropriated, to Elizabeth Mays, the mother of Wilson Mays, late a carpenter’s mate in the Navy of the United States, for and during the period of her natural life and widowhood, and commencing on and from the third day of September, eighteen hundred and thirty-nine.
 
-Approved, May 3, 1848.
+Approved, January 26, 1849.
