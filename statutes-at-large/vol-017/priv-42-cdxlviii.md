@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of W. T. Bowers.
+for the Relief of the Heirs of the late Thomas Lawson, deceased.
 
-June 10, 1872.
+March 3, 1873.
 
-Credit to be allowed W. T. Bowers in settlement of accounts.
+That there be and is hereby Payment to heirs of Thomas Lawson.appropriated to the heirs at law of Thomas Lawson deceased out of any moneys in the treasury not otherwise appropriated the sum of four thousand six hundred dollars being the balance of rent due to said heirs from the United States, under a lease made in the month of January, eighteen hundred and sixty-one—for the use and occupation of house numbered two hundred and twenty-three, and lots numbered seven, eight, nine, ten, thirteen, fourteen, fifteen and part of lot numbered eleven in square num bered one hundred and sixty-nine, in the city of Washington, District of Columbia belonging to said heirs.
 
-That the proper accounting officer of the Post-office Department is hereby authorized and directed to credit W. T. Bowers, postmaster at Liberty, Union county, Indiana, with the sum of thirty dollars on his account as postmaster, as aforesaid, with said department; said sum being the amount of postage-stamps stolen from said post-office on the twenty-first day of December, eighteen hundred and seventy-one, while the building in which said office was kept was threatened with destruction by fire.
+Payment to heirs of Thomas Lawson.
 
-Approved, June 10, 1872.
+Approved, March 3, 1873.
