@@ -1,27 +1,21 @@
 ## An Act
 
-providing for the organization of the ordnance department.(a)(a) For notes of the acts relating to the ordnance department, see vol. ii. p. 732.
+[in] addition to the act for the gradual improvement of the navy of the United States.
 
-April 5, 1832.
+March 2, 1833.
 
-Ordnance department to consist of, &c.
+1827, ch. 94.
 
-That front and after the passage of this act, the ordnance department shall consist of one colonel, one lieutenant colonel, two majors, and ten captains, and as many enlisted men as the public service may require, not exceeding two hundred and fifty.
+Five hundred thousand dollars annually appropriated.
 
-Ordnance sergeants.And be it further enacted, That the Secretary of War be authorized to select from the sergeants of the tine of the army, who shall have faithfully served eight years in the service, four years of which in the grade of non-commissioned officer, as many ordnance sergeants as the service may require, not to exceed one for each military post; whose duty it shall be to receive and preserve the ordnance, arms, ammunition, and other military stores, at the post under the direction of the commanding officer of die same, and under such regulations as shall be prescribed by the Secretary of War, and who shall receive for their services five dollars per mouth, in addition to their pay in the line.
+That for the gradual improvement of the navy of the United States, the sum of five hundred thousand dollars, out of any money in the treasury not otherwise appropriated, be, and the same is hereby appropriated, annually, for six years, from and after the third day of March, eighteen hundred and thirty-three, when the present appropriation expires.
 
-Ordnance sergeants.
+To be applied as directed by act of March 3, 1827, ch. 94.And be it further enacted, That the President of the United States be, and he is hereby, authorized and empowered to cause the above-mentioned appropriation to be applied, as directed and prescribed by the act of the third of March, eighteen hundred and twenty-seven, to which this is in addition, the provisions whereof are hereby continued in force for the term above mentioned, and to be applied also to the purchase of other necessary materials as well as timber suitable for the construction of vessels of war.
 
-Act of Feb. 8, 1815, ch. 38.And be it further enacted, That the first section of the act passed on the eighth of February, one thousand eight hundred and fifteen, entitled “An act for the better regulation of the ordnance department,” Act of March 2, 1821, ch. 13.and so much of the second section of the act, entitled “An act to reduce and fix the military peace establishment of the United States,” passed the second of March, one thousand eight hundred and twenty-one, as provides for one supernumerary captain to each regiment of artillery, to perform ordnance duty, and so much of the fourth section of the same act as merges the ordnance department in the artillery, and reduces the Proviso.number of enlisted men, be, and the same are hereby repealed: Provided, That nothing contained in this act shall be so construed as to divest the President of the United States of authority to select from the regiments of artillery such number of lieutenants as may be necessary for the performance of the duties of the ordnance department.
+To be applied as directed by act of March 3, 1827, ch. 94.
 
-Act of Feb. 8, 1815, ch. 38.
+And be it further enacted, That, in addition to the provisionsProvisions for preservation of live oak. now in force on the subject of the live oak growing on the public lands, it shall be the duty of all collectors of the customs within the territory of Florida, and the states of Alabama, Mississippi, and Louisiana, before allowing a clearance to any vessel laden in whole or in part with live oak timber, to ascertain satisfactorily that such timber was cut from private lands, or, if from public ones, by consent of the Navy Department. And it is hereby made the duty of all officers of the customs, and of the land officers within said territory and states, to cause prosecutions to be seasonably instituted against all persons known to be guilty of depredations on, or injuries to, the live oak growing on the public lands.
 
-Act of March 2, 1821, ch. 13.
+Provisions for preservation of live oak.
 
-Proviso.
-
-Government and pay.And be it further enacted, That all officers and enlisted men authorized by this act, shall fie subject to the rules and articles of war, and that the officers shall receive the pay and emoluments now allowed, or which may hereafter be allowed, to artillery officers.
-
-Government and pay.
-
-Approved, April 5, 1832.
+Approved, March 2, 1833.
