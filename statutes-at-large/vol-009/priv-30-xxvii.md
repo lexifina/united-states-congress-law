@@ -1,11 +1,17 @@
 ## An Act
 
-to provide for the Compensation of Samuel Leech, for Services in the Investigation of suspended Sales in the Mineral Point District, Wisconsin.
+for the Relief of James H. Conley.
 
-April 4, 1848.
+Jan. 26, 1849.
 
-$550 to be paid him in full for services performed by him under instructions from General Land Office.
+$222 88 to be paid in full for
 
-That the Secretary of the Treasury be, and he is hereby, authorized to pay, out of any money in the treasury not otherwise appropriated, to Samuel Leech, the sum of five hundred and fifty dollars, in full compensation for services performed by him pursuant to instructions from the General Land Office, in taking testimony at Mineral Point, Wisconsin, during the past year; and for making a report in the cases of entry in that land district, in which patents have been withheld, on account of alleged frauds in making said entries.
+That there be, and hereby is, appropriated, out of any money in the treasury not otherwiseTHIRTIETH CONGRESS. Sess. II. Ch. 28, 29, 30. 1849.755 appropriated, the sum of two hundred and twenty-two dollars and eighty-eightservices of J. H. Conley as acting ocarpenter on board the U. S. ship Princeton.1847, ch. 112. cents, in addition to the amount appropriated by the “Act for the relief of James H. Conley,” approved March three, eighteen hundred and forty-seven, the sum of both of said appropriations to be paid to the said James H. Conley in full payment for his services as acting carpenter on board the United States steam-ship Princeton, from the eighth day of September, eighteen hundred and forty-three, to the seventh day of January, eighteen hundred and forty-six, subject to deductionSubject to certain deductions. of such amounts as have already been paid him for his said services, and of his monthly contribution due to the hospital fund.
 
-Approved, April 4, 1848.
+services of J. H. Conley as acting ocarpenter on board the U. S. ship Princeton.
+
+1847, ch. 112.
+
+Subject to certain deductions.
+
+Approved, January 26, 1849.
