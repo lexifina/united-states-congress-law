@@ -1,23 +1,23 @@
 ## An Act
 
-making provision for defraying any extraordinary expenses attending the intercourse between the United States and foreign nations.
+to alter the time of holding the circuit and district courts in the district of North Carolina.
 
-Feb. 13, 1806
+Feb. 4, 1807.
 
-[Obsolete.]
+That instead of the times Sessions of the circuit court changed.heretofore established by law, for the sessions of the circuit court for the district of North Carolina, the said courts shall hereafter commence and be holden on the twelfth day of May, and the twelfth day of November, in each year, any thing contained in any former act or acts to the contrary notwithstanding. And all actions, suits, process, pleadings, and other proceedings Actions, suite, process, &c. to have day, and made returnable accordingly.of what nature or kind soever, civil or criminal, commenced or to commence in the said court, and all recognizances returnable to the said court, on the twentieth day of June next, shall be continued, re turned to, and have day, in the session to be holden by this act, and the same proceedings shall be had thereon as heretofore, and shall have all the effect, power, and virtue, as if the alteration had never been made: Provided nevertheless, that when the twelfth day of May, or the twelfth Proviso.day of November shall happen on Sunday, the next succeeding day shall be the first juridical day of the term.
 
-Sum appropriated.
+Sessions of the circuit court changed.
 
-That a sum of two millions of dollars be, and the same is hereby appropriated towards defraying any extraordinary expenses which may be incurred in the intercourse between the United States and foreign nations, to be paid out of any money in the treasury, not otherwise appropriated, and to be applied under the direction of the President of the United States, who shall cause an account thereof to be laid before Congress as soon as may be.
+Actions, suite, process, &c. to have day, and made returnable accordingly.
 
-And be it further enacted, That the President of the United President authorized to cause the money to be borrowed. Rates of interest. States be, and hereby is authorized, if necessary, to borrow the said sum, or any part thereof, in behalf of the United States, at a rate of interest not exceeding six per centum, per annum, redeemable at the will of the 350NINTH CONGRESS. Sess. I. Ch. 6, 7, 8. 1806. Congress of the United States. And it shall be lawful for the Bank of the United States to lend the whole, or any part of the same.
+Proviso.
 
-President authorized to cause the money to be borrowed.
+And be it further enacted, That the district courts of the United States for the Sessions of the district court also changed.district of North Carolina, shall, after the passing of this act, commence and be holden on the following days, instead of the times heretofore established by law, that is to say; at Wilmington, in and for the district of Cape Fear, on the first Mondays in February, June and October; at Newbern, in and for the district of Pamptico, on the Friday next after the first Mondays in February, June, and October; and at Edenton, in and for the district of Albemarle, on the first 1808, ch. 29, acc. 3.Tuesday which shall follow the Friday next after the first Mondays in February, June and October. And that all actions, suits, writs, process, Actions, suite, &c. made returnable and to have day, accordingly.pleadings or other proceedings, commenced or to commence, or which shall be now depending in any of the district courts of the district of North Carolina, shall be continued over, and have day in the next district court to be holden in the several districts as hereby established, any thing in any former act or acts to the contrary notwithstanding.
 
-Rates of interest.
+Sessions of the district court also changed.
 
-And be it further enacted, That so much as may be necessary Fund made subject to the reimbursement of principal and the paying of the interest. of the surplus of the duties on imports and tonnage, beyond the permanent appropriation heretofore charged upon them, by law, shall be, and hereby is pledged and appropriated for the payment of the interest, and reimbursement of the principal, of all such monies as may be borrowed in pursuance of this act, according to the terms and conditions on which the loan or loans may be effected.
+1808, ch. 29, acc. 3.
 
-Fund made subject to the reimbursement of principal and the paying of the interest.
+Actions, suite, &c. made returnable and to have day, accordingly.
 
-Approved, February 13, 1806.
+Approved, February 4, 1807.
