@@ -1,17 +1,15 @@
-## Resolution
+## An Act
 
-in relation to an intended vieil of the Marquis de La Fayette to the United States.
+making a partial appropriation for the year one thousand eight hundred and twenty-four [five.]
 
-Feb. 4, 1824.
+Dec. 15, 1824.
 
-Resolved by the Senate and House of Representatives of the United States of America, in Congress assembled,
+[Obsolete.]
 
-ThatThe President to communicate to the Marquis de La Fayette the attachments, for him, of this country. the President be requested to communicate to him the assurances of grateful and affectionate attachment still cherished for him by the government and people of the United States:
+265,000 dollars appropriated for the Senate and House of Representatives.
 
-The President to communicate to the Marquis de La Fayette the attachments, for him, of this country.
+1825, ch. 13.
 
-And be it further resolved, That,A national ship to be sent for him, &c. whenever the President shall be informed of the time when the marquis may be ready to embark, that a national ship, with suitable accommodation, be employed to bring him to the United States.
+That the sum of two hundred and sixty-five thousand dollars be, and the same is hereby, appropriated, for the compensation granted by law to the Senate and House of Representatives, and to the officers and clerks, and servants of both houses of Congress, and for defraying the contingent expenses thereof; and that the same be paid out of any money in the treasury not otherwise appropriated.
 
-A national ship to be sent for him, &c.
-
-Approved, February 4, 1824.
+Approved, December 15, 1824.
