@@ -1,15 +1,19 @@
 ## An Act
 
-to change the times of holding the United States Courts in Tennessee.
+for the Construction of a Wagon Road from Fort Kearney via the South Pass of the Rocky Mountains and Great Salt Lake Valley, to the eastern Portion of the State of California, and for other Purposes.
 
-July 8, 1856.
+Feb. 17, 1857.
 
-That instead of the times nowSessions of courts in Tennessee. fixed by law, the circuit and district courts of the United States for the several districts in Tennessee shall hereafter be held at the following times, to wit: at Jackson on the first Mondays in April and October; at1855, ch. 143. Nashville on the third Mondays in April and October; and at Knoxville on the third Mondays in May and fourth Mondays in November; and all writs, processes, recognizances, and other proceedings, shall be returnable to the said times, and shall be heard and tried accordingly. But this act shall not take effect until the next terms of said courtsAct when to take effect. after the passage of this act in the said divisions shall be held.
+Appropriation for a wagon road from Fort Kearney to California.That the sum of three hundred thousand dollars, or so much thereof as may be necessary, be and the same is hereby appropriated, out of any moneys in the treasury not otherwise appropriated, for the construction of a wagon road from Fort Kearney, in the Territory of Nebraska, via the South Pass of the Rocky Mountains, to the eastern boundary of the State of California near Honey Lake, to be expended under the direction of the Secretary of the Interior, pursuant to contracts to be made by him—said road to connect with and form an extension of the road already authorized from Fort Ridgely to the aforesaid South Pass.
 
-Sessions of courts in Tennessee.
+Appropriation for a wagon road from Fort Kearney to California.
 
-1855, ch. 143.
+Also from El Paso to Fort Yuma.And be it further enacted, That the sum of two hundred thousand dollars, or as much thereof as may be necessary, be and the same is hereby appropriated out of any money in the treasury not otherwise appropriated, for the construction of a wagon road from El Paso, on the Rio Grande, to Fort Yuma, at the mouth of the Gila River, to be expended under the direction of the Secretary of the Interior pursuant to contracts to be made by him.
 
-Act when to take effect.
+Also from El Paso to Fort Yuma.
 
-Approved, July 8, 1856.
+And be it further enacted, That a sum of fifty thousand dollarsTHIRTY-FOURTH CONGRESS. Sess. III. Ch. 50, 55, 56. 1857.163 be and the same is hereby appropriated out of any money in the treasuryAlso from Fort Defiance to the Colorado. not otherwise appropriated, for the construction of a wagon road from Fort Defiance in the Territory of New Mexico, to the Colorado River, near the mouth of the Mohava River.
+
+Also from Fort Defiance to the Colorado.
+
+Approved, February 17, 1857.
