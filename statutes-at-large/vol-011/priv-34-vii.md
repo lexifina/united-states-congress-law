@@ -1,11 +1,11 @@
 ## An Act
 
-to admit to Register or Enrolment the Schooner Zadock Pratt.
+for the Relief of the Heirs and Legal Representatives of Mrs. Magdalene Broutin, widow of De la Ronde.
 
-March 13, 1856.
+August 23, 1856.
 
-ThatRegister to issue to The Zadock Pratt. the Secretary of the Treasury be and hereby is authorized and directed to issue a register or enrolment to the schooner “ Zadock Pratt,” now owned by William Peck and James B. Smith, citizens of Buffalo, in the State of New York: Provided, it shall be proved, to the satisfaction of said secretary, that two thirds of the cost of the construction of said vessel was put upon her in the United Stales.
+That the claim of the Heirs and legal representatives of Mrs. Magdalene Broutin, the widow of Don Land claim of heirs &c. of Magdaleno Broutin confirmed.Pedro de la Ronde, be and the same is hereby confirmed to a tract of land in the Greensburg district, parish of St. Tammany, Louisiana, fronting on the west bank of Pearl River, at about ten miles from its fall into the Rigolets; containing two thousand superficial arpents, as represented on the plat of survey made by Carlos Trudeau, and annexed to the title deed granted by Don Juan Ventura Morales, intendent or superintendent general of the province of West Florida, to Mrs. Magdalene Broutin, widow of De la Ronde, on the nineteenth January, eighteen hundred and, four: Provided, however, That this act shall only operate as a relinquishment forever on the part of the United States to the said lands; and shall THIRTY-FOURTH CONGRESS. Sess. II. Ch. 8, 9, 10, 11. 1856. 479not interfere with adverse valid rights of other persons, if such exist, to any part of the land embraced in the claim and survey aforesaid.
 
-Register to issue to The Zadock Pratt.
+Land claim of heirs &c. of Magdaleno Broutin confirmed.
 
-Approved, March 13, 1856.
+Approved, August 23, 1856.
