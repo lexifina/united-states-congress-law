@@ -1,13 +1,13 @@
 ## An Act
 
-for the relief of Hugh Riddle, of the state of New York.
+for the relief of Amos Proctor.
 
-March 3, 1843.
+June 17, 1844.
 
-That the Secretary of War cause to be issued to Hugh Riddle, of the state of New York, a warrant for one hundred andA bounty land warrant to be issued.Act of Dec. 24, 1811, ch. 10. sixty acres of military bounty land, according to the provisions of [an act] entitled “An act for completing the existing military establishment, passed the twenty-fourth of December, one thousand eight hundred and eleven.
+That the accounting officers of the treasury be, andClaim for part of appraised value of certain goods seized, &c., to be settled.Act of April 27, 1816, ch, 108. hereby are, authorized and directed to adjust and settle, on equitable principles, the claim of Amos Proctor, of one half of one moiety of the appraised value of the goods seized and libelled upon his information, and released from forfeiture by virtue of the act of April twenty-seven, eighteen hundred and sixteen, as set forth in his claim; and that the same be paid to him, or his legal representatives, out of any money in the treasury not otherwise appropriated.
 
-A bounty land warrant to be issued.
+Claim for part of appraised value of certain goods seized, &c., to be settled.
 
-Act of Dec. 24, 1811, ch. 10.
+Act of April 27, 1816, ch, 108.
 
-Approved, March 3, 1843.
+Approved, June 17, 1844.
