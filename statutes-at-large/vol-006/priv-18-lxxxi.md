@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Elliott Rucker.
+for the relief of William Pemberton.
 
-May 17, 1824.
+March 3, 1825.
 
-That the Postmaster General shall be, and he is hereby, authorized, upon the payment of two hundred and eighty dollarsRelease of judgment against them. and eighty-two cents, by Elliott Rucker, one of the securities of Edmond F. Vawter, late Postmaster at Versailles, to relinquish to the said Rucker, the residue of the judgment obtained against him, as one of the securities of said Vawter, at the May term, one thousand eight hundred and twenty-three, of the Circuit Court for the district of Kentucky.
+That there be paid to William Pemberton thePayment to him for the loss of a horse. sum of fifty-five dollars, out of any money in the treasury not otherwise appropriated, in full compensation for the loss of a horse during the late war.
 
-Release of judgment against them.
+Payment to him for the loss of a horse.
 
-Approved, May 17, 1824.
+Approved, March 3, 1825.
