@@ -1,19 +1,13 @@
 ## An Act
 
-for the relief of Patrick O’Flyng, and Abigail O’Flyng and Edmund O’Flyng.
+directing the discharge of William Smith from imprisonment.
 
-April 24, 1816.
+March 3, 1817.
 
-That the proper officer of the department of warLand warrant granted to Patrick and Abigail O’Flyng. be, and he is hereby authorized and directed to allow and grant to Patrick and Abigail O’Flyng, a land warrant for four hundred and eighty acres of land, in the same manner and upon the same terms that warrants for military land bounty are granted to the soldiers of the army of the United States.
+To be discharged from imprisonment.
 
-Land warrant granted to Patrick and Abigail O’Flyng.
+That William Smith, who is now confined in the jail of the city of Charleston, in the district of South Carolina, on a judgment obtained against him in favor of the United States, be discharged Proviso.from his imprisonment: Provided, That any estate, real or personal, which the said William Smith may now have, or hereafter acquire, shall be liable to be taken to satisfy the judgment aforesaid, in the same manner as if he had not been imprisoned and discharged; and that nothing in this act shall be so construed as to affect the liability of any co-obligor that may have been bound with the said William Smith for the payment of any sum of money to the United States.
 
-And be it further enacted, That the officer aforesaid be, andTo Edmund O’Flyng. he is hereby authorized and directed to allow and grant to Edmund O’Flyng a military land warrant for one hundred and sixty acres of land, in the same manner and upon the same terms that warrants are granted to the soldiers of the aforesaid army.
+Proviso.
 
-To Edmund O’Flyng.
-
-And be it further enacted, That Patrick and Abigail O’FlyngHalf-pay allowed. be, and they are hereby authorized to receive half pay for five years for each of their sons, Lieutenant Patrick O’Flyng, and Ensign Temple E. O’Flyng, who died whilst in the service of the United States.
-
-Half-pay allowed.
-
-Approved, April 24, 1816.
+Approved, March 3, 1817.
