@@ -1,11 +1,13 @@
 ## An Act
 
-for the Relief of Mrs Pike, Widow of the late General Pike.
+for the Relief of the legal Representatives of Thomas Shields, deceased.
 
-July 29, 1846.
+March 3, 1847.
 
-Mrs. Zebulon M. Pike to be paid $3,000 for two years’ service of her husband in two exploring expeditions.
+That the CommissionerCommissioner of Pensions to pay the legal representatives of Thomas Shields, a pension up to August 23, 1842. of Pensions be, and he is hereby, authorized and directed to pay to the legal representatives of Thomas Shields, late a purser in the navy of the United States, deceased, a pension up to the twenty-third of August, one thousand eight hundred and forty-two, in conformity with the provisions of the act of Congress approved on the third of March, one thousand eight hundred and thirty-seven, entitled “An Act for the more equitable Administration of the Navy Pension Fund.”1837, ch. 38.
 
-That the sum of three thousand dollars, out of any moneys in the treasury not otherwise appropriated, be, and the same is hereby appropriated, to be paid to Mrs. Zebulon Montgomery Pike, widow of the late General Pike, for compensation for two years’ extraordinary services in two exploring expeditions by the said General (then Lieutenant) Pike to the sources of the Mississippi, in eighteen hundred and five and eighteen hundred and six, and to the sources of the Arkansas and Great Platte, and through New Mexico, in eighteen hundred and six and eighteen hundred and seven.
+Commissioner of Pensions to pay the legal representatives of Thomas Shields, a pension up to August 23, 1842.
 
-Approved, July 29, 1846.
+1837, ch. 38.
+
+Approved, March 3, 1847.
