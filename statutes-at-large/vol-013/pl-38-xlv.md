@@ -1,57 +1,23 @@
 ## An Act
 
-making Appropriations for the Support of the Military Academy for the Year ending June thirtieth, eighteen hundred and sixty five.
+to extinguish the Indian Title to Lands in the Territory of Utah suitable for agricultural and mineral Purposes.
 
-April 1, 1864.
+Feb. 23, 1865.
 
-Military Academy appropriation.
+That the President of the Indian titles in Utah Territory to be extinguished by treaty.United States be, and he is hereby, authorized, by and with the advice and consent of the Senate, to enter into treaties with the various tribes of Indians of Utah Territory, upon such terms as may be deemed just to said Indians and beneficial to the government of the United States: Provided, Proviso.That such treaties shall provide for the absolute surrender to the United States, by said Indians, of their possessory right to all the agri cultural and mineral lands in raid territory except such agricultural lands as by said treaties may be set apart for reservations for said Indians: And provided, further, Reservations.That all such reservations shall be selected at points as remote as may be practicable from the present settlements in Utah Territory.
 
-That the following sums be, and the same are hereby, appropriated, out of any money in the treasury not otherwise appropriated, for the support of the military academy for the year ending the thirtieth of June, eighteen hundred and sixty-five:—
+Indian titles in Utah Territory to be extinguished by treaty.
 
-For pay of officers, instructors, cadets, and musicians, one hundred and seventeen thousand one hundred and seventy-six dollars.
+Proviso.
 
-For commutation of subsistence, four thousand one hundred and sixty-one dollars.
+Reservations.
 
-For pay in lieu of clothing to officers’ servants, sixty dollars.
+Agricultural implements, stock, &c., to be given in payment as for as possible.
 
-For current and ordinary expenses, as follows: repairs and improvements, fuel and apparatus, forage, postage, telegrams, stationery, transportation, printing, clerks, miscellaneous and incidental expenses, and departments of instruction, forty-one thousand two hundred and eighty dollars.
+And be it further enacted, That in agreeing with said Indians upon the amounts to be paid to them under the provisions of the treaties to be negotiated in pursuance of this act, care shall be taken to obtain from the Indians, to the greatest possible extent, their consent to receive for such payments agricultural implements, stock, and other useful articles, rather than money.
 
-For gradual increase and expense of library, one thousand dollars.
+Appropriation.
 
-For expenses of the board of visitors, four thousand dollars.
+And be it further enacted, That for the purpose of negotiating said treaties and carrying out the provisions of this act, making presents to said Indians, and defraying the necessary expenses incident, to such negotiation, there is hereby appropriated, out of any money in the treasury of the United States not otherwise appropriated, the sum of twenty-five thousand dollars.
 
-For forage for artillery and cavalry horses, eight thousand six hundred and forty dollars.
-
-For supplying horses for artillery and cavalry exercise, one thousand dollars.
-
-For repairs of officers’ quarters, one thousand five hundred dollars.
-
-For targets and batteries for artillery exercise, one hundred dollars.
-
-For furniture for hospital for cadets, including fixed wash-tubs, hot and cold water bath apparatus and water-closets, one thousand dollars.
-
-For annual repairs of gas-pipes and retorts, three hundred dollars.
-
-For warming apparatus for barracks, fifteen thousand dollars.
-
-For rebuilding public wharf and opening approach to the same from the south, six thousand dollars.
-
-And be it further enacted, That the thirty-fifth section of the actConstruction of act of 1863, ch. 75, § 35.Vol. xii. p. 736. entitled “An act for enrolling and calling out the national forces, and for other purposes,” approved March three, eighteen hundred and and sixty-three, shall not be deemed hereafter to prohibit the payment to enlisted men employed at the military academy of the extra-duty pay heretofore allowed by law to enlisted men when employed at constant labor for not less than ten days continuously.
-
-Construction of act of 1863, ch. 75, § 35.
-
-Vol. xii. p. 736.
-
-And be it further enacted, That from and after the first day ofPay of cadets, and appropriation. July, eighteen hundred and sixty-three, the annual pay of cadets at the military academy at West Point shall be the same as that allowed to midshipmen at the naval academy, and the amount necessary for that purpose is hereby appropriated.
-
-Pay of cadets, and appropriation.
-
-And be it further enacted, That cadets found deficient at anyCadets found deficient at examination. [Repealed. Post, p. 467.] examination shall not be continued at the military academy, or be re-appointed except upon the recommendation of the academic board.
-
-Cadets found deficient at examination. [Repealed. Post, p. 467.]
-
-And be it further enacted, That no part of the money herebyAppropriation to apply only to cadets regularly appointed. appropriated shall be applied to the support or pay of any cadets hereafter appointed not in conformity with the express provisions of law regulating appointments of cadets at that academy.
-
-Appropriation to apply only to cadets regularly appointed.
-
-Approved, April 1, 1864.
+Approved, February 23, 1865.
