@@ -1,15 +1,25 @@
 ## An Act
 
-to vest in the state of Indiana certain lands within the limits of the canal grant.(a)(a) An act to grant certain lands to the state of Indiana, the better to enable the said state to extend and complete the Wabash and Erie canal, from Terre Haute to the Ohio river, March 3, 1845, ch. 42.
+to provide for carrying into effect the treaty of limits between the United States of America and the United Mexican States.
 
-May 29, 1830.
+July 3, 1832.
 
-Certain lands vested, &c.
+Commissioner, surveyor, and clerk to be appointed.
 
-That there be vested in the Act of Feb. 27, 1841, ch. 12.state of Indiana twenty-nine thousand five hundred and twenty-eight acres and seventy-eight hundredths of the public lands, to be selected by the canal commissioners of said state, from the alternate sections reservedAct of March 2, 1827, ch. 56. to the United States in the division made under “An act to grant a certain quantity of land to the state of Indiana, for the purpose of aiding said state in opening a canal to connect the waters of the Wabash river with those of Lake Erie,” approved March second, one thousand eight hundred and twenty-seven, which shall be in lieu of the aforesaid quantity heretofore sold by the United States, permanently reserved by treaty to individuals, and located by individual grants before the division aforesaid, and which would otherwise have become the property of the said state in virtue of the act above referred to; the selections aforesaid to be made and reported by the commissioners to the proper land offices, before the reserved sections aforesaid shall be offered for sale.
+That the commissioner and surveyor to be appointed on the part of the United States, according to the third article of the treaty of limits between the United States of America and the United Mexican States, of January twelfth, one thousand eight hundred and twenty-eight, and April fifth, one thousand eight hundred and thirty-two, be severally appointed by the President of the United States, by and with the consent of the Senate; together with a clerk to the said commissioner to be appointed in the same manner; and that for the purpose of carrying into effect the second and third articles of the treaty aforesaid, there be appropriated, out of any money in the treasury not otherwise appropriated, the following sums;
 
-Act of Feb. 27, 1841, ch. 12.
+Salaries.For the salary of the commissioner two thousand five hundred dollars.
 
-Act of March 2, 1827, ch. 56.
+Salaries.
 
-Approved, May 29, 1830.
+For the salary of the surveyor, two thousand dollars.
+
+For the salary of the clerk, one thousand two hundred dollars: Provided,Proviso. That the salary of the said officers shall not commence until they shall ordered into service.
+
+Proviso.
+
+For other expenses of the survey of boundary required by the saidContingencies. treaty, including the purchase of instruments, wages to persons employed, and other contingencies, ten thousand dollars.
+
+Contingencies.
+
+Approved, July 3, 1832.
