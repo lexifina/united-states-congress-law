@@ -1,13 +1,13 @@
-## An Act
+## Resolution
 
-to authorize the transportation of certain documents free of postage.
+granting permission to the Judges of the Supreme Court of the United States to use the hooks in the Library of Congress.
 
-Nov. 18, 1811.
+March 2, 1812.
 
-[Obsolete.]
+Resolved by the Senate and House of Representatives of the United States of America in Congress assembled,
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, Documents maybe sent free of postage. That the members of Congress, the secretary of the Senate, and the clerk of the House of Representatives be, and they are hereby respectively authorized to transmit, free of postage, the several messages of the President of the United States of the fifth and seventh days of November, in the year one thousand eight hundred and eleven, and the documents accompanying the same, printed by order of the Senate and by order of the House of Representatives, to any post-office within the United States and territories thereof, to which they may direct, any law to the contrary notwithstanding.
+Judges of the Supreme Court of the United States to be allowed to use books in the library of Congress.
 
-Documents maybe sent free of postage.
+That the president of the Senate and the speaker of the House of Representatives for the time being be, and they are hereby authorized to grant the use of the books in the library of Congress to the judges of the supreme court of the United States, at the times, and on the same terms, conditions and restrictions, as members of Congress are allowed to use said books.
 
-Approved, November 18, 1811.
+Approved, March 2, 1812.
