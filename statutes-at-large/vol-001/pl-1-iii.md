@@ -1,15 +1,17 @@
-## An Act
+# Statutes at Large Vol. 1, Item 107
 
-to continue an act intituled “An act declaring the assent of Congress to certain acts of the States of Maryland, Georgia, and Rhode Island and Providence Plantations,” so far as the same respects the States of Georgia and Mode Island and Providence Plantations.
+Resolved by the Senate and House of Representatives of theMarch 3, 1791. United States of America in Congress assembled,
 
-Jan. 10, 1791.
+March 3, 1791.
 
-[Expired.]
+That a mint shall beA Mint to be established. established under such regulations as shall be directed by law.
 
-Be it enacted by the Senate and House of Representatives of the. United States of America in Congress assembled, That the act passed the last session of Congress, intituled “An act declaring the assent of Congress to certain acts of the states of Maryland, Georgia, and Rhode Island and Providence Plantations,” shall be continued, and is hereby1792, ch. 10. declared to be in full force, so far as the same respects the states of Georgia, and Rhode Island and Providence Plantations, for the farther1790, ch. 43. term of one year, and from thence to the end of the then next session of Congress, and no longer.
+A Mint to be established.
 
-1792, ch. 10.
+Resolved,
 
-1790, ch. 43.
+That the President of the United States be, and he isAct of April 2, 1792. hereby authorized to cause to be engaged, such principal artists as shall be necessary to carry the preceding resolution into effect, and to stipulate the terms and conditions of their service, and also to cause to be procured such apparatus as shall be requisite for the same purpose.
 
-Approved, January 10, 1791.
+Act of April 2, 1792.
+
+Approved, March 3, 1791.
