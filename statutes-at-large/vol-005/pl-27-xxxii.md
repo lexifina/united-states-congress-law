@@ -1,19 +1,19 @@
 ## An Act
 
-regulating commercial intercourse with the part of Cayenne, in the colony if French Guiana, and to remit certain duties.(a)(a) See notes of the acts relating to discriminating duties, vol. 4, 2.
+to change the place of holding the circuit and district courts in the district of Maine.(a)(a) District Court of Maine, vol. 3, 413. Notes of the acts relating to the circuit court of the district of Maine, vol. 3, 773.
 
-June 1, 1842.
+Feb. 15, 1843.
 
-That the provisions of the French vessels coming directly from Cayenne, &c. to pay no higher duties than American vessels. 1828, ch. 49.act entitled “An act regulating the commercial intercourse with the islands of Martinique and Guadeloupe,” approved on the ninth of May, eighteen hundred and twenty-eight, admitting French vessels coming from, and laden with articles, the growth and manufacture of either of the said islands, are hereby extended to the vessels of the same nation coming from the port of Cayenne, in the colony of French Guiana, so as to entitle said vessels coming directly from said port of Cayenne, and laden with articles the growth or manufacture of said colony, which are permitted to be exported therefrom in American vessels, to admission into the ports of the United States, on payment of no higher duties of tonnage, or on their cargoes, as aforesaid, than are imposed on American vessels, and on like cargoes therein imported: Provided, That if President authorized to suspend the operations of this act, when.the President of the United States shall, at any time, receive satisfactory information that the privileges allowed to American vessels and their cargoes in the said colony of French Guiana by the arretes of its Governor, bearing date the fifth of December, eighteen hundred and thirty-one, and the twenty-eighth of December, eighteen hundred and thirty-three, and by the tariffs and regulations in force in the colony, have been revoked or annulled, he is hereby authorized, by proclamation, to suspend the operations of this act, and withhold all privileges allowed under it.
+That the term of the Circuit court to be held at Portland on 1st October.circuit court of the United States, for the district of Maine, heretofore held at Wiscasset, in and for said district, on the first day of October, shall hereafter be held at Portland, in said district, on the first day of October, and that all writs, pleas, and recognizances and indictments, and all other proceedings, both civil and criminal, pending in said court, shall be returnable to and have day and be heard, tried, and proceeded in at Portland, in the same manner as they might have been done at Wiscasset, had the place of holding said court not been changed: Proviso.Provided, however, if the first day of October happen on Sunday, then the court shall be held on the second day of said month.
 
-French vessels coming directly from Cayenne, &c. to pay no higher duties than American vessels.
+Circuit court to be held at Portland on 1st October.
 
-1828, ch. 49.
+Proviso.
 
-President authorized to suspend the operations of this act, when.
+District court to be hold at Portland on first Tuesday of February.
 
-And be it further enacted, That the Secretary of the Treasury Certain duties to be refunded.is hereby authorized to refund, out of any money in the Treasury not otherwise appropriated, such amount of duty, inconsistent with the provisoes of the first section of this act, which, since the arretes, and the tariffs, and regulations referred to in the provisions to the first section of this act, have been in operation in said colony, as may have been levied in the ports of the United States upon any French vessels coming directly from the port of Cayenne, laden with such articles, the growth or manufacture of said colony, which were allowed to be exported there from in American vessels.
+And at Bangor on fourth Tuesday of June.
 
-Certain duties to be refunded.
+And be it further enacted, That the term of the district court of the United States for the district of Maine, heretofore held at Wiscasset, on the fourth Tuesday of February, shall hereafter be held at Portland on the first Tuesday of February, and that the term of said court heretofore held at Portland on the first Tuesday of June, shall hereafter be held at Bangor in said district, on the fourth Tuesday of June.
 
-Approved, June 1, 1842.
+Approved, February 15, 1843.
