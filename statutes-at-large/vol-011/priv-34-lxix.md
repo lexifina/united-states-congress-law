@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of the Heirs of Samuel Scott.
+for the Relief of the Heirs of Jacques Godfroy.
 
-July 30, 1856.
+March 2, 1857.
 
-ThatAdjudication of claim of heirs at law of Samuel Scott to a bounty land Vermont. the Commissioner of the General Land-Office be and he is hereby required to investigate the claim of the heirs at law of Samuel Scott, late of the State of Virginia, and if he should find, on such investigation, they were entitled to bounty land for revolutionary services, under the laws of that State, and that they failed to procure the same tor the reason that the papers which established their right had been mislaid in the Pension Office, that he issue to them a warrant or warrants for such number of acres as they may be entitled to under the bounty land laws of the State of Virginia.
+That a patent be and the same Land patent to issue to heirs of Jacques Godfroy.is hereby directed to be issued to the heirs of Jacques Godfroy, for a second concession, (numbered nineteen,) in rear of the front grant on Detroit River, patented to said heirs July twenty-four, eighteen hundred and eleven, according to the survey of said second concession made by deputy surveyor Joseph Fletcher, in July, eighteen hundred and twenty-two, and returned into the land-office by the surveyor-general, and contained in the patent certificate numbered three hundred and thirteen, issued by the register of the land-office at Detroit, dated April sixteen, eighteen hundred and fifty-five.
 
-Adjudication of claim of heirs at law of Samuel Scott to a bounty land Vermont.
+Land patent to issue to heirs of Jacques Godfroy.
 
-Approved, July 30, 1856.
+Approved, March 2, 1857.
