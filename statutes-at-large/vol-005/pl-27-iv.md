@@ -1,29 +1,25 @@
 ## An Act
 
-making appropriations for pensions in the year one thousand eight hundred and forty-two.
+to continue the office of Commissioner of Pensions.
 
-Feb. 12, 1842.
+Jan. 20, 1843.
 
-[Obsolete.]
+That the office of Act of March 3, 1835, ch. 46. Act of March 3, 1837, ch. 13. Office continued until 4th March 1846. A commissioner to be appointed—his duties.Commissioner of Pensions shall be, and the same is hereby continued until the fourth of March, one thousand eight hundred and forty-six.
 
-That the following sums be, and the same are hereby, appropriated, out of any money in the Treasury not otherwise appropriated, to wit:
+Act of March 3, 1835, ch. 46.
 
-Revolutionary pensions.
+Act of March 3, 1837, ch. 13.
 
-For revolutionary pensions, under the act of the eighteenth of March, eighteen hundred and eighteen, in addition to a probable balance at the end of the year eighteen hundred and forty-one, of one hundred and eighty-eight thousand seven hundred and ninety-nine dollars, eighty-eight thousand two hundred and sixty-one dollars.
+Office continued until 4th March 1846.
 
-Invalid pensions.
+A commissioner to be appointed—his duties.
 
-For invalid pensions, under various acts, two hundred thousand two hundred and seventy-five dollars.
+And be it further enacted, That a Commissioner of Pensions shall be appointed by the President of the United States, by and with the consent of the Senate, and that he shall execute, under the direction of the Secretary of War and the Secretary of the Navy, such duties in relation to the various pension laws as may be prescribed by the President: and also such duties in relation to the laws granting military bounty lands as may be assigned to him by the Secretary of War with the sanction of the President.
 
-Pensions to widows and orphans.
+And be it further enacted, That the said Commissioner shall Salary, &c. Act of March 3, 1845, ch. 43, sec. 6.receive an annual salary of two thousand five hundred dollars, and shall have the privilege of sending and receiving letters and packets by mail free of postage.
 
-1836, ch. 362.
+Salary, &c.
 
-For pensions to widows and orphans, per act of the fourth of July, eighteen hundred and thirty-six, in addition to a probable balance at the end of the year eighteen hundred and forty-one, of thirty-thousand dollars, two hundred forty-two thousand two hundred and forty dollars.
+Act of March 3, 1845, ch. 43, sec. 6.
 
-1838, ch. 189.
-
-For five years pensions to widows, per act of seventh July, eighteen hundred and thirty-eight, two hundred thousand dollars.
-
-Approved, February 12, 1842.
+Approved, January 20, 1843.
