@@ -1,13 +1,15 @@
-## An Act
+## Resolution
 
-to authorize the state of Illinois, to sell twenty thousand acres of the saline lands in said state.
+empowering the Secretary of the Navy to settle certain contracts, and to relinquish certain forfeitures.
 
-Jan. 19, 1832.
+Feb. 10, 1832.
 
-State authorized to sell.
+Resolved by the Senate and House of Representatives of the United States of America, in Congress assembled,
 
-That the state of Illinois be, and is authorized and empowered to sell and dispose of, twenty thousand acres (in addition to the thirty thousand acres heretofore authorized to be sold) of the lauds granted to said state for the use and support of the salt works, known by the name of the “Ohio Saline,” in the county of Gallatin, in said state; the said twenty thousand acres of land to be Proceeds, how to be applied.selected and sold, and the proceeds thereof applied in such manner as the general assembly of Illinois have directed, or hereafter may direct.
+Contracts to be settled.
 
-Proceeds, how to be applied.
+That the Secretary of the Navy be empowered to relinquish and pay all forfeitures on contracts made by the board of navy commissioners, when said forfeitures have arisen by the extension of the contracts, or where the contracts have been completed by the approbation of the board of navy commissioners, without any injury to the public service; and the Secretary of the Navy is empoweredOutstanding contracts to be fulfilled. to fulfil all outstanding contracts where the time for their performance has been extended, or where the completion of said contracts has been prevented by unavoidable accident, and the public service has sustained no injury.
 
-Approved, January 19, 1832.
+Outstanding contracts to be fulfilled.
+
+Approved, February 10, 1832.
