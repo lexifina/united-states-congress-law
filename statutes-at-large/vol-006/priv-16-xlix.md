@@ -1,11 +1,13 @@
 ## An Act
 
-for the relief of Elizabeth Braden.
+for the relief of Henry B. Tyler, executor of Colonel Richard Smith, deceased.
 
-April 24, 1820.
+April 9, 1836.
 
-That the Secretary of the Department of War be, and he is hereby, directed to issue, in the name of Elizabeth Braden, aWarrant for bounty land to be issued. land warrant for the bounty land to which her son, George Braden, a soldier, who died of wounds received in the late war, would have been entitled had he lived.
+That the proper accounting officers of the treasury be, and they are hereby, authorized and directed to pass to theA credit to be allowed. credit of Henry B. Tyler, executor of the last will and testament of Lieutenant Colonel Richard Smith, deceased, the sum of two thousand five hundred and fifty-eight dollars and sixty-four cents, being the balance remaining unpaid to said Smith of the moneys accruing to him under the provisions of an act of Congress approved on the 14th dayAct of July 14, 1832, ch. 223. of July, one thousand eight hundred and thirty-two, entitled “An act concerning certain officers of the marine corps,” and to pay the same out of any money in the treasury not otherwise appropriated.
 
-Warrant for bounty land to be issued.
+A credit to be allowed.
 
-Approved, April 24, 1820.
+Act of July 14, 1832, ch. 223.
+
+Approved, April 9, 1836.
