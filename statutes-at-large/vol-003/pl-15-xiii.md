@@ -1,19 +1,15 @@
-## Resolution
+## An Act
 
-directing the completion of the survey of the waters of the Chesapeake bay, and for other purposes.
+to authorize the payment, in certain cases, on account of treasury notes which have been lost or destroyed.
 
-April 20, 1818.
+Feb. 4, 1819.
 
-Resolved by the Senate and House of Representatives of the United States of America, in Congress assembled,
+That whenever proof shall On proof, &c. of the loss of a treasury note, the Secretary, upon bond, &c. to pay the amount due.be exhibited to the satisfaction of the Secretary of the Treasury, of the loss or destruction of any treasury note, issued under the authority of any act of Congress, it shall be lawful for the said secretary, upon receiving bond, with sufficient security to indemnify the United States against any other claim on account of the treasury note alleged to be so lost or destroyed, to pay the amount due on such note, to the person who had lost it, or in whose possession it has been destroyed.
 
-That the President of the Surveys preparatory to the establishment of two naval arsenals to be resumed and completed, &c.United States be, and he hereby is, requested to cause to be resumed and completed the surveys heretofore commenced, preparatory to the establishment of two naval arsenals; and that, to the naval officers employed in this service, officers of the corps of engineers be joined, with instructions Plans of fortifications and estimate of expense. Survey of the Chesapeake Bay, &c. Report, with a plan, &c.to prepare plans of the fortifications necessary to be erected for the de fen s e of such arsenals, with an estimate of the expense of erecting the same. And that the President be further requested to cause such a survey of the Chesapeake Bay to be made, as may be requisite to ascertain what points are necessary to be fortified for the protection of the commerce of said bay; and a report of the same, with a plan of the works necessary to be erected, with an estimate of the expense of the same, to be made to Congress in the first week of their next session.
+On proof, &c. of the loss of a treasury note, the Secretary, upon bond, &c. to pay the amount due.
 
-Surveys preparatory to the establishment of two naval arsenals to be resumed and completed, &c.
+And be it further enacted, That, whenever proof shall be exhibited, On proof of the loss or destruction of any certificate of Mississippi stock, a new certificate may be issued.to the satisfaction of the Secretary of the Treasury, of the loss or destruction of any certificate of Mississippi stock, it shall be lawful to issue to the person who had lost it, or in whose possession it was destroyed, a new certificate of the same value with the one lost or destroyed; the person claiming such renewal complying with the rules and regulations at present established at the Treasury Department, for the renewal of certificates of stock lost or destroyed.
 
-Plans of fortifications and estimate of expense.
+On proof of the loss or destruction of any certificate of Mississippi stock, a new certificate may be issued.
 
-Survey of the Chesapeake Bay, &c.
-
-Report, with a plan, &c.
-
-Approved, April 20, 1818.
+Approved, February 4, 1819.
