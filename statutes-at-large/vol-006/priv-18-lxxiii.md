@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of the representatives of Samuel Mims, deceased.
+authorizing Noah Webster to import into the United States his work on languages, at a rate of duty herein specified.
 
-May 17, 1824.
+March 3, 1825.
 
-That there be paid to the legal representatives of $1800 to be paid his representatives for loss of buildings, &c.Samuel Mims, deceased, out of any moneys in the treasury, not otherwise appropriated, the sum of eighteen hundred dollars, in full, for the loss of his buildings at Fort Mims, in the summer of eighteen hundred and thirteen; they having been destroyed by the hostile Indians, while in possession of the troops of the United States.
+That Noah Webster, of New Haven, in the state Authorized to import his work into the U. S., for five years, at the same rate as is now imposed on books of foreign languages.of Connecticut, be, and he is hereby, authorized to import into the United States, for the period of five years, at the same rate of duty as is now imposed upon books in foreign languages, copies of a work prepared by the said Noah Webster, concerning the origin, history, and affinities of languages; also, a Dictionary of the English Language, and a Synopsis of the Principal Elementary Words in Different Languages.
 
-$1800 to be paid his representatives for loss of buildings, &c.
+Authorized to import his work into the U. S., for five years, at the same rate as is now imposed on books of foreign languages.
 
-Approved, May 17, 1824.
+Approved, March 3, 1825.
