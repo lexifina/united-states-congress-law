@@ -1,21 +1,47 @@
 ## An Act
 
-supplemental to an Act to confirm the Survey and Location of Claims for Lands in the State of Mississippi, east of the Pearl River, and south of the thirty-first Degree of North Latitude, approved March three, eighteen hundred and forty-five.
+to establish the Collection District of Brazos de Santiago, and for other Purposes.
 
-Aug. 5, 1848.
+March 3, 1849.
 
-1845, ch. 46.
+That all that part Collection district of Brazos de Santiago established, and Point Isabel made a port of entry.of the collection district of Saluria, south and west of the north side of Padre Island, in the Gulf of Mexico, be, and the same is hereby, made a collection district, which shall be known as the district of Brazos Santiago, and that Point Isabel be, and the same is hereby, made the port of entry of the said district.
 
-That all confirmed Certain land claims in the State of Mississippi confirmed according to actual surveys hereafter to be made.claims and settlement rights for lands situate in the State of Mississippi, east of the Pearl River and south of thirty-first degree of north latitude, which had not been actually surveyed on the ground, and for which no plats of actual survey had been returned to the surveyor-general’s office south of Tennessee, on or before the first day of January, one thousand eight hundred and thirty-nine, shall be, and are hereby, confirmed, according to actual surveys hereafter to be made as herein provided for, in the same manner that said claims actually surveyed on the ground, and returned to the surveyor-general’s office at the time aforesaid, are confirmed by the act to which this is a supplement; and the surveyor-general is hereby authorized and directed, on request of any party interested, to cause the survey of said claims, Surveys to be made and returns certified to the register and receiver for the Augusta land district.without delay, and at any time between the passage of this act and the first day of January, eighteen hundred and fifty, to be made and returned to his office, and he shall certify the return and plats of such actual surveys, so made, to his office, to the register and receiver for lands in the Augusta district for said State. And the surveyor-general, and the said register and receiver, shall regard these claims and plats of actual survey, in all respects, upon the same footing with the claims confirmed as actually surveyed upon the ground, by said act to which this is a supplement, and subject to, and entitled to, the benefits of all the provisions of said act: Provided, That if it shall appear to Proviso: when survey cannot be made.the surveyor-general, from the plats of actual survey already returned to his office, that any of said claims cannot now be actually surveyed on the ground, owing to their conflict with other claims already confirmed as actually surveyed on the ground, by the act to which this is a supplement, then it shall be lawful for him to grant to the claimant, so deprived of his location, a warrant, as provided by the fourth section of said act, without causing the survey to be made.
+Collection district of Brazos de Santiago established, and Point Isabel made a port of entry.
 
-Certain land claims in the State of Mississippi confirmed according to actual surveys hereafter to be made.
+Be it further enacted, That a collector for the said Collector to be appointed: his compensation.district of Brazos Santiago shall be appointed by the President, with the advice and consent of the Senate, who shall reside at Point Isabel, and hold his office for the terms and the time prescribed by law for the like office in other districts, and who shall be entitled to a salary not exceeding seventeen hundred and fifty dollars per annum, including in that sum the fees allowed by law; and the amount he shall collect in any one year for fees, exceeding the said sum of seventeen hundred and fifty dollars, shall be accounted for and paid into the treasury of the United States.
 
-Surveys to be made and returns certified to the register and receiver for the Augusta land district.
+Collector to be appointed: his compensation.
 
-Proviso: when survey cannot be made.
+And be it further enacted, That any merchandise which Merchandise entered at Point Isabel, and transported by land to Fort brown, to be entitled to privilege of drawback, &c. Proviso. 1846, ch. 70.shall have been duly entered at the said port of entry, and the duties thereon paid or secured according to law, may be transported by land to Fort Brown, on the Rio Grande, or any other place near the said Fort Brown which may be designated by the Secretary of the Treasury, and be thence exported with the privilege of drawback to any foreign country: Provided, That such exportation shall be made within one year from the date of importation, and under the conditions and provisions of the act entitled “An Act allowing drawback upon foreign merchandise exported in the original packages to Chi-410THIRTIETH CONGRESS. Sess. II. Ch. 123, 124. 1849.huahua and Santa Fe, in Mexico, and to the British North American provinces adjoining the United States,” approved March third, eighteen hundred and forty-five.
 
-And be it further enacted, That all warrants which have Warrants issued by the surveyor-general south of Tennessee under the act to which this is a supplement, may be located upon any lands subject to private entry in the State of Mississippi.been heretofore issued, or which shall hereafter be issued, by the surveyor-general south of Tennessee, under the provisions of the original act to which this is a supplement, and under the provisions of this act, be, and they are hereby, authorized to be located upon any lands subject to sale at private entry in the State of Mississippi, in any of the land 274 THIRTIETH CONGRESS. Sess. I. Ch. 141, 143. 1848.districts in said State, in the same manner that said warrants are now authorized to be located in the Augusta land district.
+Merchandise entered at Point Isabel, and transported by land to Fort brown, to be entitled to privilege of drawback, &c.
 
-Warrants issued by the surveyor-general south of Tennessee under the act to which this is a supplement, may be located upon any lands subject to private entry in the State of Mississippi.
+Proviso.
 
-Approved, August 5, 1848.
+1846, ch. 70.
+
+Inspector to be appointed to reside at Fort Brown.
+
+And be it further enacted, That the Secretary of the Treasury shall appoint an additional inspector, who shall reside at Fort Brown, or such other place as may be designated by him as aforesaid, and who shall inspect all merchandise entitled to drawback under the provisions of this act, and otherwise protect the revenue.
+
+Merchandise entered, &c., at Corpus Christi, and transported to Loredo, to be entitled to privilege of drawback.
+
+Proviso.
+
+1845, ch. 70.
+
+Inspector at Loredo to be appointed.
+
+And be it further enacted, That any merchandise which shall have been duly entered at the port of Corpus Christi, and the duties thereon paid or secured according to law, may be transported to Loredo, on the Rio Grande, and from thence exported to Mexico, with the privilege of drawback: Provided, That such exportation shall be made within one year from the date of importation, and under the conditions and provisions of the act entitled “An Act allowing drawback upon foreign merchandise exported in the original packages to Chihuahua and Santa Fe, in Mexico, and to the British North American provinces adjoining the United States,” approved March third, eighteen hundred and forty-five; and the Secretary of the Treasury is hereby authorized to appoint an additional inspector to reside at Loredo, who shall inspect all merchandise entitled to drawback under the provisions of this act, and otherwise protect the revenue.
+
+Secretary of the Treasury to appoint a deputy collector to reside at Chesapeake City, Md.
+
+1849, ch. 127.
+
+His compensation.
+
+And he it further enacted, That the Secretary of the Treasury be authorized to appoint a deputy collector to reside at Chesa peake City, in the State of Maryland, with authority to grant enrolments and licenses to vessels: Provided, That the compensation of the said deputy collector shall be the usual fees of office, and nothing more.
+
+And be it further enacted, That the owners of vessels residing on New River, in Onslow county, in the State of North Carolina, shall have the privilege of taking out registers or enrolments, and licenses, at Wilmington, in said State, and the collector of that district is hereby authorized to grant the same on the conditions now required by law.
+
+Approved, March 3, 1849.
