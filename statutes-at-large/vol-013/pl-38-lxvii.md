@@ -1,63 +1,45 @@
 ## An Act
 
-for a Charter of Masonic Hall Association, in Washington City, District of Columbia.
+to revive certain Provisions of the Act entitled “An Act further to provide for the Collection of Unties on Imports and Tonnage,” approved March three, eighteen hundred and fifteen, and for other Purposes.
 
-April 26, 1864.
+Feb. 28, 1865.
 
-That B. B. French, of theMasonic Hall Association incorporated. Grand Encampment of the United States of America; Robert McMurdy, of the General Grand Royal Arch Chapter of the United States; George C. Whiting, of the Grand Consistory; E. L. Stevens, of Osiris Lodge of Perfection, No. 1; Z. D. Gilman, of Washington Commandery, No. 1; W. P. Partello, of Columbia Commandery; W. M. Smith, of Columbia Royal Arch Chapter, No. 15; W. G. Parkhurst, of Washington Royal Arch Chapter, No. 16; James Steelle, of Mount Vernon Royal Arch Chapter, No. 20; C. F. Stansbury, of the Grand Lodge of the District of Columbia; Joseph Nairn, of Federal Lodge, No. 1; N. Acker, of Lebanon Lodge, No. 7; E. Kloman, of New Jerusalem Lodge, No. 9; J. M. Turton, of Hiram Lodge, No. 10; T. J. Fisher, of Saint John’s Lodge, No. 11; L. Gassenheimer, of National Lodge, No. 12; J. Van Riswick, of Washington Centennial Lodge, No. 14; J. C. McGuire, of B. B. French Lodge, No. 15; F. L. Harvey, of Dawson Lodge, No. 16; J. W. Di Gray, of Harmony Lodge, No, 17; J. M. Hanson, of Acacia THIRTY-EIGHTH CONGRESS. Sess. I. Ch. 67. 1864.56Lodge, No. 18; N. D. Larner, of Lafayette Lodge, No. 19, of the order of free and accepted masons, of the District of Columbia, and their successors to be appointed in the manner hereinafter declared, representing the several masonic bodies before named, be, and they are hereby, incorporated Powers of corporation.and made a body politic and corporate, by the name of the Masonic Hall Association of the District of Columbia, and by that name may sue and be sued, plead and be impleaded, in any court of law or equity, of competent jurisdiction, and may have and use a common seal, and the same change at pleasure, and be entitled to use and exercise all the powers, rights, and privileges incident to such corporation.
+1815, ch. 94
 
-Masonic Hall Association incorporated.
+Vol. iii. p. 231.
 
-Powers of corporation.
+That the first sentence of the section of the act entitled “An act further to provide for the col lection of duties on imports and tonnage,” approved March three, eighteen hundred and fifteen, to wit: “That it shall be lawful for any collector, naval Beasts of burden, carriages, &c., carrying smuggled goods, how may be seized and confiscated.officer, surveyor or inspector of Lite customs, as well in any adjoining dis trict as that to which he belongs, to stop, search, and examine any carriage or vehicle of any kind whatsoever, and to stop any person travelling on foot or beast of burden on which he shall suspect there are goods, wares, or merchandise which are subject to duty, or which sh al l have been introduced into the United States in any manner contrary to law; and if such officer shall stop any goods, wares, or merchandise on any such carriage, vehicle, person travelling ou foot or beast of burden, which he shall have 442 THIRTY-EIGHTH CONGRESS. Sess. II. Ch. 67, 68. 1865probable cause to believe are subject to duty or have been unlawfully introduced into the United States, be shall seize and secure the same for trial,” be, and the same is hereby, revived and reënacted; and every such beast of burden, carriage, or vehicle, together with the teams or other motive power, and all the appurtenances used in conveying such goods, wares, or merchandise, shall be subject to seizure and forfeiture in like manner as is by law now provided in regard to such goods, wares, and merchandise; and all fines, penalties, and forfeitures recovered under this act, or in consequence of such seizures, shall be disposed of as is provided 1799, ch. 22, § 91. Vol. i. p. 697.in other cases by the ninety-first section of the act entitled “An act to regulate the collection of duties on imports and tonnage,” approved March second, seventeen hundred and ninety-nine; and the last proviso of said Repeal.ninety-first section is hereby repealed.
 
-Limit to amount of land.
+Beasts of burden, carriages, &c., carrying smuggled goods, how may be seized and confiscated.
 
-And be it further enacted, That the said corporation shall be capable of taking and holding real and personal estate, which estate, personal and real, shall never be divided among the members of the said corporation, but shall descend to their successors, duly elected and appointed in the manner hereinafter declared by the bodies they represent, for the pro-motion of the principles of the said corporation, and the benevolent purposes of the order of free and accepted masons, which they represent: Provided, That said corporation shall take and hold no more land than is necessary for a site on which to erect a masonic hall, suitable and convenient for the transaction of the business of the association and the promotion of the principles and purposes aforesaid. But this provision shall not prevent Rooms, &c., may be rented.the said corporation from constructing suitable rooms and offices in connection with the said hall, to rent, and renting the same, and receiving rent therefor, to be applied to the promotion of the principles and purposes aforesaid.
+1799, ch. 22, § 91.
 
-Rooms, &c., may be rented.
+Vol. i. p. 697.
 
-Capital stock; number of shares, &c.
+Repeal.
 
-And be it further enacted, That the capital stock of said corporation shall not exceed the sum of three hundred thousand dollars, and that the stock shall be divided into shares of twenty dollars each; and shall be deemed personal property, transferable in such manner as the constitution and by-laws of said corporation may direct.
+Certain authority of collectors, &c., extended to inspectors of customs.
 
-Books of subscription to capital stock to be opened.
+Vol. i. p. 877.
 
-And be it further enacted, That within twenty days after the passage of this act the corporators named in the first, section, or a majority of them, or if any refuse or neglect to act, then a majority of the remainder, shall cause books of subscription to the capital stock of the said corporation to be opened and kept open in such place and for a period to be fixed by said corporators, or a majority of them, public notice of which may be given by advertisement or otherwise as said corporators or a majority of them may determine; and subscribers upon said books to the Who to be stockholders.capital stock of the corporation shall be held to be stockholders: Provided, That every subscriber shall pay, at the time of subscribing, such per centum of the amount by him subscribed to the treasurer elected or appointed by the corporators, or a majority of them, as may be required by said corporators or a majority of them, or his subscription shall be null and void. And when the books of subscription to the capital stock of said corporation shall be closed, the corporators named in the first section, or a majority of them, and in case any of them refuse or neglect to act, then a majority of the remainder, shall, within twenty days thereafter, call the First meeting, how called.first meeting of the stockholders of said corporation, to meet within ten days thereafter, for the choice of directors, of which public notice shall be given for three days in two public-newspapers published daily in Washington city, or by written personal notice served on each stockholder, by the secretary or clerk of the corporation. And in all meetings of the Votes.stockholders each share shall entitle the holder to one vote, to be given in person or by proxy.
+Persons interested in penalty may be witnesses.
 
-Who to be stockholders.
+And be it further enacted, That the power and authority given to collectors, naval officers, and surveyors by the sixty-eighth section of the said last-mentioned act be, and the same are hereby, extended to inspectors of the customs; and any officer or other person entitled to or interested in a part or share of any fine, penalty, or forfeiture incurred under this or any Other law of the United States, may be examined as a witness in any of the proceedings for the recovery of such fine, penalty, or forfeiture by either of the parties thereto, and such examination shall not deprive such witness of his or her share or interest in such fine, pen-alty, or forfeiture.
 
-First meeting, how called.
+Search of buildings near boundary line of the United. States.
 
-Votes.
+And be it further enacted, That in case any store, warehouse, or other building shall be upon or near the boundary line between the United States and any foreign country, and there is reason to believe that dutiable goods are deposited or have been placed therein or carried through or into the same without payment of duties, and in violation of law, and the collector, deputy collector, naval officer, or surveyor of customs, shall make oath before any magistrate competent to administer the same, that he has reason to believe, and does believe, that such offence has been therein committed, such officer shall have the right to search such building and the premises belonging thereto; and if any such goods shall be found therein, the same, together with such building, shall be Forfeiture.seized, forfeited, and disposed of according to law, and the said building shall be forthwith taken down or removed. And any person or persons who shall have received or deposited in such building, or carried through the same, any goods, as aforesaid, or shall have aided therein, in violation of law, shall, upon due conviction before any court of competent jurisdiction, Penalty for such smuggling.be punished by fine not exceeding ten thousand dollars, or by imprisonment not exceeding two years, or by both such fine and imprisonment.
 
-Directors.
+Forfeiture.
 
-And be it further enacted, That the government and direction of the a [Fairs of the corporators shall be invested in a board of directors, five in number, elected by the stockholders on the first Monday of December in each year from among the corporators named in the first section of this act, and their successors, elected or appointed in the manner herein-THIRTY-EIGHTH CONGRESS. Sess. I. Ch. 67, 68. 1864.57after declared by the masonic bodies they represent, who shall hold their office for one year and until others are duly elected and qualified to take their places as directors; and the said directors shall elect one of their number to be president of the board, who shall also be president of thePresident, secretary, and treasurer. corporation, and shall elect a secretary from among their own number, or from the corporators aforesaid, who shall also be secretary of the corporation, and they shall also choose a treasurer, who shall give bonds with surety to said corporation, in such sum as the said directors may require, for the faithful discharge of his trust. A majority of the directors shall form a quorum for the transaction of business, and in case of a vacancy inQuorum. the board of directors by the death, resignation, or otherwise, of any director, the vacancy occasioned thereby shall be filled by the remainingVacancies. directors from among the corporators named in the first section of this act, or their successors duly elected or appointed in the manner hereinafter declared by the masonic bodies they represent.
+Penalty for such smuggling.
 
-President, secretary, and treasurer.
+Penalty for, increased.
 
-Quorum.
+1844, ch. 8, § 1.
 
-Vacancies.
+Vol. v. p. 653.
 
-And be it further enacted, That the directors shall have full power to make and prescribe such by-laws, rules, and regulations as theyBy-laws. shall deem needful and proper for the disposition and management of the stock, property, estate, and effects of the corporation, not contrary to the charter or to the laws of the United States and the ordinances of Washington city, and shall have power to alter or amend the same as the interests of the corporation, in their opinion, may require. And the said directors shall Lave power to regulate the payment of interest upon theInterest dividends, &c. certificates of stock held by the stockholders, or to the dividends that may accrue, and shall have power to provide for the redemption of the stock held by individuals, upon fair and equitable terms.
+And be it further enacted, That the first section of the act of April second, eighteen hundred and forty-four, entitled “An act directing the disposition of certain unclaimed goods, wares, or merchandise, seized for being illegally imported into the United States,” be so amended that in place of the word “one,” wherever the same may be found in said section, the word “five” shall be inserted.
 
-By-laws.
-
-Interest dividends, &c.
-
-And be it further enacted, That each masonic body or organization,Corporation to consist of one corporator from certain masonic bodies. named in the first section of this act, shall be entitled, during the mouth of November, eighteen hundred and sixty-four, and annually thereafter, to meet and select, by ballot, one of its members as a successor to the person then, or last, representing it as member of this corporation, whose annual term expires next thereafter, or which may have expired next before that time, so that said corporation shall forever consist of one corporator from each of the said masonic bodies, named in the first section of this act: Provided, however, That should any of the said severalProviso. masonic bodies, named in the first section of this act, surrender or forfeit its masonic charter or warrant, or from any cause cease to be recognized by the order of free and accepted masons, it shall not thereafter be entitled to any representation in said corporation, nor shall the continued corporate existence and rights of this association be in anywise affected thereby, so long as there remain five corporators qualified to act as such.
-
-Corporation to consist of one corporator from certain masonic bodies.
-
-Proviso.
-
-And be it further enacted, That any masonic lodge, chapter,New masonic bodies, how admitted. council, commandery, or consistory now in existence or that may hereafter be instituted in the District of Columbia, may, by and with the con-sent of two thirds of the corporators named in the first section, or their successors, be admitted to a representation in said corporation upon an equal footing with the several masonic bodies named in the first section of this act.
-
-New masonic bodies, how admitted.
-
-And be it further enacted, That this act may be altered, amended,Act may be amended, repealed, &c. or repealed, at the pleasure of the congress of the United States of America.
-
-Act may be amended, repealed, &c.
-
-Approved, April 26, 1864.
+Approved, February 28, 1865.
