@@ -1,15 +1,11 @@
 ## An Act
 
-for the Relief of American Citizens lately imprisoned and pardoned by the Queen of Spain.
+for the Construction of Military Roads in Oregon Territory.
 
-February 10, 1852.
+Jan. 7, 1853.
 
-Appropriation for relief of Cuban prisioners.That there be, and hereby is appropriated the sum of six thousand dollars or so much thereof as may be necessary, out of any money in the treasury not otherwise Post. p. 21. appropriated, for the relief of American citizens lately imprisoned and pardoned by the Queen of Spain, and who are out of the limits of the United States, the same to be expended under the direction of the Proviso. President of the United States: Provided, That nothing in this Act shall be construed into an approbation of any interference in the domestic affairs of Cuba by any of the citizens of the United States.
+That the following sums ofAppropriation for military roads in Oregon. money be, and the same are hereby appropriated, for the construction of military roads in the Territory of Oregon, to wit: for the construction of a road from Stilacoomb, on Puget’s Sound to Fort Walla-Walla, twenty thousand dollars; and for the construction of a road from the mouth of Myrtle Creek, on the Umpqua River, to Camp Stuart, in Rogue River Valley, twenty thousand dollars; the said roads to be constructed under the direction of the Secretary of War, pursuant to contracts to be made by him.
 
-Appropriation for relief of Cuban prisioners.
+Appropriation for military roads in Oregon.
 
-Post. p. 21.
-
-Proviso.
-
-Approved, February 10, 1852.
+Approved, January 7, 1853.
