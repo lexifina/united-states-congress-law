@@ -1,17 +1,15 @@
 ## Joint Resolution
 
-for the relief of D. M. Hamlin and Andrew F. Slade.
+authorizing the loan of certain flags and bunting to the Committee on Inaugural Ceremonies.
 
-Jan. 14, 1880
+January 28, 1881
 
 Resolved by the Senate and House of Representatives of the United States of America in Congress assembled,
 
-D. M. Hamlin.
+Loan of flags to Committee on Inaugural Ceremonies.
 
-Payment to.
+That the Secretary of War, and the Secretary of the Navy, are hereby authorized and empowered to loan to the Committee on Inaugural Ceremonies, the flags and bunting in the Government depots, for use in decorating the City of Washington on the fourth March next: Provided, That the said Committee shall indemnifyProviso. the Departments against any loss or damage resulting from the use of said flags and banting.
 
-That the Secretary of the Treasury be, and he is hereby, authorized and directed to pay to D. M. Hamlin the sum of fifty-six dollars and twenty-five cents, the same being his salary as a member of the Capitol police force, from the eighth to the thirty-first of July, eighteen hundred and seventy-nine; and an amount sufficient to pay the same is hereby appropriated out of any money in the Treasury not otherwise appropriated. That the Secretary of the Senate be, and he is hereby, authorized and directed to pay Andrew F. Slade the sum of three hundred andAndrew F. Slade- Payment to. forty-two dollars and fifty cents, the same being for services as a riding-page of the Senate at the rate of two dollars and fifty cents per day from the seventeenth day of July to the thirtieth day of November, inclusive, eighteen hundred and seventy-nine; and an amount sufficient to pay the same is hereby appropriated out of any money in the Treasury not otherwise appropriated.
+Proviso.
 
-Andrew F. Slade- Payment to.
-
-Approved, January 14, 1880.
+Approved, January 28, 1881.
