@@ -1,11 +1,21 @@
 ## An Act
 
-to reduce the duty on salt.
+to provide for completing the navy hospital at Norfolk, and the navy asylum at Philadelphia, and to furnish them in part.
 
-May 29, 1830.
+July 10, 1832.
 
-Duty on salt reduced.
+[Obsolete.]
 
-That, the duty on salt be fifteen cents per bushel of fifty-six pounds, from the thirty-first of December next, until the thirty-first of December, one thousand eight hundred and thirty-one; and, after that time, ten cents per bushel, and no more.
+Appropriation.
 
-Approved, May 29, 1830.
+That there be paid to the commissioners of the navy hospital fund, and for the use thereof, out of any money in the treasury not otherwise appropriated.
+
+For completing the navy hospital at Norfolk, thirty-one thousand dollars.
+
+For providing fixtures, furniture, and apparatus therefor, six thousand six hundred dollars.
+
+For completing the navy asylum at Philadelphia, twenty-seven thousand three hundred dollars.
+
+For providing fixtures, furniture, and apparatus for one wing thereof, six thousand six hundred dollars.
+
+Approved, July 10, 1832.
