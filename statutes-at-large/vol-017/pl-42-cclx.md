@@ -1,37 +1,27 @@
 ## An Act
 
-in Relation to the Construction of a new Jail for the District of Columbia.
+to amend an Act entitled “An Act to provide for the Redemption and Sale of Lands held by the United States under the several Acts levying direct Taxes, and for other Purposes.”
 
-June 1, 1872.
+March 3, 1873.
 
-That the Secretary of the Interior,Board of commissioners to build jail in the District of Columbia; the chief justice of the supreme court of the District of Columbia, and the governor of said District are hereby created a board of commissioners, with full power to carry out the provisions of the act of Congress approved July twenty-fifth, eighteen hundred and sixty-six, entitled “An act authorizing the construction of a jail in and for the District of Columbia,” and the acts amendatory thereof; and the said commissioners arewho to constitute, their powers.1866, ch. 236.Vol. xiv. p. 231.1867, ch. 152.Vol. xiv. p. 428.Vol. xiv. p. 575.Vol. xv. p. 245.Change of site.Appropriation. directed to cause the work of building the jail therein provided for to be entered upon without delay: Provided, That the said board shall have authority to change the site heretofore selected, and adopt such plans as shall, to the said commissioners, seem to be for the best interests of the District of Columbia. And the Secretary of the Treasury is hereby directed to place to the credit of the Secretary of the Interior the sum of three hundred thousand dollars, which said sum the Secretary of the Interior is authorized to expend in the construction of a jail, as is herein provided; and in order that the work upon said jail shall begin without delay, the appropriation herein made shall take effect immediately: Provided, That the plans and designs for said jail shall be prepared by thePlans, &c. supervising architect of the Treasury Department, and the work shall be done under his supervision, subject to the approval of said commissioners.
+1872, ch. 837, §6.
 
-Board of commissioners to build jail in the District of Columbia;
+Ante, p. 332.
 
-who to constitute, their powers.
+Moneys from sales or leases of “school farm” lands and bonds purchased therewith to be turned over to the Secretary of the Treasury and invested, &c.
 
-1866, ch. 236.
+1866, ch. 200, §8.
 
-Vol. xiv. p. 231.
+Vol. xiv. p. 175.
 
-1867, ch. 152.
+That all money derived from the sale of school-farm lands under the provisions of section eight of an act entitled ‘An act to continue in force and to amend an act entitled “An act to establish a bureau for the relief of freedmen and refugees and for other purposes,”’ approved July sixteenth, eighteen hundred and sixty-six; and all bonds purchased with the proceeds of such sales, and all moneys derived from the leases of said school-farm lands by the direct-tax commissioners for the district of South Carolina, under the instructions of President Lincoln, dated September sixteenth, eighteen hundred and sixty-three, shall be turned over to the Secretary of the Treasury by the officers of the government, in whose custody said money and bonds may he; and said moneys shall be by said Secretary invested in bonds of the United States, and with said aforenamed bonds shall be by him retained as a fund for the use and support of free public schools in the parishes of Saint Helena and Saint Luke,Interest of such bonds, how to be expended by commissioners. South Carolina, in equal parts, the interest of which shall annually be expended to increase the efficiency of any free public schools established and sustained in said parishes by authority of said State, if such school shall exist, otherwise at the discretion of the commissioners hereinafter named; and such expenditures shall be made under the direction and control of a special board of three commissioners, who shall be appointed by and act under the direction of the Secretary of the Treasury,Appointment, &c., of commissioners. and removable at his discretion, and shall be duly sworn that they will faithfully discharge their duties as such commissioners, and shall give such good and sufficient bonds therefor as said Secretary shall require, and who shall not receive more than one hundred dollars per year each for their services;Acts of direct-tax commissioners confirmed. also, that the acts of the direct-tax commissioners for the district of South Carolina, heretofore performed in accordance with the instructions of Abraham Lincoln, President of the United States of America, to the direct-tax commissioners for the district of South Carolina, dated September sixteenth, eighteen hundred and sixty-three, and the same are hereby, confirmed, so far as they relate to the renting of the school-farms, so called in the said parishes, and the disbursement of the proceeds thereof.”
 
-Vol. xiv. p. 428.
+Interest of such bonds, how to be expended by commissioners.
 
-Vol. xiv. p. 575.
+Appointment, &c., of commissioners.
 
-Vol. xv. p. 245.
+Acts of direct-tax commissioners confirmed.
 
-Change of site.
+This act shall be subject to amendment or repeal at the pleasure of Congress.
 
-Appropriation.
-
-Plans, &c.
-
-That for the purpose of reimbursing the United States for aDistrict of Columbia to raise by tax $125,000 for part of cost of jail. part of the cost of said jail, it shall be the duty of the legislative assembly of the District of Columbia, and they are hereby required, to assess and cause to be collected, by tax or otherwise, and pay in[to] the treasury of the United States, at or before the completion of said jail, the sum of one hundred and twenty-five thousand dollars; and upon default of the payment of the sum aforesaid into the treasury of the United States at212FORTY-SECOND CONGRESS. Sess. II. Ch. 260, 261. 1872. the time before mentioned, the Secretary of the Interior shall appoint a collector, whose duty it shall be to proceed with the collection of the taxes as assessed by the legislative assembly in such manner and formTax, how to be levied and collected. as shall be prescribed by the Secretary of the Interior. And if the said District of Columbia shall neglect, fail, or refuse to assess such tax, the Secretary of the Interior is hereby authorized and empowered to make such levy and proceed to its collection as aforesaid. And all acts inconsistent herewith are hereby repealed.
-
-District of Columbia to raise by tax $125,000 for part of cost of jail.
-
-Tax, how to be levied and collected.
-
-Approved, June 1, 1872.
+Approved, March 3, 1873.
