@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of William Hall, an invalid soldier of the revolutionary army.
+concerning Charles D. Brodie.
 
-May 19, 1824.
+March 3, 1825.
 
-That the Secretary of War be authorized, and he is hereby directed, to place William Hall on the pension list of invalidTo be placed on the pension list. pensioners of the United States, at the rate of eight dollars per month, commencing on the fourth of March, eighteen hundred and twenty-four, in lieu of the pension he now receives.
+To be paid for work done on the Delaware 74.
 
-To be placed on the pension list.
+That there be paid to Charles D. Brodie, out of any money in the treasury not otherwise appropriated, the sum of one thousand dollars, for his invention and services in stopping a leak in the bottom of the Delaware seventy-four.
 
-Approved, May 19, 1824.
+Approved, March 3, 1825.
