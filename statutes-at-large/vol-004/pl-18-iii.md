@@ -1,17 +1,13 @@
 ## An Act
 
-supplementary to the act, entitled “An act for the relief of persons imprisoned for debt.”
+to authorize the Legislature of the State of Ohio to sell and convey certain tracts of land granted to said State for the use of the people thereof.
 
-January 7, 1824.
+Dec. 28, 1824.
 
-ThatAct of June 6, 1798, ch. 49.Act of Jan. 6, 1800, ch. 4.Act of April 22, 1824, ch. 39.The oath prescribed by the act of Jan. 6, 1800, to be administered by, &c. the oath prescribed by the act, entitled “An act for the relief of persons imprisoned for debt,” passed on the sixth day of January, Anno Domini one thousand eight hundred, may be, in all cases, administered to the person entitled to take the same, either by any judge of the Supreme Court of the United States, or by the district judge for the district within which such person may be, or by any person or persons commissioned by any judge of the Supreme Court, or the said district judge, for that purpose.
+Legislature of Ohio authorized to sell certain tracts of land.
 
-Act of June 6, 1798, ch. 49.
+That the Legislature of the State of Ohio shall be, and is hereby, authorized and empowered to cause to be sold and conveyed in such manner, and on such terms and conditions, as said Legislature shall, by law, direct, the following tracts of land heretofore granted to said State, for the use of the people thereof, to wit: so much of the six mile reservation, including1802, ch. 40, § 7. the salt springs, commonly called the Sciota Salt Springs, as remains unsold; the salt springs near the Muskingum River, and in the Military Tract, with the sections of land which include the same; the proceeds thereof to be applied to such literary purposes as said Legislature may hereafter direct; and to no other use, intent, or purpose, whatsoever.
 
-Act of Jan. 6, 1800, ch. 4.
+1802, ch. 40, § 7.
 
-Act of April 22, 1824, ch. 39.
-
-The oath prescribed by the act of Jan. 6, 1800, to be administered by, &c.
-
-Approved, January 7, 1824.
+Approved, December 28, 1824.
