@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to William H. Bridges.
+granting a Pension to Sarah Baird.
 
-April 9, 1872.
+Feb. 1, 1873.
 
-Pension to William H. Bridges.
+That the Secretary of the InteriorPension to Sarah Baird. be, and he is hereby, authorized and directed to place upon the pension roll, subject to the provisions and limitations of the pension laws, the name of Sarah Baird, widow of Thomas Baird, late a sergeant in company C, fourth Pennsylvania cavalry, to take effect from the passage of this act.
 
-That the Secretary of the Interior be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of William H. Bridges, late a private in company A, fourteenth Indiana volunteers, and to pay him a pension from the passage of this act.
+Pension to Sarah Baird.
 
-Approved, April 9, 1872.
+Approved, February 1, 1873.
