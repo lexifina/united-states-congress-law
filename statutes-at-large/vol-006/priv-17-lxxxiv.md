@@ -1,17 +1,15 @@
 ## An Act
 
-for the relief of William Dooly.
+for the relief of John Coffee.
 
-May 7, 1822.
+March 3, 1823.
 
-Claim for six horses, &c., to be settled.
+That the proper accounting officers of the treasuryAccounts for clerk hire to be settled. department be, and they are hereby authorized to audit and settle the accounts of John Coffee, surveyor of public lands in Alabama, for clerk hire, previously to the twentieth day of April, one thousand eight hundred and eighteen, on the principles of justice and equity, and to Proviso.,make such allowance as may appear reasonable: Provided; Such allowance shall not exceed the rate of fifteen hundred dollars per annum, from the commencement of his services as Surveyor General, to the passing Act of April 20, 1818, ch. 126.of the “Act respecting the surveying and sale of the public lands in the Alabama territory,” that being the amount allowed him for clerk hire after the passing of said act.
 
-That the proper accounting officer of the treasury department be, and he is hereby, authorized and directed to audit and settle the claim of William Dooly, for six horses, bridles, and halters, alleged to have been impressed into the public service in the Seminole Proviso.war: Provided, That such impressment, and the value of said horses, bridles, and halters, when impressed, be satisfactorily proved; that said horses, bridles, and halters, were not returned to their owner; and that any compensation which may have been allowed and paid for the service of said horses, after the time of their impressment, be deducted.
+Accounts for clerk hire to be settled.
 
-Proviso.
+Proviso.,
 
-Appropriation.
+Act of April 20, 1818, ch. 126.
 
-And be it further enacted, That the amount thereof, when ascertained as aforesaid, be paid out of any money in the treasury not otherwise appropriated.
-
-Approved, May 7, 1822.
+Approved, March 3, 1823.
