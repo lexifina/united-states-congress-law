@@ -1,13 +1,15 @@
 ## An Act
 
-to authorize the City of Buffalo, New York, to construct a Tunnel under Niagara River, and to erect and maintain an Inlet Pier therefrom.
+to repeal an Act entitled “An Act for the Survey of Grants or Claims of Land,” approved June second, eighteen hundred and sixty-two.
 
-April 20, 1870.
+Feb. 18, 1871.
 
-City of Buffalo may construct, &c. a tunnel under Black Kock
+Repeal of act of 1862, ch. 90.
 
-That it shall and may be lawful for the city of Buffalo, in the State of New York, to construct and maintain a tunnel under Black Rock harbor and Niagara river, extending not91FORTY-FIRST CONGRESS. Sess. II. Ch. 57, 59, 60. 1870. more than four hundred feet outside of Bird Island pier, and to erect andharbor and Niagara river, &c. maintain an inlet pier therefrom, said inlet pier to be located not more than four hundred feet outside of said Bird Island pier.
+Vol. xii. p. 410.
 
-harbor and Niagara river, &c.
+That an act entitled “An act for the survey of grants or claims of land,” approved June second, eighteen hundred and sixty-two, being chapter XC. of the acts of the second session of the Thirty-seventh Congress of the United States, be, and Acquired rights not affected.the same is hereby, repealed: Provided, That the repeal of said act shall not affect any rights heretofore acquired under the same.
 
-Approved, April 20, 1870.
+Acquired rights not affected.
+
+Approved, February 18, 1871.
