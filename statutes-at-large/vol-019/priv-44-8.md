@@ -1,11 +1,11 @@
 ## An Act
 
-To authorize George P. Marsh to accept a certain present from the government of Switzerland, and a certain present from the government of Italy.
+To reimburse Horace Glover for property unlawfully seized and sold by the United States Government.
 
-Feb. 12, 1876.
+Dec. 22, 1876.
 
-That George P. Marsh, theGeorge P. Marsh may accept presents. George P. Marsh minister of the United States to the Kingdom of Italy, be, and he hereby is, authorized and empowered to accept a chronometer tendered him by the Republic of Switzerland, and a table tendered him by the Kingdom of Italy, in recognition of his services to said governments as arbitrator in a disagreement between the same touching a question of boundary.
+Payment to Horace Glover.
 
-George P. Marsh may accept presents.
+That the Secretary of the Treasury of the United States be, and he is hereby, directed to pay, out of any money in the Treasury not otherwise appropriated, to Horace Glover or to his legal representatives, the sum of three hundred and eighty-eight dollars and fifty cents, the same being the amount realized by the United States Government through the unlawful seizure and sale of said Glover’s property: Provided, That the said Glover, or his legal representative, shall release and assign to the United States all claim to said money and right of action against any officer of the United States, or his sureties, on account of said seizures.
 
-Approved, February 12, 1876.
+Approved, December 22, 1876.
