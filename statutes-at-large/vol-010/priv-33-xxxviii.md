@@ -1,11 +1,17 @@
 ## An Act
 
-for the Relief of Hezekiah Johnson, of the Town of Bridgewater, in the State of Vermont.
+for the Relief of the Legal Representatives of James Erwin, of Arkansas, and others.
 
-April 12, 1854.
+Jan. 12, 1855.
 
-That the Secretary of the Interior Hezekiah John son placed on pension roll at $8 per month, from January 1, 1863, during his natural life.be, and he is hereby, directed to cause the name of Hezekiah Johnson, of the town of Bridgewater, of the State of Vermont, to be placed upon the roll of invalid pensioners, at the rate of eight dollars per month, to commence on the first day of January, one thousand eight hundred and fifty-three, and to continue during his life.
+That the Secretary of War be, Payment to representatives of James Erwin for losses.and is hereby, directed to investigate, audit, allow, and pay, out of any money in the treasury not otherwise appropriated, to the legal representatives of James Erwin, of Arkansas, a fair and full renumeration for the actual losses he sustained in consequence of a contract he made with the United States in September, eighteen hundred and thirty-four, to supply provisions and transportation for the use of the Creek Indians expected to emigrate from the eastern to the western side of the Mississippi River, but who did not emigrate.
 
-Hezekiah John son placed on pension roll at $8 per month, from January 1, 1863, during his natural life.
+Payment to representatives of James Erwin for losses.
 
-Approved, April 12, 1854.
+And be it further enacted, That the Secretary of War be, Payment to representatives of James Erwin and Daniel Greathouse.and he is hereby, directed to investigate, audit, allow, and pay, out of any money in the treasury not otherwise appropriated, to the legal representatives of James Erwin, and to the heirs or legal representatives of Daniel Greathouse, deceased, a full and fair renumeration for the actual losses sustained in consequence of a contract made by said Erwin and said Daniel Greathouse, in his lifetime, and the United States, in December, eighteen hundred and thirty-five, to supply provisions and transportation for the use of the Seminole Indians expected to emigrate from the eastern to the western side of the Mississippi River, but who failed Proviso.to emigrate: Provided, That in estimating the loss in either case, the Secretary of War shall first ascertain the actual cost of delivering the several articles named in the contract at the places appointed for their delivery, and then what they could have been sold for at auction or otherwise, in the hands of a prudent agent, and the difference, if any, shall be considered the sum actually lost.
+
+Payment to representatives of James Erwin and Daniel Greathouse.
+
+Proviso.
+
+Approved, January 12, 1855.
