@@ -1,0 +1,11 @@
+## An Act
+
+for the relief of Lewis B. Willis, formerly acting deputy surveyor for the district of Mississippi.
+
+March 3, 1839.
+
+That the Secretary of the Treasury be authorized and directed to allow, in the settlement of the accounts of the severalCharge for services as acting deputy surveyor to be allowed. surveyors of the customs for the district of Mississippi, respectively, the charge for the services of Lewis B. Willis, as acting deputy surveyor, at the rate of four hundred dollars per year from the fourteenth day of July, one thousand eight hundred and twenty-nine, to the third day of September, one thousand eight hundred and thirty-four, during which period the said Willis performed the duty of acting deputy surveyor.
+
+Charge for services as acting deputy surveyor to be allowed.
+
+Approved, March 3, 1839.
