@@ -1,21 +1,39 @@
 ## An Act
 
-declaring the town of Jersey, in the state of New Jersey, to be a port of delivery; and for erecting a Lighthouse on Wood Island, or Fletcher’s neck, in the state of Massachusetts.
+authorizing the President of the United Slates to accept the service of a number of volunteer companies, not exceeding thirty thousand men.
 
-March 8, 1806.
+Feb. 24, 1807.
 
-Jersey, in the state of New Jersey, made a port of delivery.
+[Obsolete.]
 
-1799, ch. 22, sec. 7.
+That the President of the President authorized to accept of the services of volunteer corps.United States be, and he hereby is authorized to accept of any company or companies of volunteers, either of artillery, cavalry, or infantry, who may associate and offer themselves for the service, not exceeding thirty thousand men, who shall be clothed, and furnished with horses, at How to he officered, equipped, &c.their own expense, and armed and equipped at the expense of the United States, after they shall be called into service, except such of them as may choose to furnish their own arms, and whose commissioned officers shall be appointed in the manner prescribed by law in the several states and territories to which such companies shall, respectively, belong: Provided, that where any company, battalion, regiment, brigade, or division of militia, already organized, shall tender their voluntary service to the United States, such company, battalion, regiment, brigade or division shall continue to be commanded by the officers holding commissions in the same, at the time of such tender, and any vacancy thereafter occurring shall be filled in the mode pointed out by law in the state or territory, wherein the said company, battalion, regiment, brigade, or division shall have been originally raised.
 
-Surveyor to reside at the said place.
+President authorized to accept of the services of volunteer corps.
 
-That the town, or landing place of Jersey, in the state of New Jersey, shall be a port of delivery, to be annexed to the district of Perth Amboy, and shall be subject to the same regulations and restrictions as other ports of delivery in the United States. And there shall be appointed a surveyor to reside at the said port of delivery, who shall be entitled to receive, in addition to the other emoluments allowed by law, a salary of one hundred dollars, annually.
+How to he officered, equipped, &c.
 
-And be it further enacted, That the Secretary of the Treasury A lighthouse to be erected on Wood island, or on Fletcher’s neck. shall be, and he is hereby authorized and required, to cause a good and sufficient lighthouse to be erected on Wood island, or on Fletcher’s neck, in the district of Maine, (selecting either place, as the President of the United States may deem most eligible) and to appoint a keeper, and otherwise provide for such lighthouse, at the expense of the United States: Provided, that sufficient land for the accommodation of such Proviso. lighthouse can be obtained at a reasonable price, and the legislature of Massachusetts shall cede the jurisdiction over the same to the United States. And the sum of five thousand dollars is hereby appropriated for the erection of said lighthouse, to be paid out of any monies in the treasury, not otherwise appropriated.
+And be it further enacted, That any company, battalion, regiment, Corps offering themselves liable to be called upon to do duty, &c. How long to continue in service, &c.brigade, or division, thus offering itself for the service, shall be liable to be called upon to do military duty at any time the President of the United States shall judge proper, within two years after he shall accept the same, and shall be bound to continue in service for the term of twelve months after they shall have arrived at the place of rendezvous, unless sooner discharged, and when called into actual service, and whilst remaining therein, shall be under the same rules and regulations, and be entitled to the same pay, rations, forage and emoluments of every Pay, &c.kind, bounty and clothing excepted, with the regular troops of the United States. Provided, that in lieu of clothing, every non-commissioned Proviso. officer and private, in any company, who may thus offer them-420NINTH CONGRESS. Sess. II. Ch. 16. 1807.selves, shall be entitled, when called into actual service, to receive in money a sum equal to the cost of the clothing of a non-commissioned officer, or private (as the case may be) in the regular troops of the United States.
 
-A lighthouse to be erected on Wood island, or on Fletcher’s neck.
+Corps offering themselves liable to be called upon to do duty, &c.
+
+How long to continue in service, &c.
+
+Pay, &c.
 
 Proviso.
 
-Approved, March 8, 1806.
+President authorized to have them organized, when called into service.
+
+In the mean time they are to perform militia duty, &c.
+
+And be it further enacted, That the President of the United States be, and he hereby is authorized to organize the companies so tendering their service, as aforesaid, into battalions, squadrons, regiments, brigades, and divisions, as soon as the number of volunteers shall render such organization, in his judgment, expedient; but until called into actual service, such companies shall be bound to do regular militia duty as is required by law in like manner as before the passage of this act.
+
+Volunteers to be saved harmless except in cases of negligence or accidental losses and damage.
+
+And be it further enacted, That in case any volunteer above mentioned, while in actual service, shall sustain any damage, by injury done to his horse, or such other equipment as shall have been furnished at his own expense, or by loss of the same, without any fault or negligence on his part, a reasonable sum, to be ascertained in such manner as the President of the United States may direct, shall be allowed and paid to such volunteer for each and every such damage or loss.
+
+Specific appropriation.
+
+And be it further enacted, That the sum of five hundred thousand dollars, to be paid out of any monies in the treasury not otherwise appropriated, be, and the same hereby is appropriated towards defraying any expense incurred by virtue of the provisions of this act.
+
+Approved, February 24, 1807.
