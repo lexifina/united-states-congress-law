@@ -1,13 +1,11 @@
 ## An Act
 
-for the relief of William James Aarons.
+for the relief of Isaac Miller.
 
-June 28, 1838.
+March 3, 1839.
 
-That William James Aarons, of Blount county, Alabama, be, and he hereby is, authorized to surrender the certificatesMay surrender land certificate, and receive another therefor. which heretofore issued to him from the land office at Huntsville, in said state, for the south-west quarter of the north-east quarter, and the south-east quarter of the north-west quarter of section thirty-two, in township ten, range four east of the basis meridian of said land district, which were purchased by him through mistake; and upon such surrender of said certificates, or, if patents shall have issued for said tracts of land, then upon the surrender of such patents, and filing his relinquishment thereof before the register of said land office, the said William James Aarons shall be entitled to a certificate from said register for the amount paid for said tracts of land so entered by mistake” which shall be received in payment for any other land in said district subject to private entry: Provided, That said tract of land so entered shall not haveProviso. been sold and transferred, or shall not be subject to be disposed of by execution for the payment of the debts of the said Aarons.
+That Isaac Miller, of Union county, Illinois, be,May surrender laud certificate, and receive another therefor. and he is hereby, authorized to relinquish to the United States, in such form as the Commissioner of the General Land Office may require, cer- 766 TWENTY-FIFTH CONGRESS. Sess. III. Ch. 123, 124, 125, 126. 1839. tificate number five hundred and twenty, for the south-west quarter of the north-west quarter of section twenty-two, in township eleven south of range three west, in the district of lands subject to entry at Kaskaskia, Illinois; and upon such relinquishment being made, as aforesaid, the said Isaac Miller shall be, and he is hereby, authorized to enter any other forty acres in the Kaskaskia land district, in the state of Illinois.
 
-May surrender land certificate, and receive another therefor.
+May surrender laud certificate, and receive another therefor.
 
-Proviso.
-
-Approved, June 28, 1838.
+Approved, March 3, 1839.
