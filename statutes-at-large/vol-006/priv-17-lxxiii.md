@@ -1,13 +1,17 @@
 ## An Act
 
-granting a right of pre-emption to Noble Osborne and William Doake.
+for the relief of James Rees, of New York, one of the sureties of Joseph H. Rees, deceased, late assistant deputy Paymaster General, in service of the United States.
 
-May 7, 1822.
+March 3, 1823.
 
-That Noble Osborne and William Doake, of the Authorized to enter the tracts of land on which they reside, &c.county of Hinds, and state of Mississippi, be, and they are hereby, authorized to enter, with the register of the land office who may be appointed for the district in which they are situated, at the rate of one dollar and twenty-five cents per acre, the tracts of land on which they respectively reside, not to exceed, in quantity, six hundred and forty acres each, and to be bounded by sectional or quarter sectional lines; and, on producing to the said register the receipts of the receiver of public moneys for said district, for the full amount of the purchase Proviso.money, shall be entitled to patents as in other cases: Provided, Such entry and payment be made at any time anterior to the first public sale of lands within said district.
+That the proper accounting officers of the treasuryAccounts to be settled. department be, and they are hereby, authorized and directed to settle the accounts of Joseph H. Rees, deceased, late assistant deputy Paymaster General, in the service of the United States, upon the principles of justice and equity; and to allow to James Rees, one of the sureties of said deceased, such credits as he may prove himself entitled to, in consequence of payments actually made to troops in service of the United States during the life-time of said deceased: Provided, however,Proviso. That no allowances shall be made in the settlement aforesaid, greater than the amount for which the said surety, James Rees, is now held liable to the United States.
 
-Authorized to enter the tracts of land on which they reside, &c.
+Accounts to be settled.
 
 Proviso.
 
-Approved, May 7, 1822.
+And be it further enacted, That the suit now pending inSuit now pending to be suspended. the District Court of the United States, for the Northern District of New York, against James Rees and Gerrit L. Dox, sureties of Joseph H. Rees, deceased, as aforesaid, be, and the same is hereby, suspended till the settlement directed in the first section of this act shall be fully completed.
+
+Suit now pending to be suspended.
+
+Approved, March 3, 1823.
