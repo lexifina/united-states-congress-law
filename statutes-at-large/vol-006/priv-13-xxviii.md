@@ -1,15 +1,11 @@
 ## An Act
 
-for the relief of Elisha J. Winter.
+for the relief of Farrington Barkelow, administrator of Mary Rappleyea.
 
-July 26, 1813.
+Feb. 2, 1815.
 
-That the proper accounting officers be authorizedCompensation for horses, &c. taken by (U. S. to adjust and liquidate the claim of Elisha J. Winter, of the State of New York, for a pair of horses with a sleigh and harness, taken from him for the use of the army of the United States, in the month of March last, and on due examination to allow him therefor such amount as may appear equitable.
+That the accounting officers of the treasury be, Amount due to be ascertained and paid.and they are hereby authorized and directed to ascertain, agreeably to the provisions of the laws heretofore in existence on that subject, the amount due Farrington Barkelow, administrator of the estate and effects of Mary Rappleyea, on two loan office certificates issued to Mary Rappleyea from the loan office of New Jersey, both dated the eighth of June, one thousand seven hundred and seventy-eight, the one numbered one thousand five hundred and sixty-four, for six hundred dollars, the other, two hundred and ninety-four, for five hundred dollars, with such interest as still remains due thereon, and that the amount which shall be found to be due be paid to the said Farrington Barkelow, as administrator as aforesaid, to be distributed according to law.
 
-Compensation for horses, &c. taken by (U. S.
+Amount due to be ascertained and paid.
 
-And be it further enacted, That the sum of one hundredAppropriation therefor. and forty-three dollars be, and the same is hereby appropriated, out of any money in the Treasury not otherwise appropriated, for satisfying the claim of the said Elisha J. Winter.
-
-Appropriation therefor.
-
-Approved, July 26, 1813.
+Approved, February 2, 1815.
