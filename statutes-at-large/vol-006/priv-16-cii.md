@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Theodore Owens.
+for the relief of Elizabeth Robinson, daughter of Lieutenant Richard Wilde, deceased.
 
-March 3, 1835.
+June 15, 1836.
 
-That the proper accounting officers of the treasuryPayment for taking census. be, and they are hereby, required to pay to Theodore Owens, of Key West, Florida, the sum of three hundred dollars, out of any money in the treasury not otherwise appropriated, for additional compensation for taking the census in the southern district of Florida.
+That there be paid, out of any money in the treasury Allowance to be made to her.not otherwise appropriated, to Elizabeth Robinson, daughter and only surviving heir of Richard Wilde, deceased, late a lieutenant in the army of the Revolution, the amount to which the said Wilde would have been entitled, had he applied for, and been allowed, a pension for total disability from the day of his resignation to the time of his death, from the twelfth day of August, one thousand seven hundred and seventy-eight, to the first day of August one thousand seven hundred and eighty-six.
 
-Payment for taking census.
+Allowance to be made to her.
 
-Approved, March 3, 1835.
+Approved, June 15, 1836.
