@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Willet Warne.
+for the relief of William H. Savage.
 
-Aug. 2, 1813.
+April 9, 1814.
 
-That Willet Warne, who is confined in prison inTo be discharged from imprisonment. the city of Philadelphia, on a judgment obtained against him in favor of the United States, be discharged from his imprisonment: Provided, however, That any estate, real or personal, which the said Willet Warne may hereafter acquire, shall be liable to be taken in the same manner as if he had not been imprisoned and discharged.
+That the proper accounting officers of the treasuryAllowance for office rent. department be, and they are hereby authorized and required to settle and adjust the claim of William H. Savage, late agent of American seamen and commerce at Jamaica, and to allow him such compensation for office rent as may appear reasonable, for the period he may have acted as the agent of the United States.
 
-To be discharged from imprisonment.
+Allowance for office rent.
 
-Approved, August 2, 1813.
+Approved, April 9, 1814.
