@@ -1,19 +1,17 @@
 ## An Act
 
-for the relief of the citizens of towns upon the lands of the United States, under certain circumstances.
+to amend the act entitled “An act to provide for the enlistment of boys for the naval service, and to extend the term of enlistment of seamen.”
 
-May 23, 1844.
+Feb. 20, 1845.
 
-That whenever any When public lands are occupied as a town site, corporate authorities, &c. to enter the same in trust for the occupants. portion of the surveyed public lands has been or shall be settled upon and occupied as a town site, and therefore not subject to entry under the existing pre-emption laws, it shall be lawful, in case such town or place shall be incorporated, for the corporate authorities thereof, and, if not incorporated, for the judges of the county court for the county in which such town may be situated, to enter, at the proper land office, and at the minimum price, the land so settled and occupied, in trust, for the several use and benefit of the occupants thereof, according to their respective interests; the execution of which trust, as to the disposal of Execution of the trust, &c. to be regulated by the Legislature. the lots in such town, and the proceeds of the sales thereof, to be conducted under such rules and regulations as may be prescribed by the legislative authority of the State or Territory in which the same is situated: Provided, That the entry of the land intended by this act be Proviso. made prior to the commencement of the public sale of the body of land in which it is included, and that the entry shall include only such land as is actually occupied by the town, and be made in conformity to the legal subdivisions of the public lands authorized by the act of twenty-fourth April, one thousand eight hundred and twenty, and shall not in the whole exceed three hundred and twenty acres; And provided, also,Any act of trustees not made agreeable to regulations, void. Authorities of Weston, &c. That any act of said trustees, not made in conformity to the rules and regulations herein alluded to, shall be void and of none effect: And provided, also, That the corporate authorities of the town of Weston, in the county of Platte, State of Missouri, or the county court of Platte county, in said State, shall be allowed twelve months, from and after the passage of this act, to enter at the proper land office, the lands upon which said town is situate.
+Seamen to be detained under 2d and 3d secs. act of 2d March 1837, ch .21, until arrival of vessel in U. S., and until disch’d.That, from and after the passage of this act, the provisions of the second and third sections of the act entited “An act to provide for the enlistment of boys for the naval service, and to extend the term of the enlistment of seamen,” approved March second, one thousand eight hundred and thirty-seven, which authorize and provide for the detention of any person enlisted for the navy, after the expiration of the enlistment, until the return of such person to the United States, shall be understood and construed to authorize and provide for the detention of such person until the arrival of the vessel in which he shall be so detained at a port of the United States, and until he shall have received his regular discharge by order of the Proviso.Secretary of the Navy: Provided, That such detention shall not exceed the term of thirty days from the time of the arrival of the said vessel in a port of the United States.
 
-When public lands are occupied as a town site, corporate authorities, &c. to enter the same in trust for the occupants.
-
-Execution of the trust, &c. to be regulated by the Legislature.
+Seamen to be detained under 2d and 3d secs. act of 2d March 1837, ch .21, until arrival of vessel in U. S., and until disch’d.
 
 Proviso.
 
-Any act of trustees not made agreeable to regulations, void.
+And be it further enacted, Naval officers clothed with powers of consuls in certain cases.That the commanding officer of any vessel, squadron or fleet of the navy of the United States, when upon the high seas or in any foreign port where there is no resident consul of the United States, shall be and is hereby authorized and empowered to exercise all the powers of a consul in relation to mariners of the United States.
 
-Authorities of Weston, &c.
+Naval officers clothed with powers of consuls in certain cases.
 
-Approved, May 23, 1844.
+Approved, February 20, 1845.
