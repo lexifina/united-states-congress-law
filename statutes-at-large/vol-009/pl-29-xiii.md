@@ -1,55 +1,51 @@
 ## An Act
 
-making Appropriations for the Payment of Revolutionary and other Pensions of the United States for the Year ending the thirtieth June, one thousand eight hundred and forty-seven, and for other Purposes.
+making Appropriations for the Payment of revolutionary and other Pensions of the United States, for the Year ending the thirtieth June, one thousand eight hundred and forty-eight.
 
-May 7, 1846.
+Feb. 20, 1847.
 
-That the following sums be and the same are hereby appropriated, out of any money inAppropriation. the treasury not otherwise appropriated, for the payment of pensions for the year ending the thirtieth of June, one thousand eight hundred and forty-seven:
+Appropriations.
 
-Appropriation.
+ForRevolutionary pensioners. revolutionary pensions, under the act of the eighteenth of March, one thousand eight hundred and eighteen, sixty-seven thousand two hundred dollars.
 
-For revolutionary pensions under the act of eighteenth March, oneRevolutionary pensions.1818, ch. 19. thousand eight hundred and eighteen, one hundred and sixty-six thousand dollars.
+Revolutionary pensioners.
 
-Revolutionary pensions.
+ForInvalid pensioners. invalid pensions, under various acts, one hundred and sixty-six thousand dollars.
 
-1818, ch. 19.
+Invalid pensioners.
 
-For invalid pensions under various acts, two hundred and twentyInvalid pensions thousand dollars.
-
-Invalid pensions
-
-Pensions to widows and orphans.1836, ch. 362.For pensions to widows and orphans under the act of fourth July, one thousand eight hundred and thirty-six, three hundred and twenty-eight thousand five hundred dollars.
+ForPensions to widows and orphans.1836, ch. 362. pensions to widows and orphans, under the act of the fourth of July, one thousand eight hundred and thirty-six, two hundred and fifty-eight thousand dollars.
 
 Pensions to widows and orphans.
 
 1836, ch. 362.
 
-1838, ch. 189.For pensions to widows under the act of seventh July, one thousand eight hundred and thirty-eight, and the acts supplementary thereto, three hundred thousand dollars.
+For1838, ch. 189. pensions to widows, under the act of the seventh of July, one thousand eight hundred and thirty-eight, and the acts supplementary thereto, two hundred and seventy thousand dollars.
 
 1838, ch. 189.
 
-1843, ch. 102.For pensions to widows under the act of third March, one thousand eight hundred and forty-three, eighty thousand dollars.
+For1843, ch. 102. pensions to widows, under the act of the third of March, one thousand eight hundred and forty-three, fifty-six thousand dollars.
 
 1843, ch. 102.
 
-1844, ch. 102.For pensions to widows under the act of seventeenth June, one thousand eight hundred and forty-four, six hundred thousand dollars.
+For1844, ch. 102. pensions to widows, under the act of the seventeenth of June, one thousand eight hundred and forty-four, four hundred and eighty thousand dollars.
 
 1844, ch. 102.
 
-For halt-pay pensions to widows and orphans, payable through the Third Auditor’s office, four thousand five hundred dollars.
+ForHalf-pay pensions to widows and orphans. half-pay pensions to widows and orphans, payable through the third auditor’s office, five thousand five hundred dollars.
 
-Arrearages.For arrearages prior to July second, one thousand eight hundred and fifteen, payable through the Third Auditor’s office, one thousand two hundred dollars.
+Half-pay pensions to widows and orphans.
+
+ForArrearages. arrearages prior to July first, one thousand eight hundred and fifteen, payable through the third auditor’s office, one thousand dollars.
 
 Arrearages.
 
-Evidence necessary to entitle a widow to a pension.
+And be it further enacted, ThatCompensation to pension agents, &c. from and after the passage of this act, the Secretary of War is hereby authorized to make such compensation to agents for paying pensions as may be just and reasonable, to be paid out of the fund appropriated for the payment of revolutionary pensions, but in no case to exceed two per centum on moneys disbursed by them; the said compensation to be in full for all their services, and any contingent expenses that may arise in the discharge of their official duties, books, printing, and stationery excepted: Provided,Proviso. That the amount of compensation allowed to any one pension agent shall not exceed one thousand dollars per annum: And provided further,Balances not to accumulate. That the Secretary of War shall so regulate the remittances made to pension agents as to prevent an undue accumulation of balances in their hands.
 
-And be it further enacted, That no widow entitled to a pension under existing laws, and claiming a pension, whose husband was drawing a pension at the time of his decease, shall be required, in any such case, to furnish any further evidence that said husband was entitled to a pension; nor shall any evidence, in any case, be required to entitle the widow to a pension, when the evidence is in the archives of the government, other than such proof as would be sufficient to establish the marriage between the applicant and the deceased Proviso, that the commissioner is satisfied. 1848, ch. 71, § 2.pensioner in civil personal actions in a court of justice: Provided, That, upon a revision of the testimony in the case of the deceased husband, the commissioner be satisfied that the pension was properly granted.
+Compensation to pension agents, &c.
 
-Proviso, that the commissioner is satisfied. 1848, ch. 71, § 2.
+Proviso.
 
-Act of 1845, ch. 71, § 4, respecting the reopening of settled accounts and the limitation of claims on the U. S., not to apply to pensions.
+Balances not to accumulate.
 
-And be it further enacted, That the fourth section of an act entitled “An Act making Appropriations for the civil and diplomatic Expenses of the Government for the fiscal Year ending the thirtieth Day of June, A. D. eighteen hundred and forty-six, and for other Purposes,” shall not be so construed as to apply to applications for pensions.
-
-Approved, May 7, 1846.
+Approved, February 20, 1847.
