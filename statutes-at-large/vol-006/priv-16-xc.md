@@ -1,15 +1,11 @@
 ## An Act
 
-for the relief of General James Wilkinson.
+for the relief John Tice, assignee of William Pennington.
 
-May 11, 1820.
+March 3, 1835.
 
-That the proper accounting officers of the treasuryAmount of a judgment against him to be discharged. department settle and discharge the amount of a judgment, with interest, if any shall have accrued, and cost, which General John Adair, lately, in the superior court of Mississippi, recovered of General James Wilkinson, for false imprisonment, to the person who may have paid off said judgment; or, if undischarged, to the person entitled thereto.
+That John Tice, assignee of William PenningtonMay select a quarter section of land, &c. be, and he is hereby, authorized to select any quarter section of land in the tract heretofore assigned for military bounties, in the state of Illinois, not otherwise appropriated, and containing no more than one hundred and sixty acres, in lieu of the south-east quarter of section twenty-eight, of township eight north, in range one west, which was on the seventeenth day of March, eighteen hundred and eighteen, patented to said Pennington in mistake. And on reporting the selection hereby authorized to the register of the proper land district, accompanied by a relinquishment to the United States of the title of said Tice, to said quarter section twenty-eight, a patent shall issue in the name of. said Tice, for the quarter section selected as aforesaid.
 
-Amount of a judgment against him to be discharged.
+May select a quarter section of land, &c.
 
-Appropriation.
-
-And be it further enacted, That a sum, not exceeding three thousand dollars, be, and the same is hereby, appropriated, out of any money in the treasury, not otherwise appropriated, for the payment of said expenses and damages.
-
-Approved, May 11, 1820.
+Approved, March 3, 1835.
