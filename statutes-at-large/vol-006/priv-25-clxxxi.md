@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Lewis B. Willis, formerly acting deputy surveyor for the district of Mississippi.
+for the relief of James S. Calhoun.
 
-March 3, 1839.
+March 3, 1843.
 
-That the Secretary of the Treasury be authorized and directed to allow, in the settlement of the accounts of the severalCharge for services as acting deputy surveyor to be allowed. surveyors of the customs for the district of Mississippi, respectively, the charge for the services of Lewis B. Willis, as acting deputy surveyor, at the rate of four hundred dollars per year from the fourteenth day of July, one thousand eight hundred and twenty-nine, to the third day of September, one thousand eight hundred and thirty-four, during which period the said Willis performed the duty of acting deputy surveyor.
+That the Secretary of the Treasury be, and he isTo be paid for use of his steamboat and barges. hereby, directed to pay to James S. Calhoun the sum of fifteen thousand nine hundred dollars, in full for the claims of the said James S. Calhoun against the United States for the use and detention by an officer of the Government of the United States of the steamboat Anna Calhoun and the barges Mary Eliza and Antoinette, and that the same be paid out of any money in the treasury not otherwise appropriated.
 
-Charge for services as acting deputy surveyor to be allowed.
+To be paid for use of his steamboat and barges.
 
-Approved, March 3, 1839.
+Approved, March 3, 1843.
