@@ -1,11 +1,19 @@
 ## An Act
 
-granting a Pension to Maria Raftery.
+to confirm certain private Land Claims in the State of Missouri.
 
-July 13, 1868.
+March 3, 1869.
 
-That the Secretary of the InteriorPension to Maria Raftery and children. is hereby authorized and directed to place the name of Maria Raftery, widow of Patrick Raftery, late a corporal in company H, thirty-third regiment Massachusetts volunteers, on the pension roll, and that he pay her a pension at the rate of eight dollars per month during her widowhood, commencing on the second day of June, eighteen hundred and sixty-three; and two dollars per month for each child of said Raftery under the age of sixteen years, commencing on the twenty-fifth day of July, eighteen hundred and sixty-six, and to continue until they shall respectively attain the age of sixteen years.
+Private land claims of representatives of Gabriel Cerre and Sophia Bolaye in Missouri, confirmed. Adverse rights not affected.
 
-Pension to Maria Raftery and children.
+1832, ch. 180.
 
-Approved, July 13, 1868.
+1833, ch. 84.
+
+Vol. iv. pp. 565, 661.
+
+That the claims of the legal representatives of Gabriel Cerre and Sophia Bolaye, falling within the exterior boundaries of the commons of Carondelet, the former entered as number sixty, for four hundred arpens, and the latter as number two hundred and seventy-nine, for one hundred and fifty arpens, in the first class of decisions of the board of land commissioners under the acts of Congress approved ninth July, eighteen hundred and thirty-two, and second March, eighteen hundred and thirty-three, for the adjustment of private land claims in Missouri, as recommended by said board, (H. Ex. Doc. 59,1st session 24th Congress, p. 187, and S. Doc. 16, same session, page 40,) 1836, ch. 361. Vol. v. p. 126.which claims were confirmed by the act of Congress approved fourth July, eighteen hundred and thirty-six, subject to location elsewhere than in place in case of conflict, (Stat. L., vol. 5, page 126,) be, and the same are hereby, confirmed in place, subject to any valid adverse rights, if such exist, and patents for said claims shall be issued accordingly.
+
+1836, ch. 361. Vol. v. p. 126.
+
+Approved, March 3, 1869.
