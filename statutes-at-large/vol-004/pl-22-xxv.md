@@ -1,13 +1,13 @@
 ## An Act
 
-to continue in force an act authorizing the importation and allowance of drawback on brandy in casks of a capacity not less than fifteen gallons.
+to provide for the payment of arrearages in the naval service, chargeable to the enumerated contingent prior to the first day of January, one thousand eight hundred and thirty-two.
 
-Feb. 27, 1830.
+Feb. 24, 1832.
 
-Act of March 2, 1827, ch. 55.
+[Obsolete.]
 
-Act authorizing importation of brandy in casks of 15 gallons, &c. continued in force.
+$80,000 appropriated.
 
-That the act entitled “An act to authorize the importation of brandy in casks of a capacity not less than fifteen gallons, and the exportation of the same for the benefit of a drawback of the duties,” approved second March, one thousand eight hundred and twenty-seven, be, and the same is hereby, continued in force.
+That the sum of eighty thousand dollars be, and the same is hereby, appropriated, out of any money in the treasury not otherwise appropriated, to be applied, under the direction of the Secretary of the Navy, in the payment of arrearages connected with the naval service, and chargeable to the contingent enumerated prior to January the first, one thousand eight hundred and thirty-two, and which have been or may be approved and passed by the proper accounting officers.
 
-Approved, February 27, 1830.
+Approved, February 24, 1832.
