@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Andrew J. Jemison.
+granting a Pension to Joseph Greer.
 
-June 8, 1872.
+March 3, 1873.
 
-Payment to Andrew J. Jemison.
+That the Secretary of the Interior Pension to Joseph Greer.be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of Joseph Greer, late a private in company G, first West Virginia cavalry volunteers, from and after the passage of this act.
 
-That the proper accounting officers of the Treasury Department are hereby directed to pay to Andrew J. Jemison, late a private in company A, seventh regiment of Kansas cavalry, out of any moneys appropriated for the payment of bounty to volunteers, the amount of veteran bounty he would have received if he had not been discharged for disability occasioned by a wound received during the period of his first enlistment, but had continued to serve until the muster-out of his regiment.
+Pension to Joseph Greer.
 
-Approved, June 8, 1872.
+Approved, March 3, 1873.
