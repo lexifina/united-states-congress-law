@@ -1,25 +1,23 @@
 ## An Act
 
-for the accommodation of persons concerned in certain Fisheries therein mentioned.
+to provide an additional armament fur the protection if the seamen and commerce of the United Stales.
 
-March 16, 1802.
+Feb. 28, 1803.
 
-Collector of the customs at Edenton to permit the landing
+[Obsolete.]
 
-That from and after the passing of this act, it shall be lawful for the collector of the customs for 138 SEVENTH CONGRESS. Sess. I. Ch. 12. 1802. of salt at fisheries and other places in his district.the district of Edenton to permit any vessel having on board salt only, after due report and entry, and security given for the duties, to proceed under the inspection of an officer of the customs to any fishery, or other landing place within the district, (to be designated in the permit) and In other respects the usual regulations to be observed.Act of 1799, ch. 22, sec. 53, 56.Inspectors or other officers of the customs entitled to accommodations from the vessels.there discharge the same; subject, however, in all other respects, to the regulations, restrictions, penalties and provisions established by an act passed the second of March, in the year one thousand seven hundred and ninety-nine, intituled “An act to regulate the collection of duties on imports and tonnage.”
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That the President of thePresident authorized to put into service four vessels of sixteen guns each. United States be, and he hereby is authorized and empowered to cause to be built, or to be purchased (if the exigencies of the service shall require it) four vessels of war, to carry not exceeding sixteen guns each; to be armed, manned and fitted out for the protection of the seamen and commerce of the United States in the Mediterranean and adjacent seas, and for other purposes, as the public service may require.
 
-of salt at fisheries and other places in his district.
+President authorized to put into service four vessels of sixteen guns each.
 
-In other respects the usual regulations to be observed.
+And be it further enacted, That the sum of ninety-six thousandAppropriation for the above. dollars be, and hereby is, appropriated for the purpose aforesaid, out of any monies in the treasury of the United States, not otherwise appropriated.
 
-Act of 1799, ch. 22, sec. 53, 56.
+Appropriation for the above.
 
-Inspectors or other officers of the customs entitled to accommodations from the vessels.
+Be it further enacted, That the President, of the UnitedPresident authorized to put into service fifteen gun boats.Appropriation for the above. States be, and he is hereby authorized and empowered to cause to be built, a number not exceeding fifteen gun boats, to be armed, manned and fitted out, and employed for such purposes as in his opinion the public service may require ; and that a sum not exceeding fifty thousand dollars be, and hereby is appropriated for this purpose out of any monies in the treasury of the United States not otherwise appropriated.
 
-And be it further enacted, That every inspector or other officer of the customs, while performing duty on board any such vessel, elsewhere than in the port to which such officer may properly belong, shall be entitled to receive from the master, or commander thereof, such provisions and other accommodations (free from expense) as are usually supplied to passengers, or as the state and condition of the vessel will admit.
+President authorized to put into service fifteen gun boats.
 
-And to pecuniary compensations if more than fifteen days be spent therein.
+Appropriation for the above.
 
-And be it further enacted, That if by reason of the delivery of atty cargo of salt, in manner aforesaid, more than fifteen working days (computing from the date of entry) shall, in the whole, be spent therein, the wages or compensation of such inspector, or other officer of the customs who may be employed on board any vessel, in respect to which such term maybe so exceeded, shall, for every day of such excess, be paid by the master or owner; and until paid, it shall not be lawful for the collector to grant a clearance, or to permit such vessel to depart from the district.
-
-Approved, March 16, 1802.
+Approved, February 28, 1803.
