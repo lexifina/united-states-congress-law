@@ -1,27 +1,21 @@
 ## An Act
 
-to secure to the Officers and Men actually employed in the Western Department, or Department of Missouri, their Pay, Bounty, and Pension.
+to change the Times of holding the Circuit and District Courts of the United States in the several Districts in the Seventh Circuit.
 
-March 25, 1862.
+Feb. 21, 1863.
 
-Post, p. 623.
+That, instead of the times nowTerms of circuit and district courts in Ohio. fixed by law, the circuit and district courts of the United States for the several districts in the States composing the seventh judicial circuit shall hereafter be held as follows:—
 
-Pay to officers and men in the department of the West or of Missouri.
+Terms of circuit and district courts in Ohio.
 
-That the Secretary of War be, and he is hereby, authorized and required to allow and pay to the officers, non-commissioned officers, musicians, and privates who have been heretofore actually employed in the military service of the United States, whether mustered into actual service or not, where their services were Post, pp. 385, 824.accepted and actually employed by the generals who have been in command of the department of the West, or the department of the Missouri, the pay and bounty as in cases of regular enlistment.
+Ohio—At Cleveland, for the northern district of Ohio, on the first Tuesdays in the months of January, May, and September in each year. At Cincinnati, for the southern district of Ohio, on the first Tuesdays in the months of February, April, and October in each year.
 
-Post, pp. 385, 824.
+Michigan—At Detroit, for the district of Michigan, on the first TuesdaysMichigan.Provision for pending process.Post, p. 661. in June, November, and March in each year. And all recognizances, indictments, or other proceedings, civil and criminal, now pending in either of said courts, shall be entered and have day in court, and be heard and tried, according to the times of holding said courts as herein provided.
 
-Pensions.And be it further enacted, That the officers, non-commissioned officers, musicians, and privates so employed, who may have been wounded or incapacitated for service, shall be entitled to and receive the pension Proviso.allowed for such disability: Provided, That the length and character of their enlistment and service be such as to entitle them under existing laws to such pension.
+Michigan.
 
-Pensions.
+Provision for pending process.
 
-Proviso.
+Post, p. 661.
 
-Heirs of those killed, &c., to have bounty and pay.And be it further enacted, That the heirs of those killed in battle, or of those who may have died from wounds received while so in service, shall be entitled to receive the bounty and pay to which they would have been entitled had they been regularly mustered into service: Proviso.Provided, That the bounty and pay referred to in this act shall not be payable unless their term of enlistment and service be of such duration as to entitle them to receive the same, according to existing laws.
-
-Heirs of those killed, &c., to have bounty and pay.
-
-Proviso.
-
-Approved, March 25, 1862.
+Approved, February 21, 1863.
