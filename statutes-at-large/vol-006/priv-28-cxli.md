@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Robert B. Lewis.
+for the relief of William P. Duval.
 
-March 3, 1843.
+June 17, 1844.
 
-That the Secretary of the Treasury be, and he is hereby, directed to refund and pay to Robert B. Lewis, the sum ofPatent fees to be refunded. fifteen dollars, being the amount of money paid by him into the treasury of the United States, as fees, on the surrender by him of a patent, granted the twenty-sixth day of June, in the year of our Lord one thousand eight hundred and thirty-six, for the purpose of correction and re-issue; his application for a re-issue having been denied at the Patent Office, and he, thereby, having been deprived of the benefit of his said patent for the residue of the term remaining unexpired.
+That the proper accounting officers be, and they are hereby, directed to settle according to principles of equity and justice,His accounts as superintendent of Indian affairs in Florida, to be settled. under the direction of the Secretary of War, the account of William P. Duval, for his services and the disbursements made by him and expenses incurred as superintendent of Indian Affairs in the Territory of Florida; and that he be paid such sum of money as shall be found on such settlement to be due to him.
 
-Patent fees to be refunded.
+His accounts as superintendent of Indian affairs in Florida, to be settled.
 
-Approved, March 3, 1843.
+Approved, June 17, 1844.
