@@ -1,11 +1,11 @@
 ## An Act
 
-to regulate Elections in Washington and Idaho Territories.
+to readjust the western Boundary of Dakota Territory.
 
-May 9, 1872.
+Feb. 17, 1873.
 
-ThatTimes of elections in Washington and Idaho Territories. elections in the Territories of Washington and Idaho for delegates to the House of Representatives of the forty-third Congress, shall be held on the Tuesday following the first Monday of November, anno Domini eighteen hundred and seventy-two, and thereafter biennially on the Tuesday next following the first Monday in November; and all elective territorial, county, and precinct officers shall hereafter be elected at the times herein specified, unless otherwise provided by legislation subsequent hereto, in either of said Territories.
+Certain portion of Dakota Territory attached to Montana Territory.
 
-Times of elections in Washington and Idaho Territories.
+That all that portion of Dakota Territory lying west of the one hundred and eleventh meridian of longitude which, by an erroneous definition of the boundaries of said Territory by a former act of Congress, remains detached and distant from Dakota proper some two hundred miles, be, and the same is hereby, attached to the adjoining territory of Montana.
 
-Approved, May 9, 1872.
+Approved, February 17, 1873.
