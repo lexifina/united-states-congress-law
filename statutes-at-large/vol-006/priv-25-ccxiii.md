@@ -1,11 +1,11 @@
 ## An Act
 
-in favor of Lewis Hatch.
+for the relief of Thomas Todd.
 
-July 7, 1838.
+March 3, 1839.
 
-That the Secretary of War be, and he is hereby, directed to place the name of Lewis Hatch, of the state of New York,To be placed on pension roll. on the roll of revolutionary pensions, and to pay him twenty dollars per annum, during his natural life, commencing on the fourth day of March, eighteen hundred and thirty-one.
+That the Commissioner of the General Land Office be, and he is hereby, directed to issue a patent granting in feeLand patent to issue to him. simple to Thomas Todd, late a soldier in Captain Harris company of light dragoons, who enlisted for a period of during the war of eighteen 788 TWENTY-FIFTH CONGRESS. Sess. III. Ch. 214, 215, 216. 1839. hundred and twelve with Great Britain, or to his heirs, as the case may be, one quarter section of land, in conformity with such rules and regulations as have been prescribed for the issuing of patents for bounty lands due to the soldiers of said war.
 
-To be placed on pension roll.
+Land patent to issue to him.
 
-Approved, July 7, 1838.
+Approved, March 3, 1839.
