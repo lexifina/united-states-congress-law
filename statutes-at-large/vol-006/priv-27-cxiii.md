@@ -1,13 +1,11 @@
 ## An Act
 
-authorizing a patent to be issued to Bartholomew Pellerin, his heirs or assigns.
+for the relief of Samuel Lord.
 
-August 1, 1842.
+March 3, 1843.
 
-That the Commissioner of the General Land Office be, and he is hereby, authorized and required to issue a patent to BartholomewLand patent to be issued. Pellerin, or to his heirs and assigns, in right of widow Masmer or Asmard, for his claim to a tract of land situate at the bay of St. Louis, in the state of Mississippi, containing seventeen thousand and eighty-four superficial arpens, according to a survey of the same approved by Vincente Sebastien Pintado, on the thirtieth of January, eighteen hundred and ten, the same having been confirmed by the act of the third of March, eighteen hundred and nineteen: Provided, ThatProviso. the same shall only operate as a relinquishment of the right of the United States, and shall not affect the right of third persons.
+That Samuel Lord, of Charleston, South Carolina, be, and he is hereby, discharged from all further liability upon aConditionally discharged from further liability on a judgment. judgment obtained and now outstanding against him as surety on a custom-house bond, given to the United States, by Howe and Fitch, in eighteen hundred and eighteen, upon said Lord first paying, or securing to be paid, to the United States the sum of one thousand dollars; and that the Secretary of the Treasury be, and he is hereby, authorized and directed to execute a release to said Lord, for said judgment, upon his paying, or securing to be paid, in a satisfactory manner, the sum of one thousand dollars.
 
-Land patent to be issued.
+Conditionally discharged from further liability on a judgment.
 
-Proviso.
-
-Approved, August 1, 1842.
+Approved, March 3, 1843.
