@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to Catherine Crowell.
+granting a Pension to Anderson W. Scott.
 
-June 8, 1872.
+March 3, 1873.
 
-Pension to Catherine Crowell.
+That the Secretary of the Interior Pension to Anderson W. Scott.be, and he is hereby, authorized and directed to place upon the pension roll, subject to the provisions and limitations of the pension laws, the name of Anderson W. Scott, late a private in company A, one hundred and twenty-eighth regiment Indiana volunteers, at the rate of eight dollars per month, from the passage of this act.
 
-That the Secretary of the Interior be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of Catherine Crowell, widow of William Crowell, private in company G, eighteenth regiment Kentucky volunteers, and to pay her a private’s pension from the passage of this act.
+Pension to Anderson W. Scott.
 
-Approved, June 8, 1872.
+Approved, March 3, 1873.
