@@ -1,57 +1,39 @@
 ## An Act
 
-authorizing the President of the United States to accept and organize certain Volunteer Military Corps.
+authorizing a Loan for a sum not exceeding sixteen millions of dollars.
 
-Feb. 6, 1812.
+Feb. 8, 1813.
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, Repealed by act January 29, 1813, ch. 15, sec. 18.President may accept of the services of volunteer corps. That the President of the United States be, and he is hereby authorized to accept of any company or companies of volunteers, either of artillery, cavalry or infantry, who may associate and offer themselves for the service, not exceeding fifty thousand men; who shall be clothed, and in case of cavalry, furnished with horses at their own expense, and armed and equipped at the expense of the United States, after they shall be called into service; and whose commissioned officers shall be appointed in the manner prescribed by law in the several states and territories to which such companies shall Proviso.respectively belong: Provided, that where any company, battalion, regiment, brigade or division of militia, already organized, shall tender their voluntary service to the United States, such company, battalion, regiment, brigade or division, shall continue to be commanded by the officers holding commissions in the same, at the time of such tender; and any vacancy thereafter occurring, shall be filled in the mode pointed 1812, ch. 137.out by law in the state or territory wherein the said company, battalion, regiment, brigade or division, shall have been originally raised.
+President authorized to borrow, on the credit of the United States, a sum not exceeding sixteen millions of dollars.
 
-Repealed by act January 29, 1813, ch. 15, sec. 18.
+That the President of the United States be, and he is hereby authorized to borrow, on the credit of the United States, a sum not exceeding sixteen millions of dollars, to be applied, in addition to the monies now in the treasury, or which may be received from other sources, to defray any of the expenses which have been, or, during the present session of Congress, may be authorized by law, and for which appropriations have been, or, during the present Reimbursable in twelve years from the first of January, 1814.session of Congress, may be made by law: Provided, that no engagement nor contract shall be entered into, which shall preclude the United States from reimbursing any sum or sums thus borrowed, at any time after the expiration of twelve years, from the first day of January next: Sale of the certificates of stock a good execution of power to borrow.And it is hereby further declared, That it shall be deemed a good execution of the said power to borrow, for the President of the United States to cause to be sold the whole or any part of the certificates of stock issued for the sums to be borrowed by virtue of this act.
 
-President may accept of the services of volunteer corps.
+Reimbursable in twelve years from the first of January, 1814.
 
-Proviso.
+Sale of the certificates of stock a good execution of power to borrow.
 
-1812, ch. 137.
+President to cause to be laid before Congress an account of all the monies obtained by sale of certificates, &c.
 
-Services of volunteers, when and how long they may be required.
+And be it further enacted, That the President of the United States do cause to be laid before Congress, on the first Monday in February, eighteen hundred and fourteen, or as soon thereafter as Congress may be in session, an account of all the monies obtained by the sale of the certificates of stock, by virtue of the power given him by the preceding section, together with a statement of the rale at which the same may have been sold.
 
-And be it further enacted, That any company, battalion, regiment, brigade or division, thus offering itself for the service, shall be liable to be called upon to do military duty at any time the President of the United States shall judge proper, within two years after he shall have accepted the same; and shall be bound to continue in service for the term of twelve months after they shall have arrived at the place of Subject to the rules and regulations of war, when in service.rendezvous, unless sooner discharged; and when so called into service, and whilst remaining therein, shall be under the same rules and regulations, and be entitled to the same pay, rations, forage, and emoluments of every kind, bounty and clothing excepted, with the regular troops of Proviso.the United States: Provided, that in lieu of clothing, every non-commissioned officer and private in any company, who may thus offer themselves, shall be entitled, when called into service, to receive in money a sum equal to the cost of the clothing of a non-commissioned officer or private (as the case may be) in the regular troops of the United States.
+Secretary of the Treasury, with the approbation of the President, to employ agents to obtain subscriptions to the loan.
 
-Subject to the rules and regulations of war, when in service.
+And be it further enacted, That the Secretary of the Treasury be, and he is hereby authorized to employ, with the approbation of the President of the United States, an agent or agents, for the purpose of obtaining subscriptions to the loan authorized by this act, or of selling any part of the stock created by virtue thereof. A commission not exceeding one quarter of one per cent, on the amount thus sold, or for which subscriptions shall have been thus obtained, may, by the Secretary of the Treasury, be allowed to such agent or agents; and a sum 799 TWELFTH CONGRESS. Sess. II. Ch. 22. 1813. not exceeding forty thousand dollars, to be paid out of any monies inCommission to agents.Forty thousand dollars appropriated to pay commissions and defray other expenses. the treasury not otherwise appropriated, is hereby appropriated for paying the amount of such commission or commissions, as may be thus allowed, and also for defraying the expenses of printing and issuing the subscription certificates and certificates of stock and other expenses incident to the receiving of subscriptions, and completing the loan authorized by this act.
 
-Proviso.
+Commission to agents.
 
-And be it further enacted, That the President of the United StatesPresident authorized to organize the volunteer companies into battalions, &c. &c.When.In the mean time they are not exempt from militia duty. be, and he hereby is authorized, to organize the companies so tendering their service as aforesaid, into battalions, squadrons, regiments, brigades and divisions, as soon as the number of volunteers shall render such organization, in his judgment, expedient: but, until called into actual service, such companies are not to be considered as exempt from the performance of militia duty, as is required by law, in like manner as before the passage of this act.
+Forty thousand dollars appropriated to pay commissions and defray other expenses.
 
-President authorized to organize the volunteer companies into battalions, &c. &c.
+And be it further enacted, That so much of the funds constitutingSurplus funds of the annual appropriation of eight millions of dollars for the payment of the public debt, pledged for the redemption of the present loan. the annual appropriation of eight millions of dollars, for the payment of the principal and interest of the public debt of the United States, as may be wanted for that purpose, after satisfying the sums necessary for the payment of the interest, and such part of the principal of said debt, as the United States are now pledged annually to pay or reimburse, is hereby pledged and appropriated for the payment of the interest, and for the reimbursement of the principal of the stock which may be created by virtue of this act: it shall accordingly be the duty of the commissioners of the sinking fund, to cause to be applied and paidCommissioners of the sinking fund to act accordingly. out of the said fund yearly, such sum and sums as may be annually wanted to discharge the interest accruing on the said stock, and to reimburse the principal as the same shall become due, and may be discharged in conformity with the terms of the loan: and they are further authorized to apply, from time to time, such sum or sums, out of the said fund, as they may think proper, towards redeeming by purchase, and at a price nut above par, the principal of the said stock, or any part thereof.The faith of the U. States pledged to establish sufficient revenues to make up deficiencies.Banks in the District of Columbia authorized to lend money under this act. And the faith of the United States is hereby pledged, to establish sufficient revenues for making up any deficiency that may hereafter take place in the funds hereby appropriated for paying the said interest, and principal sums, or any of them, in manner aforesaid.
 
-When.
+Surplus funds of the annual appropriation of eight millions of dollars for the payment of the public debt, pledged for the redemption of the present loan.
 
-In the mean time they are not exempt from militia duty.
+Commissioners of the sinking fund to act accordingly.
 
-And be it further enacted, That in case any volunteer abovePresident authorized to have the volunteers compensated for certain injuries and losses. mentioned, while in actual service, shall sustain any damage, by injury done to his horse, or such other equipment as shall have been furnished at his own expense, or by loss of the same, without any fault or negligence on his part, a reasonable sum, to be ascertained in such manner as the President of the United States may direct, shall be allowed and paid to such volunteer, for each and every such loss or damage.
+The faith of the U. States pledged to establish sufficient revenues to make up deficiencies.
 
-President authorized to have the volunteers compensated for certain injuries and losses.
+Banks in the District of Columbia authorized to lend money under this act.
 
-And be it further enacted, That if any officer, non-commissionedVolunteers may be placed on pension list in certain cases. officer, musician or private, shall be disabled by wounds or otherwise, while in the line of his duty in public service, he shall be placed on the list of invalid pensioners of the United States, at such rate of pension, and under such regulations as are, or may be directed by law: Provided always, that the compensation to be allowed for such wounds or disabilities,Proportionable rates of pension. to a commissioned officer, shall not exceed, for the highest rate of disability, half the monthly pay of such officer, at the time of bis being wounded or disabled, and that no officer shall receive more than the half pay of a lieutenant-colonel: and that the rate of pension to non-commissioned officers, musicians and privates, shall not exceed five dollars per month: And provided also, that all inferior disabilities shall entitle theProviso. person so disabled to receive an allowance proportionate to the highest disability.
+And be it further enacted, That it shall be lawful for any of the banks in the district of Columbia, to lend any part of the sum authorized to be borrowed by virtue of this act, any thing in any of their charters of incorporation to the contrary notwithstanding.
 
-Volunteers may be placed on pension list in certain cases.
-
-Proportionable rates of pension.
-
-Proviso.
-
-And be it further enacted, That the heirs and representativesHeirs and representatives of volunteers entitled to land. of any non-commissioned officer or soldier, who may be killed in action, or die in the actual service of the United States, shall be entitled to receive one hundred and sixty acres of land; to be designated, surveyed and laid off at the public expense, in such manner, and upon such terms and conditions as may be provided by law.
-
-Heirs and representatives of volunteers entitled to land.
-
-And be it further enacted, That upon the discharge of anyVolunteers, upon being discharged entitled to personal equipments of muskets, &c. non-commissioned officer or soldier, who shall have been accepted under the provisions of this act, and shall have been in actual service for a period not less than one month, and shall have obtained from the commanding officer of his company, battalion or regiment, a certificate that he had faithfully performed his duty while in service, such non-commissioned officer or soldier, if attached to the artillery or infantry, shall be presented with a musket, bayonet, and other persona] equipments; or, if attached to the cavalry, with the sabre and pistols furnished him by the United States, as a public testimonial of the promptitude and zeal with which he shall have volunteered in support of the rights and honour of the country.
-
-Volunteers, upon being discharged entitled to personal equipments of muskets, &c.
-
-And be it further enacted, That the sum of one million ofAppropriation. dollars be appropriated to defray the expenses which may be incurred under the provisions of this act, to be paid out of any money in the treasury not otherwise appropriated.
-
-Appropriation.
-
-Approved, February 6, 1812.
+Approved, February 8, 1813.
