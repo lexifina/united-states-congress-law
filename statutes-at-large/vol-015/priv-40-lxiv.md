@@ -1,11 +1,13 @@
 ## An Act
 
-granting a Pension to Caroline E. Thomas.
+granting a Pension to Mrs. Susan Carson.
 
-June 19, 1868.
+March 1, 1869.
 
-That the Secretary of the InteriorPension to Caroline E. Thomas. is hereby authorized and directed to place the name of Caroline E. Thomas on the pension roll, and allow and pay her a pension at the rate of eight dollars per month from and after the passage of this act.
+That the Secretary of the InteriorPension to Mrs. Susan Carson. be, and he is hereby, directed to place the name of Mrs. Susan Carson, of Cottonwood Grove, Bond county, Illinois, widow of Robert G. Carson, deceased, on the pension roll, and that he pay her a pension, at the rate of eight dollars per month, during her widowhood, commencing on the second day of February, eighteen hundred and sixty-three, the date of her husband’s death. This act shall entitle the said Susan Carson to the1866, ch. 235, § 2. Vol. xiv. p. 230. benefit of the second section of the act approved July twenty-fifth, eighteen hundred and sixty-six, in regard to the minor children of deceased soldiers, to wit: for the following-named children : Frances A., born September first, eighteen hundred and fifty-four; John A., born May twenty-second, eighteen hundred and fifty-six; Kansas A., born July twenty-fifth, eighteen hundred and fifty-eight; Louisa C., born December sixth, eighteen hundred and fifty-nine ; and Sarah J., born November fourth, eighteen hundred and sixty-one, as would entitle her to the benefit of said section.
 
-Pension to Caroline E. Thomas.
+Pension to Mrs. Susan Carson.
 
-Approved, June 19, 1868.
+1866, ch. 235, § 2. Vol. xiv. p. 230.
+
+Approved, March 1, 1869.
