@@ -1,13 +1,11 @@
 ## An Act
 
-for the relief of the heirs of Lieutenant-Colonel Richard Campbell.
+for the relief of George Innes.
 
-July 7, 1838.
+March 3, 1839.
 
-That the proper accounting officers of the treasuryTo be paid the amount of seven years’ half pay of n lieutenant-colonel. be, and they are hereby, required to pay to the heirs of Richard Campbell, a lieutenant-colonel in the Virginia continental line of the army of the revolution, killed in the service of the United States at the battle of the Eutaw Springs, the aggregate amount of seven years’ half pay of a lieutenant-colonel of infantry, to be paid out of any money in the treasury not otherwise appropriated: Provided, however. That theProviso. amount paid the widow of said Campbell by the state of Virginia on account of the said half pay, being three years three months and twenty-five days, be first deducted, and no interest allowed.
+That the Secretary of the Treasury be, and he is hereby,Payment for services as deputy inspector. authorized to pay to George Innes, out of any money in the treasury not otherwise appropriated, the sum of five hundred and forty-eight dollars and thirty cents, being in full for his compensation for services rendered by him as deputy inspector of the revenue in the port of New York, from July, eighteen hundred and twenty-two, to August, eighteen hundred and twenty-three, both inclusive.
 
-To be paid the amount of seven years’ half pay of n lieutenant-colonel.
+Payment for services as deputy inspector.
 
-Proviso.
-
-Approved, July 7, 1838.
+Approved, March 3, 1839.
