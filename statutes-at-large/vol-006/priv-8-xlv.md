@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Moses Young.
+for the relief of Richard Taylor.
 
-March 26, 1804.
+March 3, 1805.
 
-That the accounting officers of the Treasury be authorized and directed to liquidate the accounts of Moses Young, forTo be paid for services as agent of claims at Madrid. services rendered the United States, as agent of claims at Madrid, from the date of his appointment by Mr. Humphreys, then minister of the United States at the court of Spain, until the time he ceased to act as the private secretary of that minister, at and after the rate of two thousand dollars per annum; Provided, That he produce to the accounting officers of the Treasury, a certificate from Mr. Humphreys, that he received no pay or emolument from individuals for said services.
+That Richard Taylor, of Kentucky, who was A pension as a spy.employed in the service of the United States, as an escort, spy and guide, at the daily pay of one dollar and twenty-five cents, during hostilities with certain Indians, in the year one thousand seven hundred and ninety-two, and was disabled by being wounded while in such service, shall be placed on the list of invalid pensioners of the United States, at the rate of twenty dollars per month, to commence on the first day of January, in the present year, in lieu of his present rate of pension.
 
-To be paid for services as agent of claims at Madrid.
+A pension as a spy.
 
-Approved, March 26, 1804.
+Approved, March 3, 1805.
