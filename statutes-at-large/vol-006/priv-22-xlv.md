@@ -1,13 +1,15 @@
 ## An Act
 
-for the relief of Anthony Foreman, John G. Ross, Cherokee delegation.
+for the relief of Abraham Adams.
 
-March 15, 1832.
+Feb. 20, 1833.
 
-Value of slaves taken from A. Foreman to be ascertained and paid.
+That it shall be lawful for Abraham Adams, of the state of Alabama, to surrender to the United States, at the land Certificate of land purchase to be surrendered. office at Cahawba, in said state, the certificate of purchase which he holds for the west half of the north-west quarter of section thirteen, township twelve, and range seventeen, in the said district of Cahawba, and which tract of land was entered and paid for by the said Adams, in May, one thousand eight hundred and thirty-one, by mistake, he, the said Adams, intending to have entered the corresponding tract, in township eleven, upon which he then and still resides.
 
-That the Secretary of War be directed to ascertain what was the value of three slaves, in the month of December, one thousand eight hundred and thirteen, which were taken from Anthony Foreman, a Cherokee, by James S. Cunningham, in violation of the act of thirtieth of March, one thousand eight hundred and two, entitled, Act of March 30, 1802, ch. 13.“An act to regulate trade and intercourse with the Indian tribes, and to preserve peace on the frontiers,” and have not been restored or paid for; and that the amount so ascertained, be paid by the Secretary of the Treasury, out of any money not otherwise appropriated, on the requisition of the Secretary of War in favor of the representative of said Anthony Foreman, or to such person as shall be, or now is, authorized by the said representative, by such power as is, or has been, usually required at the war department, when money has been paid to an individual claimant of the Cherokee nation.
+Certificate of land purchase to be surrendered.
 
-Act of March 30, 1802, ch. 13.
+And be it further enacted, That the register and receiver Authorized to enter land, &c. for the said district shall permit the said Abraham Adams to enter, upon the same terms on which the entry aforesaid was made, the west half of the north-west quarter of section thirteen, township eleven, range seventeen, and issue to him a certificate therefor, and apply the money paid under the former entry, to the payments of the land herein author-536TWENTY-SECOND CONGRESS. Sess. II. Ch. 46, 47, 48, 49, 50. 1833.ized to be entered, and in case said west half of the north-west quarter of section thirteen, township eleven, range seventeen, shall have been entered, the register, upon the surrender of the original certificate of purchase, shall issue to said Adams a certificate, or scrip, for the amount paid, which shall be received in payment of any other lands within said district, now subject to private entry.
 
-Approved, March 15, 1832.
+Authorized to enter land, &c.
+
+Approved, February 20, 1833.
