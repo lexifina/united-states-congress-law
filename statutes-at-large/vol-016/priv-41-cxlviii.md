@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Mary A. Coolidge.
+for the Relief of Alexander J. McMillen, late Lieutenant of Company F, ninth Regiment Minnesota Volunteer Infantry.
 
-June 21, 1870.
+March 3, 1871.
 
-That the Secretary of the TreasuryNew bonds to be issued to Mary A. Coolidge, in lieu of those lost, if, &c. be, and he is hereby, authorized to issue four new bonds for one hundred dollars each, with coupons attached from and including the coupons of July first, eighteen hundred and sixty-four, to Mary A. Coolidge, of Augusta, Maine, in lieu of her five-twenty coupon bonds of a like amount of the second series, and numbered forty-five thousand four hundred [and] eighty-nine, forty-five thousand four hundred [and] ninety, forty-five thousand four hundred [and] ninety-one, and forty-five thousand four hundred [and] ninety-two, respectively, destroyed by fire: Provided, That before issuing said new bonds the Secretary of the Treasury shall require a sufficient bond of indemnity securing the government against the presentation of the bonds alleged to be destroyed.
+That the proper accountingAllowance to Alexander J. McMillen, in settlement of account. officers of the United States be, and they are hereby, directed, in settlement with Alexander J. McMillen, late lieutenant company F, ninth regiment Minnesota volunteer infantry, to allow him the pay and allowances of a second lieutenant of infantry for the full period of time during which he performed the duties and bore the responsibilities of a second lieutenant in said company.
 
-New bonds to be issued to Mary A. Coolidge, in lieu of those lost, if, &c.
+Allowance to Alexander J. McMillen, in settlement of account.
 
-Approved, June 21, 1870.
+Approved, March 3, 1871.
