@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of R. Nelson Gere.
+to remove the Disabilities of A. B. Hardcastle, of Mississippi.
 
-April 26, 1872.
+Feb. 8, 1873.
 
-Contract with R. Nelson Gere to be cancelled.
+Disabilities removed from A. B. Hardcastle.
 
-That the Secretary of War be, and he is hereby, authorized to cancel the contract entered into by R. Nelson Gere, of the city of Syracuse, New York, in the year eighteen hundred and seventy-one, for building a breakwater in the harbor of Oswego, in said State of New York, and to release said Gere therefrom.
+That all disabilities imposed by reason of the third section of the fourteenth amendment of the Constitution of the United States of America upon A. B. Hardcastle, of the county of Munro, in the State of Mississippi, by reason of his participation in the late rebellion, be, and the same are hereby, removed.
 
-Approved, April 26, 1872.
+Approved, February 8, 1873.
