@@ -1,47 +1,31 @@
 ## An Act
 
-authorizing the Submission of the Constitutions of Virginia, Mississippi, and Texas, to a Vote of the People, and authorizing the Election of State Officers, provided by the said Constitutions, and Members of Congress.
+for the temporary Relief of the poor and destitute People in the District of Columbia.
 
-April 10, 1869.
+Feb. 15, 1870.
 
-Procl. No. 2.
+Secretary of War to relieve temporarily the poor of Washington and Georgetown.
 
-Post, p. 1125.
+Appropriation.
 
-The President may submit the constitution of Virginia to a vote of the people of that State.
+That the Secretary of War be, and he is hereby, instructed to make such orders as may be necessary for the temporary relief, in cases of absolute necessity, of the poor of the cities of Washington and Georgetown until otherwise ordered by the President of the United States ; and that the amount thus to be expended shall not exceed the sum of thirty thousand dollars; which sum is hereby appropriated for that purpose out of any money in the treasury not otherwise appropriated: Provided, That relief shall be afforded byRelief to be given only upon recommendation of, &c. the Secretary of War under this resolution only upon the recommendation of the Washington Association for the Improvement of the Condition of the Poor, or the National Freedmen’s Relief Association, or the Industrial Horae School. That the Secretary of War may agree with the benevolentSecretary of War may make agreements to furnish necessary supplies; associations aforesaid, or with other persons, to furnish the supplies necessary to carry this act into effect, whenever, in his opinion, the same can be furnished at a cheaper rate than the same can be done otherwise.
 
-That the President of the United States, at such time as he may deem best for the public interest, may submit the constitution which was framed by the convention which met in Richmond, Virginia, on Tuesday, the third day of December, one thousand eight hundred and sixty-seven, to the voters of said State, registered at the date of said submission, for ratification or rejection ; and Separate vote for particular provisions.may also submit to a separate vote such provisions of said constitution as he may deem best, such vote to be taken either upon each of the said41FORTY-FIRST CONGRESS. Sess. I. Ch. 17, 18. 1809. provisions alone, or in connection with the other portions of said constitution, as the President may direct.
+Relief to be given only upon recommendation of, &c.
 
-Separate vote for particular provisions.
+Secretary of War may make agreements to furnish necessary supplies;
 
-And be it further enacted, That at the same election the votersState officers and members of Congress may be chosen at same election. of said State may vote for and elect members of the general assembly of said State, and all the officers of said State provided for by the said constitution, and members of Congress; and the officer commanding the district of Virginia shall cause the lists of registered voters of said StateLists of voters, registrars, &c. to be revised, enlarged, and corrected prior to such election, according to law, and for that purpose may appoint such registrars as he may deem necessary. And said elections shall be held and returns thereof made inElections and returns. the manner provided by the acts of Congress commonly called the reconstruction acts.
+And be it further enacted, That the Secretary of War be, andmay furnish condemned clothing, &c. he is hereby, authorized to furnish, upon the recommendation of the Washington Association for the Improvement of the Condition of the Poor, or the National Freedmen’s Relief Association, or the Industrial Home School, condemned clothing and other articles, not suited for army purposes, for distribution by them among the poor and destitute in the District of Columbia, not to exceed ten thousand dollars, and the personsLabor and materials to be provided as far as practicable. charged with the expenditure of the aforesaid appropriation shall, so far as may be practicable, provide labor and materials for labor, so as to promote and improve the condition of the poor.
 
-State officers and members of Congress may be chosen at same election.
+may furnish condemned clothing, &c.
 
-Lists of voters, registrars, &c.
+Labor and materials to be provided as far as practicable.
 
-Elections and returns.
+And be it further enacted, That the use of the buildings in JudiciaryUse of certain buildings in Judiciary Square. Square, occupied as storehouses by the medical department of the army, be granted, until otherwise ordered by the President, to the Women’s Christian Association of Washington, for the purpose of enabling said association to give employment to indigent women.
 
-And be it further enacted, That the President of the UnitedSimilar provisions for Texas. States may in like manner submit the constitution of Texas to the voters of said State at such time and in such manner as he may direct, either the entire constitution, or separate provisions of the same, as provided in the first section of this act, to a separate vote ; and at the same election the voters may vote for and elect the members of the legislature and allNo election in Texas until the President directs. the State officers provided for in said constitution, and members of Congress : Provided, also, That no election shall be held in said State of Texas for any purpose until the President so directs.
+Use of certain buildings in Judiciary Square.
 
-Similar provisions for Texas.
+And be it further enacted, That the parties hereinbefore namedReport to Congress. to whom the distribution of the said fund is intrusted shall make report to Congress on the first Monday in December next of their action, when the sum hereby appropriated shall have been expended.
 
-No election in Texas until the President directs.
+Report to Congress.
 
-And be it further enacted, That the President of the UnitedSimilar provisions for Mississippi. States may in like manner resubmit the constitution of Mississippi to the voters of said State at such time and in such manner as he may direct, either the entire constitution, or separate provisions of the same, as provided in the first section of this act, to a separate vote; and at the same election the voters may vote for and elect the members of the legislature and all the State officers provided for in said constitution, and members of Congress.
-
-Similar provisions for Mississippi.
-
-And be it further enacted, That if either of said constitutionsIf constitution of either State is ratified, legislature to meet when. shall be ratified at such election, the legislature of the State so ratifying, elected as provided for in this act, shall assemble at the capital of said State on the fourth Tuesday after the official promulgation of such ratification by the military officer commanding in said State.
-
-If constitution of either State is ratified, legislature to meet when.
-
-And be it further enacted, That before the States of Virginia,Fifteenth article of amendment to the Constitution to be ratified by each State before it is admitted to representation in Congress. Mississippi, and Texas shall be admitted to representation in Congress, their several legislatures, which may be hereafter lawfully organized, shall ratify the fifteenth article, which has been proposed by Congress to the several States as an amendment to the Constitution of the United States.
-
-Fifteenth article of amendment to the Constitution to be ratified by each State before it is admitted to representation in Congress.
-
-And be it further enacted, That the proceedings in any of saidProceedings to be approved by Congress. States shall not be deemed final or operate as a complete restoration thereof until their action, respectively, shall be approved by Congress.
-
-Proceedings to be approved by Congress.
-
-Approved, April 10, 1869.
+Approved, February 15, 1870.
