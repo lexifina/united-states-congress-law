@@ -1,19 +1,19 @@
 ## An Act
 
-to provide for the apprehension and delivery of deserters from certain foreign vessels in the ports of the United States.
+for the relief of the citizens of Shawneetown.(a)(a) An act concerning Shawneetown, vol. iii, p. 113. Instalments due on certain lots in Shawneetown remitted, vol. iii, p. 778.
 
-March 2, 1829.
+March 2, 1831.
 
-On applica- of consul or vice-consul of nation entitled to the privilege,
+[Obsolete.]
 
-That on application of a consul or vice-consul of any foreign government, having a treaty with the United States, stipulating for the restoration of seamen deserting, made 360 TWENTIETH CONGRESS. Sess. II. Ch. 42, 43. 1829. seamen deserting to be arrested and delivered up.in writing, stating that the person therein named has deserted from a vessel of any such government while in any port of the United States, and on proof by the exhibition of the register of the vessel, ship’s roll, or other official document, that the person named belonged, at the time of desertion, to the crew of said vessel, it shall be the duty of any court, judge, justice, or other magistrate, having competent power, to issue warrants to cause the said person to be arrested for examination; and if, on examination, the facts stated are found to be true, the person arrested, not being a citizen of the United States, shall be delivered up to the said consul or vice-consul, to be sent back to the dominions of any such government, or, on the request, and at the expense, of the said consul or Or detained.vice-consul, shall be detained until the consul or vice-consul finds an opportunity to send him back to the dominions of any such government: Proviso: detention not to be longer than two months.Proviso: this act not to release seaman from custody as an offender against laws of United States.Provided nevertheless, That no person shall be detained more than two months after his arrest; but at the end of that time shall be set at liberty, and shall not be again molested for the same cause: And provided, further, That if any such deserter shall be found to have committed any crime or offence, his surrender may be delayed until the tribunal before which the case shall be depending, or may be cognisable, shall have pronounced its sentence, and such sentence shall have been carried into effect.
+That it shall and may be lawful for any purchaser, the assignee or legal representative of any purchaser,452TWENTY-FIRST CONGRESS. Sess. II. Ch. 42, 55. 1831. Certain purchasers entitled to re-enter certain lots.of any in or out-lot or lots in the town of Shawneetown in the state of Illinois, which lot or lots may have reverted for lire non-payment of the purchase money, to re-enter the same lot or lots which may have so reverted, with the register and receiver of the district of Shawneetown, at any time within six months after the passage of this act, upon the following Conditions.terms and conditions, to wit: by paying, in addition to what has heretofore been paid upon each in-lot, five dollars, and upon each out-lot, one dollar and twenty-five cents per acre.
 
-seamen deserting to be arrested and delivered up.
+Certain purchasers entitled to re-enter certain lots.
 
-Or detained.
+Conditions.
 
-Proviso: detention not to be longer than two months.
+Grant to trustees, of all vacant grounds, &c.And be it further enacted, That there be, and hereby is, granted to the trustees of the town of Shawneetown, and their successors in office, for ever, in trust, to sell, or otherwise dispose of, for the purpose of graduating and paving the river bank within the limits of said town, ail the vacant ground not necessary for streets, all the in or out-lots within the bounds of said town, which remain unsold, and all such as may remain unsold under the provisions of the first section of this act; this act to be carried into effect under the direction of the commissioner of the general land office.
 
-Proviso: this act not to release seaman from custody as an offender against laws of United States.
+Grant to trustees, of all vacant grounds, &c.
 
-Approved, March 2, 1829.
+Approved, March 2, 1831.
