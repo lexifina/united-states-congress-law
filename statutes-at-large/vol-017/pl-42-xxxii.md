@@ -1,15 +1,11 @@
 ## An Act
 
-amending the Act approved July twenty-seventh, eighteen hundred and sixty-eight, entitled “An Act relating to Pensions.”
+to release to the State of Indiana the Lands known as the Bed of Beaver Lake, in Newton County, in said State.
 
-March 5, 1872.
+Jan. 11, 1873.
 
-That1868, ch. 264, § 2.Vol. xv. p. 235.Pensions may be granted for wounds received, &c., at any naval station. the second section of the act of Congress approved July twenty-seventh, eighteen hundred and sixty-eight, entitled “An act relating to pensions,” be amended by inserting after the word “commission,” in said section, the words “or was at some naval station.”
+Certain lands in Newton county, Indiana, released to that State.
 
-1868, ch. 264, § 2.
+That the lands in Newton county in the State of Indiana, known as the bed of Beaver Lake, the same having been drained and reclaimed at the expense of the State of Indiana and its assignees be, and the same are hereby, released and quit-claimed to the State of Indiana.
 
-Vol. xv. p. 235.
-
-Pensions may be granted for wounds received, &c., at any naval station.
-
-Approved, March 5, 1872.
+Approved, January 11, 1873.
