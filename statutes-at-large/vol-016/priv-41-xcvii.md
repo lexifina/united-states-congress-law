@@ -1,11 +1,11 @@
 ## An Act
 
-making an Appropriation to satisfy a Judgment obtained against Grenville M. Dodge, late an Officer of the United States, and others, for Acts done by them in the Line of their Duty.
+granting a Pension to Josephine Donahue.
 
-May 6, 1870.
+Feb. 27, 1871.
 
-That the sum of five thousandAppropriation to satisfy judgment against Grenville M. Dodge and others. dollars, or as much thereof as may be necessary, is hereby appropriated, out of any money in the treasury not otherwise appropriated, to enable the Secretary of War to satisfy a judgment obtained against Grenville M. Dodge, late an officer of the United States, and others, for acts done by them in the line of their duty, under orders from their superior officers, and to defray the costs of defending the suits at law in which such judgment was recovered.
+That the Secretary of thePension to Josephine Donahue. Interior be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of Josephine Donahue, widow of George Donahue, late a private in company D, of the eleventh Massachusetts regiment, at the rate of eight dollars per month, to commence from and after the passage of this act, and to continue during widowhood.
 
-Appropriation to satisfy judgment against Grenville M. Dodge and others.
+Pension to Josephine Donahue.
 
-Approved, May 6, 1870.
+Approved, February 27, 1871.
