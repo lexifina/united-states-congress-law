@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of John Moore.
+for the relief of Abiel Roads and others, owners, and the officers and crew, of the schooner Mary, of Marblehead, in the state of Massachusetts.
 
-March 3, 1835.
+May 14, 1836.
 
-To be placed on pension roll. That the Secretary of War be, and he is hereby, authorized, empowered, and directed to inscribe the name of John Moore, who was disabled in the service of the United States, while a private in the volunteer militia of the state of New York, on the invalid pension roll of the United States, at the rate of four dollars per month, to commence from the twelfth day of November, eighteen hundred and thirty-two; which said sum of four dollars per month shall be paid to said John Moore for and during his natural life, at such times and in such manner as other pensioners of the United States are paid.
+That the Collector of the Customs for Marblehead, in the state of Massachusetts, is hereby authorized to pay to theAllowance to fishing schooner lost at sea. owners, master, and crew, of the schooner Mary, of Marblehead, of forty tons burden, which was lost going on a fishing voyage, on the fifteenth day of June, eighteen hundred and thirty-two, the same said vessel would have been entitled to receive as a bounty or drawback, if she had been actually at sea during the full time required by law to en-title her to said bounty.
 
-To be placed on pension roll.
+Allowance to fishing schooner lost at sea.
 
-Approved, March 3, 1835.
+Approved, May 14, 1836.
