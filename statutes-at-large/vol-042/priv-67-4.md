@@ -1,17 +1,17 @@
 ## An Act
 
-For the relief of J. Irving Brooks.
+For the relief of Leo Balsam.
 
-November 28, 1922.
+December 14, 1922.
 
-[H. R. 367.]
+[H. R. 6251.]
 
-[Private, No. 148.]
+[Private, No. 150.]
 
-That the Secretary of the J. Irving Brooks.Payment to.Treasury be, and he is hereby, authorized and directed to pay, out of any money in the Treasury of the United States not otherwise appropriated, to J. Irving Brooks, of Essex County, Virginia, the sum of $35, in full compensation for damages done to an automobile of the said J. Irving Brooks, caused by negligence on the part of the employees of the United States in the operation of a mail truck owned and operated by the United States Government on December 30, 1919.
+That the Secretary of the Leo Balsam. Payment to.Treasury be, and he is hereby, authorized and directed to pay, out of any money in the Treasury of the United States not otherwise appropriated, to Leo Balsam, of Plattsburg, New York, the sum of $1,282.50, in full compensation for repair at contract price of nine hundred and fifty pairs of shoes destroyed by fire when the gymnasium at Plattsburg Barracks, New York, was destroyed on November 28, 1917.
 
-J. Irving Brooks.
+Leo Balsam.
 
 Payment to.
 
-Approved, November 28, 1922.
+Approved, December 14, 1922.
