@@ -1,11 +1,13 @@
 ## An Act
 
-for the relief of Robertson and Barnwell.
+for the relief of the children of Charles Comb and Marguerite Laviolet, his wife.
 
-Jan. 19, 1832.
+Jan. 14, 1833.
 
-That the Secretary of the Treasury be, and he hereby is, authorized to pay, out of any money in the treasury not otherwiseCertain duties refunded. appropriated, to the firm of Robertson and Barnwell, of the city 471 472 TWENTY-SECOND CONGRESS. Sess. I. Ch. 5, 6, 7, 8. 1832. of Mobile, eight hundred and sixty-four dollars, being the amount of duties paid by them upon certain barrels of Spanish playing cards, by them imported into the port of Mobile, and thence re-exported to Mexico.
+That the children of Land title confirmed. Charles Comb and Marguerite Laviolet, be, and they are hereby, confirmed in their title to a tract of land of six hundred and forty acres, situated in the county of Attakapas, state of Louisiana, to be located in such manner as to embrace the improvements made by Louis Doze and Marguerite Laviolet, his wife, in their life-time: Provided, That Proviso. this act shall be considered only as a relinquishment of title on the part of the United States, and not to affect the rights of third persons.
 
-Certain duties refunded.
+Land title confirmed.
 
-Approved, January 19, 1832.
+Proviso.
+
+Approved, January 14, 1833.
