@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Jonathan Jessup, Postmaster at York, Pennsylvania.
+granting a Pension to Bridget Hayes.
 
-June 25, 1868.
+March 1, 1869.
 
-That the Auditor of the TreasuryAllowance to Jonathan Jessup in settlement of accounts. for the Post-Office Department be, and he is hereby, authorized to allow Jonathan Jessup, of York, Pennsylvania, the sum of thirteen hundred and seven dollars and thirty-six cents, in the auditing of his accounts for the fiscal year of eighteen hundred and sixty-seven.
+That the Secretary of the InteriorPension to Bridget Hayes. be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of Bridget Hayes, mother of James Hayes, late a private in company D, twentieth regiment of Massachusetts volunteers, commencing February seventeenth, eighteen hundred and sixty-five.
 
-Allowance to Jonathan Jessup in settlement of accounts.
+Pension to Bridget Hayes.
 
-Approved, June 25, 1868.
+Approved, March 1, 1869.
