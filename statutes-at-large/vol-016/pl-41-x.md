@@ -1,33 +1,35 @@
 ## An Act
 
-to amend “An Act regulating the Tenure of certain civil Offices.”
+to admit the State of Virginia to Representation in the Congress of the United States.
 
-April 5, 1869.
+Jan. 26, 1870.
 
-1867, ch. 154.
+Preamble.
 
-Vol. xiv. p. 430.
+Virginia declared entitled to representation in Congress.
 
-First and second sections of the act of 1867, ch. 154, repealed.
+Members of State legislature and State officials to take one of two oaths before, &c.
 
-That the first and second sections of an act entitled “An act regulating the tenure of certain civil offices,” passed March two, eighteen hundred and sixty-seven, be, and the same are hereby, repealed; and in lieu of said repealed sections the following are hereby enacted:
+Oaths, form of;
 
-Persons holding civil offices, by consent of Senate, to hold for the term of their appointment, unless, &c.That every person holding any civil office to which he has been or hereafter may be appointed by and with the advice and consent of the Senate, and who shall have become duly qualified to act therein, shall be entitled to hold such office during the term for which he shall have been appointed, unless sooner removed by and with the advice and consent of the Senate, or by the appointment, with the like advice and consent, of a successor in his place, except as herein otherwise provided.
+That the said State of Virginia is entitled to representation in the Congress of the United States: Provided, That before any member of the legislature of said State shall take or resume his seat, or any officer of said State shall enter upon the duties of his office, he shall take, and subscribe, and file in the office of the secretary of state of Virginia, for permanent preservation, an oath in the form following: “I, __________ __________, do solemnly swear that I have never taken an oath as a member of Congress, or as an officer of the United States, or as a member of any State legislature, or as an executive or judicial officer of any State, to support the Constitution of the [Oath to include affirmation, ch. 12, p. 63.]United States, and afterward engaged in insurrection or rebellion against the same, or given aid or comfort to the enemies thereof, so help me God”; or such person shall in like manner take, subscribe, and file the following oath : “I, __________ __________, do solemnly swear that I have, by act of Congress of the United States, been relieved from the disabilities imposed upon me by the fourteenth amendment of the Constitution of the United before whom to be taken.States, so help me God”; which oaths shall be taken before and certified by any officer lawfully authorized to administer oaths. And any person63FORTY-FIRST CONGRESS. Sess. II. Ch. 10, 11, 12. 1870. who shall knowingly swear falsely in taking either of such oaths shallPerjury in taking either oath, how punished. be deemed guilty of perjury, and shall be punished therefor by imprisonment not less than one year, and not more than ten years, and shall be fined not less than one thousand dollars, and not more than ten thousand dollars. And in all trials for any violation of this act the certificateCertificate of taking, &c. to be evidence. of the taking of either of said oaths, with proof of the signature of the party accused, shall be taken and held as conclusive evidence that such oath was regularly and lawfully administered by competent authority : And provided further, That every such person who shall neglect for theNeglect for thirty days to take, &c. the oath, to vacate office. period of thirty days next after the passage of this act to take, subscribe, and file such oath as aforesaid, shall be deemed and taken, to all intents and purposes, to have vacated his office: And provided further,Fundamental conditions of the admission of Virginia to representation in Congress.No citizen or class to be deprived of right to vote, except, &c. That the State of Virginia is admitted to representation in Congress as one of the States of the Union upon the following fundamental conditions : First, That the Constitution of Virginia shall never be so amended or changed as to deprive any citizen or class of citizens of the United States of the right to vote who are entitled to vote by the Constitution herein recognized, except as a punishment for such crimes as are now felonies at common law, whereof they shall have been duly convicted under laws equally applicable to all the inhabitants of said State: Provided, That any alteration of said Constitution, prospective in its effects, may be made in regard to the time and place of residence of voters. Second, That it shall never be lawful for the said State to depriveor to hold office on account of race, color, &c.; any citizen of the United States, on account of his race, color, or previous condition of servitude, of the right to hold office under the constitution and laws of said State, or upon any such ground to require of him any other qualifications for office than such as are required of all other citizens. Third, That the constitution of Virginia shall neveror of school rights and privileges. be so amended or changed as to deprive any citizen or class of citizens of the United States of the school rights and privileges secured by the constitution of said State.
 
-Persons holding civil offices, by consent of Senate, to hold for the term of their appointment, unless, &c.
+[Oath to include affirmation, ch. 12, p. 63.]
 
-And be it further enacted, That during any recess of the SenatePresident, during recess of Senate, may suspend any civil officer, except, &c. until, &c. and designate another to do his duties.Persons designated to give bonds and take oath, &c.President to nominate to fill vacancies within thirty days after commencement of each session of Senate.Proceedings if Senate refuse to confirm. the President is hereby empowered, in his discretion, to suspend any civil officer appointed by and with the advice and consent of the Senate, except judges of the United States courts, until the end of the next session of the Senate, and to designate some suitable person, subject to be removed in his discretion by the designation of another, to perform the duties of such suspended officer in the mean time ; and such person so designated shall take the oaths and give the bonds required by law to be taken and given by the suspended officer, and shall, during the time he performs his duties, be entitled to the salary and emoluments of such office, no part of which shall belong to the officer suspended ; and it shall be the duty of the President within thirty days after the commencement of each session of the Senate, except for any office which in his opinion ought not to be filled, to nominate persons to fill all vacancies in office which existed at the meeting of the Senate, whether temporarily filled or not, and also in the place of all officers suspended ; and if the Senate during such session shall refuse to advise and consent to an appointment in the place of any suspended officer, then, and not otherwise, the President shall nominate another person as soon as practicable to said session of the Senate for said office.
+before whom to be taken.
 
-President, during recess of Senate, may suspend any civil officer, except, &c. until, &c. and designate another to do his duties.
+Perjury in taking either oath, how punished.
 
-Persons designated to give bonds and take oath, &c.
+Certificate of taking, &c. to be evidence.
 
-President to nominate to fill vacancies within thirty days after commencement of each session of Senate.
+Neglect for thirty days to take, &c. the oath, to vacate office.
 
-Proceedings if Senate refuse to confirm.
+Fundamental conditions of the admission of Virginia to representation in Congress.
 
-And be it further enacted, That section three of the act to whichVacancies happening during recess, from death, resignation, &c. may be filled by President. this is an amendment be amended by inserting after the word “resignation,” in line three of said section, the following : “or expiration of term of office.”
+No citizen or class to be deprived of right to vote, except, &c.
 
-Vacancies happening during recess, from death, resignation, &c. may be filled by President.
+or to hold office on account of race, color, &c.;
 
-Approved, April 5, 1869.
+or of school rights and privileges.
+
+Approved, January 26, 1870.
