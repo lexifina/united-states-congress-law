@@ -1,17 +1,11 @@
 ## An Act
 
-authorizing the President of the United States to cause to be built barges for the defence of the ports and harbours of the United States.
+to authorize the publication of the laws of the United States within the territories of the United States.
 
-July 5, 1813.
+Nov. 21, 1814.
 
-Repealed by act of February 27, 1815, ch. 62.
+Laws of the United States to be published in each and every territory of the United States.
 
-That for the protection of the ports and harbours of the United States, the President shall causeA number of barges to be built. to be built, without delay, such number of barges as he may deem necessary, to be armed, equipped, and manned as he may direct, of a size not less than forty-five feet long, and capable of carrying heavy guns.
+That the Secretary for the Department of State be, and he is hereby authorized to cause the laws of the United States, passed, or to be passed, during the present or any future session of Congress, to be published in two of the public newspapers 146 THIRTEENTH CONGRESS. Sess. III. Ch . 7, 8, 10. 1814. within each and every territory of the United States:—Provided, in his opinion, it shall become necessary and expedient.
 
-A number of barges to be built.
-
-And be it further enacted, That for the purpose aforesaid theSpecific appropriation. sum of two hundred and fifty thousand dollars be, and the same is hereby appropriated, to be paid out of any money in the Treasury not otherwise appropriated.
-
-Specific appropriation.
-
-Approved, July 5, 1813.
+Approved, November 21, 1814.
