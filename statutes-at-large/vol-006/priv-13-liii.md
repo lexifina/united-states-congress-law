@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Joseph Brevard.
+for the relief of Uriah Coolidge and James Burnham.
 
-April 13, 1814.
+Feb. 24, 1815.
 
-Account to be settled, &c.
+That the Secretary of the Navy be, and he is hereby,To be paid expenses incurred in behalf of wounded seamen. authorized and required to pay to Uriah Coolidge, and James Burnham, of the town of Portland, in the district of Maine, out of the fund “appropriated to the support and maintenance of wounded seamen on board private armed vessels,” such a sum as will compensate them for taking care of, and procuring medical aid for, Peter Charry, Thomas Robinson, John Hart; Thomas Bailey, Peter Ridley, and Joseph Sawyer, six seamen belonging to the crew of the private armed schooner Siro, who were wounded by an explosion of the arm-chest, during a cruise in the summer of the year eighteen hundred and thirteen, five of whom, when brought to land, to wit, Peter Charry, Thomas Robinson, John Hart, Thomas Bailey, and Peter Ridley, were placed under the care of the said Uriah Coolidge; and one, to wit, Joseph Sawyer, under the care of the said James Burnham, there being no marine hospital in said town; also, that the secretary be authorized to allow for the funeral charges of such of said seamen as died of their wounds aforesaid: Pro- 150 THIRTEENTH CONGRESS. Sess. III. Ch. 55, 57, 58, 59. 1815. vided however, That the above-mentioned allowance shall not exceed the accustomed rates of hospital charges in similar cases.
 
-That the accounting officers of the treasury be. and they are hereby authorized and directed to settle the account of Joseph Brevard, and that he be allowed the amount of a final settlement certificate, number ninety-one thousand nine hundred and fifteen, dated the first of February, one thousand seven hundred and eighty-five, for one hundred and eighty-three dollars and twenty-three ninetieths, and bearing interest from the first of January, one thousand seven hundred and eighty-three, and issued to the said Joseph Brevard, by John Pierce, commissioner for settling accounts of the army; and that the amount due be paid, out of any money in the treasury not otherwise appropriated, to the said Joseph Brevard.
+To be paid expenses incurred in behalf of wounded seamen.
 
-Approved, April 13, 1814.
+Approved, February 24, 1815.
