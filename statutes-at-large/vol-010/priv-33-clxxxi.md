@@ -1,13 +1,11 @@
 ## An Act
 
-for the Relief of Captain Charles G. Merchant.
+for the Relief of the Heirs of Lieutenant Andrew Finly.
 
-Aug. 1, 1854.
+March 3, 1855.
 
-That the proper accounting The account of C. G. Merchant to be settled so as to relieve him of the effect of the loss of his return for the second quarter of 1849. Proviso.officers of the Government be, and are hereby, directed to settle the accounts of Charles G. Merchant, Brevet Captain of the United States Army, for the second quarter of eighteen hundred and forty-nine, on just and equitable principles, without reference to the usual forms, so as to relieve the said Charles G. Merchant of the effect of the loss of his quarterly returns for said quarter: Provided, That the amount to be allowed to the said Charles G. Merchant, in such settlement, shall not exceed the sum of two hundred and fifteen dollars and sixty-nine cents.
+That the Secretary of the Treasury be, and he is hereby, authorized and required to pay to Nancy 864 THIRTY-THIRD CONGRESS. Sess. II. Ch. 182, 183, 184, 185. 1855. Payment to Nancy Hough.Hough, formerly Nancy Finly, for herself and the heirs of Andrew Finly, late a lieutenant in the Pennsylvania line in the continental establishment of the war of the Revolution, one year’s extra pay of a lieutenant in said service, as promised in the resolves of Congress, out of any money in the treasury not otherwise appropriated.
 
-The account of C. G. Merchant to be settled so as to relieve him of the effect of the loss of his return for the second quarter of 1849.
+Payment to Nancy Hough.
 
-Proviso.
-
-Approved, August 1, 1854.
+Approved, March 3, 1855.
