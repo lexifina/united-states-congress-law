@@ -1,11 +1,13 @@
 ## An Act
 
-for the relief of Matthew C. Perry, a master commandant in the Navy of the United States.
+for the relief of the heirs of Richard Anderson.
 
-March 3, 1835.
+June 15, 1836.
 
-Payment for extra services, &c.That there be paid, out of any money in the treasury not otherwise appropriated, to Matthew C. Perry, master commandant in the navy of the United States, a sum not exceeding one thousand five hundred dollars, for extra services and expenses incurred by him, while commanding the United States sloop of war Concord, in obedience to orders, and, more particularly, in the reception, on board his ship, of Mehemet Ali, the Pacha of Egypt, and a numerous suite.
+That the Secretary of War be, and he hereby is, directed to allow and pay to the widow, and if no widow to the childrenAllowance to be made to them. of Richard Anderson, deceased, late a pensioner on the revolutionary invalid pension roll, the amount of said Richard’s invalid pension, from the third day of March, in the year of ourAct of May 15, 1826, ch. 53. Lord one thousand eight hundred and twenty-six, to the thirty-first day of May, in the year of our Lord one thousand eight hundred and thirty, during which time the said pension was withheld or discontinued, in consequence of the said Richard’s taking the benefit of the act entitled “An act for the relief of certain surviving officers and soldiers of the array of the Revolution,” passed May fifteen, eighteen hundred and twenty-eight.
 
-Payment for extra services, &c.
+Allowance to be made to them.
 
-Approved, March 3, 1835.
+Act of May 15, 1826, ch. 53.
+
+Approved, June 15, 1836.
