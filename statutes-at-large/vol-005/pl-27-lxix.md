@@ -1,25 +1,19 @@
 ## An Act
 
-to provide for satisfying claims for bounty lands, for military services in the late war with Great Britain, and for other purposes.
+regulating the currency of foreign gold and silver coins in the United States.(a)(a) Notes of the acts of Congress relating to the currency of foreign coins, vol. 2, 374.
 
-July 27, 1842.
+March 3, 1843.
 
-That in all cases of warrants Act of April 16, 1816, vol. 3, 284. Persons to whom bounty land warrants were issued, &c. may enter land.for bounty lands for military services in the war of eighteen hundred and twelve with Great Britain, which remain unsatisfied at the date of this act, it shall be lawful for the person in whose name such war rant shall have issued, his heirs or legal representatives, to enter at the proper land office in any of the States or Territories in which the same may lie, the quantity of the public lands subject to private entry to which said person shall be entitled in virtue of such warrant in quarter sections: Provided, Such warrants shall be located within five years Proviso.from the date of this act.
+That from and after Certain gold coins of Great Britain and France to be current—their value fixed.the passage of this act, the following foreign gold coins shall pass current as money within the United States, and be receivable, by weight, for the payment of all debts and demands, at the rates following, that is to say: the gold coins of Great Britain, of not less than nine hundred and fifteen and a half thousandths in fineness, at ninety-four cents and six-tenths of a cent per pennyweight; and the gold coins of France, of not less than eight hundred and ninety-nine thousandths in fineness, at ninety-two cents and ninetenths of a cent per pennyweight.
 
-Act of April 16, 1816, vol. 3, 284.
+Certain gold coins of Great Britain and France to be current—their value fixed.
 
-Persons to whom bounty land warrants were issued, &c. may enter land.
+And be it further enacted, That from and after the passage Silver coins of Spain, Mexico, Peru, Bolivia, and France, also.of this act, the following foreign silver coins shall pass current as money within the United States, and be receivable by tale, for the payment of all debts and demands, at the rates following, that is to say: the Spanish pillar dollars, and the dollars of Mexico, Peru, and Bolivia, of not less than eight hundred and ninety-seven thousandths in fineness, and four hundred and fifteen grains in weight, at one hundred cents each; and the five franc pieces of France, of not less than nine hundred thousandths in fineness, and three hundred and eighty-four grains in weight, at ninety-three cents each.
 
-Proviso.
+Silver coins of Spain, Mexico, Peru, Bolivia, and France, also.
 
-And be it further enacted, That the terms prescribed for the Acts of 27th Jan. 1836, ch. 6, and 7, continued for five years.issuing of warrants by the Secretary of the Department of War, under the act entitled, “An act to allow further time to complete the issuing and locating of military land warrants during the late war,” and under the act entitled “An act to extend the time of issuing military land warrants to the officers and soldiers of the Revolutionary army,” both of which acts were approved January twenty-seventh, eighteen hundred and thirty-five, be, and the same are hereby, respectively, renewed and continued in force for the term of five years from and after the date of this act; and all cases which shall not, within the time aforesaid, be Cases not finally disposed of within that time, for ever barred. Proviso. Further proviso.finally disposed of, shall be thereafter for ever barred from the benefits of all claim to bounty land for services performed within the spirit and meaning of said acts: Provided, That warrants issued under the pro visions of this section may be located as is provided for warrants under the first section of this act: And provided further, That the certificate of location obtained under the provisions of this act, shall not be assignable, but the patent shall in all cases issue in the name of the person originally entitled to the bounty land, or to his heirs or legal representatives.
+And be it further enacted, That it shall be the duty of the Secretary of the Assays of said coins to be made and reported to Congress.Treasury to cause assays of the coins made current by this act to be had at the mint of the United States, at least once in every year, and to make report of the result thereof to Congress.
 
-Acts of 27th Jan. 1836, ch. 6, and 7, continued for five years.
+Assays of said coins to be made and reported to Congress.
 
-Cases not finally disposed of within that time, for ever barred.
-
-Proviso.
-
-Further proviso.
-
-Approved, July 27, 1842.
+Approved, March 3, 1843.
