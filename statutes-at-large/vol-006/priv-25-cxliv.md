@@ -1,13 +1,11 @@
 ## An Act
 
-to amend an act entitled “An act for the relief of Raphael Paine and Elias Arnold,” approved March second, eighteen hundred and thirty-three.
+for the relief of Enoch Matson.
 
-June 28, 1838.
+March 3, 1839.
 
-That the Secretary of the Treasury be, and he isAct of March 2, 1833, ch. 132. hereby, authorized to issue the scrip in said act named to the said PaineLand scrip to issue in lieu of, &c. and Arnold, or their assignee, in lieu of lot thirty-three, instead of lot thirty-nine, as therein mentioned.
+That Enoch Matson be, and he is hereby, authorizedAuthorized to transfer location of land warrant. to withdraw his location of warrant number one hundred and fifty-five, for six hundred and forty-acres, and to locate the same upon any of the unappropriated lands of the United States, in the state of Missouri, now liable to entry at private sale.
 
-Act of March 2, 1833, ch. 132.
+Authorized to transfer location of land warrant.
 
-Land scrip to issue in lieu of, &c.
-
-Approved, June 28, 1838.
+Approved, March 3, 1839.
