@@ -1,19 +1,17 @@
 ## An Act
 
-further to suspend part of an act intituled “An act to regulate the collection of the duties imposed by law on the tonnage of ships or vessels, and on goods, wares and merchandises imported into the United States,” and to amend the said act.
+to continue in force, for a limited time, an act passed at the first Session of Congress, intituled “An act to regulate processes in the Courts of the United States.”(a)(a)Act of September 29, 1789; act of May 8, 1792, chap. 36, sec. 8.
 
-April 15, 1790.
+Feb. 18, 1791.
 
-Repealed. Act of Aug. 4, 1790, chap. 35, sec. 74.
+[Repealed.]
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That so much of an act, intituled, “An act to regulate the collection of the duties Restriction by a former act, ou vessels bound up the Potomac, suspended until first May, 1791.imposed by law on the tonnage of ships or vessels, and on goods, wares and merchandises imported into the United States,” as obliges ships or vessels bound up the river Potomac to come to, and deposit manifests of their cargoes with the officers at Saint Mary’s and Yeocomico, before Act of July 31, 1789, ch. 5.they proceed to their port of delivery, shall be and is hereby further suspended, from the first day of May next, to the first of May in the year one thousand seven hundred and ninety-one.
+Be it enacted by the Senate and House of Representatives of the United1792, ch. 36. States of America in Congress assembled, That an act passed on theFormer act declared to be in force till the end of next session of Congress.1789, ch. 21. twenty-ninth day of September, in the year one thousand seven hundred and eighty-nine, intituled, “An act to regulate processes in the courts of the United States,” shall be, and the same hereby is continued in force, until the end of the next session of Congress, and no longer.
 
-Restriction by a former act, ou vessels bound up the Potomac, suspended until first May, 1791.
+1792, ch. 36.
 
-Act of July 31, 1789, ch. 5.
+Former act declared to be in force till the end of next session of Congress.
 
-Additional ports of delivery in Connecticut.
+1789, ch. 21.
 
-And be it further enacted, by the authority aforesaid, That the landing places in Windsor and East Windsor, in the State of Connecticut, shall be ports of delivery, and be included in the district of New London.
-
-Approved, April 15, 1790.
+Approved, February 18, 1791.
