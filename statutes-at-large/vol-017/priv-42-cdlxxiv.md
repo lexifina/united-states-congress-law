@@ -1,11 +1,13 @@
 ## An Act
 
-for the Relief of Martin Freeman.
+for the Relief of the Heirs and legal Representatives of Leonidas Haskell, deseased.
 
-June 10, 1872.
+March 3, 1873.
 
-Payment to Martin Freeman, owner of schooner “Delight.”
+That jurisdiction and authority Court of claims may determine the claims of the heirs, &c, of Leonidas Haskell. Appeal.are hereby conferred on the court of claims to adjudicate, on terms of equity and justice, the claims of the heirs and legal representatives of Leonidas Haskell, deceased, for stores furnished the quartermaster’s department of the army of the United States in the year eighteen hundred and sixty-one, and thereafter; and there shall be the right of appeal from the finding and judgment of said court of claims to the supreme court of the United States, as in other cases.
 
-That the Secretary of the Nayy be, and he is hereby, authorized to pay to Martin Freeman, owner of the schooner “Delight,” for her loss in the service of the United States, the sum of six thousand dollars, out of any money heretofore, or which may be hereafter, appropriated for the purchase of vessels and equipment, which sum, if received, shall be in full of all claims by said Freeman against the United States.
+Court of claims may determine the claims of the heirs, &c, of Leonidas Haskell.
 
-Approved, June 10, 1872.
+Appeal.
+
+Approved, March 3, 1873.
