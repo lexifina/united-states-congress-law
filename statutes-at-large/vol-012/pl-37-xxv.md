@@ -1,53 +1,45 @@
 ## An Act
 
-to provide for the Suppression of Rebellion against and Resistance to the Laws of the United States, and to amend the Act entitled “An Act to provide for calling forth the Militia to execute the Laws of the Union,” &c., passed February twenty-eight, seventeen hundred and ninety-five.
+making an Appropriation for completing the Defences of Washington, and for other Purposes.
 
-July 29, 1861.
+February 13, 1862
 
-1795, ch. 36.
+That the sum of one hundredAppropriation for defences of Washington. and fifty thousand dollars be, and the same is hereby appropriated, out of any money in the Treasury not otherwise appropriated, for completing the defences of Washington: Provided, That all arrearages of debts alreadyProviso. incurred for the objects of this act shall be first paid out of this sum: And provided, further, Thar no part of the sum hereby appropriated shall be expended in any work hereafter to be commenced.
 
-Vol. i. p. 424.
+Appropriation for defences of Washington.
 
-That whenever, by reason of unlawful obstructions, combinations, or assemblages of persons, or rebellionThe President may call forth the militia and employ them when, &c. against the authority of the Government of the United States, it shall become impracticable, in the judgment of the President of the United States, to enforce, by the ordinary course of judicial proceedings, the laws of the United States within any State or Territory of the United States, it shall be lawful for the President of the United States to call forth the militia of any or all the States of the Union, and to employ such parts of the land and naval forces of the United States as he may deem necessary to enforce the faithful execution of the laws of the United States, or to suppress such rebellion in whatever State or Territory thereof the laws of the United States may be forcibly opposed, or the execution thereof forcibly obstructed.
+Proviso.
 
-The President may call forth the militia and employ them when, &c.
+And be it further enacted, That the fifth section of the act ofEnlistment of minors.1850, ch. 78, § 5.Vol. ix. p. 507. twenty-eighth September, eighteen hundred and fifty, providing for the discharge from the service of minors enlisted without the consent of their parents or guardians, lie, and the same hereby is repealed: Provided, That hereafter no person under the age of eighteen shall be mustered into the United States service, and the oath of enlistment taken by the recruit shall be conclusive as to his age.
 
-President to command insurgents to disperse.
+Enlistment of minors.
 
-And be it further enacted, That whenever, in the judgment of the President, it may be necessary to use the military force hereby directed to be employed and called forth by him, the President shall forthwith, by proclamation, command such insurgents to disperse and retire peaceably to their respective abodes, within a limited time.
+1850, ch. 78, § 5.
 
-Militia to be subject to rules of war, and to continue in service.
+Vol. ix. p. 507.
 
-And be it further enacted, That the militia so called into the service of the United States shall be subject to the same rules and articles of war as the troops of the United States, and be continued in the service of the United States until discharged by proclamation of the President:Limit of service. Provided, That such continuance in service shall not extend beyond sixty days after the commencement of the next regular session of Congress, unless Congress shall expressly provide by law therefor: And provided further, That the militia so called into the service of the United Pay, &c.States shall, during their time of service, be entitled to the same pay, rations, and allowances for clothing as are or may be established by law for the army of the United States.
+And be it further enacted, That no volunteers or militia fromMastering of volunteers into service, &c. any State or Territory shall be mustered into the service of the United States on any terms or conditions confining their service to the limits of said State or Territory, or their vicinities, beyond the number of ten thousand in the Slate of Missouri, and four thousand five hundred in the State of Maryland, heretofore authorized by the President of the United States, or Secretary of War, to be raised in said States.
 
-Limit of service.
+Mastering of volunteers into service, &c.
 
-Pay, &c.
+And be it further enacted, That the second section of the act340THIRTY-SEVENTH CONGRESS. Sess. II. Ch. 25, 27, 1862 of the tenth of April, eighteen hundred and six, shall be, and the same is hereby, so amended as to read as follows: “Sec. 2. Spies, &c., how to be punished.1806, ch. 20, § 2.Vol. ii. p. 371.And be it further enacted, That, in time of war or rebellion against the supreme authority of the United States, all persons who shall be found lurking as spies, or acting as such, in or about the fortifications, encampments, posts, quarters, or headquarters of the armies of the United States, or any of them, within any part of the United States which has been or may be declared to be in a state of insurrection by proclamation of the President of the United States, shall suffer death by sentence of a general court-martial.”
 
-Penalty for disobedience of orders of President.
+Spies, &c., how to be punished.1806, ch. 20, § 2.Vol. ii. p. 371.And be it further enacted, That, in time of war or rebellion against the supreme authority of the United States, all persons who shall be found lurking as spies, or acting as such, in or about the fortifications, encampments, posts, quarters, or headquarters of the armies of the United States, or any of them, within any part of the United States which has been or may be declared to be in a state of insurrection by proclamation of the President of the United States, shall suffer death by sentence of a general court-martial.”
 
-And be it further enacted, That every officer, non-commissioned officer, or private of the militia, who shall fail to obey the orders of the President of the United States in any of the cases before recited, shall forfeit a sum not exceeding one year’s pay, and not less than one month’s pay, to be determined and adjudged by a court-martial; and such officer shall be liable to be cashiered by a sett fence of court-martial, and be incapacitated from holding a commission in the militia for a term not exceeding twelve months, at the discretion of the court; and such non-commissioned officer and private shall be liable to imprisonment, by a like sentence, on failure of payment of the fines adjudged against them, for one calendar month for every twenty-five dollars of such fine.
+Spies, &c., how to be punished.
 
-Courts-martial, how composed.
+1806, ch. 20, § 2.
 
-And be it further enacted, That courts-martial for the trial of militia shall be composed of militia officers only.
+Vol. ii. p. 371.
 
-Fines, how collected and paid.
+And be it further enacted, That the fifty-fifth article of the first section of aet of tenth April, eighteen hundred and six, chapter twenty, be, and the same is hereby so amended as to read as follows: “Article Fifty-five. Whoever, belonging to the armies of the United Forcing safeguard, how punished.1806, ch. 20, § 1.Vol. ii. p. 366.States in foreign parts, or at any place within the United States, or their Territories, during rebellion against the supreme authority of the United States, shall force a safeguard, shall suffer death.”
 
-And be it further enacted, That all fines to be assessed as aforesaid shall be certified by the presiding officer of the court-martial, and shall be collected and paid over according to the provisions and in 1795, ch. 36, §§ 7, 8.Vol. i. p 424.the manner prescribed by the seventh and eighth sections of the act of February twenty-eight, seventeen hundred and ninety-five, to which this is an amendment.
+“Article Fifty-five. Whoever, belonging to the armies of the United Forcing safeguard, how punished.1806, ch. 20, § 1.Vol. ii. p. 366.States in foreign parts, or at any place within the United States, or their Territories, during rebellion against the supreme authority of the United States, shall force a safeguard, shall suffer death.”
 
-1795, ch. 36, §§ 7, 8.
+Forcing safeguard, how punished.
 
-Vol. i. p 424.
+1806, ch. 20, § 1.
 
-Marshals to have in their districts the authority of sheriffs.
+Vol. ii. p. 366.
 
-And be it further enacted, That the marshals of the several districts of the United States, and their deputies, shall have the same powers in executing the laws of the United States as sheriffs and their deputies in the several States, have by law, in executing the laws of the respective States.
-
-Act 1795. ch. 86, §§ 2, 3, 4, &c. repealed.
-
-And be it further enacted, That sections two, three, and four of the act entitled “An Act to provide for calling forth the militia to execute the laws of the Union, suppress insurrections, and repel invasions, Vol. i. p. 424.and to repeal the act now in force for those purposes,” approved February twenty-eight, seventeen hundred and ninety-five, and so much of the residue of said act and of all other acts as conflict with this act are hereby repealed.
-
-Vol. i. p. 424.
-
-Approved, July 29, 1861.
+Approved, February 13, 1862.
