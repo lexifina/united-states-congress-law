@@ -1,11 +1,11 @@
 ## An Act
 
-to authorize the issuing of letters patent to Samuel Brown.
+for the relief of Joel Abbott, junior.
 
-Feb. 28, 1824.
+March 3, 1825.
 
-That the Secretary of State be, and he hereby is, authorized and required to issue letters patent in the usual form to SamuelLetters patent to issue to him. Brown, for his invention of a new and useful engine for producing power by which water may be raised, machines worked, and vessels propelled, without the aid of steam, upon his complying with all the provisions of the several acts of Congress, relative to the issuing of letters patent for inventions and improvements, except so far as the said acts require, on the part of aliens, a residence of two years in the United States.
+That the Secretary of the Treasury be, and he isPayment to him for a horse lost in the late war. hereby, directed to pay, out of any money in the treasury not otherwise appropriated, to Joel Abbott, junior, the sum of eighty dollars, for a horse lost while in the service of the United States, during the late war.
 
-Letters patent to issue to him.
+Payment to him for a horse lost in the late war.
 
-Approved, February 28, 1824.
+Approved, March 3, 1825.
