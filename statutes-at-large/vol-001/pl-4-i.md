@@ -1,15 +1,11 @@
-## An Act
+# Statutes at Large Vol. 1, Item 351
 
-to amend the act intituled “An act for the more general promulgation of the Laws of the United States.”
+Resolved, by the Senate and House of Representatives of the United States of America in Congress assembled,
 
-Dec. 21, 1796.
+March 2, 1797.
 
-[Obsolete.]
+President to call on certain states respecting an amendment to the Constitution.
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,Act of March 3, 1795, ch. 50. That the Secretary Acts of present session, how published.for the department of State shall cause to be included in the edition of the laws of the United States, directed to be printed by the said act, the laws of the United States which may be passed during the present session of Congress: Provided, the same can be done at an expense which he shall judge reasonable.
+That the President be requested to adopt some speedy and effectual means of obtaining information from the states of Connecticut, New Jersey, Pennsylvania, Maryland, Virginia, Kentucky, Tennessee and South Carolina, whether they have ratified the amendment proposed by Congress to the Constitution concerning the suability of states; if they have, to obtain the proper evidences thereof.
 
-Act of March 3, 1795, ch. 50.
-
-Acts of present session, how published.
-
-Approved, December 21, 1796.
+Approved, March 2, 1797.
