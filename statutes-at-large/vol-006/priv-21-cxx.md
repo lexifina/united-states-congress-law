@@ -1,13 +1,11 @@
 ## An Act
 
-for the relief of Joseph Shaw.
+for the relief of James Hogland.
 
-May 28, 1830.
+March 3, 1831.
 
-That the Secretary of War be, and he hereby is, A pension allowed him.directed to cause Joseph Shaw, a revolutionary pensioner of the United States, to be paid at the rate of eight dollars per month, from the tenth day of April, one thousand eight hundred and eighteen, (the date of his Act of March 18, 1818, ch. 19.first declaration under the act, entitled “An act to provide for certain persons engaged in the land and naval service of the United States in TWENTY-FIRST CONGRESS. Sess. I. Ch. 121, 122, 123, 124. 1830. 429 the revolutionary war,” approved the eighteenth of March, one thousand eight hundred and eighteen,) up to the eleventh day of October, one thousand eight hundred and twenty-seven, the day on which his pension was allowed to commence under the regulations of the department of war.
+That James Hogland, of the state of Indiana, be, Authorized to surrender a certain tract of land, and enter another therefor, &c.and he is hereby, authorized to surrender and cancel, at the land office at Indianapolis, in such form as the Secretary of the Treasury may prescribe, his patent for the east half of the south-east quarter of section seventeen, in township fourteen, north, of range three, east, in the district of lands offered for sale at Indianopolis; and that he be permitted to enter, in lieu thereof, and without paying for the same, any other half quarter section in said district subject to entry at private sale.
 
-A pension allowed him.
+Authorized to surrender a certain tract of land, and enter another therefor, &c.
 
-Act of March 18, 1818, ch. 19.
-
-Approved, May 28, 1830.
+Approved, March 3, 1831.
