@@ -1,15 +1,15 @@
 ## An Act
 
-to repeal the first Section of the Joint Resolution relative to the Transfer of Persons in the Military Service to the Naval Service, approved February twenty-four, eighteen hundred and sixty-four.
+to amend an Act entitled “Act to amend an Act entitled ‘An Act making a Grant of alternate Sections of Public Lands to the State of Michigan, to aid in the Construction of certain Railroads in said State, and for other Purposes.’”
 
-June 3, 1864.
+March 3, 1865.
 
-Pub. Res. No. 15.
+1864, ch. 110.
 
-Post, p. 402.
+Ante, p. 119.
 
-That the first section of the jointThe direction to the provost-marshal-general to enlist into the naval service, &c., repealed. resolution entitled a “Joint resolution relative to the transfer of persons in the military service to the naval service,” approved February twenty-four, eighteen hundred and sixty-four, be, and the same is hereby, repealed.
+That section one of an act Time for completing a certain railroad in Michigan extended.entitled “An act to amend an act entitled ‘An act making a grant of alternate sections of public lands to the State of Michigan, to aid in the construction of certain railroads in said state, and for other purposes,’” which said amendatory act was approved June seventh, eighteen hundred and sixty-four, be, and the same is hereby, amended so as to make the last proviso in said section to read as follows, to wit: Provided, further, That the time specified in the fourth section of the act hereby amended, for the completion of said road, shall be, and the same is hereby, extended eight years.
 
-The direction to the provost-marshal-general to enlist into the naval service, &c., repealed.
+Time for completing a certain railroad in Michigan extended.
 
-Approved, June 3, 1864.
+Approved, March 3, 1865.
