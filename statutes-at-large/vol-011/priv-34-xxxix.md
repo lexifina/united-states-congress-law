@@ -1,11 +1,17 @@
 ## An Act
 
-for the Relief of Emma Bidaman.
+for the Relief of John Mitchell, of the District of Columbia.
 
-June 2, 1856.
+Feb. 7, 1857.
 
-ThatPayment to Emma Bidamon. there be paid to Emma Bidamon, by the Secretary of the Treasury, out of any moneys in the treasury not otherwise appropriated, the sum of one hundred and ninety-seven dollars and thirty-five cents, with interest thereon from July eighth, eighteen hundred and fifty-two, until paid, in full payment of the sum adjudged and decreed to her in lieu of dower by the circuit court of the United States for the district of Illinois, at the July term, eighteen hundred and fifty-two, in the case of “The United States vs. Joseph Smith, et al.”
+That the Secretary of the John Mitchell to be placed on the pension roll at $30 per month instead of $20. 1848, ch. 51. 1850, ch. 42. Vol. ix. pp. 716, 801.Interior is hereby directed to place the name of John Mitchell on the pension roll, at the rate of thirty dollars per month, instead of twenty dollars, as per act of Congress, May fifteen, eighteen hundred and fifty.
 
-Payment to Emma Bidamon.
+John Mitchell to be placed on the pension roll at $30 per month instead of $20.
 
-Approved, June 2, 1856.
+1848, ch. 51.
+
+1850, ch. 42.
+
+Vol. ix. pp. 716, 801.
+
+Approved, February 7, 1857.
