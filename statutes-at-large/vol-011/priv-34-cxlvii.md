@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to Benjamin Berry, a Soldier of the Revolution.
+for the Relief of Jefferson Wilson, Administrator, with the Will annexed, of John F. Wray, deceased.
 
-August 18, 1856.
+March 3, 1857.
 
-ThatBenj. Berry to be placed on the pension roll at $96 per annum, from Jan. 1, 1850, for life. the Secretary of the Interior be, and he is hereby, directed to place the name of Benjamin Berry, a soldier of the Revolution, and now resident of the State of Maine, upon the list of revolutionary pensioners, and pay to him the sum of ninety-six dollars per annum, from the first day of January, eighteen hundred and fifty, during his natural life.
+That there be paid to Jefferson $6102.19 to be paid to Jefferson Wilson, administrator of John F. Wray.Wilson, administrator, with the will annexed, of John F. Wray, deceased, out of any money in the treasury not otherwise appropriated, the sum of six hundred and two dollars and nineteen cents, which sum was paid by John F. Wray, deceased, for three quarters of section sixteen, in township nine of range five east of the meridian line, of the Chickasaw lands, in the State of Mississippi, the title to which tract of land has been adjudged by the competent tribunals, not to have been in the United States at the time of said sale.
 
-Benj. Berry to be placed on the pension roll at $96 per annum, from Jan. 1, 1850, for life.
+$6102.19 to be paid to Jefferson Wilson, administrator of John F. Wray.
 
-Approved, August 18, 1856.
+Approved, March 3, 1857.
