@@ -1,15 +1,11 @@
 ## An Act
 
-authorizing the Secretary of State to issue Letters Patent to Henry Burdin.
+for the relief of Leslie Combs.
 
-May 15, 1820.
+June 15, 1836.
 
-That the Secretary of State be, and he is hereby, Letters patent to be issued for an improved plough.Act of Feb. 21, 1793, ch. 11.Act of April 17, 1800, ch. 25.authorized and required to issue Letters Patent to Henry Burdin, for his improvement in the construction of a plough, upon his complying with the directions of the act, entitled “An act to promote the progress of the useful arts, and to repeal the act heretofore made for that purpose,” and an act, entitled “An act to extend the privilege of obtaining patents for useful discoveries and inventions to certain persons therein mentioned, and to enlarge and define the penalties for violating the rights of patentees,” except so far as the said acts, or any part or parts of them, SIXTEENTH CONGRESS. Sess. I. Ch. 115, 116, 120. 1820. 251 require a residence of two years within the United States, in like manner, in all respects, as if the said Henry Burdin had resided two years within the United States.
+That the Secretary of War be, and he is hereby, To be placed on pension list.directed to place the name of Leslie Combs on the list of invalid pen-TWENTY-FOURTH CONGRESS. Sess. I. Ch. 122, 123, 124. 1836.639sioners, at the rate of twenty dollars a month, and to pay him at that rate from the twenty-second day of December, eighteen hundred and thirty-three, during his natural life.
 
-Letters patent to be issued for an improved plough.
+To be placed on pension list.
 
-Act of Feb. 21, 1793, ch. 11.
-
-Act of April 17, 1800, ch. 25.
-
-Approved, May 15, 1820.
+Approved, June 15, 1836.
