@@ -1,13 +1,13 @@
-## Resolution
+## A Resolution
 
-for the distribution of the returns of the fifth census.
+providing for the continuation of Gales and Seaton’s compilation of state papers.
 
-July 3, 1832.
+March 2, 1833.
 
 Resolved by the Senate and House of Representatives of the United States of America, in Congress assembled,
 
-Distribution of the returns of the fifth census.
+Act of March 2, 1831, ch. 85.
 
-That the Secretary of State be instructed to furnish to each member of the present Congress, and the delegates from the territories, the President and Vice President of the United States, to each five copies: and to the executive of each state and territory, and the presiding officer of each branch of every state or territorial legislature, for the use of the body over which he presides; to the several colleges and incorporated historical societies and athenæums, in the United States, and the academy at West Point, each one copy; for the use of the Departments, State, Treasury, War, and Navy, five copies each; for the use of the Senate, ten copies, and for the use of the House of Representatives, twenty copies of the marshals’ returns of the filth census, and of die revision of the former returns of the population of the United States; and that the residue of the copies thereof be deposited in the library of Congress.
+That the provisions of the act of the second of March, one thousand eight hundred and thirty [one], authorizing a subscription to a compilation of congressional documents, be, and the same are hereby, extended to the continuation of said compilation proposed to be executed by Gales and Seaton; and that the copies of the said continuation, when completed, shall be distributed to the members of the twenty-second Congress, and in such other manner as Congress shall hereafter direct; Provided, The said continuation shall be limited to eight volumes.
 
-Approved, July 3, 1832.
+Approved, March 2, 1833.
