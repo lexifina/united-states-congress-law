@@ -1,13 +1,15 @@
 ## An Act
 
-for the relief of William U. Taylor, administrator of Jonathan Taylor, deceased.
+for the relief of Nathaniel H. Hooe.
 
-April 6, 1838.
+March 2, 1839.
 
-That the Secretary of the Treasury be, and he is hereby, directed to settle the claim of William Rufus Taylor, administratorClaim for interest on a liquidated demand to be Bellied. of Jonathan Taylor, deceased, for interest on a liquidated demand in favor of the said Jonathan Taylor, and James Morrison, and Charles Wilkins, who were lessees of the United States, of the salt works in the state of Illinois, upon the same principles that the interest of the said demand was settled with the legal representatives of James Morrison, deceased, pursuant to the act of Congress approved the firstAct of May 1, 1834, ch. 35. of May, one thousand eight hundred and thirty-four; and that the proportion of interest ascertained to be due to the said William Rufus Taylor, administrator as aforesaid, be paid out of any money in the treasury not otherwise appropriated.
+That all the interest and claim of the United States to the south-east quarter of section seventeen, township twenty-four,Interest of U. S. in a certain tract of land relinquished to him.Proviso. range three west, in the Tuscaloosa land district, in Alabama, and for which a certificate of purchase from the said land office, numbered twelve thousand three hundred and twenty-five, was issued to said Nathaniel H. Hooe, be, and the same are hereby, relinquished: Provided, That nothing in this act shall be so construed to prejudice the claim of any other individual, either by preemption or otherwise to said described tract of land: And provided further, That, if the money paid into theProviso. land office as the price of said laud at the time the entry was made, has been refunded to said Nathaniel H. Hooe, to entitle him to the benefit of this act, lie shall repay the original amount so refunded into the said land office.
 
-Claim for interest on a liquidated demand to be Bellied.
+Interest of U. S. in a certain tract of land relinquished to him.
 
-Act of May 1, 1834, ch. 35.
+Proviso.
 
-Approved, April 6, 1838.
+Proviso.
+
+Approved, March 2, 1839.
