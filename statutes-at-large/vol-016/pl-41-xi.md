@@ -1,15 +1,15 @@
 ## An Act
 
-to amend an Act entitled “An Act to provide a National Currency secured by a Pledge of United States Bonds, and to provide for the Circulation and Redemption thereof,” approved June third, eighteen hundred and sixty-four, by extending certain Penalties to Accessories.
+to protect Officials in Government Employ.
 
-April 6, 1869.
+Feb. 1, 1870.
 
-1864, ch. 106, § 55.
+Contributions, &c. not to be solicited for, nor received by, United States officials or clerical superiors.
 
-Vol. xiii. p. 116.
+That no officer or clerk in the United States government employ shall at any time solicit contributions of other officials or employees in the government service for a gift or present to those in a superior official position ; nor shall any such officials or clerical superiors receive any gift or present offered or presented to them as the contribution of those in government employ receiving a less salary than themselves; nor shall any officer or clerk make any donationPresents.Penalty. as a gift or present to any official superior. Any officer or clerk violating any of the provisions of this bill shall be summarily discharged from the government employ.
 
-Penalty for aiding and abetting officers, &c. of national banks in embezzling, &c. funds of bank.
+Presents.
 
-That every person who shall aid or abet any officer or agent of any association in doing any of the acts enumerated in section fifty-five of an act entitled “An act to provide a national currency secured by a pledge of United States bonds, and to provide for the circulation and redemption thereof,” approved June third, eighteen hundred and sixty-four, with intent to defraud or deceive, shall be liable to the same punishment therein provided for the principal.
+Penalty.
 
-Approved, April 6, 1869.
+Approved, February 1, 1870.
