@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Charles Gordon and the crew of the schooner two Sons.
+for the relief of Richard Hardesty.
 
-Jan. 27, 1835.
+Feb. 17, 1836.
 
-That the Collector of the Customs for the district Allowance to a fishing schooner lost at sea.of Belfast, in the state of Maine, is hereby authorized to pay to Charles Gordon, owner of the fishing schooner Two Sons, of seventy-five tons burthen, and to the persons composing her late crew, such allowance, to be distributed according to law, as they would have been entitled to receive had she completed her fishing term: the said schooner having been driven on shore in a gale, by which she was prevented from accomplishing the full term required by law to entitle her. to the bounty.
+That the Secretary of the Treasury pay, out of Payment for mason work.any money in the treasury not otherwise appropriated, the sum of one thousand six hundred and twenty-two dollars to Richard Hardesty, in TWENTY-FOURTH CONGRESS. Sess. I. Ch. 16, 17, 18, 19. 1836.623full compensation for extra mason work done by him, in placing eight hundred and eleven feet of dowelled coping of heavy stone on the wails constructed by him on the Cumberland road, in pursuance of directions from the superintendent of said road, authorized by the Secretary of the Treasury.
 
-Allowance to a fishing schooner lost at sea.
+Payment for mason work.
 
-Approved, January 27, 1835.
+Approved, February 17, 1836.
