@@ -1,11 +1,15 @@
 ## An Act
 
-for the relief of John Hodgkin.
+for the relief of the heirs of Hyacinth Lasselle.
 
-March 3, 1843.
+June 17, 1844.
 
-That the Secretary of the Treasury be, and he is hereby, directed to pay to John Hodgkin the sum of three thousandPayment for work on New York custom-house. five hundred and fifteen dollars and fifty cents, out of any moneys in the treasury not otherwise appropriated, being the balance of his account for painting and bronzing done on the New York custom-house, under the direction of the commissioners appointed by the President of the United States to superintend said work.
+Preamble.
 
-Payment for work on New York custom-house.
+Act of July 21 1840, ch. 100.
 
-Approved, March 3, 1843.
+That it shall be lawful for the heirs of the saidAuthorized to locate land. Lasselle to locate the said tract of land in said act contemplated, at any time prior to the fourth day of March, eighteen hundred and forty-six, at any land office in the state of Indiana, either before or after any lands therein may have been offered at public sale, by paying the said minimum price for the said eighteen acres and forty-six hundredths, as by said act is provided.
+
+Authorized to locate land.
+
+Approved, June 17, 1844.
