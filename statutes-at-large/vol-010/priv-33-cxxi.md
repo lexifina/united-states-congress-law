@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of A. G. Bennett.
+increasing the Pension of Anthony W. Bayard, of Bellefont, in the State of Pennsylvania.
 
-July 27, 1854.
+Feb. 24, 1855.
 
-That the proper accounting A. G. Bennett to be paid the money proved to be lost by him by the burning of the Volante.officers of the Treasury Department, in settling the accounts of Albert G. Bennett, paymaster in the United States army, be, and they are hereby, authorized and instructed to allow him credit for whatever sum of money he may prove, to the satisfaction of the Secretary of War, to have been lost by him by the burning of the steamboat Volante, between Vicksburg and Yazoo City, on the fifteenth of November, eighteen hundred and fifty-three: Provided, The amount shall not exceed the sum of twelve hundred and eighty-one dollars and eighty cents.
+That the pension now received by Anthony W. Bayard, of Bellefont, in the State of Pennsylvania,Pension of A. W. Bayard increased. be increased to twenty dollars per month, and that the said pension be paid him from the first day of January, in the year eighteen hundred and fifty-two, deducting the amount of the pension he has already received since that date; and that hereafter his pension shall be twenty dollars per month, during his life, instead of eight dollars per month, which he now receives.
 
-A. G. Bennett to be paid the money proved to be lost by him by the burning of the Volante.
+Pension of A. W. Bayard increased.
 
-Approved, July 27, 1854.
+Approved, February 24, 1855.
