@@ -1,19 +1,13 @@
 ## An Act
 
-for allowing certain Compensation to the Judges of the Supreme and other Courts, and to the Attorney General of the United States.(a)(a)By an act passed February 20, 1819, chap. 15, the annual salary of the Chief Justice of the United States was fixed at five thousand dollars, and the salaries of the Justices of the Court at four thousand five hundred dollars. The acts relative to the compensation of the Attorney General of the United States subsequent to the act of September 23, 1789, have been: Act of March 2, 1797. chap. 3; act of March 2, 1799, chap. 38; act of February 20, 1804, chap 12. By the act of February 20, 1819, chap. 15, the salary of the Attorney General was fixed at three thousand five hundred dollars per annum. By the 10th section of the act of May 29, 1830, chap. 153, an addition of five hundred dollars per annum was made to the salary of the Attorney General. In the general appropriation act of March 3, 1841, chap. 16, the sum of one thousand five hundred dollars was appropriated as compensation of clerk and messenger in the office of the Attorney General. Authority to appoint a messenger was given to the Attorney General by the act of August 26, 1842, chap. 202.
+supplemental to the Act for establishing the Salaries of the Executive Officers of Government, with their assistants and Clerks.
 
-By an act passed February 20, 1819, chap. 15, the annual salary of the Chief Justice of the United States was fixed at five thousand dollars, and the salaries of the Justices of the Court at four thousand five hundred dollars.
+June 4, 1790.
 
-The acts relative to the compensation of the Attorney General of the United States subsequent to the act of September 23, 1789, have been: Act of March 2, 1797. chap. 3; act of March 2, 1799, chap. 38; act of February 20, 1804, chap 12. By the act of February 20, 1819, chap. 15, the salary of the Attorney General was fixed at three thousand five hundred dollars per annum. By the 10th section of the act of May 29, 1830, chap. 153, an addition of five hundred dollars per annum was made to the salary of the Attorney General. In the general appropriation act of March 3, 1841, chap. 16, the sum of one thousand five hundred dollars was appropriated as compensation of clerk and messenger in the office of the Attorney General. Authority to appoint a messenger was given to the Attorney General by the act of August 26, 1842, chap. 202.
+Act of Sep. 11, 1789, ch. 13. Act of March 2, 1799, ch. 23.Be it enacted by the Senate and House of Representatives of the United States of America, in Congress assembled, That the more effectually to do and perform the duties in the Department of State, the Secretary of State to appoint an additional clerk; with what salary.Secretary of the said department be, and is hereby authorized to appoint an additional clerk in his office, who shall be allowed an equal salary, to be paid in the same manner as is allowed by law to the chief clerk. Approved, June 4, 1790.
 
-Sept. 23, 1789.
+Act of Sep. 11, 1789, ch. 13. Act of March 2, 1799, ch. 23.
 
-[Obsolete.]
+Secretary of State to appoint an additional clerk; with what salary.
 
-Be it enacted by the Senate and House of Representatives Salaries of Chief Justice, justices of the Supreme Court, and district judges.of the United States of America in Congress assembled, That there shall be allowed to the judges of the Supreme and other courts of the United States, the yearly compensations herein after mentioned, to wit: to the Chief Justice four thousand dollars; to each of the justices of the Supreme Court three thousand five hundred dollars; to the judge of the district of Maine one thousand dollars; to the judge of the district of New Hampshire, one thousand dollars; to the judge of the district of Massachusetts twelve hundred dollars; to the judge of the district of Connecticut one thousand dollars; to the judge of the district of New York fifteen hundred dollars; to the judge of the district of New Jersey one thousand dollars; to the judge of the district of Pennsylvania sixteen hundred dollars; to the judge of the district of Delaware eight hundred dollars; to the judge of the district of Maryland fifteen hundred dollars; to the judge of the district of Virginia eighteen hundred dollars; to the judge of the district of Kentucky one thousand dollars; to the judge of the district of South Carolina eighteen hundred dollars; to the judge of the district of Georgia fifteen hundred dollars; and to the Attorney General of the United States fifteen hundred dollars; which compensations Commencement of, and how payable.shall commence from their respective appointments, and be paid at the treasury of the United States in quarterly payments.
-
-Salaries of Chief Justice, justices of the Supreme Court, and district judges.
-
-Commencement of, and how payable.
-
-Approved, September 23, 1789.
+Approved, June 4, 1790.
