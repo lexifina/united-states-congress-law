@@ -1,17 +1,17 @@
 ## An Act
 
-restricting the location of certain land claims in the territory of Arkansas, and for other purposes.
+to amend an act, entitled “An act to provide for paying to the state of Illinois three per centum of the net proceeds arising from the sale of the public lands within the same.”
 
-Jan. 6, 1829.
+Jan. 13, 1831.
 
-Persons entitled to a donation of land in Arkansas, by virtue of an act entitled, &c., not allowed to enter the improvement of actual settlers, &c.
+[Obsolete.]
 
-Act of May 24, 1828, ch. 108.
+Act of Dec. 12, 1820, ch. 2.
 
-That no person entitled to a donation of land by the eighth section of an act, entitled “An act to aid the state of Ohio in extending the Miami canal from Dayton to Lake Erie, and to grant a quantity of land to said state to aid in the construction of the canals authorized by law, and for making donations of land to certain persons in Arkansas territory,” shall be permitted to enter the improvement of any actual settler in the territory of Arkansas, before the same shall have been offered for sale, unless it be with the consent of such actual settler ; and all entries which may be so made shall be considered null and void.
+State of Illi-
 
-And be it further enacted, That no person residing south ofResidents south of Arkansas river, &c. west of territorial line, not entitled to donation given by said act, unless, &c. the Arkansas river, and west of the present territorial line, shall be entitled to the donation of land given by the eighth section aforesaid, unless said persons shall move east of said line; and, in that case, they shall be entitled to the donations specified in said eighth section of said act, under the restrictions aforesaid.
+That so much of the act, entitled “An act to provide for paying to the state of Illinois three per centum431432TWENTY-FIRST CONGRESS. Sess. II. Ch. 3, 6. 1831. nois exonerated from obligation to render an annual account of the application of the three per cent.of the net proceeds arising from the sale of the public lands within the same,” approved the twelfth of December, eighteen hundred and twenty, as requires an annual account of the application, by the said state, of the said three per centum, to be transmitted to the Secretary of the Treasury, be, and the same is hereby, repealed.
 
-Residents south of Arkansas river, &c. west of territorial line, not entitled to donation given by said act, unless, &c.
+nois exonerated from obligation to render an annual account of the application of the three per cent.
 
-Approved, January 6, 1829.
+Approved, January 13, 1831.
