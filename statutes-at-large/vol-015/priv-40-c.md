@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Thomas Crossley.
+granting a Pension to Charles H. B. King.
 
-June 25, 1868.
+March 1, 1869.
 
-That Thomas Crossley haveThomas Crossley may apply for extension of letters patent leave to make application to the commissioner of patents for the extension of the letters-patent issued to him for improvements in machines for printing woolen and other goods for the term of fourteen years from the fifth day of April, eighteen hundred and fifty-four, said letters-patent371FORTIETH CONGRESS. Sess. II. Ch. 100, 101, 102, 103, 104, 105. 1868. bearing date the twentieth day of June in that year, in the same manner as if the petition for said extension had been filed at least ninety days before the expiration of said patent, and that the commissioner be authorized to consider and determine said application in the same manner as if it had been filed ninety days before the expiration of said patent.
+Pension to Charles H. B. King.
 
-Thomas Crossley may apply for extension of letters patent
+That the Secretary of the Interior be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of Charles H. B. King, minor child of Charles L. King, late a private in company C, thirty-sixth regiment of Ohio volunteers, afterwards company E, eighth regiment veteran reserve corps, and pay him a pension, commencing February twenty-second, eighteen hundred and sixty-four.
 
-Approved, June 25, 1868.
+Approved, March 1, 1869.
