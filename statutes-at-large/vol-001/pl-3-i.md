@@ -1,15 +1,13 @@
-## An Act
+# Statutes at Large Vol. 1, Item 226
 
-making an alteration in the Flag of the United States.
+Resolved by the Senate and House of Representatives of the United March 20, 1794.[Obsolete.]President of United States to employ Revenue Cutters as dispatch boats.States of America in Congress assembled,
 
-Jan. 13, 1794.
+March 20, 1794.
 
-Be it enacted by the Senate and House of Representatives of theAlteration in Flag of United States. United States of America in Congress assembled, That from and after the first day of May, Anno Domini, one thousand seven hundred and ninety-five, the flag of the United States, be fifteen stripes alternate red and white. That the Union be fifteen stars, white in a blue field. (a)(a)By the act of April 4, 1818, chap. 32, the following provision is made relating to the flag of the United States: Sec. 1. That from and after the 4th of July next, (July 4, 1818,) the flag of the United States be thirteen horizontal stripes, alternately red and white. That the union be twenty stars white in a blue field. Sec. 2. That on the admission of any new state into the Union, one star be added to the union of the flag; and that such addition shall take effect on the fourth day of July then next ensuing.
+[Obsolete.]
 
-Alteration in Flag of United States.
+President of United States to employ Revenue Cutters as dispatch boats.
 
-That from and after the 4th of July next, (July 4, 1818,) the flag of the United States be thirteen horizontal stripes, alternately red and white. That the union be twenty stars white in a blue field.
+That the President of the United States be authorized to employ, as dispatch boats, such of the revenue cutters of the United States, as the public exigencies may require.
 
-That on the admission of any new state into the Union, one star be added to the union of the flag; and that such addition shall take effect on the fourth day of July then next ensuing.
-
-Approved, January 13, 1794.
+Approved, March 20, 1794.
