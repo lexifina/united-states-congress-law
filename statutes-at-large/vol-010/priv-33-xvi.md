@@ -1,13 +1,11 @@
 ## An Act
 
-to confirm to Hercules L. Dousman his title to Farm Lot number Thirty-two, adjoining the Town of Prairie du Chien, in the State of Wisconsin.
+for the Relief of Mary Rutherford, Widow of Samuel Rutherford.
 
-Feb. 23, 1854.
+Dec. 27, 1854.
 
-That the title of Hercules L. Hercules L. Dousman’s farm lot confirmed.Dousman to farm lot number thirty-two, adjoining the town of Prairie du Chien, in the State of Wisconsin, supposed to contain one hundred and thirty acres, more or less, be, and the same is hereby, confirmed, and Proviso—operation of this act.that a patent shall issue therefor as in other eases: Provided, That this is only to operate as a relinquishment on the part of the United States of her title to said land.
+Mary Rutherford to be placed on the pension roll, at $4 per month, for 5 years from Jan. 1, 1854.
 
-Hercules L. Dousman’s farm lot confirmed.
+That the Secretary of the Interior be instructed to place the name of Mary Rutherford, widow of Samuel Rutherford, upon the roll of invalid pensions, and to pay her a pension, at the rate of four dollars per month, for the period of five years, commencing on the first day of January, eighteen hundred and fifty-four.
 
-Proviso—operation of this act.
-
-Approved, February 23, 1854.
+Approved, December 27, 1854.
