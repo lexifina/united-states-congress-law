@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Edward G. Allen, of London, England
+granting a Pension to Edward Tucker.
 
-June 8, 1872.
+March 3, 1873.
 
-Payment to Edward G. Allen.
+That the Secretary of the Interior Pension to Edward Tucker.be, and he is hereby, authorized and directed to place upon the pension roll, subject to the provisions and limitations of the pension laws, the name of Edward Tucker, late a private in company F, second regiment Maryland volunteer infantry, to take effect from and after the passage of this act.
 
-That the Secretary of the Treasury be, and he is hereby, authorized and directed to pay to Edward G. Allen, of London, England, out of any money in the treasury not otherwise appropriated, the sum of fourteen hundred and eighty dollars, the purchase-money for books for the library of Congress, of which sum he was unjustly defrauded by the conduct of the librarian, in the year eighteen hun- and sixty-three.
+Pension to Edward Tucker.
 
-Approved, June 8, 1872.
+Approved, March 3, 1873.
