@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Sarah Stokes, Widow of John Stokes.
+for the Relief of Mary G. Leverett.
 
-Aug. 5, 1848.
+March 3, 1849.
 
-A pension of $66 63 per annum allowed to Sarah Stokes.
+A pension of $80 per annum allowed Mary G. Leverett.
 
-That the Secretary of War is hereby authorized and required to place the name of Sarah Stokes on the list of revolutionary pensioners, and to pay her a pension at the rate of sixty-six dollars and sixty-three cents per annum, to commence on the fourth day of September, eighteen hundred and forty.
+That the Secretary of War be, and he is hereby, authorized and directed to place upon the list of revolutionary pensioners the name of Mary G. Leverett, widow of Thomas Leverett, and that she be paid a pension at the rate of eighty dollars per annum, during her natural life, commencing on the fourth day of September, in the year of our Lord eighteen hundred and forty-seven.
 
-Approved, August 5, 1848.
+Approved, March 3, 1849.
