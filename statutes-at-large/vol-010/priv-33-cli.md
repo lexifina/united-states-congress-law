@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Pamela Brown, the widow of Major-General Jacob Brown, late of the United States Army, deceased.
+for the Relief of Daniel Searle and Company, for Extra Service rendered the Post-Office Department of the United States.
 
-July 27, 1854.
+March 2, 1855.
 
-That the Secretary of the Interior Widow Brown to be placed on the pension list at $50 per month, from January 1, 1838, during her life.be directed to place the name of Pamela Brown, widow of the late Major-General Jacob Brown, upon the list of pensioners, and to pay her a pension at the rate of fifty dollars per month; said pension to commence on the first day of January, eighteen hundred and thirty-eight, and continue during her natural life.
+That the propel accounting officers of the Post-Office Department be, and they are hereby, authorizedSettlement of accounts of Daniel Searle and Co. and required to settle the account of Daniel Searle and Company, for extra services rendered under the orders of the said department during their contract, made in eighteen hundred and thirty-five, for carrying the mail on routes numbers nine hundred and fifty-six, nine hundred and seventy-nine, and eleven hundred and fifty-seven, from Jersey City to Owego, in the State of New York, and to allow him a pro rata compensation for said extra service; and that the amount found due be paid to said Searle, out of any money in the treasury not otherwise appropriated.
 
-Widow Brown to be placed on the pension list at $50 per month, from January 1, 1838, during her life.
+Settlement of accounts of Daniel Searle and Co.
 
-Approved, July 27, 1854.
+Approved, March 2, 1855.
