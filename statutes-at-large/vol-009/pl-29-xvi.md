@@ -1,59 +1,41 @@
 ## An Act
 
-providing for the Prosecution of the existing War between the United States and the Republic of Mexico.
+to regulate the Carriage of Passengers in Merchant Vessels.
 
-May 13, 1846.
+Feb. 22, 1847.
 
-Supplementary act, post, p. 17.
+1849, ch. 111.
 
-Preamble.
+1847, ch. 34.
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That, for the purposePresident authorized to em-ploy militia, naval, and military forces of the U.S., and to call for and accept volunteers, not exceeding 50,000. of enabling the government of the United States to prosecute said war to a speedy and successful termination, the President be, and he is hereby, authorized to employ the militia, naval, and military forces of the United States, and to call for and accept the services of any number of volunteers, not exceeding fifty thousand, who may offer their services, either as cavalry, artillery, infantry, or riflemen, to serve twelve months after they shall have arrived at the place of rendezvous,Time volunteers are to serve. or to the end of the war, unless sooner discharged, according to the time for which they shall have been mustered into service; and that the sum of ten millions of dollars, out of any moneys in theTen millions of dollars appropriated. treasury, or to come into the treasury, not otherwise appropriated, be, and the same is hereby, appropriated for the purpose of carrying the provisions of this act into effect.
+ThatNumber of passengers which may be taken on board of vessels limited. if the master of any vessel owned in whole or in part by a citizen of the United States of America, or by a citizen of any foreign country, shall take on board such vessel, at any foreign port or place, a greater number of passengers than in the following proportion to the space occupied by them and appropriated1848, ch. 41, $10. for their use, and unoccupied by stores, or other goods, not being the personal luggage of such passengers, that is to say, on the lower deck or platform one passenger for every fourteen clear superficial feet of deck, if such vessel is not to pass within the tropics during such voyage; but if such vessel is to pass within the tropics during such voyage, then one passenger for every twenty such clear superficial feet of deck, and on the orlop deck (if any) one passenger for every thirty such superficial feet in ail cases, with intent to bring such passengers to the United States of America, and shall leave such port or place with the same, and bring the same or any number thereof, within the jurisdiction of the United States aforesaid, or if any such master of vessel shall take on board of his vessel, at any port or place within the jurisdiction of the United States aforesaid, any greater number of passengers than the proportions aforesaid admit, with intent to carry the same to any foreign port or place, every such master shall be deemedPenalty. guilty of a misdemeanor, and, upon conviction thereof before any circuit or district court of the United States aforesaid, shall,128TWENTY-NINTH CONGRESS. Sess. 128. for each passenger taken on board beyond the above proportions, be fined in the sum of fifty dollars, and may also be imprisoned for any term not exceeding one year:Proviso. Provided, That this act shall not be construed to permit any ship or vessel to carry more than two passengers to five tons of such ship or vessel.
 
-President authorized to em-ploy militia, naval, and military forces of the U.S., and to call for and accept volunteers, not exceeding 50,000.
+Number of passengers which may be taken on board of vessels limited.
 
-Time volunteers are to serve.
+1848, ch. 41, $10.
 
-Ten millions of dollars appropriated.
+Penalty.
 
-And be it further enacted, That the militia, when calledMilitia to serve for six month. into the service of the United States by virtue of this act, or any other act, may, if in the opinion of the President of the United States the public interest requires it, be compelled to serve for a term not exceeding six months after their arrival at the place of rendezvous, in any one year, unless sooner discharged.
+Proviso.
 
-Militia to serve for six month.
+And be it further enacted, ThatVessels having on board twenty passengers more than the number limited, to be forfeited. if the passengers so taken on board of such vessel, and brought into or transported from the United States aforesaid, shall exceed the number limited by the last section to the number of twenty in the whole, such vessel shall be forfeited to the United States aforesaid, and be prosecuted and distributed as forfeitures are under the act to regulate duties on imports and tonnage.
 
-Volunteers to furnish clothes, horses, and equipments; to be armed by the United States.
+Vessels having on board twenty passengers more than the number limited, to be forfeited.
 
-And be it further enacted, That the said volunteers shall furnish their own clothes, and if cavalry, their own horses and horse equipments; and when mustered into service shall be armed at the expense of the United States.
+And be it further enacted, ThatTiers of berths and space alloted for passengers. if any such vessel as aforesaid shall have more than two tiers of berths, or in case, in such vessel, the interval between the floor and the deck or platform beneath shall not be at least six inches, and the berths well constructed, or in case the dimensions of such berths shall not be at least six feet in length, and at least eighteen inches in width, for each passenger as aforesaid, then the master of said vessel, and the owners thereof, severally; shall forfeit and pay the sum of five dollars for each and every passengerPenalty. on board of said vessel on such voyage, to be recovered by the United States as aforesaid, in any Circuit or District Court of the United States where such vessel may arrive, or from which she sails.
 
-Volunteers to be subject to the rules and articles of war.
+Tiers of berths and space alloted for passengers.
 
-And be it further enacted, That said volunteers shall, when called into actual service, and while remaining therein, be subject to the rules and articles of war, and shall be, in all respects except as to clothing and pay, placed on the same footing with similar corps of the United States army; and in lieu of clothing every noncommissioned officer and private in any company, who may thus offer himself, shall be entitled, when called into actual service, to Commutation for clothing.receive in money a sum equal to the cost of clothing of a noncommissioned officer or private (as the case may be) in the regular troops of the United States.
+Penalty.
 
-Commutation for clothing.
+And be it further enacted, That,Children how reckoned. for the purposes of this act, it shall in all cases be computed that two children, each being under the age of eight years, shall be equal to one passenger, and thatPost, p. 149. children under the age of one year shall not be included in the computation of the number of passengers.
 
-Volunteers, how to be accepted.
+Children how reckoned.
 
-And be it further enacted, That the said volunteers so offering their services shall be accepted by the President in companies, battalions, squadrons, and regiments, whose officers shall be Their officers, how appointed.appointed in the manner prescribed by law in the several States and Territories to which such companies, battalions, squadrons, and regiments, shall respectively belong.
+Post, p. 149.
 
-Their officers, how appointed.
+And be it further enacted, ThatPenalties to be liens on the vessels, &c. the amount of the several penalties imposed by this act shall be liens on the vessel or vessels violating its provisions; and such vessel may be libelled and sold therefor in the district court of the United States aforesaid in which such vessel shall arrive.
 
-Organization into regiments, &c.
+Penalties to be liens on the vessels, &c.
 
-And be it further enacted, That the President of the United States be, and he is hereby, authorized to organize companies so tendering their services into battalions or squadrons, battalions and squadrons into regiments, regiments into brigades, and brigades into divisions, as soon as the number of volunteers shall render such Apportionment of field, staff, and general officers.organization, in his judgment, expedient; and the President shall, if necessary, apportion the staff, field, and general officers among the respective States and Territories from which the volunteers shall tender their services as he may deem proper.
-
-Apportionment of field, staff, and general officers.
-
-Provision for volunteers wounded in service
-
-And be it further enacted, That the volunteers who may be received into the service of the United States by virtue of the provisions of this act, and who shall be wounded or otherwise disabled in the service, shall be entitled to all the benefit which may be conferred on persons wounded in the service of the United States.
-
-President authorized to complete all public armed vessels now authorized by law, and to purchase, mere hunt vessels and steamboats.
-
-And be it further enacted, That the President of the United States be, and he is hereby, authorized forthwith to complete all the public armed vessels now authorized by law, and to purchase or charter, arm, equip, and man, such merchant vessels and steam boats as, upon examination, may be found fit, or easily converted into armed vessels fit for the public service, and in such number as he may deem necessary for the protection of the seaboard, lake coast, and the general defence of the country.
-
-Organization, pay, and emoluments.
-
-And be it further enacted, That whenever the militia or volunteers are called and received into the service of the United States, under the provisions of this act, they shall have the organization of the army of the United States, and shall have the same pay Allowance to mounted men for use and risk, of their horses.and allowances; and all mounted privates, noncommissioned officers, musicians, and artificers, shall be allowed 40 cents per day for the use and risk of their horses, except of horses actually killed in action; and if any mounted volunteer, private, noncommissioned officer, musician, or artificer, shall not keep himself provided with a serviceable horse, the said volunteer shall serve on foot.
-
-Allowance to mounted men for use and risk, of their horses.
-
-Approved, May 13, 1846.
+Approved, February 22, 1847.
