@@ -1,11 +1,13 @@
 ## An Act
 
-for the relief of Moses Young.
+for the relief of Captain Selah Benton.
 
-April 25, 1810.
+Feb. 21, 1812.
 
-That the accounting officers of the treasury be, and they are hereby authorized to settle the account of Moses Young,To be paid as secretary of legation. as secretary of legation to Henry Laurens, Esq., on his mission to Holland, in the year one thousand seven hundred and eighty; and that they allow him five hundred pounds sterling per annum, from the eighteenth of October, one thousand seven hundred and seventy-nine, the time of his appointment, to the ninth of October, one thousand seven hundred and eighty-two, including the usual allowance of three months for returning to the United States; and after deducting the sum of money received from Dr. Franklin by the petitioner, and by his agent, Joseph 90 ELEVENTH CONGRESS. Sess. II. Ch. 32. 1810. Nourse, from the treasury, that the balance, with interest thereon, be paid out of any moneys in the treasury not otherwise appropriated.
+That Selah Benton, who served as a captain in To be placed on the pension list.the American army in the revolutionary war, be placed on the pension list, and that there be paid to him in the same manner that other pensions are paid, the sum of twenty dollars per month, to commence from the first day of July, one thousand eight hundred and eleven.
 
-To be paid as secretary of legation.
+To be placed on the pension list.
 
-Approved, April 25, 1810.
+And be it further enacted, That this act shall commence and be in force from and after the passage thereof.
+
+Approved, February 21, 1812.
