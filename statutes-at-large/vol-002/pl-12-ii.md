@@ -1,15 +1,13 @@
-## An Act
+## Resolution
 
-to alter the time of holding one of the terms of the District Court in the district of Maine.
+on the subject of Arts and Manufactures.
 
-Nov. 28, 1811.
+March 19, 1812.
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, District court to be held at Wiscasset, on the second Tuesday of September annually. That from and after the passing of this act, the district court of the United States for the district of Maine, shall be hold it at Wiscasset, within said district, on the second Tuesday of September, annually, instead of the first Tuesday of said month, any thing, in any former act, to the contrary notwithstanding.(a)(a) By the act of March 3, 1813, chap. 60, the time for holding the sessions of the district court at Wiscasset, was changed from be first Tuesday of March, to the last Tuesday of February. By the act of April 3, 1818, chap. 9, the district court of Maine, before holden on the last day of May in each year, shall be holden at the same place on the first Tuesday of June in each year.
+Resolved by the Senate and House of Representatives of the United States of America in Congress assembled,
 
-District court to be held at Wiscasset, on the second Tuesday of September annually.
+Information obtained under the act of May 1, 1810, ch. 38, to be digested.
 
-By the act of March 3, 1813, chap. 60, the time for holding the sessions of the district court at Wiscasset, was changed from be first Tuesday of March, to the last Tuesday of February.
+That the Secretary of the Treasury be directed to employ a person to digest and reduce to such form, as shall be deemed most conducive to the interests of the United States, a statement of the number, nature, extent, situation and value of the arts and manufactures of the United States, together with such other details, connected with these subjects, as can be made from the abstracts and other documents and returns, reported to him by the marshals and other persons employed to collect information in conformity to the second section of the act of the first of May, one thousand eight hundred and ten, and such other information as has been or may be obtained, which the subject will admit of; and that he report the same to Congress.
 
-By the act of April 3, 1818, chap. 9, the district court of Maine, before holden on the last day of May in each year, shall be holden at the same place on the first Tuesday of June in each year.
-
-Approved, November 28, 1811.
+Approved, March 19, 1812.
