@@ -1,13 +1,15 @@
-## Resolution
+## An Act
 
-on the subject of Arts and Manufactures.
+further to prolong the continuance of the Mint at Philadelphia.
 
-March 19, 1812.
+Dec. 2, 1812.
 
-Resolved by the Senate and House of Representatives of the United States of America in Congress assembled,
+[Obsolete.]
 
-Information obtained under the act of May 1, 1810, ch. 38, to be digested.
+The mint continued in Philadelphia until March 4, 1813.
 
-That the Secretary of the Treasury be directed to employ a person to digest and reduce to such form, as shall be deemed most conducive to the interests of the United States, a statement of the number, nature, extent, situation and value of the arts and manufactures of the United States, together with such other details, connected with these subjects, as can be made from the abstracts and other documents and returns, reported to him by the marshals and other persons employed to collect information in conformity to the second section of the act of the first of May, one thousand eight hundred and ten, and such other information as has been or may be obtained, which the subject will admit of; and that he report the same to Congress.
+Act of March 3, 1801, ch. 21, revived.
 
-Approved, March 19, 1812.
+That the act, entitled “An act concerning the mint,” approved March the third, one thousand eight hundred and one, is hereby revived and continued in force and operation, for the further term of five years, after the fourth day of March, one thousand eight hundred and thirteen.
+
+Approved, December 2, 1812.
