@@ -1,17 +1,23 @@
 ## An Act
 
-making an appropriation for carrying into effect the seventh article of the treaty of amity, commerce and navigation, between the United States and his Britannic Majesty.
+concerning drawbacks on goods, wares and merchandise.
 
-Nov. 16, 1803.
+Jan. 5, 1805.
 
-[Obsolete.]
+Part of a former act, imposing restrictions on the exportation of goods from New Orleans, repealed.
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That a sum not exceedingExpenses of treaty with Great Britain of 1794, provision for. fifty thousand dollars, to be paid out of any monies in the treasury not otherwise appropriated, be, and the same hereby is appropriated for the purpose of carrying into effect the seventh article of the treaty concluded at London, on the nineteenth day of November, seventeen hundred and ninety-four, between the United States of America and his Britannic Majesty.
+Act of Feb. 24, 1804, ch. 13, sec. 6.
 
-Expenses of treaty with Great Britain of 1794, provision for.
+That so much of the sixth section of the act, intituled “An act for laying and collecting duties on imports and tonnage within the territory ceded to the United States by the treaty of the thirtieth of April, one thousand eight hundred and three, between the United States and the French Republic; and for other purposes,” as prohibits the allowance of drawbacks of duties on goods, wares and merchandise exported from the port of New Orleans, other than those imported into the same place directly from a foreign port or place, shall be, and the same is hereby repealed.
 
-And be it further enacted, That the accounting officers ofFunds how to be provided. the treasury be, and they are hereby authorized to allow an interest, not exceeding the rate of six per centum per annum, on one third part of the amount of any award made in pursuance of the aforesaid article, and presented at the treasury previous to the passing of this act, to be calculated from the time when such award shall have been presented.
+That any goods, wares, or mer309EIGHTH CONGRESS. Sess. II. Ch. 5. 1805.chandise, which shall be exported from the United States, or the district Goods exported to the westward or southward of Louisiana, entitled to drawback. Act of March 2, 1799, ch. 22. of Mississippi, in the manner prescribed by law, to any foreign port or place, situated to the westward or southward of Louisiana, shall be deemed and taken to be entitled to such drawback of duties as would be allowable thereon, when exported to any other foreign port or place, any thing in the act, intituled “An act to regulate the collection of duties on imports and tonnage,” to the contrary notwithstanding.
 
-Funds how to be provided.
+Goods exported to the westward or southward of Louisiana, entitled to drawback.
 
-Approved, November 16, 1803.
+Act of March 2, 1799, ch. 22.
+
+This act shall commence and be in force from and after the first day Commencement of this act. of March next.
+
+Commencement of this act.
+
+Approved, January 5, 1805.
