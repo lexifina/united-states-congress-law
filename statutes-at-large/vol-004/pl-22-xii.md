@@ -1,13 +1,19 @@
 ## An Act
 
-authorizing the accounting officers of the Treasury Department to pay to the state of Pennsylvania, a debt due that state by the United States.
+to establish a land office in the territory of Michigan.
 
-Feb. 11, 1830.
+Jan. 30, 1833.
 
-[Obsolete.]
+Land district established.
 
-Secretary of the Treasury to pay to state of Penn. $13,795, 54 cents, due for militia services in the year 1794.
+That all that part of the territory of Michigan, which is comprehended within the following boundaries, shall, from and after the passage of this act, constitute one land district Boundaries.for the sale and entry of the public lands, viz: lying between the third and fourth ranges of townships south of the base line and east of the principal meridian, except so much thereof as lies north of the river Huron, of Lake Erie; and also, the first, second, third, fourth, fifth, andTWENTY-SECOND CONGRESS. Sess. II. Ch. 16, 23, 30. 1833.611 sixth ranges of townships south of said base line, and west of said principal meridian. And there is hereby established a land office within theLand-office. same, to be located at such place as the President, in his discretion, shall think proper to designate.
 
-That the Secretary of the Treasury be directed to cause to be paid to the proper officers of the commonwealth of Pennsylvania, the sum of thirteen thousand seven hundred and ninety-five dollars and fifty-four cents, which amount now stands on the books of the Treasury Department to the credit of the agent of Pennsylvania, for paying the militia of that state, in the year one thousand seven hundred and ninety-four; to be paid out of any money in the treasury not otherwise appropriated.
+Boundaries.
 
-Approved, February 11, 1830.
+Land-office.
+
+And be it further enacted, That there shall be appointed byRegister and receiver. the President, by and with the advice and consent of the Senate, under the existing laws, a register and receiver in and for said district, whose compensation shall be the same as provided for other registers and receivers.
+
+Register and receiver.
+
+Approved, January 30, 1833.
