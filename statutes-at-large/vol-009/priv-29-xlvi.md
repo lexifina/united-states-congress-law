@@ -1,11 +1,15 @@
 ## An Act
 
-for the Relief of Adam McCulloch.
+for the Relief of the Heirs of Louis de la Houssaye, deceased.
 
-July 15, 1846.
+March 2, 1847.
 
-A. McCulloch to be paid $300 for his legal title to Goat Island, Maine, on conveying the same to U. S.
+Heirs, &c. of Louis de la Houssaye authorized to locate the tract of land confirmed to them upon any vacant land.
 
-That the Secretary of the Treasury be, and is hereby, authorized to pay, out of any money in the treasury not otherwise appropriated, to Adam McCulloch, the sum of three hundred dollars, if it shall be ascertained by the solicitor of the treasury that the legal title of Goat Island, in the State of Maine, (whereon a lighthouse has been built by the United States,) is in the said Adam McCulloch, and he, the said Adam McCulloch, will first convey his title to said Goat Island to the United States.
+1827, ch. 54.
 
-Approved, July 15, 1846.
+That the heirs and legal representatives of Louis de la Houssaye, deceased, be authorized and permitted to locate the tract of land confirmed to them by an act entitled “An Act for the Relief of the Heirs and legal Representatives of Louis de la Houssaye,” approved second March, eighteen hundred and twenty-seven, upon any vacant public land in the Opelousas land district, in Louisiana: Provided, That said lands shallProviso. not be located in less quantities than a quarter of a section.
+
+Proviso.
+
+Approved, March 2, 1847.
