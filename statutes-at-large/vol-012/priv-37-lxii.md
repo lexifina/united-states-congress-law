@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Francis Huttmann.
+for the Relief of Lieutenant Herman Tuerck.
 
-May 1, 1862.
+Feb. 25, 1863.
 
-That the Secretary of theDuties illegally exacted to be repaid Francis Huttmann. Treasury be, and he is hereby, authorized and directed to adjust the claim of Francis Huttmann for return of tonnage and light duties illegally exacted and paid by him on the Peruvian bark “Callao,” at the port of San Francisco, California, on the fifth day of September, eighteen hundred and forty-eight, amounting to one hundred and twenty-four dollars and eighty cents; and also import duties collected in excess upon the cargo of the said vessel, amounting to the sum of three hundred and fifty dollars and sixteen cents, and to pay him the amount due.
+That the name of HermanInvalid pension to Herman Tuerck. Tuerck, lately serving in the military service of the United States as second lieutenant in company E of the twelfth regiment of Missouri volunteers, be placed on the roll of invalid pensioners, at the rate of twenty-five dollars per month, commencing on the eighth day of March, A. D. eighteen hundred and sixty-two, and to continue during his natural life: Provided, That the pension herein granted shall be in lieu of all other pensions to which the said Lieutenant Tuerck may be entitled under existing laws: And provided, further, That if the said Lieutenant Tuerck shall have heretofore received any money from the government as a pension, under existing laws, the same shall be deducted from the moneys to be received by him under this act.
 
-Duties illegally exacted to be repaid Francis Huttmann.
+Invalid pension to Herman Tuerck.
 
-Approved, May 1, 1862.
+Approved, February 25, 1863.
