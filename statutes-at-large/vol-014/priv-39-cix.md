@@ -1,15 +1,15 @@
 ## An Act
 
-for the Relief of Cordelia Murray.
+for the Relief of Hiram Paulding, Rear-Admiral United States Navy.
 
-June 6, 1866.
+Feb. 28, 1867.
 
-Pension to Cordelia Murray.
+Accounts of Hiram Paulding to be audited, and allowances made.
 
-That the Secretary of the Interior be, and he is hereby, directed to pay to Cordelia Murray, widow of George W. Murray, a pension equal in amount to the pension granted to 1665, ch. 5.Vol. xiii. p. 593.the said George W. Murray, by an act of Congress approved December twentieth, eighteen hundred and sixty-four, entitled “An act for the relief of George W. Murray.”
+That the proper accounting officers of the treasury be, and they are hereby, directed to audit the accounts of Hiram Paulding while a captain in the United States navy, covering his expenditures in the entertainment of foreign officers and people who visited the frigate “Saint Lawrence,” under his command, at For appropriation, see act of March 30, 1867.Vol. xv. ch. 26.Southampton, not exceeding the sum of nine hundred and sixty-three dollars and ninety-two cents; and also his expenditures in entertaining the officers of the governments of Bremerhaven and Stockholm, in the years eighteen hundred and forty-eight, eighteen hundred and forty-nine, and eighteen hundred and fifty, not exceeding the sum of two thousand six hundred and ninety dollars.
 
-1665, ch. 5.
+For appropriation, see act of March 30, 1867.
 
-Vol. xiii. p. 593.
+Vol. xv. ch. 26.
 
-Approved, June 6, 1866.
+Approved, February 28, 1867.
