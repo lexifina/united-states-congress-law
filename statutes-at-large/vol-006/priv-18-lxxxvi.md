@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Josiah Hook, Jun.
+for the relief of Holden W. Prout, administrator on the estate of Joshua W. Prout, deceased.
 
-May 18, 1824.
+March 3, 1825.
 
-That there be paid to Josiah Hook, Jr., collectorPayment to him for expenses in an action of trespass, &c. of Castine, in the state of Maine, the sum of eleven hundred and sixty-five dollars, it being for his expenses in an action of trespass, and the amount of a judgment recovered against him in said action, by Josiah Hoit, in the Supreme Judicial Court of Massachusetts, in the June term of said court, in the county of Hancock, in the year one thousand eight hundred and eighteen, for seizing in the year one thousand eight hundred and fourteen, as collector of Penobscot, twenty-one oxen, one heifer, and one steer, the property of said Josiah Hoit, he, the said Hook, having probable cause to suspect and believe, that said Hoit was transporting said cattle to the territories of the enemies of the United States, to supply them with provisions; and that the said sum be paid to said Josiah Hook, Jr., out of any moneys in the treasury not otherwise appropriated.
+That the proper accounting officers of the treasury department be, and they are hereby, authorized and directed toClaims for pay due certain soldiers to be settled. audit and settle the claims of Holden W. Prout, administrator on the estate of Joshua W. Prout, deceased, for pay due James Milliken, William Melone, Lewis Ashburn, William Trotman, Henry King, James McClenden, William Hill, James Ferguson, William Forest, and Samuel Vance, soldiers of the Mississippi militia, at the time of their respective discharges, and pay the amount found due to the said Holden W. Prout, out of any money in the treasury not otherwise appropriated.
 
-Payment to him for expenses in an action of trespass, &c.
+Claims for pay due certain soldiers to be settled.
 
-Approved, May 18, 1824.
+Approved, March 3, 1825.
