@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of John Chasseaud, the Consul of the United States for Syria and Palestine.
+for the Relief of Bernard O’Neill.
 
-Aug. 3, 1846.
+March 3, 1847.
 
-Amount due for salary to be paid to John Chasseaud.
+$2,000 to be paid to B. O’Neill For the use of his land since 1827, and for sand and wood taken therefrom.
 
-That it shall be lawful for the Secretary of the Treasury of the United States to pay to John Chasseaud, consul of the United States for Syria and Palestine, whatever amount there may be due said Chasseaud for salary while acting as consul aforesaid, and which the Secretary of the Treasury has no authority in law to pay, in consequence of a failure on the part of said Chasseaud to furnish the department of state with the bond and two sureties required by law, although he performed the duties of consul, and was recognized as such by the government of the United States.
+That the Secretary of the Treasury be, and he is hereby, directed to pay to Bernard O’Neill, out of any moneys in the treasury not otherwise appropriated, the sum of two thousand dollars, in full compensation for the use of the government of his land since eighteen hundred and twenty-seven, and for sand and for wood taken therefrom for the use of the United States; and in full for any other damages at any time heretofore done to said lands by agents of the United States.
 
-Approved, August 3, 1846.
+Approved, March 3, 1847.
