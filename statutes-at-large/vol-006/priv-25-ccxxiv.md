@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Sarah Pemberton.
+for the relief of William Traverse.
 
-July 7, 1838.
+March 3, 1839.
 
-That the Secretary of War cause to be paid to Sarah Pemberton, the widow of John Pemberton, a soldier of the RevolutionA pension granted to her. in the Delaware regiment, the sum of eighty dollars per annum during the continuance of her widowhood: the first payment of which sum shall commence on the fourth day of March, anno Domini one thousand eight hundred and thirty-one.
+That the Secretary of the Treasury pay to WilliamPayment for cattle killed for public use. Traverse, out of any money in the treasury not otherwise appropriated, two hundred and twenty-eight dollars, for ten head of cattle killed, the property of said Traverse, in the month of February or March, eighteen hundred and thirty-six, by order of Major Mark A. Cooper, or with his knowledge and approbation, for the subsistence of a battalion of Georgia volunteers under his command, in the service of the United States, then deficient in provisions, near the Saint John’s, in the Territory of Florida.
 
-A pension granted to her.
+Payment for cattle killed for public use.
 
-Approved, July 7, 1838.
+Approved, March 3, 1839.
