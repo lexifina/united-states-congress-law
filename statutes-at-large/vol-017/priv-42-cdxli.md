@@ -1,13 +1,11 @@
 ## An Act
 
-for the Relief of Charles P. S. Wardwell.
+granting a Pension to Martha Tillotson
 
-June 10, 1872.
+March 3, 1873.
 
-Claim of Charles P. S. Ward well for extension of letters-patent may be entertained, &c.
+That the Secretary of the Interior Pension to Martha Tillotson.be, and he is hereby, authorized and directed to place upon the pension roll, subject to the provisions and limitations of the pension laws, the 786 FORTY-SECOND CONGRESS. Sess. III. Ch. 442–447. 1873.name of Martha Tillotson, widow of George W. Tillotson, late a private in company D, first Ohio light artillery, from and after the approval of this act
 
-That the commissioner of patents be, and hereby is, authorized to entertain, consider, and decide upon the application of Charles P. S. Wardwell, for extension of letters-patent granted to the said Ward well for an “improved circular-saw machine or bench,” bearing date the tenth day of March, anno Domini eighteen hundred and fifty-seven, in the same manner, upon the same evidence, and to the same effect as if said application had been filed in due form and within Provisos.the time prescribed by law: Provided, That the application be made within sixty days from the passage of this act: And provided further, That nothing herein shall be so construed as to hold responsible in damages any person who may have manufactured, applied, or used said improvement between the expiration of the said patent and the approval of this act.
+Pension to Martha Tillotson.
 
-Provisos.
-
-Approved, June 10, 1872.
+Approved, March 3, 1873.
