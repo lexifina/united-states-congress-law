@@ -1,15 +1,13 @@
 ## An Act
 
-declaring the consent of Congress to an act of the stale of North Carolina for the relief of sick and disabled American Seamen.
+providing additional penalties for false entries for the benefit of drawback, or bounty on exportation.
 
-April 4, 1818.
+Feb. 20, 1819.
 
-That the assent of The assent of Congress granted to an act of North Carolina for the relief of sick and disabled American seamen. This act in force for five years.Congress be, and hereby is, granted and declared to an act of the legislature of the State of North Carolina, entitled “An act for the relief of sick and disabled American seamen,” and passed on the twenty-third day of December last; and the said act is hereby ratified and confirmed.
+That in addition to the forfeitures Act of March 2, 1799, ch. 22. A sum equal to the value of the articles, forfeited by persons making false entry for benefit of drawback or bounty, in addition to former penalties.and penalties heretofore provided by law, for making a false entry with the collector of any district, of any goods, wares, or merchandise, for the benefit of drawback or bounty on exportation, the person making such false entry shall, (except in the cases heretofore excepted by law,) forfeit and pay to the United States a sum equal to the value of the articles mentioned or described in such entry; to be sued for, recovered, distributed, and accounted for, in the manner prescribed by the act entitled “An act to regulate the duties on imports and tonnage,” passed on the second day of March, one thousand seven hundred and ninety-nine.
 
-The assent of Congress granted to an act of North Carolina for the relief of sick and disabled American seamen.
+Act of March 2, 1799, ch. 22.
 
-This act in force for five years.
+A sum equal to the value of the articles, forfeited by persons making false entry for benefit of drawback or bounty, in addition to former penalties.
 
-And be it further enacted, That this act shall be in force for five years and no longer.
-
-Approved, April 4, 1818.
+Approved, February 20, 1819.
