@@ -1,13 +1,11 @@
 ## An Act
 
-for the relief of James Young.
+for the relief of Moses Bliss.
 
-March 3, 1835.
+June 7, 1836.
 
-That the Commissioner of Public Buildings be,Lot in Washing-ton city to be conveyed to him. and he is hereby, required to convey, in fee simple, to James Young, or his assigns, lot number sixteen, square six hundred and eighty-six, in the city of Washington, upon the payment by said Young, or his assigns, for said Jot, at the rate of one cent per square foot; Provided, however, Proviso.That said Young, or his assigns, shall pay for said lot, at the rate aforesaid, within six months after the passage of this act.
+That the Secretary of the Treasury be, and he is Payment to him of certain fees as marshal.hereby, authorized and directed to cause to be paid to Moses Bliss, late deputy marshal of the district of Vermont, out of any money remaining in the treasury not otherwise appropriated, the sum of one hundred and forty dollars and fifty-six cents, being the amount of fees due him on certain process and executions in favor of the United States, which were served and executed by him while deputy marshal aforesaid; which fees were charged in his account, and disallowed by the accounting officers of the Treasury Department.
 
-Lot in Washing-ton city to be conveyed to him.
+Payment to him of certain fees as marshal.
 
-Proviso.
-
-Approved, March 3, 1835.
+Approved, June 7, 1836.
