@@ -1,11 +1,13 @@
 ## An Act
 
-for the relief of Denton, Little, and Company, and of Harman Hendrick, of New York.
+for the relief of Robert Haile.
 
-Feb. 18, 1820.
+Jan. 27, 1835.
 
-That there be refunded and paid to Denton, Little, and Company, of the city of New York, the sum of two hundredCertain duties to be refunded. and seventy-one dollars seven cents; and to Harman Hendrick, also of New York, the sum of five thousand seven hundred and twenty-five dollars and sixty-one cents; the said several sums having been paid, by the persons above named, to the collector of New York, on the importation into the United States of sundry copper bottoms, bolts, or bars, the same not being liable to the payment of duties.
+That the Secretary of War be, and is hereby, authorized to issue to Robert Haile a land warrant for three hundredLand warrant to be issued. and twenty acres of land in lieu of warrant number sixteen, issued on the sixth March eighteen hundred and seven, in favor of Thomas F.Act of March 3, 1807. ch. 32. Howard under the act of third March, eighteen hundred and seven, 606TWENTY-THIRD CONGRESS. Sess. II. Ch. 14, 15, 16, 18. 1835entitled “An act making compensation to Messrs. Lewis and Clark and their companions,” which warrant was afterwards assigned to Robert Haile, and appears to have been lost.
 
-Certain duties to be refunded.
+Land warrant to be issued.
 
-Approved, February 18, 1820.
+Act of March 3, 1807. ch. 32.
+
+Approved, January 27, 1835.
