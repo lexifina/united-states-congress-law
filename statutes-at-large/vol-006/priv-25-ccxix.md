@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of James H. Brailford.
+for the relief of Patrick Green.
 
-July 7, 1838.
+March 3, 1839.
 
-That the Secretary of War be, and he is hereby,To be placed on pension roll. authorized and directed to place the name of James H. Bradford, of the state of Massachusetts, on the roll of invalid pensioners; who shall be entitled to receive a pension at the rate of fifteen dollars per month, from the first day of January, eighteen hundred and thirty-eight, and to continue during his natural life.
+That Patrick Green, who was wounded on the night of the eighth of July, eighteen hundred and twenty-three, whilst Payment Tor protecting the mail.protecting and defending the mail between Baltimore and Havre de Grace, be, and he is hereby, allowed the sum of one thousand dollars; to be paid out of any money in the treasury not otherwise appropriated.
 
-To be placed on pension roll.
+Payment Tor protecting the mail.
 
-Approved, July 7, 1838.
+Approved, March 3, 1839.
