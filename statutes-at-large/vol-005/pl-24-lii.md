@@ -1,33 +1,19 @@
 ## An Act
 
-making appropriations for the payment of the revolutionary and other pensioners of the United States, for the year one thousand eight hundred and thirty-six.
+to authorize the New Orleans and Carrolton Railroad Company to construct a railroad from Carrolton to the fawn of Bayou Sara, in the State of Louisiana.
 
-April 14, 1836.
+March 3, 1837.
 
-[Obsolete.]
+ThatRight of way granted through portions of the public lands remaining unsold. there be, and is hereby, granted to the New Orleans and Carrolton Railroad Company, incorporated by the Legislature of Louisiana, the right of way through such portion of the public lands remaining unsold, for the extension of their railroad from Carrolton to the town of Bayou Sara, in the said State: Provided,Proviso. That the portion of the public lands occupied therefor, shall not exceed eighty feet in breadth; that the route of the said road shall be designated, and marked on the ground by plain landmarks, within the period of eighteen months from the passage of this act, and a copy of the notes of survey and plat thereof, with a description of the said landmarks, be transmitted to the General Land Office, in Washington, within the period aforesaid.
 
-That the following sums be, and the same are hereby appropriated to be paid out of any money in the Treasury, not otherwise appropriated, for the pensioners of the United States, for the year one thousand eight hundred and thirty-six;
-
-For the revolutionary pensioners under the several acts, other thanRevolutionary pensioners. those of the fifteenth of May, one thousand eight hundred and twenty-eight, the seventh of June, one thousand eight hundred and thirty-two, and the fifth of July, one thousand eight hundred and thirty-two, in addition to an unexpended balance of three hundred and thirty-five thousand three hundred and ninety-five dollars and seventy cents, the sum of three hundred and forty-seven thousand six hundred and twenty-nine dollars.
-
-Revolutionary pensioners.
-
-For the invalid pensioners, under various laws, in addition to an unexpendedInvalid pensioners. balance of two hundred and one thousand, seven hundred and twenty-one dollars and twenty-seven cents, one hundred and five thousand, eight hundred and twenty-five dollars.
-
-Invalid pensioners.
-
-For pensions to widows and orphans, payable through the office of theWidows and orphans.No banknote of less denomination than ten dollars after March 3, 1837.No bank-note of less denomination than twenty dollars to be offered in payment by the United States; and no bank-note unless equivalent to specie, or convertible into gold or silver without loss, to be paid.Act of Aug. 13, 1811, ch. 7.Proviso. Third Auditor, in addition to the unexpended balance of two thousand one hundred and ninety-five dollars and twenty-two cents, two thousand dollars.
-
-Widows and orphans.
-
-No banknote of less denomination than ten dollars after March 3, 1837.
-
-No bank-note of less denomination than twenty dollars to be offered in payment by the United States; and no bank-note unless equivalent to specie, or convertible into gold or silver without loss, to be paid.
-
-Act of Aug. 13, 1811, ch. 7.
+Right of way granted through portions of the public lands remaining unsold.
 
 Proviso.
 
-And be it further enacted, That hereafter, no bank note of less denomination than ten dollars, and that from and after the third day of March, anno Domini, eighteen hundred and thirty-seven, no bank note of less denomination than twenty dollars shall be offered in payment in any case whatsoever in which money is to be paid by the United States or the Post Office Department, nor shall any bank note, of any denomination, be so offered, unless the same shall be payable, and paid on demand, in gold or silver coin, at the place where issued, and which shall not be equivalent to specie at the place where offered, and convertible into gold or silver upon the spot, at the will of the holder, and without delay or loss to him; Provided, That nothing herein contained shall be construed to make any thing but gold or silver a legal tender by any individual, or by the United States.
+And be it further enacted, ThatEarth, stone, &c., may be used while said lands remain unsold. so long as the public lands in the vicinity of the said road shall remain unsold, the said company shall have power to take therefrom such materials of earth, stone, and198TWENTY-FOURTH CONGRESS. Sess. II. Ch. 75. Res. 1. 1837. wood, as may be necessary for the construction of the said road: Provided,Proviso. That the grants herein contained, us well of the use of the public lands as of the materials for the said road, shall cease and determine, unless the same shall be begun within the period of two years from the date of this act, and completed within a period of six years.
 
-Approved, April 14, 1836.
+Earth, stone, &c., may be used while said lands remain unsold.
+
+Proviso.
+
+Approved, March 3, 1837.
