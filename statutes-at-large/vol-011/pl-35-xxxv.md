@@ -1,21 +1,23 @@
 ## An Act
 
-to amend the Act entitled “An Act to ascertain and settle the private Land Claims in the State of California,” passed March third, eighteen hundred and fifty-one.
+for the Relief of the Mobile and Ohio Railroad Company.
 
-May 11, 1858.
+Feb. 18, 1859.
 
-1851, ch. 41.
+That whereas the State ofPreamble. Mississippi, by its act approved on the twenty-eighth of January, eighteen hundred and fifty-two, and the State of Alabama, by its act approved on the first of December, eighteen hundred and fifty-one, did transfer to the Mobile and Ohio Railroad Company the lands which were granted to said States under the provisions of the act of Congress approved the twentieth1850, ch. 61, § 7.vol. ix. p. 467.Transfers by the States of Alabama and Mississippi confirmed.Time for completing the road extended to Sept. 20, 1865. September, eighteen hundred and fifty, to aid in the construction of a railroad from Mobile to the mouth of the Ohio River, the said transfers of said lands so made by said States, respectively, to said company, are hereby recognized, ratified, and confirmed, and the title to all bona fide purchasers of said company are also hereby confirmed; and that the time limited by said original act of Congress for the completion of said railroad is hereby extended, and the said company is allowed further time till the twentieth of September, in the year eighteen hundred and sixty-five, to complete the same, anything in said act to the contrary notwithstanding: Provided, nevertheless, That the said Mobile and Ohio Railroad CompanyProviso. be subjected to, and shall comply with all the conditions, restrictions, and limitations contained in the act of Congress above referred to, approved the twentieth September, eighteen hundred and fifty; And provided, ThatProviso.385THIRTY-FIFTH CONGRESS. Sess. II. Ch. 58, 59. 1859. nothing herein contained shall be construed so as to release the States of Mississippi or Alabama from any liability imposed upon them by the said act of September twentieth, eighteen hundred and fifty.
 
-Vol. ix. p. 631.
+Preamble.
 
-That in cases pending in theFederal court in one district may issue a subpœna, or a subpœna duces tecum, for witnesses, &c. in the other district. district courts of the United States in California, on appeal from the decree of the commissioners to ascertain and settle the private land claims in the State of California, under the act of Congress passed March third, eighteen hundred and fifty-one, if either party shall desire to examine any witness residing in any other district within said State, or shall require the production of any paper, written instrument, book, or document, supposed to be in the possession or power of a witness residing in another district, the court wherein the case is pending, or any judge thereof, being satisfied, by affidavit or otherwise, of the materiality of such witness, or of the production of such paper, written instrument, book, or document, as evidence of the case, may order the clerk of said court to issue a subpœna, or a subpœna duces tecum for such witness and for such paper, written instrument, book, or document; which subpœna or subpœna duces tecum shall run into any other district in said State, and be served by the marshal ofSubpœna, how served.Authority of court to enforce obedience to the writ. either district, as the court or judge may direct: And the court or judge ordering said writ shall have power to enforce obedience to said process, and punish disobedience by attachment, and in like manner as if said witness resided within the district where the cause may be pending; and all attachments and process necessary to enforce obedience or punish disobedience to the aforesaid writs of subpœna and subpœna duces tecum may be served and executed by the marshal of either district, as the court or judge may direct: Provided, That a witness attending the court under a subpœnaWitness-fees for attendance. issued under the provisions of this act, in a district in which he does not reside, shall be entitled to the same fees for attendance as are allowed by the laws of the State of California to witnesses in similar cases.
+1850, ch. 61, § 7.
 
-Federal court in one district may issue a subpœna, or a subpœna duces tecum, for witnesses, &c. in the other district.
+vol. ix. p. 467.
 
-Subpœna, how served.
+Transfers by the States of Alabama and Mississippi confirmed.
 
-Authority of court to enforce obedience to the writ.
+Time for completing the road extended to Sept. 20, 1865.
 
-Witness-fees for attendance.
+Proviso.
 
-Approved, May 11, 1858.
+Proviso.
+
+Approved, February 18, 1859.
