@@ -1,13 +1,11 @@
 ## An Act
 
-to postpone the fourth instalment of deposite with the States.
+to authorize the President of the United States to cause the public vessels to cruise upon the coast in the winter season and to relieve distressed navigators.
 
-Oct. 2, 1837.
+Dec. 22, 1837.
 
-Act of June 23, 1836, ch. 115, sec. 13, Postponed till 1st Jan. 1839.
+The President authorized to cause the public vessels to cruise upon the coast in the winter for the relief of distressed navigators.
 
-That the transfer of the fourth instalment of deposites directed to be made with the States, under the thirteenth section of the act of June twenty-third, eighteen hundred and thirty-six, be and the same is hereby postponed till the first day of January, one thousand eight hundred and thirty-nine; Provided,Proviso. That the three first instalments under the said act shall remain on deposite with the States, until otherwise directed by Congress.
+That the President of the United States be, and hereby is, authorized to cause any suitable number of public vessels, adapted to the purpose, to cruise upon the coast, in the severe portion of the season, when the public service will allow of it, and to afford such aid to distressed navigators as their circumstances and necessities may require; and such public vessels shall go to sea prepared fully to render such assistance.
 
-Proviso.
-
-Approved, October 2, 1837.
+Approved, December 22, 1837.
