@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Elisha W. Dunn, a Paymaster in the United States Navy.
+for the Relief of Nancy Hinton.
 
-June 21, 1866.
+Feb. 28, 1867.
 
-That the proper accounting officersElisha W. Dunn, settlement of accounts of. of the United States treasury be, and they are hereby, authorized and directed, in the settlement of the accounts of Elisha W. Dunn, a paymaster in the United States navy, to receive and allow, where the proper vouchers cannot be obtained, statements verified by his oath, or such other satisfactory evidence as he may present, of all expenditures made by him for the government, or losses sustained by him in consequence of the destruction by fire of the money, papers, and property, of the United States, in charge of the said Elisha W. Dunn, on board of the United States naval wharf-boat at Mound City, Illinois, at the burning of that vessel on the first of June, one thousand eight hundred and sixty-four.
+Pension to Nancy Hinton.
 
-Elisha W. Dunn, settlement of accounts of.
+That the Secretary of the Interior be, and he is hereby, authorized and directed to place the name of Nancy Hinton, widow of John Hinton, late a private in Davis County Home Guard, on the pension roll, at the rate of eight dollars per month, and continue during her widowhood; and in the event of the marriage or death of said Nancy Hinton, then to the minor children of John Hinton, subject to the limitations and restrictions of the pension laws.
 
-Approved, June 21, 1866.
+Approved, February 28, 1867.
