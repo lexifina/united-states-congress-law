@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of James Pierce.
+for the relief of Samuel Hodgdon.
 
-May 7, 1822.
+March 3, 1823.
 
-That there be paid to James Pierce, of the state of Ohio, out of any money in the treasury not otherwise appropriated, 274 SEVENTEENTH CONGRESS. Sess. I. Ch. 98, 99, 100, 101. 1822. Allowance for wagon and horses, captured by the enemy.four hundred and thirty dollars; being the value of a wagon and four horses employed in the service of the United States in the late war, and captured by the enemy at the surrender of Detroit.
+That the accounting officers of the treasury department be, and they are hereby, authorized to revise the accountsAccounts of John Smith to be revised. of John Smith, late of Ohio, as contractor for the supply of the army of the United States, arising out of the contracts in which the said Samuel Hodgdon was one of the sureties of said contractor, and to cause the judgment, obtained by the United States against said Samuel, on such contracts, to be credited with all such sums as shall appear to be equitably due to said contractor upon such contracts.
 
-Allowance for wagon and horses, captured by the enemy.
+Accounts of John Smith to be revised.
 
-Approved, May 7, 1822.
+Approved, March 3, 1823.
