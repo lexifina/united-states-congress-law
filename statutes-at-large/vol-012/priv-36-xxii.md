@@ -1,11 +1,15 @@
 ## An Act
 
-for the Relief of Moses Noble.
+for the Relief of Robert A. Matthews.
 
-April 11, 1860.
+January 29, 1861.
 
-That the Secretary of the Treasury be directed, out of any money in the treasury not otherwise appropriated,$1,704.68 to be paid Moses Noble, agent for fishing bounties. to pay to Moses Noble, agent, for the brig “Good Hope,” and the schooners Delta, Jasper, Sardine, Five Sisters, Commonwealth, and Two Brothers, for the benefit of the persons entitled thereto, the sum of one thousand seven hundred and four dollars and sixty-eight cents, the same being for fishing bounties to which said vessels became entitled in the fishing season of the year eighteen hundred and fifty-two.
+That the Commissioner of the General Land-Office be, and he is hereby, authorized and directed to payRepayment to Robert A. Matthews of price of land entry, since cancelled. to Robert A. Matthews, attorney of Charles W. Tosh, the amount of the price received from said Tosh for one hundred and fifty-five and sixty-two one hundredth acres of land, entered by him at the land-office, at Sioux City, in the State of Iowa, on the second October, eighteen hundred and fifty-six, as per register’s certificate and receiver’s receipt, both numbered four hundred and fifty-five, the said entry having since been cancelled as embracing land within the limits of the railroad grants made by Congress1856, ch. 28.Vol. xi. p. 9. by act approved fifteenth May, eighteen hundred and fifty-six.
 
-$1,704.68 to be paid Moses Noble, agent for fishing bounties.
+Repayment to Robert A. Matthews of price of land entry, since cancelled.
 
-Approved, April 11, 1860.
+1856, ch. 28.
+
+Vol. xi. p. 9.
+
+Approved, January 29, 1861.
