@@ -1,11 +1,15 @@
 ## An Act
 
-to increase the allowance of the judges of the Orphans’ Court in the counties of Washington and Alexandria.
+to revive and continue in force “An act fixing the compensations of the secretary of the Senate and clerk of the House of Representatives, of the clerks employed in their offices, and of the librarian,” approved the eighteenth day of April, one thousand eight hundred and eighteen.
 
-May 1, 1820.
+March 3, 1821.
 
-Each judge of the orphans’ court in the District of Columbia, allowed 6 dollars for each day he attends, &c.
+[Obsolete.]
 
-That from and after the passing of this act, the judge of the orphans’ court for the county of Washington, in the District of Columbia, and the judge of the orphans’ court for the county of Alexandria, in the same district, shall each be entitled to receive, in lieu of his present compensation, the sum of six dollars for every day he shall attend in the execution of his office: to be paid in the same manner as is now by law directed.
+That the act, entitled “An act Act of April 18, 1818, ch. 69. The act of April 18, 1818, ch. 69, revived and continued until Jan. 1, 1824.fixing the compensations of the secretary of the Senate and clerk of the House of Representatives, of the clerks employed in their offices, and of the librarian,” approved the eighteenth day of April, one thousand eight hundred and eighteen, be, and the same is hereby, revived and continued in force from the first day of January, one thousand eight hundred and twenty-one, until the first day of January, one thousand eight hundred and twenty-four.
 
-Approved, May 1, 1820.
+Act of April 18, 1818, ch. 69.
+
+The act of April 18, 1818, ch. 69, revived and continued until Jan. 1, 1824.
+
+Approved, March 3, 1821.
