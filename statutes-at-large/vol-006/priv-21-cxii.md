@@ -1,13 +1,15 @@
 ## An Act
 
-for the relief of Mountjoy Bayly.
+for the relief of John Gough, and other Canadian refugees.
 
-May 26, 1830.
+March 3, 1831.
 
-That the Secretary of War be directed to pay to Mountjoy Bayly, his commutation of five years’ full pay as a Captain inCommutation of pay as a captain.Proviso. the Maryland line, in the war of the revolution: Provided, He shall satisfy the said Secretary that he was entitled to said commutation, and never received it from the United States.
+That the President of the United States be authorized to issue to John Gough, of Indiana, a patent for the north-eastLand patent to issue. quarter of section eleven, in township twelve, north, of range nine, west, in the Vincennes land district, upon the condition expressed therein, that neither said John, nor any person under him, shall claim any benefit under a patent erroneously issued for the south-east quarter of said section, and alleged to be lost.
 
-Commutation of pay as a captain.
+Land patent to issue.
 
-Proviso.
+And be it further enacted, That the existing laws for theExisting laws applicable to correction of errors, &c. correction of errors in the purchase of the public land, shall be equally applicable to erroneous locations of the warrants of the Canadian refugees.
 
-Approved, May 26, 1830.
+Existing laws applicable to correction of errors, &c.
+
+Approved, March 3, 1831.
