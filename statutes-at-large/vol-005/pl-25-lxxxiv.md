@@ -1,31 +1,21 @@
 ## An Act
 
-making appropriations for the continuation of the Cumberland road in Ohio, Indiana, and Illinois, and for other purposes.
+making an appropriation for the protection of the Northern and Northwestern frontier of the United States.
 
-May 25, 1838.
+March 3, 1839.
 
-Act of March 3, 1837, ch. 46.
+[Obsolete.]
 
-That the following sums of money be, and the same are hereby, appropriated, to be paid out of any moneys in the Treasury unappropriated, to wit:
+Appropriation.
 
-For the continuation of the Cumberland road in the State of Ohio, In Ohio. the sum of one hundred and fifty thousand dollars.
+That the sum of five hundred thousand dollars, in addition to a former appropriation, shall be, and the same is hereby, appropriated, out of any unappropriated money in the Treasury to defray any expenses which have been or may be incurred in protecting the Northern and Northwestern frontier of the United States, by the employment of steamboats, the transportation of troops and supplies, or any other extraordinary expenses attending the operations of the army in the defence of that frontier, and by calling out, under the direction of the President of the United States, any part of the militia or volunteers, according to the provisions of the constitution352TWENTY-FIFTH CONGRESS. Sess. III. Ch. 85, 86. 1839. How to be expended.Act of Jan. 2, 1795, ch. 9.Act of April 5, 1832, ch. 64.Act of March 19, 1836, ch. 44.and laws; and such part of said sum as may be required for the latter purpose, shall be expended under the direction of the Secretary of War, conformably to the provisions of the act of Congress of January the second, seventeen hundred and ninety-five; of the act of April the fifth, eighteen hundred and thirty-two, making appropriations for the support of the army; and of the act of March the nineteenth, eighteen hundred and thirty-six, providing for the payment of volunteer and militia corps in the service of the United States.
 
-In Ohio.
+How to be expended.
 
-For the continuation of the Cumberland road in the State of Indiana, In Indiana. the sum of one hundred and fifty thousand dollars, including bridges.
+Act of Jan. 2, 1795, ch. 9.
 
-In Indiana.
+Act of April 5, 1832, ch. 64.
 
-For the continuation of the Cumberland road in the State of Illinois, In Illinois. the sum of one hundred and fifty thousand dollars.
+Act of March 19, 1836, ch. 44.
 
-In Illinois.
-
-For the completion of the bridge over Dunlap’s creek, on the Cumberland Bridge over Dunlap’s creek. road, in the State of Pennsylvania, the sum of nine thousand dollars; which said appropriations are made upon the same terms, and Terms of the appropriation. shall be subject to all the provisions, conditions, restrictions, and limitations, touching appropriations for the Cumberland road, contained in the act entitled “An act to provide for continuing the construction, and 1837, ch. 46. for the repair of certain roads, and for other purposes, during the year eighteen hundred and thirty-seven,” approved on the third day of March, one thousand eight hundred and thirty-seven.
-
-Bridge over Dunlap’s creek.
-
-Terms of the appropriation.
-
-1837, ch. 46.
-
-Approved, May 25, 1838.
+Approved, March 3, 1839.
