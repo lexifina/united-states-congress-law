@@ -1,25 +1,15 @@
 ## An Act
 
-to establish a Collection District in the State of Texas, and for other Purposes.
+to encourage Enlistments in the regular Army.
 
-Dec. 31, 1845.
+Jan. 12, 1847.
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, Texas made one collection district and Galveston the port of entry. That the State of Texas shall be one collection district and the city of Galveston the only port of entry, to which shall be annexed Sabine, Velasco, Matagorda, Ports of delivery.Cavallo, La Vaca, and Corpus Christi, as ports of delivery only.
+ThatEnlistments to be for the war. during the continuance of the war with Mexico, the term of enlistment of the men to be recruited for the regiments of dragoons, artillery, infantry, and riflemen of the present military establishment, shall “be during117118TWENTY-NINTH CONGRESS. Sess. 118. the war,” or five years, at the option of the recruit, unless sooner discharged.
 
-Texas made one collection district and Galveston the port of entry.
+Enlistments to be for the war.
 
-Ports of delivery.
+And be it further enacted, ThatBounty to recruits. there shall be allowed and paid to every able-bodied man who shall be duly enlisted to serve in the artillery or infantry for the term of five years, or during the war, a bounty of twelve dollars; but the payment of six dollars of the said bounty shall be deferred until the recruit shall have joined for duty the regiment in which he is to serve.
 
-A collector to be appointed.
+Bounty to recruits.
 
-And be it further enacted, That a collector for the District of Texas aforesaid shall be appointed by the President, with the ad-vice and consent of the Senate of the United States, who shall hold his office upon the terms and for the time prescribed by law for the like offices in other districts. The said collector shall reside at the Salary of collector.city of Galveston, and he shall be entitled to a salary not exceeding two thousand dollars, including in that sum the fees allowed by law; and the amount he shall collect in any one year for fees exceeding the said sum of two thousand dollars, shall be accounted for and paid into the treasury of the United States.
-
-Salary of collector.
-
-Surveyors to be appointed for each of the ports of delivery.
-
-And be it further enacted, That a surveyor for each of the aforesaid ports of delivery, to wit, Sabine, Velasco, Matagorda, Cavallo, La Vaca, and Corpus Christi, shall be appointed by the President, with the consent of the Senate of the United States, who shall hold their offices respectively upon the terms and for the time prescribed by law for the like offices in other districts. The said surveyors Their salaries and fees.shall be entitled each to a salary not exceeding one thousand dollars, including in that sum the fees allowed by law; and the amount collected by any of said surveyors in any one year for fees, exceeding the said sum of one thousand dollars, shall be accounted for and paid into the treasury of the United States.
-
-Their salaries and fees.
-
-Approved, December 31, 1845.
+Approved, January 12, 1847.
