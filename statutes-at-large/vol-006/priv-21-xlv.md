@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Oread Glover.
+for the relief of Simeon C. Whittier.
 
-March 25, 1830.
+March 2, 1831.
 
-That the Secretary of the Treasury pay to Cread Glover, out of any money in the treasury not otherwise appropriated,Payment for a horse lost. the sum of sixty dollars, the value of a horse lost by him while in the military service of the United States, during the late war, in the expedition under the command of Governor Shelby, by reason of the said Glover’s being dismounted and separated from his horse at the mouth of Portage river, in the state of Ohio.
+That there be paid to Simeon C. Whittier, of Hallowell, in the state of Maine, out of any money in the treasury, notCertain moneys illegally demanded of h m as surety, &c., refunded. otherwise appropriated, the principal sum of three hundred and fifty-six dollars and fifty-three cents, with interest thereon, at the rate of six per centum per annum from the twelfth day of July, one thousand eight hundred and twenty; and, also, the further principal sum of one hundred dollars, with interest thereon, at the rate of six per centum per annum, from the ninth day of September, one thousand eight hundred and twenty; and, also, the further principal sum of two hundred and one dollars and two cents, with interest thereon, at the rate of six per centum per annum, from the thirty-first day of May, one thousand eight hundred and twenty-eight; the said several sums having been illegally demanded and received by the United States of said Whittier, as one of the sureties of Daniel Evans, formerly a collector of the direct taxes and internal duties for the fourth collection district in Massachusetts.
 
-Payment for a horse lost.
+Certain moneys illegally demanded of h m as surety, &c., refunded.
 
-Approved, March 25, 1830.
+Approved, March 2, 1831.
