@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Samuel Bragdon, David Chase, and the crew of the schooner Halcyon.
+for the relief of Marinus W. Gilbert.
 
-Jan. 27, 1835.
+Feb. 17, 1836.
 
-That the Collector of the Customs in Newburyport, Allowance to a fishing schooner lost at sea.state of Massachusetts, is hereby authorized to pay to Samuel Bragdon, David Chase, and the officers and crew of the schooner Halcyon, which was lost at sea, to be distributed according to law, the same sum said vessel would have been entitled to receive as a bounty or drawback if she had safely arrived in port; having complied with all the requirements of law necessary to receive such bounty or drawback for having been engaged four months or more in the cod-fishery.
+That the Secretary of the Treasury pay to Marinus Payment of interest on money advanced by him.W. Gilbert, the sum of one hundred and sixty-seven dollars and forty cents, out of any money in the treasury, not otherwise appropriated, being interest on money advanced by him to pay off the troops in the service of the United States, on the twentieth of July, eighteen hundred and fifteen, and not repaid when demanded.
 
-Allowance to a fishing schooner lost at sea.
+Payment of interest on money advanced by him.
 
-Approved, January 27, 1835.
+Approved, February 17, 1836.
