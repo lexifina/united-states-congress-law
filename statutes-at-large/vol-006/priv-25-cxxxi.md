@@ -1,11 +1,11 @@
 ## An Act
 
-granting a pension to Frederick Hill.
+for the relief of Return B. Brown.
 
-June 28, 1838.
+March 3, 1839.
 
-That the Secretary of War be, and he is hereby, directed to place the name of Frederick Hill, of the county of Bedford,To be placed on pension roll. in the state of Pennsylvania, on the roll of revolutionary pensioners, and to pay to him at the rate of thirty-six dollars per annum, commencing on the fourth day of March, eighteen hundred and thirty-one, and to continue during his natural life.
+That the proper accounting officers of the War Claims to be settled, &c.Department be, and they are hereby, authorized to inquire into and settle the claims of Return B. Brown, late a captain in the army, and, upon proof, to allow him such credit as may be equitable and just, notwithstanding the judgment which the United States have recovered against him; and that such sums as may thus [be] found due to him shall be applied to the amount thereof in satisfaction of said judgment
 
-To be placed on pension roll.
+Claims to be settled, &c.
 
-Approved, June 28, 1838.
+Approved, March 3, 1839.
