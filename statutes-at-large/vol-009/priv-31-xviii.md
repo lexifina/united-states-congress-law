@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Jesse Sutton.
+for the Relief of the legal Representatives of Robert S. Burrough and of Stephen Hopkins.
 
-June 5, 1850.
+Feb. 27, 1851.
 
-One thousand dollars appropriated for relief of Jesse Sutton.
+Payment to legal representatives of Robert S. Burrough and Stephen Hopkins.
 
-That the Secretary of the Treasury pay to Jesse Sutton, out of any money in the treasury not otherwise appropriated, the sum of one thousand dollars, for services rendered, and coal, iron, and steel furnished the Texas Indians, as public blacksmith, from the twentieth of May, eighteen hundred and forty-six, to the twentieth of May, eighteen hundred and forty-seven.
+That the Secretary of the Treasury be, and he is hereby, directed to pay to the legal representatives of Robert S. Burrough, deceased, and of Stephen Hopkins, deceased, formerly weighers of merchandize in the custom house at Providence, Rhode Island, the sum of seven hundred and nine dollarsTHIRTY-FIRST CONGRESS. Sess. II. Ch. 19, 27, 28, 29.811 and eighty-two cents, (without interest,) in full compensation for fees alleged to have been withheld from them by the United States, and which had accrued between the first day of July, seventeen hundred and ninety-nine, and the thirtieth of June, eighteen hundred and five, and shall take their receipts in full therefor.
 
-Approved, June 5, 1850.
+Approved, February 27, 1851.
