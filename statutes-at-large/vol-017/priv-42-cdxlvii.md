@@ -1,11 +1,9 @@
 ## An Act
 
-for the Relief of Horace B. Shepard, of Indiana.
+to remove the political Disabilities of Daniel C. Dejarnette, of Virginia.
 
-June 10, 1872.
+March 3, 1873.
 
-Payment to Horace B Shepard
+That all political disabilities imposed by the third section FORTY-SECOND CONGRESS. Sess. III. Ch. 448–451. 1873. 787of the fourteenth amendment of the Constitution of the United States be, and the same are hereby, removed from Daniel C. Dejarnette, and J. M. L. Curry, of Virginia.
 
-That there shall be refunded and paid to Horace B. Shepard, late collector of internal revenue for the first collection district of Indiana, the sum of one thousand and six dollars and seventy-five cents for beer-stamps, amounting to that sum, intrusted to him for sale while acting as such collector, and destroyed by fire by the burning of his office on the twenty-ninth day of March, in the year eighteen hundred and sixty-seven, and which were charged to, and have been accounted for by, him in the final settlement of his accounts with the government.
-
-Approved, June 10, 1872.
+Approved, March 3, 1873.
