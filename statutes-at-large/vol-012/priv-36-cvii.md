@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of James Phelan.
+for the Relief of Lewis Warrington, Paymaster, United States Navy.
 
-June 9, 1860.
+March 2, 1861.
 
-That the sum of two hundred and fifty dollars be paid to James Phelan for his services in prosecutingPayment to James Phelan.————Craig, indicted before the district federal court of the United States for the northern district of Mississippi, under the appointment of the Honorable Samuel J. Gholson, on a charge of robbing the United States mail; and that said sum be paid out of any money in the treasury not otherwise appropriated.
+That the proper accounting officersAccounts of Lewis Warrington, how to be settled. of the Treasury be, and they are hereby, authorized and directed, in the settlement of the accounts of Lewis Warrington as Paymaster of the Pensacola Navy Yard where the proper vouchers cannot be produced, to receive and allow statements verified by his oath, of expenditures or losses incurred in consequence of the forcible seizure and detention of the papers and property of the government at said yard by the military of the State of Florida: Provided, That the Secretary of the Navy shall be satisfied that said Warrington’s vouchers are improperly withheld from him.
 
-Payment to James Phelan.
+Accounts of Lewis Warrington, how to be settled.
 
-Approved, June 9, 1860.
+Approved, March 2, 1861.
