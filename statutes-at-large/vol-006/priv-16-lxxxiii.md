@@ -1,13 +1,11 @@
 ## An Act
 
-for the relief of the heirs of Abijah Hunt and William Gordon Forman.
+for the relief of John Dougherty, an Indian agent.
 
-May 8, 1820.
+March 3, 1835.
 
-That the heirs of Abijah Hunt and William GordonConfirmed in their claim to a tract of land in Mississippi. Forman be, and they are hereby, confirmed in their claim to fifteen hundred arpens of land, situated on the Mississippi river, near the mouth of Cole’s creek, in the state of Mississippi, being the same land which was conveyed to Abijah Hunt and William Gordon Forman, on the thirty-first day of May, one thousand eight hundred and two, by Charles Norwood, executor of the last will and testament of John Turnbull: Proviso.Provided, Nothing in this act shall be so construed as to affect the claim of any other person or persons to the said land, or any part thereof, derived either from the United States or from any other source whatsoever.
+That the proper accounting officers be, and theyAccount as Indian agent to be adjusted, &c. hereby are, directed to adjust and settle the accounts of John Dougherty, as Indian agent, and to give him credit in such settlement for annuities paid by him to the chiefs and head men of the Indians, when he had been instructed to make the payments to the heads of families, and to the Indians individually.
 
-Confirmed in their claim to a tract of land in Mississippi.
+Account as Indian agent to be adjusted, &c.
 
-Proviso.
-
-Approved, May 8, 1820.
+Approved, March 3, 1835.
