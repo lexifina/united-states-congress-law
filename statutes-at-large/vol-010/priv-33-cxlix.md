@@ -1,11 +1,15 @@
 ## An Act
 
-for the Relief of the Window and Orphans of the Officers and Seamen of the United States Schooner Grampus, who were lost in that vessel in March, eighteen hundred and forty-three, near the coast of the United States.
+for the Relief of John R. Bowes, Agent in charge of the Property of the United States at Michigan City, in the State of Indiana, and of Isaac S. Smith, of the City of Buffalo, Nero York.
 
-July 27, 1854.
+March 2, 1855.
 
-That the same provision as is Provisions of the acts 1848, ch. 179, and 1853, ch. 43 extended to the widows and orphans of the officers and seamen of late United States schooner Grampus.made by the act entitled, “An act for the relief of the widows and orphans of the officers, seamen, and marines, of the brig Somers,” approved the fourteenth day of August, eighteen hundred and forty-eight, and an act for the relief of the widows and relatives of certain officers and seamen of the United States brig Washington, who were dost overboard in a hurricane, approved February the third, eighteen hundred and fifty-three, be also extended to the widows and orphans of the officers and seamen who were lost in the United States schooner Grampus in the gale of March, eighteen hundred and forty-three, near the coast of the United States.
+John R. Bowes to be paid $470.33.
 
-Provisions of the acts 1848, ch. 179, and 1853, ch. 43 extended to the widows and orphans of the officers and seamen of late United States schooner Grampus.
+That the proper accounting officers of the treasury be, and are hereby, authorized and directed to pay to John R. Bowes, of the State of Indiana, agent in charge of the property of the United States at Michigan City, in said State, the sum of four hundred and seventy dollars and thirty-three cents, in payment and in full discharge of all claims of said Bowes against the United States for services as said agent.
 
-Approved, July 27, 1854.
+And be it further enacted, That the Secretary of the TreasuryIsaac S. Smith to be paid $452.32. be, and he is hereby, authorized and directed to pay, out of any money in the treasury not otherwise appropriated, to Isaac S. Smith, the sum of four hundred and fifty-two dollars and thirty-two cents, in full for his account for care and charge of the public property at the city of Buffalo, up to the thirtieth day of April, eighteen hundred and fifty-three, under the direction of the Topographical Bureau.
+
+Isaac S. Smith to be paid $452.32.
+
+Approved, March 2, 1855.
