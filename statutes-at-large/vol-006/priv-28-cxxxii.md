@@ -1,13 +1,21 @@
 ## An Act
 
-granting a pension to David Welch.
+for the relief of Mary Jinn Linton.
 
-March 3, 1843.
+June 17, 1844.
 
-Act of July 4, 1836, ch. 357.
+That the Secretary of War is hereby required to place Mary Ann Linton, widow of William S. Linton, who was lately aTo be placed on pension roll.Act of June 7, 1832, ch. 126.Act of July 7, 1838, ch. 189.Act of March 3, 1843, ch. 102. pensioner of the United States under the act of one thousand eight hundred and thirty-two, on the pension roll of the acts of one thousand eight hundred and thirty-eight, and March third, one thousand eight hundred and forty-three, and to allow her the same amount of pension as was annually allowed to her husband white living; the same to be paid, as other pensions have been paid, in pursuance of the provisions of the aforesaid acts.
 
-That the Secretary of War cause the name of David Welch, an Oneida Indian, of Madison county, New York, to beTo be placed on pension list. placed on the invalid roll of the Albany agency of that state, and that he be allowed, during his natural life, a pension of six dollars per month, commencing on the first of January, one thousand eight hundred and forty, and to be paid out of any money in the treasury not otherwise appropriated.
+To be placed on pension roll.
 
-To be placed on pension list.
+Act of June 7, 1832, ch. 126.
 
-Approved, March 3, 1843.
+Act of July 7, 1838, ch. 189.
+
+Act of March 3, 1843, ch. 102.
+
+And be it further enacted, That said Mary Ann Linton shallEntitled to benefit of all laws affecting act of July 7, 1838. be entitled to the full benefit of all laws and resolves which shall hereafter be passed, continuing in force the said act of seventh July, eighteen hundred and thirty-eight, and the several acts amendatory thereto.
+
+Entitled to benefit of all laws affecting act of July 7, 1838.
+
+Approved, June 17, 1844.
