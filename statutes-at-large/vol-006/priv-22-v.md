@@ -1,11 +1,13 @@
 ## An Act
 
-for the relief of Lewis Anderson.
+for the relief of Eugene Borell.
 
-Jan. 19, 1832.
+Jan. 14, 1833.
 
-That the Secretary of the Treasury pay to Lewis Payment for a horse lost.Anderson, out of any money not otherwise appropriated, the sum of one hundred and twenty-five dollars and ten cents, the value of a horse, the property of said Anderson, after deducting the hire and forage of said horse for seven days, the term for which payment was made after said horse was lost; the same being captured by the Indians, on the twenty-third of January, eighteen hundred and eighteen, while in the service of the United States, during the war with the Seminole Indians.
+That Eugene Borell be, and he is, confirmed in his claim to six hundred and forty acres of land, in virtue of actual Land claim confirmed. settlement and cultivation, before and ever since the twentieth day of December, one thousand eight hundred and three; which tract of land is situated in the county of Attakapas, in the state of Louisiana, at a place called Sheepeek, and lying upon the west side of the Bayou “Cypre-mort,” it being the part of a twenty-four acre tract, fronting on said Bayou, by forty back, bounded northwardly by lands of the heirs of Joseph Sorell, eastwardly by the said Bayou “Cypre-mort,” southwardly by other lands of the heirs of said Joseph Sorell, and westwardly at the depth of forty arpents, by public lands: Provided, That this act shall Proviso. extend only to a relinquishment of the title of the United States, and shall not prejudice the rights of third persons.
 
-Payment for a horse lost.
+Land claim confirmed.
 
-Approved, January 19, 1832.
+Proviso.
+
+Approved, January 14, 1833.
