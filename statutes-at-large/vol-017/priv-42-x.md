@@ -1,17 +1,11 @@
 ## An Act
 
-granting a Pension to Phebe Sofield, Widow of Lewis Sofield.
+for the Relief of William Howard.
 
-April 4, 1871.
+Dec. 19, 1872.
 
-That the Secretary of the InteriorPension to Phebe Sofield.[Amended.1873, ch. 434.Post, p. 784.] be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of Phebe Sofield, the widow of Lewis Sofield, a soldier in the war of the Revolution, and to pay her a pension at the rate of eight dollars a month, from the fifth day of June, eighteen hundred and sixty-seven, when she became one hundred years of age.
+Payment to William Howard.
 
-Pension to Phebe Sofield.
+That the Secretary of the Treasury be, and he is hereby, authorized and required to pay, or cause to be paid, to William Howard, out of any money in the treasury not otherwise appropriated, the. sum of one hundred and sixty-five dollars, as compensation in full for one horse and forty bushels of corn, taken from him by W. T. Bennett, A. A. Q. M., twentieth army corps, on the part of the United States government.
 
-[Amended.
-
-1873, ch. 434.
-
-Post, p. 784.]
-
-Approved, April 4, 1871.
+Approved, December 19, 1872.
