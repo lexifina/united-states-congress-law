@@ -1,11 +1,13 @@
 ## An Act
 
-for the Relief of the Monroe Railroad Company and their Sureties.
+for the Relief of John J. Sykes.
 
-May 4, 1852.
+Jan. 22, 1853.
 
-That the Secretary of Bonds of the Monroe R. R. Co. for duties on railroad iron to be cancelled and the judgments thereon to be entered satisfied on payment of costs.the Treasury be, and he is hereby authorized to cancel the several bonds given by the Monroe Railroad Company for the duties on certain railroad bars of iron imported for the use of said company at Savannah, in the State of Georgia, in the year eighteen hundred and forty-one; and he is hereby further authorized to enter the judgments satisfied, which have been, or may be, obtained by the United States against said company, or their sureties, on their bonds aforesaid, upon the defendants paying the costs of said suits.
+That the Postmaster-General John J. Sykes to be paid $1,298 33.be, and he is hereby directed, out of any money in the Treasury not otherwise appropriated, to pay to John J. Sykes, the sum of twelve hundred and ninety-eight dollars and thirty-three cents, ($1,298 33) being in full for clerk hire, office rent, and salary, as special agent for Vouchers to be first filed for $446 63 of that sum.the Post-Office Department in California: Provided, That the sum of four hundred and forty-six dollars and sixty-three cents, ($446 63) part of the above sum, being for the service of said Sykes as special agent as aforesaid, shall not be paid to him until he shall have filed in the Post-Office Department, such vouchers in proof of his services, as the Postmaster-General shall certify to be satisfactory.
 
-Bonds of the Monroe R. R. Co. for duties on railroad iron to be cancelled and the judgments thereon to be entered satisfied on payment of costs.
+John J. Sykes to be paid $1,298 33.
 
-Approved, May 4, 1852.
+Vouchers to be first filed for $446 63 of that sum.
+
+Approved, January 22, 1853.
