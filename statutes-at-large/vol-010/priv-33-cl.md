@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Captain George Simpton, of Galveston.
+for the Relief of the Heirs and Legal Representatives of Joseph Savage, deceased.
 
-July 27, 1854.
+March 2, 1855.
 
-That the Secretary of the Capt. Simpton to be paid $1,600.Treasury be, and he is hereby, directed to pay, out of any money in the 800 THIRTY-THIRD CONGRESS. Sess. I. Ch. 151, 152, 153, 154. 1854.treasury Dot otherwise appropriated, to Captain George Simpton, of Galveston, the sum of sixteen hundred dollars in full payment of his claim for indemnification for loss of schooner Alert, whilst in the public service during the war with Mexico.
+That the Secretary of the Treasury be, and he is hereby, required to pay, out of any money in theRepresentative of Joseph Savage to be paid five years’ full pay in full. treasury not otherwise appropriated, to the legal representatives of Joseph Savage, deceased, five years’ full pay of a surgeon’s mate in the continental line of the army of the Revolution, being the full amount of the sum due to the said Joseph Savage, deceased, for commutation of halfpay as surgeon’s mate in the Virginia continental line of the revolutionary army: Provided, That the said sum shall be received in full of all demands against the government on this account.
 
-Capt. Simpton to be paid $1,600.
+Representative of Joseph Savage to be paid five years’ full pay in full.
 
-Approved, July 27, 1854.
+Approved, March 2, 1855.
