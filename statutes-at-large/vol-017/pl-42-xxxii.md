@@ -1,13 +1,15 @@
 ## An Act
 
-to authorize the Secretary of the Treasury to change the Name of the Ship “William F. Storer.”
+amending the Act approved July twenty-seventh, eighteen hundred and sixty-eight, entitled “An Act relating to Pensions.”
 
-April 20, 1871.
+March 5, 1872.
 
-ThatName of the ship “William F. Storer ” to be changed to that of “Hamilton Fish,’’ &c.No additional tonnage dues. the Secretary of the Treasury be, and he hereby is, authorized to change the name of the ship “William F. Storer,” of which Charles H. Marshall and Company, of the city of New York, are the agents and ship’s husband, to that of “Hamilton Fish,” and to grant said vessel a register in said name of “Hamilton Fish ”; and that said vessel Ire, and hereby is, exempted from any additional tonnage dues in consequence of such change of name.
+That1868, ch. 264, § 2.Vol. xv. p. 235.Pensions may be granted for wounds received, &c., at any naval station. the second section of the act of Congress approved July twenty-seventh, eighteen hundred and sixty-eight, entitled “An act relating to pensions,” be amended by inserting after the word “commission,” in said section, the words “or was at some naval station.”
 
-Name of the ship “William F. Storer ” to be changed to that of “Hamilton Fish,’’ &c.
+1868, ch. 264, § 2.
 
-No additional tonnage dues.
+Vol. xv. p. 235.
 
-Approved, April 20, 1871.
+Pensions may be granted for wounds received, &c., at any naval station.
+
+Approved, March 5, 1872.
