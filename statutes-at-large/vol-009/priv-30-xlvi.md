@@ -1,11 +1,13 @@
 ## An Act
 
-for the Relief of William P. Brady.
+for the Relief of Thomas Douglas, late United States Attorney for East Florida.
 
-May 17, 1848.
+Feb. 1, 1849.
 
-A pension of $10 per month allowed to William P. Brady.
+Accounts of Thomas Douglas to be audited and settled.
 
-That the Secretary of War be, and hereby is, authorized and directed to place the name of William P. Brady, of the State of Pennsylvania, on the roll of invalid pensioners, and that be be allowed a pension of ten dollars a monthTHIRTIETH CONGRESS. Sess. I. Ch. 51, 52, 53, 56. 1848.715 from the first day of January, eighteen hundred and forty-eight, to continue during his natural life.
+That the accounting officers of the treasury be authorized and required to audit and settle the accounts of Thomas Douglas, late attorney of the United States for East Florida, for his services in defending, by direction of the President of the United States, sundry suits founded upon claims to lands in his district, and to allow him just and reasonable compensation for his said services, according to allowances heretofore made for similar services in similar cases; and that the Secretary of the Treasury Amount found due to be paid him.be authorized to pay said Thomas Douglas any balance due him on such account, out of any moneys in the treasury not otherwise appropriated.
 
-Approved, May 17, 1848.
+Amount found due to be paid him.
+
+Approved, February 1, 1849.
