@@ -1,959 +1,387 @@
 ## An Act
 
-making Appropriations for the Legislative, Executive, and Judicial Expenses of Government for the Year ending the thirtieth of June, eighteen hundred and fifty-nine.
+making Appropriations for sundry Civil Expenses of the Government for the Year ending the thirtieth of June, eighteen hundred and sixty.
 
-June 2, 1858.
+March 3, 1859.
+
+That the following sums be, andAppropriation. the same are hereby, appropriated, for the objects hereafter expressed, for the fiscal year ending the thirtieth June, eighteen hundred and sixty, viz:
 
 Appropriation.
 
-## Legislative.—
+Survey of the Coast.—For continuing the survey of the Atlantic andCoast Survey. Gulf coast of the United States, (including compensation to superintendent and assistants, and excluding pay and emoluments of officers of the army and navy, and petty officers and men of the navy employed on the work,) two hundred and fifty thousand dollars.
 
-For compensation and mileage of senators, one hundredPay, &c. of Senators. and sixty-two thousand seven hundred and fifty dollars.
+Coast Survey.
 
-Pay, &c. of Senators.
+For continuing the survey of the western coast of the United States, one hundred and thirty thousand dollars.
 
-For compensation of the officers, clerks, messengers, and others receivingOfficers, &c. of Senate. an annual salary in the service of the Senate, viz: secretary of the Senate, three thousand six hundred dollars; officer charged with disbursements of the Senate, four hundred and eighty dollars; chief clerk, two thousand five hundred dollars; principal clerk and principal executive clerk in the office of the secretary of the Senate, at two thousand one hundred and sixty dollars each; eight clerks in the office of the secretary of the Senate, at one thousand eight hundred and fifty dollars each; keeper of the stationery, one thousand seven hundred and fifty-two dollars; two messengers, at one thousand and eighty dollars each; one page, at five hundred dollars; sergeant-at-arms and doorkeeper, two thousand dollars; assistant-doorkeeper, one thousand seven hundred dollars; postmaster to the Senate, one thousand seven hundred and fifty dollars; assistant postmaster and mail carrier, one thousand four hundred and forty dollars; two mail boys, at nine hundred dollars each; superintendent of the docu-296THIRTY-FIFTH CONGRESS. Sess. I. Ch. 82. 1858.ment room, one thousand five hundred dollars; two assistants in document room, at one thousand two hundred dollars each; superintendent of the folding room, one thousand five hundred dollars; two messengers, acting as assistant-doorkeepers, at one thousand five hundred dollars each; sixteen messengers, at one thousand two hundred dollars each; superintendent in charge of Senate furnaces, one thousand two hundred dollars; assistant in charge of furnaces, six hundred dollars; laborer in private passage, six hundred dollars; two laborers, at four hundred and eighty dollars each; clerk or secretary to the President of the Senate, one thousand seven hundred and fifty-two dollars; draughtsman, one thousand eight hundred and fifty dollars; clerk to the Committee on Finance, one thousand eight hundred and fifty dollars; clerk to the Committee of Claims, one thousand eight hundred and fifty dollars; clerk of printing records, one thousand eight hundred and fifty dollars—making seventy-eight thousand nine hundred and fourteen dollars.
+For continuing the survey of the Florida reefs and keys, (excluding pay and emoluments of officers of the army and navy, and petty officers and men of the navy employed on the work,) forty thousand dollars.
 
-Officers, &c. of Senate.
+For running a line to connect the triangulation on the Atlantic coast with that on the Gulf of Mexico, across the Florida peninsula, five thousand dollars.
 
-For the additional compensation allowed by the resolution of the Senate of the eleventh of May, eighteen hundred and fifty-eight, to a messenger in the office of the secretary of the Senate, for the fiscal year ending the thirtieth of June, eighteen hundred and fifty-eight, three hundred and thirty dollars.
+For publishing the observations made in the progress of the survey of the coast of the United States, five thousand dollars.
 
-For the contingent expenses of the Senate, viz:Contingent expenses of the Senate.
+For repairs of steamers and sailing schooners used in the coast survey, ten thousand dollars.
 
-Contingent expenses of the Senate.
+For pay and rations of engineers for seven steamers, used in the hydrography of the coast survey, no longer supplied by the Navy Department, twelve thousand eight hundred dollars.
 
-For binding, fifty thousand dollars.
+To supply deficiency in the fund for the relief of sick and disabled seamen,Deficiency for seamen. one hundred and twenty-five thousand dollars.
 
-For lithographing and engraving, forty-five thousand dollars.
+Deficiency for seamen.
 
-For stationery, twelve thousand dollars.
+For preserving the extension of the Treasury building, fifty thousandTreasury building. dollars.
 
-For newspapers, three thousand dollars.
+Treasury building.
 
-For Congressional Globe and binding the same, twenty-four thousand two hundred and seventeen dollars and twenty cents.
+The Secretary of the Treasury is hereby directed to use the balance ofCustom-houses at Charleston and New Orleans. unexpended appropriations heretofore made for the Charleston and New Orleans customs houses in finishing said buildings for use.
 
-For reporting proceedings, ten thousand four hundred dollars.
+Custom-houses at Charleston and New Orleans.
 
-For clerks to committees, pages, police, horses, and carryalls, twenty-six thousand five hundred and eight dollars and fifty cents.
+For completion of the Indianapolis court-house and post-office, fortyCourt-house of Indianapolis. thousand dollars.
 
-For miscellaneous items, twenty thousand dollars.
+Court-house of Indianapolis.
 
-For stationery for fiscal year ending the thirtieth of June, eighteenStationery for Senate and House for year ending June 30, 1858. hundred and fifty-eight, five thousand dollars for the Senate; and for stationery for fiscal year ending thirtieth of June, eighteen hundred and fifty-eight, five thousand dollars for the House of Representatives.
+For completion of the Detroit custom-house, thirty thousand dollars.Custom-house at Detroit.
 
-Stationery for Senate and House for year ending June 30, 1858.
+Custom-house at Detroit.
 
-For compensation and mileage of members of the House of RepresentativesPay, &c. of Representatives and Delegates. and delegates from Territories, five hundred and eighty thousand two hundred and fifty dollars.
+For repairing the damage occasioned by the recent fire at the MobileAt Mobile. custom-house, ten thousand dollars.
 
-Pay, &c. of Representatives and Delegates.
+At Mobile.
 
-For compensation of the officers, clerks, messengers, and others receivingOfficers, &c. of House. an annual salary in the service of the House of Representatives, viz: clerk of the House of Representatives, three thousand six hundred dollars; two clerks, at two thousand one hundred and sixty dollars each; seven clerks, at one thousand eight hundred dollars; clerk in charge of books for members, one thousand eight hundred dollars; reading clerk, one thousand eight hundred dollars; librarian, one thousand eight hundred dollars; clerk in charge of the stationery, one thousand eight hundred dollars; principal messenger in the office, one thousand seven hundred and fifty-two dollars; three messengers, at one thousand two hundred dollars each; sergeant-at-arms, two thousand one hundred and sixty dollars; clerk to the sergeant-at-arms, one thousand eight hundred dollars; messenger to the sergeant-at-arms, one thousand two hundred dollars; postmaster, two thousand one hundred and sixty dollars; one messenger in the office, one thousand seven hundred and forty dollars; four messengers, at one thousand four hundred and forty dollars each; doorkeeper, two thousand one hundred and sixty dollars; superintendent of the folding room, one thousand eight hundred dollars; superintendent and assistant in the document room, at one thousand seven hundred and fifty-two dollars each; messenger in charge of the hall, seventeen hundred and forty dollars; five messengers, at one thousand five hundred dollars each; 297 eight messengers, at one thousand two hundred dollars each; six messengers, at one thousand two hundred dollars each; messenger to the Speaker, one thousand seven hundred and fifty-two dollars; clerk to the Committee of Claims, one thousand eight hundred dollars; clerk to the Committee of Ways and Means, one thousand eight hundred dollars—making eighty-six thousand seven hundred and forty-eight dollars.
+For annual repairs of custom-houses, fifteen thousand dollars.Custom-houses.
 
-Officers, &c. of House.
+Custom-houses.
 
-For contingent expenses of the House of Representatives, viz:House contingencies.
+For annual repairs of marine hospitals, fifteen thousand dollars.Marine hospitals.
 
-House contingencies.
+Marine hospitals.
 
-For binding documents, one hundred thousand dollars.
+Light-house Establishment.)—For the Atlantic, Gulf, and Lake Coasts, viz:Light-house establishment.Atlantic, Gulf and Lake coasts. For supplying the light-houses and beacon-lights with oil, glass chimneys, wicks, cleaning materials, transportation and other necessary expenses of the same, repairing and keeping in repair the lighting apparatus, one hundred and thirty-two thousand dollars.
 
-For furniture, repairs, and boxes for members, ten thousand dollars.
+Light-house establishment.
 
-For stationery, fifteen thousand dollars.
+Atlantic, Gulf and Lake coasts.
 
-For horses, carriages, and saddle horses, six thousand dollars.
+For repairs and incidental expenses, refitting and improving all the light-houses, and buildings connected therewith, one hundred and ten thousand dollars.
 
-For fuel, oil, and candles, three thousand six hundred dollars.
+For repairing the works and piers, in order to preserve and secure the light-house at Chicago, Illinois, eighty-seven thousand dollars.
 
-For newspapers, twelve thousand five hundred dollars.
+For repairs and incidental expenses to the light-house at Oswego, and the buildings connected therewith, thirty thousand dollars.
 
-For engraving, electrotyping, and lithographing, one hundred thousand dollars.
+For salaries of six hundred and two keepers of light-houses and light-426beacons, and their assistants, one hundred and ninety-three thousand three hundred and nine dollars and fifty-nine cents.
 
-For Capitol police, five thousand eight hundred and ninety dollars.
+For salaries of fifty-two keepers of light-vessels, twenty-seven thousand four hundred and fifty-eight dollars and seventy-three cents.
 
-For laborers, six thousand two hundred and eighty-five dollars.
+For seamen’s wages, repairs, supplies, and incidental expenses of fifty-two light-vessels, one hundred and sixty-six thousand six hundred and eighteen dollars and thirteen cents.
 
-For pages and temporary mail boys, four thousand two hundred dollars.
+For expenses of raising, cleaning, painting, repairing, re-mooring, and supplying losses of buoys and day beacons, and for chains and sinkers for the same, and for coloring and numbering all the buoys, one hundred thousand dollars.
 
-For folding documents, including pay of folders, wrapping paper, twine, and paste, thirty thousand dollars.
+For commissions, at two and a half per centum, to such superintendents as are entitled to the same under the proviso to act third March, eighteen1851, ch. 32, § 5.Vol. ix. p. 618. hundred and fifty-one, on the amount that may be disbursed by them, in addition to available balance, one thousand eight hundred and sixteen dollars and sixty-seven dollars.
 
-For cartage, two thousand dollars.
+1851, ch. 32, § 5.
 
-For miscellaneous items, thirty thousand dollars.
+Vol. ix. p. 618.
 
-For twenty-four copies of the Congressional Globe and Appendix for each member and delegate of the second session of the thirty-fifth Congress, seventeen thousand three hundred and fifty-two dollars.
+For the Coasts of California, Oregon, and Washington.—For expenses of raising, cleaning, painting, repairing, re-mooring, and supplying losses of buoys and day beacons, and for chains and sinkers for the same, and for coloring and numbering all the buoys, ten thousand dollars.
 
-For binding twenty-four copies of the Congressional Globe and Appendix for each member and delegate of the second session of the thirty-fifth Congress, eight thousand and ninety-seven dollars and sixty cents: Provided, That no greater price shall be paid for the same than sixty cents for each volume or part, actually bound and delivered.
+For continuing the construction of the light-house on Minot’s Ledge, oneMinot’s Ledge Light-house— of the Cohasset rocks, Boston bay, Massachusetts, being one half of the amount remaining to be appropriated to complete the work according to the original estimate, forty-seven thousand and ninety dollars and thirty-six cents.
 
-For reporting the debates of the second session of the thirty-fifth Congress, eight thousand dollars.
+Minot’s Ledge Light-house—
 
-For the usual additional compensation to the reporters for the Congressional Globe for reporting the proceedings of the House of Representatives for the next regular session of the thirty-fifth Congress, eight hundred dollars to each reporter, four thousand dollars.
+For commutation of fuel and quarters for officers of the army servingArmy officers on light-house duty. on light-house duty, the payment of which is no longer provided for by the quartermaster’s department, two thousand three hundred and sixty-seven dollars and forty-one cents.
 
-To pay to the reporters of the Senate, the usual extra compensation, for the third session of the thirty-fourth Congress, eight hundred dollars each, three thousand two hundred dollars.
+Army officers on light-house duty.
 
-To pay to the reporters of the Senate the usual extra compensation for the first session of the thirty-fifth Congress, eight hundred dollars each, three thousand two hundred dollars.
+For compensation of two superintendents for the life-saving stations onLife stations and boats. the coast of Long Island and New Jersey, three thousand dollars.
 
-To pay to the reporters of the Senate the usual extra compensation, for the second session of the thirty-fifth Congress, eight hundred dollars each, three thousand two hundred dollars.
+Life stations and boats.
 
-For one hundred copies of the Congressional Globe and Appendix, and for binding the same, for the second session of the thirty-fifth Congress, for the use of the Library of the House of Representatives, four hundred and forty dollars.
+For compensation of fifty-four keepers of stations, at two hundred dollars each, eight thousand four hundred and sixty-three dollars and forty-three cents.
 
-For the compensation of the draughtsman and clerks employed upon the land maps, clerks to committees, and temporary clerks in the office of the Clerk of the House of Representatives, seventeen thousand and eight hundred dollars.
+For the best life-boat, to be placed at each of the twenty-eight life-saving stations on the coast of New Jersey, six thousand four hundred and forty dollars, and so much money as was appropriated at the last session of Congress for this purpose as remains unexpended is hereby directed to be carried to the surplus fund.
 
-For two mail boys at nine hundred dollars each, and the messenger in charge of the south extension, three thousand three hundred dollars.
+For repairing the life-saving stations on the coast of Long Island and New Jersey, two thousand dollars.
 
-For furnishing the committee rooms, retiring rooms, and offices in the south wing of the Capitol extension with gas-luxures, chandeliers, iron safes, and other furniture, forty thousand dollars.
+Survey of the Public Lands.—For surveying the public lands, (exclusiveLand surveys. of California, Oregon, Washington, New Mexico, Kansas, Nebraska, and Utah,) including incidental expenses and island surveys in the interior, and all other special and difficult surveys demanding augmented rates, to be apportioned and applied to the several surveying districts, according to the exigencies of the public service, including expenses of selecting swamp lands and the compensation and expenses to survey or to locate private land claims in Louisiana, in addition to the unexpended balances of all former appropriations, sixty thousand dollars.
 
-## Library of Congress.—
+Land surveys.
 
-For compensation of librarian, three assistantLibrary of Congress. librarians, and messenger, nine thousand dollars.
+For surveying the public lands and private land claims in California,California. including office expenses incident to the survey of claims, and to be disbursed at the rates prescribed by law for the different kinds of work, forty-three thousand dollars.
 
-Library of Congress.
+California.
 
-For contingent expenses of said library, one thousand dollars.
+For continuing the survey of base, meridian, standard parallels, township,New Mexico. and section lines in New Mexico, twenty thousand dollars.
 
-For coal, and fireman for furnaces to warm the library, six hundred dollars.
+New Mexico.
 
-For purchase of books for said library, five thousand dollars.
+For surveying the necessary base, meridian, standard parallels, township,Kansas and Nebraska. and section lines in Kansas and Nebraska, also outlines of Indian reservations, including liabilities incurred in the years eighteen hundred 427 and fifty-five, eighteen hundred and fifty-six, eighteen hundred and fifty-seven, and eighteen hundred and fifty-eight, forty thousand dollars.
 
-For purchase of law books for said library, two thousand dollars.
+Kansas and Nebraska.
 
-## Botanic Garden.—
+For preparing the unfinished records of public and private surveys to be transferred to the State authorities, under the provisions of the act of twelfth June, eighteen hundred and forty, in those districts where the surveys1840, ch. 36.Vol. v. p. 384. are about being completed, ten thousand dollars.
 
-For procuring manure, tools, fuel, repairs, purchasingBotanic Garden. trees and shrubs for botanic garden, to be expended under the direction of the Library Committee of Congress, twenty-three hundred dollars.
+1840, ch. 36.
+
+Vol. v. p. 384.
+
+For resurveys and examinations of the surveys of the public lands in those States where the offices of the surveyors general have been, or shall be, closed, under the acts of the twelfth June, eighteen hundred and forty,1840, ch. 26.1858, ch. 24.Vol. x. p. 152. and twenty-second January, eighteen hundred and fifty-three, including two thousand dollars for the salary of the clerk detailed to this special service in the General Land-Office, two thousand dollars.
+
+1840, ch. 26.
+
+1858, ch. 24.
+
+Vol. x. p. 152.
+
+For surveying the public lands in Oregon, to be disbursed at the ratesOregon. now authorized by law, twenty thousand dollars.
+
+Oregon.
+
+For running and marking that part of the western boundary of MinnesotaMinnesota. which is not defined by the natural landmarks, estimated distance one hundred and thirty miles, five thousand dollars.
+
+Minnesota.
+
+For binding field notes, plats, and records of surveys in the office of the surveyor-general of Kansas and Nebraska, one thousand dollars.
+
+For preservation of the collections of the exploring and surveyingExploring and surveying expeditions. expeditions of the government, four thousand dollars.
+
+Exploring and surveying expeditions.
+
+For collection of agricultural statistics, investigations for promoting agricultureAgricultural statistics, seeds, &c.Proviso. Expense of agricultural congress not to be paid. and rural economy, and the procurement of cuttings and seeds, forty thousand dollars: Provided, That no part of this appropriation shall be used or expended in defraying the expenses of any body of men or delegates assembled in Washington or elsewhere as an agricultural congress, or advisory board on agriculture, convened under the orders or by authority of the Secretary of the Interior, or any other person under any name or for any pretended object whatever.
+
+Agricultural statistics, seeds, &c.
+
+Proviso. Expense of agricultural congress not to be paid.
+
+For drawings to illustrate the mechanical report of the commissionerDrawings. of patents for the year eighteen hundred and fifty-eight, six thousand dollars.
+
+Drawings.
+
+For support, care, and medical treatment of forty transient paupers,Washington Infirmary. medical and surgical patients in Washington Infirmary, six thousand dollars.
+
+Washington Infirmary.
+
+For purchase of manure for the public grounds, one thousand dollars.Public grounds.
+
+Public grounds.
+
+For hire of carts on the public grounds, one thousand and ninety-five dollars.
+
+For purchase of trees, and tree-boxes, to replace where necessary such as have been planted by the United States, and the repair of pavements in front of the public grounds, three thousand dollars.
+
+For annual repairs of the Capitol, water-closets, public stables, waterCapitol repairs. pipes, pavements and other walks within the Capitol Square, broken glass and locks, and for the protection of the building, five thousand dollars.
+
+Capitol repairs.
+
+For annual repairs of the President’s house and furniture, improvementPresident’s house. of grounds, purchase of plants for garden and making hot-beds therein, and contingent expenses incident thereto, three thousand dollars.
+
+President’s house.
+
+For fuel, in part, of the President’s house, one thousand eight hundred dollars.
+
+For lighting the Capitol and President’s house, the grounds aroundLighting, &c. with gas. them and around the Executive offices, and Pennsylvania Avenue, and Bridge and High streets in Georgetown, forty-three thousand dollars.
+
+Lighting, &c. with gas.
+
+For lighting with gas Four-and-a-half, Seventh, and Twelfth streets across the public mall, four thousand dollars.
+
+For purchase of books for library at the executive mansion, to beBooks for Executive mansion. expended under the direction of the President of the United States, two hundred and fifty dollars.
+
+Books for Executive mansion.
+
+For repairs of the Potomac, Navy Yard, and upper bridges, three thousandRepairs of bridges. dollars.
+
+Repairs of bridges.
+
+For repairs of Pennsylvania Avenue, three thousand dollars.Pennsylvania Avenue.
+
+Pennsylvania Avenue.
+
+For taking care of the grounds south of the President’s house, continuingPublic grounds. the improvement of the same, and keeping them in order, one thousand dollars.
+
+Public grounds.
+
+For the payment of laborers employed in shovelling snow from fromLaborers. the walks to and around the Capitol, the President’s house, and the pavements along the government reservations on Pennsylvania Avenue, five hundred dollars.
+
+Laborers.
+
+For repairs of water pipes, five hundred dollars.Water pipes.
+
+Water pipes.
+
+For casual repairs of the Patent-Office building, one thousand five hundredPatent office building. dollars.
+
+Patent office building.
+
+For cleaning out the sewer traps on Pennsylvania Avenue, three hundred dollars.
+
+For completing the erection of the north front of the Patent-Office building, grading and paving streets around the same, enclosing front yards, and improving court yard, fifty thousand dollars.
+
+To enable the Secretary of the Interior to purchase [of] Messrs. Little,Vol. xi. U. S. Statutes at Large. Brown and Company, two thousand copies of the eleventh volume of the United States Statutes at Large for distribution, agreeably to act of Congress directing the distribution of the other volumes, seven thousand dollars.
+
+Vol. xi. U. S. Statutes at Large.
+
+For public reservation number two and Lafayette Square, two thousandPublic reservation. dollars.
+
+Public reservation.
+
+For making cases and fitting up rooms in the Patent-Office building toPatent-Office building. receive copyright books, charts, and other copyright matter, and for transferring, arranging, and taking care of the same, thirty-six hundred dollars.
+
+Patent-Office building.
+
+Government Hospital for the Insane.—for continuation of wall enclosingHospital for the insane. the grounds, three thousand five hundred dollars.
+
+Hospital for the insane.
+
+For furnishing the present hospital continuation, comprising the centre and three sections of the wing, fourteen thousand three hundred dollars.
+
+For fire apparatus, nine hundred dollars.
+
+For painting and sanding battlement and window heads and frames, and tracing window sash of the five west sections of the hospital edifice erected, eight hundred dollars.
+
+For grading and planting trees about the hospital edifice and upon the approaches thereto within the grounds, one thousand dollars.
+
+Towards the completion of the four eastern sections of the east wing, which will complete the hospital edifice, forty thousand dollars.
+
+For the support, clothing, and medical treatment of the insane of theInsane of District of Columbia. District of Columbia, and of the army and navy, at the asylum in said district, twenty-four thousand five hundred dollars.
+
+Insane of District of Columbia.
+
+For salaries and incidental expenses of the institution of the deaf,Deaf, dumb, and blind. dumb, and blind in the District of Columbia, three thousand dollars.
+
+Deaf, dumb, and blind.
+
+For expenses to be incurred preliminary to taking the eighth census,Eighth census. fifteen thousand dollars.
+
+Eighth census.
+
+For United States Capitol extension, four hundred thousand dollars:Capitol extension.Proviso. Limit as to decorations. Provided, That none of the money hereby appropriated shall be expended in the decoration and embellishment of the Capitol extension by sculpture or paintings, unless the same shall have been approved by the Art Commission authorized by the act of twelfth June, eighteen hundred and fifty-eight,188, ch. 154.Ante, p. 323.Exception as to works begun by Crawford and Rogers. in the manner stated in said act; but this provision shall not be so construed as to interfere with the completion and payment for works already begun by Crawford and Rogers, or the completion of the painting of rooms in the north wing already partly painted.
+
+Capitol extension.
+
+Proviso. Limit as to decorations.
+
+188, ch. 154.
+
+Ante, p. 323.
+
+Exception as to works begun by Crawford and Rogers.
+
+For extension of the General Post-Office, one hundred and fifty thousandPost-office extension. dollars.
+
+Post-office extension.
+
+For payment of the mortgage and interest on property in Pine street,Mortgage in Pine street, New York. in the city of New York, belonging to the United States, and purchased 429 under authority of the act of fourth August, eighteen hundred and fifty-four,1854, ch. 242.Vol. x. pp. 561, 562. eleven thousand dollars, or so much thereof as may be necessary for that purpose.
+
+Mortgage in Pine street, New York.
+
+1854, ch. 242.
+
+Vol. x. pp. 561, 562.
+
+Botanic Garden.—For procuring manure, tools, fuel, and repairs, purchasingBotanic Garden. trees and shrubs for botanic garden, to be expended under the direction of the Library Committee of Congress, twenty-three hundred dollars.
 
 Botanic Garden.
 
 For pay of horticulturist and assistants in the botanic garden and greenhouses, to be expended under the direction of the Library Committee of Congress, five thousand one hundred and twenty-one dollars and fifty cents.
 
-For reglazing and repairing damages to the green-houses by the hail storm of June, eighteen hundred and fifty-seven, one thousand and forty-four dollars and sixteen cents.
+For deficiency in the executive extraordinary expenses in Kansas TerritoryDeficiency, executive expenses in Kansas. during the administration of Governor John W. Geary, six hundred and ninety dollars and forty cents.
 
-For compensation of the Superintendent of Public Printing, and thePublic Printing. clerks and messenger in his office, eleven thousand five hundred and fourteen dollars.
+Deficiency, executive expenses in Kansas.
 
-Public Printing.
+For introducing the Potomac water into the botanic garden, and building a cistern thereon, one thousand dollars.
 
-For contingent expenses of his office, viz: For blank books, stationery, postage, advertising for proposals for paper, furniture, travelling expenses, cartage and labor in storing and transportation of paper, and miscellaneous items, two thousand eight hundred and fifty dollars.
+For completing certain volumes of the Exploring Expedition nowExploring expedition. nearly finished, and pay of superintendent, the sum of eight thousand two hundred and twenty dollars and five cents.
 
-For rent of waveroom, two hundred and fifty dollars.
+Exploring expedition.
 
-For paper required for the printing of the second session of the thirty-fifthPaper for printing. Congress, one hundred thousand dollars.
+To enable the Secretary of War to pay for the purchase of stores furnishedPayment of stores for volunteers in Washington Territory. for the use of volunteers engaged in suppressing Indian hostilities in the Territory of Washington during the late Indian hostilities in that territory, seven thousand dollars with interest from the time the money was advanced by Governor Douglas for said purchase.
 
-Paper for printing.
+Payment of stores for volunteers in Washington Territory.
 
-For printing required for the second session of the thirty-fifth Congress, seventy thousand dollars.
+For the payment of volunteers employed in Florida during the yearsPayment of volunteers in Florida war. eighteen hundred and fifty-seven, and eighteen hundred and fifty-eight, and who were called into service by requisition of the President on the governor of that State, the sum of four hundred and thirteen thousand six hundred dollars, or so much thereof as may be necessary to pay the amount found due for the time said troops were actually in the service of the United States: Provided, That no greater pay or commutations beProviso. allowed than are authorized by law to similar troops of the United States army.
 
-## Court of Claims.—
+Payment of volunteers in Florida war.
 
-For salaries of three judges of the Court of Claims,Court of Claims. the solicitor, assistant solicitor, deputy solicitor, clerk and assistant clerk, and messenger thereof, twenty-seven thousand three hundred dollars.
+Proviso.
 
-Court of Claims.
+For repairs of the Long Bridge over the Potomac at Washington, fiveRepairs of Long Bridge. thousand dollars, to be expended under the direction of the Commissioner of Public Buildings.
 
-For stationery, fuel, gas or other lights, printing, labor, and miscellaneous items for the Court of Claims, four thousand dollars.
+Repairs of Long Bridge.
 
-For commissioners’ fees for taking testimony in behalf of the government, fees of witnesses and of agents or attorneys to be appointed by the solicitor to attend to the taking of depositions, five thousand dollars.
+To enable the Commissioner of Public Buildings to pay to John F.Payment to John F. Callan. Callan for stone taken from square number five hundred and sixty-two, in Washington city, and used in paving New Jersey avenue, one hundred and sixty-two dollars.
 
-## Executive.—
+Payment to John F. Callan.
 
-For compensation of the President of the United States,Executive. twenty-five thousand dollars.
+And be it further enacted, That the First Comptroller of the Treasury do allow, in the adjustment of the accounts of Peter Lammond,Peter Lammond allowed $534.77 in settlement of accounts. disbursing clerk of the Interior Department, the sum of five hundred and thirty-four dollars and seventy-seven cents, paid to A. G. Cochran.
 
-Executive.
+Peter Lammond allowed $534.77 in settlement of accounts.
 
-For compensation of the Vice President of the United States, eight thousand dollars.
+And be it further enacted, That the lot of ground in the city ofLots of land in Philadelphia to be sold at auction. Philadelphia heretofore agreed to be purchased by the United States from the American Philosophical Society, as a site for a court-house shall be sold at public auction to the highest and best bidder, and that the lot in said city heretofore purchased from the Bank of Pennsylvania for a post-office shall also be sold at public auction for the best price it will bring. Provided, That said lots shall not be sold for an aggregate sum of lessProviso.Minimum price. than two hundred and five thousand dollars.
 
-For compensation to secretary to sign patents for lands, one thousand five hundred dollars.
+Lots of land in Philadelphia to be sold at auction.
 
-For compensation to the private secretary, steward, and messenger of the President of the United States, four thousand six hundred dollars.
+Proviso.
 
-For contingent expenses of the executive office, including stationery therefor, three hundred and fifty dollars.
+Minimum price.
 
-## Department of State.—
+And be it further enacted, That the sum or sums of money raised by the sale of the lots and grounds authorized to be sold by the preceding section of this act, together with the unexpended balance ofAppropriation of money from said sale, for purchase of land in Philadelphia for post-office and court-house. the appropriation for the construction of a post-office at Philadelphia be supplied and expended as follows, to wit: for the purchase of the first lot west of the custom-house, commonly known as the Levy Corner, a sum not exceeding seventy-five thousand dollars. For the purchase of the 430 next adjoining lot west, known as the Bailey lot, a sum not exceeding eighty-six thousand dollars, and for the construction of a building on the said Levy and Bailey lots, suitable for a post-office and court-house, a sum not exceeding the remainder of the money not disposed of as above provided. And it shall be the duty of the Secretary of the Treasury, the Postmaster-General, and the Attorney-General to execute the two foregoing sections of this act: Provided, That the whole amount to be expended inProviso. the construction of said building, shall not exceed the balance of the amount received from the sale of the said lots and the balance of the appropriation.
 
-For compensation of the Secretary of State andState Department. Assistant Secretary of State, clerks, messenger, assistant messenger, and laborers in his office, fifty-seven thousand eight hundred dollars.
+Appropriation of money from said sale, for purchase of land in Philadelphia for post-office and court-house.
 
-State Department.
+Proviso.
 
-## For the Incidental and Contingent Expenses of said Department.—
+And be it further enacted, That the power to issue and reissueAuthority to issue and reissue treasury notes under act 1858, ch. 1, extended to July 1, 1860. treasury notes, conferred on the President of the United States, by the act entitled “An act to authorize the issue of treasury notes,” approved the twenty-third December, eighteen hundred and fifty-seven, be, and the same hereby is, revived and continued in force from the passage of this act until the first day of July eighteen hundred and sixty; and to defrayAnte, p. 257.Expenses thereof.Proviso. the expenses thereof the sum of five thousand dollars is hereby appropriated: Provided, That the said notes may be issued bearing an interest not exceeding six per centum per annum; and that it shall not be necessary, as directed by the original act, aforesaid, after advertisement to exchange them for specie to the bidder or bidders who shall agree to make such exchange at the lowest rate of interest upon said notes; and that in all other respects the reissue of said treasury notes shall be subject to the terms and conditions of the act aforesaid.
 
-For proof-reading, packing, and distributing laws and documents, including cases and transportation, and miscellaneous expenses, five thousand dollars.
+Authority to issue and reissue treasury notes under act 1858, ch. 1, extended to July 1, 1860.
 
-For stationery, blank books, binding, furniture, fixtures, repairs, painting and glazing, six thousand five hundred dollars.
+Ante, p. 257.
 
-For newspapers, six hundred dollars.
+Expenses thereof.
 
-For miscellaneous items, two thousand dollars.
+Proviso.
 
-To enable the Secretary of State to purchase fifty copies, each, of volumes twenty-two and twenty-three of Howard’s Reports of the Decisions of the Supreme Court of the United States, five hundred dollars.
+And be it further enacted, That the Secretary of the TreasuryCoupon or registered stock may be issued.1858, ch. 165.Ante p. 365. is hereby authorized, under the act of June fourteenth, eighteen hundred and fifty-eight, to issue coupon or registered stock, as the purchaser may elect.
 
-To enable the Secretary of State to carry into effect the act entitled, “An Act for the admission of the State of Kansas into the Union,” ten1858, ch. 26.Ante, p. 269. thousand dollars.
+Coupon or registered stock may be issued.
 
-1858, ch. 26.
+1858, ch. 165.
 
-Ante, p. 269.
+Ante p. 365.
 
-## Northeast Executive Building.—
+And be it further enacted, That the post-office in Boston, Massachusetts,Post-office in Boston not to be removed until, &c.Proviso. shall not be removed from its present location, until after the next session of Congress, provided the remonstrants against its removal will indemnify the government from any additional expense growing out of any contracts for another site.
 
-For compensation of four watchmenN. E. Executive Building. and two laborers of the northeast executive building, three thousand six hundred dollars.
+Post-office in Boston not to be removed until, &c.
 
-N. E. Executive Building.
+Proviso.
 
-For contingent expenses of said building, viz.: for fuel, light, repairs, and miscellaneous expenses, four thousand three hundred dollars.
+And be it further enacted, That such officers as were placed upon the “furlough list,” by the action of the said Naval Retiring Board, and who have been subsequently transferred to the “leave list,” shall bePay of navy officers on “furlough” list transferred to “leave” list. allowed “leave pay” for and during the time they were on the furlough list as aforesaid, deducting the furlough pay which they received during said time.
 
-## Treasury Department.—
+Pay of navy officers on “furlough” list transferred to “leave” list.
 
-For compensation of the Secretary of theTreasury Department.Secretary’s office. Treasury, Assistant Secretary of the Treasury, clerks, messenger, assistant messenger, and laborers in his office, forty-eight thousand six hundred dollars.
+And be it further enacted, That in case of the death of any officer after his restoration or transfer as aforesaid, his legal representativesRepresentatives of deceased officer to have the pay. shall be entitled to receive the amount which said officer would have received, under this act up to the time of his death.
 
-Treasury Department.
+Representatives of deceased officer to have the pay.
 
-Secretary’s office.
+And be it further enacted, That in default of any contractorSuperintendent of public printing, on default of contractor to supply paper, may advertise for proposals, &c.1852, ch. 91.Vol. x. p. 30. under the act approved August twenty-sixth, eighteen hundred and fifty-two, entitled “An act to provide for executing the public printing and establishing the prices therefor, and for other purposes,” to comply with his contract in furnishing the paper for the public printing in proper time and of suitable quality, the superintendent of the public printing is hereby authorized and directed to advertise for proposals, for such time, and in such places, as he may deem expedient, and award the contract to the lowest bidder, and to purchase in the open market upon the best practicable terms, all the paper that may be required for the public printing until a new contract is made; and any increase of cost to the governmentIncrease of cost to be charged to first contractor. in procuring a supply of paper, the contractor in default and his securities shall be charged with and held responsible for the same, and shall be prosecuted upon their bond, in the name of the United States in the circuit court of the United States. And all acts or parts of acts inconsistent with this section be, and the same are hereby, repealed.Repeal.
 
-For compensation of the First Comptroller, and the clerks, messenger,1st Comptroller’s office. and laborers in his office, twenty-eight thousand three hundred and forty dollars.
+Superintendent of public printing, on default of contractor to supply paper, may advertise for proposals, &c.
 
-1st Comptroller’s office.
+1852, ch. 91.
 
-For compensation of the Second Comptroller, and the clerks, messenger,2d Comptroller’s office. and laborer in his office, twenty-six thousand eight hundred and forty dollars.
+Vol. x. p. 30.
 
-2d Comptroller’s office.
+Increase of cost to be charged to first contractor.
 
-For compensation of the First Auditor, and the clerks, messenger,1st Auditor’s office. assistant messenger, and laborer in his office, thirty-five thousand nine hundred and forty dollars.
+Repeal.
 
-1st Auditor’s office.
+And be it further enacted, That in all cases where, by the 431THIRTY-FIFTH CONGRESS. Sess. II. Ch. 83. 1859. terms of any Indian treaty in Kansas Territory, said Indians are entitledPatents for land may issue to Indians in Kansas under treaty, &c. to separate selections of land, and to a patent therefor, under restrictions, or conditions for their benefit, the Secretary of the Interior hereby authorized to cause patents therefor to issue to such Indian claims, and their heirs, upon such conditions and limitation, and under guards or restrictions as may be prescribed by said Secretary: Provided, Proviso.Not to affect New York Indians.Vol. vii. p. 550. That nothing herein contained shall be construed to apply to the York Indians, or to affect their rights under the treaty made by them in eighteen hundred and thirty-eight at Buffalo Creek.
 
-For compensation of the Second Auditor, and the clerks, messenger,2d Auditor’s office. assistant messenger and laborer in his office, thirty-five thousand five hundred and forty dollars.
+Patents for land may issue to Indians in Kansas under treaty, &c.
 
-2d Auditor’s office.
+Proviso.
 
-For compensation of the Third Auditor, and the clerks, messenger,3d Auditor’s office. assistant messenger, and laborers in his office, one hundred and thirty-two thousand six hundred and forty dollars.
+Not to affect New York Indians.
 
-3d Auditor’s office.
+Vol. vii. p. 550.
 
-For compensation of the Fourth Auditor, and the clerks, messenger,4th Auditor’s office. and assistant messenger in his office, twenty-seven thousand seven hundred and forty dollars.
-
-4th Auditor’s office.
-
-For compensation of the Fifth Auditor, and the clerks, messenger, and5th Auditor’s office. laborer in his office, seventeen thousand eight hundred and forty dollars.
-
-5th Auditor’s office.
-
-For compensation of the Auditor of the Treasury for the Post-OfficeOffice of Auditor for P. O. Department. Department, and the clerks, messenger, assistant messenger, and laborers in his office, one hundred and seventy-two thousand three hundred and forty dollars.
-
-Office of Auditor for P. O. Department.
-
-For compensation of the Treasurer of the United States, and the clerks,Treasurer’s office. messenger, assistant messenger, and laborers in his office, twenty-five thousand seven hundred and forty dollars.
-
-Treasurer’s office.
-
-For compensation of the Register of the Treasury, and the clerks, messenger,Register’s office. assistant messenger, and laborers in his office, fifty thousand three hundred and forty dollars.
-
-Register’s office.
-
-For compensation of the Solicitor of the Treasury, and the clerks andSolicitor’s office. messenger in his office, seventeen thousand one hundred and forty dollars.
-
-Solicitor’s office.
-
-For compensation of the Commissioner of the Customs, and the clerks,Office of Commissioner of Customs. messenger, and laborer in his office, twenty thousand four hundred and forty dollars.
-
-Office of Commissioner of Customs.
-
-For compensation of the clerks, messenger, and laborer of the Lighthouse Board,Office of Light-house Board. nine thousand two hundred and forty dollars.
-
-Office of Light-house Board.
-
-## Contingent Expenses of the Treasury Department.—
-
-In the office of the Secretary of the Treasury:
-
-For copying, blank books, stationery, binding, sealing ships’ registers,Secretary’s office. translating foreign languages, advertising, and extra clerk hire for preparing and collecting information to be laid before Congress—said clerks to be employed only during the session of Congress or when indispensably necessary to enable the department to answer some call made by either house of Congress at one session to be answered at another; and no such extra clerk shall receive more than three dollars and thirty-three and one third cents per day for the time actually and necessarily employed—300and for miscellaneous items, thirteen thousand seven hundred and fifty dollars.
-
-Secretary’s office.
-
-In the office of the First Comptroller:1st Comptroller’s office.
-
-1st Comptroller’s office.
-
-For furniture, blank books, binding, stationery, public documents, State and Territorial statutes, and miscellaneous items, and the Union and National Intelligencer newspapers, two thousand two hundred dollars.
-
-In the office of the Second Comptroller:2d Comptroller’s office.
-
-2d Comptroller’s office.
-
-For blank books, binding, stationery, pay for the National Intelligencer and Union, to be filed and preserved for the use of the office, office furniture, and miscellaneous items, one thousand five hundred dollars.
-
-In the office of the First Auditor:1st Auditor’s office.
-
-1st Auditor’s office.
-
-For blank books, binding, stationery, office furniture, cases for records and official papers, and miscellaneous items, including subscription for the Union and National Intelligencer, to be filed for the use of the office, one thousand eight hundred dollars.
-
-In the office of the Second Auditor:2d Auditor’s office.
-
-2d Auditor’s office.
-
-For blank books, binding, stationery, office furniture, and miscellaneous items, including two of the daily city newspapers, to be filed, bound, and preserved for the use of the office, one thousand two hundred dollars.
-
-In the office of the Third Auditor:3d Auditor’s office.
-
-3d Auditor’s office.
-
-For blank books, binding, stationery, office furniture, carpeting, two newspapers, the Union and Intelligencer, preserving files and papers, bounty-hand service, miscellaneous items and arrearages, three thousand five hundred and forty dollars.
-
-In the office of the Fourth Auditor:4th Auditor’s office.
-
-4th Auditor’s office.
-
-For stationery, books, binding, labor, and miscellaneous items, one thousand one hundred dollars.
-
-In the office of the Fifth Auditor:5th Auditor’s office.
-
-5th Auditor’s office.
-
-For blank books, binding, stationery, office furniture, carpeting, and miscellaneous expenses, in which are included two daily newspapers, one thousand dollars.
-
-In the office of the Auditor of the Treasury for the Post OfficeOffice of Auditor for P. O. Department. Department:
-
-Office of Auditor for P. O. Department.
-
-For stationery, blank books, binding, ruling, miscellaneous items, for fileboards, repairs, cases and desks for safe keeping of papers, furniture, lights, washing towels, ice, horse for messenger, telegraphic despatches, and stoves, twelve thousand five hundred and fifty dollars.
-
-In the office of the Treasurer:Treasurer’s office.
-
-Treasurer’s office.
-
-For blank books, binding, stationery, and miscellaneous items, one thousand dollars.
-
-In the office of the Register:Register’s office.
-
-Register’s office.
-
-For ruling and full-binding books for recording collectors’ quarterly abstracts of commerce and navigation, and blank abstracts for their use, blank books, binding and stationery, arranging and binding cancelled marine papers, and records, and miscellaneous items, including office furniture and carpeting, copper-plate printed certificates of registers of vessels and crew lists, ten thousand dollars.
-
-In the office of the Solicitor:Solicitor’s office.
-
-Solicitor’s office.
-
-For blank books, binding, stationery, labor, and miscellaneous items, and for statutes and reports, two thousand two hundred dollars.
-
-In the office of the Commissioner of Customs:Office of Commissioner of Customs.
-
-Office of Commissioner of Customs.
-
-For blank books, binding, stationery, and miscellaneous items, two thousand dollars.
-
-## Light-house Board.—
-
-For blank books, binding, stationery, miscellaneousLight-house Board. expenses, and postage, seven hundred and fifty dollars.
-
-Light-house Board.
-
-## For the general purposes of the Southeast Executive Building.—
-
-ForS. E. Executive Building. compensation of eight watchmen and nine laborers of the southeast executive building, ten thousand two hundred dollars.
-
-S. E. Executive Building.
-
-For contingent expenses of said building, viz:
-
-Fuel, lights, repairs, and miscellaneous, eight thousand five hundred dollars.
-
-For compensation of four watchmen and two laborers for the south extension of the southeast executive building, three thousand six hundred dollars.
-
-For contingent expenses of said building, fuel, and miscellaneous items, three thousand dollars.
-
-## Department of the Interior.—
-
-For compensation of the Secretary of theDepartment of Interior.Secretary’s office. Interior, and the clerks, messengers, assistant messengers, watchmen, and laborers in his office, thirty-six thousand nine hundred dollars.
-
-Department of Interior.
-
-Secretary’s office.
-
-For compensation of the Commissioner of the General Land-Office, andOffice of Commissioner of General Land-Office. the recorder, draughtsman, assistant draughtsman, clerks, messengers, assistant messengers, packers, watchmen, and laborers in his office, one hundred and seventy-two thousand six hundred and ninety dollars; and the authority conferred upon the principal clerk of public lands, of Acting Commissioner ad interim, in the absence, and so forth, of the Commissioner, by the second section of the act reorganizing the General Land-Office,1836, ch. 352, § 2.Vol. v. p. 109. approved the fourth of July, eighteen hundred and thirty-six, shall be, and the same hereby is, transferred to the chief clerk of said General Land-Office.
-
-Office of Commissioner of General Land-Office.
-
-1836, ch. 352, § 2.
-
-Vol. v. p. 109.
-
-For additional clerks in the General Land-Office, under the act of third March, one thousand eight hundred and fifty-five, granting bounty lands,1855, ch. 207.Vol. x. p. 701. and for laborers employed therein, fifty-eight thousand four hundred dollars: Provided, That the Secretary of the Interior, at his discretion, shall be, and he is hereby, authorized to use any portion of said appropriation for piece work, or by the day, week, month, or year, at such rate or rates as he may deem just and fair.
-
-1855, ch. 207.
-
-Vol. x. p. 701.
-
-For compensation of the Commissioner of Indian Affairs, and the clerks,Office of Commissioner of Indian Affairs. messenger, assistant messenger, watchmen and laborer in his office, thirty-one thousand nine hundred and forty dollars.
-
-Office of Commissioner of Indian Affairs.
-
-For compensation of the Commissioner of Pensions, and the clerks,Office of Commissioner of Pensions. messenger, assistant messenger, and laborers in his office, one hundred and nine thousand three hundred and forty dollars.
-
-Office of Commissioner of Pensions.
-
-For compensation of the Commissioner of Public Buildings, and theOffice of Commissioner of Public Buildings. clerk in his office, three thousand two hundred dollars.
-
-Office of Commissioner of Public Buildings.
-
-## Contingent Expenses—Department of the Interior.—Contingencies.
-
-Contingencies.
-
-Office of the Secretary of the Interior:Secretary’s office.
-
-Secretary’s office.
-
-For books, stationery, furniture, fuel, lights, and other contingencies, and for books and maps for the library, seven thousand two hundred dollars.
-
-For expense of packing and distributing the congressional journals and documents, in pursuance of the provisions contained in the joint resolution of Congress approved twenty-eight January, eighteen hundred and fifty-seven,Ante, p. 253. six thousand dollars.
-
-Ante, p. 253.
-
-For the preservation of the collections of the exploring and surveying expeditions of the government, four thousand dollars.
-
-For the transfer to, and new arrangement of those collections in, the Smithsonian Institution, one thousand dollars.
-
-To enable the Secretary of the Interior to pay the superintendent of the building occupied by said Secretary and his department, from the first day of January, eighteen hundred and fifty-five, to the thirtieth day of June, eighteen hundred and fifty-eight, the allowance to be made to such superintendent, with his salary as clerk, not to exceed two thousand dollars per annum, the sum of seven hundred dollars.
-
-General Land-Office:General Land Office.
-
-General Land Office.
-
-For cash system and military patents, under laws prior to twenty-eighth September, eighteen hundred and fifty; patent and other records; tract books and blank books for this and the district land-offices; binding plats and field notes; stationery, furniture, and repairs of same, and miscellane-302ous items, including two of the daily city newspapers, to be filed, bound, and preserved for the use of the office, thirty-three thousand five hundred dollars.
-
-For contingent expenses, in addition, under swamp land act of twenty-eighth September, eighteen hundred and fifty, military bounty acts of1850, ch. 84.1850, ch. 85.1852, ch. 19. 1852, ch. 114.Vol. x. p. 148. twenty-eighth September, eighteen hundred and fifty, and twenty-second March, eighteen hundred and fifty-two, and net thirty-first August, eighteen hundred and fifty-two, for the satisfaction of Virginia land warrants, twenty-six thousand one hundred dollars.
-
-1850, ch. 84.
-
-1850, ch. 85.
-
-1852, ch. 19.
-
-1852, ch. 114.
-
-Vol. x. p. 148.
-
-For fuel, lights, and incidental expenses attending the same, including pay of furnace keepers, four thousand dollars.
-
-For contingent expenses under the act of third March, one thousand eight hundred and fifty-five, granting bounty lands, and amendatory act of1855, ch. 207.Vol. x. p. 701.1856, ch. 26, § 3.Ante, p. 8. fourteenth May, eighteen hundred and fifty-six, to wit: For patents, patent and other records, stationery, and miscellaneous items on account of bounty lands under said acts, thirteen thousand dollars.
-
-1855, ch. 207.
-
-Vol. x. p. 701.
-
-1856, ch. 26, § 3.
-
-Ante, p. 8.
-
-Office of Indian Affairs:Office of Indian Affairs.
-
-Office of Indian Affairs.
-
-For blank books, binding, stationery, fuel, and lights, and miscellaneous items, including two of the daily city newspapers, to be filed, bound, and preserved for the use of the office, five thousand dollars.
-
-Pension Office:Pension Office.
-
-Pension Office.
-
-For stationery, binding books, furniture, and repairing the same, and miscellaneous items, including two of the daily city newspapers, to be filed, bound, and preserved for the use of the office, and for books for the library, ten thousand dollars.
-
-For contingent expenses in the said office under the bounty-land act of1855, ch. 207.Vol. x. p. 701. third March, one thousand eight hundred and fifty-five:
-
-1855, ch. 207.
-
-Vol. x. p. 701.
-
-For engraving and retouching plates for bounty land warrants, printing and binding the same, stationery, blank books for register’s office, furniture, and miscellaneous items, fifteen thousand dollars: Provided, however, That the Secretary of the Interior, at his discretion, shall be authorized to use any portion of said appropriation for clerical services by the day, week, month, or year, at such rates as he may deem just and fair.
-
-## Surveyors-General and their clerks.—
-
-For compensation of the surveyor-generalSurveyors-General and their clerks. of Illinois and Missouri, and the clerks in his office, five thousand dollars.
-
-Surveyors-General and their clerks.
-
-For compensation of the surveyor-general of Louisiana, and the clerks in his office, four thousand five hundred dollars.
-
-For compensation of the surveyor-general of Florida, and the clerks in his office, five thousand five hundred dollars.
-
-For compensation of the surveyor-general of Wisconsin and Iowa, and the clerks in his office, eight thousand three hundred dollars.
-
-For compensation of the surveyor-general of Arkansas, and the clerks in his office, eight thousand three hundred dollars.
-
-For compensation of the surveyor-general of Oregon, and the clerks in his office, seven thousand five hundred dollars.
-
-For rent of surveyor-general’s office in Oregon, fuel, books, stationery, and other incidental expenses, one thousand five hundred dollars.
-
-For compensation of the surveyor-general of California and the clerks in his office, fifteen thousand five hundred dollars.
-
-For compensation of the surveyor-general of Washington Territory and the clerks in his office, seven thousand dollars.
-
-For office rent for the surveyor-general of Washington Territory, fuel, books, stationery, and other incidental expenses, three thousand dollars.
-
-For compensation of the surveyor-general of New Mexico, and the clerks in his office, seven thousand dollars.
-
-For compensation of translators in the office of the surveyor-general of New Mexico, two thousand dollars.
-
-For rent of the surveyor-general’s office in New Mexico, fuel, books, stationery, and other incidental expenses, three thousand dollars.
-
-For compensation of the surveyor-general of Kansas and Nebraska, and the clerks in his office, eight thousand three hundred dollars.
-
-For compensation of the surveyor-general of Minnesota and the clerks in his office, eight thousand three hundred dollars.
-
-For compensation of clerks in the offices of the surveyors-general, to be apportioned to them according to the exigencies of the public service, and to be employed in transcribing field notes of surveys, for the purpose of preserving them at the seat of government, forty-one thousand dollars.
-
-For salary of the recorder of land titles in Missouri, five hundred dollars.
-
-## War Department.—
-
-For compensation of the Secretary of War, and theWar Department.Secretary’s office. clerks, messenger, assistant messenger, and laborer in his office, twenty-two thousand dollars.
-
-War Department.
-
-Secretary’s office.
-
-For compensation of the clerks and messenger in the office of the adjutantOffice of adjutant general. general, thirteen thousand six hundred and forty dollars.
-
-Office of adjutant general.
-
-For compensation of the clerks and messenger in the office of the quartermasterOffice of quartermaster general. general, sixteen thousand four hundred and forty dollars.
-
-Office of quartermaster general.
-
-For compensation of the clerks and messenger in the office of the paymasterOffice of paymaster general. general, twelve thousand four hundred and forty dollars.
-
-Office of paymaster general.
-
-For compensation of the clerks, messenger, and laborer in the office ofOffice of Commissary general. the commissary-general, ten thousand and forty dollars.
-
-Office of Commissary general.
-
-For compensation of the clerks and messenger in the office of the surgeonOffice of surgeon general. general, five thousand two hundred and forty dollars.
-
-Office of surgeon general.
-
-For compensation of the clerks, messenger, and laborer in the office ofOffice of topographical engineers. topographical engineers, ten thousand six hundred and forty dollars.
-
-Office of topographical engineers.
-
-For compensation of the clerks and messenger in the office of the chiefOffice of chief engineer. engineer, eight thousand two hundred and forty dollars.
-
-Office of chief engineer.
-
-For compensation of the clerks and messenger in the office of the colonelOffice of colonel of ordnance. of ordnance, twelve thousand two hundred and forty dollars.
-
-Office of colonel of ordnance.
-
-## Contingent Expenses of the War Department.—
-
-Office of the Secretary of War:Secretary’s office.
-
-Secretary’s office.
-
-For blank books, stationery, books, maps, extra clerk hire, and miscellaneous items, five thousand five hundred dollars.
-
-Office of the Adjutant-General:Office of—adjutant-general.
-
-Office of—
-
-adjutant-general.
-
-For blank books, binding, stationery, and miscellaneous items, two thousand dollars.
-
-Office of the Quartermaster-General:of quartermaster general.
-
-of quartermaster general.
-
-For blank books, binding, stationery, and miscellaneous items, one thousand two hundred dollars.
-
-Office of the Paymaster-General:of paymaster general.
-
-of paymaster general.
-
-For blank books, binding, stationery, and miscellaneous items, five hundred dollars.
-
-Office of the Chief Engineer:of chief engineer.
-
-of chief engineer.
-
-For blank books, binding, stationery, and miscellaneous items, including two daily Washington papers, nine hundred dollars.
-
-Office of the Surgeon-General:of surgeon-general.
-
-of surgeon-general.
-
-For blank books, binding, stationery, and miscellaneous items, four hundred dollars.
-
-Office of Colonel of Ordnance:of colonel of ordnance.
-
-of colonel of ordnance.
-
-For blank books, binding, stationery, and miscellaneous items, nine hundred and fifty dollars.
-
-Office of the Colonel of Topographical Engineers:of colonel of topographical engineers.
-
-of colonel of topographical engineers.
-
-For blank books, binding, stationery, and miscellaneous items, one thousand two hundred dollars.
-
-## For the general purposes of the Northwest Executive Building.—
-
-ForN. W. Executive building. compensation of four watchmen and two laborers of the northwest executive building, three thousand six hundred dollars.
-
-N. W. Executive building.
-
-For fuel, light, and miscellaneous items, four thousand dollars.
-
-## For the general purposes of the Building corner of F and SeventeenthBuilding corner of F and Seventeenth Streets. Streets.—
-
-Building corner of F and Seventeenth Streets.
-
-For compensation of superintendent, four watchmen, and two laborers for said building, three thousand eight hundred and fifty dollars. And the compensation of superintendent may be allowed to the clerk who has performed, or may hereafter perform, the duties of that office; the allowance to be made to such superintendent, with his salary as clerk, not to exceed two thousand dollars.
-
-For fuel, compensation of firemen, and miscellaneous items, four thousand eight hundred dollars.
-
-## Navy Department.—
-
-For compensation of the Secretary of the Navy,Navy Department.Secretary’s office. and the clerks, messenger, assistant messenger, and laborer in his office, twenty-nine thousand six hundred dollars.
-
-Navy Department.
-
-Secretary’s office.
-
-For compensation of the chief of the bureau of navy-yards and docks,Bureau of yards and docks. and the clerks, messenger, and laborer in his office, fourteen thousand one hundred and forty dollars.
-
-Bureau of yards and docks.
-
-For compensation of the chief of the bureau of ordnance andof ordnance and hydrography. hydrography, and the clerks, messenger, and laborer in his office, twelve thousand three hundred and forty dollars.
-
-of ordnance and hydrography.
-
-For compensation of the chief of the bureau of construction, equipment,of construction, equipment, and repairs. and repairs, and of the engineer-in-chief, and the clerks, messenger, and laborers in his office, twenty-one thousand three hundred and forty dollars.
-
-of construction, equipment, and repairs.
-
-For compensation of the clerks, messenger, and laborer in the bureauof provisions and clothing. of provisions and clothing, eight thousand eight hundred and forty dollars.
-
-of provisions and clothing.
-
-For compensation of the chief of the bureau of medicine and surgery,of medicine and surgery. and the clerks, messenger, and laborer in his office, nine thousand five hundred and forty dollars.
-
-of medicine and surgery.
-
-## Contingent Expenses of the Navy Department.—Contingencies of Navy Department.
-
-Contingencies of Navy Department.
-
-Office Secretary of the Navy:
-
-For blank books, binding, stationery, newspapers, periodicals, and miscellaneous items, two thousand eight hundred and forty dollars.
-
-Bureau of yards and docks:
-
-For stationery, books, plans, and drawings, eight hundred dollars.
-
-Bureau of ordnance and hydrography:
-
-For blank books, stationery, and miscellaneous items, seven hundred and fifty dollars.
-
-Bureau of construction, equipment, and repairs:
-
-For blank books, binding, stationery, printing, and miscellaneous items, eight hundred dollars.
-
-Bureau of provisions and clothing:
-
-For blank books, stationery, and miscellaneous items, seven hundred dollars.
-
-Bureau of medicine and surgery:
-
-For blank books, stationery, and miscellaneous items, four hundred and fifty dollars.
-
-## For the general Purposes of the Southwest Executive Building.—
-
-ForSouthwest Executive building. compensation of four watchmen of the southwest executive building, two thousand four hundred dollars.
-
-Southwest Executive building.
-
-For contingent expenses of said building, viz:
-
-For labor, fuel, lights, and miscellaneous items, three thousand nine hundred and thirteen dollars.
-
-## Post-Office Department.—
-
-For compensation of the Postmaster-General,Post-Office Department. three Assistant Postmasters-General, and the clerks, messenger, assistant messengers, watchmen, and laborers of said department, one hundred and fifty-seven thousand eight hundred dollars.
-
-Post-Office Department.
-
-Contingent expenses of said department:Contingencies of P. O. Department.
-
-Contingencies of P. O. Department.
-
-For blank books, binding, and stationery, fuel for the General Post-Office building, including the Auditor’s Office, oil, gas, and candles, print-305ing, day watchman, and for miscellaneous items, eleven thousand dollars.
-
-For repairs of the General Post-Office building, for office furniture, glazing, painting, whitewashing, and for keeping the fire-places and furnaces in order, four thousand dollars.
-
-To meet the expenses incident to the completion of a large portion of the General Post-Office extension, viz:
-
-For furnishing partially eighty-one rooms, incidental expenses in all other portions of the new building, fuel, gas, candles, day watchman, miscellaneous items, and ten laborers at six hundred dollars each, twenty-eight thousand dollars.
-
-## Printing for Executive Departments.—
-
-For paper and printing for thePaper and printing for Executive Departments. executive departments, including the paper, printing, and binding of the annual statement of commerce and navigation of the United States, and the paper and printing of the annual estimates of appropriations, fifty-five thousand dollars.
-
-Paper and printing for Executive Departments.
-
-## Mint of the United States.—Mint.
-
-Mint.
-
-At Philadelphia.—For salaries of the director, treasurer, assayer,At Philadelphia. melter and refiner, chief coiner and engraver, assistant assayer, assistant melter and refiner, and seven clerks, twenty-seven thousand nine hundred dollars.
-
-At Philadelphia.
-
-For wages of workmen and adjusters, seventy-four thousand eight hundred dollars.
-
-For incidental and contingent expenses, including wastage, in addition to other available funds, seventy-five thousand dollars.
-
-For specimens of ores and coins to be reserved at the mint, three hundred dollars.
-
-For transportation of bullion from New York assay office to the United States mint for coinage, ten thousand dollars.
-
-At San Francisco, California.—For salaries of superintendent, treasurer,San Francisco. assayer, melter and refiner, coiner, and five clerks, twenty-six thousand four hundred and fifty-five dollars.
-
-San Francisco.
-
-For wages of workmen and adjusters, one hundred and sixty-six thousand eight hundred and ninety-four dollars.
-
-For incidental and contingent expenses, including wastage, in addition to other available funds, twenty-two thousand six hundred and six dollars.
-
-At New Orleans.—For salaries of superintendent, treasurer, assayer,New Orleans. coiner, melter and refiner, and three clerks, eighteen thousand three hundred dollars.
-
-New Orleans.
-
-For wages of workmen, twenty-two thousand dollars.
-
-For incidental and contingent expenses, including wastage, in addition to other available funds, twenty thousand nine hundred dollars.
-
-At Charlotte, North Carolina.—For salaries of superintendent, coiner,Charlotte, N. C. assayer, and clerk, four thousand five hundred dollars.
-
-Charlotte, N. C.
-
-At Dahlonega, Georgia.—For salaries of superintendent, coiner, assayer,Dahlonega, Ga. and clerk, five thousand three hundred dollars.
-
-Dahlonega, Ga.
-
-For wages of workmen, one thousand two hundred dollars.
-
-Assay Office, New York.—For salaries of officers and clerks, twenty-oneAssay Office at New York. thousand one hundred dollars.
-
-Assay Office at New York.
-
-## government in the territories.Territories.
-
-Territories.
-
-Territory of Oregon.—For salaries of governor, three judges, and secretary,Oregon. twelve thousand five hundred dollars.
-
-Oregon.
-
-For contingent expenses of said Territory, one thousand five hundred dollars.
-
-For compensation and mileage of the members of the legislative assembly, officers, clerks, and contingent expenses of the assembly, twenty thousand dollars.
-
-Territory of New Mexico.—For salaries of governor, three judges, andNew Mexico. secretary, twelve thousand dollars.
-
-New Mexico.
-
-For contingent expenses of said Territory, one thousand dollars.
-
-For compensation and mileage of the members of the legislative assembly, officers, clerks, and contingent expenses of the assembly, twenty thousand dollars.
-
-Territory of Utah.—For salaries of governor, three judges, and secretary,Utah. twelve thousand dollars.
-
-Utah.
-
-For contingent expenses of said Territory, one thousand five hundred dollars.
-
-Territory of Washington.—For salaries of governor, three judges, andWashington. secretary, twelve thousand five hundred dollars.
-
-Washington.
-
-For contingent expenses of said Territory, one thousand five hundred dollars.
-
-For compensation and mileage of the members of the legislative assembly, officers, clerks, and contingent expenses of the assembly, twenty thousand dollars.
-
-Territory of Nebraska.—For salaries of governor, three judges, andNebraska. secretary, ten thousand five hundred dollars.
-
-Nebraska.
-
-For contingent expenses of said Territory, one thousand dollars.
-
-For compensation and mileage of the members of the legislative assembly, officers, clerks, and contingent expenses of the assembly, twenty thousand dollars.
-
-Territory of Kansas.—For salaries of governor, three judges, and secretary,Kansas. ten thousand five hundred dollars.
-
-Kansas.
-
-For contingent expenses of said Territory, one thousand five hundred dollars.
-
-For compensation and mileage of the members of the legislative assembly, officers, clerks, and contingent expenses of the assembly, twenty thousand dollars.
-
-Territory of Minnesota.—For defraying the expenses incurred in takingMinnesota. the census of the Territory of Minnesota, under the act approved twenty-sixth February, eighteen hundred and fifty-seven, twenty thousand dollars:1857, ch. 60, § 4.Ante, p. 167.1850, ch. 11.1850, ch. 43.Vol. ix. pp. 428, 445. Provided, The compensation to the officers taking the same shall not exceed that allowed by the acts of twenty-third May, eighteen hundred and fifty, and thirtieth August, eighteen hundred and fifty, to those who took the census in California, Oregon, Utah, and New Mexico.
-
-Minnesota.
-
-1857, ch. 60, § 4.
-
-Ante, p. 167.
-
-1850, ch. 11.
-
-1850, ch. 43.
-
-Vol. ix. pp. 428, 445.
-
-## Judiciary.—
-
-For salaries of the chief justice of the supreme court, andJudiciary. eight associate justices, fifty-four thousand five hundred dollars.
-
-Judiciary.
-
-For salaries of the district judges, one hundred and eight thousand seven hundred and fifty dollars.
-
-For salary of the circuit judge of California, six thousand dollars.
-
-For salaries of the chief justice of the District of Columbia, the associate judges, and the judges of the criminal court and the orphans’ court, fifteen thousand seven hundred and fifty dollars.
-
-## Office of Attorney General.—
-
-For salaries of the Attorney-General,Office of Attorney General. and the clerks and messenger in his office, eighteen thousand one hundred dollars.
-
-Office of Attorney General.
-
-For contingent expenses of the office of the Attorney-General, two thousand five hundred dollars.
-
-For purchase of law and necessary books, and binding, for the office of the Attorney-General, one thousand dollars.
-
-For the purchase of deficient State reports and statutes for the office of the Attorney-General, one thousand dollars.
-
-For fuel and labor for the office of the Attorney-General, one thousand dollars.
-
-For furniture and bookcases for office of the Attorney-General, one thousand dollars.
-
-For legal assistance and other necessary expenditures in the disposalExpenses of private land claims in California. of private land claims in California, twelve thousand dollars.
-
-Expenses of private land claims in California.
-
-For services of special counsel and other extraordinary expenses, in defending the title of the United States to public property in California, forty thousand dollars.
-
-For the employment of such number of clerks, not exceeding three, by the district attorney of the northern district of California, as may be necessary to transcribe the records of the district court, in land cases, upon which appeals have been or may be taken to the Supreme Court, such sum as may be necessary is hereby appropriated, provided the compensation shall not exceed one hundred and fifty dollars a month for each; and that such clerks shall not be employed under the authority of this act, after the third day of March, eighteen hundred and fifty-nine.
-
-For salary of the reporter of the decisions of the Supreme Court, oneReporter. thousand three hundred dollars.
-
-Reporter.
-
-For compensation of the district attorneys, eleven thousand seven hundredDistrict Attorneys. and fifty dollars.
-
-District Attorneys.
-
-For compensation of the marshals, ten thousand four hundred dollars.Marshals.
-
-Marshals.
-
-## Independent Treasury.—
-
-For salaries of the assistant treasurers of theIndependent Treasury. United States at New York, Boston, Charleston, and St. Louis, sixteen thousand five hundred dollars.
-
-Independent Treasury.
-
-For additional salaries of the treasurer of the mint at Philadelphia of one thousand dollars, and of the treasurer of the branch mint at New Orleans of five hundred dollars, one thousand five hundred dollars.
-
-For salaries of five of the additional clerks authorized by the acts of sixth August, eighteen hundred and forty-six, and paid under acts of1846, ch. 90.1848, ch. 166.1851, ch. 32.1855, ch. 175.Vol. x. p. 656. twelfth August, eighteen hundred and forty-eight, third March, eighteen hundred and fifty-one, and third March, eighteen hundred and fifty-five, five thousand seven hundred dollars.
-
-1846, ch. 90.
-
-1848, ch. 166.
-
-1851, ch. 32.
-
-1855, ch. 175.
-
-Vol. x. p. 656.
-
-For salary of additional clerk in office of assistant treasurer at Boston, one thousand two hundred dollars.
-
-For salaries of clerks, messengers, and watchmen in the office of the assistant treasurer at New York, thirteen thousand nine hundred dollars.
-
-For contingent expenses under the act for the safe-keeping, collecting, transfer, and disbursement of the public revenue, of sixth August, eighteen1846, ch. 90.Vol. ix. p. 59. hundred and forty-six, ten thousand dollars, in addition to premium received on transfer drafts: Provided, That no part of said sum shall be expended for clerical services.
-
-1846, ch. 90.
-
-Vol. ix. p. 59.
-
-For salaries of nine supervising and fifty local inspectors, appointedInspectors of steamboats.1852, ch. 106.Vol. x. p. 61. under act thirtieth August, eighteen hundred and fifty-two, for the better protection of the lives of passengers by steamboats, with travelling and other expenses incurred by them, eighty thousand dollars.
-
-Inspectors of steamboats.
-
-1852, ch. 106.
-
-Vol. x. p. 61.
-
-## Expenses of the Collection of Revenue from Lands.—
-
-To meet the expensesCollection of revenue from lands. of collecting the revenue from the sale of public lands in the several States and Territories:
-
-Collection of revenue from lands.
-
-For salaries and commissions of registers of land-offices and receivers of public moneys, one hundred and twenty thousand dollars.
-
-For defraying the expenses of the supreme, circuit, and district courtsJudicial and law expenses, and prosecutions for crime. of the United States, including the District of Columbia; also for jurors and witnesses, in aid of the funds arising from fines, penalties, and forfeitures incurred in the fiscal year ending June thirtieth, eighteen hundred and fifty-nine, and previous years; and likewise for defraying the expenses of suits in which the United States are concerned, and of prosecutions for offences committed against the United States, and for the safe-keeping of prisoners, one million dollars.
-
-Judicial and law expenses, and prosecutions for crime.
-
-## Penitentiary.—
-
-For compensation of the warden, clerk, physician, chaplain,Penitentiary. assistant keepers, guards, and matron of the penitentiary of the District of Columbia, twelve thousand five hundred and forty dollars.
-
-Penitentiary.
-
-For compensation of three inspectors of said penitentiary, seven hundred and fifty dollars.
-
-For the support and maintenance of said penitentiary, seven thousand nine hundred and twenty dollars and twenty-five cents.
-
-For compensation of two additional guards, hereby authorized, thirteen hundred and twenty dollars.
-
-For compensation, in part, for the messenger in charge of the mainMessenger in charge of furnace in Capitol. furnace in the Capitol, four hundred and twenty dollars.
-
-Messenger in charge of furnace in Capitol.
-
-For stationery, blank books, plans, drawings, and other contingent expensesContingencies in office of Commissioner of Public Buildings. of the office of the Commissioner of Public Buildings, two hundred and fifty dollars.
-
-Contingencies in office of Commissioner of Public Buildings.
-
-For compensation to the laborer in charge of the water-closets in theLaborers, &c. Capitol, four hundred and thirty-eight dollars.
-
-Laborers, &c.
-
-For compensation to the public gardener, one thousand four hundred and forty dollars.
-
-For compensation of twenty-two laborers employed in the public grounds and President’s garden, thirteen thousand two hundred dollars.
-
-For compensation of the keeper of the western gate, Capitol Square, eight hundred and seventy-six dollars.
-
-For compensation of two day watchmen employed in the Capitol Square, one thousand two hundred dollars.
-
-For compensation of two night watchmen employed at the President’s house, one thousand two hundred dollars.
-
-For compensation of the doorkeeper at the President’s house, six hundred dollars.
-
-For compensation of the assistant doorkeeper at the President’s house, six hundred dollars.
-
-For compensation of one night watchman employed for the better protection of the buildings lying south of the Capitol, and used as public stables and carpenters’ shops, six hundred dollars.
-
-For compensation of four draw-keepers at the Potomac bridge, and for fuel, oil, and lamps, five thousand five hundred and eighty-four dollars and forty cents.
-
-For compensation of two draw-keepers at the two bridges across the eastern branch of the Potomac, and for fuel, oil, and lamps, one thousand one hundred and eighty dollars.
-
-For compensation of the auxiliary guard, and for fuel and oil for lamps, nineteen thousand four hundred dollars.
-
-For furnace-keeper at the President’s house, six hundred dollars.
-
-And be it further enacted, That hereafter the estimates for theEstimates of executive departments hereafter to give amount of outstanding appropriations, as well as amount required to be appropriated. various executive departments shall designate not only the amount required to be appropriated for the next fiscal year, but also the amount of the outstanding appropriation, if there be any, which will probably be required to be used for each particular item of expenditure.
-
-Estimates of executive departments hereafter to give amount of outstanding appropriations, as well as amount required to be appropriated.
-
-Approved, June 2, 1858.
+Approved, March 3, 1859.
