@@ -1,11 +1,15 @@
 ## An Act
 
-for the Relief of William M. Stafford, late acting District Attorney for Montana Territory.
+to amend an Act entitled “An Act granting a Pension to Captain Henry M. Scott” approved April nine, eighteen hundred and seventy-two.
 
-June 10, 1872.
+March 3, 1873.
 
-That the Secretary of the TreasuryPayment to William M. Stafford. be, and he is hereby, authorized and required to pay, out of any money in the treasury not otherwise appropriated, to William M. Stafford, the sum 704 FORTY-SECOND CONGRESS. Sess. II. Ch. 470–475. 1872. of five hundred dollars, as compensation for his services rendered as acting United States district attorney for Montana Territory during the years one thousand eight hundred and sixty-six and seven.
+1872, ch. 95.
 
-Payment to William M. Stafford.
+Ante, p. 650.
 
-Approved, June 10, 1872.
+That the act granting a pension Pension to Captain Henry M. Scott.to Captain Henry M. Scott, approved April ninth, eighteen hundred and seventy-two, be and the same is hereby so amended as to substitute “seventieth” for seventeenth” so that the concluding clause shall read, “Henry M. Scott late a captain in company A, seventieth regiment, of Indiana volunteers.
+
+Pension to Captain Henry M. Scott.
+
+Approved, March 3, 1873.
