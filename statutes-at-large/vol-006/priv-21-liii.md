@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of the legal representatives of Erastus Granger.
+for the relief of James Sprague.
 
-April 2, 1830.
+March 2, 1831.
 
-That the Postmaster-General is hereby authorized Released from a judgment against Erastus Granger.and directed to discharge and release, to the legal representatives of Erastus Granger, late of Buffalo, in the state of New York, a judgment rendered against the said Erastus Granger, in the District Court of the Northern District of New York, in favor of the Postmaster-General of the United States, for the sum of one thousand one hundred and fifty-three dollars and fifty-two cents and costs, at the August term of said Court in the year one thousand eight hundred and twenty-six.
+That James Sprague be, and he is hereby, authorized to locate three hundred and twenty acres of land, by legal subdivisions,Authorized to enter a tract of land. on any public land in the state of Ohio now offered for sale, at the minimum price, in satisfaction of an equal quantity of land heretofore located by the said James Sprague on the east half of the eighth section of the fifth township, in the twenty-second range, under the act of Congress of the twenty-third of April, one thousand eight hundred and twelve, from which the said James has been evicted by an older title; and the President of the United States is hereby authorized to issue to the said James Sprague a patent for the land so located, on his producing the certificate of the register of the land office within whose district the location may be made.
 
-Released from a judgment against Erastus Granger.
+Authorized to enter a tract of land.
 
-Approved, April 2, 1830.
+Approved, March 2, 1831.
