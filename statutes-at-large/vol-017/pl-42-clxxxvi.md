@@ -1,11 +1,13 @@
 ## An Act
 
-to authorize the City of Buffalo, New York, to construct a Tunnel under Niagara River, and to erect and maintain an Inlet-pier therefrom, for the Purpose of supplying the City of Buffalo with pure Water.
+authorizing the Secretary of the Treasury to sell the Custom-house Property at Plymouth, North Carolina.
 
-May 21, 1872.
+Feb. 22, 1873.
 
-That it shall and may be lawfulCity of Buffalo may construct tunnel under Niagara river, &c. for the city of Buffalo, in the State of New York, to construct and maintain a tunnel under Black Rock harbor ami Niagara river, extending not more than seven hundred feet otitside of Bird Island pier, and toFORTY-SECOND CONGRESS. Sess. II. Ch. 187, 188, 189. 1872.140 erect and maintain an inlet-pier therefrom, said inlet-pier to be located not more than seven hundred feet outside of said Bird Island pier.
+Custom-house property at Plymouth, N. C., may be sold.
 
-City of Buffalo may construct tunnel under Niagara river, &c.
+That the Secretary of the Treasury be, and is hereby, authorized and directed to cause to be sold, at public auction, without unnecessary delay, in the town of Plymouth, in the State of North Carolina, to the highest and best bidder, the old custom-house, and the lot of land on which the same is situated, the whole being known as “the custom-house property,” in the said town of Plymouth, in the State of North Carolina, upon such terms of payment as may be prescribed by the Secretary of the Treasury: Provided, That said sale shallNotice of sale to be published. be had after due notice published in some newspaper at or near where the property is located.
 
-Approved, May 21, 1872.
+Notice of sale to be published.
+
+Approved, February 22, 1873.
