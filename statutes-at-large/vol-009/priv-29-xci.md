@@ -1,11 +1,11 @@
 ## An Act
 
-to provide for the Confirmation of certain Settlement Claims in the Greensburg Land District, Louisiana.
+for the Relief of the legal Representatives of James H. Clark.
 
-Aug. 6, 1846.
+March 3, 1847.
 
-The 2d proviso of §3, of act of 1822, ch. 128, not to apply to the reports of Cosby and Skip with, on certain settlement claims, which are hereby confirmed.
+Representatives of James H. Clark to be paid $3,060 94, in full satisfaction of all his claims against the United States.
 
-That the second proviso of the third section of the Act of eight of May, eighteen hundred and twenty-two, entitled “An Act supplementary to the several Acts for adjusting the Claims to Land and establishing Land Offices in the Districts east of the Island of New Orleans,” shall not apply to the reports dated eighteenth November, eighteen hundred and twenty, and twenty-fourth July, eighteen hundred and twenty-one, of Cosby and Skipwith, on settlement claims in that part of Louisiana which lies east of the Mississippi River and west of Pearl River; but such claims which, according to the said reports, were inhabited or cultivated, or where the date of settlement was before the fifteenth April, eighteen hundred and thirteen, are hereby confirmed under the other restrictions of said third section; but this confirmation shall in no manner affect prior rights, and shall only amount to a relinquishment on the part of the United States.
+That there be allowed and paid to the legal representatives of James H. Clark, late a purser in the navy, out of any moneys in the treasury not otherwise appropriated, the sum of three thousand and sixty dollars and ninety-four cents, in full satisfaction for all his claims against the government to April, one thousand eight hundred and thirty, as exhibited in his statement thereof.
 
-Approved, August 6, 1846.
+Approved, March 3, 1847.
