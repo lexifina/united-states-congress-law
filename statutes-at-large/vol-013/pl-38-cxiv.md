@@ -1,11 +1,15 @@
 ## An Act
 
-to punish and prevent the Counterfeiting of Coin of the United States.
+in Relation to the Naval Observatory.
 
-June 8, 1864.
+March 3, 1865.
 
-That if any personTHIRTY-EIGHTH CONGRESS. Sess. I. Ch. 115, 116. 1864.121 or persons, except as now authorized by law, shall hereafter make, orPenalty for counterfeiting coin of the United States. cause to be made, or shall utter or pass, or attempt to utter or pass, any coins of gold or silver, or other metals or alloys of metals, intended for the use and purpose of current money, whether in the resemblance of coins of the United States or of foreign countries, or of original design, every person so offending shall, on conviction thereof, be punished by fine not exceeding three thousand dollars, or by imprisonment for a term not exceeding five years, or both, at the discretion of the court, according to the aggravation of the offence.
+That so much of the first section Law requiring the superintendent of the naval observatory to be a captain, &c., repealed. 1848, ch. 121. Vol. ix. p. 266.of the act of third of August, one thousand eight hundred and forty-eight, entitled “An act making appropriations for the naval service for the year ending the thirtieth of June, one thousand eight hundred and forty-nine,” as requires that the superintendent of the naval observatory at Washington city shall be a captain, commander, or lieutenant in the navy, 534 THIRTY-EIGHTH CONGRESS. Sess. II. Ch. 115. 1865.be, and is hereby, repealed, and no officer of the navy employed as superintendent shall receive other than the shore-duty pay of his grade.
 
-Penalty for counterfeiting coin of the United States.
+Law requiring the superintendent of the naval observatory to be a captain, &c., repealed.
 
-Approved, June 8, 1864.
+1848, ch. 121.
+
+Vol. ix. p. 266.
+
+Approved, March 3, 1865.
