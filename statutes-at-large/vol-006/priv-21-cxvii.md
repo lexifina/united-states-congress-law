@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Thomas Wheatley.
+for the relief of George B. Dameron and William Howze, of Mississippi.
 
-May 28, 1830.
+March 3, 1831.
 
-That the Secretary of the Treasury pay to ThomasPayment for a horse lost. Wheatley, out of any money in the treasury not otherwise appropriated, the sum of forty-five dollars, the value of a horse that died in the military service of the United States, in one thousand eight hundred and twelve, for the want of forage.
+That the Secretary of the Treasury be, and he is Allowance for extra services.hereby, authorized to make a reasonable allowance to the Register and Receiver of the land office at Jackson Court House, Mississippi, for extra services performed by them under the third section of the act of the third of March, eighteen hundred and twenty-seven.
 
-Payment for a horse lost.
+Allowance for extra services.
 
-Approved, May 28, 1830.
+Approved, March 3, 1831.
