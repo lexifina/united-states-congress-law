@@ -1,15 +1,29 @@
 ## An Act
 
-prescribing an Oath of Office to be taken by Persons from whom legal Disabilities shall have been removed.
+to establish a Bridge across the East River, between the Cities of Brooklyn and New York, in the State of New York, a Post-Road.
 
-July 11, 1868.
+March 3, 1869.
 
-ThatForm of oath of office to be taken by those from whom legal disabilities have been removed.1862, ch. 128. Vol. xii. p. 502See post, p. 344. whenever any person who has participated in the late rebellion, and from whom all legal disabilities arising therefrom have been removed by act of Congress by a vote of two thirds of each house, has been or shall be elected or appointed to any office or place of trust in or under the government of the United States, he shall, before entering upon the duties thereof, instead of the oath prescribed by the act of July two, eighteen hundred and sixty-two, take and subscribe the following oath or affirmation: I, A. B., do solemnly swear (or affirm) that I will support and defend the Constitution of the United States against all enemies, foreign and domestic; that I will bear true faith and allegiance to the same; that I take this obligation freely, without any mental reservation or purpose of evasion; and that I will well and faithfully discharge the duties of the office on which I am about to enter. So help me God.
+The bridge authorized across the East:
 
-Form of oath of office to be taken by those from whom legal disabilities have been removed.
+That the bridge across the East River, between the cities of New York and Brooklyn, in the State of337FORTIETH CONGRESS. Sess. III. Ch. 139, 140, 141. 1869. New York, to be constructed under and by virtue of an act of the legislatureRiver between New York and Brooklyn when completed to be a lawful structure and post-road. of the State of New York, entitled “An act to incorporate the New York Bridge Company, for the purpose of constructing and maintaining a bridge over the East River between the cities of New York and Brooklyn,” passed April sixteenth, eighteen hundred and sixty-seven, is hereby declared to be, when completed in accordance with the aforesaid law of the State of New York, a lawful structure and post-road for the conveyance of the mails of the United States: Provided, That the said bridge shall be so constructed and built as not to obstruct, impair, or injuriouslyBridge how to be built. modify the navigation of the river; and in order to secure a compliance with these conditions, the company, previous to commencing the construction of the bridge, shall submit to the Secretary of War a planPlans and map to be submitted to Secretary of War. of the bridge, with a detailed map of the river at the proposed site of the bridge, and for the distance of a mile above and below the site, exhibiting the depths and currents at all points of the same, together with all other information touching said bridge and river as may be deemed requisite by the Secretary of War to determine whether the said bridge, when built, will conform to the prescribed conditions of the act, not to obstruct, impair, or injuriously modify the navigation of the river.
 
-1862, ch. 128. Vol. xii. p. 502
+River between New York and Brooklyn when completed to be a lawful structure and post-road.
 
-See post, p. 344.
+Bridge how to be built.
 
-Approved, July 11, 1868.
+Plans and map to be submitted to Secretary of War.
+
+And be it further enacted, That the Secretary of War is herebySecretary of War, if satisfied, may approve of plan, &c. notify company, who may then erect the bridge. authorized and directed, upon receiving said plan and map and other information, and upon being satisfied that a bridge built on such plan and at said locality will conform to the prescribed conditions of this act, not to obstruct, impair, or injuriously modify the navigation of said river, to notify the said company that he approves the same; and upon receiving such notification the said company may proceed to the erection of said bridge, conforming strictly to the approved plan and location. But until the Secretary of War approve the plan and location of said bridge, andBridge not to be commenced until plan is approved.Changes in plan to be approved. notify said company of the same in writing, the bridge shall not be built or commenced; and should any change be made in the plan of the bridge during the progress of the work thereon, such change shall be subject likewise to the approval of the Secretary of War.
+
+Secretary of War, if satisfied, may approve of plan, &c. notify company, who may then erect the bridge.
+
+Bridge not to be commenced until plan is approved.
+
+Changes in plan to be approved.
+
+And be it further enacted, That Congress shall have powerAct may be altered. at any time to alter, amend, or repeal this act.
+
+Act may be altered.
+
+Approved, March 3, 1869.
