@@ -1,15 +1,11 @@
 ## An Act
 
-granting a Pension to Captain Henry M. Scott.
+granting a Pension to Evan Johnson.
 
-April 9, 1872.
+Feb. 1, 1873.
 
-Pension to Captain Henry M. Scott.
+That the Secretary of the InteriorPension to Evan Johnson. be, and he is hereby, authorized and directed to place upon the pension roll, subject to the provisions and limitations of the pension laws, the 722 FORTY-SECOND CONGRESS. Sess. III. Ch. 96–99. 1873. name of Evan Johnson, late a corporal of company I, forty-seventh regiment Illinois volunteers, to take effect from and after the passage of this act.
 
-See 1873, ch. 470.
+Pension to Evan Johnson.
 
-Post, p. 792.
-
-That the Secretary of the Interior be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of Henry M. Scott, late a captain in company “A,” seventeenth regiment of Indiana volunteers, to take effect from the passage of this act.
-
-Approved, April 9, 1872.
+Approved, February 1, 1873.
