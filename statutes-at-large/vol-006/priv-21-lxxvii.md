@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Luther Chapin.
+for the relief of George Johnston.
 
-April 23, 1830.
+March 2, 1831.
 
-That the Secretary of the Treasury be, and he is Payment for vessel captured by the enemy.hereby, authorized to pay to Luther Chapin the sum of two thousand dollars out of any money in the treasury, not otherwise appropriated, for his vessel, called the Cuyahoga Packet, captured by the enemy, on Lake Erie, during the late war, while in the military service of the United States.
+That George Johnston be, and he hereby is,Released from a judgment against him as surety. released from the effects of the judgment obtained against him by the United States, in the Circuit Court of the United States for the first judicial district, as one of the sureties of Benjamin F. Bourne, late a Purser in the Navy of the United States.
 
-Payment for vessel captured by the enemy.
+Released from a judgment against him as surety.
 
-Approved, April 23, 1830.
+Approved, March 2, 1831.
