@@ -1,15 +1,11 @@
 ## An Act
 
-explanatory of an Act entitled “An Act for the Relief of Dempsey Pittman,” approved August sixteenth, eighteen hundred and fifty-six.
+for the Relief of William H. Russell.
 
-June 1, 1858.
+Feb. 26, 1859.
 
-That the act approved August 1866, ch. 110. Ante, p. 465. Compensation, &c. of colonel of infantry to be paid Dempsey Pittman.sixteenth, eighteen hundred and fifty-six, entitled “An act tor the relief of Dempsey Pittman,” be so construed as to authorize and direct the Secretary of War to pay to the said Dempsey Pittman the compensation and allowances of a colonel of infantry, for the period of five months, in full consideration for his services in Florida in eighteen hundred and thirty-eight.
+That the Secretary of the Treasury be, and he hereby is, directed, out of any money in the treasury not otherwise appropriated, to pay to William H. Russell, the sum of eight William H. Russell to be paid $839.66.hundred and thirty-nine dollars and sixty-six cents, in full for his salary as collector of the port of Monterey in California, from the thirteenth day of March to the twenty-third day of June, eighteen hundred and fifty-one.
 
-1866, ch. 110.
+William H. Russell to be paid $839.66.
 
-Ante, p. 465.
-
-Compensation, &c. of colonel of infantry to be paid Dempsey Pittman.
-
-Approved, June 1, 1858.
+Approved, February 26, 1859.
