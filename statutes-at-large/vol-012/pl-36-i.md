@@ -1,35 +1,91 @@
 ## An Act
 
-making Appropriations to defray the Deficiencies in the Appropriations for the Service of the Post-Office Department for the fiscal Year ending the 30th of June, 1859, and in Part for the Support of the Post-Office Department for the fiscal Year ending the 30th June, 1860.
+to authorize the issue of Treasury Notes, and for other Purposes.
 
-Feb. 15, 1860.
+Dec. 17, 1860.
 
-That the sum of four million Deficiency appropriation for Post-Office Department for year ending June 30, 1859.two hundred and ninety-six thousand and nine dollars and twenty-six cents is hereby appropriated out of any money in the treasury not otherwise appropriated, for the purpose of supplying the deficiency in the revenues and defraying the expenses of the Post-Office Department for the year ending the thirtieth of June, one thousand eight hundred and fifty-nine.
+That the President of [the] United [States] be hereby authorized to cause treasury notes, for such sum Treasury notes, how to be issued, amount, and denomination.or sums as the exigencies of the public service may require, but not to exceed at any time the amount of ten millions of dollars, and of denominations not less than fifty dollars for any such note, to be prepared, signed, and issued in the manner hereinafter provided.
 
-Deficiency appropriation for Post-Office Department for year ending June 30, 1859.
+Treasury notes, how to be issued, amount, and denomination.
 
-And be it further enacted, That towards the support of the Appropriations for Post-Office Department for year ending June 30, 1860.Post-Office Department, for the fiscal year ending the thirtieth of June, eighteen hundred and sixty, the sum of four millions of dollars, payable out of any money in the treasury arising from the revenues of the Post-Office Department, is hereby appropriated, and the further sum of two millions four hundred thousand dollars is hereby appropriated, payable out of any money in the treasury not otherwise appropriated, said sums to be expended in conformity with the provisions of the act of the second day of July, one thousand eight hundred and thirty-six, in the For what to be expended.payment exclusively of compensation to postmasters and clerks in their offices, mail depredations and special agents, and for the transportation 1836, ch. 270. Vol. v. p. 80.of the mails, for wrapping paper, mail bags, blanks and paper for the same, mail locks, keys, and stamps, postage stamps and stamped envelopes.
+And be it further enacted, That such treasury notes shall be To be redeemed in one year from their date.paid and redeemed by the United States at the Treasury thereof after the expiration of one year from the date of issue of such notes; from which dates, until they shall be respectively paid and redeemed, they shall bear such rate of interest as shall be expressed in such notes, which rate of interest shall be six per centum per annum: Provided, That, after the Rate of interest, and when interest to cease.maturity of any of said notes, interest thereon shall cease at the expiration of sixty days’ notice of readiness to redeem and pay the same, which may at any time or times be given by the Secretary of the Treasury in one or more newspapers at the seat of government. The redemption and payment of said notes, herein provided, shall be made to the lawful holders Who to receive payment.thereof respectively upon presentment at the Treasury, and shall include the principal of each note and the interest which shall be due thereon. And for the payment and redemption of such notes at the time Faith of the United States pledged.and times therein specified, the faith of the United States is hereby solemnly pledged.
 
-Appropriations for Post-Office Department for year ending June 30, 1860.
+To be redeemed in one year from their date.
 
-For what to be expended.
+Rate of interest, and when interest to cease.
 
-1836, ch. 270. Vol. v. p. 80.
+Who to receive payment.
 
-And be it further enacted, That interest at the rate of six per Interest to be paid on certain sums found due contractors for services since May 1, 1850.cent., per annum, to commence sixty days after the expiration of the quarter in which the service was rendered, but in no case prior to the first day of May, eighteen hundred and fifty-nine, to the date of the approval of this act, shall be paid on all sums found due to the contractors for carrying the mail, and that a sum sufficient to pay the same be and is hereby appropriated out of any monies in the treasury not otherwise appropriated: Provided, That such interest shall be payable 2 THIRTY-SIXTH CONGRESS. Sess. I. Ch. 1, 2, 3. 1860. To be paid only to the contractors, and to be in full for all damages, &c.only to the contractors themselves; and the same is hereby declared to be in full of all damages by reason of failure or delay in payment; and the same shall be receipted for accordingly. But no interest shall be allowed on payments for the last quarter, ending the thirty-first of December, eighteen hundred and fifty-nine.
+Faith of the United States pledged.
 
-Interest to be paid on certain sums found due contractors for services since May 1, 1850.
+And be it further enacted, That such treasury notes shall be Notes, how signed.prepared under the direction of the Secretary of the Treasury, and shall be signed in behalf of the United States by the Treasurer thereof, and countersigned by the Register of the Treasury. Each of these officers Account of notes to be kept.shall keep in a book, or books provided for the purpose, separate, full, and accurate accounts, showing the number, date, amount, and rate of interest of each treasury note signed and countersigned by them respectively; and, also, similar accounts showing all such notes which may be paid, re-122 THIRTY-SIXTH CONGRESS. Sess. II. Ch. 1. 1861.deemed, and cancelled, as the same may be returned; all which accounts shall be carefully preserved in the Treasury Department. And the Treasurer to account quarterly.Treasurer shall account quarterly for all such treasury notes as shall have been countersigned by the Register and delivered to the Treasurer for issue.
 
-To be paid only to the contractors, and to be in full for all damages, &c.
+Notes, how signed.
 
-Appropriation for temporary clerks.
+Account of notes to be kept.
 
-And be it further enacted, That the sum of one thousand dollars be, and the same is, hereby, appropriated, for the services of temporary clerks in expediting the payment of creditors of the Post-Office Department.
+Treasurer to account quarterly.
 
-Post-office blanks to be printed by contract, to be awarded to lowest bidder.
+Notes may be issued at par to pay public creditors.
 
-Repeal of former laws.
+And be it further enacted, That the Secretary of the Treasury is hereby authorized, with the approbation of the President, to cause such portion of said treasury notes as may be deemed expedient, to be issued by the Treasurer in payment of warrants in favor of public creditors, or other persons lawfully entitled to payment, who may choose to receive such notes in payment at par; and the Secretary of the Treasury is hereby authorized, with the approbation of the President, to issue the Rate of interest on such notes, how to be determined.notes hereby authorized to be issued, at such rate of interest as may be offered by the lowest responsible bidder or bidders who may agree to take the said notes at par after public advertisement of not less than ten days in such papers as the President may direct, the said advertisement to propose to issue such notes at par to those who may offer to take the same at the lowest rate of interest. But in deciding upon those bids no fraction shall be considered which may be less than one fourth per centum per annum.
 
-And be it further enacted, That the superintendent of the public printing be required to procure the printing of the post-office blanks by contract, after thirty days’ public notice, and to award said contract for the usual period of post-office contracts, to the bidder who offers to print said blanks at the greatest per centum deduction from the prices authorized to be paid by law for the printing of the Executive Departments; and that all laws, or parts of laws, now in force, in relation to the printing of post bills or post-office blanks, be, and the same are hereby, repealed.
+Rate of interest on such notes, how to be determined.
 
-Approved, February 15, 1860.
+Transferable by indorsement and delivery.
+
+And be it further enacted, That said treasury notes shall be transferable by assignment indorsed thereon by the person to whose order the same may be made payable, accompanied together with the delivery of the note so assigned.
+
+To be received in payment of dues to the United spates.
+
+And be it further enacted, That said treasury notes shall be received by the proper officers in payment of all duties and taxes laid by the authority of the United States, of all public lands sold by said authority, and of all debts to the United States, of any character whatever, which may be due and payable al the time when said treasury notes may Amount of note, low ascertained.be offered in payment thereof; and upon every such payment credit shall be given for the amount of principal and interest due on the note or notes received in payment, on the day when the same shall have been received by such officer.
+
+Amount of note, low ascertained.
+
+When taken by collectors, receivers, &c., receipt to be given, accounts to be kept, &c.
+
+And be it further enacted, That every collector of the customs, receiver of public moneys, or other officer or agent of the United States, who shall receive any treasury note or notes in payment on account of the United States, shall take from the holder of such note or notes, a receipt on the back of each, stating distinctly the date of such payment, and the amount allowed on such note; and every such officer or agent shall keep regular and specific entries of all treasury notes received in payment, showing the person from whom received, the number, date, and amount of principal and interest allowed on each and every treasury note received in payment, which entries shall be delivered to the Treasury with the treasury note or notes mentioned therein; and, if found correct, such officer or agent shall receive credit for the amount, as provided in the sixth section of this act.
+
+Secretary of the Treasury to make regulations, &c.
+
+And be it further enacted, That the Secretary of the Treasury be, and hereby is, authorized to make and issue from time to time such instructions, rules, and regulations to the several collectors, receivers, depositaries, and all others who may be required to receive such treasury notes in behalf of, and as agents in any capacity for the United States, as to the custody, disposal, cancelling, and return of any such notes as may be paid to and received by them respectively, and as to the accounts and returns to be made to the Treasury Department of such receipts, as he shall deem best calculated to promote the public convenience and security, and to protect the United States, as well as individuals, from fraud and loss.
+
+To pay notes at maturity, and to purchase them par.
+
+And be it further enacted, That the Secretary of the Treasury be, and hereby is, authorized and directed to cause to be paid the princi-123pal and interest of such treasury notes as may be issued under this act, at the time and times when according to its provisions the same should be paid. And said Secretary is further authorized to purchase said notes at par for the amount of principal and interest due thereon at the time of such purchase. And so much of any unappropriated money in the Treasury Appropriation therefor.as may be necessary for the purpose, is hereby appropriated for the payment of the principal and interest of said notes.
+
+Appropriation therefor.
+
+And be it further enacted, That in place of such treasury New notes may be issued in place of those redeemed. But not at any time to exceed $10,000,000. Nor after Jan. 1, 1863.notes as may have been paid and redeemed, other treasury notes to the same amount may be issued: Provided, That the aggregate sum outstanding under the authority of this act shall at no time exceed the sum of ten millions of dollars: And provided further, That the power to issue and reissue treasury notes conferred by this act shall cease and determine on the first day of January, in the year eighteen hundred and sixty-three.
+
+New notes may be issued in place of those redeemed.
+
+But not at any time to exceed $10,000,000.
+
+Nor after Jan. 1, 1863.
+
+And be it further enacted, That to defray the expenses of engraving, Appropriation for expense, &c. of preparing notes. Proviso.printing, preparing, and issuing the treasury notes herein authorized, the sum of fifteen thousand dollars is hereby appropriated, payable out of any unappropriated money in the Treasury: Provided, That no Compensation shall be made to any officer whose salary is fixed by law for preparing, signing, or issuing treasury notes.
+
+Appropriation for expense, &c. of preparing notes.
+
+Proviso.
+
+And be it further enacted, That if any person shall falsely Forcing, counterfeiting, &c., the notes, how punishedmake, forge, or counterfeit, or cause or procure to be made, forged, or counterfeited, or willingly aid or assist in falsely making, forging, or counterfeiting, any note in imitation of, or purporting to be, a treasury note, issued as aforesaid, or shall pass, utter, or publish, or attempt to pass, utter, or publish, any false, forged, or counterfeited note, purporting to be a treasury note as aforesaid, knowing the same to be falsely made, forged, or counterfeited, or shall falsely alter, or cause or procure to be falsely altered, or willingly aid or assist in falsely altering any treasury note, issued as aforesaid, or shall pass, utter, or publish, or attempt to pass, utter, or publish, as true, any falsely altered treasury note, issued as aforesaid, knowing the same to be falsely altered, every such person shall be deemed and adjudged guilty of felony, and being thereof convicted by due course of law, shall be sentenced to he imprisoned and kept at hard labor for a period not less than three years nor more than ten years, and to be fined in a sum not exceeding five thousand dollars.
+
+Forcing, counterfeiting, &c., the notes, how punished
+
+And be it further enacted, That if any person shall make, or Engraving plate to print forged notes, how punished.engrave, or cause or procure to be made or engraved, or shall have in his custody and possession any metallic plate engraved after the similitude of any plate from which any notes issued as aforesaid shall have been printed, with intent to use such plate, or cause or suffer the same to be used, in forging or counterfeiting any of the notes issued as aforesaid, or shall have in his custody or possession any blank note or notes engraved Possession of blank notes, with intent, &c.and printed after the similitude of any notes issued as aforesaid, with intent to use such blanks, or cause or suffer the same to be used, in forging or counterfeiting any of the notes issued as aforesaid, or shall have in his custody or possession any paper adapted to the making of such notes, and similar to the paper upon which any such notes shall have been issued, with intent to use such paper, or cause or suffer the same to be used, in forging or counterfeiting any of the notes issued as aforesaid, every such person, being thereof convicted by due course of law, shall be sentenced to be imprisoned and kept to hard labor for a term not less than three nor more than ten years, and fined in a sum not exceeding five thousand dollars.
+
+Engraving plate to print forged notes, how punished.
+
+Possession of blank notes, with intent, &c.
+
+And be it further enacted, That it shall be the duty of the Secretary of Treasury to publish statement monthly.Secretary of the Treasury to cause a statement to be published monthly of the amount of treasury notes issued and paid and redeemed under the provisions of this act, showing the balance outstanding each month.
+
+Secretary of Treasury to publish statement monthly.
+
+And be it further enacted, That all money hereafter contracted Money hereafter contracted for under act of 1860, ch. 180, to be applied to redemption of treasury notes. 124 THIRTY-SIXTH CONGRESS. Sess. II. Ch. 1, 2, 3, 5. 1861.for under the authority of the act entitled “An act authorizing a loan, and providing for the redemption of treasury notes,” approved June twenty-second, eighteen hundred and sixty, shall be used in the redemption of treasury notes now outstanding, and those to be issued under this act, and to replace in the Treasury any amount of said notes which shall have been paid and received for public dues, and for no other purposes.
+
+Money hereafter contracted for under act of 1860, ch. 180, to be applied to redemption of treasury notes.
+
+Approved, December 17, 1860.
