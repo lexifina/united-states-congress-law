@@ -1,13 +1,13 @@
 ## An Act
 
-for the relief of the legal representatives of Aaron Pail, deceased, late consul at L’Orient.
+for the relief of Casper W. Wever.
 
-May 10, 1842.
+February 15, 1843.
 
-That the proper accounting officers of the treasuryAccount to be settled, &.c. department be, and they are hereby, authorized and directed to revise, adjust, and settle the accounts of Aaron Vail, late consul of the United States at L’Orient, upon the principles of equity and justice: Provided,Proviso. That in no event the amount allowed to said Vail shall exceed the balance now claimed by the Government against him.
+That the Secretary of the Treasury cause to be To be paid for superintending improvement of Pennsylvania Avenue.paid to Casper W. Wever, the sum of fifteen hundred dollars, out of any money in the treasury not otherwise appropriated, in full for his claim for compensation for services rendered by him in superintending the improvement of the Pennsylvania avenue, under the act of CongressAct of Feb. 13, 1833, ch. 32. of February, eighteen hundred and thirty-three.
 
-Account to be settled, &.c.
+To be paid for superintending improvement of Pennsylvania Avenue.
 
-Proviso.
+Act of Feb. 13, 1833, ch. 32.
 
-Approved, May 10, 1842.
+Approved, February 15, 1843.
