@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Robert B. Williamson.
+granting a Pension to Ivory F. Snow.
 
-June 8, 1872.
+March 3, 1873.
 
-Payment to Robert B. Williamson.
+That the Secretary of the Interior Pension to Ivory F. Snow.be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the FORTY-SECOND CONGRESS. Sess. III. Ch. 403–407. 1873. 779name of Ivory F. Snow, late a private in company B, seventeenth regiment Maine volunteers,from the passage of this act—
 
-That the Secretary of the Treasury be, and he is hereby, authorized and directed to pay, out of any moneys in the treasury not otherwise appropriated, to Robert B. Williamson, the sum of two thousand five hundred and sixty-seven dollars, which shall be in full discharge of all claims against the United States on account of property belonging to the said Williamson taken from his farm in Fauquier county, Virginia, in the years eighteen hundred and sixty-two and eighteen hundred and sixty-three, for the use of the army.
+Pension to Ivory F. Snow.
 
-Approved, June 8, 1872.
+Approved, March 3, 1873.
