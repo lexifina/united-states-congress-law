@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Seth M. Whitten, late Private of the fourth Regiment, Michigan Infantry.
+granting a Pension to Ann E. Boyle, Widow of Commodore Junius J. Boyle.
 
-June 10, 1872.
+March 3, 1873.
 
-That the Adjutant-General of theCharge of desertion removed from Seth M. Whitten, and pay and bounty to be allowed him. army be, and he is hereby, directed to remove the charge of desertion from the name of Seth M. Whitten, late private company K, fourth regiment of Michigan infantry, and that the said Seth M. Whitten shall be allowed and paid the back pay and bounty due him, in the same manner and to the same extent as if the said charge of desertion had never been made.
+That the Secretary of the Interior Pension to Ann E. Boyle.be, and he is hereby, authorized and directed to place on the navy pension rolls the name of Ann E. Boyle, widow of Commodore Junius J. Boyle, late of the United States navy; to receive from and after the passage of this act, the pay of a lieutenant in the navy, subject to the provisions and limitations of the pension laws.
 
-Charge of desertion removed from Seth M. Whitten, and pay and bounty to be allowed him.
+Pension to Ann E. Boyle.
 
-Approved, June 10, 1872.
+Approved, March 3, 1873.
