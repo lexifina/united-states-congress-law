@@ -1,23 +1,23 @@
 ## An Act
 
-to prohibit the Sale of Spirituous Liquors and Intoxicating Drinks in the District of Columbia, in certain Cases.
+to amend “An Act to incorporate the Columbia Institution for the Instruction of the Deaf and Dumb and the Blind,” and to make Appropriations for the Benefit thereof.
 
-August 5, 1861.
+March 15, 1862.
 
-1862, ch. 168.
+1857, ch. 46. vol. xi. p. 161.
 
-Post, p. 571.
+That the sum of four thousand four hundred dollars per annum, payable quarterly, shall be allowed forColumbia Institution for Deaf and Dumb, &c the payment of salaries and incidental expenses of said institution; and370THIRTY-SEVENTH CONGRESS. Sess. II. Ch. 44, 45. 1862. Appropriation for incidental expenses.that four thousand four hundred dollars he, and is hereby appropriated, for that purpose, out of any moneys in the Treasury not otherwise appropriated, for the fiscal year ending June thirty, eighteen hundred and sixty-three.
 
-That it shall not be lawful forSale of spirituous liquors, &c., in District of Columbia, to soldiers, forbidden. any person in the District of Columbia to sell, give, or administer to any soldier or volunteer in the service of the United States, or any person wearing the uniform of such soldier or volunteer, any spirituous liquor or 292THIRTY-SEVENTH CONGRESS. Sess. I. Ch. 45. 1861.1861, ch. 39.Ante, p. 286.Post, p. 542.Penalty.intoxicating drink; and every person offending against the provisions of this act shall be deemed guilty of a misdemeanor, and upon conviction thereof, before a magistrate or court having criminal jurisdiction, shall be punished by a fine of twenty-five dollars or imprisonment for thirty days.
+Columbia Institution for Deaf and Dumb, &c
 
-Sale of spirituous liquors, &c., in District of Columbia, to soldiers, forbidden.
+Appropriation for incidental expenses.
 
-1861, ch. 39.
+And be it further enacted, That the sum of nine thousand For erecting &c. additions to buildings.dollars be, and the same is hereby appropriated, out of any moneys in the Treasury not otherwise appropriated, for the erection, furnishing, and fitting up of two additions to the buildings of said institution.
 
-Ante, p. 286.
+For erecting &c. additions to buildings.
 
-Post, p. 542.
+And be it further enacted, Receipts, &c., to be reported to Secretary of Interior.That all receipts and disbursements under this act shall be reported to the Secretary of the Interior, as required in the sixth section of the act to which this is an amendment.
 
-Penalty.
+Receipts, &c., to be reported to Secretary of Interior.
 
-Approved, August 5, 1861.
+Approved, March 15, 1862.
