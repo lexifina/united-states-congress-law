@@ -1,21 +1,37 @@
 ## An Act
 
-to authorize the legislature of the state of Ohio to sell the lands heretofore appropriated for the use of schools in that state.
+to allow the citizens of the territory of Michigan to elect the members of their legislative council, and for other purposes.
 
-Feb. 1, 1826.
+Jan. 29, 1827.
 
 [Obsolete.]
 
-Legislature of Ohio authorized to sell, &c., all or any part of the lands appropriated by Congress for the use of schools in said state, and invest the money in some productive fund.
+Members of the legislative council to be hereafter chosen by the people.
 
-That the legislature of the State of Ohio shall be, and is hereby, authorized to sell and convey, in fee simple, all, or any part, of the lands heretofore reserved and appropriated by Congress, for the use of schools within said state, and to invest the money arising from the sale thereof, in some productive fund, the proceeds of which shall be forever applied, under the direction of said legislature, for the use and support of schools within the several townships and districts of country, for which they were originally reserved Proviso.and set apart, and for no other use or purpose whatsoever: Provided, Said land, or any part thereof, shall, in no case, be sold without the consent of the inhabitants of such township, or district, to be obtained in such manner as the legislature of said state shall by law Proviso.direct: And provided, also, That, in the apportionment of the proceeds NINETEENTH CONGRESS. Sess. I. Ch. 7, 8, 9. 1826. 139 of said fund, each township and district aforesaid shall be entitled to such part thereof, and no more, as shall have accrued from the sum or sums of money arising from the sale of the school lands belonging to such township or district.
+Act of Feb. 16, 1819, ch. 22.
 
-Proviso.
+Act of March 3, 1823, ch. 36.
 
-Proviso.
+Act of Feb. 5, 1825, ch. 6.
 
-And be it further enacted, That, if the proceeds accruing toIf the proceeds accruing to any township or district be insufficient for the support of schools therein, the legislature is to invest, &c. any township or district, from said fund, shall be insufficient for the support of schools therein, it shall be lawful for said legislature to invest the same, as is herein before directed, until the whole proceeds of the fund belonging to such township or district shall be adequate to the permanent maintenance and support of schools within the same.
+That at the next, and at each succeeding election of members of the legislative council of the territory of Michigan, the qualified electors of the said territory may, instead of choosing twenty-six, as heretofore directed, elect thirteen fit persons as their representatives, in the manner, and with the qualifications now,or hereafter to be, prescribed by law; which said representatives, so elected, shall be and constitute the said legislative council. And for the purpose of securing an equal representation, the governor and legislative council of said territory, are hereby authorized and required to apportion the representatives, so to be elected as aforesaid, among the several counties or districts, in the said territory, in proportion, as near as may be, to the whole number of inhabitants in each county or district, exclusive of Indians not taxed.
 
-If the proceeds accruing to any township or district be insufficient for the support of schools therein, the legislature is to invest, &c.
+One or more judges of the supreme court, to hold, annually, a court or
 
-Approved, February 1, 1826.
+And be it further enacted, That the said governor and legislative council be, and they are hereby, authorized to provide by law for holding, annually, one or more courts, by one or more of the judges of the supreme court of said territory, in each of the counties in that part NINETEENTH CONGRESS. Sess. II. Ch. 7, 8. 1827. 201 of the territory eastward of the Lake Michigan; and also for the appointmentcourts in each county eastward of Lake Michigan, &c. of a clerk in each county, to act as clerk to the said court therein; and further to prescribe the jurisdiction of said courts, and the powers and duties of the judge or judges holding the same.
+
+courts in each county eastward of Lake Michigan, &c.
+
+And be it further enacted, That the judges of the supremeClerk of said court to be appointed by the judges. court of the territory of Michigan have, and may exercise, the right of appointing the clerk of the said court, and of removing him at pleasure.
+
+Clerk of said court to be appointed by the judges.
+
+And be it further enacted, That no member of the legislativeNo member of the legislative council to be eligible to any office, &c. council shall be eligible to any office created, or the fees of which were regulated by a law or laws passed whilst he was a member, during the period for which he was elected, and for one year thereafter.
+
+No member of the legislative council to be eligible to any office, &c.
+
+And be it further enacted, That all laws, and parts of laws,All laws, &c. inconsistent with this, repealed. in so far as the same shall be inconsistent with the provisions of this act, are hereby repealed; and, further, that Congress have the right, at any time, to alter or repeal this act.
+
+All laws, &c. inconsistent with this, repealed.
+
+Approved, January 29, 1827.
