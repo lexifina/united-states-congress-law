@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of the Children and Heir of Alexander Montgomery.
+for the Relief of William Sutton.
 
-June 9, 1860.
+March 2, 1861.
 
-That the Secretary of the Interior be, and he is hereby, directed to pay to the child or children, and heirs-at-lawPayment of amount due under pension certificate. of Alexander Montgomery, late a private in the revolutionary war, the amount due said Montgomery under a pension certificate issued by the Pension Office to said Montgomery, which has not been paid to said child or children, or heirs-at-law, by reason of the death of said Montgomery a short time before the issue of said certificate.
+That the Secretary of the InteriorInvalid pension to William Sutton. be, and he is hereby, authorized and directed to place the name of William Sutton on the roll of invalid pensioners, and cause him to be paid the sum of six dollars per month, to commence from and after the fifth day of February, eighteen hundred and fifty-eight, and to continue during the period of his natural life.
 
-Payment of amount due under pension certificate.
+Invalid pension to William Sutton.
 
-Approved, June 9, 1860.
+Approved, March 2, 1861.
