@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Charlotte Posey, Widow of Sebastian R. Posey.
+for the Relief of Captain Charles Hunter, United States Navy.
 
-July 13, 1868.
+March 3, 1869.
 
-That the Secretary of the InteriorPayment of pension to Charlotte Posey. is hereby authorized and directed to pay Charlotte Posey her pension from and after the date of the discharge of her late husband, Sebastian R. Posey, up to the date upon which her name was placed upon the pension roll.
+That the Secretary of the TreasuryPayment to Captain Charles Hunter. be directed to pay to Captain Charles Hunter, United States navy, out of any monies [moneys] in the treasury not otherwise appropriated, pay as commander in the navy, on leave, from the twenty-second day of June, one thousand eight hundred and sixty-three, to the twenty-first day of June, one thousand eight hundred and sixty-six.
 
-Payment of pension to Charlotte Posey.
+Payment to Captain Charles Hunter.
 
-Approved, July 13, 1868.
+Approved, March 3, 1869.
