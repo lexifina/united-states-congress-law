@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of the legal Representatives of Sylvester Day, late a Surgeon in the United States Army.
+for the Relief of Commander Thomas J. Page, United States Navy.
 
-June 9, 1860.
+March 2, 1861.
 
-That the Secretary of the Treasury be, and he is hereby, authorized and directed to pay to the legal representativesPayment to representatives of Sylvester Day. of the late Sylvester Day, a surgeon in the United States army, the sum of four hundred and twenty-six dollars, out of any money in the treasury not otherwise appropriated, in reimbursement of that sum paid for medical services at Allegheny arsenal.
+That the proper accounting officersCertain suspended items in the accounts of Thomas J. Page as purser to be allowed. of the Treasury be authorized and directed to allow to Commander Thomas J. Page, of the United States navy, in the adjustment of his accounts as purser of the United States steamer Water Witch, credit for certain suspended items of said accounts, not to exceed the sum of three hundred and fifty-four dollars and forty-six cents.
 
-Payment to representatives of Sylvester Day.
+Certain suspended items in the accounts of Thomas J. Page as purser to be allowed.
 
-Approved, June 9, 1860.
+Approved, March 2, 1861.
