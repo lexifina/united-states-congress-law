@@ -1,13 +1,13 @@
 ## An Act
 
-to reimburse certain Soldiers for Loss of Clothing by Fire at Chicago.
+to close the Accounts of R. E. De Russy, late Colonel Corps of Engineers, deceased.
 
-March 11, 1872.
+Jan. 17, 1873.
 
-Certain soldiers to be reimbursed for clothing lost by fire at Chicago.
+Credit to be allowed in closing the accounts of R. E. De Russy.
 
-That the Secretary of War is hereby authorized to issue, without charge, to certain soldiers of the general mounted service, United States army, sufficient clothing, or the money value thereof, to replace the amount lost by each of them during Proviso.their efforts to subdue the fire in Chicago: Provided, That the total value of such clothing shall not, in the aggregate, exceed the sum of one hundred and thirty dollars.
+1870, ch. 153, vol. xvi. p. 166.
 
-Proviso.
+That to close the accounts for disbursements of R. E. De Russy, late colonel corps of engineers, deceased, the proper accounting officers of the treasury be, and they are hereby, required to allow and credit him the sum of three thousand and sixty-six dollars and eighty cents, or such sum as may be necessary to close his accounts: Provided, That this amount shall not exceed that authorized in the settlement of the accounts of disbursing officers by the act entitled “An act to authorize the settlement of the accounts of officers of the army and navy,” approved June twenty-third, eighteen hundred and seventy.
 
-Approved, March 11, 1872.
+Approved, January 17, 1873.
