@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to Joseph Dusseau.
+for the Relief of James Green, of the County of Fauquier, State of Virginia.
 
-Aug. 8, 1846.
+March 3, 1847.
 
-Pension of $6 per month allowed to Joseph Dusseau.
+Pension of $144 per annum from June 15, 1840, allowed to James Green.
 
-That the Secretary of War be directed to place the name of Joseph Dusseau, of Michigan, upon the list of invalid pensioners, at the rate of six dollars per month, and that he be entitled to receive the same from the first day of January, eighteen hundred and forty-six, for and during his natural life.
+That the Secretary of War be, and he is hereby, required to place the name of James Green upon the roll of revolutionary pensioners; and that he pay him at the rate of one hundred and forty-four dollars per annum, for and during his natural life, commencing on the fifteenth day of June, eighteen hundred and forty, that being the time at which he was stricken from the said pension roll by the Commissioner of Pensions.
 
-Approved, August 8, 1846.
+Approved, March 3, 1847.
