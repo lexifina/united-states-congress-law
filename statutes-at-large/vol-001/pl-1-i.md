@@ -1,13 +1,15 @@
-# Statutes at Large Vol. 1, Item 72
+## An Act
 
-Resolved by the Senate and House of Representatives of the United States of America in Congress assembled,
+supplementary to the act intitled “An act making further provision for the payment of the debts of the United States.”
 
-June 7, 1790.
+Dec. 27, 1790.
 
-That the President of the United States be requested to cause to be forthwith transmitted to the executives of the states of Virginia and North Carolina, a complete list of the officers, non-commissioned officers and privates of the lines of those states respectively, who are entitled to receive arrears of pay due for services in the years one thousand seven hundred and eighty-two, and one thousand seven hundred and eighty-three, annexing the particular sum that is due to each individual, with a request to the executives of the said stales, to make known to the claimants in the most effectual manner, that the said arrears are ready to be discharged on proper application.
+[Obsolete.]
 
-That the President of the United States be requested to cause the Secretary of the Treasury to take the necessary steps for paying (within the said states respectively) the money appropriated by Congress, on the twenty-ninth day of September, one thousand seven hundred and eighty-nine, for the discharging the arrears of pay due to the troops of the lines of the said states respectively.
+Recital.
 
-That the Secretary of the Treasury, in cases where the payment has not been made to the original claimant in person, or his representative, be directed to take order for making the payment to the original claimant, or to such person or persons only as shall produce a power of attorney, duly attested by two justices of the peace of the county in which such person or persons reside, authorizing him or them to receive a certain specified sum: except where certificates or warrants have been issued under authority of the United States for any of the said arrears of pay, and the same shall be produced by the claimant or claimants.
+Therefore, Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, Provisions of the act for collection of duties, extended to the act making further provision for the payment of the debts of the United States.That the act, intitled “An act to provide more effectually for the collection of the duties imposed by law on goods, wares and merchandise imported into the United States, and on the tonnage of ships or vessels,” doth and shall extend to, and be in force for the collection of the duties specified and laid in and by the act, intitled “An act making further provision for the payment of the debts of the United States,” as fully and effectually, as if every regulation, restriction, penalty, provision, clause, matter and thing therein contained, had been inserted in and re-enacted by the act last aforesaid.
 
-Approved, June 7, 1790.
+Provisions of the act for collection of duties, extended to the act making further provision for the payment of the debts of the United States.
+
+Approved, December 27, 1790.
