@@ -1,59 +1,37 @@
 ## An Act
 
-making additional appropriations for the support of Government, for the year one thousand seven hundred and ninety-seven.
+providing the means of intercourse between the United States and foreign nations.(a)(a) An act to ascertain the compensation of foreign ministers, May 10, 1800, chap. 56; an act fixing the compensation of public ministers, and of consuls residing on the coast of Barbary, and for other purposes, May 1, 1810, chap. 44.
 
-July 10, 1797.
+March 19, 1798.
 
-[Obsolete.]
+[Expired.]
 
-That for the expenditure of the civil fist; for the support of lighthouses; for the expenses of foreign intercourse; for certain expenses in relation to the military and naval establishments; and to satisfy certain miscellaneous demands the following sums be respectively appropriated; that is to say,
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,President authorized to draw from the Treasury, $40,000, annually. That the President of the United States shall be, and he hereby is authorized to draw from the treasury of the United States, a sum not exceeding forty thousand dollars, annually, to be paid out of the monies arising from the duties on imports and tonnage, for the support of such persons as he shall commission to serve the United States in foreign parts, and for the expense incident to the business in which they may be employed: Provided, that, exclusive of an outfit, which shall, in no case, exceed theOutfit of agents to foreign countries, equal to one year’s full salary. amount of one year’s full salary to the minister plenipotentiary, or chargé des affaires, to whom the same may be allowed, the President shall not allow to any minister plenipotentiary, a greater sum than at the rate of nine thousand dollars per annum, as a compensation for all his personal services and expenses; nor a greater sum for the same, than four thousandLimits of their compensation. five hundred dollars per annum, to a chargé des affaires; nor a$9000 to a minister plenipotentiary, $4,500 to a charge des affaires. greater sum for the same, than one thousand three hundred and fifty dollars per annum, to the secretary of any minister plenipotentiary.
 
-Specific appropriations.For the compensations granted by law to the members of the Senate and House of Representatives, their officers and attendants estimated for a session of two months, seventy-seven thousand three hundred and eighty-nine dollars and sixty-six cents.
+President authorized to draw from the Treasury, $40,000, annually.
 
-Specific appropriations.
+Outfit of agents to foreign countries, equal to one year’s full salary.
 
-For the expenses of firewood, stationery, printing work, and all other contingent expenses of the two houses of Congress, six thousand five hundred dollars.
+Limits of their compensation.
 
-For printing the laws of the present session, one thousand and fifty dollars.
+$9000 to a minister plenipotentiary, $4,500 to a charge des affaires.
 
-For making good the allowance to clerks employed in the Department FIFTH CONGRESS. Sess. I. Ch. 17. 1797.535of State, agreeably to law, two hundred and sixty-nine dollars and seventySpecific appropriations. cents.
+And be it further enacted, That in all cases, where any sum or sums of money have issued, or shall hereafter issue from the treasury, for the purposes of intercourse or treaty, with foreign nations, in pursuanceManner of accounting for monies issued under the act. of any law, the President shall be, and he hereby is authorized to cause the same to be duly settled annually with the accounting officers of the treasury, in manner following, that is to say; by causing the same to be accounted for, specifically in all instances wherein the expenditure thereof may, in his judgment, be made public; and by making a certificate or certificates, or causing the Secretary of State to make a certificate or certificates of the amount of such expenditures as he may think it advisable not to specify; and every such certificate shall be deemed a sufficient voucher for the sum or sums therein expressed to have been expended.
 
-Specific appropriations.
+Manner of accounting for monies issued under the act.
 
-For the salary of an additional clerk in the Department of State, to perform the duties of an accountant, and when not so employed to do the ordinary services of a clerk, eight hundred dollars.
+And be it further enacted, That for defraying the expensesFurther appropriation for the year 1798. of intercourse between the United States and foreign nations, during the year one thousand seven hundred and ninety-eight, there be further appropriated, in addition to the aforesaid sum of forty thousand dollars, and out of any monies in the treasury of the United States not otherwise appropriated, the sum of twenty-eight thousand six hundred and fifty dollars.
 
-For defraying the expenses of foreign intercourse for the year one thousand seven hundred and ninety-seven beyond the appropriations heretofore authorized by law, sixty thousand five hundred dollars.
+Further appropriation for the year 1798.
 
-For defraying any advances incidental to the intercourse of the United States, with the Mediterranean powers, to be applied under the direction of the President of the United States, and according to his discretion, a sum not exceeding forty-five thousand dollars.
+And be it further enacted, That the act passed on the firstAct of July 1, 1790, ch. 22. day of July, in the year one thousand seven hundred and ninety, intituled “An act providing the means of intercourse between the1793, ch. 4. United States and foreign nations,” and the act passed on the ninth day of February, in the year one thousand seven hundred and ninety-three, intituled “An act to continue in force for a limited time, and amend the act, intituled An act providing the means of intercourse between the United States and foreign nations,” shall be, and they hereby are repealed.
 
-For the salaries of two extra clerks in the office of the accountant of the War Department, eight hundred dollars.
+Act of July 1, 1790, ch. 22.
 
-For completing and equipping the frigates United States, Constitution and Constellation, two hundred thousand dollars.
+1793, ch. 4.
 
-For the pay and subsistence of the officers and crews of the said frigates, one hundred thousand dollars.
+And be it further enacted, That this act shall be and remainLimitation of the act. in force until the end of the first session of the sixth Congress, and no longer.
 
-For the extra expenses authorized by law, during the present session in relation to the revenue cutters, ten thousand dollars.
+Limitation of the act.
 
-For the repairs and fabrication of arms and cannon carriages, thirty-nine thousand dollars.
-
-For completing the six months pay and subsistence of the officers discharged under the act of the third of March, one thousand sevenAnte, p. 507. hundred and ninety-seven, two thousand five hundred and eighty dollars.
-
-Ante, p. 507.
-
-For the Hospital Department, five thousand dollars.
-
-For making good a deficiency arising from the balance of monies of various appropriations being carried to the credit of the “Surplus Fund,” in pursuance of the sixteenth section of the act passed the third of March, one thousand seven hundred and ninety-five, viz: for erecting a lighthouseAnte, p. 433. on the head land of Cape Hatteras and a lighted beacon on Shell Castle Island, in the harbour of Ocracock, in the state of North Carolina, forty-four thousand dollars.
-
-Ante, p. 433.
-
-For enabling a remittance to the commissioners of the Dutch loans at Amsterdam, in payment for a quantity of saltpetre, seventeen thousand and thirty-one dollars and eighty-nine cents.
-
-For repaying the Bank of the United States a sum advanced upon certain treasury bills drawn upon collectors of the revenue of the United States, in North Carolina, five thousand, one hundred and fifty dollars.
-
-For the payment of the commissioner of loans for the state of Rhode Island, on account of two clerks who were employed in the year one thousand seven hundred and ninety-six, fifty-four dollars.
-
-And be it further enacted, That the several appropriationsHow to be paid. herein before made shall be paid and discharged out of the surplus of revenue and income beyond the appropriations heretofore charged thereon to the end of the present year.
-
-How to be paid.
-
-Approved, July 10, 1797.
+Approved, March 19, 1798.
