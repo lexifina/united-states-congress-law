@@ -1,39 +1,33 @@
 ## An Act
 
-to prevent and punish Fraud on the Part of Officers intrusted with making of Contracts for the Government.
+to give greater Efficiency to the Judicial System of the United States.
 
-June 2, 1862.
+March 3, 1863.
 
-Post, pp. 577, 600, 696.
+ThatIn case of disability, &c., of the judge of the supreme court for any circuit, judge of other circuit may hold the court.Proceedings. whenever the judge of the supreme court for any circuit, from disability, absence, the accumulation of business in the circuit court in any district within his circuit, or from his having been of counsel or being interested in any case pending in such circuit court, or from any other cause, shall deem it advisable that the circuit court in such district shall be holden by the judge of any other circuit, he may request, in writing, the judge of any other circuit to hold the circuit court in such district, during a time to be named in such request; and such request shall be entered upon the journal of the circuit court so to be holden. And thereupon it shall be lawful for the judge so requested to hold the circuit court in such district, and to exercise all the powers of the judge of such circuit within and for such district during the time named in such request.
 
-That it shall be the duty ofContracts to be signed and copies filed in the Returns office, with bids, proporals, &c. the Secretary of War, of the Secretary of the Navy, and of the Secretary of the Interior, immediately after the passage of this act, to cause and require every contract made by them, severally, on behalf of the Government, or by their officers under them appointed to make such contracts, to be reduced to writing, and signed by the contracting parties with their names at the end thereof, a copy of which shall be filed by the412THIRTY-SEVENTH CONGRESS. Sess. II. Ch. 93. 1862. officer making and signing the said contract in the “Returns Office” of the Department of the Interior (hereinafter established for that purpose) as soon after the contract is made as possible, and within thirty days, together with all bids, offers, and proposals to him made by persons to obtain the same, as also a copy of any advertisement he may have published inviting bids, offers, or proposals for the same; all the said copies and papers in relation to each contract to be attached together by a ribbon and seal, and numbered in regular order numerically, according to the number of papers composing the whole return.
+In case of disability, &c., of the judge of the supreme court for any circuit, judge of other circuit may hold the court.
 
-Contracts to be signed and copies filed in the Returns office, with bids, proporals, &c.
+Proceedings.
 
-Officer making contract to affix his affidavit.And be it further enacted, That it shall be the further duty of the said officer, before making his return, according to the first section of this act, to affix to the same his affidavit in the following form, sworn to before some magistrate having authority to administer oaths: “I do solemnly swear (or affirm) that the copy of contract hereto annexed is an exact copy of a contract made by me personally with _______; that I made the same fairly without any benefit or advantage to myself, or allowing any such benefit or advantage corruptly to the said _______, or any other person; and that the papers accompanying include all those relating to the said contract, as required by the statute in such case made Penalty for false swearing.and provided.” And any officer convicted of falsely and corruptly swearing to such affidavit, shall be subject to all the pains and penalties now by law inflicted for wilful and corrupt perjury.
+And be it further enacted, ThatJudge of any circuit may order any civil cause certified into any circuit, to be certified back. the judge of any circuit may order any civil cause certified into any circuit court within his circuit from any court of the United States, to be certified back to the court whence it came; and in such case such cause shall be proceeded in by such court, in all respects, as if the same had not been certified from it: Provided,Proviso. That if from any cause it shall be improper for the judge of such court to try any such cause so certified back, the same shall be tried by some other judge holding such court, pursuant to the provisions of this act. Whenever,If there is no judge of any circuit, the chief justice of the supreme court may make the requests.Vacancies in office of marshal or district attorney, when filled by the court.Appointment, how made. by reason of death or resignation, there shall be no judge of any circuit, the chief justice of the supreme court of the United States may make the requests herein provided for, which shall be operative until such circuit shall be assigned to another judge. In case of a vacancy in the office of marshal or district attorney in any circuit, the judge of such circuit may fill such vacancy, and the person so appointed shall serve until an appointment shall be made by the President, and the appointee has duly qualified, and no longer; and the marshal so appointed shall give bond as if appointed by the President, and the bond shall be approved by such judge. The appointment so made shall be in writing, and such writing shall be filed in the clerk’s office of the circuit court, and a copy thereof shall be entered upon the journal of such court. The clerk of everyBond of clerk, court shall give bond in such sum as may be fixed by the court, with sureties to be approved by the court, and a new bond may be required whenever the court shall deem it proper, that such bond shall be given.of marshal. Every marshal’s bond so given shall be filed in the office of the clerk of the circuit court, and a copy thereof entered upon the journal of the court. A copy of every bond given by a clerk shall be entered on the journal of the court for which he is appointed, and the bond shall be deposited for safekeeping as the court may direct. A certified copy of such entry shall be prima facie proof of the execution of such bond, and of the contents thereof.
 
-Officer making contract to affix his affidavit.
+Judge of any circuit may order any civil cause certified into any circuit, to be certified back.
 
-Penalty for false swearing.
+Proviso.
 
-Penalty for not making returns of contracts.And be it further enacted, That any officer making contracts, as aforesaid, and failing or neglecting to make returns of the same, according to the provisions of this act, unless from unavoidable accident and not within his control, shall be deemed, in every case of such failure or neglect, to be guilty of a misdemeanor, and, on conviction thereof, shall be punished by a fine of not less than one hundred dollars, nor more than five hundred dollars, and be imprisoned for not more than six months, at the discretion of the court trying the same.
+If there is no judge of any circuit, the chief justice of the supreme court may make the requests.
 
-Penalty for not making returns of contracts.
+Vacancies in office of marshal or district attorney, when filled by the court.
 
-“Returns office” established.And be it further enacted, That it shall be the duty of the Secretary of the Interior, immediately after the passage of this act, to provide a fit and proper apartment in his Department, to be called the “Returns Office,” within which to file the returns required by this act to Clerk, salary, duty.be filed, and to appoint a clerk to attend to the same, who shall be entitled to an annual salary of twelve hundred dollars, and whose duty it shall be to file all returns made to said office, so that the same may be of easy access, filing all returns made by the same officer in the same place, and numbering them as they are made in numerical order. He shall also Index book to be kept.provide and keep an index book, with the names of the contracting parties, and the number of each and every contract opposite to the said names; and he shall submit the said index book and returns to any person Copies of returns to be furnished,desiring to inspect the same; and he shall also furnish copies of said returns to any person paying for said copies to said clerk, at the rate of five cents for every one hundred words, to which said copies certificates shall be appended in every case by the clerk making the same, attesting their correctness, and that each copy so certified is a full and complete when to be evidence.copy of said return; which return, so certified under the seal of the Department, shall be evidence in all prosecutions under this act.
+Appointment, how made.
 
-“Returns office” established.
+Bond of clerk,
 
-Clerk, salary, duty.
+of marshal.
 
-Index book to be kept.
+And be it further enacted, ThatRepealing clause all acts and parts of acts inconsistent with the provisions of this act be, and the same are hereby, repealed.
 
-Copies of returns to be furnished,
+Repealing clause
 
-when to be evidence.
-
-Officers authorized to make contracts, to receive printed letter of instructions.And be it further enacted, That it shall be the duty of the Secretary of War, of the Secretary of the Navy, and of the Secretary of the Interior, immediately after the passage of this act, to furnish each and every officer severally appointed by them with authority to make contracts on behalf of the Government, with a printed letter of instructions, setting forth the duties of such officer under this act, and also to furnish therewith forms, printed in blank, of contracts to be made, and the affidavit of returns required to be affixed thereto, so that all the instruments may be as nearly uniform as possible.
-
-Officers authorized to make contracts, to receive printed letter of instructions.
-
-Approved, June 2, 1862.
+Approved, March 3, 1863.
