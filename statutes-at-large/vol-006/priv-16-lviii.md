@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of John Webster.
+granting a pension to Justus Cobb.
 
-March 3, 1821.
+March 3, 1835.
 
-That the proper accounting officers of the treasury department be, and they are hereby, authorized and required to pay toTo be paid $264. John Webster, late collector of the internal revenue for the county of Somerset, in the district of Pennsylvania, the sum of two hundred and sixty-four dollars; which sum shall be paid out of any money in the treasury not otherwise appropriated.
+That the Secretary of War be directed to place the name of Justus Cobb, of the county of Addison, in the state ofTo be placed on pension roll. Vermont, on the roll of invalid pensioners, and to pay him six dollars per month, during his natural life, commencing on the first day of January, one thousand eight hundred and thirty-five.
 
-To be paid $264.
+To be placed on pension roll.
 
-Approved, March 3, 1821.
+Approved, March 3, 1835.
