@@ -1,13 +1,11 @@
 ## An Act
 
-for the relief of Robert Milnor and John Thompson.
+for the relief of Lieutenant John E. Bispham.
 
-May 2, 1840.
+March 2, 1841.
 
-That the Secretary of the Treasury be, and he is hereby,Payment for extra services as gaugers. directed to pay to Robert Milnor and John Thompson the sum of two thousand seven hundred and fifty-seven dollars and twenty-three cents, being the amount of fees equitably due to said Milnor and Thompson for extra service rendered by them as gaugers at the port of Philadelphia,Act of July 4, 1836, ch. 359. after the passage of the act of the fourth of July, eighteen hundred and thirty-six, reducing the duties on wines, in regauging certain wines then in custom stores at said port, and coming within the provisions of said act; to be paid out of any money in the treasury not otherwise appropriated.
+That there be paid to Lieutenant John E. To be paid the sum awarded to him as one of the captors of a piratical felucca.Bispham, out of any money in the treasury not otherwise appropriated, the sum of twenty-nine dollars and sixteen cents, the amount awarded to him by Congress, as one of the captors of a piratical felucca, taken in the West Indies, in eighteen hundred and twenty-three, and transferred to the treasury by reason of his non-claim within the time limited by law.
 
-Payment for extra services as gaugers.
+To be paid the sum awarded to him as one of the captors of a piratical felucca.
 
-Act of July 4, 1836, ch. 359.
-
-Approved, May 2, 1840.
+Approved, March 2, 1841.
