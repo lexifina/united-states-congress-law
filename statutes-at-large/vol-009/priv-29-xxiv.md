@@ -1,13 +1,15 @@
 ## An Act
 
-to amend an Act approved February twenty fourth, eighteen hundred and forty-three, entitled “An Act to amend an Act entitled ‘An Act for the Relief of George Mayfield,’ approved July twenty-seventh, eighteen hundred and forty-two.”
+to grant a Right of Preemption to Philip F. Bering and Robert H. Champion to a Tract of Mineral Land.
 
-May 22, 1846.
+Feb. 25, 1847.
 
-1843, ch. 43.
+The right of preemption to certain lands granted to P. F, Dering and R. H. Champion.
 
-That a patent shallTWENTY-NINTH CONGRESS. Sess. I. Ch. 27, 30,32, 39. 1846.651 issue to George Mayfield for the west half and south-east quarter ofA patent to issue to George Mayfield for land in the Grenada land district. section seventeen, township twenty-six, range five west, and the southwest quarter of section eight, township twenty-six, range five west, in the district of lands subject to sale at Grenada, Mississippi, any thing in the act of which this is amendatory to the contrary notwithstanding.
+That there be, and hereby is, granted to Philip F. Dering and Robert H. Champion, of the county of Iowa, and Territory of Wisconsin, the right of preemption to the north-east quarter, and east half of the north-west quarter, of section numbered twenty-six, in township numbered one north, of range numbered one east, of the fourth principal meridian, being the land now occupied by them under a lease from the United States as Proviso as to payment.mineral land: Provided, That said Dering and Champion shall make full payment for the same at the proper land office within six months Proviso.after the passage of this act: And provided, further, That nothing herein contained shall be so construed as to affect the lawful claims of any other person or persons to the same, by virtue of existing laws.
 
-A patent to issue to George Mayfield for land in the Grenada land district.
+Proviso as to payment.
 
-Approved, May 22, 1846.
+Proviso.
+
+Approved, February 25, 1847.
