@@ -1,11 +1,11 @@
 ## An Act
 
-to extend certain privileges therein mentioned to Joseph Joshua Dyster.
+for the relief of the heirs of the late Major-General Anthony Wayne.
 
-Feb. 5, 1810.
+Jan. 21, 1811.
 
-That two years’ residence, as required by an act, entitled “An act to extend the privilege of obtaining patents for usefulAct of April 17, 1800, ch. 25, discoveries and inventions, to certain persons therein mentioned, and to enlarge and define the penalties for violating the right of patentees,” shall not be required of Joseph Joshua Dyster, to enable him to obtain a patent for any discovery he has made in constructing iron bridges, and applicable to other architectural purposes; but he shall obtain a patent therefor on his conforming to the other requisitions of said act.
+Accounts to be re-examined and settled.
 
-Act of April 17, 1800, ch. 25,
+That the proper accounting officers be, and they are hereby authorized to re-examine and settle the accounts of the late Major-General Anthony Wayne, and place to the credit thereof the three several sums stated by his executor in his memorial to Congress, dated the seventh of January, eighteen hundred and eleven, to have been disbursed by the deceased for expenses necessarily incurred in the official discharge of his duty; and three other sums stated in the said memorial, for services rendered by the said deceased to the United States.
 
-Approved, February 5, 1810.
+Approved, January 21, 1811.
