@@ -1,13 +1,11 @@
 ## An Act
 
-for the Relief of Isabella Baldridge, Widow of Captain John Baldridge.
+relinquishing to the City of Madison, in the State of Indiana, all the Right and Title of the United States to a certain Strip of unsurveyed Land lying within the Limits of said City, and bordering on the Ohio River.
 
-July 18, 1846.
+March 3, 1847.
 
-Name of Isabella Baldridge to be placed on the pension roll.
+That all the right, title, and interest of the United States in and to all that unsurveyed strip or parcel of land lying and being in the county of Jefferson, and State of Indiana, bounded as follows, viz.: Beginning at theBoundaries of a tract of land hereby relinquished to the city of Madison. southeast corner of fractional section number one; thence westwardly, along the south line of fractional sections one, two, and three, all in township “three” north, of range “ten” east, until said line strikes the south-west corner of said fractional section numbered “three;” thence from the corner last mentioned, due south, to low-water mark on the Ohio river; thence eastwardly, up and following the meanderings of the river at low-water mark, to a point directly opposite the south-east corner of said fractional section numbered one; thence north, from the point last aforesaid, to the place of beginning of the lands, lying and being in the Jeffersonville land district, be, and the same is hereby vested in the city of Madison, for the sole use and benefit of said city.
 
-That the Secretary of War be directed to place the name of Isabella Baldridge, widow of John Baldridge, deceased, an officer in the revolutionary war, on the pension roll, and that she be paid, out of any money in the treasury not otherwise appropriated, a pension, for the service of her husband To be paid at the rate of $480 per annum.as a captain in the revolutionary war, at the rate of four hundred and eighty dollars per annum, commencing on the fourth of September, eighteen hundred and forty-three.
+Boundaries of a tract of land hereby relinquished to the city of Madison.
 
-To be paid at the rate of $480 per annum.
-
-Approved, July 18, 1846.
+Approved, March 3, 1847.
