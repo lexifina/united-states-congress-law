@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Michael F. Gannett.
+granting a Pension to Ardella D. Warfield and Lindsley N. Warfield.
 
-June 8, 1872.
+March 3, 1873.
 
-Payment to Michael F. Gannett, agent of ship “Atasca.”
+That the Secretary of the Interior Pension to Ardella D. Warfield and Lindsley N. Warfield.be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the names of Ardella D. Warfield and Lindsley N, Warfield, only minor children of Andrew W. Warfield, late a private unassigned, in the fifteenth regiment of New York volunteers, and acting hospital steward of said regiment, who died at Raleigh North Carolina, of disease contracted in the service. This act to take effect from and after its passage.
 
-That the Secretary of the Treasury be, and he hereby is, authorized and directed to pay Michael F. Gannett, of Bath, Maine, agent of the ship “Atasca,” out of any money in the treasury not otherwise appropriated, the sum of one hundred and seventy-two dollars and twenty cents, in full satisfaction for an excessive hospital tax exacted from said ship “Atasca ” at the port of New Orleans, in October, A. D. eighteen hundred and seventy, and charge the same to the “marine hospital fund.”
+Pension to Ardella D. Warfield and Lindsley N. Warfield.
 
-Approved, June 8, 1872.
+Approved, March 3, 1873.
