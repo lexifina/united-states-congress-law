@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Mary B. Craig.
+granting a Pension to Cyrus Hall.
 
-June 25, 1868.
+March 1, 1869.
 
-That the Secretary of the InteriorPension to Mary B. Craig. be, and he is hereby, authorized and directed to place the name of Mary B. Craig, of Marshall County, West Virginia, widow of Samuel F. Craig, on the pension roll, at the rate of eight dollars per month, to commence on the first day of July, eighteen hundred and sixty-five, subject to the limitations and provisions of the pension laws.
+That the Secretary of the InteriorPension to Cyrus Hall. be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of Cyrus Hall, late a private in company A, of the fortieth regiment of Massachusetts volunteer infantry, commencing May thirtieth, eighteen hundred and sixty-three.
 
-Pension to Mary B. Craig.
+Pension to Cyrus Hall.
 
-Approved, June 25, 1868.
+Approved, March 1, 1869.
