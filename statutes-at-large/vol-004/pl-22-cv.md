@@ -1,19 +1,15 @@
 ## An Act
 
-to quiet the titles of certain purchasers of lands, between the lines of Ludlow and Roberts, in the state of Ohio.
+to extend the limits of Georgetown, in the District of Columbia.
 
-May 26, 1830.
+May 25, 1832.
 
-Appropriation of $62,515 25, to pay Virginia military claimants.
+Limits extended.
 
-That the President of the United States be, and he is hereby, authorized to pay, out of any money in the treasury, not otherwise appropriated, to the Virginia military claimants of lands situated between the two lines in the state of Ohio, commonly called Ludlow’s and Roberts’ lines, and south of the Greenville treaty line, located prior to the twenty-sixth day of June, in the year of our Lord one thousand eight hundred and twelve, the sum of sixty-two thousand five hundred and fifteen dollars and twenty-five cents, with interest thereon from the fourth March, eighteen hundred and twenty-five, at six per cent, per annum, until paid; being the amount at which said lands were valued, exclusive of improvements, under the act of Congress, entitled “An act to authorize the President of the United States toAct of May 26, 1824, ch. 188. enter into certain negotiations relative to the lands located under Virginia military land warrants, lying between Ludlow’s and Roberts’ lines, in the state of Ohio;” Provided however, That before the payment ofProviso: Titles to be relinquished. said sum, the said claimant or claimants shall relinquish, by deed or deeds, to the United States, in such manner as the President shall direct, their title or titles to the said lands.
+That the limits of Georgetown, in the district of Columbia, be, and they are hereby, extended, so as to include the part of a tract of land called “Pretty Prospect,” recently purchased by the corporation of the said town, as a site for their poor’s house; beginning, for the said piece of ground, at a stone marked number four, extending at the end of four hundred and seventy-six poles on die first line of a tract of land, called the “Rock of Dunbarton;” said stone also standing on the western boundary line of lot numbered two hundred and sixty, of Beatty and Hawkins’ addition to said town; and running thence, north, seventy-eight degrees, east thirty-eight poles; south eighty degrees, east three poles: south, eighteen poles, south twelve degrees, east nine poles; south eleven degrees, west twelve poles; south seventy-two518TWENTY-SECOND CONGRESS. Sess. I. Ch. 106, 107. 1832. degrees, west twenty-three poles, to the said first line of the “Rock of Dunbarton,” thence, with said line, to the beginning.
 
-Act of May 26, 1824, ch. 188.
+Powers of corporation extended.And be it further enacted, That all the rights, powers, and privileges, heretofore granted by law to the said corporation, and which are at this time claimed and exercised by them, may and shall be exercised and enjoyed by them, within the bounds and limits set forth and described in the first section of this act.
 
-Proviso: Titles to be relinquished.
+Powers of corporation extended.
 
-And be it further enacted, That the payments aforesaid shallPayment to be made according to valuation. be made as directed to the said claimants, according to the valuation of their respective tracts of land, made under the above-recited act of Congress.
-
-Payment to be made according to valuation.
-
-Approved, May 26, 1830.
+Approved, May 25, 1832.
