@@ -1,33 +1,13 @@
-## An Act
+# Statutes at Large Vol. 1, Item 352
 
-giving effect to the Laws of the United States, within the State of Tennessee.
+Resolved, by the Senate and House of Representatives of the United States of America in Congress assembled,
 
-Jan. 31, 1797.
+March 3, 1797.
 
-Act of June 1, 1796, ch. 47. Act of Feb. 19, 1799, ch. 8.
+Mode of distributing laws of United States.
 
-Laws to extend to Tennessee.
+That the five hundred copies of the laws of the United States, directed to be printed by the act, intituled “An act for the more general promulgation of the laws of the United States,” and which were, by the said act, reserved for the future disposition of Congress, shall be distributed by the Secretary of State, in the manner following: One set shall be delivered to George Washington, now President of the United States; to the President of the United States; to the Vice President of the United States, and to each of the members of the Senate and House of Representatives; six sets shall be delivered to the Secretary of the Senate, and twelve sets to the clerk of the House of Representatives; one set shall be delivered to each of the Judges of the Supreme Court; to each of the Judges of the District Courts; and to each of the Marshals and Attornies of each district; one set shall be delivered to the Secretary of State; to the Secretary of the Treasury; to the Secretary of War; to the Attorney General; to the Director of the Mint; to the Comptroller of the Treasury; to the Commissioner of the Revenue; to the Register; to the Auditor; to the Accountant of the War Department, and to the Postmaster General, and the Purveyor of Public Supplies; one set shall be delivered to the Governor and to the Secretary of the Territory northwest of the Ohio, and to each of the Judges thereof; one set shall be delivered to each Collector, Naval Officer and Surveyor, and to each Supervisor and Inspector of the Revenue, in the United States.
 
-And to the end, that the act, intituled “An act to establish the judicial courts of the United States,”Ante, p. 73. may be duly administered within the state of Tennessee,
+And be it further resolved, That in case of the death, resignation, or dismission from office, of either of the officers before mentioned, excepting the President and Vice President of the United States, the members of the Senate and House of Representatives, and the Judges of the Supreme and District Courts, the said copies of the laws of the United States, delivered to them as aforesaid, shall belong to their respective successors in the said offices.
 
-Ante, p. 73.
-
-District courts.
-
-Be it enacted, That the said state shall be one district, to be denominated Tennessee district, and there shall be a district court therein, to consist of one judge, who shall reside in the said district, and be called a district judge, and annually hold four sessions; the first to commence on the first Monday in April next, and the three other sessions progressively, on the like Mondays of every three calendar months afterwards. The said district courts shall be held alternately at Knoxville and Nashville, beginning at Nashville. And the said judge shall, in all things, have and exercise the same jurisdiction and powers, which by law are given to the judge of the district of Kentucky.
-
-Salary of the judge.
-
-And be it enacted, That there shall be allowed to the judge 1802, ch. 31, sec. 12.of the said district court, the yearly compensation of eight hundred dollars, to commence from the date of his appointment, to be paid quarterly at the treasury of the United States.
-
-1802, ch. 31, sec. 12.
-
-And to the end, that the laws providing for the collection of the duties 496FOURTH CONGRESS. Sess. II. Ch. 3, 5, 6. 1797.497imposed by law on goods, wares and merchandise imported into the United States, and on the tonnage of ships and vessels, may be carried into effect, in the said state of Tennessee.
-
-Be it further enacted, That for the due collection of the saidCollection district. duties, the said state of Tennessee shall be one district, and a collector shall be appointed to reside at Palmyra, which shall be the only port of entry or delivery within the said district, of any goods, wares or merchandise, not the growth or manufacture of the United States; and the said collector shall have, and exercise all the powers, which any otherAct of March 2, 1801, ch. 12. collector hath, or may legally exercise, for collecting the duties aforesaid; and in addition to the fees by law provided, shall be paid the yearly compensation of one hundred dollars.
-
-Collection district.
-
-Act of March 2, 1801, ch. 12.
-
-Approved, January 31, 1797.
+Approved, March 3, 1797.
