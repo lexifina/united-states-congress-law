@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Alice Hunt, Widow of Thomas Hunt.
+for the Relief of David V. Whiting.
 
-April 11, 1860.
+January 29, 1861.
 
-That the Secretary of the Interior be, and he is hereby, directed to place the name of Alice Hunt, widowPension to Alice Hunt of $35 a month, from Jan. 5, 1860, during life or widowhood. of Captain Thomas Hunt, on the pension roll, and to pay her, at the rate of thirty-five dollars per month, from the fifth day of January, eighteen hundred and sixty, for life or widowhood.
+That the Secretary of the Treasury cause to be paid to David V. Whiting, the sum of three thousand andPayment to David V. Whiting for services as translator. forty dollars for his services as translator for the territorial government of New Mexico, from the eighth day of March, Anno Domini eighteen hundred and fifty-one, to the twenty-first day of September, Anno Domini eighteen hundred and fifty-two; and that said sum be paid out of any moneys remaining unexpended of the sums appropriated by Congress for the incidental expenses of the legislative assembly of said Territory; and should there be no surplus remaining of such moneys, then the same to be paid out of any moneys in the United States treasury not otherwise appropriated.
 
-Pension to Alice Hunt of $35 a month, from Jan. 5, 1860, during life or widowhood.
+Payment to David V. Whiting for services as translator.
 
-Approved, April 11, 1860.
+Approved, January 29, 1861.
