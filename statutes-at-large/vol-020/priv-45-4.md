@@ -1,13 +1,17 @@
-## An Act
+## Joint Resolution
 
-to remove the political disabilities of Charles W. Field, of King George County, Virginia
+providing for transportation by the military authorities of John J. Manuel and two infant daughters from Camp Howard, Idaho Territory, to Saint Charles, Missouri.
 
-Nov. 23, 1877.
+Jan. 31, 1879
 
-Charles W. Field.
+Preamble.
 
-Political disabilities removed.
+Resolved by the Senate and House of Representatives of the United States of America in Congress assembled,
 
-That the political disabilities imposed upon Charles W. Field, of King George County, Virginia, by the fourteenth amendment of the Constitution of the United States, on account of his participation in the rebellion, are hereby removed.
+That the Secretary of War is hereby empowered and directed to furnish military transportation to said John J. Manuel John J. Manuel.Transportation.and ids two daughters from Camp Howard, Idaho Territory, to Saint Charles, in the State of Missouri ; and the sum of two hundred, dollars, or so much thereof as may be required for that purpose, is hereby appropriated, out of any moneys in the Treasury not otherwise appropriated, to be expended, under the direction of the Secretary of War, for that purpose.
 
-Approved, November 23, 1877.
+John J. Manuel.
+
+Transportation.
+
+Approved, January 31, 1879.
