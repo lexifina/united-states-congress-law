@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of John J. Avery.
+for the relief of Orris Gay.
 
-March 3, 1835.
+June 15, 1836.
 
-Payment for injury to his property.That the Secretary of the Treasury pay to John J. Avery, out of any money not otherwise appropriated, two hundred dollars, for the use and occupation of his land, and the damage he sustained by the erection of military works thereon in eighteen hundred and fourteen, and for digging up and defacing it, and carrying the soil away.
+That the Secretary of War be, and he hereby is, To be placed on pension list.directed to place the name of Orris Gay on the list of invalid pension-TWENTY-FOURTH CONGRESS. Sess. I. Ch. 104, 105, 106, 107, 108. 1836.637ers, and to cause him to be paid, as other pensioners on said list, at the rate of eight dollars per month, from and after the eleventh day of May, eighteen hundred and thirty-three.
 
-Payment for injury to his property.
+To be placed on pension list.
 
-Approved, March 3, 1835.
+Approved, June 15, 1836.
