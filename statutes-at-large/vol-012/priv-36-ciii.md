@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Emma A. Wood, Widow of the late Brevet Major George W. F. Wood, of the United States Army.
+for the Relief of Taylor Dudley, of Minnesota.
 
-June 9, 1860.
+March 2, 1861.
 
-That the Secretary of the Interior be, and he is hereby, directed to place the name of Mrs. Emma A.Pension to Emma A. Wood. Wood, of Utica, New York, widow of the late Brevet Major George W. F. Wood, of the United States army, on the pension list, at the rate of twenty-five dollars per month, to commence from and after the passage of this act, and to continue during life.
+That the Secretary of the TreasuryPayment to Taylor Dudley. be, and he hereby is, authorized and directed to pay to Taylor Dudley, of Benton county, Minnesota, the sum of three hundred and seventy dollars, out of any moneys in the treasury not otherwise appropriated: the same being due the said Dudley for services as clerk of the United States District Court for the second and third Judicial Districts of the late Territory of Minnesota.
 
-Pension to Emma A. Wood.
+Payment to Taylor Dudley.
 
-Approved, June 9, 1860.
+Approved, March 2, 1861.
