@@ -1,49 +1,211 @@
 ## An Act
 
-to reorganize and increase the Efficiency of the Medical Department of the Army.
+to establish certain Post Roads.
 
-April 16, 1862.
+Feb. 24, 1863.
 
-Addition to medical corps of the army; surgeons, assistant surgeons, cadets, and hospital stewards.
+Post roads established in
 
-That there shall be added to the present medical corps of the army ten surgeons and ten assistant surgeons, to be promoted and appointed under existing laws; twenty medical cadets, and as many hospital stewards as the surgeon general may consider necessary for the public service, and that their pay and that of all hospital stewards in the volunteer as well as the regular service shall be thirty dollars per month, to be computed from the passage of this act. Cadets to one ration.And all medical cadets in the service shall, in addition to their pay, receive one ration per day either in kind or commutation.
+## CALIFORNIA.California.
 
-Cadets to one ration.
+California.
 
-And be it further enacted, That the surgeon general to be appointedRank and pay of surgeon general,of assistant surgeon general &c.Medical inspector general, his power and duty. under this act shall have the rank, pay, and emoluments of a brigadier general. There shall be one assistant surgeon general and one medical inspector general of hospitals, each with the rank, pay, and emoluments of a colonel of cavalry, and the medical inspector general shall have, under the direction of the surgeon general, the supervision of all that relates to the sanitary condition of the army, whether in transports, quarters, or camps, and of the hygiene, police, discipline, and efficiency of field and general hospitals, under such regulations as may hereafter be established.
+From Colusa to Bear Valley.
 
-Rank and pay of surgeon general,
+From Folsom to Lincoln.
 
-of assistant surgeon general &c.
+From Trinity Centre, via Summerville, Ceeilville, and Centreville, to the Forks of Salmon River, in Klamath county.
 
-Medical inspector general, his power and duty.
+## MISSOURI.Missouri.
 
-And be it further enacted, That there shall be eight medical inspectors,Medical inspectors, rank, pay, duty, &c. with the rank, pay, and emoluments each of a lieutenant colonel of cavalry, and who shall be charged with the duty of inspecting the sanitary condition of transports, quarters, and camps, of field and general hospitals, and who shall report to the medical inspector general, under such regulations as may be hereafter established, all circumstances relating to the sanitary condition and wants of troops and of hospitals, and to the skill, efficiency, and good conduct of the officers and attendants connected with the medical department.
+Missouri.
 
-Medical inspectors, rank, pay, duty, &c.
+From Warrenton to Troy.
 
-And be it further enacted, That the surgeon general, the assistantMode of appointment. Burgeon general, medical inspector general, and medical inspectors, shall immediately after the passage of this act be appointed by the President, by and with the advice and consent of the Senate, by selection from the medical corps of the army, or from the surgeons in the volunteer service, without regard to their rank when so selected, but with sole regard to qualifications.
+From Warrenton to Pinkney.
 
-Mode of appointment.
+From St. Charles to Elsah, in Jersey county, Illinois, via Portage de Sioux.
 
-And be it further enacted, That medical purveyors shall beMedical surveyors to purchase medical supplies, &c. charged, under the direction of the surgeon general, with the selection and purchase of all medical supplies, including new standard preparations, and of all books, instruments, hospital stores, furniture, and other articles required for the sick and wounded of the army. In all cases ofTheir power in emergencies. emergency they may provide such additional accommodations for the sick and wounded of the army, and may transport such medical supplies as circumstances may render necessary, under such regulations as may hereafter be established, and shall make prompt and immediate issues upon all special requisitions made upon them under such circumstances by medical officers; and the special requisitions shall consist simply of a list of the articles required, the quantities required, dated and signed by the medical officers requiring them.
+From Wellsburg, by Chain of Rocks, Bailey’s, Chantilly, and Snow Hill, to New Hope, in Lincoln county.
 
-Medical surveyors to purchase medical supplies, &c.
+From Mount Vernon to Carthage, via Bowei’s Mills.
 
-Their power in emergencies.
+## ILLINOIS.Illinois.
 
-And be it further enacted, That whenever the inspector general,Proceedings when any officer of the medical corps is disqualified for promotion. or any one of the medical inspectors, shall report an officer of the medical corps as disqualified, by age or otherwise, for promotion to a higher grade, or unfitted tor the performance of his professional duties, he shall be reported by the surgeon general for examination to a medical board, as provided by the seventeenth section of the act approved August1861, ch. 42.Ante, p. 289. third, eighteen hundred and sixty-one.
+Illinois.
 
-Proceedings when any officer of the medical corps is disqualified for promotion.
+From Peru Station to Blue Grass.
 
-1861, ch. 42.
+## INDIANA.Indiana.
 
-Ante, p. 289.
+Indiana.
 
-And be it further enacted, That the provisions of this act shallThis act to last during this rebellion.Proviso as to officers promoted from medical staff. continue and be in force during the existence of the present rebellion and no longer: Provided, however, That, when this act shall expire, all officers who shall have been promoted from the medical staff of the army under this act shall retain their respective rank in the army, with such promotion as they would have been entitled to.
+From Knox to Hamlet.
 
-This act to last during this rebellion.
+From Bristol, Indiana, via Osborn’s Corners, to Brownsville, Michigan.
 
-Proviso as to officers promoted from medical staff.
+From Wilmot, via Indian Village, Cromwell, to Ligonier.
 
-Approved, April 16, 1862.
+From Brookville to Sumanville.
+
+## IOWA.Iowa.
+
+Iowa.
+
+From Des Moines, via Adelphia, Vandalia, Bennington, and Red Rock to Knoxville.
+
+From Sioux City to the Yancton Agency, Fort Randal, Fort Pierre, Fort Berthol, Fort Union, mouth of Milk River, Fort Benton, Sun River Farms, Deer Lodge, to Bitter Root Valley.
+
+From Masonville to Marion.
+
+## KENTUCKY.Kentucky.
+
+Kentucky.
+
+From Vanceburg, via Kinny Mills and the mouth of Laurel, to Olive Hill.
+
+## NEBRASKA.Nebraska.
+
+Nebraska.
+
+From Omaha City, via De Witt, to West Point.
+
+From Omaha City, via Hazleton, to Forest City.
+
+From Fremont, via Jalapa, to West Point.
+
+From Columbus, via Monroe, to Genoa.
+
+From Columbus to Camden.
+
+From Nebraska Centre, via Elm Creek, Buffalo Creek, mouth of North Fork of Platte River, and Lodge Pole Creek, to Boulder City, Colorado Territory.
+
+From Fort Laramie, via Deer Creek, Platte Bridge, Green River, and Fort Bridger, to Salt Lake City, Utah Territory.
+
+From Cottonwood Springs, via Republican Fork, to Fort Riley, Kansas.
+
+From Plattsmouth, via Plattsford and Forks of Salt Creek, to Camden.
+
+From Brownsville, via St. Frederick, Tecumseh, Vesta, and Austin, to Camden.
+
+## UTAH.Utah.
+
+Utah.
+
+From Beaver, via Greenville and Fort Adams, to Minersville.
+
+From Payson to Goshen.
+
+## NEW YORK.New York.
+
+New York.
+
+From Boonville, via East Road, to Port Leyden, and thence, via River Road, to Lyons Falls.
+
+From Pittsfield, Pennsylvania, via Freehold and Lottsville, to Broken Straw.
+
+## OHIO.Ohio.
+
+Ohio.
+
+From New England to Amesville.
+
+From Braceville to Farmington.
+
+From Greenville, via Clapboard Town, Dill’s Station, Beansville, Nevada, Brock, to North Star, in Darke county.
+
+## PENNSYLVANIA.Pennsylvania.
+
+Pennsylvania.
+
+From Mapleton, the present terminus of route number twenty-five hundred and eighty-three, to Newtown.
+
+From Pittsburg to West Middleton.
+
+From Germantown to Silver Rock.
+
+From New Germantown to Concord.
+
+From Quakertown, via Richlandtown, Pleasant Valley, Springtown, and Durham, to Rieglesville.
+
+From Pike, via Wyulusing, to Dushore.
+
+From Pleasantville, via Tionesta, to Clarion.
+
+From New Germantown, in Perry county, to Concord, in Franklin county.
+
+From Milton, Northumberland county, to Lewistonville, in the county of Montour.
+
+From West Nanticoke, via Harvey’s Creek, to Silver Rock.
+
+From Stroudsburg, in Monroe county, via Snydersville, Kellersville, and Fennersville, to Brodheadsville.
+
+From Kelly’s Station, on the Alleghany Valley Railroad, to Cochran’s Mills, in Armstrong county.
+
+From Reading, via Adams’, Brownsville, and Klop’s Store, to Womelsdorf.
+
+From New Germantown, Perry county, to Concord, in the county of Franklin.
+
+## WISCONSIN.Wisconsin.
+
+Wisconsin.
+
+From Wausau to Jenny.
+
+From Waupacca, via Amherst, to Plover.
+
+## WEST VIRGINIA.West Virginia.
+
+West Virginia.
+
+From Kingwood, via Albright, to Portland.
+
+## COLORADO.Colorado.
+
+Colorado.
+
+From Denver to Bear Cañon, on the headwaters of West Plumb Creek.
+
+From Golden City to Ralston Creek.
+
+## DAKOTA.Dakota.
+
+Dakota.
+
+From Mankato, Minnesota, via Madalia, Ashipman, Randolph Lake, Stevens Lake, north and south bends of the Des Moines River, Lake Graham, Blue Mound, Sioux Falls, Upper James Crossing, Yankton, Smutty Bear’s Camp, Bon Homme, Wannavi, Tuffsville, (or Neshuda,) Philbrick’s Crossing, (or Choteau,) and Greenwood, to Fort Randall.
+
+From Elkpoint, via Brule Creek and Valley of Big Sioux River, to Sioux Falls City.
+
+From Great Salt Lake City, Utah, via Ogden City, Cache Valley, Snake River Ferry, and Bannack City, to Fort Benton.
+
+## NEVADA.Nevada.
+
+Nevada.
+
+From Chico, California, via Susanville, to Humboldt City.
+
+## WASHINGTON.Washington.
+
+Washington.
+
+From Fort Laramie, Nebraska, to Hell-Gate, Washington.
+
+And be it further enacted, That the true intent and meaningConstruction of act.1861, ch. 73, § 8.Ante, p. 205. of the eighth section of the act entitled “An act making appropriations for the service of the Post-Office Department during the fiscal year ending the thirtieth day of June, eighteen hundred and sixty-two,” shall be taken, deemed, and construed to be directory to the Postmaster-General to make the mail service on the route therein mentioned semi-weekly for the period therein provided.
+
+Construction of act.
+
+1861, ch. 73, § 8.
+
+Ante, p. 205.
+
+And be it further enacted, That the Overland Mail CompanyOverland mail company may occupy certain lands, &c. now engaged in carrying the United States mail from Saint Joseph, Missouri, to Placerville, California, shall have the privilege of occupying the public lands where their stations are fixed at the rate of not more than one for every ten miles of the route on which said company carry the said mail, and shall have preëmption right therein of any land, not mineral, and not disposed of or reserved, or to which a preëmption or homesteadPreëmption rights. claim has not attached when the same shall be brought into market to the extent of one hundred and sixty acres, to be selected contiguous to and to include their improvements; said preëmption right being in lieu of the same heretofore granted by the twelfth section of the act approved third March, eighteen hundred and fifty-seven, entitled “An act making appropriations1857, ch. 96, § 12.Vol. xi. p. 190. for the service of the Post-Office Department during the fiscal year ending thirtieth June, eighteen hundred and fifty-eight.”
+
+Overland mail company may occupy certain lands, &c.
+
+Preëmption rights.
+
+1857, ch. 96, § 12.
+
+Vol. xi. p. 190.
+
+Approved, February 24, 1863.
