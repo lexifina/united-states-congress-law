@@ -1,13 +1,9 @@
 ## An Act
 
-for the Relief of James D. Willoughby, of Vineland, New Jersey.
+granting a Pension to Josiah Wilson, a Soldier of the War of 1812.
 
-June 8, 1872.
+March 3, 1873.
 
-Preamble.
+That the Secretary of the Interior be, and he is hereby authorized and directed to place upon the pension roll the name of Josiah Wilson, of Salem, Washington county, State of New York, who served in Captain. Daniel St-John’s company, New FORTY-SECOND CONGRESS. Sess. III. Ch. 414–419. 1873. 781York militia, in the war of eighteen hundred and twelve, with Great Britain, said Wilson to be paid a pension at the rate of eight dollars a month from the fourteenth of February, A. D. eighteen hundred and seventy-one.
 
-That James D. Willoughby, toJames D. Willoughby may apply for extension of patent. whom letters-patent of the United States, dated August third, eighteen hundred and fifty-eight, number twenty-one thousand one hundred and two, were issued for an improvement in seed-planters, and which said letters-patent do expire August third, eighteen hundred and seventy-two, be permitted, within ten days from the date at which this act becomes a law, to file in the patent-office his application for an extension of his letters-patent; and that the law which requires the commissioner to give sixty days’ public notice in the papers of the application for the extension of said letters-patent be, and is hereby, suspended in this case, so far as to require the commissioner to give such public notice as long before his action upon the case as the limited time now left will permit.
-
-James D. Willoughby may apply for extension of patent.
-
-Approved, June 8, 1872.
+Approved, March 3, 1873.
