@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Percia Tupper, executrix of Samuel Tupper, deceased.
+for the relief of William P. Zantzinger.
 
-March 7, 1832.
+Feb. 19, 1833.
 
-That the Secretary of the Treasury pay to Percia Payment for a barn destroyed by the enemy.Tupper, executrix of the last will and testament of Samuel Tupper, deceased, out of any money not otherwise appropriated, four hundred and fifty dollars, for a barn of the said Samuel Tupper, on his farm near the village of Buffalo, occupied for military purposes of the United States, and destroyed by the enemy, during the late war.
+That the Secretary of the Treasury credit on the account of William P. Zantzinger, as purser of the United States’ ship Credited with loss on the sale of treasury notes, &c. Hornet, as of the date of said account, so as to stop accruing interest, the sum of three thousand three hundred and six dollars and forty-one cents, the amount of loss sustained by him on the sale of thirty-five thousand eight hundred dollars of treasury notes to pay the officers and crew of said ship.
 
-Payment for a barn destroyed by the enemy.
+Credited with loss on the sale of treasury notes, &c.
 
-Approved, March 7, 1832.
+Approved, February 19, 1833.
