@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Edwin Bartlett, late consul of the United Slates al Lima, in Peru.
+for the relief of Manlius p. Thompson, sole executor of Milus W. Dickey, deceased.
 
-March 3, 1843.
+June 17, 1844.
 
-That the Secretary of the Treasury be, and he isPayment for diplomatic services. hereby, authorized and required to cause to be paid to Edwin Bartlett, late consul of the United States at Lima, in Peru, out of any money in the treasury not otherwise appropriated, the sum of nine thousand sixty-two dollars and fifty cents, in full of all demands for the services of a diplomatic character rendered by the said Edwin Bartlett, in the interval between the death of Mr. Thornton, late charge d’affaires to Peru, on the twenty-fifth January, eighteen hundred and thirty-eight, and the recognition of his successor (Mr. Pickett) on the thirtieth January, eighteen hundred and forty.
+That the sum of eleven hundred and twenty-five dollars be appropriated and paid, out of any money in the treasury notPayment to him in satisfaction of a mail contract. otherwise appropriated, unto Manlius V. Thompson, executor of Milus W. Dickey, deceased, in full satisfaction of a contract made by the said Dickey with the Post-Office Department for transporting the mail from Maysville to Lexington, in the state of Kentucky, terminating on the thirtieth day of June, eighteen hundred and thirty-eight.
 
-Payment for diplomatic services.
+Payment to him in satisfaction of a mail contract.
 
-Approved, March 3, 1843.
+Approved, June 17, 1844.
