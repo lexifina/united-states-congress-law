@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of John Law and Jonathan Elliot, citizens of the city of Washington, in the District of Columbia.
+granting a pension to Noah Miller, an invalid major of the militia.
 
-May 4, 1820.
+March 3, 1835.
 
-That the time allowed to John Law and JonathanAllowed until 30th July 1821 to comply with building regulations. Elliot, (now purchasers and holders of a lot A, part of a reservation numbered ten, in the city of Washington,) for complying with the building regulations of the said city of Washington, be extended for and during the term of one year, from and after the thirtieth day of July, eighteen hundred and twenty; any thing contained in any law of Congress, or regulation made pursuant thereto, in anywise to the contrary notwithstanding.
+To be placed on pension list. That the name of Noah Miller, a major in the militia of Massachusetts, during the last war, be placed upon the list of invalid pensioners, at the rate of twenty dollars a month, commencing the first day of January, one thousand eight hundred and thirty-five.
 
-Allowed until 30th July 1821 to comply with building regulations.
+To be placed on pension list.
 
-Approved, May 4, 1820.
+Approved, March 3, 1835.
