@@ -1,15 +1,17 @@
 ## An Act
 
-concerning the Attorney-General.
+to amend an Act entitled “An Act to extend the Time for the Little Rock and Fort Smith Railroad Company to complete the first Section of twenty Miles of said Road,” approved April ten, eighteen hundred and sixty-nine.
 
-April 10, 1869.
+March 8, 1870.
 
-Attorney-General may employ counsel to aid district attorneys, and shall stipulate with them the amount of compensation;
+1869, ch. 26.
 
-to report at each session of Congress names, &c. 1861. ch. 37, § 2. Vol. xii. p. 285.
+Ante, p. 46.
 
-1869, ch. 121. Vol. xv. p. 294.
+Little Rock and Fort Smith Railroad Company.
 
-That so much of the “Act making appropriations for the legislative, executive, and judicial expenses of the government for the year ending the thirtieth of June, eighteen hundred and seventy,” as repeals the second section of the act of August second, eighteen hundred and sixty-one, entitled “An act concerning the Attorney-General and the attorneys and marshals of the several districts,” be, and the same is hereby, repealed; and said second section is hereby declared to be in full force; and it shall be the duty of the Attorney-General to report at the commencement of the next session of Congress, and to each succeeding session, the names of all the persons employed for the purposes aforesaid, and where and upon what business employed, with the compensation paid to each.
+Repeal of proviso as to mode of sale of land.
 
-Approved, April 10, 1869.
+That the proviso of an act entitled “An act to extend the time for the Little Rock and Fort Smith Railroad Company to complete the first section of twenty miles of said road,” approved April ten, eighteen hundred and sixty-nine, be, and the same hereby is, repealed.
+
+Approved, March 8, 1870.
