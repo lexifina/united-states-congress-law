@@ -1,11 +1,13 @@
 ## An Act
 
-granting a pension to Amasa A. Tifft.
+for the relief of the representative of Robert Jouet, deceased.
 
-March 3, 1835.
+May 20, 1836.
 
-To be placed on list of invalid pensioners. That the Secretary of War be, and he is hereby, required to place the name of Amasa A. Tilft, of the county of Ontario, in the state of New York, upon the roll of invalid pensioners, and to pay him at the rate of tour dollars a month during his natural life, commencing on the first day of March, eighteen hundred and thirty-three.
+That the proper accounting officers of the treasuryFive years’ full pay of a lieutenant to be allowed.Act of July 2, 1836, ch. 274. do settle the claim of James W. Boulden, representative of Robert Jouet, deceased, a lieutenant of the Virginia line, on continental establishment, in the revolutionary army, and to allow him five years’ full pay of a lieutenant of infantry of the said line.
 
-To be placed on list of invalid pensioners.
+Five years’ full pay of a lieutenant to be allowed.
 
-Approved, March 3, 1835.
+Act of July 2, 1836, ch. 274.
+
+Approved, May 20, 1836.
