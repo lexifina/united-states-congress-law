@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of the Plumb Island Bridge and Turn-pike Company.
+to authorize the enrolment or register of the brig Nueva Granada.
 
-June 4, 1842.
+February 18, 1843.
 
-That there be paid to the Plumb Island Bridge and Turnpike Company, of Newburyport, in the state of Massachusetts,Payment for a bridge destroyed. out of any money in the treasury not otherwise appropriated, the sum of eight thousand dollars, for the destruction of a bridge, occasioned by the construction of a breakwater by the United States.
+That the brig Nueva Granada, built at Mystic, Connecticut, and afterwards sold to a citizen of New Granada, butBrig Nueva Granada may be registered or enrolled. since repurchased by a citizen of the United States, and now his property, lying at New York, may be registered or enrolled, the same as if said brig had not been sold to a foreigner.
 
-Payment for a bridge destroyed.
+Brig Nueva Granada may be registered or enrolled.
 
-Approved, June 4, 1842.
+Approved, February 18, 1843.
