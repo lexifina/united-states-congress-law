@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Peters, Moore, and Company.
+for the relief of F. A. Kerr.
 
-March 3, 1843.
+June 17, 1844.
 
-That there be paid to Peters, Moore, and Company,Payment for transporting the mail. out of any money in the treasury not otherwise appropriated, belonging to the revenues of the Post Office Department, the sum of two thousand one hundred and sixty-six dollars and sixty-six cents, in TWENTY-SEVENTH CONGRESS. Sess. III. Ch. 158, 159, 160, 161, 162. 1843. 901 full payment and satisfaction for services rendered by them in transporting the United States mails on the turnpike from Philadelphia to Lancaster, from the second day of January, eighteen hundred and thirty-six, to the first day of February, eighteen hundred and thirty-seven.
+That the Secretary of War be, and he is hereby, directed to pay to F. A. Kerr, of Arkansas, the sum of five hundred andPayment for enrolling Osage Indians. fifteen dollars, out of any money in the treasury not otherwise appropriated; it being for actual expenses incurred by said Kerr while engaged in enrolling and issuing rations to indigent Osage Indians, from the first day of August, one thousand eight hundred and thirty-eight, to the thirtieth of September, one thousand eight hundred and thirty-nine.
 
-Payment for transporting the mail.
+Payment for enrolling Osage Indians.
 
-Approved, March 3, 1843.
+Approved, June 17, 1844.
