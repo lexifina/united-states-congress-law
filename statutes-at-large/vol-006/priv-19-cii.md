@@ -1,11 +1,15 @@
 ## An Act
 
-for the relief of Jarvis Jackson.
+making compensation to Peter Hagner, Third Auditor of the Treasury Department.
 
-May 20, 1826.
+March 3, 1827.
 
-Released from all demands of P.O. Departm’t against him.
+That there shall be paid to Peter Hagner, Third Auditor of the Treasury Department, out of any money in the treasuryPayment for extra services. not otherwise appropriated, the sum of one thousand dollars, as a compensation for extra services performed by him, under the provisions of the act of Congress, passed the third March, one thousand eight hundredAct of March 3, 1825, ch. 67.Act of April 9, 1816, ch. 40. and twenty-five, entitled “An act further to amend the act authorising payment for property lost, captured or destroyed by the enemy while in the military service of the United States, and for other purposes; passed the ninth of April, one thousand eight hundred and sixteen.
 
-That Jarvis Jackson, late deputy Postmaster at Hazelpatch, in Kentucky, be, and he is hereby, released from all demands which the Post office department may have against him, in consequence of moneys received by him whilst in that office.
+Payment for extra services.
 
-Approved, May 20, 1826.
+Act of March 3, 1825, ch. 67.
+
+Act of April 9, 1816, ch. 40.
+
+Approved, March 3, 1827.
