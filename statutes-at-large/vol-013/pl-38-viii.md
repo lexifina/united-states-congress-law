@@ -1,19 +1,15 @@
 ## An Act
 
-authorizing the Holding of a special Session of the United States District Court for the District of Indiana.
+to amend the Act entitled “An Act to provide internal Revenue to support the Government, to pay Interest on the public Debt, and for other Purposes,” approved June thirtieth, eighteen hundred and sixty-four.
 
-Feb. 12, 1864.
+Dec. 22, 1864.
 
-Post, p. 419.
+1864,ch. 173, § 55.
 
-That a special session of theSpecial session of the Federal district court in Indiana. United States district court for the district of Indiana shall be holden at the usual place of holding said court on the second Tuesday in March, in the year of our Lord one thousand eight hundred and sixty-four.
+Ante, p. 243.
 
-Special session of the Federal district court in Indiana.
+That section fifty-five of an act “January” substituted for “February” in section fifty-five .entitled “An act to provide internal revenue to support the government, to pay interest on the public debt, and for other purposes,” approved June thirtieth, eighteen hundred and sixty-four, be amended by striking out the word “February” wherever it occurs in said section, and inserting, in lieu thereof, the word January.
 
-And be it further enacted, That all suits and proceedings of aWhat suits, &c. to be there heard. civil or criminal nature, now pending in, or returnable to said court, shall be proceeded in, heard, tried, and determined, by said court at said special session, in the same manner as at a regular term of said court, and the judge thereof is hereby empowered to order the empanelling of aJuries. petit jury for said session, but not a grand jury. And no ease shall be considered which stands continued to the May term by order of the court.
+“January” substituted for “February” in section fifty-five .
 
-What suits, &c. to be there heard.
-
-Juries.
-
-Approved, February 12, 1864.
+Approved, December 22, 1864.
