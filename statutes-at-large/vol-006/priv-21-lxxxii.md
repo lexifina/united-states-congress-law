@@ -1,15 +1,11 @@
 ## An Act
 
-for the benefit of Daniel M’Duff.
+for the relief of Hugh Barnes.
 
-April 24, 1830.
+March 2, 1831.
 
-That Daniel M’Duff be, and he is hereby authorizedAuthorized to locale his warrant for bounty land in Jackson county, Alabama. to locate his warrant for military bounty land, in the county of Jackson, and state of Alabama, so as to include his improvement in Ashburn’s Cove, by legal subdivisions, in adjoining tracts, not to exceed in the whole three hundred and twenty acres or half a section.
+That the Secretary of War be, and he hereby is, directed to cause to be paid to Hugh Barnes, an invalid pensioner ofPayment of arrears of pension. the United States, an arrearage of pension withheld from him, in consequence of a mistake made by the examining surgeon in September, one thousand eight hundred and twenty-one, being in addition to what he has received, at the rate of ten dollars per month, from the fourth day of September, one thousand eight hundred and twenty-one, to the 460 TWENTY-FIRST CONGRESS. Sess. II. Ch. 83, 84, 89, 90. 1831. twenty-second day of September, one thousand eight hundred and twenty-four, when his pension of twenty dollars per month was restored to him.
 
-Authorized to locale his warrant for bounty land in Jackson county, Alabama.
+Payment of arrears of pension.
 
-And be it further enacted, That it shall be lawful for theMay enter a half section, &c. said Daniel M’Duff, upon surrendering to the Register of the Land Office at Huntsville, his said warrant for military bounty land, paying one dollar and twenty-five cents an acre, for the excess over and above three hundred acres of land expressed in said warrant, and making proof before said Register of the quarter section in which said improvement lies, to enter one half section of land as aforesaid; and thereupon it shall be the duty of said Register to issue to said Daniel M’Duff a final certificate of purchase; and to forward the same, together with said warrant, to the Commissioner of the General Land Office, whose duty it shall be to issue a patent or patents for the land so entered.
-
-May enter a half section, &c.
-
-Approved, April 24, 1830.
+Approved, March 2, 1831.
