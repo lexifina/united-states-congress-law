@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Zadoc C. Inghram.
+for the Relief of Polly Carver, Widow and Executrix of Nathan Carver, deceased.
 
-June 29, 1854.
+Feb. 13, 1855.
 
-That the Postmaster-General Zadoc C. Inghram to be released from judgment U. S. have against him.be and he is hereby authorized and directed to cause Zadoc C. Inghram, late postmaster at Wapello, Iowa, to be released from a judgment obtained against him by the United States, in March, eighteen hundred and forty-nine for the sum of three hundred and eighteen dollars and eighty seven cents and all interest and costs.
+Polly Carver to be paid in full of claim of Nathan Carver.
 
-Zadoc C. Inghram to be released from judgment U. S. have against him.
+That the sum of three hundred and thirty-four dollars and seventy-nine cents be, and the same hereby is, appropriated out of any money in the treasury not otherwise appropri- THIRTY-THIRD CONGRESS. Sess. II. Ch. 75, 76, 77, 78, 79. 1855. 851 ated, for the payment and full satisfaction of the claims against the government of the said Polly Carver, as widow and executrix of the said Nathan Carver, deceased.
 
-Approved, June 29, 1854.
+Approved, February 13, 1855.
