@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Brevet Major H. L. Kendrick.
+for the Benefit of the Captors of the British Brig Caledonia, in the War of eighteen hundred and twelve.
 
-May 24, 1858.
+Feb. 23, 1859.
 
-That the proper accounting officers of the treasury be, and they hereby are, authorized and directed to credit and allow Brevet Major H. L. Kendrick, of the second artillery, Brevet Major H. L. Kendrick to be credited with $1294 66, money stolen from him.the sum of twelve hundred and ninety-four dollars and sixty-six cents in the settlement of his account for the sales made by him, by order of General Worth, of certain ordnance property belonging to the United States, at Puebla, in Mexico, in June, eighteen hundred and forty-eight; said sum being so much of the proceeds of said sale as were stolen from him at Jalapa, while transporting the same to Vera Cruz.
+That the Secretary of the Treasury $25,000 to be paid captors, &c., of the British brig Caledonia.be, and he is hereby, authorized to pay, out of any money in the treasury not otherwise appropriated, the sum of twenty-five thousand dollars to the captors of the British brig Caledonia, on the eighth of October, eighteen hundred and twelve, on the Niagara River, near Fort Erie, [or to] the widows of the captors if any, and if none, then to their children or grandchildren, but not to collateral heirs. The said payment to be made to the widow of the late Captain Jesse D. Elliott, to the child of the late General Nathan Towson, then a captain of artillery, and to the officers and men engaged in the capture aforesaid, [or to their] widows if any, and if none, then to their children or grandchildren, but not to collateral heirs, in such proportions as each may be found to be entitled to, according to the usages of the naval service.
 
-Brevet Major H. L. Kendrick to be credited with $1294 66, money stolen from him.
+$25,000 to be paid captors, &c., of the British brig Caledonia.
 
-Approved, May 24, 1858.
+Approved, February 23, 1859.
