@@ -1,23 +1,33 @@
 ## An Act
 
-making certain provisions in regard to the Circuit Court, for the district of North Carolina.
+for raising a further sum of money, by additional duties on certain articles imported, and for other purposes.
 
-March 31, 1796.
+March 3, 1797.
 
 [Obsolete.]
 
-Be it therefore enacted by the Senate and House ofDistrict judge of N. Carolina may order certain process for a jury to attend the circuit court at the next June term. Representatives of the United States of America in Congress assembled, That it shall and may be lawful, for the district judge of the state of North Carolina, to direct the clerk of the said court, to issue such process for the purpose of causing persons to be summoned to serve as jury men at the said court, at the term to commence the first day of June next, as has been before issued by the clerk of the said court for the like purpose returnable to June term, one thousand seven hundred and ninety-five; that the persons ordered by the said process to be summoned for the said purpose, shall be ordered to be summoned in the same proportion and from the same counties, as those persons who were ordered to be summoned for the like purpose by process returnable at June term, one thousand seven hundred and ninety-five: Provided, that it shall appear expedient to the said district judge, that a different time of notice shall be prescribed, than that hitherto prescribed, he may cause such other time of notice to be directed to be given as to him shallDifferent time of notice may be given to jurors. appear most conducive to justice, and convenient to the persons to be summoned: and the marshal is hereby directed to execute the said process so to be issued, and the persons who shall be legally summoned to attend as jurymen in consequence thereof, are hereby required to attend the said court, under the like penalties for disobedience as if the said process had been ordered to be issued by the said court in the ordinary method of proceeding: And the marshal and the persons who shall attend as jurymen in virtue of the said process so to be issued, shall be entitled to the like allowances for their services respectively.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That from FOURTH CONGRESS. Sess. II. Ch. 11. 1797.504Additional duty on certain imports.and after the thirtieth day of June next, the following duties, in addition to those now in force, and payable on the several articles herein after enumerated, shall be laid, levied and collected upon those articles, respectively, at their importation into the United States, from any foreign port or place, viz: upon all brown sugar, per pound, one half cent; upon all bohea tea, per pound, two cents; upon all molasses, per gallon, one cent; and upon all velvets, and velverets, whether printed, stained, coloured, or otherwise, and upon all muslins and muslinets, and other cotton goods, not printed, stained or coloured, two and a half per centum, ad valorem.
 
-District judge of N. Carolina may order certain process for a jury to attend the circuit court at the next June term.
+Additional duty on certain imports.
 
-Different time of notice may be given to jurors.
+Duty on cocoa and sugar candy varied.
 
-And be it further enacted, That all suits and proceedings, ofNo discontinuance on account of the court not having been held. what nature or kind soever, which have been commenced in the said court and not finished, shall be proceeded on at the ensuing term, in the same manner and to the same effect, as if the said circuit court had been regularly held for the purpose of business in June and November terms, one thousand seven hundred and ninety-five, and continuances had been regularly entered of all suits and proceedings in either or both of the said terms, in which they were depending, in the usual manner of proceeding, as the case might be.
+And be it further enacted, That from and after the said thirtieth day of June next, the duties now in force, and payable upon sugar candy, and cocoa, imported into the United States, shall cease; and that, in lieu thereof, there shall thenceforth be levied and collected the following duty, viz: upon all sugar candy, at its importation into the United States, from any foreign port or place, nine cents per pound; and upon all cocoa upon its importation as aforesaid, two cents per pound.
 
-No discontinuance on account of the court not having been held.
+Ten per cent, addition on imports in foreign vessels.
 
-And be it further enacted, That all writs and other processProcess tested in certain terms to be nevertheless valid. sued out of the clerk’s office of the said circuit court, according to the accustomed method bearing test in November term, one thousand seven hundred and ninety-four; June term, one thousand seven hundred and ninety-five, or November term, one thousand seven hundred and ninety five, shall be held and deemed of the same validity and effect as if the respective terms of June and November, one thousand seven hundred and ninety-live, had been regularly held by a judge or judges competent to do business and continuances in respect to writs or other process returnable to the two last mentioned terms had been regularly entered.
+And be it further enacted, That an addition of ten per centum, shall be made to the several rates of duties above specified and imposed, in respect to all such goods, wares and merchandise, as aforesaid, as shall, after the said last day of June next, be imported in ships or vessels, not of the United States.
 
-Process tested in certain terms to be nevertheless valid.
+How duties shall be collected.
 
-Approved, March 31, 1796.
+And be it further enacted, That the duties laid by this act, shall be levied and collected in the same manner, and under the same regulations and allowances as to drawbacks, mode of security, and time of payment, respectively, with the several duties now in force on the respective articles herein before enumerated.
+
+Drawbacks.
+
+And be it further enacted, That on account of the additional duties laid on brown sugar and molasses, by this act, the following sums, respectively, shall, from and after the last day of December next, be added to the drawbacks now allowed and paid by law on sugar refined within the United States, and exported therefrom, and on spirits distilled from molasses within the United States and exported therefrom, viz: on all sugar so refined and exported, one cent per pound; and on all spirits so distilled and exported, one cent per gallon; which additional drawbacks shall be allowed and paid according to the regulations now established by law, respecting the present drawbacks allowed on the said articles.
+
+Appropriation of duties.
+
+And be it further enacted, That the proceeds of the duties laid by this act, shall be solely appropriated to the following purpose; that is to say: First, for the payment of the principal of the present foreign debt of the United States: Secondly, for the payment of the principal of the debt now due by the United States to the Bank of the United States.
+
+Approved, March 3, 1797.
