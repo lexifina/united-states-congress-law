@@ -1,13 +1,13 @@
 ## An Act
 
-for the relief of Jehu Hollinsworth.
+for the relief of Rosaline Prudhomme.
 
-June 28, 1838.
+March 3, 1839.
 
-That Jehu Hollinsworth, of Blount county, Alabama, be, and he hereby is, authorized to surrender the certificate ofMay surrender land certificate, and receive another therefor. purchase or patent which heretofore issued to him from the land office at Huntsville, in said state, for the south-west quarter of the north-west quarter of section number two, of township eleven, in range three east, which was entered by said Hollinsworth by mistake; and upon such surrender of said certificate, or relinquishment filed, of said patent, if one has issued, with the register of said land office, the said Jehu Hollinsworth shall be entitled to a certificate from the said register for the amount paid fur said land entered by mistake; which certificate shall be receivable in payment at said office for any other land in that district subject to entry: Provided, That said tract of land so entered shall notProviso. have been sold and transferred, or shall not be subject to be disposed of by execution for the payment of the debts of the said Hollinsworth.
+That Rosaline Prudhomme, widow of the late Jean Baptiste Prudhomme, of the county of Natchitoches, in the stateLand claim confirmed. of Louisiana, is hereby confirmed in her claim to a tract of land situated in the aforesaid county, on or near the bayou La Deesa, containing six hundred and forty superficial acres, being section six, in township number twelve, north of the thirty-first degree of north latitude, and range number eleven, west of the basis meridian; on which said Rosaline resides: Provided, This confirmation shall only operate as a relinquishmentProviso. to said Rosaline Prudhomme of such rights as the United States may have to said tract of land, and shall not in any manner affect the rights of third persons to the same; nor shall this confirmation give any right or claim upon the United States for indemnification, in case the whole or any part of said land shall be lost.
 
-May surrender land certificate, and receive another therefor.
+Land claim confirmed.
 
 Proviso.
 
-Approved, June 28, 1838.
+Approved, March 3, 1839.
