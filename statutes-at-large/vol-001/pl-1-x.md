@@ -1,79 +1,177 @@
 ## An Act
 
-for regulating the Military Establishment of the United States.
+to incorporate the subscribers to the Bank of the United States.(b)(b)The acts relating to a Bank of the United States in addition to this act, have been: Act of March 2, 1791, chap. 11; act of June 27, 1798; act of March 23, 1804. Authorizing the establishing of offices of discount and deposit in any of the territories of the United States: Act of March 23, 1804. See acts, 1812, chap. 43; act of April 10, 1816; act of March 3, 1817; act of March 3, 1819; act of April 11, 1836; act of April 20, 1836; act of June 15, 1836; act of June 23, 1836; resolution March 3, 1837.
 
-April 30, 1790.
+The acts relating to a Bank of the United States in addition to this act, have been: Act of March 2, 1791, chap. 11; act of June 27, 1798; act of March 23, 1804.
 
-Be it enacted by the Senate and House of RepresentativesRepealed by Act of March 3, 1795, ch. 44, sec. 18. of the United States of America in Congress assembled, That the commissioned officers herein after mentioned, and the number of one thousand two hundred and sixteen non-commissioned officers, privates andNumber of troops, and term of service. musicians, shall be raised for the service of the United States, for the period of three years, unless they should previously by law be discharged.
+Authorizing the establishing of offices of discount and deposit in any of the territories of the United States: Act of March 23, 1804. See acts, 1812, chap. 43; act of April 10, 1816; act of March 3, 1817; act of March 3, 1819; act of April 11, 1836; act of April 20, 1836; act of June 15, 1836; act of June 23, 1836; resolution March 3, 1837.
 
-Repealed by Act of March 3, 1795, ch. 44, sec. 18.
+Feb. 25, 1791.
 
-Number of troops, and term of service.
+[Expired.]
 
-And be it further enacted, That the non-commissioned officersOf what size and age. and privates aforesaid shall, at the time of their enlistments respectively, be able-bodied men, not under five feet six inches in height, without shoes; nor under the age of eighteen, nor above the age of forty-six years.
+Preamble.
 
-Of what size and age.
+Be it enacted by the Senate and House of RepresentativesEstablishment of a Bank of the U. States, and amount and division of its stock, and time of subscribing. of the United States of America in Congress assembled, That a bank of the United States shall be established; the capital stock whereof shall not exceed ten millions of dollars, divided into twenty-five thousand shares, each share being four hundred dollars; and that subscriptions, FIRST CONGRESS. Sess. III. Ch. 10. 1791.192towards constituting the said stock, shall, on the first Monday of April next, be opened at the city of Philadelphia, under the superintendence of such persons, not less than three, as shall be appointed for that purpose by the President of the United States (who is hereby empowered Act of March 2, 1791, ch. 11.to appoint the said persons accordingly); which subscriptions shall continue open, until the whole of the said stock shall have been subscribed.(a)(a)Congress has power to incorporate a bank; and the act of April 10, 1816, to incorporate the subscribers to the Bank of the United States, is a law made in pursuance of the constitution. McCulloch v. The State of Maryland, 4 Wheat. 316; 4 Cond. Rep. 466. The Bank of the United States has constitutionally a right to establish branches or offices of discount and deposit within any state. Ibid. A state cannot tax the Bank of the United States, and any attempt by the officers or courts of the state to enforce a law laying a tax upon the property of the Bank, may be restrained by injunction. Osborne v. The Bank of the United States, 9 Wheat. 738; 5 Cond. Rep. 741.
 
-And be it further enacted, That the commissioned officersHow formed into regiments and battalions. herein after mentioned, and the said non-commissioned officers, privates and musicians, shall be formed into one regiment of infantry, to consist of three battalions, and one battalion of artillery. The regiment of infantry to be composed of one lieutenant-colonel commandant, three majors, three adjutants, three quartermasters, one paymaster, one surgeon, two surgeon’s mates, and twelve companies, each of which shall consist of one captain, one lieutenant, one ensign, four sergeants, four 120corporals, sixty-six privates, and two musicians. The battalion of artillery shall be composed of one major commandant, one adjutant, one quartermaster, one paymaster, one surgeon’s mate, and four companies; each of which shall consist of one captain, two lieutenants, four sergeants, four corporals, sixty-six privates, and two musicians: Provided always, That the adjutants, quartermasters, and paymasters, shall be appointed from the line of subalterns of the aforesaid corps respectively.
+Establishment of a Bank of the U. States, and amount and division of its stock, and time of subscribing.
 
-How formed into regiments and battalions.
+Act of March 2, 1791, ch. 11.
 
-Inspectors;
+Congress has power to incorporate a bank; and the act of April 10, 1816, to incorporate the subscribers to the Bank of the United States, is a law made in pursuance of the constitution. McCulloch v. The State of Maryland, 4 Wheat. 316; 4 Cond. Rep. 466.
 
-And be it further enacted, That the President of the United States may from time to time appoint one or two inspectors, as to him their duty, &c.shall seem meet, to inspect the said troops, who shall also muster the same, and each of whom shall receive the like pay and subsistence as a captain, and be allowed ten dollars per month for forage.
+The Bank of the United States has constitutionally a right to establish branches or offices of discount and deposit within any state. Ibid.
 
-their duty, &c.
+A state cannot tax the Bank of the United States, and any attempt by the officers or courts of the state to enforce a law laying a tax upon the property of the Bank, may be restrained by injunction. Osborne v. The Bank of the United States, 9 Wheat. 738; 5 Cond. Rep. 741.
 
-Pay of the troops;
+By whom to be subscribed.
 
-And be it further enacted, That the troops aforesaid shall receive for their services the following enumerated monthly rates of pay: Lieutenant-colonel commandant, sixty dollars; major commandant of artillery, forty-five dollars; majors, forty dollars; captains, thirty dollars; lieutenants, twenty-two dollars; ensigns, eighteen dollars; surgeons, thirty dollars; surgeon’s mates, twenty-four dollars; sergeants, five dollars; corporals, four dollars; privates, three dollars; senior musician in each battalion of infantry, and in the battalion of artillery, five dollars; deductions for clothing and hospital stores.musicians, three dollars: Provided always, That the sums herein after specified, shall be deducted from the pay of the non-commissioned officers, privates and musicians stipulated as aforesaid, for the purposes of forming a fund for clothing and hospital stores. From the monthly pay of each sergeant and senior musician, there shall be deducted for uniform clothing, the sum of one dollar and forty cents, and the farther sum of ten cents for hospital stores; and from the monthly pay of each corporal, for uniform clothing, one dollar and fifteen cents, and the farther sum of ten cents for hospital stores; and from the monthly pay of each private and musician, for uniform clothing, the sum of ninety cents, and the farther sum of ten cents for hospital stores.
+And be it further enacted, That it shall be lawful for any person, co-partnership, or body politic, to subscribe for such or so many shares, as he, she, or they shall think fit, not exceeding one thousand, except as shall be hereafter directed relatively to the United States; and Proportions of gold and silver and the public debt to be subscribed, andthat the sums, respectively subscribed, except on behalf of the United States, shall be payable one fourth in gold and silver, and three fourths in that part of the public debt, which, according to the loan proposed in the fourth and fifteenth sections of the act, entitled “An act making provision for the debt of the United States,” shall bear an accruing interest, at the time of payment, of six per centum per annum, and shall also be payable in four equal parts, in the aforesaid ratio of specie to when to be paid.debt, at the distance of six calendar months from each other; the first whereof shall be paid at the time of subscription.
 
-deductions for clothing and hospital stores.
+Proportions of gold and silver and the public debt to be subscribed, and
 
-Adjutants, quarter, and paymaster’s additional pay.
+when to be paid.
 
-And be it further enacted, That the subalterns who may be appointed to act as adjutants, shall each receive for the same, in addition to their regimental pay, ten dollars per month; and quarter and paymasters so appointed, each five dollars per month.
+Subscribers to be a body politic.
 
-Officers, what rations allowed to for daily subsistence.
+And be it further enacted, That all those, who shall become subscribers to the said bank, their successors and assigns, shall be, and are hereby created and made a corporation and body politic, by the By what name and how long to continue.name and style of The President, Directors and Company, of the Bank of the United States; and shall so continue, until the fourth day of March, one thousand eight hundred and eleven: And by that name, shall be, and are hereby made able and capable in law, to have, purchase, Powers.receive, possess, enjoy, and retain to them and their successors, lands, rents, tenements, hereditaments, goods, chattels and effects of what kind, nature or quality soever, to an amount, not exceeding in the whole Limitation of stock.fifteen millions of dollars, including the amount of the capital stock aforesaid; and the same to sell, grant, demise, aliene or dispose of; to sue and be sued, plead and be impleaded, answer and be answered, defend and be defended, in courts of record, or any other place whatsoever: To have a seal,And also to make, have, and use a common seal, and the same to break, alter and renew, at their pleasure; and also to ordain, establish, and establish by-laws.and put in execution, such by-laws, ordinances and regulations, as shall seem necessary and convenient for the government of the said corporation, not being contrary to law, or to the constitution thereof (for which purpose, general meetings of the stockholders shall and may be called by the directors, and in the manner herein after specified), and generally to do and execute all and singular acts, matters and things, which to them it shall or may appertain to do; subject nevertheless to the rules, regulations, restrictions, limitations and provisions herein after prescribed and declared.
 
-And be it further enacted, That the commissioned officers aforesaid, shall receive for their daily subsistence, the following number of rations of provisions—to wit: Lieutenant-colonel commandant, six; a major, four: a captain, three; a lieutenant, two; an ensign, two; a surgeon, three; a surgeon’s mate, two, or money in lieu thereof, at the option of the said officers, at the contract price at the posts respectively where the rations shall become due.
+By what name and how long to continue.
 
-Also, money in lieu of forage.
+Powers.
 
-And be it further enacted, That the commissioned officers herein after described, shall receive monthly the following enumerated sums, instead of forage: Lieutenant-colonels commandant, twelve dollars; major commandant of artillery, majors and surgeon each, ten dollars; surgeon’s mates each, six dollars.
+Limitation of stock.
 
-Privates, what clothing shall receive annually;
+To have a seal,
 
-And be it further enacted, That every non-commissioned officer, private and musician aforesaid, shall receive annually the following articles of uniform clothing: One hat or helmet, one coat, one vest, two pair of woollen and two pair of linen overalls, four pair of shoes, four shirts, two pair of socks, one blanket, one stock and clasp, and one pair of buckles.
+and establish by-laws.
 
-and daily rations.
+Number, and time of electing directors.
 
-And be it further enacted, That every non-commissioned officer, private and musician aforesaid, shall receive daily the following rations of provisions, or the value thereof: One pound of beef, or three quarters of a pound of pork, one pound of bread or flour, half a gill of rum, brandy or whisky, or the value thereof at the contract price where the same shall become due, and at the rate of one quart of salt, 121two quarts of vinegar, two pounds of soap, and one pound of candles, to every hundred rations.
+And be it further enacted, That, for the well ordering of the affairs of the said corporation, there shall be twenty-five directors; of whom there shall be an election on the first Monday of January in each year, by the stockholders or proprietors of the capital stock of the said corporation, and by plurality of the votes actually given; and those who shall be duly chosen at any election, shall be capable of serving as directors, by virtue of such choice, until the end or expiration of the 193Monday of January next ensuing the time of such election, and noAnd of a president. longer. And the said directors, at their first meeting after each election, shall choose one of their number as President.
 
-And be it further enacted, That if any commissioned officer,If wounded or disabled, what compensation. non-commissioned officer, private or musician aforesaid, shall be wounded or disabled while in the line of his duty in public service, he shall be placed on the list of the invalids of the United States, at such rate of pay, and under such regulations as shall be directed by the President of the United States, for the time being: Provided always, That the rate of compensation for such wounds or disabilities, shall never exceed for the highest disability, half the monthly pay received by any commissioned officer, at the time of being so wounded or disabled; and that the rate of compensation to non-commissioned officers, privates and musicians, shall never exceed five dollars per month. And provided also, That all inferior disabilities shall entitle the persons so disabled, to receive only a sum in proportion to the highest disability.
+And of a president.
 
-If wounded or disabled, what compensation.
+Provided always, and be it further enacted, That, as soon asProviso. the sum of four hundred thousand dollars, in gold and silver, shall have been actually received on account of the subscriptions to the said stock,When $400,000 in gold or silver shall be subscribed, notice be given, &c. notice thereof shall be given, by the persons under whose superintendence the same shall have been made, in at least two public gazettes printed in the city of Philadelphia; and the said persons shall, at the same time in like manner, notify a time and place within the said city, at the distance of ninety days from the time of such notification, for proceeding to the election of directors; and it shall be lawful for suchHow directors shall be chosen, and time of service. election to be then and there made; and the persons, who shall then and there be chosen, shall be the first directors, and shall be capable of serving, by virtue of such choice, until the end or expiration of the Monday in January next ensuing the time of making the same, and shall forthwith thereafter commence the operations of the said bank, at the said city of Philadelphia. And provided further, That, in case it should at any time happen, that an election of directors should not be made upon any day when pursuant to this act it ought to have been made, the said corporation shall not, for that cause, be deemed to be dissolved; but it shall be lawful, on any other day, to hold and make an election of directors in such manner as shall have been regulated by the laws and ordinances of the said corporation. And provided lastly, That, in case of the death, resignation, absence from the United States, or Vacancies filled up. removal of a director by the stockholders, his place may be filled up, by a new choice, for the remainder of the year.
 
-And be it further enacted, That every commissioned officer,Officers and privates to take an oath of allegiance to the United States; and non-commissioned officer, private and musician aforesaid, shall take and subscribe the following oath or affirmation-to wit: “I, A. B. do solemnly swear or affirm (as the case may be) to bear true allegiance to the United States of America, and to serve them honestly and faithfully against all their enemies or opposers whomsoever, and to observe and obey the orders of the President of the United States of America, and the orders of the officers appointed over me, according to the articles of war.”
+Proviso.
 
-Officers and privates to take an oath of allegiance to the United States; and
+When $400,000 in gold or silver shall be subscribed, notice be given, &c.
 
-And be it further enacted, That the commissioned officers,be governed by the articles of war. non-commissioned officers, privates and musicians aforesaid, shall be governed by the rules and articles of war, which have been established by the United States in Congress assembled, as far as the same may be applicable to the constitution of the United States, or by such rules and articles as may hereafter by law be established.
+How directors shall be chosen, and time of service.
 
-be governed by the articles of war.
+Vacancies filled up.
 
-And be it further enacted, That the “act for recognizingFormer establishment of troops repealed. and adapting to the constitution of the United States, the establishment of the troops raised under the resolves of the United States in Congress assembled, and for other purposes therein mentioned,” passed the twenty-ninth day of September, one thousand seven hundred and eighty-nine,Act of Sept. 29, 1789, ch. 25. be, and the same is hereby repealed.
+And be it further enacted, That the directors for the timeDirectors to appoint officers, &c. being shall have power to appoint such officers, clerks, and servants under them, as shall be necessary for executing the business of the said corporation, and to allow them such compensation, for their services respectively, as shall be reasonable; and shall be capable of exercising such other powers and authorities, for the well governing and ordering of the affairs of the said corporation, as shall be described, fixed, and determined by the laws, regulations, and ordinances of the same.
 
-Former establishment of troops repealed.
+Directors to appoint officers, &c.
 
-Act of Sept. 29, 1789, ch. 25.
+Articles of constitution.
 
-Provided always, That the non-commissioned officers andCertain exceptions; and privates continued and engaged under the aforesaid act of the twenty-ninth day of September, one thousand seven hundred and eighty-nine, and who shall decline to re-enlist under the establishment made by this act, shall be discharged whenever the President of the United States shall direct the same. Provided further, That the whole number of non-commissioned officers, privates and musicians, in the service of the United States at any one time, either by virtue of this act, or by virtue of the aforesaid act, passed the twenty-ninth day of September, one thousand seven hundred and eighty-nine, shall not exceed the number of one thousand two hundred and sixteen.
+The number of votes to which each stockholder shall be entitled,Stockholders how to vote, in what proportion to sum subscribed, and shall be according to the number of shares he shall hold, in the proportions following: That is to say, for one share, and not more than two shares, one vote: for every two shares above two, and not exceeding ten, one vote: for every four shares above ten, and not exceeding thirty, one vote: for every six shares above thirty, and not exceeding sixty, one vote: for every eight shares above sixty, and not exceeding one hundred, one vote: and for every ten shares above one hundred, one vote:—But no person, co-partnership, or body politic shall be entitled to a greater number than thirty votes. And after the first election, no share or shares shall confer a right of suffrage, which shall not have been holden three calendar months previous to the day of election. Stockholdersin certain cases may vote by proxy. actually resident within the United States, and none other, may vote in elections by proxy.
 
-Certain exceptions; and
+Stockholders how to vote, in what proportion to sum subscribed, and
 
-And be it further enacted, That for the purpose of aidingfor further defence, President may call out militia. the troops now in service, or to be raised by this act, in protecting the inhabitants of the frontiers of the United States, the President is hereby authorized to call into service from time to time such part of the militia of the states respectively, as he may judge necessary for the purpose aforesaid; and that their pay and subsistence while in service, be the same as the pay and subsistence of the troops above mentioned, and they shall be subject to the rules and articles of war.
+in certain cases may vote by proxy.
 
-for further defence, President may call out militia.
+Not more than three fourths of the directors in office, exclusive ofNumber of electors eligible for ensuing year, and the president, shall be eligible for the next succeeding year: but the director, who shall be president at the time of an election, may always be re-elected.
 
-Approved, April 30, 1790.
+Number of electors eligible for ensuing year, and
+
+None but a stockholder, being a citizen of the United States,who as directors. shall be eligible as a director.
+
+who as directors.
+
+No director shall be entitled to any emolument, unless the same 194Compensation to be allowed.shall have been allowed by the stockholders at a general meeting. The stockholders shall make such compensation to the president, for his extraordinary attendance at the bank, as shall appear to them reasonable.
+
+Compensation to be allowed.
+
+How to constitute a board.
+
+Not less than seven directors shall constitute a board for the transaction of business, of whom, the president shall always be one, except in case of sickness, or necessary absence; in which case his place may be supplied by any other director, whom he, by writing under his hand, shall nominate for the purpose.
+
+Number of stockholders empowered to call a meeting, &c.
+
+Any number of stockholders, not less than sixty, who, together, shall be proprietors of two hundred shares or upwards, shall have power at any time to call a general meeting of the stockholders, for purposes relative to the institution, giving at least ten weeks notice, in two public gazettes of the place where the bank is kept, and specifying, in such notice, the object or objects of such meeting.
+
+Cashier and treasurer to give bond.
+
+Every cashier or treasurer, before he enters upon the duties of his office, shall be required to give bond, with two or more sureties, to the satisfaction of the directors, in a sum not less than fifty thousand dollars, with condition for his good behaviour.
+
+Limitation of property;
+
+The lands, tenements and hereditaments which it shall be lawful for the said corporation to hold, shall be only such as shall be requisite for its immediate accommodation in relation to the convenient transacting of its business, and such as shall have been bona fide mortgaged to it by way of security, or conveyed to it in satisfaction of debts previously contracted in the course of its dealings, or purchased at sales upon judgments which shall have been obtained for such debts.
+
+and of debts they shall at any time owe.
+
+The total amount of the debts, which the said corporation shall at any time owe, whether by bond, bill, note, or other contract, shall not exceed the sum of ten millions of dollars, over and above the monies then actually deposited in the bank for safe keeping, unless the contracting of any greater debt shall have been previously authorized by a law In case of excess, directors accountable in private capacities andof the United States. In case of excess, the directors, under whose administration it shall happen, shall be liable for the same, in their natural and private capacities; and an action of debt may, in such case, be brought against them, or any of them, their or any of their heirs, executors or administrators, in any court of record of the United States, or of either of them, by any creditor or creditors of the said may be prosecuted.corporation, and may be prosecuted to judgment and execution; any condition, covenant, or agreement to the contrary notwithstanding. But this shall not be construed to exempt the said corporation, or the lands, tenements, goods or chattels of the same, from being also liable Exception in favour of absentees at time of excess.for and chargeable with the said excess. Such of the said directors, who may have been absent when the said excess was contracted or created, or who may have dissented from the resolution or act whereby the same was so contracted or created, may respectively exonerate themselves from being so liable, by forthwith giving notice of the fact, and of their absence or dissent, to the President of the United States, and to the stockholders, at a general meeting, which they shall have power to call for that purpose.
+
+In case of excess, directors accountable in private capacities and
+
+may be prosecuted.
+
+Exception in favour of absentees at time of excess.
+
+Corporation may sell public debt and part of its stock, but not purchase, &c.
+
+The said corporation may sell any part of the public debt whereof its stock shall be composed, but shall not be at liberty to purchase any public debt whatsoever; nor shall directly or indirectly deal or trade in any thing, except bills of exchange, gold or silver bullion, or in the sale of goods really and truly pledged for money lent and not redeemed in and take not more than 6 per cent, per an.due time; or of goods which shall be the produce of its lands. Neither shall the said corporation take more than at the rate of six per centum per annum, for or upon its loans or discounts.
+
+and take not more than 6 per cent, per an.
+
+No loan shall be made by the said corporation, for the use or on account of the government of the United States, to an amount exceed-195ing one hundred thousand dollars, or of any particular state, to anHow and for what objects to make loans. amount exceeding fifty thousand dollars, or of any foreign prince or state, unless previously authorized by a law of the United States.
+
+How and for what objects to make loans.
+
+The stock of the said corporation shall be assignable andAnd bills, &c. shall transferable, according to such rules as shall be instituted in that behalf, by the laws and ordinances of the same.
+
+And bills, &c. shall
+
+The bills obligatory and of credit, under the seal of the said corporation, which shall be made to any person or persons, shall be assignable by indorsement thereupon, under the hand or hands of suchbe assignable person or persons, and of his, her, or their assignee or assignees, and so as absolutely to transfer and vest the property thereof in each and every assignee or assignees successively, and to enable such assignee orand assignees to bring and maintain an action thereupon in his, her, or their own name or names. And bills or notes, which may be issued by orderbills to be obligatory. of the said corporation, signed by the president, and countersigned by the principal cashier or treasurer thereof, promising the payment of money to any person or persons, his, her, or their order, or to bearer, though not under the seal of the said corporation, shall be binding and obligatory upon the same, in the like manner, and with the like force and effect, as upon any private person or persons, if issued by him or them, in his, her, or their private or natural capacity or capacities; and shall be assignable and negotiable, in like manner, as if they were so issued by such private person or persons—that is to say, those which shall be payable to any person or persons, his, her, or their order, shall be assignable by indorsement, in like manner, and with the like effect, as foreign bills of exchange now are; and those which are payable to bearer, shall be negotiable and assignable by delivery only.
+
+be assignable
+
+and
+
+bills to be obligatory.
+
+Half yearly dividends shall be made of so much of the profitsDividends of profits made. of the bank, as shall appear to the directors advisable; and once in every three years, the directors shall lay before the stockholders, at a general meeting, for their information, an exact and particular statement of the debts, which shall have remained unpaid after the expiration of the original credit, for a period of treble the term of that credit; and of the surplus of profit, if any, after deducting losses and dividends. If there shall be a failure in the payment of any part of any sum, subscribed by any person, co-partnership, or body politic, the party failing shall lose the benefit of any dividend, which may have accrued, prior to the time for making such payment, and during the delay of the same.
+
+Dividends of profits made.
+
+It shall be lawful for the directors aforesaid, to establish officesOffices may be established within United States, for discount and deposit only, &c. wheresoever they shall think fit, within the United States, for the purposes of discount and deposit only, and upon the same terms, and in the same manner, as shall be practised at the bank; and to commit the management of the said offices, and the making of the said discounts, to such persons, under such agreements, and subject to such regulations as they shall deem proper; not being contrary to law, or to the constitution of the bank.
+
+Offices may be established within United States, for discount and deposit only, &c.
+
+The officer at the head of the treasury department of theOfficer at the head of the treasury, to be furnished with statements. United States, shall be furnished, from time to time, as often as he may require, not exceeding once a week, with statements of the amount of the capital stock of the said corporation, and of the debts due to the same; of the monies deposited therein; of the notes in circulation, and of the cash in hand; and shall have a right to inspect such general accounts in the books of the bank, as shall relate to the said statements. Provided, That this shall not be construed to imply a right of inspectingNot of private nature. the account of any private individual or individuals with the bank.
+
+Officer at the head of the treasury, to be furnished with statements.
+
+Not of private nature.
+
+And be it further enacted, That if the said corporation, orPenalty for buying or selling goods, &c. any person or persons for or to the use of the same, shall deal or trade in buying or selling any goods, wares, merchandise, or commodities whatsoever, contrary to the provisions of this act, all and every person FIRST CONGRESS. Sess. III. Ch. 11. 1791.196and persons, by whom any order or direction for so dealing or trading shall have been given, and all and every person and persons who shall have been concerned as parties or agents therein, shall forfeit and lose treble the value of the goods, wares, merchandises, and commodities, in which such dealing and trade shall have been; one half thereof to the use of the informer, and the other half thereof to the use of the United States, to be recovered with costs of suit.
+
+Penalty for buying or selling goods, &c.
+
+How money may be advanced or lent.
+
+And be it further enacted, That if the said corporation shall advance or lend any sum, for the use or on account of the government of the United States, to an amount exceeding one hundred thousand dollars; or of any particular state to an amount exceeding fifty thousand dollars; or of any foreign prince or state, (unless previously authorized thereto by a law of the United States,) all and every person and persons, by and with whose order, agreement, consent, approbation, or connivance, such unlawful advance or loan shall have been made, upon conviction thereof, shall forfeit and pay, for every such offence, treble the value or amount of the sum or sums which shall have been so unlawfully advanced or lent; one fifth thereof to the use of the informer, and the residue thereof to the use of the United States; to be disposed of by law and not otherwise.
+
+Bills or notes made receivable by U. States.
+
+And be it further enacted, That the bills or notes of the said corporation, originally made payable, or which shall have become payable on demand, in gold and silver coin, shall be receivable in all 1812, ch. 43.payments to the United States.
+
+1812, ch. 43.
+
+Subscriptions made by United States, how to be paid, &c.
+
+And be it further enacted, That it shall be lawful for the President of the United States, at any time or times, within eighteen months after the first day of April next, to cause a subscription to be made to the stock of the said corporation, as part of the aforesaid capital stock of ten millions of dollars, on behalf of the United States, to an amount not exceeding two millions of dollars; to be paid out of the monies which shall be borrowed by virtue of either of the acts, the one 1790, ch. 34.entitled “An act making provision for the debt of the United States;” 1790, ch. 47.and the other entitled “An act making provision for the reduction of the public debt;” borrowing of the bank an equal sum, to be applied to the purposes, for which the said monies shall have been procured; reimbursable in ten years, by equal annual instalments; or at any time sooner, or in any greater proportions, that the government may think fit.
+
+1790, ch. 34.
+
+1790, ch. 47.
+
+No other bank to be established.
+
+And be it further enacted, That no other bank shall be established by any future law of the United States, during the continuance of the corporation hereby created; for which the faith of the United States is hereby pledged.
+
+Approved, February 25, 1791.
