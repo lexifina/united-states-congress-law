@@ -1,23 +1,17 @@
 ## An Act
 
-declaring the consent of Congress to an act of the state of South Carolina, passed on the twenty-first day of December, in the year one thousand eight hundred and four, so far as the same relates to authorizing the city council of Charleston to impose and collect a duty on the tonnage of vessels from foreign ports.
+to continue in force for a further time, an act intituled “An act to suspend the commercial intercourse between the United States and certain parts of the island of St. Domingo.”
 
-March 28, 1806
+Feb. 24, 1807.
 
-[Expired.]
+That the act, intituled “An Former act continued in force.act to suspend the commercial intercourse between the United States 422NINTH CONGRESS. Sess. II. Ch. 18, 19. 1807. Act of Feb. 28, 1806, ch. 9.and certain parts of the island of St. Domingo,” passed on the twenty- eighth day of February, one thousand eight hundred and six, be, and the same hereby is continued in force until the end of the next session of Congress, and no longer.
 
-Act of the legislature of South Carolina, laying a duty on tonnage, assented to by Congress.
+Former act continued in force.
 
-That the consent of Congress be, and it is hereby granted and declared to the operation of an act of the general assembly of the state of South Carolina, passed the twenty-first day of December, in the year of our Lord one thousand eight hundred and four, intituled “An act to authorize the city council of Charleston, with the consent of Congress, to impose and levy a duty on the tonnage of ships and vessels, for the purposes therein mentioned,” so far as the same extends to authorizing the city council of Charleston to impose and levy a duty not exceeding six cents, per ton, on all ships and vessels of the United States, which shall arrive and be entered in the port of Charleston from any foreign port or place whatever.
+Act of Feb. 28, 1806, ch. 9.
 
-And be it further enacted, That the collector of Charleston The collector of Charleston to collect the duty and pay it over. is hereby authorized to collect the duty imposed by this act, and to pay the same to such persons as shall be authorized to receive the same by the city council of Charleston.
+Prohibitions of former act extended further.
 
-The collector of Charleston to collect the duty and pay it over.
+And be it further enacted, That the prohibitions and provisions of the aforesaid act shall be construed, and are hereby declared to extend to Gonoave and Tortuga, and to any other dependency of the said island of St. Domingo, not in possession of, or under the acknowledged government of France.
 
-And be it further enacted, That this act shall be in force Limitation of the law. Continued 1809, ch. 5. for three years, and from thence to the end of the next session of Congress thereafter, and no longer.
-
-Limitation of the law.
-
-Continued 1809, ch. 5.
-
-Approved, March 28, 1806.
+Approved, February 24, 1807.
