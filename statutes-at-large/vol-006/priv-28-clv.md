@@ -1,13 +1,11 @@
 ## An Act
 
-for the relief of Hannah Jenkins, widow [of] James Jenkins, deceased.
+granting a pension to Bethia Healy, widow of George Healy, deceased.
 
-March 3, 1843.
+June 17, 1844.
 
-That the Secretary of War be, and he is hereby,To be placed on pension, roll. directed to place the name of Hannah Jenkins, widow of James Jenkins, on the pension roll, and that she be paid, out of any money in the treasury not otherwise appropriated, a pension for eleven mouths’ serviceAct of July 7, 1838, ch. 189. of her husband in the revolutionary war, under the act of July seventh, one thousand eight hundred and thirty-eight.
+That the Secretary of War be directed to place the name of Bethia Healy, of the city of New York, widow of GeorgeTo be placed on pension roll. Healy, on the revolutionary pension roll; and to pay her at the rate of six months’ service, rendered by her late husband in the revolutionary war, as a soldier, under the act of July, eighteen hundred and thirty-six.
 
-To be placed on pension, roll.
+To be placed on pension roll.
 
-Act of July 7, 1838, ch. 189.
-
-Approved, March 3, 1843.
+Approved, June 17, 1844.
