@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to Michael Hennessy, of Platte County, Missouri.
+for the Relief of N. A. Shuttleworth, of Harrison County, West Virginia.
 
-June 25, 1868.
+March 1, 1869.
 
-That the Secretary of the InteriorPension to Michael Hennessy. be, and he is hereby, directed to place the name of Michael Hennessy on the list of invalid pensioners, subject to the provisions and limitations of the pension laws, commencing January first, eighteen hundred and sixty-five.
+Payment to N. A. Shuttleworth.
 
-Pension to Michael Hennessy.
+That the Secretary of the Treasury be, and is hereby, authorized and directed, out of any money in the treasury not otherwise appropriated, to pay to N. A. Shuttleworth, of Harrison county, West Virginia, late captain in third regiment Virginia volunteers, the sum of five hundred and fifty dollars and sixty-five cents, to reimburse him for the same amount paid by him for the transportation of recruits in eighteen hundred and sixty-one.
 
-Approved, June 25, 1868.
+Approved, March 1, 1869.
