@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Anna Norton and Louis [Lois] Foskit.
+for the Relief of Charles S. Mathews, Charles Wood, and James Hall.
 
-May 10, 1852.
+Jan. 25, 1853.
 
-That the Secretary of Payment to Anna Norton and Louis Foskit, heirs of Zephaniah Ross.the Interior be required to pay to Anna Norton and Louis [Lois] Foskit, the children and only heirs of Zephaniah Ross, a revolutionary soldier, the amount of pension which would have been paid to said Ross had his pension been continued to him from the fourth day of March, eighteen hundred and twenty-two, to the first day of January, eighteen hundred and twenty-eight.
+That the Secretary of the C. S. Mathews, C. Wood and James Hall to be paid $12,119 47 in full.Treasury be, and he is hereby authorized and directed to pay out of any 746THIRTY-SECOND CONGRESS. Sess. II. Ch. 35, 36, 37. 1853.money in the Treasury not otherwise appropriated, to Charles S. Mathews, Charles Wood and James Hall, the sum of twelve thousand one hundred and nineteen dollars and forty-seven cents, ($12,119 47,) which payment shall be in full satisfaction and discharge of all claims which they or either of them have upon the United States, for or on account of all damages sustained by them growing out of their contract to furnish marble for the basement of the Custom House lately built in the city of New York.
 
-Payment to Anna Norton and Louis Foskit, heirs of Zephaniah Ross.
+C. S. Mathews, C. Wood and James Hall to be paid $12,119 47 in full.
 
-Approved, May 10, 1852.
+Approved, January 25, 1853.
