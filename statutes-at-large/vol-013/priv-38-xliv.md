@@ -1,15 +1,11 @@
 ## An Act
 
-in Favor of the Legal Representatives of Israel C. Wait.
+for the Relief of Henry A. Brigham.
 
-March 28, 1864.
+Feb. 20, 1865.
 
-That the Secretary of the$1500 to be paid the legal representatives of Israel C. Wait. Treasury be, and he is hereby, directed to pay to the legal representatives of Israel C. Wait, late lieutenant in the United States navy, the sum of fifteen hundred dollars, it being the amount of an unpaid balance due the said Wait under the act of January sixteenth, eighteen hundred and fifty-seven, entitled “An act to amend an act entitled ‘An act to promote the1857, ch. 00.Vol. xi. p. 000. efficiency of the navy,’” and the sum of fifteen hundred dollars is hereby appropriated for this purpose.
+That the Secretary of thePayment to Henry A. Brigham. Treasury be, and he is hereby, directed, out of any money in the treasury not otherwise appropriated, to pay to Henry A. Brigham the sum of two thousand dollars, being the amount of his check drawn in favor of the assistant treasurer of the United States at New York, on the seventh of November, anno Domini eighteen hundred and sixty-two.
 
-$1500 to be paid the legal representatives of Israel C. Wait.
+Payment to Henry A. Brigham.
 
-1857, ch. 00.
-
-Vol. xi. p. 000.
-
-Approved, March 28, 1864.
+Approved, February 20, 1865.
