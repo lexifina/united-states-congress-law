@@ -1,13 +1,11 @@
 ## An Act
 
-for the Relief of William J. Clark, Administrator of Gad E. Upson, deceased.
+granting a Pension to Elvira A. Maxey, and in Respect to her minor Children under sixteen Years of Age.
 
-June 10, 1872.
+March 3, 1873.
 
-That the Secretary of the InteriorAccount of William J. Clark, administrator, to be audited, &c. be, and he is hereby, authorized to audit, settle, and adjust, upon just and equitable principles, the accounts of William J. Clark, administrator of the estate of Gad E. Upson, deceased, late United States agent for the Blackfoot and other Indians in the Territory of Montana, and commissioner on the part of the United States in negotiating a treaty with said Indians, for disbursements made, and services rendered, on behalf of the government:Proviso. Provided, That the amount which may be allowed under authority of this act, and not now authorized by law, shall not exceed the sum of two thousand dollars.
+That the Secretary of the Interior Pension to Elvira A. Maxey.be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of Elvira A. Maxey, widow of Joshua C. Maxey, late sergeant in company I. forty-eight regiment, Illinois volunteers, and to pay her a pension from the passage of this act, for herself and for her minor children under sixteen years of age.
 
-Account of William J. Clark, administrator, to be audited, &c.
+Pension to Elvira A. Maxey.
 
-Proviso.
-
-Approved, June 10, 1872.
+Approved, March 3, 1873.
