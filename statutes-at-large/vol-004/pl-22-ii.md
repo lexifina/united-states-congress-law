@@ -1,27 +1,15 @@
-## An Act
+## A Resolution
 
-making appropriations for the revolutionary and other pensioners of the United States, for the year one thousand eight hundred and thirty-three.
+in relation to the execution of the act supplementary to the “Act for the relief of certain surviving officers and soldiers of the revolution.”
 
-Jan. 14, 1833.
+March 2, 1833.
 
-[Obsolete.]
+Resolved by the Senate and House of Representatives of the United States of America, in Congress assembled,
 
-Appropriations for pensioners.
-
-That the following sums be appropriated, to be paid out of any money in the treasury not otherwise appropriated, for the pensioners of the United States, for the year one thousand eight hundred and thirty-three.
-
-Revolutionary pensioners.1832, ch. 126.For the revolutionary pensioners, under the several acts prior to that of the seventh June, one thousand eight hundred and thirty-two, six hundred and twenty-four thousand six hundred and eighty-five dollars, in addition to an unexpended balance of three hundred and six thousand five hundred and forty dollars.
+Act of June 7, 1832, ch. 126.
 
 Revolutionary pensioners.
 
-1832, ch. 126.
+That, in the execution of the act supplementary to the “Act for the relief of certain surviving officers and soldiers of the revolution,” approved June seventh, one thousand eight hundred and thirty-two, whenever it shall be made to appear that any applicant for a pension under said act entered the army of the revolution, in pursuance of a contract with the government, made previous to the eleventh day of April, one thousand seven hundred and eighty-three, and continued in service until after that period, it shall be the duty of the Secretary of War to compute the period of any such applicant’s service, from the time he then entered the army, and until the date of the definitive treaty of peace, and to allow him a pension accordingly.
 
-Invalid pensions.For the invalid pensions, in addition to the sum of two hundred and one thousand nine hundred and forty-two dollars in the treasury, ninety-eight thousand seven hundred and thirty-two dollars.
-
-Invalid pensions.
-
-Pensions to widows and orphans.For pensions to widows and orphans, five thousand five hundred dollars.
-
-Pensions to widows and orphans.
-
-Approved, January 14, 1833.
+Approved, March 2, 1833.
