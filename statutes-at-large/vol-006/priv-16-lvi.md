@@ -1,17 +1,11 @@
 ## An Act
 
-confirming the proceedings of the inhabitants of the village of Cahokia, in the State of Illinois, in laying out a town on the commons of said village.
+or passing to the credit of Nathaniel Mien certain moneys by him disbursed in the public service.
 
-May 1, 1820.
+March 3, 1821.
 
-That the proceedings of the inhabitants of the Proceedings of inhabitants of Cahokia, in laying out Illinois city and distributing lots, confirmed.1812, ch. 22.village of Cahokia, in the state of Illinois, by their agents, Jesse B. Thomas, John Hay, John Hays, Nicholas Jarrot, and Francis Turcotte, in laying out a town called Illinois city, on one of the tracts of land confirmed to them as a common, by an act of Congress, passed on the twentieth February, one thousand eight hundred and twelve, and the distribution made by the said agents, of the lots amongst the inhabitants of said village of Cahokia, be, and the same are hereby, confirmed.
+That the accounting officers of the treasury department be, and are hereby, directed, in the settlement of the accountsCredit allowed for certain moneys disbursed by him to the militia. of Nathaniel Allen, late district paymaster of the militia in the state of New York, to pass to his credit all such sums of money as shall appear to have been by him disbursed in payments to the said militia, for clothing, in obedience to orders received from his commanding officers.
 
-Proceedings of inhabitants of Cahokia, in laying out Illinois city and distributing lots, confirmed.
+Credit allowed for certain moneys disbursed by him to the militia.
 
-1812, ch. 22.
-
-J. B. Thomas and others authorized to convey the lots distributed by deed in fee simple.
-
-And be it further enacted, That the said Jesse B. Thomas, John Hay, John Hays, Nicholas Jarrot, and Francis Turcotte, or any three of them, be, and they are hereby, authorized to convey, by deed, in fee simple, the lots that have heretofore been distributed as aforesaid, to those persons, or their legal representatives, to whom distribution as aforesaid was made.
-
-Approved, May 1, 1820.
+Approved, March 3, 1821.
