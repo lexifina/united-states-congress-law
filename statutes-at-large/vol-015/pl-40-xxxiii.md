@@ -1,25 +1,53 @@
 ## An Act
 
-to carry into Effect the Convention with the Republic of Venezuela for the Adjustment of Claims of Citizens of the United States on the Government of that Republic.
+to locate and establish an Assay Office in the Territory of Idaho.
 
-July 20, 1867.
+Feb. 19, 1869.
 
-Pay, &c. of commissioner for adjustment of claims upon Venezuela. That, for the purpose of carrying into effect the convention with the Republic of Venezuela, for the adjustment of claims of citizens of the United States on the Government of that Republic, signed at Caracas on the twenty-fifth day of April, eighteen hundred and sixty-six, the Commissioner to be appointed by the President of the United States, by and with the advice and consent of the Senate, shall be allowed a compensation in full for his services of three thousand dollars, and ten dollars a day in commutation of travelling expenses for the time actually and necessarily occupied in going from the place of his residence to Caracas, and returning to his home, after the termination of his duties.
+That a United States assay Assay office to be established at Boise City, Idaho.office be located and established at Boise City, in the Territory of Idaho, for the assaying of gold and silver. For the carrying on of the business of said office the following officers shall be appointed, as soon as the public interest shall require their service, upon the nomination of the President, by and with the advice and consent of the Senate, namely: Officers.One superintendent, one assayer, and one melter and refiner, and two clerks, and the superintendent may employ as many subordinate workmen and laborers, under the direction of the Secretary of the Treasury, as Salaries.may be required. The salaries of the said officers and clerks shall be as follows: To the superintendent, the sum of two thousand dollars; to the assayer, the sum of eighteen hundred dollars; to the melter and refiner, eighteen hundred dollars; to the clerks, one eighteen hundred dollars, and one sixteen hundred dollars; to the subordinate workmen and laborers such wages and allowances as are customary, according to their respective stations and occupations.
 
-Pay, &c. of commissioner for adjustment of claims upon Venezuela.
+Assay office to be established at Boise City, Idaho.
 
-And be it further enacted,Pay of Minister Resident in Venezuela, if appointed Commissioner. That if the President shall elect to appoint the Minister Resident of the United States in Venezuela to perform the duties of Commissioner under the convention aforesaid, such Minister shall receive a compensation for his services of fifty per centum 1866, ch. 127, § 9. Vol. xi. p. 56. of the sum hereinbefore mentioned pursuant to the provisions of the ninth section of the act of August eighteenth, eighteen hundred and fifty-six, “To regulate the diplomatic and consular systems of the United States.”
+Officers.
 
-Pay of Minister Resident in Venezuela, if appointed Commissioner.
+Salaries.
 
-1866, ch. 127, § 9. Vol. xi. p. 56.
+Officers and clerks to take oath.
 
-And be it further enacted,Contingent expense of the Commission, and pay of umpire and secretary. That the President be, and hereby is, authorized to make such provision for the contingent expenses of the Commission under the convention, including the moiety of the United States for the compensation of the umpire, and of the secretary who may be chosen by the Commissioners, pursuant to the provisions of the convention, as he shall deem just and proper.
+1862, ch. 128.
 
-Contingent expense of the Commission, and pay of umpire and secretary.
+Vol. xii. p. 502.
 
-And be it further enacted,Appropriation. That such sums of money as may be necessary to carry out the provisions of this act, be, and they are hereby, appropriated out of any money in the treasury not otherwise appropriated.
+And be it further enacted, That the officers and clerks to be appointed under this act, before entering upon the execution of their offices, shall take an oath or affirmation before some judge of the United States or of the supreme court of said Territory, as prescribed by the act of July second, eighteen hundred and sixty-two, and each become bound Bond.to the United States of America, with one or more sureties, to the satisfaction of the director of the mint or of one of the judges of the supreme court of Idaho Territory and of the Secretary of the Treasury, with the condition of the faithful performance of the duties of their offices.
 
-Appropriation.
+Bond.
 
-Approved, July 20, 1867.
+Director of mint to conduct the business.
+
+And be it further enacted, That the general direction of the business of said assay office of the United States shall be under the control and regulation of the director of the mint at Philadelphia, subject to Regulations, returns, charges, &c.the approbation of the Secretary; and for that purpose it shall be the duty of the said director to prescribe such regulations, and to require such returns periodically and occasionally, and to establish such charges for parting, assaying, melting, and refining, as shall appear to him to be necessary for the purpose of carrying into effect the intention of this act in establishing said assay office.
+
+Regulations, returns, charges, &c.
+
+And be it further enacted, That said assay office shall be a Assay office to be place of deposit for public moneys. 1846, ch. 90. Vol. ix. p. 59.place of deposit for such public moneys as the Secretary of the Treasury may direct. And the superintendent of said assay office who shall perform the duties of treasurer thereof, shall have the custody of the same, and also perform the duties of assistant treasurer; and for that purpose shall be subject to all the provisions contained in an act [entitled] “An act to provide for the better organization of the treasury, and for the collection, safe-keeping, transfer and disbursement of the public revenue,” approved August sixth, eighteen hundred and forty-six, which relates to the treasury of the branch mint of New Orleans.
+
+Assay office to be place of deposit for public moneys.
+
+1846, ch. 90. Vol. ix. p. 59.
+
+And be it further enacted, That the superintendent of said Certificates of deposit to be issued in payment of gold dust, &c.;assay office be authorized, under the direction of the Secretary of the Treasury, and on terms to be prescribed by him, to issue in payment of the gold dust and bullion deposited for assay and coinage, or bars, drafts, or certificates of deposit, in sums of not less than one hundred dollars, payable at the treasury, or any sub-treasury of the United States, to any where payable.depositor electing to receive payment in that form.
+
+Certificates of deposit to be issued in payment of gold dust, &c.;
+
+where payable.
+
+And be it further enacted, That the sum of seventy-five thousand Appropriation for construction of assay office.dollars be, and the same is hereby, appropriated out of any money in the United States treasury not otherwise appropriated, to be expended in the construction of said assay office, under the direction of the Secretary of the Treasury; and the Secretary of the Treasury is hereby Construction to be commenced at once.directed, on the passage of this act, to order the immediate construction of said assay office.
+
+Appropriation for construction of assay office.
+
+Construction to be commenced at once.
+
+And be it further enacted, That all the laws Laws of the United States extended hereto.and parts of laws now in force for the regulation of the United States assay office at New York, and for the government of the officers and persons employed therein, and for the punishment of all offences connected with said assay office, or with the mint of the United States, shall be, and they are hereby, declared to be in full force in relation to the assay office by this act located and established, so far as the same may be applicable thereto.
+
+Laws of the United States extended hereto.
+
+Approved, February 19, 1869.
