@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Harriet Leavenworth, Widow of the late Brevet Brigadier-General Leavenworth.
+for the Relief of Thomas Butler.
 
-April 8, 1854.
+Jan. 12, 1855.
 
-That the Secretary of the Interior Pension to Harriet Leavenworth at $30 per month, for five years from Feb. 1, 1853.be, and he is hereby, directed to place the name of the said Harriet Leavenworth upon the pension rolls, and cause her to be paid the sum of thirty dollars per month, for and during the term of five years, commencing February first, one thousand eight hundred and fifty-three.
+That the Secretary of the Treasury be, and he is hereby, directed to pay, out of any moneys in the Thomas Butler to be paid $2,922 for extra work.treasury not otherwise appropriated, to Thomas Butler, of the city of New York, the sum of two thousand nine hundred and twenty-two dollars, being the cost of extra work performed and materials furnished in the construction of a light-house on Execution Rocks, in Long Island Sound, by order of the engineer in charge, and not within the terms of a THIRTY-THIRD CONGRESS. Sess. II. Ch. 35, 36, 37. 1855. 841 contract executed by said Thomas Butler for the construction of said light-house, on the fourth day of August, eighteen hundred and forty-seven.
 
-Pension to Harriet Leavenworth at $30 per month, for five years from Feb. 1, 1853.
+Thomas Butler to be paid $2,922 for extra work.
 
-Approved, April 8, 1854.
+Approved, January 12, 1855.
