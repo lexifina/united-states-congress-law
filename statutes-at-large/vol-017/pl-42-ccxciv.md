@@ -1,15 +1,17 @@
 ## An Act
 
-to extend the Provisions of an Act entitled “An Act for the Relief of certain Purchasers of Lands from the legal Representatives of Bartholomew Cousin,” approved February eighteenth, eighteen hundred and seventy-one.
+to enable the Secretary of War to pay the Expenses incurred in suppressing the Indian Hostilities in the Territory of Montana, in the Year eighteen hundred and sixty-seven.
 
-June 4, 1872.
+March 3, 1873.
 
-1871, ch. 55.
+ThatExpenses incurred in suppressing Indian hostilities in Montana to be paid, if found justly due; it shall be the duty of the proper accounting officers of the treasury to examine and determine the amounts justly due upon the claims for expenses necessarily incurred in suppressing Indian hostilities in the Territory of Montana, in the year eighteen hundred and sixty-seven, which have been examined and reported upon by Inspector General James A. Hardie; but in no case shall the sum allowed thereon be in excess of the award reported by said General Hardie; and in such investigation the testimony taken by General Hardie in relation thereto shall be received in evidence, but the same shall not be regarded as conclusive unless said officers are satisfied therewith. And the sums sofound to be due shall be paid to the persons severally entitled thereto by a disbursing officer under the direction of the Secretary of War:to and by whom to be paid.Acceptance of payment to be in full.Claims to be presented within one year. Provided, That the acceptance of such payment shall be in full of all claims on account of said expenses; And provided further, That no claim under the provisions of this act shall be audited and paid unless presented within one year from the passage of this act.
 
-Vol. xvi. p. 415.
+Expenses incurred in suppressing Indian hostilities in Montana to be paid, if found justly due;
 
-That the provisions of an actAct for the relief of those claiming title to land under Bartholomew Cousin extended. entitled “An act for the relief of certain purchasers of lands from the legal representatives of Bartholomew Cousin,” approved February eighteenth, eighteen hundred and seventy-one, be, and the same are hereby, extended one year from the expiration thereof.
+to and by whom to be paid.
 
-Act for the relief of those claiming title to land under Bartholomew Cousin extended.
+Acceptance of payment to be in full.
 
-Approved, June 4, 1872.
+Claims to be presented within one year.
+
+Approved, March 3, 1873.
