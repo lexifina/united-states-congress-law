@@ -1,13 +1,15 @@
 ## An Act
 
-to enable the President of the United States to fulfil the third article of the Treaty between the United States and the Mexican Republic, of the thirtieth of December, one thousand eight hundred and fifty-three, as amended by the Senate of the United States.
+to secure the Right of Citizenship to Children of Citizens of the United States born out of the Limits thereof.
 
-June 29, 1854.
+Feb. 10, 1855.
 
-Appropriation of ten millions of dollars to fulfil third article of treaty with Mexico.
+That persons heretofore born, or hereafter to be born, out of the limits and jurisdiction of the United Citizenship of children of citizens, born abroad.States, whose fathers were or shall be at the time of their birth citizens of the United States, shall be deemed and considered and are hereby declared to be citizens of the United States: Provided, however, That the rights of citizenship shall not descend to persons whose fathers never resided in the United States.
 
-That the sum of ten millions of dollars be, and the same is hereby, appropriated, out of any money in the treasury not otherwise appropriated, to enable the President of the United States to fulfil the stipulation in the third article of the treaty between the United States and the Mexican Republic, of the thirtieth of December, one thousand eight hundred and fifty-three, as subsequently amended by the Senate of the United States; of which said sum of ten millions of dollars, seven millions are to be paid on the exchange of theWhen to be paid. ratifications of said treaty, and the remaining three millions as soon as the boundary line shall be surveyed, marked, and established.
+Citizenship of children of citizens, born abroad.
 
-When to be paid.
+And be it further enacted, That any woman who might lawfully Citizenship of married women.be naturalized under the existing laws, married, or who shall be married to a citizen of the United States, shall be deemed and taken to be a citizen.
 
-Approved, June 29, 1854.
+Citizenship of married women.
+
+Approved, February 10, 1855.
