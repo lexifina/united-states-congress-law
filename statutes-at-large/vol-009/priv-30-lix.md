@@ -1,11 +1,13 @@
 ## An Act
 
-for the Relief of Reynolds May.
+granting a Pension to Bethiah Healy, Widow of George Healy, deceased.
 
-May 31, 1848.
+Feb. 19, 1849.
 
-Reynolds May released and discharged from the payment of a judgment obtained against him by the United States.
+Name of Bethiah Healy to be placed on the revolutionary pension roll.
 
-That Reynolds May, of the State of Arkansas, be, and he hereby is, released and discharged from the payment of a judgment obtained against him by the United States in the District Court for the district of Arkansas, in the year eighteen hundred and forty-six, on his recognizance for five hundred dollars, and from the payment of all costs and expenses attending the same.
+That the Secretary of War be directed to place the name of Bethiah Healy, of the city of New York, widow of George Healy, on the revolutionary pension roll; to pay her at the rate of six months’ service rendered by her late 1836, ch. 362.husband in the revolutionary war as a soldier, under the act of July, eighteen hundred and thirty-six, in addition to the pension which she now receives, commencing on the fourth day of March, eighteen hundred and forty-six.
 
-Approved, May 31, 1848.
+1836, ch. 362.
+
+Approved, February 19, 1849.
