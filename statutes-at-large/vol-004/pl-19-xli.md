@@ -1,13 +1,19 @@
 ## An Act
 
-making further appropriations for compensation and mileage to the members of the Senate and House of Representatives.
+to alter the time of holding the district court of the United States for the southern district of Alabama, and for other purposes.(a)(a) See notes to act of April 21, 1820, ch. 47.
 
-May 13, 1826.
+March 2, 1827.
 
-[Obsolete.]
+Time of holding said court changed to the 2d Monday in December instead of that of October, &c.
 
-Compensation and mileage granted by law to the members of the Senate and House of Representatives, &c.
+That the district court of the United States, for the southern district of Alabama, shall be holden in the city of Mobile, on the second Monday in December instead of the second Monday in October, and in addition to the term now directed by law to be holden on the first Monday in May in each and every year, and shall continue so long as business may require.
 
-That the sum of one hundred and fifty thousand dollars be, and the same is hereby, appropriated, for the compensation and mileage, granted by law to the members of the Seriate and House of Representatives, and delegates of territories; and that the same be paid out of any money in the treasury not otherwise appropriated.
+Records, &c., belonging to said court, heretofore holden at Cahawba, except such as may be necessary in any criminal prosecution, pending in said court, to be transferred to the district court, holden at Mobile, &c.
 
-Approved, May 13, 1826.
+And be it further enacted, That the records and papers belonging to the district court heretofore holden at the town of Cahawba, in the southern district of Alabama, except such as may be necessary in any criminal prosecution pending in the said court, shall be transferred to, and become a part of, the records and papers of the district court holden at Mobile, and all causes of a civil nature pending in the district court heretofore holden at the said town of Cahawba, shall be transferred to the district court holden in the city of Mobile, and shall have day therein and be proceeded in to final judgment and execution, in the same manner as if the said causes had originated in the said court holden at Mobile; and it shall be lawful for the said last-mentioned court to issue execution upon any judgment heretofore rendered in the district NINETEENTH CONGRESS. Sess. II. Ch. 42, 43. 1827. 227 court holden at Cahawba, which said judgment shall not have been satisfied, and to issue writs of scire facias for the purpose of reviving any judgment heretofore rendered by the district court holden at Cahawba, and to issue all other writs or process which may be necessary, according to the course of judicial proceedings.
+
+And be it further enacted, That all causes of a criminal nature,Causes of a criminal nature now pending in the district court, holden at Cahawba, to be proceeded in by the said court to final judgment, &c. now pending in the district court holden at Cahawba, shall be proceeded in by the said court, to final judgment, and to execution of such judgment or sentence as may be rendered by the said court, in the said causes; and, that immediately thereafter, the records and papers in the said causes shall be transferred to, and become a part of, the records and papers of the district court, holden at Mobile.
+
+Causes of a criminal nature now pending in the district court, holden at Cahawba, to be proceeded in by the said court to final judgment, &c.
+
+Approved, March 2, 1827.
