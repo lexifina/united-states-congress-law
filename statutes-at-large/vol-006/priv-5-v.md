@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of North and Vesey, of Charleston, South Carolina.
+for the relief of Jonathan Haskill.
 
-Jan. 15, 1798.
+Feb. 19, 1799.
 
-That the collector of the port of Charleston, in the Certain duties refunded to North and Vesey.district of South Carolina, be, and he is hereby authorized and directed to pay to North and Vesey, of the city of Charleston, merchants, the amount of the duties paid by them on so much of a certain quantity of sugars, imported into the said port in the prize ship called the Amity, on the seventh day of April, one thousand seven hundred ninety-six, as shall be proved, to his satisfaction, to have been burnt and destroyed in the said city of Charleston: the said sugars not being liable to the payment of duties, the sale thereof having been prohibited.
+That the accounting officers of the treasury be, and they are hereby directed to credit and allow to Jonathan Haskill,Allowance to Jonathan Haskill. the sum of two hundred and fifty-eight dollars and twenty-five cents, placed in his hands for the use of a detachment of troops under his command, and by him lost, in the month of September, one thousand seven hundred and ninety-one.
 
-Certain duties refunded to North and Vesey.
+Allowance to Jonathan Haskill.
 
-Approved, January 15, 1798.
+Approved, February 19, 1799.
