@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Cata Bunnell.
+concerning the heirs and legatees of Thomas Turner, deceased.
 
-April 4, 1818.
+Feb. 24, 1819.
 
-Entitled to military land bounty, as mother of A. Turrill.
+That the commissioners of the navy pension fund Payment to executors of T. Turner, for his services.are hereby authorized and required to pay, out of the said fund, to the executors of Thomas Turner, deceased, for the benefit of the heirs and legatees of the said Thomas Turner, deceased, the sum of one thousand five hundred dollars; the said sum being in consideration of services rendered by the said Thomas Turner, deceased, as accountant of the navy department, in receiving and settling all accounts respecting the said fund, and for which no compensation has heretofore been made.
 
-That Cata Bunnell, the mother of Abden Turrill, late a soldier in the army of the United States, and who died in said service, be entitled to receive the bounty in land to which the heirs of said Abden would have been entitled had he left any heirs; and that the proper officers cause a warrant and patent to issue accordingly.
+Payment to executors of T. Turner, for his services.
 
-Approved, April 4, 1818.
+Approved, February 24, 1819.
