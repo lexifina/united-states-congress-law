@@ -1,11 +1,13 @@
-## An Act
+## Resolution
 
-to repeal so much of an act, passed on the twenty-third day of December, one thousand eight hundred and fourteen, as imposes additional duties on postage.
+authorizing the President of the United States to employ a skilful assistant in the corps of engineers.
 
-Feb. 1, 1816.
+April 29, 1816.
 
-Repeal of postage imposed by the act of Dec. 23, 1814, ch. 16, sect. 2.
+Resolved by the Senate and House of Representatives of the United An assistant in the corps of engineers to be employed. States of America, in Congress assembled,
 
-That from and after the thirty-first day of March next, so much of the act, entitled “An act to provide additional revenues for defraying the expenses of government and maintaining the public credit, by duties on sales at auction, and on licenses to retail wines, spirituous liquors, and foreign merchandise, and for increasing the rates of postage,” passed the twenty-third day of December, one thousand eight hundred and fourteen, as imposes additional duties on postage, be, and the same is hereby repealed.
+An assistant in the corps of engineers to be employed.
 
-Approved, February 1, 1816.
+That the President of the United States be, and he is hereby, authorized to employ, in addition to the corps of engineers as now established, a skilful assistant, whose compensation shall be such as the President of the United States shall think proper, not exceeding the allowance to the chief officer of that corps.
+
+Approved, April 29, 1816.
