@@ -1,13 +1,11 @@
 ## An Act
 
-for the Relief of the Heirs of Jabes B. Rooker, deceased.
+for the Relief of John Drout.
 
-August 18, 1856.
+March 3, 1857.
 
-ThatAccounts of Jabez B. Rooker to be settled and adjusted. the proper accounting officers of the treasury, be directed to settle and adjust the accounts of Jabez B. Rooker, deceased, late clerk to the Commissioner of Public Buildings, and to allow at the rate of nine hundred dollars per annum for the time he was actually employed in said service subsequently to thePayment to be made to his surviving children. third day of March, eighteen hundred and forty-three; and that the amount so found due, after deducting all sums paid to him for his services during said period, be paid to the surviving children of said Rooker, out of any money in the treasury not otherwise appropriated.
+That the name of John Drout, John Drout to be placed on the pension roll at $8 per month, from Dec. 2, 1856.a soldier of the thirty-fourth regiment of United States infantry, in the war of eighteen hundred and twelve with Great Britain, be placed upon the pension roll, and that he be allowed the sum of eight dollars per month, to commence from the first day of the present Congress.
 
-Accounts of Jabez B. Rooker to be settled and adjusted.
+John Drout to be placed on the pension roll at $8 per month, from Dec. 2, 1856.
 
-Payment to be made to his surviving children.
-
-Approved, August 18, 1856.
+Approved, March 3, 1857.
