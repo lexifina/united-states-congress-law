@@ -1,17 +1,19 @@
 ## An Act
 
-to authorize the President to appoint a Second Assistant Secretary of War.
+authorizing the Holding of a special Session of the United States District Court for the District of Indiana.
 
-Jan. 22, 1864.
+Dec. 20, 1864.
 
-1865, ch. 41.
+Ante, p. 3.
 
-Post, p. 431.
+That a special session of the Special session of district court in Indiana.United States district court for the district of Indiana shall be holden at the usual place of holding said court on the first Tuesday in January, eighteen hundred and sixty-five.
 
-That the President, be and heSecond assistant secretary of war authorized for one year. is hereby authorized to appoint, by and with the advice and consent of the Senate, for the term of one year from the passage of this act, an officer in the War Department, to be called the Second Assistant Secretary of War, whose salary shall be three thousand dollars per annum, payable inSalary, duties. the same manner as that of the Secretary of War, who shall perform all such duties in the office of the Secretary of War belonging to that department as shall be prescribed by the Secretary of War, or as may be required by law.
+Special session of district court in Indiana.
 
-Second assistant secretary of war authorized for one year.
+And be it further enacted, That all suits and proceedings of a Pending, &c., process.civil or criminal nature, now pending in or returnable to said court, shall be proceeded in, heard, tried, and determined by said court, at said special session, in the same manner as at a regular term of said court, and the judge Jurors.thereof is hereby empowered to order the empaneling of a petit and grand jury for said session.
 
-Salary, duties.
+Pending, &c., process.
 
-Approved, January 22, 1864.
+Jurors.
+
+Approved, December 20, 1864.
