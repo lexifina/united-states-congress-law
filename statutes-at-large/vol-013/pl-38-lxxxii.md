@@ -1,19 +1,21 @@
 ## An Act
 
-for the Relief of the Settlers upon certain Lands in California.
+to amend an Act entitled “An Act to provide a National Currency, secured by a Pledge of United States Bonds, and to provide for the Circulation and Redemption thereof.”
 
-May 5, 1864.
+March 3, 1865.
 
-That any and all persons claiming,Claimants of certain lands within a grant for the rancho San Ramon, may contest the location thereof. whether as preemptors or settlers, or under any grant or title, any of the lands included within the exterior boundaries of a certain grant for the rancho San Ramon, situate in the county of Contra Costa, in California, made to Bartolo Pacheco and Mariana Castro by Don José Figueroa, governor of Upper California, on or about the tenth day of June, eighteen hundred and thirty-three, and which claim, or two leagues there-of; has been confirmed by the district court of the United States in separate moieties, one in the name of Horace W. Carpenter, and the other in the name of Rafael Soto de Pacheco and others, by a decree of said court made and entered on or about the fourth day of June, eighteen hundred and sixty-two, shall have the right in all courts to contest the correctness of the location of the lands so confirmed, within the said exterior boundaries, notwithstanding any official or approved survey thereof now made or hereafter to be made under the said decree of confirmation, and notwithstanding any stipulation or consent given by the district attorney of the United States authorizing such locations.
+1864, ch. 106, § 21.
 
-Claimants of certain lands within a grant for the rancho San Ramon, may contest the location thereof.
+Ante, p. 105.
 
-And be it further enacted, That, in case it shall be found thatIf the United States has title to any of these lands, bona fide settlers thereon shall have a patent, &c. the United States have title to any of said lands within said exterior boundaries, which have been settled upon and improved by any person, in good faith, under a bona fide claim of title, such occupant, and each settler upon said lands so situated, shall be entitled to enter and receive a patent for one hundred and sixty acres of land, including his improvements, upon payment, at the proper land-office, of the government price of one dollar and twenty-five cents per acre, and proving that he was one of the actual and bona fide settlers on said lands, and had made improvements thereon before the passage of this act.
+That section twenty-one of said act be so amended that said section shall read as follows:
 
-If the United States has title to any of these lands, bona fide settlers thereon shall have a patent, &c.
+Banking associations after transfer, &c., of bonds, may receive circulating notes.
 
-And be it further enacted, That this act shall take effect immediately.When this act takes effect.
+And be it further enacted, That upon the transfer and delivery of bonds to the treasurer, as provided in the foregoing section, the association making the same shall be entitled to receive from the comptroller of the currency circulating notes of different denominations, in blank, reg istered and countersigned as hereinafter provided, equal in amount to ninety per centum of the current market value of the United States bonds Limit of amount of notes to be received.so transferred and delivered, but not exceeding ninety per centum of the amount of said bonds at the par value thereof, if bearing interest at a rate not less than five per centum per annum; and the amount of said circu lating notes to be furnished to each association shall be in proportion to its paid-up capital as follows, and no more: To each association whose capital shall not exceed five hundred thousand dollars, ninety per centum of such capital; to each association whose capital exceeds five hundred thousand dollars, but does not exceed one million dollars, eighty per centum of such capital; to each association whose capital exceeds one million dollars, but does not exceed three millions of dollars, seventy-five per centum of such capital; to each association whose capital exceeds three millions Apportionment of authorized circulation.of dollars, sixty per cent, of such capital. And that one hundred and fifty millions of dollars of the entire amount of circulating notes author ized to be issued shall be apportioned to associations in the states, in the District of Columbia, and in the territories, according to representative population, and the remainder shall be apportioned by the Secretary of the Treasury among associations formed in the several states, in the Dis trict of Columbia, and in the territories, having due regard to the existing banking capital, resources, and business of such states, district, and territories.
 
-When this act takes effect.
+Limit of amount of notes to be received.
 
-Approved, May 5, 1864.
+Apportionment of authorized circulation.
+
+Approved, March 3, 1865.
