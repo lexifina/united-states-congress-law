@@ -1,11 +1,11 @@
 ## An Act
 
-to provide for the Payment of the sixth, eighth, and eleventh Regiments of Ohio Volunteer Militia of Cincinnati, Bard’s Company of Cavalry, and Paulsen’s Battery, during the Time they were in the Service of the United States, in 1862.
+relating to Brevets in the Army of the United States.
 
-July 5, 1866.
+March 2, 1867.
 
-That the officers and men ofOfficers and men of certain regiments, &c., of Ohio Volunteer Militia to be paid. the sixth, eighth, and eleventh regiments of Ohio volunteer militia, and of Captain S. W. Bard’s company of cavalry, and of Captain August Paulsen’s battery, of Cincinnati, ordered into the service of the United States, at Cincinnati, Ohio, on the second day of September, eighteen hundred and sixty-two, notwithstanding any irregularity in their muster into the service of the United States, be paid for the time the officers and men were actually in the service, respectively, not however to exceed the period of thirty-one days.
+That the President is herebyBrevet rank may be conferred on officers in the army for gallant conduct, &c. in the volunteer service. authorized, with the advice and consent of the Senate, to confer brevet rank on officers in the army of the United States, on account of gallant, meritorious, or faithful conduct in the volunteer service, prior to appointment in said army of the United States.
 
-Officers and men of certain regiments, &c., of Ohio Volunteer Militia to be paid.
+Brevet rank may be conferred on officers in the army for gallant conduct, &c. in the volunteer service.
 
-Approved, July 5, 1866.
+Approved, March 2, 1867.
