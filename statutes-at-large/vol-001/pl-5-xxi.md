@@ -1,11 +1,15 @@
 ## An Act
 
-declaring the consent of Congress to an Act of the Commonwealth of Massachusetts.
+altering the time of holding the District Court in Vermont.
 
-March 27, 1798.
+Feb. 28, 1799.
 
-Consent of Congress to an Act of the Commonwealth of Massachusetts.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,1802, ch. 31.1816, ch. 31. That the session of the district court for the district of Vermont, by law appointed to be holden at Rutland in said district on the first Monday of May annually, shall hereafter be holden at Rutland in said district on the second Monday of May annually.
 
-That the consent of Congress be and hereby is granted and declared to the operation of an act of the legislature of the commonwealth of Massachusetts made and passed the second day of February, one thousand seven hundred and ninety-eight, intituled “An act to incorporate Tobias Lord, Oliver Keating, Thatcher Godard and others for the purpose of keeping in repair a pier, at the mouth of Kennebunk river, and to grant them a duty for reimbursing the expense of erecting the same.”
+1802, ch. 31.
 
-Approved, March 27, 1798.
+1816, ch. 31.
+
+And be it further enacted, That all process which shall have been issued, and all recognizances returnable, and all suits and other proceedings which have been continued to the said district court on the first Monday of May next, shall be returned and held continued to the said court on the second Monday of May next.
+
+Approved, February 28, 1799.
