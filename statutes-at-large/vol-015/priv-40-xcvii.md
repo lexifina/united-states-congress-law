@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Capt. Wm. McKean.
+granting a Pension to Julia A. Fisher.
 
-June 25, 1868.
+March 1, 1869.
 
-That the Secretary of the InteriorPension to William McKean. be, and he is hereby, authorized and directed to place the name of William McKean, late captain company I, ninety-second regiment New York volunteers, on the pension roll, and pay or cause to be paid to him the same pension allowed by the general pension laws to persons having lost the sight of both eyes in the military service of the United States; the pension awarded by this act to be paid under the restrictions and limitations imposed by the pension laws.
+Pension to Julia A. Fisher.
 
-Pension to William McKean.
+That the Secretary of the Interior be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of Julia A. Fisher, widow of Martin Fisher, late corporal in company A, fifth regiment Missouri State militia cavalry, commencing twentieth September, eighteen hundred and sixty-three.
 
-Approved, June 25, 1868.
+Approved, March 1, 1869.
