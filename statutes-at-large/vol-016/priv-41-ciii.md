@@ -1,11 +1,11 @@
 ## An Act
 
-increasing the Pension of John Coonan.
+granting a Pension to John E. Wilson.
 
-May 17, 1870.
+March 2, 1871.
 
-That the Secretary of the InteriorPension of John Coonan increased. be, and he is hereby, authorized and directed to increase the pension of John Coonan, late sergeant in company A in the eighteenth regiment of New York cavalry, from eight dollars to fifteen dollars per month from the date of the passage of this act.
+That the Secretary of thePension to John E. Wilson. Interior be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of John E. Wilson, late a second lieutenant in the eleventh regiment Maryland volunteers, and to pay him a pension from and after the passage of this act.
 
-Pension of John Coonan increased.
+Pension to John E. Wilson.
 
-Approved, May 17, 1870.
+Approved, March 2, 1871.
