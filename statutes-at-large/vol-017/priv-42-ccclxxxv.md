@@ -1,13 +1,11 @@
 ## An Act
 
-for the Relief of the Owners of the Bark A one.
+restoring to the Pension Rolls the Name of Margaret L. Bybee.
 
-June 8, 1872.
+March 3, 1873.
 
-That the Secretary of thePayment to the 682 FORTY-SECOND CONGRESS. Sess. II. Ch. 385–389. 1872. owners of the bark A one.Treasury be, and he hereby is, required to pay, from any moneys in the treasury not otherwise appropriated, to the owners of the bark A one, lost on the Indian Ocean in the year eighteen hundred and sixty-four, the sum of seven thousand eight hundred and eight dollars and fifty-two cents, in full compensation for all losses sustained by them, the officers and crew of said vessel, in consequence of the seizure made of said bark in December, eighteen hundred and sixty-three, and the imprisonment of the officers and crew in Fort Mifflin by order of General Cadwalader, and her subsequent seizure in January, eighteen hundred and sixty-four, by the marshal of the eastern district of Pennsylvania, and for the detention of said vessel from her voyage for the period of fifty-two days, and the loss of the ship-stores, and in full compensation of all other losses resulting from such seizure and detention.
+That the Secretary of the Interior Pension to Margaret L. Bybee.be, and he is hereby authorized and directed to restore to the pension roll the name of Margaret L. Bybee, and to pay her a pension at the same rate as was paid her previous to her name being stricken from said pension rolls.
 
-Payment to the
+Pension to Margaret L. Bybee.
 
-owners of the bark A one.
-
-Approved, June 8, 1872.
+Approved, March 3, 1873.
