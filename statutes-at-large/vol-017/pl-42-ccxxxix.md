@@ -1,17 +1,13 @@
 ## An Act
 
-supplemental to an Act entitled “An Act for the Apportionment of Representatives to Congress among the several States according to the ninth Census.”
+fixing the Time for the Election of Representatives from, the State of California to the forty-fourth Congress
 
-May 30, 1872.
+March 3, 1873.
 
-1872, ch. 10.
+Time for election of repre-
 
-Ante, p. 28.
+That on the first Wednesday in September, in the year eighteen hundred and seventy-four, there shall be elected in each congressional district in the State of California oneFORTY-SECOND CONGRESS. Sess. III. Ch. 240, 241. 1873.579 representative to represent said State in the forty-fourth Congress of thesentatives in Congress from California. United States.
 
-One additional representative in Congress to each of certain States;That from and after the third day of March, eighteen hundred and seventy-three, the following States shall be entitled to one representative each in the Congress of the United States in addition to the number apportioned to such States by the act entitled “An act for the apportionment of representatives to Congress among the several States according to the ninth census,” approved February second, eighteen hundred and seventy-two, to wit : New Hampshire, Vermont, New York, Pennsylvania, Indiana, Tennessee, Louisiana, Alabama, and Florida, and be elected by separate districts, as in said act how may be elected to forty-third Congress.directed : Provided. That in the election of representatives to the forty-third Congress only, in any State which by tliis law is given an increased number of representatives, the additional representatives allowed to such State may be elected by the State at large, unless the legislature of said State shall otherwise provide before the time fixed by law for the election of representatives therein.
+sentatives in Congress from California.
 
-One additional representative in Congress to each of certain States;
-
-how may be elected to forty-third Congress.
-
-Approved, May 30, 1872.
+Approved, March 3, 1873.
