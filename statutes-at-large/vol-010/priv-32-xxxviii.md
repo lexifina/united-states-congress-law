@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Sylvanus Blodyet.
+Granting a Pension to Mrs. Ann C. Belknap.
 
-May 26, 1852.
+Jan. 27, 1853.
 
-That the Secretary of Sylvanus Blodgett to be placed on pension roll at $8 per month from Jan. 7, 1846.the Interior be, and he is hereby required to place the name of Sylvanus Blodget upon the pension roll, at eight dollars per month; commencing on the seventh day of January, A. D. eighteen hundred and forty-six.
+That the Secretary of the Interior Mrs. Ann C. Belknap to be placed on pension roll from January 1, 1852, during her widowhood.be required to place the name of Mrs. Ann C. Belknap, widow of the late brevet Brigadier-General William G. Belknap, on the list of pensioners, and to pay her, per month, at the rate of half the monthly pay to which her late husband was entitled at the time of his death; her said pension to commence on the first day of January, eighteen hundred and fifty-two, and to continue during her widowhood.
 
-Sylvanus Blodgett to be placed on pension roll at $8 per month from Jan. 7, 1846.
+Mrs. Ann C. Belknap to be placed on pension roll from January 1, 1852, during her widowhood.
 
-Approved, May 26, 1852.
+Approved, January 27, 1853.
