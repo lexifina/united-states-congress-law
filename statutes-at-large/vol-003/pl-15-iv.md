@@ -1,21 +1,15 @@
-## An Act
+## Resolution
 
-concerning the western district court of Pennsylvania.
+for the distribution of Seybert’s Statistical Annals; and directing Pitkins Commercial Statistics to be deposited in the library.
 
-Dec. 16, 1818.
+Jan. 23, 1819.
 
-That no suit, action, plea, No suit, action, &c. depending and undetermined on the 20th April, 1818, to be discontinued or abated, on account of the court not having been holden on the first Monday of June, 1818. Act of April 20, 1818, ch. 108. Act of May 26, 1824, ch. 170.process, or proceeding, at law or in equity, which, on the twentieth day of April last, was depending and undetermined in the district or circuit court of the United States for the district of Pennsylvania, and by law directed to be removed to the district court of the United States for the western district of Pennsylvania, shall be discontinued or abated on account of the said court not having been opened and holden on the first Monday of June last, agreeably to the act of Congress passed on the twentieth day of April last; but that all such suits, actions, pleas, process, and proceedings, both at law and in equity, shall be deemed, taken, and, to all intents and purposes, be held to be depending in the said district court for the western district of Pennsylvania, as fully and effectually as if the said court had been opened and holden on the said first Monday of June last.
+Resolved by the Senate and House of Representatives of the United States of America, in Congress assembled,
 
-No suit, action, &c. depending and undetermined on the 20th April, 1818, to be discontinued or abated, on account of the court not having been holden on the first Monday of June, 1818. Act of April 20, 1818, ch. 108.
+That the Secretary of State The Secretary of State to cause copies of Seybert’s Statistics to be delivered to the President, Vice President, &c.cause to be distributed one copy of Seybert’s Statistical Annals to the President of the United States; to the Vice President of the United States, and to the executive of each state and territory, one copy; two copies for the use of each of the Departments, viz: State, Treasury, War, and Navy; one copy for the use of the Attorney General of the United States; and one copy to each member and delegate of the fifteenth Congress; and one copy to each college and university in the United States, if applied for by such college or university; and the residue of the five Residue, with Pitkin’s, to be deposited in the library.hundred copies of the Annals aforesaid, together with the two hundred and fifty copies of Pitkin’s Commercial Statistics, shall be deposited in the library of Congress, for the use of the members.
 
-Act of May 26, 1824, ch. 170.
+The Secretary of State to cause copies of Seybert’s Statistics to be delivered to the President, Vice President, &c.
 
-The court authorized to make rules and orders touching such suits, us if it had been holden.
+Residue, with Pitkin’s, to be deposited in the library.
 
-And be it further enacted, That the said court be, and is hereby, authorized and empowered, from time to time, to make all such rules and orders touching such suits, actions, pleas, process, and proceedings, at law and in equity, as they might or could have done, if said court had been opened and holden on the said first Monday of June.
-
-Suits, &c., hereafter transferred to be deemed depending as if they had been entered, and the court holden on the 20th of June last.
-
-And be it further enacted, That all suits, actions, pleas, process, and proceedings, aforesaid, which may be hereafter certified and transferred from the district or circuit court of the United States for the district of Pennsylvania, to the district court of the United States for the western district of Pennsylvania, shall, to all intents and purposes, be deemed and taken to be depending in the said court on the said first Monday of June last, and the same proceedings may be had therein as if the same had been on that day entered in the said court agreeably to the act of Congress aforesaid.
-
-Approved, December 16, 1818.
+Approved, January 23, 1819.
