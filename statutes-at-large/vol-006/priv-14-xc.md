@@ -1,15 +1,15 @@
 ## An Act
 
-for the relief of Joseph Wheaton.
+for the relief of George Buckmaster.
 
-April 26, 1816.
+March 3, 1817.
 
-That the proper accounting officers of the Treasury Department be, and they are hereby authorized and directed to $836.42 to be paid him.pay to Joseph Wheaton the sum of eight hundred and thirty-six dollars and forty-two cents, on account of interest due him from the United States, upon sixteen hundred dollars and eighty-four cents, from the first of April, one thousand eight hundred and seven, to the twenty-first of December, one thousand eight hundred and fifteen, pursuant to the award of George Youngs and Elias B. Caldwell, in a controversy between the United States and the said Joseph Wheaton.
+That the accountant of the navy department be, and he is hereby, authorized and directed to audit and settle the claimClaim for whale boats to be settled. of George Buckmaster, on account of whale-boats furnished the United States at New York, by order of General George Izard, and to allow him, in the settlement thereof, the value of the said boats.
 
-$836.42 to be paid him.
+Claim for whale boats to be settled.
+
+And be it further enacted, That the amount thereof, whenAppropriation. so ascertained, shall be paid to the said George Buckmaster, out of any money in the treasury not otherwise appropriated.
 
 Appropriation.
 
-And be it further enacted, That the said sum of money be paid out of any money in the treasury not otherwise appropriated.
-
-Approved, April 26, 1816.
+Approved, March 3, 1817.
