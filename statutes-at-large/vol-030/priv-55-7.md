@@ -1,15 +1,13 @@
-## Joint Resolution
+## An Act
 
-For the relief of Wilkinson Call, late United States Senator from the State of Florida.
+Granting a pension to Lucy Nichols.
 
-February 7, 1898.
+December 20, 1898.
 
-Resolved by the Senate and House of Representatives of the United States of America in Congress assembled,
+Lucy Nichols.
 
-That the public documents assigned Wilkinson Call. Delivery to of certain public documents.to Wilkinson Call, late a Senator of the United States, for distribution during his terms of service be delivered to him or be subject to his order, the clerk of the committee of which be was chairman having been unable, from sadden and severe illness, to complete the distribution of them before the time limited in the law expired.
+Pension.
 
-Wilkinson Call.
+That the Secretary of the Interior be, and is hereby, authorized and directed to place on the pension roll the name of Lucy Nichols, late an army nurse, and pay her a pension at the rate of twelve dollars per month.
 
-Delivery to of certain public documents.
-
-Approved, February 7, 1898.
+Approved, December 20, 1898.
