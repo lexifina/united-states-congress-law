@@ -1,43 +1,33 @@
 ## An Act
 
-making appropriations for the support of the Military establishment of the United States, for the year one thousand eight hundred and eight.
+further to amend the Judicial System of the United States.
 
-March 3, 1808.
+March 2, 1809.
 
-That for defraying the expense Specific appropriations.of the military establishment of the United States, for the year one [Obsolete.]thousand eight hundred and eight; for the Indian department, and for the expense of fortifications, arsenals, magazines and armories, the following sums be, and the same hereby arc respectively appropriated, that is to say:
+Circuit court of the U. States to perform the duties of the district courts, in cases of the disability of the district judges.
 
-Specific appropriations.
+Justices of the supreme court to direct the clerk of the district court to certify to the next circuit court all actions, &c. depending in the district court.
 
-[Obsolete.]
+Notice to be published.
 
-For the pay of the army of the United States, three hundred and two thousand nine hundred and fifty-two dollars.
+That in case of the disability of the district judge of either of the districts of the United States to hold a district court, and to perform the duties of his office, and satisfactory evidence thereof being shown to the justice of the supreme court, allotted to that circuit in which such district court ought by law to be hoiden; and on application of the district attorney or marshal of such district in writing to the said justice of the supreme court, said justice of the supreme court shall thereupon issue his order in the nature of a certiorari, directed to the clerk of such district court, requiring him forthwith to certify into the next circuit court to be hoiden in said district, all actions, suits, causes, pleas, or processes, civil or criminal, of what nature or kind soever, that may be depending in said district court and undetermined, with all the proceedings thereon, and all files and papers relating thereto; which said order shall be immediately published in one or more newspapers, printed in said district, and at least thirty days before the session of such circuit court, and shall be deemed a sufficient notification to all concerned. Arid the said circuit court shall thereupon have the same cognizance of all such actions, suits, causes, pleas, or processes, civil or criminal, of what nature or Justice of the supreme court to exercise the powers of district judge during disability of the district judge.Nothing in this act shall require the judge of the supreme court to hold any special court or court of admiralty at any other time than the legal time ofkind soever, and in the like manner as the district court of said district by law might have, or the circuit court, had the same been originally commenced therein; and shall proceed to hear and determine the same accordingly; and the said justice of the supreme court during the continuance of such disability shall moreover be invested with and exercise all, and singular, the powers and authority, vested by law in the judge of the district court in said district. And all bonds and recognizances taken for or returnable to such district court shall be construed and taken to be to the circuit court, to be hoiden thereafter, in pursuance of this act, and shall have the same force and effect in such circuit court, as they could have had in the district court to which they were taken: Provided, that nothing in this act contained shall be so construed as to require of the judge of the supreme court within whose circuit such district may lie, to hold any special court, or court of 535 TENTH CONGRESS. Sess. II. Ch. 28. 1809. admiralty, at any other time than the legal time for holding the circuitthe session of the circuit court.Duties of the district clerks under this act.Process &c. &c. court of the United States in and for such district.
 
-For forage, four thousand six hundred and eight dollars.
+Justice of the supreme court to exercise the powers of district judge during disability of the district judge.
 
-For the subsistence of the army and corps of engineers, two hundred and forty-two thousand five hundred and forty-eight dollars and thirty-five cents.
+Nothing in this act shall require the judge of the supreme court to hold any special court or court of admiralty at any other time than the legal time of
 
-For clothing, eighty-five thousand dollars.
+the session of the circuit court.
 
-For bounties and premiums, fifteen thousand dollars.
+Duties of the district clerks under this act.
 
-For the medical and hospital departments, fifteen thousand dollars.
+Process &c. &c.
 
-For camp equipage, fuel, tools and transportation, ninety thousand dollars.
+And be it further enacted, That the clerk of such district court shall, during the continuance of the disability of the district judge, continue to certify as aforesaid, all suits or actions of what nature or kind soever, which may thereafter be brought to such district court, and the same transmit to the circuit court next thereafter to be holden in the same district; and the said circuit court shall have cognizance of the same in like manner as is herein before provided in this act, and shall proceed to hear and determine the same: Provided nevertheless, thatOn the ceasing of the disability of the district judge, all causes shall be remanded to the district court. when the disability of the district judge shall cease or be removed, all suits or actions then pending and undetermined in the circuit court, in which by law the district courts have an exclusive original cognizance, shall be remanded, and the clerk of the said circuit court shall transmit the same, pursuant to the order of said court, with all matters and things relating thereto, to the district court next thereafter to be holden in said district, and the same proceedings shall be had therein in said district court as would have been, had the same originated or been continued in the said district court.
 
-For fortifications, arsenals, magazines and armories, two hundred and eighteen thousand six hundred and forty-two dollars, and five cents.
+On the ceasing of the disability of the district judge, all causes shall be remanded to the district court.
 
-For purchasing maps, plans, books, and instruments, fifteen hundred dollars.
+And be it further enacted, That in case of the district judgeDistrict clerks during the disability of the judges, to take examinations, make rules, &c. &c. in any district being unable to discharge his duties, as aforesaid, the district clerk of such district shall be authorized and empowered, by leave or order of the circuit judge of the circuit in which such district is included, to take, during such disability of the district judge, all examinations and depositions of witnesses, and make all necessary rules and orders preparatory to the final hearing of all causes of admiralty and maritime jurisdiction.
 
-For contingencies, eighteen thousand dollars.
+District clerks during the disability of the judges, to take examinations, make rules, &c. &c.
 
-For ordnance, forty-five thousand dollars.
-
-For tents, twenty thousand dollars.
-
-For extra transportation of military stores, twenty-five thousand dollars.
-
-For the Indian department, one hundred and forty thousand six hundred dollars.
-
-And be it further enacted, That the several sums herein specifically appropriated, shall be paid out of any monies in the treasury, not otherwise appropriated.
-
-Approved, March 3, 1808.
+Approved, March 2, 1809.
