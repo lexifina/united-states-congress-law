@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Rebecca V. Senor, Mother of James H. Senor, deceased.
+for the Relief of the Heirs and legal Representatives of Charles C. Cook, deceased.
 
-July 13, 1868.
+March 3, 1869.
 
-That the Secretary of the InteriorPension to Rebecca V. Senor. is hereby authorized and directed to allow and pay to Rebecca V. Senor, mother of James H. Senor, late a private in company F, twenty-fifth regiment Missouri volunteers, a pension at the rate of eight dollars per month, as the mother of said James H. Senor, from the sixth day of April, eighteen hundred and sixty-two, the date of his death, until the twenty-third day of April, eighteen hundred and sixty-seven, on which date her present pension commenced.
+Payment to heirs, &c. of Charles C. Cook.
 
-Pension to Rebecca V. Senor.
+That the paymaster-general is hereby directed to pay to the heirs or legal representatives of Charles C. Cook, deceased, formerly of company C, seventy-seventh regiment Pennsylvania volunteers, the full pay and allowances of a second lieutenant of infantry, from the first day of November, eighteen hundred and sixty-one, until the sixth day of November, eighteen hundred and sixty-four, when he died from wounds received in battle, deducting therefrom, however, such sums as may have been already paid to Charles C. Cook for his military services during that period.
 
-Approved, July 13, 1868.
+Approved, March 3, 1869.
