@@ -1,37 +1,31 @@
 ## An Act
 
-directing a Detachment from the Militia of the United States.
+to establish the Office of Purveyor of Public Supplies.
 
-May 9, 1794.
+Feb. 23, 1795.
 
-Be it enacted by the Senate and House, of[Expired.] Representatives of the United States of America in Congress assembled, That thePresident of the U. States to require of the states 80,000 effective militia. President of the United States be, and he is hereby authorized to require of the executives of the several states, to take effectual measures, as soon as may be, to organize, arm and equip, according to law, and hold in readiness to march at a moment’s warning, the following proportions, respectively, of eighty thousand effective militia, officers included, to wit: From the state of Georgia, one thousand three hundred andApportionment. thirty-three; from the state of South Carolina, three thousand five hundred and fifty; from the state of North Carolina, seven thousand three hundred and thirty-one; from the State of Kentucky, one thousand five hundred and thirty-two; from the state of Virginia, eleven thousand three hundred and seventy-seven; from the state of Maryland, five thousand four hundred and eighteen; from the state of Delaware, one thousand two hundred and fifty-six; from the State of Pennsylvania, ten thousand seven hundred and sixty-eight; from the State of New Jersey, four thousand three hundred and eighteen; from the state of New York, seven thousand nine hundred and seventy-one; from the state of Vermont, two thousand one hundred and thirty-nine; from the state of Connecticut, five thousand eight hundred and eighty-one; from the state of Rhode Island, one thousand six hundred and ninety-seven; from the state of Massachusetts, eleven thousand eight hundred and eighty-five; from the state of New Hampshire, three thousand five hundred and forty-four.
+Be it enacted by the Senate and House of Representatives [Obsolete.] of the United States of America in Congress assembled, That there shallPurveyor of public supplies to be appointed. be in the department of the treasury, an officer to be denominated, “Purveyor of Public Supplies,” whose duty it shall be, under theHis duty, &c. direction and supervision of the Secretary of the Treasury, to conduct theAbolished by act of 1812, ch. 46. procuring and providing of all arms, military and naval stores, provisions, clothing, Indian goods, and generally all articles of supply, requisite for1798, ch. 85, sec. 4, 5. the service of the United States, and whose compensation shall be, a salary of two thousand dollars per annum. And all letters to and fromLetters free. the said officer shall be received and conveyed by post free of postage.
 
-[Expired.]
+[Obsolete.]
 
-President of the U. States to require of the states 80,000 effective militia.
+Purveyor of public supplies to be appointed.
 
-Apportionment.
+His duty, &c.
 
-And be it further enacted, That the detachments of militiaHow officered. aforesaid shall be officered out of the present militia officers, or others, at the option and discretion of the constitutional authority in each state respectively.
+Abolished by act of 1812, ch. 46.
 
-How officered.
+1798, ch. 85, sec. 4, 5.
 
-And be it further enacted, That the President may, if hePresident may accept certain corps as volunteers. judges expedient, authorize the executives of the several states to accept any independent corps of cavalry, artillery or infantry, as part of the detachments aforesaid, provided they shall voluntarily engage as corps in the service.
+Letters free.
 
-President may accept certain corps as volunteers.
+And be it further enacted, That the said officer shall notHis Disqualifications. directly or indirectly, be concerned, or interested, in carrying on the business of trade or commerce, or be owner in whole or in part, of any sea vessel, or purchase by himself, or another in trust for him, public lands, or any other public property, or be concerned in the purchase or disposal of any public securities of any state, or of the United States, or take, or apply to his own use, any emolument or gain, for negotiating or transacting any business in the said department, other than what shall be allowed by law; and if he shall offend against any of the prohibitions of this act, he shall upon conviction, forfeit to the United States, the penalty of three thousand dollars, and may be imprisoned for a termPenalty. not exceeding five years, and shall be removed from office, and be forever thereafter incapable of holding any office under the United States.
 
-And be it further enacted, That the said militia shall not beTime of service. compelled to serve a longer time, in any one tour, than three months THIRD CONGRESS. Sess. I. Ch. 28, 31. 1794.368Pay and allowance.after their arrival at the place of rendezvous: And that, during the time of their service, besides their pay and other allowances, which shall be the same as the troops on the military establishment of the United States, they shall receive at the rate of one dollar and sixty-six cents, for clothing, per month.
+His Disqualifications.
 
-Time of service.
+Penalty.
 
-Pay and allowance.
+And be it further enacted, That the said officer shall, beforeTo give bond. he enters on the duties of his office, give bond with sufficient sureties, to be approved by the Secretary of the Treasury, and Comptroller, in the sum of twenty thousand dollars, payable to the United States, with condition for the faithful performance of the duties of his said office; which bond shall be lodged in the office of the Comptroller.
 
-President to cause the whole of the militia to be armed, &c.
+To give bond.
 
-And be it further enacted, That the President of the United States be requested to call on the executives of the several states, to take the most effectual means, that the whole of the militia, not comprised within the foregoing requisition, be armed and equipped according to law.
-
-Limitation of this act.
-
-And be it further enacted, That this act shall continue and be in force, for the space of one year from the passing thereof, and from thence to the end of the next session of Congress, and no longer.
-
-Approved, May 9, 1794.
+Approved, February 23, 1795.
