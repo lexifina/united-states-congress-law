@@ -1,13 +1,11 @@
 ## An Act
 
-for the Relief of Thomas W. Ward, late Collector of Customs, District of Corpus Christi, Texas.
+for the Relief of the Illinois Iron and Bolt Company.
 
-July 13, 1868.
+March 3, 1869.
 
-That the proper accountingAccounts of Thomas W. Ward to be settled. officers of the treasury be, and they are hereby, authorized and directed to audit and settle the accounts of Thomas W. Ward, late collector of customs for the district of Corpus Christi, Texas, from March fifth, eighteen hundred and sixty-seven, to July thirty-first, eighteen hundred and sixty-seven, and allow him the same compensation and emoluments as if he had been legally collector of customs for said district for said period; and that the deputy-collector appointed by said Thomas W.383FORTIETH CONGRESS. Sess. II. Ch. 156, 157, 158, 159, 160. 1868. Ward, on the seventh day of March, eighteen hundred and sixty-seven,Accounts of deputy-collector at Corpus Christi to be settled. be recognized as the legal deputy-collector of said district, and the said accounting officers are authorized to settle the accounts of the said deputy in the same manner as if he had been legally appointed and all his acts were legal.
+Part of judgment to be refunded to the Illinois Iron and Bolt Company.
 
-Accounts of Thomas W. Ward to be settled.
+That the Secretary of the Treasury be, and he is hereby, authorized to examine a judgment by confession, rendered on the second day of October, eighteen hundred and sixty-five, in the circuit court of the northern district of Illinois, against the Illinois Iron and Bolt Company for five thousand and five hundred dollars, penalties for certain alleged violations of the internal revenue laws, and to refund to the said Illinois Iron and Bolt Company so much of the amount paid into the treasury of the United States, not exceeding twenty-seven hundred and fifty dollars, as upon investigation he may think it right and proper under the circumstances of the case to remit.
 
-Accounts of deputy-collector at Corpus Christi to be settled.
-
-Approved, July 13, 1868.
+Approved, March 3, 1869.
