@@ -1,13 +1,13 @@
-## An Act
+## Resolution
 
-making a further appropriation for the support of a Library.
+requesting the state of Georgia to assent to the formation of two States of the Mississippi territory.
 
-Dec. 6, 1811.
+June 17, 1812.
 
-[Obsolete.]
+Resolved by the Senate and House of Representatives of the United States of America in Congress assembled,
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That in addition to the 667TWELFTH CONGRESS. Sess. I. Ch. 4, 6, 8. 1811.668 Appropriation of one thousand dollars.balance of the former appropriations made to purchase books for the use of Congress, there shall be appropriated the sum of one thousand dollars yearly for the term of five years; to be paid out of any monies in the treasury not otherwise appropriated, and expended under the direction of a joint committee, to consist of three members of the Senate and three members of the House of Representatives, to be appointed every session of Congress, during the continuance of this appropriation.
+Legislature of Georgia requested to consent to the formation of two states in the territory of Mississippi.
 
-Appropriation of one thousand dollars.
+That the legislature of the state of Georgia be, and they are hereby requested to give their assent by law to the formation of two states of the Mississippi territory: Provided, in the opinion of Congress a division of said territory for that purpose should hereafter be expedient.
 
-Approved, December 6, 1811.
+Approved, June 17, 1812.
