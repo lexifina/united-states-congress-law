@@ -1,11 +1,13 @@
 ## An Act
 
-for the relief of John A. Webster.
+for the relief of the legal representatives of Joseph Jeans, deceased.
 
-May 20, 1826.
+March 3, 1827.
 
-Payment to him for a horse lost in the late war.
+That the proper accounting officers of the treasuryPayment for horses impressed during the late war. department pay unto the legal representatives of Joseph Jeans, deceased, out of any money in the treasury not otherwise appropriated, the sum of one hundred and seventy-five dollars, it being for two horses, taken by impressment into the public service, during the late war, and Proviso.lost while in said service: Provided, however, That whatever sum may have been paid to said Jeans, for the use of the said horses, shall be deducted from the sum above-mentioned.
 
-That there be paid to John A. Webster, out of any money in the treasury not otherwise appropriated, the sum of two hundred and forty-two dollars, being the value of a horse killed, and accoutrements lost, in battle during the late war.
+Payment for horses impressed during the late war.
 
-Approved, May 20, 1826.
+Proviso.
+
+Approved, March 3, 1827.
