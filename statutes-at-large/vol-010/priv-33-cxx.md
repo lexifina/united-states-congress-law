@@ -1,13 +1,11 @@
 ## An Act
 
-for the Relief of Robert Grignon.
+for the Relief of Rebecca Winn, Widow and Executrix of the Last Will and Testament of Timothy Winn, deceased, late a Purser in the Navy of the United States.
 
-July 27, 1854.
+Feb. 21, 1855.
 
-That the Secretary of the Robert Grignon to be paid $19,000. THIRTY-THIRD CONGRESS. Sess. I. Ch. 121, 122, 123, 124. 1854. 793Treasury be, and is, authorized and directed to pay unto Robert Grig non, out of any money in the treasury not otherwise appropriated, the sum of nineteen thousand dollars, in full satisfaction of his claims against the United States arising out of the treaty with the Menomonee tribe or nation of Indians, executed the third day of September, one thousand eight hundred and thirty-six: Provided, That before the said money Proviso—consent of the Menomonee Indians to be first given.shall be paid to the said Grignon, the consent of the said tribe of Menomonee Indians shall be obtained thereto, which consent shall be certified by the sub-agent for said tribe.
+That the accounting officers of the treasury be, and they are hereby, required to adjust the accountsAdjustment of accounts of the late Timothy Winn. of the late purser Timothy Winn, so as to allow his legal representative the sum of six hundred dollars per annum, for clerk hire during his service as purser at the Washington navy-yard, deducting therefrom whatever payments on account of clerk hire have already been made, either by allowance of the department or by judgment of the court of this district.
 
-Robert Grignon to be paid $19,000.
+Adjustment of accounts of the late Timothy Winn.
 
-Proviso—consent of the Menomonee Indians to be first given.
-
-Approved, July 27, 1854.
+Approved, February 21, 1855.
