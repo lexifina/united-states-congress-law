@@ -1,11 +1,13 @@
 ## An Act
 
-making an Appropriation for rebuilding the Stable at the President’s.
+to extend the Time allowed for the Withdrawal of certain Goods therein named from public Stores.
 
-Feb. 13, 1864.
+Dec. 22, 1864.
 
-That the sum of twelve thousand dollars,Appropriation for a stable at the President’s. or so much thereof as may be necessary, be and the same is hereby appropriated, out of any money in the treasury not otherwise appropriated, to enable the Commissioner of Public Buildings to cause the stable at the President’s to be rebuilt forthwith.
+That in computing the three Time for withdrawl of certain goods from public stores extended. 1862, ch. 163, § 21. Vol. xii. p. 559.years allowed by the twenty-first section of the act entitled “An act increasing temporarily the duties on imports, and for other purposes,” approved July fourteenth, eighteen hundred and sixty-two, for the with drawal of goods from any public store or bonded warehouse for exportation to foreign countries, or transshipment to any port of the Pacific or western coast of the United States, if such exportation or transshipment of any goods shall, either for the whole or any part of the said term of three years have been prevented by reason of any order of the President of the United States, the time during which such exportation or transshipment of such goods shall have been so prevented, as aforesaid, shall be excluded from the said computation.
 
-Appropriation for a stable at the President’s.
+Time for withdrawl of certain goods from public stores extended.
 
-Approved, February 13, 1864.
+1862, ch. 163, § 21. Vol. xii. p. 559.
+
+Approved, December 22, 1864.
