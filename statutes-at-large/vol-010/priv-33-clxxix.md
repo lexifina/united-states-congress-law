@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Henry La Reintrie.
+for the Relief of Thomas C. Ramsey, and Ananias O. Richardson, and James McLaughlin.
 
-Aug. 1, 1854.
+March 3, 1855.
 
-That the Secretary of the $593 to be paid to Henry La Reintrie, for certain services.Treasury be and he is hereby authorized and directed to pay to Henry La Reintrie, out of any money in the treasury not otherwise appropriated, the sum of five hundred and ninety-three dollars, which shall be in full satisfaction and discharge of said La Reintrie’s claim for services rendered to the United States Legation near the Government of Chili, and as bearer of despatches from that legation to Washington.
+That the pensions now received by Thomas C. Ramsey and Ananias O. Richardson, of the State ofPensions of T. C. Ramsay, A. O. Richardson and James McLaughlin increased. Tennessee, and James McLaughlin, of Virginia, be each increased eight dollars per month, so that their pensions shall each be sixteen dollars per month, instead of eight dollars each, and that the said increase shall commence on and be allowed from the nineteenth day of December, eighteen hundred and fifty-four.
 
-$593 to be paid to Henry La Reintrie, for certain services.
+Pensions of T. C. Ramsay, A. O. Richardson and James McLaughlin increased.
 
-Approved, August 1, 1854.
+Approved, March 3, 1855.
