@@ -1,15 +1,31 @@
 ## An Act
 
-concerning the District Courts of the United States in California.
+for the better Preservation of Life and Property from Vessels shipwrecked on the Coasts of the United States.
 
-Jan. 18, 1854.
+Dec. 14, 1854.
 
-That there shall be appointed by the President of the United States, by and with the advice and consent of the Senate, a district judge for the southem judicial district heretoforeJudge to be appointed for the Southern District established in the State of California ; and that the sessions of the district court at San Jose, Stockton, and Sacramento, are hereby abolished. And in case of the sickness, or other inability, of the district judge for the southern district of California to hold the terms of the district court at the places prescribed by law, or at either of them, it shall be lawful for the district judge of the northern district of California to holdSessions of court. the said sessions of the district court for the southern district, or any of them. And in case the district judge for the northern judicial district of California shall, from sickness or other cause, be unable to hold the sessionsProvision for sickness or other inability of either district judge. of the district court for the northern district of California at the times and places appointed by law, or either of them, it shall and may be lawful for the district judge for the southern district of California to hold said sessions of the district court for the northern district of California, or any or either of them.
+That the Secretary of the Treasury be, and he is hereby, authorized to establish such additional stations, Additional stations on coast of Long Island and New Jersey. Apparatus and supplies.on the coasts of Long Island and New Jersey, for affording aid to shipwrecked vessels thereon, to change the location of the existing stations, and to make such repairs and to furnish such apparatus and supplies as may, in his judgment, be best adapted to give effect to the objects of this act.
 
-Judge to be appointed for the Southern District
+Additional stations on coast of Long Island and New Jersey.
 
-Sessions of court.
+Apparatus and supplies.
 
-Provision for sickness or other inability of either district judge.
+And be it further enacted, That the Secretary of the Treasury be, and he is hereby, authorized to appoint a keeper, at a compensation Keeper at each station. Superintendent. Their powers.not exceeding two hundred dollars, at each of the stations to be established under the provisions of the first section of this act, and a superintendent, who shall also have the powers, and perform the duty of an inspector of the customs for each of the coasts therein mentioned, and to give said keepers and superintendents proper instructions relative to the duties to be required of them.
 
-Approved, January 18, 1854.
+Keeper at each station.
+
+Superintendent.
+
+Their powers.
+
+And be it further enacted, That no boat shall be purchased and Location of boats. Custody and care of boats.located at any point other than on the coasts of Long Island and New Jersey, unless the same be placed in the immediate care of an officer of the Government, or unless bond shall be given by proper individuals, living in the neighborhood, conditioned for the care and preservation of the same, and its application to the uses intended.
+
+Location of boats.
+
+Custody and care of boats.
+
+And be it further enacted, That the Secretary of the Treasury be, and he is hereby, authorized to establish stations at such light-houses Stations at light houses.as, in his judgment, he shall deem best, and the keepers of such lights shall take charge of such boats and apparatus as may be put in their charge respectively, as a part of their official duties.
+
+Stations at light houses.
+
+Approved, December 14, 1854.
