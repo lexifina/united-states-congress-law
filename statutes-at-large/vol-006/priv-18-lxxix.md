@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of David Cooper.
+for the relief of Stephen Arnold, David and George Jenks, Second.
 
-May 17, 1824.
+March 3, 1825.
 
-That there be paid to David Cooper, or his legal representative, out of any money in the treasury not otherwise appropriated,Payment to him for value of an unfinished house pulled down, &c. the sum of eighty dollars, the value of an unfinished house pulled down and converted into United States’ barracks, in the month of December, one thousand eight hundred and fourteen.
+That the proper accounting officers of the treasury settle and adjust the claim of Stephen Arnold, David and GeorgeClaim for muskets to be settled. Jenks, Second, for the manufacture of three thousand nine hundred and twenty-five muskets, manufactured for the United States, under a contract with Tench Coxe, entered into on the twenty-sixth day of October, one thousand eight hundred and eight, and to make them such further allowance as shall be equal to that allowed to others, who contracted about the same time, to manufacture arms for the United States, and who have had their accounts settled under special acts of Congress, keeping in view the quality of the arms delivered, with the additional labor bestowed, more than would have been necessary to have made muskets equal to the pattern gun, and such allowance, so made, deducting therefrom such sums, if any, as the claimants are indebted for advances, already made on said contract, (with the interest thereon from twenty-sixth day of October, one thousand eight hundred and thirteen,) shall be paid out of any money in the treasury not otherwise appropriated.
 
-Payment to him for value of an unfinished house pulled down, &c.
+Claim for muskets to be settled.
 
-Approved, May 17, 1824.
+Approved, March 3, 1825.
