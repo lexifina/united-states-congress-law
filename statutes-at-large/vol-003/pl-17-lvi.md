@@ -1,31 +1,29 @@
 ## An Act
 
-in addition to the act concerning navigation, and also to authorize the appointment of deputy collectors.
+to authorize the building of lighthouses, light vessels, and beacons, therein mentioned, and for other purposes.
 
-May 6, 1822.
+March 3, 1823.
 
-The President being satisfied that the ports of the British West India Islands or colonies have been opened, &c., he may declare the ports of the United States open, &c.
+Secretary of the Treasury empowered to contract for building lighthouses, &c. on certain sites and shoals.
 
-Act of April 18, 1818, ch. 70.
+That the Secretary of the Treasury be, and he hereby is, empowered to provide by contract, for building lighthouses, and light vessels, erecting beacons, and placing buoys, on the following sites or shoals, to wit: A lighthouse on Baker’s Island, near Mount Desert, in the state of Maine; one on Monamoy Point, in the state of Massachusetts; a lighthouse on Goat Island, in the state of Rhode Island; alight vessel, not to be under two hundred and fifty tons, on Cape Hatteras, in North Carolina; a lighthouse on Cape Romain, in the state of South Carolina; a lighthouse at or near the entrance of the harbour of Pensacola, for that part of the territory known as West Florida; a light-house near Fort Gratiot, in Michigan territory; a beacon on Hadrell’s Point, in the state of South Carolina; two light vessels to be placed in the Bay of Delaware, the one at or near the Brandywine Shoal, and the other at or near the shoal called the Upper Middle; and also, to agree for the salaries, wages, or hire, of the persons to be appointed by the President of the United States, for the Proviso.superintendence of the same: Provided, That no moneys shall be expended in erecting such lighthouses, until the jurisdiction to such portions of land as the President of the United States shall select as the sites of the same, respectively, shall be ceded to, and the property thereof vested in, the United States.
 
-Act of May 15, 1820, ch. 122.
+Proviso.
 
-That, on satisfactory evidence being given to the President of the United States that the ports in the islands or colonies in the West Indies, under the dominion of Great Britain, have been opened to the vessels of the United States, the President shall be, and hereby is, authorized to issue his proclamation, declaring that the ports of the United States shall thereafter be open to the vessels of Great Britain employed in the trade and intercourse between the United States and such islands or colonies, subject to such reciprocal rules and restrictions as the President of the United States may, by such proclamation, make and publish, any thing in the laws, entitled “An act concerning navigation,” or an act, entitled “An act supplementary to an act concerning navigation,” to the contrary notwithstanding.
+Appropriations.
 
-And be it further enacted, That, in the event of the signatureIn the event of a signature of a treaty, &c., concerning the navigation or commerce between the United States and France, the President may, &c.Act of May 15, 1820, ch. 126.1st and 2d sections of this act in force, until, &c.The 3d, 4th, of any treaty or convention concerning the navigation or commerce between the United States and France, the President of the United States be, and is hereby, authorized, should he deem the same expedient, by proclamation, to suspend, until the end of the next session of Congress, the operation of the act, entitled “An act to impose a new tonnage duty on French ships and vessels,” and for other purposes; and also to suspend, as aforesaid, all other duties on French vessels, or the goods imported in the same, which may exceed the duties on American vessels, and on similar goods imported in the same.
+And be it further enacted, That there be appropriated out of any money in the treasury not otherwise appropriated, the following sums of money, to wit: For building the lighthouse on Baker’s Island, two thousand five hundred dollars; for one on Monamoy Point, three thousand dollars; for one on Goat island, two thousand five hundred dollars; for an additional sum to complete the light vessel authorized to 1822, ch. 119.be built, by an act, entitled “An act to authorize the building lighthouses therein mentioned, and for other purposes,” passed the seventh day of May, one thousand eight hundred and twenty-two, for the state of New York, five thousand dollars; for an additional sum to complete the lighthouse on Oldfield Point, in the same state, one thousand five hundred dollars; for an additional sum to complete a tower for the light on Fort Niagara, in the same state, one thousand five hundred dollars; for placing a lantern at Fort Delaware, in the river Delaware, one thousand five hundred dollars; for completing the lighthouse on Cape May, in the state of New Jersey, a sum not exceeding five thousand seven hundred and fifty dollars; for placing a light vessel at or near Cape Hatteras shoals, a sum not exceeding twenty-five thousand dollars; for building a lighthouse on Cape Romain, ten thousand dollars; for erecting a beacon on Hadrell’s Point, one thousand five hundred dollars; for finishing the lighthouse near St. Augustine, in the territory of East Florida, the sum of five thousand dollars; for building a lighthouse at or near Pensacola, a sum not exceeding six thousand dollars; for building a lighthouse at Fort Gratiot, three thousand five hundred dollars, and for building and placing two light vessels in Delaware Bay, twenty thousand dollars.
 
-In the event of a signature of a treaty, &c., concerning the navigation or commerce between the United States and France, the President may, &c.
+1822, ch. 119.
 
-Act of May 15, 1820, ch. 126.
+And be it further enacted, That the President of the United SEVENTEENTH CONGRESS. Sess. II. Ch. 57, 58. 1823. 781 States be, and he is hereby, authorized to cause such an examinationPresident to cause an examination and survey to be made of the obstruction between the harbour of Gloucester, and that of Squam, in Mass.Appropriation. and survey to be made of the obstruction between the harbour of Gloucester and the harbour of Squam, in the state of Massachusetts, as may be requisite to ascertain the expediency of removing such obstruction; and the President is hereby authorized to cause such obstruction to be removed, by contract or otherwise, under the direction of the collector of the district of Gloucester, if, from the report of persons he may appoint to examine and survey the same, he shall deem it expedient; and a sum, not exceeding six thousand dollars, is hereby appropriated for that purpose, to be paid out of any money in the treasury not otherwise appropriated.
 
-1st and 2d sections of this act in force, until, &c.
+President to cause an examination and survey to be made of the obstruction between the harbour of Gloucester, and that of Squam, in Mass.
 
-The 3d, 4th,
+Appropriation.
 
-And be it further enacted, That the aforesaid first and second sections of this act shall continue in force to the end of the next session of Congress, and no longer.
+And be it further enacted, by the authority aforesaid, That theAppropriation for examination and survey of Port Presque Isle. sum of one hundred and fifty dollars be, and the same is hereby, appropriated, to be paid out of any money in the treasury, not otherwise appropriated, to enable the President of the United States, to cause the entrance of the harbour of the Port of Presque Isle, in Pennsylvania, to be examined and surveyed by one of the Topographical Engineers of the United States, whose duty it shall be to make a probable estimate of the expense of removing the obstructions, and report on the best manner of removing them, and the effect of such removal on the channel in future.
 
-And be it further enacted, That the third, fourth, and seventh sections of the act passed the third day of March, one thousand eight682SEVENTEENTH CONGRESS. Sess. I. Chs. 57, 58. 1822. and 7th sections of the act of March 3, 1817, ch. 109, continuing in force an act, &c. revived and made perpetual.hundred and seventeen, entitled “An act to continue in force an act further to provide for the collection of duties on imports and tonnage, passed the third day of March, one thousand eight hundred and fifteen, and for other purposes,” be, and the same are hereby, revived and made perpetual.
+Appropriation for examination and survey of Port Presque Isle.
 
-and 7th sections of the act of March 3, 1817, ch. 109, continuing in force an act, &c. revived and made perpetual.
-
-Approved, May 6, 1822.
+Approved, March 3, 1823.
