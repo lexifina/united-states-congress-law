@@ -1,37 +1,19 @@
 ## An Act
 
-to provide for the employment of an additional naval force.
+to exempt Swedish and Norwegian vessels, and the merchandise imported therein, from the payment of discriminating duties of tonnage and impost, for a limited time, and for other purposes.(a)(a) See notes to the act of Jan. 7, 1824, ch. 4.
 
-April 5, 1826.
+Feb. 22, 1827.
 
-[Obsolete.]
+Act of April 20, 1818, ch. 110.
 
-Sums respectively appropriated for the navy, for 1826.
+Act of March 3, 1619, ch. 75.
 
-That the following sums be, and they are hereby, respectively appropriated, for defraying the expenses of the navy for the year one thousand eight hundred and twenty-six, in addition to the sums heretofore appropriated by law for that object, that is to say:
+Norwegian vessels, after the date of this act, until the termination of the next session of Congress, to be exempt from the payment of discriminating duties of tonnage and impost.
 
-Pay and subsistence of petty officers and seamen, &c.For pay and subsistence of petty officers, and for pay of seamen, other than those at navy yards, shore stations, and in ordinary, sixty-six thousand eight hundred and ninety-seven dollars.
+That, from and after the date of this act, until the termination of the next session of Congress, vessels truly and wholly belonging to the subjects of the king of Sweden and Norway, arriving in the United States, in ballast or with cargoes, shall be exempted from the payment of any other or higher duties or charges whatsoever, than vessels of the United States are required to pay under like circumstances; that merchandise, the produce and manufacture of the territories of the king of Sweden and Norway, imported in Swedish or Norwegian vessels, shall not be subjected to any other or higher duties than are levied on the same kinds of merchandise when imported in American vessels; and that the exemption or privilege allowed by this act shall extend to vessels arriving, and merchandise imported, from the Swedish colony of St. Barthelemy: Provided, That the owners of vessels, arriving from said colony in the United States, shall be inhabitants of that colony, and there established and naturalized, and shall have caused their vessels to be there naturalized.
 
-Pay and subsistence of petty officers and seamen, &c.
+Secretary of the Treasury directed to cause to be repaid all alien or discriminating duties of tonnage or impost, received on such vessels since the 25th Sept. last.
 
-Provisions.For provisions, forty-three thousand eight hundred and sixty-eight dollars.
+And be it further enacted, That the Secretary of the Treasury be, and he is hereby, directed to cause to be repaid or remitted, all alien or discriminating duties of tonnage or impost, which since the twenty-fifth of September last may have been paid, or secured to be paid, on vessels of the description mentioned in the first section of this act, or on merchandise imported in such vessels; for the purpose of which repayment, any money in the treasury not otherwise appropriated, is hereby appropriated.
 
-Provisions.
-
-Medicines, &c.For medicines and hospital stores, four thousand dollars.
-
-Medicines, &c.
-
-Repairs, &c. of vessels.For repairs, and wear and tear of vessels, ninety thousand dollars.
-
-Repairs, &c. of vessels.
-
-To be paid from the treasury.
-
-Proviso.
-
-And be it further enacted, That the several appropriations hereby made, shall be paid out of any money in the treasury not otherwise appropriated: Provided, however, That no money appropriated, by this act, shall be paid to any person for his compensation, who is in arrears to the United States, until such person shall have accounted for, and paid into the treasury, all sums for which he may be liable: Provided, further,Proviso. That nothing in this section contained shall extend to balances arising solely from the depreciation of treasury notes received by such person to be expended in the public service, but in all cases where the pay or salary of any person is withheld in pursuance of this act, it shall be the duty of the accounting officer, if demanded by the party, his agent or attorney, to report forthwith, to the agent of the Treasury Department, the balance due; and it shall be the duty of the said agent, within sixty days thereafter, to order suit to be commenced against such delinquent and his sureties.
-
-Proviso.
-
-Approved, April 5, 1826.
+Approved, February 22, 1827.
