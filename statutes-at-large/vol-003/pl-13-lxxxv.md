@@ -1,21 +1,27 @@
 ## An Act
 
-supplemental to an act, entitled “An act for ascertaining the titles and claims to lands in that part of Louisiana which lies east of the river Mississippi and island of New Orleans.”
+to repeal certain acts therein mentioned.
 
-April 18, 1814.
+March 3, 1815.
 
-See act of April 25, 1812, ch. 67.
+Repeal of all acts and parts of acts which prohibit the entrance of foreign vessels into the waters of the United States.
 
-Time extended for filing claims.
+Act of July 6, 1812, ch. 129.
 
-That the time for delivering notices and the evidences of claims to lands as required by the act to which this is a supplement, be, and the same hereby is extended until the first day of September next.
+Repealed.
 
-And be it further enacted, That it shall be the duty of theCommissioners to receive and report the evidences of claims to Commissioner of General Land- Office. Commissioners appointed under the act aforesaid, to receive such evidences as to them may be offered in support of any claims which may not be embraced by said act, and to report the same, together with those referred to in the first section of this act, on or before the first day of November next, to the Commissioner of the General Land Office, to be by him laid before Congress at their next session.
+Act of Aug. 2, 1813, ch. 57.
 
-Commissioners to receive and report the evidences of claims to Commissioner of General Land- Office.
+Repealed.
 
-And be it further enacted, That the commissioner for the districtCommissioner for district east of Pearl river and west of Perdido to receive evidences and make report. east of Pearl river and west of the Perdido be, and he is hereby authorized and required to receive and make report as aforesaid on all claims to lands lying east of the river Tombigbee.
+That all acts or parts of acts, which prohibit the entrance of the vessels of any foreign nation into the harbours or waters under the jurisdiction of the United States be, and the same are hereby repealed.
 
-Commissioner for district east of Pearl river and west of Perdido to receive evidences and make report.
+And be it further enacted, That the “Act to prohibit American vessels from proceeding to, or trading with, the enemies of the United States, and for other purposes,” passed the sixth day of July, eighteen hundred and twelve, be, and the same is hereby repealed.
 
-Approved, April 18, 1814.
+And be it further enacted, That the “Act to prohibit the use of licenses or passes, granted by the authority of the government of the United Kingdom of Great Britain and Ireland,” passed the second day of August, eighteen hundred and thirteen, be, and the same is hereby repealed.
+
+Penalties to be recovered as if acts had not been repealed.
+
+And be it further enacted, That all penalties and forfeitures which have been incurred by virtue of the acts or parts of acts hereby repealed, shall be recovered and distributed in like manner as if the same had continued in full force.
+
+Approved, March 3, 1815.
