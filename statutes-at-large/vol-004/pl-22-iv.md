@@ -1,15 +1,11 @@
-## Resolution
+## A Resolution
 
-transferring certain duties, relating to pensions, from the Treasury to the War Department.
+authorizing the Secretary of War to correct certain mistakes.
 
-June 28, 1832.
+March 2, 1833.
 
 Resolved by the Senate and House of Representatives of the United States of America, in Congress assembled,
 
-Duties transferred from the Secretary of the Treasury to the Secretary of War.
+That if it shall be made satisfactorily to appear to the Secretary of War, that in the treaties concluded in one thousand eight hundred and thirty-two, with the Pattawatamie Indians, in the state of Indiana, that in the proper schedules accompanying the same, mistakes were made in writing the names of persons to whom payments were to be made, such mistakes may be corrected and the payments made accordingly.
 
-Act of June 7, 1832, ch. 126.
-
-That all the duties which devolve upon the Secretary of the Treasury by virtue of an act, approved the seventh of June, one thousand eight hundred and thirty-two, entitled “An act supplementary to the act for the relief of certain surviving officers and soldiers of the army of the revolution,” be, and the same are hereby, transferred to the Secretary of War.
-
-Approved, June 28, 1832.
+Approved, March 2, 1833.
