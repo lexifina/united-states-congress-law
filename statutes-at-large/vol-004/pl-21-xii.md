@@ -1,19 +1,21 @@
 ## An Act
 
-in addition to the act, entitled “An act to amend the judicial system of the United States.”(a)(a) See notes to act of March 3, 1837, ch. 34.
+further supplemental to the act entitled “An act making further provision for settling the claims to land, in the territory of Missouri,” passed the thirteenth day of June, one thousand eight hundred and twelve.(a)(a) See notes of decisions of the Supreme Court on land titles in Missouri, vol. ii, pp. 748, 812. Notes of acts passed relative to lands in Missouri, vol. ii, p. 812.
 
-Jan. 21, 1829.
+See notes of decisions of the Supreme Court on land titles in Missouri, vol. ii, pp. 748, 812.
 
-Act of April 29, 1802, ch. 31.
+Notes of acts passed relative to lands in Missouri, vol. ii, p. 812.
 
-Authority to adjourn the Supreme Court from day to day, in case of nonattendance of quorum, extended.
+Jan. 27, 1831.
 
-Court not to be adjourned, &c.
+Act of June 13, 1812, ch. 99.
 
-After quorum once formed and subsequent non-attendance of quorum, authority given to adjourn, &c.
+The United States to relinquish certain rights.
 
-That if, at any session of the Supreme Court, four justices thereof shall not attend on the day appointed for holding said session, such justice or justices as may attend shall have authority to adjourn said court from day to day, for twenty days after the time appointed for the commencement of said session, unless four justices shall sooner attend; and the business of said court shall not, in such case, be continued over to the next stated session thereof, until the expiration of said twenty days, instead of the ten days now limited by law.
+That the United States do hereby relinquish to the inhabitants of the several towns or villages of Portage des Sioux, Saint Charles, Saint Louis, Saint Ferdinand, Villa a Robert, Carondelet, Saint Genevieve, New Madrid, New Bourbon, and Little Prairie, in the state of Missouri, all the right, title, and interest of the United States in and to the town or village lots, out lots, common field lots, and commons in, adjoining and belonging to, the said towns or villages, confirmed to them respectively, by the first section of the act of Congress, entitled “An act making further provision for settling the claims to land in the territory of Missouri,” passed the thirteenth day of June, one thousand eight hundred and twelve, to be held by the inhabitants of the said towns and villages, in full property, according to their several rights therein, to be regulated or disposed of for the use of the inhabitants, according to the laws of the state of Missouri.
 
-And be it further enacted, That if it shall so happen, during any term of the said Supreme Court, after four of the judges shall have assembled, that, on any day, less than the number of four shall assemble, the judge or judges so assembling shall have authority to adjourn said court from day to day until a quorum shall attend, and, when expedient and proper, may adjourn the same without day.
+And be it further enacted, That the United States do herebyUnited States to relinquish all right, &c. in Missouri. relinquish all their right, title, and interest, in and to the town and village lots, out lots, and common field lots, in the state of Missouri, reserved for the support of schools, in the respective towns and villages aforesaid, by the second section of the above-recited act of Congress; and that the same shall be sold or disposed of, or regulated for the said purposes, in such manner, as may be directed by the legislature of said state.
 
-Approved, January 21, 1829.
+United States to relinquish all right, &c. in Missouri.
+
+Approved, January 27, 1831.
