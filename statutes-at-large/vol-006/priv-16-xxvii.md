@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of John McDonell.
+for the relief of Catharine Myott.
 
-Feb. 17, 1836.
+March 2, 1837.
 
-That the Secretary of the Treasury pay to John McDonell, assignee of a claim of Pierre Le Blanc, out of any money inPayment for forage, fuel, &c. necessarily taken. the treasury not otherwise appropriated, the sum of three hundred and eighty dollars and twenty-five cents, for forage, fuel, provisions, and other articles, necessarily taken and used by a corps of mounted Kentucky volunteers, under the command of Col. R. M. Johnson, the property of said Pierre Le Blanc, and which were taken by order of said Johnson, at the river Ecorces, on his march into Canada, in the fall of the year eighteen hundred and thirteen.
+That the proper officers be, and they are hereby, authorized to cause the east half of section fourteen, in township forty-fourA half section of land to be set apart for her. north, range one east, third principal meridian, in the state of Illinois, to be set apart and designated for Catharine Myott, as part of the reservation to which she is entitled under the provision of the treaty made at Prairie du Chien on the first day of August, eighteen hundred and twenty-nine.
 
-Payment for forage, fuel, &c. necessarily taken.
+A half section of land to be set apart for her.
 
-Approved, February 17, 1836.
+Approved, March 2, 1837.
