@@ -1,13 +1,13 @@
 ## An Act
 
-granting a tract of land to William Conner and wife and to their children.
+for the relief of John B. Hogan.
 
-May 7, 1822.
+March 3, 1823.
 
-That William Conner be, and he is hereby, authorizedEmpowered to enter, without payment, 640 acres, to include his improvements.Patent to issue. and empowered to enter, with the register of the land office at Brookville, without payment, six hundred and forty acres of land, to include his improvements, at a place called the Delaware Towns, in the state of Indiana, which shall be bounded by sectional and divisional lines: and a patent shall issue for the same to the said William Conner and his wife, an Indian woman of the Delaware tribe, for and during the natural lives of the said William Conner and wife, jointly, and to the survivor of them during the natural life of such survivor, and to SEVENTEENTH CONGRESS. Sess. I. Ch. 77, 78, 79, 80, 81. 1822. 271 their children and legal representatives of any deceased child or children, as tenants in common, the representatives of any deceased child taking, together, such portion of the land as such child would have been entitled to if he or she had survived the said William Conner and his said wife, and the said land to be vested in the said children and their lawful heirs in fee simple.
+That the Secretary of the Treasury be, and he is 1824, ch. 40.Proceedings against John B. Hogan to be stayed.hereby, required, with the assent of the surety of John B. Hogan, to stay all further proceedings in any suit or suits, commenced in the District Court of the United States for the District of Alabama, against John B. Hogan, late a paymaster in the service of the United States, and his surety, until the end of the next session of Congress, and until the final adjustment of the claims of the officers and volunteers engaged in the late campaign against the Seminole Indians, for horses and other property lost.
 
-Empowered to enter, without payment, 640 acres, to include his improvements.
+1824, ch. 40.
 
-Patent to issue.
+Proceedings against John B. Hogan to be stayed.
 
-Approved, May 7, 1822.
+Approved, March 3, 1823.
