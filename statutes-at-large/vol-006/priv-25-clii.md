@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Simeon Smith of the state of New Hampshire.
+for the relief of the widow and other heirs at law of Alexander Hamilton, deceased.
 
-June 28, 1838.
+March 3, 1839.
 
-That the Secretary of War be and he is herebyTo be placed on pension roll. directed to place the name of Simeon Smith, of the state of New Hampshire, on the revolutionary pension roll, and to allow him a pension of twenty dollars per annum during life, and to commence on the fourth day of March, one thousand eight hundred and thirty-one.
+That the Secretary of War cause to be issuedA bounty land warrant to be issued. to Elizabeth Hamilton widow, and the other heirs at law of Alexander Hamilton, who was a lieutenant-colonel in the revolutionary army, a bounty land warrant for four hundred and fifty acres of land, in lieu of a warrant for a like quantity issued in the name of said widow and heirs the thirtieth day of July, eighteen hundred and thirteen, and numbered six hundred and twenty-two; and which said last-mentioned warrant never has been surrendered to the General Land Office for the purpose of being satisfied, but is represented to have been lost or mislaid.
 
-To be placed on pension roll.
+A bounty land warrant to be issued.
 
-Approved, June 28, 1838.
+Approved, March 3, 1839.
