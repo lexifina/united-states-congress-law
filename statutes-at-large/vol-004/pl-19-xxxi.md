@@ -1,25 +1,43 @@
 ## An Act
 
-to authorize the President of the United States to run and mark a line dividing the territory of Florida from the state of Georgia.
+malting appropriations for the erection and completion of certain barracks, store-houses, and hospitals, and for other purposes.
 
-May 4, 1826.
+March 2, 1827.
 
-The President of the United States to cause to be run and marked, the line dividing the territory of Florida from the state of Georgia.
+[Obsolete.]
 
-A commissioner to be appointed.
+Sums appropriated.
 
-Proviso.
+That the following sums be, and the same are hereby, appropriated, to wit:
 
-That the President of the United States of America be, and he is hereby, authorized, in conjunction with the constituted authorities of the state of Georgia, to cause to be run and distinctly marked the line dividing the territory of Florida, from the state of Georgia, from the junction of the rivers Chatahoochie and Flint, to the head of St. Alary’s river: and for that purpose he is hereby authorized to appoint a commissioner, or surveyor, or both, as in his opinion may be necessary: Provided, That the line so to be run and marked, shall be run straight from the junction of said rivers Chatahoochie and Flint, to the point designated as the head of St. Mary’s river, by the commissioners appointed under the third article of the treaty of friendship, limits, and navigation, between the United States of America and the King of Spain, made at San. Lorenzo el Real, on the seven and twentieth day of October, one thousand seven hundred and ninety-five: And provided, also, That the compensation to be allowed to theCompensation. person or persons, so to be appointed by the President of the United States, shall not exceed in amount the compensation allowed by the government of Georgia to the person or persons appointed on its part, for the same object.
+For the completion of barracks, store-houses, and hospital, at the MilitaryFor completion of military barracks, &c. Cantonment, near St. Louis, twenty thousand dollars.
 
-Compensation.
+For completion of military barracks, &c.
 
-And be it further enacted, That the person or persons, so toTwo fair drafts or maps to be made and certified, &c. be appointed by the President of the United States, with such as have been or shall be appointed for the same purpose, on the part of the state of Georgia, after they, in conjunction, shall have run and distinctly marked said line, shall make two fair drafts, or maps thereof, both of 158 NINETEENTH CONGRESS. Sess. I. Ch. 32, 33, 34. 1826. which shall be certified by them, and one of which shall be deposited in the office of the Secretary of State for the United States, and the other delivered to the governor of Georgia.
+For the completion of quarters, barracks, and hospital, at fort St.For completion of military quarters, &c. Philip, twelve thousand dollars.
 
-Two fair drafts or maps to be made and certified, &c.
+For completion of military quarters, &c.
 
-Appropriation.
+For the erection of new barracks and hospital at Michilimackinac, sixBarracks, &c., at Michilimackinac. thousand dollars.
 
-And be it further enacted, That, for the purpose of carrying this act into execution, the sum of five thousand dollars be, and hereby is, appropriated, to be paid out of any money in the treasury not otherwise appropriated.
+Barracks, &c., at Michilimackinac.
 
-Approved, May 4, 1826.
+For the erection of a wharf at fort Wolcott, Rhode Island, five hundredWharf at fort Wolcott. dollars.
+
+Wharf at fort Wolcott.
+
+For the purchase of a house and lot of land at Eastport, Maine, requiredHouse, &c. at Eastport, Maine. for the use of the garrison at that post, eighteen hundred dollars.
+
+House, &c. at Eastport, Maine.
+
+For the purchase of lots adjoining the barracks at St. Augustine, Florida,Barracks at St. Augustine. six hundred dollars.
+
+Barracks at St. Augustine.
+
+For the completion of the barracks at Savannah, fourteen thousandBarracks at Savannah. four hundred and fifty-two dollars and fifty-one cents.
+
+Barracks at Savannah.
+
+And be it further enacted, That the several sums hereby appropriated shall be paid out of any money in the treasury not otherwise appropriated.
+
+Approved, March 2, 1827.
