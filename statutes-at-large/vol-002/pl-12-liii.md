@@ -1,13 +1,15 @@
 ## An Act
 
-in addition to the act entituled “An act to raise an additional military force,” passed January the eleventh, one thousand eight hundred and twelve.
+to revive and continue in force “An act declaring the consent of Congress to an act of the State of Georgia, passed the twelfth day of December, one thousand eight hundred and four, establishing the fees of the harbor master and health officer of the ports of Savannah and St. Marys.”
 
-April 8, 1812.
+March 3, 1813.
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That the President of the United States be, and he hereby is empowered to cause to be enlisted for the term of eighteen months, unless sooner discharged, such part of the light dragoons, artillery and infantry, authorized by the act, entituled Act of Jan. 11, 1812, ch. 14.“An act to raise an additional military force,” as he may deem expedient: Provided, the whole number, so to be enlisted for eighteen months, shall not exceed fifteen thousand, any thing in the said recited act to the contrary notwithstanding.
+[Obsolete.]
 
-Act of Jan. 11, 1812, ch. 14.
+Act of March 2, 1811, ch. 36.
 
-And be it further enacted, That the non-commissioned officers, musicians and privates, so to be enlisted, shall be entitled to the bounty of sixteen dollars, and the same pay, clothing and rations, the same provisions for wounds or disabilities, and to all other allowances (the bounty in land excepted) provided .by the said before recited act, for the non-commissioned officers, musicians and privates, who may be raised under the same, and shall he held to perform the same duties, and be subject to the same rules and regulations.
+That the act of Congress, passed the second day of March, one thousand eight hundred and eleven, entitled “An act declaring the consent of Congress to an act of the state of Georgia, passed the twelfth day of December,one thousand eight hundred and four, establishing the fees of the harbor master and health officer of the ports of Savannah and St. Marys,” be, and the same is hereby Act continued until March 3, 1815.revived and continued in force for one year, and from thence to the end of the next session of Congress, and no longer.
 
-Approved, April 8, 1812.
+Act continued until March 3, 1815.
+
+Approved, March 3, 1813.
