@@ -1,13 +1,13 @@
 ## An Act
 
-for the relief of Richard Cravat, Hardy Perry, and Beley Cheney.
+for the relief of Isaac Lilley.
 
-July 5, 1838.
+March 3, 1839.
 
-That the Register and Receiver of the LandLand certificates to issue. Office at St. Stephens, Alabama, be, and they are hereby, authorized and required to issue to Richard Cravat, Hardy Perry and Beley Cheney, each, a certificate for the quantity of land to which said individuals were, respectively, found to be entitled under the provisions of “An act for the relief of John McGrew, Richard Cravat, Hardy Perry,Act of May 8, 1820, ch. 74. and Beley Cheney,” approved on the eighth of May, eighteen hundred and twenty; the land to which said Cravat, Perry, and Cheney were entitled having been sold by the United States, according to the several reports of said register and receiver, dated September twenty-ninth, eighteen hundred and thirty-six; and said certificates shall authorize the said Richard Cravat, Hardy Perry, and Beley Cheney, respectively, to enter a like quantity of public land, subject to private entry,in any land office in the said state of Alabama, free from charge.
+That the Secretary of the Treasury be, and he is hereby, directed to pay, out of any money in the treasury not otherwisePayment to him of amount which accrued to U. S. by a certain forfeiture.1817, ch. 22. appropriated, to Isaac Lilley, of the state of Maine, the sum of four hundred and eighty-five dollars and twenty-eight cents; that being the amount which accrued to the United States from the forfeiture of the brigantine Planter, the property of the said Isaac Lilley, which was incurred by a violation of “An act making reservation of certain public lands to supply timber for naval purposes,” without wilful negligence or any intention of fraud on the part of the said Lilley or of the master of said vessel.
 
-Land certificates to issue.
+Payment to him of amount which accrued to U. S. by a certain forfeiture.
 
-Act of May 8, 1820, ch. 74.
+1817, ch. 22.
 
-Approved, July 5, 1838.
+Approved, March 3, 1839.
