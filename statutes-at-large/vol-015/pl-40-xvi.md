@@ -1,23 +1,13 @@
 ## An Act
 
-extending the Time for the Completion of the Dubuque and Sioux City Railroad.
+in Relation to the Appointment of Midshipmen from the lately reconstructed States.
 
-March 2, 1868.
+Jan. 30, 1869.
 
-Time for completing the Dubuque & Sioux City railroad extended. That the time for completing a line of railroad from Dubuque to Sioux City, in the State of Iowa, for the construction of which lands were granted in alternate sections to said State by act entitled “An act making a grant of lands to the State of 1856, ch. 28. Vol. xi. p. 9.Iowa in alternate sections to aid in the construction of railroads in said 1864, ch. 103. Vol. xiii. p. 95.State,” approved May fifteenth, eighteen hundred and fifty-six, be, and the same is, extended until the first day of January, eighteen hundred and seventy-two, subject to the reverter mentioned in said act at the expiration Route of road.of the time herein limited: Provided, [That] said road shall be constructed on the most practical route by way of Webster City and Fort Dodge to Sioux City, which route shall be at all points within the limits Rate of completion.of said land grant, and the same shall be completed to Fort Dodge on or before the first day of July, eighteen hundred and sixty-nine, and there Road to be one line.after at the rate of not less than forty miles each year; and the said road shall be constructed, operated, and maintained as one continuous and unbroken Limitation to disposal of lands.line of road from Dubuque to Sioux City; and no lands shall be disposed of, or patented, or certified for said purposes more than forty miles in advance of the point to which said road may be constructed from time to time.
+That the Secretary of the Navy Appointment of midshipmen to the United States Naval Academy.be, and he hereby is, authorized and directed to make the appointment of midshipmen to the United States Naval Academy, on or before the fourth day of March next, from any State in which the election of members of the House of Representatives to the Forty-first Congress does not by law take place previous to the first day of July, eighteen hundred and sixty-nine, upon the nomination of the members of the House of Representatives from such States in the present Congress: Provided, That no such Proviso.appointment shall be made from any State not by law entitled to the appointment of midshipmen in the year eighteen hundred and sixty-nine.
 
-Time for completing the Dubuque & Sioux City railroad extended.
+Appointment of midshipmen to the United States Naval Academy.
 
-1856, ch. 28. Vol. xi. p. 9.
+Proviso.
 
-1864, ch. 103. Vol. xiii. p. 95.
-
-Route of road.
-
-Rate of completion.
-
-Road to be one line.
-
-Limitation to disposal of lands.
-
-Approved, March 2, 1868.
+Approved, January 30, 1869.
