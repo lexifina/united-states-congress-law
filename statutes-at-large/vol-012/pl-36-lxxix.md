@@ -1,15 +1,15 @@
 ## An Act
 
-for the Relief of certain Settlers in the State of Iowa.
+donating to the States of Minnesota and Oregon certain Lands reserved by Congress for the Territories of Minnesota and Oregon for University Purposes.
 
-June 7, 1860.
+March 2, 1861.
 
-That the east half of section eight, section seventeen, and the east half of section eighteen, and section thirty-three, section thirty-four, the southwest quarter of section twenty-seven and the southeast quarter of section twenty-eight, in township Lands heretofore reserved for Fort Atkinson and an Indian agency, made subject to the or ordinary disposition of the public funds. 1841, ch. 16. Vol. v. p. 453.ninety-six north, of range nine west, in the State of Iowa, formerly reserved for Fort Atkinson and an Indian agency, and since released and abandoned, as being no longer needed for public uses, shall be and the same are hereby declared to be, subject to the ordinary disposition of the public lands, in the same manner and on the same conditions as are provided by law, and that such persons as may have settled thereon prior to the passage of this act, and who would have been entitled to the right of preemption under the act of September four, eighteen hundred and forty-one, had the reservation not been made, shall be entitled to preempt their claims in accordance with the provisions of said act, by making proof, payment, and entry at the proper district office, within twelve months after its Proviso.approval: Provided, That if two or more of such persons were actually residing upon the same quarter quarter section, or any smaller legal subdivision, at the date of the abandonment of said reservation, the same may be entered by them jointly: Provided further, That no declaratory statement shall be required of said settlers.
+That the lands reserved for the Grants to Minnesota and Oregon for university. 1851, ch. 10. Vol. ix. p. 668.use of a university in the Territories of Minnesota and Oregon under section second of an act of Congress passed February nineteenth, one thousand eight hundred and fifty-one, entitled “An act to authorize the legislative assemblies of the Territories of Oregon and Minnesota to take charge of the school lands in said Territories, and for other purposes,” be hereby donated to the States of Minnesota and Oregon for the use of said university.
 
-Lands heretofore reserved for Fort Atkinson and an Indian agency, made subject to the or ordinary disposition of the public funds.
+Grants to Minnesota and Oregon for university.
 
-1841, ch. 16. Vol. v. p. 453.
+1851, ch. 10.
 
-Proviso.
+Vol. ix. p. 668.
 
-Approved, June 7, 1860.
+Approved, March 2, 1861.
