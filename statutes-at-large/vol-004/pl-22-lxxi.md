@@ -1,37 +1,17 @@
 ## An Act
 
-making appropriations in conformity with the stipulations of certain Indian treaties.
+for the construction of a road from the Mississippi river to William Strong’s, on the St. Francis river, in the territory of Arkansas.
 
-April 20, 1832.
+March 2, 1833.
 
-[Obsolete.]
+Appropriation for construction of road in Arkansas.
 
-Appropriations for payment of annuities, &c., to certain Indian tribes.
+That the sum of one hundred thousand dollars be, and the same is hereby, appropriated, out of any money in the treasury not otherwise appropriated, for the purpose of enabling the President of the United States to cause to be permanently constructed, Route.a road in the territory of Arkansas, from a point opposite to Memphis, to the house of William Strong, on the St. Francis river, or towards such other point on the same as the engineer appointed to report thereupon may recommend, for the purpose of establishing a constant communication from the point above named, towards Little Rock, in the said Proviso.territory: Provided, That the said sum be expended under the direction of such military engineer as the President may appoint: And Proviso.provided, also, That no part of the said sum of money shall be expended until a careful survey and estimate shall have been made of the cost of the road by a competent engineer, and that the said survey and estimate shall have been previously submitted to, and approved by, the Secretary of War, and the President of the United States.
 
-That the sum of thirty-nine thousand and seventy-five dollars be appropriated, to be paid out of any money in the treasury not otherwise appropriated, to be applied for the service of the year one thousand eight hundred and thirty-one, to the several following objects specifically, namely:
+Route.
 
-For payment of the permanent annuity to the Chippewa, Ottawa, and Pattawatamie Indians, for the year one thousand eight hundred and thirty-one, sixteen thousand dollars.
+Proviso.
 
-For the expense of salt for the same tribes, according to the treaty with them, one hundred and twenty-five dollars.
+Proviso.
 
-For payment of the annuity to the Winnebago Indians, eighteen thousand dollars.
-
-For tobacco and salt for the same tribe, four hundred and twenty-five dollars.
-
-For the support of blacksmiths’ shops, iron, and steel, three thousand dollars.
-
-For the purchase of oxen, cart, and services of a man, at the portage of Ouisconson and Fox river, according to treaty, three hundred and sixty-five dollars.
-
-For the transportation and other expenses of the annuities aforesaid, one thousand one hundred and sixty dollars.
-
-And be it further enacted, That there be further appropriated, to be paid out of any money not otherwise appropriated, the following sums, namely:
-
-For the payment of the missionary property, held by the Baptist denomination,Payment of missionary property. at the St. Joseph’s of Lake Michigan, as valued by agents appointed for that purpose in pursuance of the fifth article of the treaty of St. Joseph’s, of twentieth September, one thousand eight hundred and twenty-eight, five thousand seven hundred and twenty-one dollars and fifty cents.
-
-Payment of missionary property.
-
-Payment of the claims of the Cherokees for improvements.For payment of the claims of the Cherokees, for improvements abandoned under the treaty of eighth July, one thousand eight hundred and seventeen, and the convention of twenty-seventh February, one thousand eight hundred and nineteen, four thousand five hundred and sixty-eight dollars.
-
-Payment of the claims of the Cherokees for improvements.
-
-Approved, April 20, 1832.
+Approved, March 2, 1833.
