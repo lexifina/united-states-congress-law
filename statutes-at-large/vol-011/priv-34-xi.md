@@ -1,11 +1,13 @@
 ## An Act
 
-for the Relief of Calvin Hall, Assignee of William Jones.
+for the Relief of the surviving Children of Sarah Crandall, deceased
 
-August 23, 1856.
+Jan. 16, 1857.
 
-That Secretary of the Treasury pay to Calvin Hall, assignee of William Jones, such a sum of Payment to Calvin Hall, assignee of Wm. Jones.money as shall equal the value of three hundred and two sheep belonging to said Jones, and which were improperly seized and sold by the government officers, in the year eighteen hundred and fifty-one, for an alleged nonpayment of duties.
+That the Secretary of the Interior be and he is hereby directed to pay to the surviving children of Payment to surviving children of Sarah Crandall.Sarah Crandall, deceased, the sum of ninety-six dollars per annum, from the first day of January, eighteen hundred and forty-eight, to the date of her death, being the amount she would have received per annum, under a special act for her relief approved July twenty-four, eighteen hundred 1854, ch. 128.and fifty-four, had she survived.
 
-Payment to Calvin Hall, assignee of Wm. Jones.
+Payment to surviving children of Sarah Crandall.
 
-Approved, August 23, 1856.
+1854, ch. 128.
+
+Approved, January 16, 1857.
