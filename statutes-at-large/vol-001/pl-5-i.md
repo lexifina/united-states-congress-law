@@ -1,19 +1,15 @@
 ## An Act
 
-to prevent citizens of the United States from Privateering against nations in amity with, or against citizens of the United States.
+to postpone, for a limited time, the commencement of the duties imposed by the act intituled “An act laying duties on stamped vellum, parchment and paper.”
 
-June 14, 1797.
+Dec. 15, 1797.
 
-Repealed by Act of April 20, 1818, ch. 83, sec. 12.
+[Obsolete.]
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,Citizens fitting out ships, or concerned therein, how punished and fined. That if any citizen or citizens of the United States shall, without the limits of the same, fit out and arm, or attempt to fit out and arm, or procure to be fitted out and armed, or shall knowingly aid or be concerned in the furnishing, fitting out or arming any private ship or vessel of war, with 1794, ch. 50.intent that such ship or vessel shall be employed to cruise or commit hostilities, upon the subjects, citizens or property of any prince or state with whom the United States are at peace, or upon the citizens of the United States, or their property, or shall take the command of, or enter on board of any such ship or vessel for the intent aforesaid, or shall purchase an interest in any vessel so fitted out and armed, with a view to share in the profits thereof, such person or persons so offending shall, on conviction thereof, be adjudged guilty of a high misdemeanor, and shall be punished by a fine not exceeding ten thousand dollars, and imprisonment not exceeding ten years: And the trial for such offence, if committed without the limits of the United States, shall be in the district where the offender shall be apprehended or first brought.
+July 6, 1797, ch. 11.
 
-Citizens fitting out ships, or concerned therein, how punished and fined.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,Commencement of the duties postponed until after 30th June, 1798. That so much of the act, intituled “An act laying duties on stamped vellum, parchment and paper,” as directs that the duties imposed by that act shall be levied, collected and paid “from and after the thirty-first day of December next,” shall be, and the same hereby is repealed; and that the duties aforesaid shall be levied, collected and paid, from and after the thirtieth day of June next, and not sooner; to which last mentioned day, all notices, certificates and other matters or things, directed by the said act and having respect to the commencement or collection of the said duties, or any of them, shall relate.
 
-1794, ch. 50.
+Commencement of the duties postponed until after 30th June, 1798.
 
-Construction of this act.
-
-And be it further enacted, That nothing in the foregoing act shall be construed to prevent the prosecution or punishment of treason, or any piracy defined by a treaty or other law of the United States.
-
-Approved, June 14, 1797.
+Approved, December 15, 1797.
