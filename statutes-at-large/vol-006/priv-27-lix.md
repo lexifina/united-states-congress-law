@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Peter Shy, an Onondaga Indian.
+for the relief of John Core.
 
-July 9, 1842.
+March 1, 1843.
 
-That the Secretary of War be, and he is hereby, directed to place the name of Peter Sky, an Onondaga Indian chief,To be placed on pension roll. of the state of New York, on the roll of invalid pensioners, and pay him at the rate of seventy-two dollars per annum, to commence on the fourth day of March, eighteen hundred and forty-one, and to continue during his natural life.
+That the Secretary of the Treasury be, and he is hereby, directed to pay to John Core the sum of eighty dollars, outPayment for a horse killed in service. of any money in the treasury not otherwise appropriated, for a horse which was killed while in the public service.
 
-To be placed on pension roll.
+Payment for a horse killed in service.
 
-Approved, July 9, 1842.
+Approved, March 1, 1843.
