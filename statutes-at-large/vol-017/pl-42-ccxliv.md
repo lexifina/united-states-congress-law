@@ -1,25 +1,25 @@
 ## An Act
 
-to change the Location of the Railroad National Bank of Lowell, Massachusetts, to the City of Boston, Massachusetts.
+to amend an Act entitled “An Act to prevent Smuggling, and for other Purposes,” approved July eighteenth, eighteen hundred and sixty-six.
 
-May 31, 1872.
+March 3, 1873.
 
-Railroad National Bank of Lowell may change its location to Boston.That the Railroad National Bank of Lowell, now located at Lowell, in the county of Middlesex, and State of Massachusetts, is hereby authorized to change its location to Boston in the county of Suffolk, and State aforesaid. Whenever the stockholders, representing three-fourths of the capital of said bank, at a Change how to be effected.meeting called for that purpose, determine to make such change, the president and cashier shall execute a certificate, under the corporate seal of the bank, specifying such determination, and shall cause the same to be recorded in the office of the Comptroller of the Currency, and thereupon such change of location shall be effected, and the operations of discount New name.and deposit of said bank shall be carried on under the name of the Rail-FORTY-SECOND CONGRESS. Sess. II. Ch. 244-246, 253. 1872.195road National Bank of Boston, in the city of Boston, county of Suffolk, and State of Massachusetts.
+1866, ch. 201, § 7.
 
-Railroad National Bank of Lowell may change its location to Boston.
+Vol. xiv. p. 178.
 
-Change how to be effected.
+Collectors of customs and of internal revenue to report within ten days to district attorney all
 
-New name.
+That the seventh section of the act entitled “An act to further prevent smuggling, and for other purposes,” approved July eighteenth, eighteen hundred and sixty-six, is hereby amended so as to read as follows: That it shall be the duty of the several collectors of customs and of internal revenue to report within ten days toFORTY-SECOND CONGRESS. Sess. III. Ch. 245, 246. 1878.581 the district attorney of the district in which any fine, penalty, or forfeiturecases of fines, penalties, and forfeitures, with names of witnesses, &c. may be incurred for the violation of any law of the United States relating to the revenue, a statement of all the facts and circumstances of the case within their knowledge, together with the names of the witnesses, and which may come to their knowledge from time to time, stating the provisions of the law believed to be violated, and on which a reliance may be had for condemnation or conviction, and such district attorney shall causeProceedings to be commenced without delay, unless, &c. the proper proceedings to be commenced and prosecuted without delay for the fines, penalties, and forfeitures by law in such case provided, unless, upon inquiry and examination he shall decide that such proceedings cannot probably be sustained, or that the ends of public justice do not require that proceedings should be instituted, in which ease he shall report theIf proceedings are not instituted, facts to be reported; facts in customs cases to the Secretary of the Treasury, and in internal-revenue cases to the commissioner of internal revenue, for their direction: and for the expenses incurred and services rendered in all such cases the district attorney shall receive and be paid from the treasury such sum as the Secretary of the Treasury shall deem just and reasonable upon the certificate of the judge before whom such cases are tried or disposed of: Provided, however, That the annual compensation of such district attorneycompensation to district attorney, but, &c. shall not exceed the maximum amount now prescribed by law; and if any collector shall in any case fail to report to the proper district attorney as prescribed in this section, such collector’s right to any compensation,Collector not reporting, to forfeit right of compensation, &c. benefit or allowance in such case shall be forfeited to the United States, and the same may, in the discretion of the Secretary of the Treasury, be awarded to such persons as may make complaint and prosecute the same to judgment or conviction.
 
-That nothing in this act contained shall be so construed as Rights and liabilities of bank not affected.in any manner to release the said bank from any liability or affect any action or proceeding in law in which the said bank may be a party or interested. And when such change shall have been determined upon as aforesaid, notice thereof and of such change shall be published in at least Notice of change.in one weekly newspaper in each of the counties of Middlesex and Suffolk, in the State of Massachusetts, for not less than four successive weeks.
+cases of fines, penalties, and forfeitures, with names of witnesses, &c.
 
-Rights and liabilities of bank not affected.
+Proceedings to be commenced without delay, unless, &c.
 
-Notice of change.
+If proceedings are not instituted, facts to be reported;
 
-That this act shall take effect and be in force from and after its When act takes effect.passage.
+compensation to district attorney, but, &c.
 
-When act takes effect.
+Collector not reporting, to forfeit right of compensation, &c.
 
-Approved, May 31, 1872.
+Approved, March 3, 1873.
