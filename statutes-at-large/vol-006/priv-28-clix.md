@@ -1,11 +1,15 @@
 ## An Act
 
-for the relief of the foal representatives of Daniel Brent, deceased, lalc consul f the United Slates at Paris.
+for the relief of Hiram Murch.
 
-March 3, 1843.
+June 17, 1844.
 
-That the Secretary of the Treasury be, and he is hereby, authorized and required to cause to be paid to the legal representativesPayment for diplomatic services. of Daniel Brent, deceased, late United States consul at Paris, out of any money in the treasury not otherwise appropriated, the sum of four thousand and eighty-four dollars and twenty cents, deducting therefrom the sum which he may have received during the same period as the consul of the United States, in full discharge of all demands for the diplomatic services of the said Daniel Brent during the. suspension of the regular diplomatic intercourse between the Governments of France and the United States, in the years eighteen hundred and thirty-five and eighteen hundred and thirty-six.
+That the Secretary of the Treasury be, and he is hereby, directed to pay to Hiram Murch the sum of fifty dollars, the 117 4c2 TWENTY-EIGHTH CONGRESS. Sess. I. Ch. 160, 161, 162, 163. 1844. 930 One moiety of a certain fine to be refunded. same being one moiety of the penalty collected of the said Murch, by the collector of Appalachicola, in the year one thousand eight hundred and thirty-seven, for a breach of the revenue laws, and paid into the treasury, it having been made to appear that the said penalty was incurred without any intention, on the part of the petitioner, of violating the law.
 
-Payment for diplomatic services.
+117
 
-Approved, March 3, 1843.
+4c2
+
+One moiety of a certain fine to be refunded.
+
+Approved, June 17, 1844.
