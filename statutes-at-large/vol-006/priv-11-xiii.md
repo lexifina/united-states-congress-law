@@ -1,11 +1,13 @@
 ## An Act
 
-authorizing the discharge of Nathaniel F. Fosdickfrom his imprisonment.
+for the relief of John Burnham.
 
-Feb. 13, 1811.
+Jan. 10, 1812.
 
-That the marshal for the district of Maine be, and he is hereby authorized and directed to discharge Nathaniel F. FosdickTo be discharged from imprisonment. from his imprisonment, upon an execution issued against him in behalf of the United States: Provided, That the said Nathaniel F. Fosdick shall pay and satisfy all the costs that have arisen on the part of the United States in the said prosecution, and shall assign and convey all the estate, real and personal, which he may own, or be entitled to, to some person, for the use and benefit of the United States, under the direction of the secretary of the treasury: And provided also, 3 hat any estate, real or personal, which the said Fosdick may hereafter 98 ELEVENTH CONGRESS. Sess. III. Ch. 24, 27. 1811. acquire, shall be liable to be taken and sold in the same manner as if he had never been imprisoned and discharged as aforesaid: And provided also, That any surety or sureties of said Fosdick shall first agree in writing, under the direction of the secretary of the treasury, as aforesaid, that any liability which may at present exist against such surety shall in nowise be impaired or affected by this act, or by the liberation of said Fosdick from his imprisonment.
+That there be paid to John Burnham, out of any moneys in the Treasury not otherwise appropriated, the sum of oneReimbursement of money advanced for his ransom.Act of May 30, 1796, ch. 41, sec. 4. hundred and twenty-six dollars and seventy-two cents, and the interest on the same since the thirtieth day of May, one thousand seven hundred and ninety-six, which, in addition to the sum allowed him by the act of that date, is to be considered as a reimbursement of the money by him advanced for his ransom from captivity in Algiers.
 
-To be discharged from imprisonment.
+Reimbursement of money advanced for his ransom.
 
-Approved, February 13, 1811.
+Act of May 30, 1796, ch. 41, sec. 4.
+
+Approved, January 10, 1812.
