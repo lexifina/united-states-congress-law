@@ -1,81 +1,153 @@
 ## An Act
 
-to regulate and fix the compensation of the clerks in the different offices.
+making appropriations to carry into effect treaties concluded with several Indian tribes therein mentioned.
 
-April 20, 1818.
+March 3, 1819.
 
-That the Secretary for the Clerks in the Department of State.Department of State be, and he is hereby, authorized to employ one chief clerk, whose compensation shall not exceed two thousand dollars per annum; two clerks, whose compensation shall not exceed one thousand six hundred dollars each; four clerks, whose compensation shall not exceed one thousand four hundred dollars each; one clerk, whose compensation shall not exceed one thousand dollars; two clerks, whose compensation shall not exceed eight hundred dollars each; one superintendent Patent office.of the patent office, whose compensation shall not exceed one thou sand five hundred dollars, and one clerk in said patent office, whose compensation shall not exceed one thousand dollars.
+That for the purpose of carrying Appropriations for carrying into effect treaties with the Wyandots, Senecas, Delawares, Shawanees, Pattawatimas, Ottawas, and Chippewas.into effect a treaty between the United States and the Wyandot, Seneca, Delaware, Shawanee, Pattawatima, Ottawa, and Chippewa tribes of Indians, concluded at the foot of the rapids of the Miami of Lake Erie, on the twenty-ninth day of September, eighteen hundred and seventeen, and the supplementary treaty concluded with said tribes, at St. Mary’s, in the state of Ohio, on the seventeenth of September, eighteen hundred and eighteen, the following sums be, and the same are hereby appropriated, in conformity with the stipulations contained in said treaty and supplement, to wit:
 
-Clerks in the Department of State.
+Appropriations for carrying into effect treaties with the Wyandots, Senecas, Delawares, Shawanees, Pattawatimas, Ottawas, and Chippewas.
 
-Patent office.
+The sum of thirteen thousand three hundred dollars, for the payment Annuities.518FIFTEENTH CONGRESS. Sess. II. Ch. 87. 1819.of the annuities granted to said tribes, in the manner and proportions following:
 
-And be it further enacted, That the Secretary of the Treasury Clerks in Treasury Department. Clerks in the Secretary’s office.Department be, and he is hereby, authorized to employ, for the office of the Treasury Department, one chief clerk, whose compensation shall not exceed two thousand dollars per annum; two clerks, whose compensation shall not exceed one thousand six hundred dollars each; three clerks, whose Clerks in the first comptroller’s office.compensation shall not exceed one thousand four hundred dollars each; and one clerk, whose compensation shall not exceed one thousand dollars. For the office of the first comptroller, one chief clerk, whose compensation shall not exceed one thousand seven hundred dollars per annum; four clerks, whose compensation shall not exceed one thousand four hundred dollars each; five clerks, whose compensation shall not exceed one thousand one hundred and fifty dollars each; four clerks, whose compensation shall not exceed one thousand dollars each; and one clerk, whose compensation shall not exceed eight hundred dollars. For the Clerks in the second comptroller’s office.office of the second comptroller, one chief clerk, whose compensation shall not exceed one thousand seven hundred dollars per annum; two clerks, whose compensation shall not exceed one thousand four hundred dollars; three clerks, whose compensation shall not exceed one thousand one hundred and fifty dollars each; one clerk, whose compensation shall not exceed one thousand dollars; and one clerk, whose compensation shall not exceed eight hundred dollars. For the office of the first auditor, Clerks in the first auditor’s office.one chief clerk, whose compensation shall not exceed one thousand seven hundred dollars per annum; two clerks, whose compensation shall not exceed one thousand four hundred dollars each; six clerks, whose compensation shall not exceed one thousand one hundred and fifty dollars each; three clerks, whose compensation shall not exceed one thousand dollars; and one clerk, whose compensation shall not exceed eight hundred dollars. For the office of the second auditor, one chief clerk, Clerks in the second auditor’s office.whose compensation shall not exceed one thousand seven hundred dollars per annum; two clerks, whose compensation shall not exceed one thousand four hundred dollars each; six clerks, whose compensation shall not exceed one thousand one hundred and fifty dollars each; five clerks, whose compensation shall not exceed one thousand dollars each; and one clerk, whose compensation shall not exceed eight hundred dollars. For the office of the third auditor, one chief clerk, whose compensation Clerks in the third auditor’s office.shall not exceed one thousand seven hundred dollars per annum; five clerks, whose compensation shall not exceed one thousand four hundred dollars each; ten clerks, whose compensation shall not exceed one thou sand one hundred and fifty dollars each; six clerks, whose compensation shall not exceed one thousand dollars each; and three clerks, whose compensation shall not exceed eight hundred dollars each. For the office of the fourth auditor, one chief clerk, whose compensation shall not exceed Clerks in the fourth auditor’s office.one thousand seven hundred dollars per annum; two clerks, whose compensation shall not exceed one thousand four hundred dollars each; five 446clerks, whose compensation shall not exceed one thousand one hundred and fifty dollars each; four clerks, whose compensation shall not exceed one thousand dollars each; and one clerk, whose compensation shall not exceed Clerks in the fifth auditor’s office.eight hundred dollars. For the office of the fifth auditor, one chief clerk, whose compensation shall not exceed one thousand seven hundred dollars per annum; one clerk, whose compensation shall not exceed one thousand four hundred dollars; four clerks, whose compensation shall not exceed one thousand one hundred and fifty dollars each; two clerks whose compensation shall not exceed one thousand dollars each; and one clerk, whose compensation shall not exceed eight hundred dollars. For the Clerks in the treasurer’s office.office of the treasurer, one chief clerk, whose compensation shall not exceed one thousand seven hundred dollars per annum; one clerk, whose compensation shall not exceed one thousand four hundred dollars; one clerk, whose compensation shall not exceed one thousand one hundred and fifty dollars; and one clerk, whose compensation shall not exceed Clerks in the register’s office.one thousand dollars. For the office of the register, one chief clerk, whose compensation shall not exceed one thousand seven hundred dollars per annum; four clerks, whose compensation shall not exceed one thousand four hundred dollars each; three clerks, whose compensation shall not exceed one thousand one hundred and fifty dollars each; six clerks, whose compensation shall not exceed one thousand dollars; and seven clerks, whose compensation shall not exceed eight hundred dollars Clerks in the general land office.each. To the office of the commissioner of the land office, one chief clerk, whose compensation shall not exceed one thousand seven hundred dollars per annum; two clerks, whose compensation shall not exceed one thousand four hundred dollars each; three clerks, whose compensation shall not exceed one thousand one hundred and fifty dollars each; five clerks, whose compensation shall not exceed one thousand dollars each; and twelve clerks, whose compensation shall not exceed eight hundred dollars each.
+Annuities.
 
-Clerks in Treasury Department.
+Wyandots.
 
-Clerks in the Secretary’s office.
+To the Wyandot tribe, annually, for ever , at Upper Sandusky, four thousand five hundred dollars.
 
-Clerks in the first comptroller’s office.
+Senecas.
 
-Clerks in the second comptroller’s office.
+To the Seneca tribe, annually, for ever, at Lower Sandusky, one thou sand dollars.
 
-Clerks in the first auditor’s office.
+Shawanees at Wapaghkonetta.
 
-Clerks in the second auditor’s office.
+To the Shawanee tribe, annually, for ever, at Wapaghkonetta, two thousand dollars.
 
-Clerks in the third auditor’s office.
+Shawanees and Senecas of Lewistown.
 
-Clerks in the fourth auditor’s office.
+To the Shawanees and Senecas of Lewistown, annually, for ever , one thousand dollars.
 
-Clerks in the fifth auditor’s office.
+Pattawatimas.
 
-Clerks in the treasurer’s office.
+To the Pattawatimas, annually, for fifteen years, at Detroit, one thou sand three hundred dollars.
 
-Clerks in the register’s office.
+Ottawas.
 
-Clerks in the general land office.
+To the Ottowas, annually, for fifteen years, at Detroit, one thousand dollars; and the further annual sum of one thousand five hundred dollars forever.
 
-Clerks in the War Department.
+Chippewas.
 
-And be it further enacted, That the Secretary of the War Department be, and he is hereby, authorized to employ, for the office of the War Department, one chief clerk, whose compensation shall not exceed two thousand dollars per annum; three clerks whose compensation shall not exceed one thousand six hundred dollars; five clerks, whose compensation shall not exceed one thousand four hundred dollars each; eight clerks, whose compensation shall not exceed one thousand dollars each; and five clerks, whose compensation shall not exceed eight hundred Clerks in the paymaster general’s office.dollars each. For the office of the paymaster general, one chief clerk, whose compensation shall not exceed one thousand seven hundred dollars per annum; one clerk, whose compensation shall not exceed one thousand four hundred dollars; two clerks, whose compensation shall not exceed one thousand one hundred and fifty dollars each; three clerks, whose compensation shall not exceed one thousand dollars each; and one clerk, whose compensation shall not exceed eight hundred dollars. For the office of the adjutant and inspector general, one clerk, whose compensation shall not exceed one thousand one hundred and fifty dollars; and one Clerks in the adjutant and inspector general’s office. Clerks in the ordnance department.clerk, whose compensation shall not exceed one thousand dollars. For the office of the ordnance department, one clerk, whose compensation shall not exceed one thousand one hundred and fifty dollars per annum; one clerk, whose compensation shall not exceed one thousand dollars; and one clerk, whose compensation shall not exceed eight hundred dollars. Clerks in the office of superintendent of Indian trade.For the office of the superintendent of Indian trade, one clerk, whose compensation shall not exceed one thousand one hundred and fifty dollars per annum; one clerk, whose compensation shall not exceed one thou sand dollars; and one clerk, whose compensation shall not exceed eight hundred dollars.
+To the Chippewa tribe, annually, for fifteen years, at Detroit, one thousand dollars.
 
-Clerks in the paymaster general’s office.
+Delawares and Wyandots in 1818.
 
-Clerks in the adjutant and inspector general’s office.
+And the sum of three thousand dollars, to be paid in the course of the year eighteen hundred and eighteen, to tire Delaware and Wyandot tribes, to wit:
 
-Clerks in the ordnance department.
+To the Delaware tribe at Wapaghkonetta, five hundred dollars.
 
-Clerks in the office of superintendent of Indian trade.
+To the Wyandot tribe, two thousand five hundred dollars.
 
-And be it further enacted, That the Secretary of the Navy Department be, and he is hereby, authorized to employ one chief clerk FIFTEENTH CONGRESS. Sess. I. Ch. 88. 1818.447whose compensation shall not exceed two thousand dollars per annum: one clerk, whose compensation shall not exceed one thousand six hundred Clerks in the Navy Department.dollars; two clerks whose compensation shall not exceed one thousand four hundred dollars each; one clerk, whose compensation shall not exceed one thousand dollars; and one clerk, whose compensation shall not exceed eight hundred dollars.
+For damages assessed by authority of the Secretary of War.
 
-Clerks in the Navy Department.
+For the payment of the amount of damages, assessed by authority of the Secretary of War, in favour of several tribes and individuals of Indians, whose property was injured or destroyed during the late war, fourteen thousand four hundred and eighty dollars thirteen cents; to be paid in tire manner following:
 
-And be it further enacted, That the commissioners of the Clerks in the office of the commissioners of the navy.navy be, and they are hereby, authorized to employ one clerk whose compensation shall not exceed one thousand six hundred dollars per annum; one clerk, whose compensation shall not exceed one thousand one hundred and fifty dollars; and one clerk, whose compensation shall not exceed eight hundred dollars.
+To the Wyandots.
 
-Clerks in the office of the commissioners of the navy.
+To the Wyandots, at Upper Sandusky, four thousand three hundred and nineteen dollars thirty-nine cents.
 
-And be it further enacted, That the attorney general be allowed Clerk to the attorney general.to employ one clerk, whose compensation shall not exceed one thousand dollars per annum.
+To the Senecas.
 
-Clerk to the attorney general.
+To the Senecas, at Lower Sandusky, three thousand nine hundred and eighty-nine dollars twenty-four cents.
 
-And be it further enacted, That the Postmaster General be, Clerk to the attorney general.and he is hereby, authorized to employ one chief clerk, whose compensation shall not exceed one thousand seven hundred dollars per annum; two clerks, whose compensation shall not exceed one thousand four hundred dollars; five clerks, whose compensation shall not exceed one thousand two hundred dollars each; nine clerks, whose compensation shall not exceed one thousand dollars each; and four clerks, whose compensation shall not exceed eight hundred dollars each.
+Indians at Lewis and Scoutash towns.
 
-Clerk to the attorney general.
+To the Indians at Lewis and Scoutash towns, one thousand two hundred and twenty-seven dollars fifty cents.
 
-And be it further enacted, That the Secretary of the Treasury Additional clerks in the office of the third auditor, until 1st Jan., 1820. Additional clerks in the office of the second comptroller, until 1st Jan. 1820.be, and he is hereby, authorized to employ in the office of the third auditor, until the first day of January, one thousand eight hundred and twenty, six additional clerks, at a compensation not exceeding one thou sand dollars each per annum; and three additional clerks, at a compensation not exceeding eight hundred dollars each; and in the office of the second comptroller, for the same period, two additional clerks, at a compensation not exceeding one thousand dollars per annum each; and one additional clerk, at a compensation not exceeding eight hundred dollars.
+To Delawares for Indian losses at Greentown, &c.
 
-Additional clerks in the office of the third auditor, until 1st Jan., 1820.
+To the Delawares, for the use of the Indians who suffered losses at Greentown, and at Jeromestown, at Wapaghkonetta, three thousand nine hundred and fifty dollars and fifty cents.
 
-Additional clerks in the office of the second comptroller, until 1st Jan. 1820.
+Representatives of Hembis.
 
-And be it further enacted, That the compensation allowed by Compensation to commence 1st April, 1818. Report to Congress the names of clerks, the time each was employed, and sums paid each. No higher or other allowance.this act to clerks, shall commence from and after the thirty-first day of March last. And it shall be the duty of the Secretaries for the Departments of State, Treasury, War, and Navy, of the commissioners of the Navy, and the Postmaster General, to report to Congress, at the beginning of each year, the names of the clerks they have employed respectively in the preceding year, together with the time each clerk was actually employed during the year, and the sums paid to each; and no higher or other allowance shall be made to any clerk in the said departments and offices than is authorized by this act: And all acts and parts of acts, inconsistent with the provisions of this act, are hereby repealed.
+To the representatives of Hembis, a Delaware Indian, at Wapaghkonetta, three hundred and forty-eight dollars and fifty cents.
 
-Compensation to commence 1st April, 1818.
+Additional to the Shawanees.
 
-Report to Congress the names of clerks, the time each was employed, and sums paid each.
+To the Shawanees, an additional sum, at Wapaghkonetta, of four hundred and twenty dollars.
 
-No higher or other allowance.
+Additional to the Senecas.
 
-Approved, April 20, 1818.
+To the Senecas, an additional sum, at Wapaghkonetta, of two hundred and nineteen dollars.
+
+For carrying into effect the Chickasaw treaty.
+
+That for the purpose of carrying into effect the treaty between the United States and the Chickasaw nation of Indians, concluded on the nineteenth of October, eighteen hundred and eighteen, the following sum be, and the same is hereby, appropriated, in conformity with the stipulations contained in said treaty: that is to say:
+
+20,000 dolls, annually, for 15 years.
+
+To the Chickasaw nation, annually, for fifteen successive years, twenty thousand dollars.
+
+For carrying into effect treaties with the Weas, Pattawatimas, Delawares, and Miamis.
+
+That for the purpose of carrying into effect the treaties concluded at St. Mary’s in the state of Ohio, with the Wea tribe, on the second of October, eighteen hundred and eighteen; the Pattawatima tribe, on the second of October eighteen hundred and eighteen; the Delaware tribe, on the third of October, eighteen hundred and eighteen; and with the Miami tribe, on the sixth of October, eighteen hundred and eighteen; the following sums be, and the same are hereby, appropriated, in conformity with the stipulations contained in said treaties; that is to say:
+
+To the Wea tribe, the annual sum of one thousand eight hundred and Weas.fifty dollars: which sum, in addition to their former annuity of eleven hundred and fifty dollars, will make a sura total of three thousand dollars.
+
+Weas.
+
+To the Pattawatima tribe, the annual sum of two thousand five hundred Pattawatimas.dollars.
+
+Pattawatimas.
+
+To the Delaware tribe, the annual sum of four thousand dollars.
+
+Delawares.
+
+And a sum, not exceeding thirteen thousand three hundred and twelve To satisfy claims against the Delawares at Piqua and Fort Wayne, &c.dollars twenty-five cents, to satisfy certain claims against the Delaware nation, stipulated to be paid by the United States, and to be expended by the Indian agent at Piqua and Fort Wayne, agreeably to a schedule examined and approved by the commissioners.
+
+To satisfy claims against the Delawares at Piqua and Fort Wayne, &c.
+
+To the Miami tribe, the annual sum of fifteen thousand dollars.
+
+Miamies.
+
+That for the purpose of carrying For carrying into effect treaties with the Quapaws, and Peorias, Kaskaskias, &c.into effect the treaty concluded on the. fourth [24] of August, eighteen hundred and eighteen, with the Quapaw tribe of Indians; and the treaty concluded on the twenty-fifth of September, eighteen hundred and eighteen, with the Peoria, Kaskaskia, Michigania, Cahokia, and Tamarois tribes of the Illinois nation of Indians; the following sums be, and the same are hereby, appropriated, in conformity with the stipulations contained in said treaties; that is to say:
+
+For carrying into effect treaties with the Quapaws, and Peorias, Kaskaskias, &c.
+
+To the Quapaw tribe, the sum of four thousand dollars, and the Quapaws.further annual sum of one thousand dollars.
+
+Quapaws.
+
+To the Peoria, Kaskaskia, the Michigania, Cahokia, and Tamarois tribes Peorias, Kaskaskias, &c.of the Illinois nation, the annual sura of three hundred dollars.
+
+Peorias, Kaskaskias, &c.
+
+And be it further enacted, That for the purpose of carrying For carrying into effect the treaty with the Great and Little Osages, to satisfy claims of citizens, &c.into effect the treaty concluded on the twenty-fifth of September, eighteen hundred and eighteen, with the Great and Little Osage nations of Indians, a sum not exceeding four thousand dollars, be, and the same is hereby, appropriated, to satisfy claims of citizens of the United States, for property stolen or destroyed by the Osages, agreeably to the stipulation contained in said treaty.
+
+For carrying into effect the treaty with the Great and Little Osages, to satisfy claims of citizens, &c.
+
+And be it further enacted, That for the payment of the annuity For annuity, granted by treaty of 16th June, 1802, to the Creeks.granted to the Creek nation of Indians, by the treaty concluded near Fort Wilkinson, on the Oconee, the sixteenth of June, one thousand eight hundred and two, and for which no appropriation has heretofore been made, the annual sum of three thousand dollars be, and the same is hereby, appropriated; and that, for the purpose of carrying into effect the For carrying into effect the treaty with the Creeks of 22d Jan., 1818.treaty concluded with said nation, at the Creek agency, on the twenty- second day of January, one thousand eight hundred and eighteen, the further annual sum of ten thousand dollars, for the term of ten successive years, be, and the same is hereby, appropriated, conformably to the stipulations contained in said treaty.
+
+For annuity, granted by treaty of 16th June, 1802, to the Creeks.
+
+For carrying into effect the treaty with the Creeks of 22d Jan., 1818.
+
+And be it further enacted, That for the purpose of carrying For carrying into effect certain other stipulations in Indian treaties.into effect sundry other stipulations, contained in several of the treaties hereinbefore mentioned, the sum of twenty-five thousand dollars be, and the same is hereby, appropriated.
+
+For carrying into effect certain other stipulations in Indian treaties.
+
+And be it further enacted, That there be appointed, agreeably An agent to be appointed to reside among the Wyandots, &c.to the ninth article of the treaty concluded with the Wyandot, Seneca, Delaware, Shawanee, Pattawatima, Ottawa, and Chippewa, tribes of Indians, on the twenty-ninth day of September, one thousand eight hundred and seventeen, an agent, to reside among or near the Wyandots, An agent to reside among the Shawanees. 1200 dollars per annum for each agent. Sums to be paid, &c.who shall also execute the duties of agent for the Senecas, and the Delawares, on the Sandusky river; and an agent to reside among or near the Shawanees; who shall each receive twelve hundred dollars per annum, as a full compensation for their services.
+
+An agent to be appointed to reside among the Wyandots, &c.
+
+An agent to reside among the Shawanees.
+
+1200 dollars per annum for each agent.
+
+Sums to be paid, &c.
+
+And be it further enacted, That the several sums hereinbefore appropriated, be paid out of any moneys in the treasury not otherwise appropriated.
+
+Approved, March 3, 1819.
