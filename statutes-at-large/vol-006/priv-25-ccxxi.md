@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of John McClellan.
+providing for paying three companies of militia in the State of Indiana, called into the service of the United States.
 
-July 7, 1838.
+March 3, 1839.
 
-That the Secretary of War be, and he is hereby,To be placed on pension roll. directed to place the name of John McClellan, of the state of Maine, on the roll of revolutionary pensioners, and to pay him at the rate of forty dollars per annum during his natural life, commencing on the fourth day of March, in the year one thousand eight hundred and thirty-one.
+That there be paid, on the requisition$1578 89 to be paid on requisition of Sec. War, for paying three companies of Indiana militia called into service It. S. by Col. Ewing, 25th Sept. 1833, on requisition of A. C. Pepper, Indian agent. of the Secretary of War, out of any money in the treasury not otherwise appropriated, one thousand five hundred and seventy-eight dollars and eighty-nine cents, for paying three companies of Indiana militia, called into the service of the United States, by Colonel Ewing, on the twenty-fifth day of September, one thousand eight hundred and thirty-six, on the requisition of A. C. Pepper, Indian agent at Logansport, for the protection of certain Indians assembled to receive their annuities, and other persons, necessarily employed relative to said annuities; it being for the services of said militia, and for necessary expenses incurred by them incident to said service.
 
-To be placed on pension roll.
+$1578 89 to be paid on requisition of Sec. War, for paying three companies of Indiana militia called into service It. S. by Col. Ewing, 25th Sept. 1833, on requisition of A. C. Pepper, Indian agent.
 
-Approved, July 7, 1838.
+Approved, March 3, 1839.
