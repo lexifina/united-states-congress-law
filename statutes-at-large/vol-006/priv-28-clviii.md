@@ -1,13 +1,11 @@
 ## An Act
 
-for the relief of Nancy Polerecsky.
+for the benefit of the heirs of Christopher Miller.
 
-March 3, 1843.
+June 17, 1844.
 
-That the Secretary of War be, and hereby is, authorized and directed to place the name of Nancy Polerecsky on theTo be placed on pension roll.Act of July 7, 1838, ch. 189. roll of pensioners, under the act of July seven, eighteen hundred and thirty-eight, and allow and pay her a pension at the rate of twenty dollars per month for the term of five years, agreeably to the terms of said act of July seven, eighteen hundred and thirty-eight.
+That Isaiah Miller, Mary W. Walls, Elizabeth P. Moreland, Gilley C. Bethall, Christopher Wayne Miller, Kitty Ann Thomas,Authorized to enter certain land. Margaret A. Showers, Christopher Wayne Thomas, Isaac Hardin Thomas, and Charles Henry Thomas, all of the state of Kentucky, and heirs at law of Christopher Miller, deceased, late of said state, be, and they are hereby, authorized to enter, without charge or payment, on any vacant or unappropriated lands of the United States now subject by law to private entry, one quarter section of land, each of the first seven named heirs separately, and the three last named heirs one quarter section jointly; and that a patent shall issue therefor, according to the provisions of the general law.
 
-To be placed on pension roll.
+Authorized to enter certain land.
 
-Act of July 7, 1838, ch. 189.
-
-Approved, March 3, 1843.
+Approved, June 17, 1844.
