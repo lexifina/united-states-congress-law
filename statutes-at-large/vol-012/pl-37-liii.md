@@ -1,13 +1,11 @@
 ## An Act
 
-authorizing the Construction of twelve small Side-wheel Steamers.
+to prohibit the Allowance or Payment of Pensions to the Children of Officers and Soldiers of the War of the Revolution.
 
-August 5, 1861.
+April 2, 1862.
 
-Twelve small side-wheel steamers.
+Claims for certain pensions to children. &c., of persons serving during the Revolution prohibited.
 
-That the Secretary of the Navy shall cause to be constructed, with the least possible delay, twelve small side-wheel steamers, for the use of the navy of the United States, of light Appropriation.draught and great speed; and that for the purpose aforesaid twelve hundred thousand dollars be, and the same hereby is, appropriated.
+That from and after the passage of this act no claim for a pension, or for an increase of pension, shall be allowed in favor of the children or other descendants of any person who served in the war of the Revolution, or of the widow of such person, when such person or his widow died without having established a claim to a pension.
 
-Appropriation.
-
-Approved, August 5, 1861.
+Approved, April 2, 1862.
