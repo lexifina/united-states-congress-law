@@ -1,15 +1,13 @@
 ## An Act
 
-to authorize the President of the United States to transfer a Gunboat to the Government of the Republic of Liberia.
+to authorize the Trustees of the Foundry (Methodist Episcopal) Church to sell and convey Square Number two hundred and thirty-five in the City of Washington.
 
-April 17, 1866.
+Feb. 18, 1867.
 
-Gunboat to be transferred to republic of Liberia at a valuation,
+The trustees of the Foundry Church, in Washington, D. C. may sell and convey square numbered two hundred and thirty-five in that city, free of any trust, &c.
 
-That the President of the United States be, and he is hereby, authorized to transfer to the government of the republic of Liberia any one of the gunboats now or hereafter included in the navy of the United States, her armament, tackle, apparel and furniture, which may be acceptable to that government, and can, in the judgment of the Secretary of the Navy, be conveniently spared for that purpose, and upon a valuation to be fixed by him.
+That Presley Simpson, James W. Barker, Edward Owen, David A. Gardner, Nathaniel Mullikin, William J. Sibley, Daniel D. T. Leech, Edward F. Simpson, and Richard T. Morsell, trustees of the Foundry (Methodist Episcopal) Church, in the city of Washington, in the District of Columbia, and their successors in office, be, and they are hereby, authorized and empowered to sell and convey a certain square of ground in said city, known and distinguished on the ground plan thereof as square numbered two hundred and thirty-five, now held by said trustees in trust for said church, and lately used, in part, as a burial-ground, free and discharged of and from any trust, express or implied, now existing, or which may hereafter, before the execution of a conveyance of said square, exist, in said trustees, or their successors, whether by virtue of the deed originally conveying the same to the trustees of said church, or by virtue of any deed or deeds, certificate or certificates, or any writing or writings whatever, by said trustees or their predecessors, conveying any lot or lots, site or sites, in the part of said square used as a burial-ground as aforesaid, and free and discharged of and from any and every right, title, and interest, legal and equitable, now existing in any lot-holder in said burial-ground, under any The dead interred in that ground to be removed and placed in some public cemetery, &c.contract with said trustees or their predecessors: Provided, however, That the said trustees or their successors shall, out of the proceeds of such sale, remove or cause to be removed the dead that are now interred in said ground, and give them decent sepulture in some public cemetery outside the corporate limits of the city of Washington.
 
-And be it further enacted, That the Secretary of the Navy is authorized and directed to enter into a contract with any person duly empowered by the government of that republic, by which that government shall engage to repay to the United States the value of the gunboat to beHow to be paid for.40THIRTY-NINTH CONGRESS. Sess. I. Ch. 47, 48, 63, 65. 1866. transferred: Provided, That the contract shall stipulate for the full reimbursement to the United States of the value of such gunboat in annual instalments, not exceeding ten in number, with interest on each at six per centum per annum from the date of the contract.
+The dead interred in that ground to be removed and placed in some public cemetery, &c.
 
-How to be paid for.
-
-Approved, April 17, 1866.
+Approved, February 18, 1867.
