@@ -1,15 +1,11 @@
-## Joint Resolution
+## An Act
 
-Authorizing and requesting the President of the United States to present the medal made for William H. H. Nash, to his widow, Mrs Keturah J Nash.
+To remove the political disabilities of James Argyle Smith, of Mississippi.
 
-March 3, 1876.
+Dec. 18, 1876.
 
-Resolved by the Senate and House of Representatives of the United States of America in Congress assembled,
+Political disabilities of James Argyle Smith removed.
 
-Medal made for W. H. H. Nash, to be presented to his widow.
+That the political disabilities imposed by the fourteenth amendment to the Constitution of the United States, be, and they are hereby, removed from James Argyle Smith, of Mississippi.
 
-That the President of the United States is hereby authorized and requested to present the medal made by authority of Congress by Joint Resolution approved February twenty fourth, eighteen hundred and seventy-three, 1873, Res. 2, 17 Stat., 637.for William H. H. Nash, for gallant services, in connection with others, in saving the lives of thirty two persons from the wreck of the steamer “Metis”, on the waters of Long Island Sound, on the thirty first day of August, eighteen hundred, and seventy two, to his surviving widow, Mrs Keturah J Nash.
-
-1873, Res. 2, 17 Stat., 637.
-
-Approved, March 3, 1876.
+Approved, December 18, 1876.
