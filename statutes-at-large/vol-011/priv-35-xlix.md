@@ -1,13 +1,11 @@
 ## An Act
 
-for the Relief of the Representatives of William Smith, deceased, late of Louisiana.
+for the Relief of Frederick Smith.
 
-May 24, 1858.
+Feb. 23, 1859.
 
-That the claim of William Claim of William Smith to land in Louisiana confirmed to heirs, &c. and patent to issue.Smith to six hundred and forty acres of land, now occupied by William B. Allen, in the parish of Livingston, in the State of Louisiana, and being the same he resided on at the time of his death, and settled originally by Stephen Terry, and represented on the map of surveys as section number thirty-nine (39), in, township number six (6) south, of range number three (3) east; and section number sixty (60), in township number six (6) south, of range number two (2) east, be, and the same is hereby, confirmed to the said William Smith and to his heirs and representatives, and that a patent shall issue therefor, as in other cases: Provided, That this Proviso.act shall only operate as a relinquishment forever on the part of the United States to said land, and shall not interfere with adverse valid rights of others, if such exist.
+That the Secretary of the Interior be, and he is hereby, authorized and directed to place the name of Frederick Smith to have pension at $4 a month, from Feb. 1, 1858.Frederick Smith on the invalid pension roll, at the rate of four dollars per month, and to pay him at that rate from the first day of February, Anno Domini eighteen hundred and fifty-eight, during his natural life.
 
-Claim of William Smith to land in Louisiana confirmed to heirs, &c. and patent to issue.
+Frederick Smith to have pension at $4 a month, from Feb. 1, 1858.
 
-Proviso.
-
-Approved, May 24, 1858.
+Approved, February 23, 1859.
