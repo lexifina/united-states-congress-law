@@ -1,11 +1,15 @@
 ## An Act
 
-making an Appropriation to illuminate the Public Buildings.
+to promote the Efficiency of the Commissary Department.
 
-February 20, 1862.
+February 9, 1863.
 
-That the sum of one thousandIllumination of Public Buildings, Feb. 22, 1862, appropriation for. dollars, or so much thereof as may be necessary, be, and the same is hereby appropriated, payable out of any money in the Treasury not otherwise appropriated, to enable the Commissioner of Public Buildings to carry out the order of Congress for the illumination of the Public Buildings on the twenty-second of February, eighteen hundred and sixty-two.
+That there be added to theCommissary-general of subsistence. subsistence department of the army one brigadier-general, to be selected from the subsistence department, who shall be commissary-general of subsistence, and, by regular promotion, one colonel, one lieutenant-colonel, and two majors; the colonels and lieutenant-colonels to be assistant commissaries-generalAssistant Commissaries. of subsistence, and that vacancies in the above-mentioned grades shall be filled by regular promotions in said department. And the vacanciesVacancies, how filled. created by promotions herein authorized may be filled by selections from the officers of the regular or volunteer force.
 
-Illumination of Public Buildings, Feb. 22, 1862, appropriation for.
+Commissary-general of subsistence.
 
-Approved, February 20, 1862.
+Assistant Commissaries.
+
+Vacancies, how filled.
+
+Approved, February 9, 1863.
