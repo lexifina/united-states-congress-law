@@ -1,31 +1,39 @@
 ## An Act
 
-making an appropriation for carrying into effect the convention concluded between the United Stales and the King of Spain, on the eleventh day of August, one thousand eight hundred and two.
+further to amend an act, intituled “An act regulating the grants of land; and providing for the disposal of the lands of the United States, south of the state of Tennessee.”(a)(a) See notes to act of March 27, 1804, chap. 61.
 
-March 16, 1804.
+March 2, 1805.
 
-[Obsolete.]
+Act of March 3, 1803, ch. 27.
 
-That for the purpose of defrayingAppropriations made for carrying the convention into effect. the expense which may arise in carrying into effect the convention concluded between the United States and the king of Spain, on the eleventh day of August, one thousand eight hundred and two, the following sums, to be paid out of any monies in the treasury, not otherwise appropriated, be, and the same hereby are appropriated, that is to say:
+Act of March 27, 1804, ch. 61.
 
-Appropriations made for carrying the convention into effect.
+Persons obtaining certificates from the board of commissioners in the Mississippi territory, allowed further time for entering them.
 
-For the salaries of the commissioners, including half the compensationFor salaries of commissioners. of the fifth commissioner, half the expenses of the board, and the contingent expenses of the commissioners of the United States, twelve thousand seven hundred and sixty dollars : Provided, that the compensationProviso. to be allowed to any of the commissioners, who may be appointed in pursuance of the said convention, shall not exceed the rate of four thousand four hundred and forty-four dollars per annum.
+That persons who may have obtained, or shall obtain certificates from the board of commissioners appointed to ascertain the claims to lands in the Mississippi territory, shall be allowed three months after the respective date of such certificates, for entering the same with the register of the proper land-office; and certificates, thus entered, shall have the same force and effect, as if they had been duly entered with the said register, on or before the first day of January, one thousand eight hundred and five.
 
-For salaries of commissioners.
+And be it further enacted, That the commissioners appointed Commissioners appointed to ascertain the claims to land in the Mississippi territory, east of Pearl river, authorized to grant certificates for land in the island of Nannee Hubba; and persons having claims permitted to file them before the 1st May, 1805. to ascertain the claims to lands, in the above-mentioned territory, east of Pearl river, shall be authorized to grant certificates for lands lying in the island known by the name of Nannee Hubba, formed by the cut off of the river Tombigbee and Alabamaha; and persons having claims for lands lying either in said island, or east of the Tombigbee and Alabamaha rivers, shall be permitted to file the same with the register of the land-office, till the first day of May, one thousand eight hundred and five; and the commissioners shall decide on the same, in the same manner as if they had been presented before the thirty-first day of March, one thousand eight hundred and four.
 
-Proviso.
+Commissioners appointed to ascertain the claims to land in the Mississippi territory, east of Pearl river, authorized to grant certificates for land in the island of Nannee Hubba; and persons having claims permitted to file them before the 1st May, 1805.
 
-For the salary of an agent, whom the President of the United StatesFor the salary of an agent. is hereby authorized to appoint, for the purpose of supporting the claims of citizens of the United States, before the board of commissioners, and to whom a compensation, not exceeding the rate of three thousand dollars per annum, may be allowed, three thousand dollars.
+And be it further enacted, That each of the last mentioned commissioners, shall be allowed at the rate of six dollars a day, for every day he shall attend, subsequent to the first day of April, one thousand Per diem allowances to the commissioners for their attendance after 1st April.324EIGHTH CONGRESS. Sess. II. Ch. 26. 1805. eight hundred and five: Provided, that such additional allowance shall not exceed five hundred dollars for each commissioner.
 
-For the salary of an agent.
+Per diem allowances to the commissioners for their attendance after 1st April.
 
-And be it further enacted, That the President of the UnitedPresident authorized to make the appointments of commissioners and an agent, and to grant them commissions.Act to take effect from the exchange of ratifications. States be, and he hereby is authorized to make the appointment of the said commissioners and agent, during the recess of the Senate, and to grant to the persons thus appointed, commissions which shall remain in force until the end of the next session of Congress, and no longer.
+And be it further enacted, That the clerk of each of the Whole additional allowance limited. Compensations of the clerks of the boards of commissioners in the Mississippi territory. boards of commissioners appointed to ascertain the claims to lands in the above-mentioned territory, shall be allowed at the rate of seven hundred and fifty dollars a year, from the time when he entered on the duties of his office, to the time when the board shall adjourn sine die.
 
-President authorized to make the appointments of commissioners and an agent, and to grant them commissions.
+Whole additional allowance limited.
 
-Act to take effect from the exchange of ratifications.
+Compensations of the clerks of the boards of commissioners in the Mississippi territory.
 
-And be it further enacted, That this act shall take effect and be in force, from and after the day when the exchange of ratifications of the said convention shall be made.
+And be it further enacted, That persons claiming lands in the Mississippi territory, by virtue of British grants, legally and fully completed, who may not have filed their claims with the proper register of the land-office, in conformity with the provisions heretofore made for Claimants under British grants legally and fully completed, allowed a further time for filing their claims. Register to make report to Secretary of the Treasury of the grants thus recorded. The lands included in the grants not to be disposed of for one year. Grants not filed, &c. according to this act to be no bar to other Spanish and American grants. that purpose, may, until the first day of December one thousand eight hundred and five, file such claims with the register of the land-office west of Pearl river, and have the same recorded. And the said register shall, on or before the first day of January, one thousand eight hundred and six, make to the Secretary of the Treasury, a full report of all the British grants thus recorded; which report shall immediately after be laid before Congress. The lands contained in such grants shall not be otherwise disposed of until the end of one year, after that time. And if any such person shall neglect to file such British grant, and to have the same recorded, in the manner and time hereby provided, neither such grant nor any other evidence of such claim, which shall not have been recorded as above directed, shall ever after be considered or admitted as evidence in any court of the United States, against any grant derived from the United States, or against any title legally and fully executed, derived from the Spanish government;—any act or acts to the contrary notwithstanding.
 
-Approved, March 16, 1804.
+Claimants under British grants legally and fully completed, allowed a further time for filing their claims.
+
+Register to make report to Secretary of the Treasury of the grants thus recorded.
+
+The lands included in the grants not to be disposed of for one year.
+
+Grants not filed, &c. according to this act to be no bar to other Spanish and American grants.
+
+Approved, March 2, 1805.
