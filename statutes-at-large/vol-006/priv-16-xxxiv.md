@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of John Harding, Giles Harding, John Shute, and John Nichols.
+for the relief of Joshua Cullumber.
 
-April 5, 1820.
+Feb. 17, 1836.
 
-That the proper accounting officers of the treasury be, and they hereby are, authorized and directed to audit and settle theAllowance to them for boats detained at Baton Rouge. claim of John Harding, Giles Harding, John Shute, and John Nichols, for fifteen boats belonging to them, and detained, at Baton Rouge, by Major-General Thomas, in the year eighteen hundred and fifteen; and to allow them any sum not exceeding, in the whole, nine hundred dollars; which allowance, when made, shall be paid out of any money in the treasury not otherwise appropriated.
+That the Secretary of the Treasury be directed to pay to Joshua Cullumber one thousand dollars, the value of the schoonerPayment for a schooner impressed. Two Brothers, owned by him, and forcibly impressed into the service of the United States, by order of an officer, and destroyed by the British, in eighteen hundred and fourteen, in St. Leonard’s creek, out of any money in the treasury not otherwise appropriated.
 
-Allowance to them for boats detained at Baton Rouge.
+Payment for a schooner impressed.
 
-Approved, April 5, 1820.
+Approved, February 17, 1836.
