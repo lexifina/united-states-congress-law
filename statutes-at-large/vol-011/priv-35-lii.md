@@ -1,15 +1,11 @@
 ## An Act
 
-to amend an Act entitled “An Act granting a Pension to Ansel Wilkinson,” approved August thirteenth, eighteen hundred and fifty-six.
+for the Relief of David Watson.
 
-May 24, 1858.
+Feb. 23, 1859.
 
-1856, ch. 98.
+That the Secretary of the Interior be, and he is hereby, authorized and directed to place the name of David Watson to have pension at $4 per month, from Feb. 15, 1858.David Watson, of Georgia, upon the list of invalid pensioners, at the rate of four dollars per mouth, to commence on the fifteenth day of February, eighteen hundred and fifty-eight, and continue during his natural life.
 
-That the “act granting a pension Ante, p. 462. Former act amended.to Ansel Wilkinson,” approved August thirteenth, eighteen hundred and fifty-six, be so amended that the word “Ansel” shall read Asel wherever the same occurs in the said act.
+David Watson to have pension at $4 per month, from Feb. 15, 1858.
 
-Ante, p. 462.
-
-Former act amended.
-
-Approved, May 24, 1858.
+Approved, February 23, 1859.
