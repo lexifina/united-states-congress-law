@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to Henrietta Nobles.
+granting a Pension to the Children of Martin N. Slocum, deceased.
 
-July 13, 1868.
+March 3, 1869.
 
-That the Secretary of the InteriorPension to Henrietta Nobles. be, and he is hereby, authorized and directed to place the name of Henrietta Nobles, widow of Captain Daniel G. Nobles, of the fourth regiment of Tennessee infantry, upon the pension rolls, and to pay her a pension at the rate of twenty dollars per month, to commence on the386FORTIETH CONGRESS. Sess. II. Ch. 171, 172, 173, 174, 187. 1868. second day of November, eighteen hundred and sixty-two, and continue during her widowhood.
+Pension to the children of Martin N. Slocum, deceased.
 
-Pension to Henrietta Nobles.
+That the Secretary of the Interior is hereby authorized and directed to continue the pension allowed by private act, approved February twenty-fifth, eighteen hundred and sixty-seven, to Mrs. Josephine Slocum, widow of Martin N. Slocum, late a second lieutenant in the sixty-fifth regiment United States colored infantry, who has remarried, and to pay the same to Ireton N. Slocum and Lucilla J. Slocum, children of the said Martin N. Slocum, or to their legally authorized guardian or guardians, from the third day of March, eighteen hundred and sixty-seven, until they severally attain the age of sixteen years.
 
-Approved, July 13, 1868.
+Approved, March 3, 1869.
