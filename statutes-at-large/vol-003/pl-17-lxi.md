@@ -1,13 +1,39 @@
 ## An Act
 
-to continue in force “An act declaring the consent of Congress to acts of the state of South Carolina, authorizing the city council of Charleston to impose and collect a duty on the tonnage of vessels from foreign ports; and to acts of the state of Georgia, authorizing the imposition and collection of a duty on the tonnage of vessels in the ports of Savannah and St. Mary’s.”
+making appropriations for certain fortifications of the United States for the year one thousand eight hundred and twenty-three, and for other purposes.
 
-May 7, 1822.
+March 3, 1823.
 
-The act of April 29, 1816, ch. 163, declaring the assent of Congress to acts of South Carolina and Georgia, continued for three years, &c.
+[Obsolete.]
 
-That the act, entitled “An act declaring the consent of Congress to acts of the state of South Carolina, authorizing the city council of Charleston to impose and collect a duty on the tonnage of vessels from foreign ports; and to acts of the state of Georgia, authorizing the imposition and collection of a duty on the tonnage of vessels in the ports of Savannah and St. Mary’s,” passed the twenty-ninth of April, one thousand eight hundred and sixteen, shall be, and the same is hereby, continued in force for three years, and to the end of the next session of Congress thereafter: Provided, always, and itProviso. is hereby further enacted, That it shall be the duty of the city council of Charleston, and of the collectors of the ports of Savannah and St. Mary’s, to transmit to the Secretary of the Treasury an annual account of the sums collected, and of the application of the same, for the purposes aforesaid.
+Specific appropriations for fortifications.
 
-Proviso.
+That the following sums be, and the same are hereby, appropriated, to wit:
 
-Approved, May 7, 1822.
+For fortifications, to each specifically, as follows, viz :
+
+For Fort Delaware, fifty-eight thousand dollars:
+
+For Fort Washington, forty-six thousand dollars:
+
+For Fort Monroe, one hundred thousand dollars :
+
+For Fort Calhoun, eighty thousand dollars :
+
+For collecting materials for a fortification at Mobile Point, in the state of Alabama, fifty thousand dollars :
+
+Appropriations.For the Rigolets, and Chief [Chef ] Menteur, one hundred thousand dollars:
+
+Appropriations.
+
+For collecting materials for, and progressing with, a fort on the right bank of the Mississippi, opposite Fort St. Philip, forty thousand dollars:
+
+For repairing Fort Jackson, in the harbour of Savannah, eight thousand dollars:
+
+For contingencies and repairs of fortifications, twenty-six thousand dollars:
+
+For the purchase of small arms for arming the whole body of the militia, in addition to the annual appropriation of the year one thousand eight hundred and twenty-three for arming the militia, twenty thousand dollars:
+
+For completing the barracks and other public buildings, at Baton Rouge, twenty-nine thousand one hundred seventy-eight dollars seventy-seven cents.
+
+Approved, March 3, 1823.
