@@ -1,23 +1,11 @@
 ## An Act
 
-for the Relief of certain surviving Widows of Officers and Soldiers of the Revolutionary Army.
+to authorize the Judge of the Courts of the United States of the fifth Circuit to hold the Circuit Court for the District of Kentucky.
 
-July 29, 1848.
+March 3, 1849.
 
-That the widows of Certain widows of revolutionary officers and soldiers, &c., to be entitled to a pension of equal amount to that their husbands would be entitled to, if living.all officers, non-commissioned officers, musicians, soldiers, mariners, or marines, and Indian spies, who shall have served in the Continental line, State troops, volunteers, militia, or in the naval service, in the revolutionary war with Great Britain, shall be entitled to a pension 266 THIRTIETH CONGRESS. Sess. I. Ch. 121. 1848.during such widowhood, of equal amount per annum that their husbands would be entitled to, if living, under existing pension laws; to commence on the fourth day of March, eighteen hundred and forty-eight, and to be paid in the same manner that other pensions are paid No widow now receiving a pension to be entitled to a further pension under this act.to widows; but no widow now receiving a pension shall be entitled to receive a further pension under the provisions of this act; and no widow married aller the first day of January, one thousand eight hundred, shall be entitled to receive a pension under this act.
+That hereafter it Judge of the fifth circuit to hold court for district of Kentucky, in absence of judge of eighth circuit.shall be lawful for the judge of the fifth circuit of the courts of the United States to hold the Circuit Court for the district of Kentucky in the absence of the judge of the eighth circuit.
 
-Certain widows of revolutionary officers and soldiers, &c., to be entitled to a pension of equal amount to that their husbands would be entitled to, if living.
+Judge of the fifth circuit to hold court for district of Kentucky, in absence of judge of eighth circuit.
 
-No widow now receiving a pension to be entitled to a further pension under this act.
-
-And be it further enacted, That any pledge, mortgage, No mortgage, sale, assignment, &c., of claims under this act to be valid.sale, assignment, or transferor any right, claim, or interest, in any way granted by this act, shall be utterly void and of no effect, nor shall the annuities or pension granted by this act be liable to attachment, levy, or seizure by any process of law or equity, but shall enure wholly to the personal benefit of the pensioner or annuitant entitled to the same Rules of evidence.The same rules of evidence, regulations, and prescriptions shall apply and govern the Commissioner of Pensions and pension agents under this act as now prevail under existing pension laws which relate to widows of revolutionary officers and soldiers.
-
-No mortgage, sale, assignment, &c., of claims under this act to be valid.
-
-Rules of evidence.
-
-This act to take effect immediately.
-
-And be it further enacted, That this act shall take effect immediately.
-
-Approved, July 29, 1848.
+Approved, March 3, 1849.
