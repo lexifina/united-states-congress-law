@@ -1,11 +1,17 @@
 ## An Act
 
-for the Relief of James M. Scantland.
+for the Relief of Sidney Flower, of Louisiana, and for other Purposes.
 
-Aug. 7, 1848.
+March 3, 1849.
 
-A pension of $30 per month allowed James M. Scantland in lieu of the pension he now receives.
+That Sidney FlowerSidney Flower authorised to enter 159 68–100 acres of land in Louisiana. be, and he is hereby, authorized to enter, at the minimum price of one dollar and twenty-five cents per acre, lot number three in township one (north) of range eight east, containing one hundred and fifty-nine and sixty-eight one hundred acres, in the district north of Red River,Proviso. Louisiana: Provided, As said lot has been selected for schools, that a majority of the male inhabitants of the township shall assent to the purchase, by filing an instrument to that effect in the local land office.
 
-That the Secretary of War allow and pay to Major James M. Scantland, ofDavidson county, Tennessee, the sum of thirty dollars per month during his natural life, instead of the sum now paid him as an invalid pensioner, to commence from the twenty-first day of July, eighteen hundred and forty-eight.
+Sidney Flower authorised to enter 159 68–100 acres of land in Louisiana.
 
-Approved, August 7, 1848.
+Proviso.
+
+And be it further enacted, That upon such an instrumentOther school lands to be selected in lieu thereof. being filed in the aforesaid office, the proper authorities shall have the right to select an equal area for schools on other public lands, in the same land district.
+
+Other school lands to be selected in lieu thereof.
+
+Approved, March 3, 1849.
