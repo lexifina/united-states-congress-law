@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of James C. Strong.
+granting a Pension to Leann Cox.
 
-June 30, 1870.
+March 3, 1871.
 
-That the Secretary of War isPayment to James C. Strong. hereby authorized to recognize James C. Strong as colonel of the thirty-eighth (consolidated) regiment of New York volunteers, from November sixteenth, eighteen hundred and sixty-two, to June twenty-second, eighteen hundred and sixty-three; and the paymaster-general is hereby directed to pay to said James C. Strong the full pay and allowances of a colonel for said period.
+That the Secretary of the InteriorPension to Leann Cox. be, and he is hereby, authorized and directed to place the name of Leann Cox, mother of George C. Cox, late a private in company M, of the second regiment of California cavalry, upon the pension rolls, subject to the conditions and limitations of the pension laws, and to pay her a pension at the rate of eight dollars per month from the date of the passage of this act.
 
-Payment to James C. Strong.
+Pension to Leann Cox.
 
-Approved, June 30, 1870.
+Approved, March 3, 1871.
