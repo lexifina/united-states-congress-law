@@ -1,21 +1,67 @@
 ## An Act
 
-providing for the printing and binding sixty thousand copies of the Abstract of Infantry Tactics, including manoeuvres of light in fantry and riflemen, and for other purposes.
+making appropriations for certain fortifications during the year one thousand eight hundred and thirty-one.
 
-March 2, 1829.
+March 2, 1831.
 
 [Obsolete.]
 
-Secretary of War to contract for 60,000 copies of Infantry Tactics, &c.
+That the following sums be, and the same are hereby, appropriated, to be paid out of any unappropriated money in the treasury, for certain fortifications, viz:
 
-That the Secretary of War be, and he is hereby, authorized and directed to contract with Hilliard, Gray and Company, of Boston, or some other person or persons, for printing, binding, and delivering, sixty thousand copies of the Abstract of Infantry Tactics, including exercises and manoeuvres of light infantry and riflemen, for the use of the militia of the United States. Also,Also, 3000 copies exercise of field artillery. five thousand copies of a system of exercise and instruction of field artillery, including manoeuvres for light or horse artillery, as reported by the Secretary of War, on the eighth of January, eighteen hundred and twenty-seven, agreeably to the proposals of said Hilliard, Gray and Company, made to the Secretary of War, dated on the twenty-seventh October, eighteen hundred and twenty-seven, in their specimen marked B; and when so printed, bound and delivered, the Secretary of WarTo be distributed among the states, territories and District of Columbia, through their chief magistrates, &c. is hereby directed to apportion the same among the several states and territories, and in the District of Columbia, for the use of the militia thereof, according to the number of the militia in each state and territory and the District of Columbia; and to forward to the chief magistrate of each state and territory the number allowed to such state and territory as aforesaid, to be by said chief magistrate distributed among the officers of the militia of such state or territory, for their use, and the use of their successors in office, under such rules and regulations as they may direct. And the Secretary of War will cause the number of copies apportioned to the District of Columbia to be distributed among the officers of the militia in the District, under such rules and regulations as may be prescribed by. the President of the United States.
+George’s Island.For the preservation of George’s island, Boston harbour, five thousand dollars.
 
-Also, 3000 copies exercise of field artillery.
+George’s Island.
 
-To be distributed among the states, territories and District of Columbia, through their chief magistrates, &c.
+Fort Adams.For fort Adams, Rhode Island, one hundred thousand dollars.
 
-And be it further enacted, That the sum of fourteen thousandAppropriation. seven hundred and ninety dollars, is hereby appropriated out of any money in the treasury not otherwise appropriated, to defray the expense of printing, binding and distributing the same.
+Fort Adams.
 
-Appropriation.
+Ft. Hamilton.For the completion of fort Hamilton, New York, ten thousand dollars.
 
-Approved, March 2, 1829.
+Ft. Hamilton.
+
+Ft. Columbus.For repairing fort Columbus and Castle Williams, New York, twenty-five thousand dollars.
+
+Ft. Columbus.
+
+Fort Monroe.For fort Monroe, Virginia, eighty thousand dollars.
+
+Fort Monroe.
+
+Fort Calhoun.For fort Calhoun, Virginia, eighty thousand dollars.
+
+Fort Calhoun.
+
+Fort Macon.For the completion of fort Macon, seventy thousand dollars.
+
+Fort Macon.
+
+Oak Island.For the completion of the fort on Oak island, North Carolina, ninety-five thousand dollars.
+
+Oak Island.
+
+For fortifications at Charleston, South Carolina, forty-five thousandCharleston. dollars.
+
+Charleston.
+
+For fortifications at Pensacola, Florida, one hundred thousand dollars.Pensacola.
+
+Pensacola.
+
+For a fort at Mobile point, ninety thousand dollars.Mobile point.
+
+Mobile point.
+
+For repairs of the battery at Bienvenu, Louisiana, three thousand fourBienvenu. dollars.
+
+Bienvenu.
+
+For repairs of fort Wood, Louisiana, three thousand six hundredFort Wood. dollars.
+
+Fort Wood.
+
+For contingencies of fortifications, ten thousand dollars.Contingencies.
+
+Contingencies.
+
+Approved, March 2, 1831.
