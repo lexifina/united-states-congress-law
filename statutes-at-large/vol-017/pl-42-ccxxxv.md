@@ -1,13 +1,15 @@
 ## An Act
 
-to increase the capital Stock and to extend the Works of the Washington Gas-Light Company.
+to declare the true Intent and Meaning of the Act approved June eight, eighteen hundred and seventy-two, amendatory of the General Bankrupt Law.
 
-May 29, 1872.
+March 3, 1873.
 
-Washington gas-light company may increase its capital stock.That the capital stock of the Washington Gas-Light Company be, and the same is hereby, increased two hundred thousand dollars, with the privilege of increasing it not exceeding one million dollars, as the same may be required from time to time, for extending their works in the District of Columbia east of Rock Creek: Proviso.Provided, however, That said increase of capital stock shall not be made from undivided profits of said company which have already accrued, or may hereafter accrue, but from capital actually paid in : Provided also, That said increased capital stock shall be subject to all the conditions of the charter of said Washington Gas-Light Company.
+1872, ch. 339.
 
-Washington gas-light company may increase its capital stock.
+Ante, p. 334.
 
-Proviso.
+Exemptions allowed a bankrupt to be the same as allowed in any State in 1871, and to be valid against, &c.
 
-Approved, May 29, 1872.
+That it was the true intent and meaning of an act approved June eighth, eighteen hundred and seventy- two. entitled “An act to amend an act entitled ‘An act to establish a uniform system of bankruptcy throughout the United States,’ approved March second, eighteen hundred and sixty-seven,” that the exemptions allowed the bankrupt by the said amendatory act should, and it is hereby enacted that they shall, be the amount allowed by the constitution and laws of each State, respectively, as existing in the year eighteen hundred and seventy-one; and that such exemptions be valid against debts contracted before the adoption and passage of such State constitution and laws, as well as those contracted after the same, and against liens by judgment or decree of any State court, any decision of any such court rendered since the adoption and passage of such constitution and laws to the contrary notwithstanding.
+
+Approved, March 3, 1873.
