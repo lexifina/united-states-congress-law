@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Joseph Hill.
+for the Relief of the Heirs of Samuel R. Thurston, late Delegate from Oregon.
 
-August 6, 1856.
+March 2, 1857.
 
-ThatPension of Joseph Hill to be increased. the pension allowed to Joseph Hill, an invalid pensioner, be increased to twelve dollars per month, from June twenty-five, eighteen hundred and fifty-six, and to continue during his natural life.
+That the Secretary of the Treasury be authorized and directed to allow and pay, out of any money in the treasury not otherwise appropriated, to the legal representative of Payment to legal representative of Samuel R. Thurston, for his heirs.Samuel R. Thurston, late delegate from Oregon, for the benefit of his heirs, the difference between the pay he has already received for mileage, and that now allowed to and received by the present delegate.
 
-Pension of Joseph Hill to be increased.
+Payment to legal representative of Samuel R. Thurston, for his heirs.
 
-Approved, August 6, 1856.
+Approved, March 2, 1857.
