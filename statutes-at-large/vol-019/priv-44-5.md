@@ -1,13 +1,11 @@
-## Joint Resolution
+## An Act
 
-Authorizing Edwin James, consular agent at San Jose, to accept a piece of plate from the Queen of Great Britain.
+For the relief of John Gowers, late of company C. One hundred and eleventh regiment New York volunteers.
 
-March 23, 1876.
+Dec. 19, 1876.
 
-Be it resolved by the Senate and House of Representatives of the United States of America in Congress assembled,
+Record of John Gowers to be corrected.
 
-Edwin James may accept piece of plate.
+That the Secretary of War be, and he is hereby, authorised to so correct the record of John Gowers, late of company C. One hundred and eleventh regiment of New York volunteer infantry, as to remove the charge of desertion now standing against his name.
 
-That Edwin James, United States consular agent at San Jose, be, and he is hereby, authorized to accept from Her Majesty, the Queen of Great Britain, a piece of plate which she desires to present to him as a recognition of his courageous and efficient services rendered in support of J. Magee, the British vice-consul, when his life was threatened by the commandant of San Jose.
-
-Approved, March 23, 1876.
+Approved, December 19, 1876.
