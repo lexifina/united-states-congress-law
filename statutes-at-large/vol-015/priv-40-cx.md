@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to Austin M. Partridge.
+granting a Pension to Betsey S. Jackman.
 
-June 25, 1868.
+March 1, 1869.
 
-That the Secretary of the InteriorPension to Austin M. Partridge. be, and he is hereby, authorized and directed to place on the pension rolls, subject to the provisions and limitations of the pension laws, the name of Austin M. Partridge, late a wagoner in company F, twenty-373FORTIETH CONGRESS. Sess. II. Ch. 110, 111, 112, 113, 114. 1868.zsixth regiment of Iowa infantry, commencing March twenty-sixth, eighteen hundred and sixty-four.
+Pension to Betsey S. Jackman.
 
-Pension to Austin M. Partridge.
+That the Secretary of the Interior be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of Betsey S. Jackman, foster-mother of Benjamin H. Jackman, late of company I, twenty-third regiment of Massachusetts volunteers, commencing May sixteenth, eighteen hundred and .sixty-four.
 
-Approved, June 25, 1868.
+Approved, March 1, 1869.
