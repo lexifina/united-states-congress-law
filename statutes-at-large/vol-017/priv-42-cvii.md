@@ -1,13 +1,11 @@
 ## An Act
 
-for the Relief of George H. Rupp.
+granting a Pension to Lucinda Thompson.
 
-April 17, 1872.
+Feb. 5, 1873.
 
-Payment to George H. Rupp.
+Pension to Lucinda Thompson.
 
-That the Secretary of the Treasury be, and he is hereby, authorized and directed to pay to George H. Rupp, of Ohio, or his legal representative, out of any money in the Treasury Department not otherwise appropriated, the sum of one hundred dollars; which payment shall be in full of his claims for loss of United States Paymaster Vrooman’s check, number four thousand seven hundred and thirteen, stolen from the United States mails, but never presented for payment: Proviso.eProvided, That before the payment of the above-named sum, the Secretary of the Treasury shall require from the said George H. Rupp a sufficient bond of indemnity against the future presentation of the abovenamed check.
+That the Secretary of the Interior be, and he is hereby, authorized and directed to place upon the pension roll, subject to the provisions and limitations of the pension laws, the name of Lucinda Thompson, widow of Lewis S. Thompson, late a private in company A, thirty-first regiment of Illinois volunteers.
 
-Proviso.
-
-Approved, April 17, 1872.
+Approved, February 5, 1873.
