@@ -1,21 +1,57 @@
 ## An Act
 
-to allow the importation if old copper, saltpetre and sulphur, free of duty.
+further to amend the several acts for the establishment and regulation of the Treasury, War and Navy departments.
 
-March 4, 1808.
+March 3, 1809.
 
-[Obsolete.]
+Act of May 8, 1792, ch. 37.
 
-That from and after the thirty-first Old copper may be imported free from duty after March 31, 1808.day of March next, no duty shall be demanded or collected on the importation of old copper, which term shall apply only to such copper manufactures as have been worn out or otherwise so damaged as to be unfit for any other purpose than that of supplying a raw material, to be manufactured anew. And it shall be lawful for the collector of the port Persona to determine if the article imported is within the provision of this act.or district in which such old copper shall arrive, should any doubt arise whether such importation conies within the intent and meaning of this act, to appoint one person, and the owner, importer, or consignee, to appoint another, who shall ascertain whether the copper imported comes under the denomination of old copper, as above described; and the proceedings in this instance shall be conducted in the like manner and form as the proceedings are directed to be had by the fifty-second section of the 1799, ch. 22, sec. 52.act passed the second of March, one thousand seven hundred and ninety-nine, regulating the collection of duties on imports and tonnage, in cases of incomplete entry, or of damage sustained by goods, wares and merchandise during the voyage.
+Act of March 3, 1795, ch. 48.
 
-Old copper may be imported free from duty after March 31, 1808.
+Act of April 21, 1808, ch. 48.
 
-Persona to determine if the article imported is within the provision of this act.
+Act of March 3, 1817, ch. 45.
 
-1799, ch. 22, sec. 52.
+Act of May 1, 1820, ch. 50.
 
-And be it further enacted, That from and after the said thirty-first Saltpetre and sulphur may also be imported free from duties.day of March next, no duty shall be demanded or collected on the importation of saltpetre or sulphur.
+Warrants to be charged to the distinct appropriations on which they are founded.
 
-Saltpetre and sulphur may also be imported free from duties.
+Payments to be charged to specific appropriations.
 
-Approved, March 4, 1808.
+That all warrants drawn by the Secretary of the Treasury, or of War, or of the Navy, upon the Treasurer of the United States, shall specify the particular appropriation or appropriations to which the same should be charged: the monies paid by virtue of such warrants shall, in conformity therewith, be charged to such appropriation or appropriations, in the books kept in the office of the comptroller of the treasury, in the case of warrants drawn by the Secretary of the Treasury, and in the books of the accountants of the war or navy department respectively, in the case of warrants drawn by the Secretary of War, or by the Secretary of the Navy; and the officers, agents, or other persons, who may be receivers of public monies, shall render distinct accounts of the application of such monies according to the appropriation or appropriations under which the same shall have been drawn, and the Secretary of War and of the Navy shall, on the first day of January, in each and every year, severally report to Congress a distinctSeparate accounts to be rendered to Congress by the officers. account of the expenditure and application of all such sums of money as may, prior to the thirtieth day of September preceding, have been by them respectively drawn from the treasury in virtue of the appropriation law of the preceding year, and the sums appropriated by law for each branch of expenditure in the several departments shall be solely applied to the objects for which they are respectively appropriated, and to no other:The President during the recess of Congress may order a portion of the monies appro. Provided nevertheless, that during the recess of Congress, the President of the United States may, and he is hereby authorized, on the application of the secretary of the proper department, and not otherwise, to direct, if in his opinion necessary for the public service, that a portion 536 TENTH CONGRESS. Sess. II. Ch. 23. 1809. priated for a particular branch of expenditure to be applied to another branch of expenditure in the same department; this application to be laid before Congress.Comptroller of the treasury authorized to cause the settlement of certain accounts.Annual statement to be laid before Congress by the comptroller of certain delinquencies.of the monies appropriated for a particular branch of expenditure in that department, be applied to another branch of expenditure in the same department, in which case a special account of the monies thus transferred, and of their application, shall be laid before Congress during the first week of their next ensuing session.
+
+Separate accounts to be rendered to Congress by the officers.
+
+The President during the recess of Congress may order a portion of the monies appro.
+
+priated for a particular branch of expenditure to be applied to another branch of expenditure in the same department; this application to be laid before Congress.
+
+Comptroller of the treasury authorized to cause the settlement of certain accounts.
+
+Annual statement to be laid before Congress by the comptroller of certain delinquencies.
+
+And be it further enacted, That it shall be the duty of the comptroller of the treasury, in every case where in his opinion further delays would be injurious to the United States, and he is hereby authorized to direct the auditor of the treasury, and the accountants of the war and navy departments, at any time, forthwith to audit and settle any particular account which the said officers may be respectively authorized to audit and settle, and to report such settlement for his revision and final decision. And the said comptroller shall also lay an annual statement before Congress, during the first week of their session, of the accounts in the treasury, war or navy departments, which may have remained more than three years unsettled, or on which balances appear to have been due more than three years, prior to the thirtieth of September then last past, together with a statement of the causes which have prevented the settlement of the accounts or the recovery of the balances due to the United States.
+
+Agents for the purchase of supplies and making of contracts, and disbursements.
+
+And be it further enacted, That exclusively of the purveyor of public supplies, paymasters of the army, pursers of the navy, military agents, and other officers already authorized by law, no other permanent agents shall be appointed either for the purpose of making contracts, or for the purchase of supplies, or for the disbursement in any other manner, of monies for the use of the military establishment, or of the navy of the United States, but such as shall be appointed by the President of the United States, with the advice and consent of the Senate: Provided, The President may during the recess of the Senate appoint agents and fix the number and compensation.Limitation of the compensation.that the President may, and he is hereby authorized, in the recess of the Senate, to appoint all or any of such agents, which appointments shall be submitted to the Senate at their next session, for their advice and consent, and the President of the United States is hereby authorized, until otherwise provided by law, to fix the number and compensations of such agents: Provided, that the compensation allowed to either shall not exceed one per centum on the public monies disbursed by him, nor in any instance the compensation allowed by law to the purveyor of public supplies.
+
+The President may during the recess of the Senate appoint agents and fix the number and compensation.
+
+Limitation of the compensation.
+
+Agents, &c. to give bonds.
+
+And be it further enacted, That every such agent as may be appointed by virtue of the next preceding section, and every purser of the navy, shall give bond with one or more sufficient sureties, in such sums as the President of the United States may direct, for the faithful discharge of the trust reposed in him; and the paymaster of the army, the military agents, the purveyor of public supplies, the pursers of the navy, and the agents appointed by virtue of the preceding section, shall, To keep the public money in banks, &c. &c.whenever practicable, keep the public monies in their hands, in some incorporated bank, to be designated for the purpose by the President of the United States, and shall make monthly returns in such form as may be prescribed by the treasury department, of the monies received and expended during the preceding month, and of the unexpended balance in their hands.
+
+To keep the public money in banks, &c. &c.
+
+Purchases and contracts, how to be made, &c. &c.
+
+And be it further enacted, That all purchases and contracts for supplies or services which are or may, according to law, be made by or under the direction of either the Secretary of the Treasury, the Secretary of War, or the Secretary of the Navy, shall be made either by open purchase, or by previously advertising for proposals respecting the same: An annual statement of contracts and purchases to be laid before Con-And an annual statement of all such contracts and purchases, and also of the expenditure of the monies appropriated for the contingent expenses of the military establishment, for the contingent expenses of the navy of the United States, and for the discharge of miscellaneous 537 TENTH CONGRESS. Sess. II. Ch. 29, 30. 1809. claims not otherwise provided for, and paid at the treasury, shall begress at the beginning of each year. laid before Congress at the beginning of each year, by the secretary of the proper department.
+
+An annual statement of contracts and purchases to be laid before Con-
+
+gress at the beginning of each year.
+
+Approved, March 3, 1809.
