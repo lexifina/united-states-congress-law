@@ -1,17 +1,17 @@
 ## An Act
 
-for the relief of William Tharp.
+for the relief of Josiah Barker.
 
-Feb. 24, 1832.
+Feb. 9, 1833.
 
-That the proper accounting officers of the treasury Accounts to be opened, &c.be, and they are hereby, authorized and required to open and adjust the accounts of William Tharp, late a suttler in the army of the United States, and allow to him interest on moneys paid and advanced by him for letters of administration on the estates of deceased non-commissioned officers and soldiers, where allowances have heretofore been made to him for debts due to him from such deceased non-commissioned officers and soldiers; and shall allow to the said Tharp, in cases where he has taken out letters of administration, the per centage allowed by the laws of Maryland on settlements made by administrators, on the several sums Proviso.settled by him as administrator: Provided, That no larger sum shall in any case be awarded to said Tharp, on account of his claims against any deceased non-commissioned officer or soldier, than appears from the muster and pay rolls to be actually and justly due to such non-commissioned officer and soldier from the United States.
+That Josiah Barker be, and he is hereby, confirmed in his title to a tract of land of one thousand and one superficial Land title confirmed. arpens and three hundred toises, having a front of thirteen arpens and six toises, on the Mississippi, in the parish of East Baton Rouge, in the State of Louisiana, it being the same land granted by separate patents to Zachariah Norton and John Fitz Patrick, dated February fourteenth, one thousand seven hundred and eighty-six, and signed by Estevan Miro, Governor General of Louisiana.
 
-Accounts to be opened, &c.
+Land title confirmed.
+
+And be it further enacted, That the said Josiah Barker be Same as to double concession of part of the above tract. confirmed in his title to a tract of land, not exceeding the quantity of twelve hundred and eighty acres, by virtue of an order of survey for a double concession, granted by the Baron de Carondelet, on the twentieth of January, one thousand seven hundred and ninety-five, in favor of widow Hindson, to be located adjacent to and back of the lower tract of eleven arpens front, confirmed in the first section of this act, and not to extend more than forty arpens in the rear of the said front tract: Provided, That this confirmation shall only amount to a relinquishment Proviso. of title on the part of the United States, and not to prejudice the rights of third persons.
+
+Same as to double concession of part of the above tract.
 
 Proviso.
 
-Appropriation.
-
-And be it further enacted, That the sums awarded to the said Tharp, under the foregoing section, be paid out of any moneys in the treasury, not otherwise appropriated.
-
-Approved, February 24, 1832.
+Approved, February 9, 1833.
