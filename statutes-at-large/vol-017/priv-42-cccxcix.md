@@ -1,17 +1,11 @@
 ## An Act
 
-for the Relief of Joseph A. Clay, of Philadelphia.
+granting a Pension to Job S. Goff.
 
-June 8, 1872.
+March 3, 1873.
 
-Preamble.
+That the Secretary of the Interior Pension to Job S. Goff.be, and he is hereby, authorized and directed to place upon the pension roll, subject to the provisions and limitations of the pension laws, the name of Job S. Goff, late a private of company K, forty-second Ohio volunteers.
 
-Vol. viii. p. 460.
+Pension to Job S. Goff.
 
-That the Secretary of the Treasury shall issue certificates of Spanish indemnity to Joseph A. Clay, forCertificates of Spanish indemnity to be issued to Joseph A. Clay. the sums of two hundred and three dollars and fourteen cents and six hundred and fifty-one dollars and eight cents, and he is hereby empowered so to do, to be held by the said Joseph A. Clay in lieu and stead of like certificates of the same kind and amount, and to bear the same date as the said original certificates: Provided, That the said claimant shall giveProviso. security in double the amount of the said awards that no claim shall be made upon the said lost certificates, or that, if any such claim shall be established thereon, he will return and cancel the said new certificates.
-
-Certificates of Spanish indemnity to be issued to Joseph A. Clay.
-
-Proviso.
-
-Approved, June 8, 1872.
+Approved, March 3, 1873.
