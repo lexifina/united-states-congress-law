@@ -1,15 +1,11 @@
 ## An Act
 
-for the Relief of John Tucker.
+for the Relief of Matthew G. Emery.
 
-August 18, 1856.
+March 3, 1857.
 
-ThatPayment to John Tucker. the Secretary of War cause to be paid to John Tucker, of Florida, the amount to which he would have been entitled under the act entitled “ An act providing payment for certain military services in Florida,” approved March third, one thousand1845. ch. 64.Vol. v. p. 745. eight hundred and forty-five, had his name appeared upon the roll as a private in Major Isaac Garrasoii’s command.
+That the Secretary of the Treasury be and he hereby is directed out of any money in the treasury $3,375 to be paid to Matthew G. Emery in full of an account.not otherwise appropriated, to pay to Matthew G. Emery the sum of three thousand three hundred and seventy-five dollars, in full of his account for hauling marble for the government from the seventh day of September, eighteen hundred and fifty-two, to the eleventh day of April, eighteen hundred and fifty-three, which account is set out in the petition filed by the claimant in this cause.
 
-Payment to John Tucker.
+$3,375 to be paid to Matthew G. Emery in full of an account.
 
-1845. ch. 64.
-
-Vol. v. p. 745.
-
-Approved, August 18, 1856.
+Approved, March 3, 1857.
