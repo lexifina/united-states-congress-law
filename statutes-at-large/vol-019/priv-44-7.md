@@ -1,11 +1,15 @@
-## An Act
+## Joint Resolution
 
-To remove political disabilities of George S. Hawkins, of Florida
+Granting the rights and benefits of the Soldiers Home to John News.
 
-Feb. 7, 1876.
+April 6, 1876.
 
-That the political disabilities imposed byPolitical disabilities of George S. Hawkins. the fourteenth amendment of the Constitution of the United States by reason of participation in the rebellion, be, and they are hereby, removed from George S. Hawkins, of the State of Florida.
+Be it resolved by the Senate and House of Representatives of the United States of America in Congress assembled,
 
-Political disabilities of George S. Hawkins.
+Benefits of Soldiers’ Home to John News.
 
-Approved, February 7, 1876.
+That the commissioners of the Soldiers’ Home be, and they are hereby, authorized and directed to admit John News to the rights and benefits of said Soldiers’ Home: Provided, That it shall satisfactorily appear to said commissioners that said News has R. S. 4822, p. 943.not incurred any of the disqualifications named in section forty eight hundred and twenty two of the Revised Statutes of the United States.
+
+R. S. 4822, p. 943.
+
+Approved, April 6, 1876.
