@@ -1,25 +1,25 @@
 ## An Act
 
-to authorize the state of Illinois to open a canal through the public lands, to connect the Illinois river with Lake Michigan.
+to extend the charter of the Mechanics’ Bank of Alexandria, in the District of Columbia.
 
-March 30, 1822.
+Feb. 21, 1823.
 
-That the state of IllinoisAct of March 2, 1827, ch. 51.Illinois authorized to survey and mark through public lands, the route of a canal, connecting Illinois river with the southern bend of Lake Michigan, and 90 feet on each side reserved and vested in the state for a canal on condition, &c. be, and is hereby, authorized to survey and mark, through the public lands of the United States, the route of the canal connecting the Illinois river with the southern bend of Lake Michigan; and ninety feet of land on each side of said canal shall be for ever reserved from any sale to be made by the United States, except in the cases hereinafter provided for, and the use thereof for ever shall be, and the same is hereby, vested in the said state for a canal, and for no other purpose whatever; on condition, however, that if the said state does not survey and direct by law said canal to be opened, and return a complete map thereof to the Treasury Department, within three years from and after the passing of this act; or if the said canal be not completed, suitable for navigation, within twelve years thereafter; or if said ground shall ever cease to be occupied by, and used for, a canal, suitable for navigation; the reservation and grant hereby made shall be void and of none effect: Provided always, and it is hereby enacted and declared, That nothingProviso; no obligation on the part of the United States to appropriate money, &c. in this act contained, or that shall be done in pursuance thereof, shall be deemed or construed to imply any obligation on the part of the United States to appropriate any money to defray the expenses of surveying or opening said canal: Provided also, and it is hereby further enacted and declared, That the said canal, when completed, shall be, and for ever remain, a public highway for the use of the government of the UnitedProviso; canal always a public highway, free of toll to States, free from any toll or other charge whatever, for any property of660SEVENTEENTH CONGRESS. Sess. I. Ch. 15. 1822. the United States.the United States, or persons in their service, passing through the same.
+[Expired.]
 
-Act of March 2, 1827, ch. 51.
+Charter of Mechanics’ Bank of Alexandria extended to March 3, 1836.
 
-Illinois authorized to survey and mark through public lands, the route of a canal, connecting Illinois river with the southern bend of Lake Michigan, and 90 feet on each side reserved and vested in the state for a canal on condition, &c.
+That the act incorporating the Mechanics’ Bank of Alexandria, in the District of Columbia, be, and the same is hereby, extended and limited to the third day of March, one thousand eight hundred and thirty-six, under and subject to all limitations, modifications, and conditions, as are enacted and applied to the other incorporated banks of the District of Columbia, by an act, entitled “An act to extend the charters of certain banks in the District of Columbia,” March 2, 1821, ch. 18.which passed the second day of March, one thousand eight hundred and twenty-one.
 
-Proviso; no obligation on the part of the United States to appropriate money, &c.
+March 2, 1821, ch. 18.
 
-Proviso; canal always a public highway, free of toll to
+Stockholders disagreeing from renewal, may compel the bank to refund their stock.
 
-the United States.
+And be it further enacted, That, if any stockholder or stockholders, in said bank, who have not assented to the renewal of the said charter, shall, within two months from the passing of this act, file his or their declaration, in writing, in the said bank, declaring himself or themselves dissatisfied with said renewal, and his or their determination to withdraw his or their interest from the same; and if the said bank cannot agree with such stockholder or stockholders, on the amount of such interest, and shall not forthwith pay the same, then it shall be lawful for the circuit court of the District of Columbia, at Alexandria, on the petition in writing of such stockholder or stockholders, to appoint three commissioners, whose duty it shall be to ascertain the value of the interest of such stockholder or stockholders, in said bank, for which purpose such commissioners shall, under the direction of said court, have access to the books, papers, and accounts, of said bank, and on the report of said commissioners, and such other evidence as may be laid before the said court, the said court shall proceed to ascertain the value of the interest of such stockholder or stockholders in said bank and shall adjudge and decree the value so ascertained, to be paid to him or them by the said bank, SEVENTEENTH CONGRESS. Sess. II. Ch . 15, 16. 1823. 727 and shall have power to enforce such judgment or decree, by execution, attachment, or other legal process.
 
-And be it further enacted, Sections through which the canal passes reserved until, &c.The state may use necessary adjacent materials without waste.That every section of land through which said canal route may pass, shall be, and the same is hereby, reserved from future sale, until hereafter specially directed by law: and the said slate is hereby authorized and permitted, without waste, to use any materials on the public lands adjacent to said canal, that may be necessary for its construction.
+And be it further enacted, That this act be, and the same isThis act declared to be a public act.Mechanics’ Bank of Alexandria. hereby declared to be, a public act, and that so much and such parts of the act incorporating the said Mechanics’ Bank of Alexandria, as may be repugnant to this act, be, and the same is hereby, repealed and annulled.
 
-Sections through which the canal passes reserved until, &c.
+This act declared to be a public act.
 
-The state may use necessary adjacent materials without waste.
+Mechanics’ Bank of Alexandria.
 
-Approved, March 30, 1822.
+Approved, February 21, 1823.
