@@ -1,11 +1,13 @@
 ## An Act
 
-for the relief of Joseph Swartwood.
+granting a pension to Colonel Gideon Morgan, of the State of Tennessee.
 
-March 3, 1835.
+May 14, 1836.
 
-That the Secretary of War be authorized, em-powered, and directed, and he is hereby authorized, empowered,Payment of arrears of pension. and directed to pay to Joseph Swartwood, now an invalid pensioner, at and after the rate of four dollars per month, from and after the time when, by reason of the loss of his certificate, his pay ceased, until the time when the pension of the said Swartwood began to be paid under his present certificate; that amount being due to him, the said Swartwood, as arrears of his pension, and not having been paid by reason of the loss of his said certificate.
+That the Secretary of War be, and he is hereby, To be placed on pension roll.Act of July 2, 1836, ch. 267, sec. 3.directed to place the name of Colonel Gideon Morgan, of the State of Tennessee, on the roll of invalid pensioners, at the rate of thirty dollars per month, to commence on the first day of January, in the year eighteen hundred and thirty-four, and to continue during his natural life.
 
-Payment of arrears of pension.
+To be placed on pension roll.
 
-Approved, March 3, 1835.
+Act of July 2, 1836, ch. 267, sec. 3.
+
+Approved, May 14, 1836.
