@@ -1,11 +1,13 @@
 ## An Act
 
-for the Relief of Jefferson W. Davis.
+for the Relief of P. W. Standifer.
 
-June 8, 1872.
+March 3, 1873.
 
-That the paymaster-general ofPayment to Jefferson W. Davis. the army be, and he is hereby, authorized and directed to pay to Jefferson W. Davis, late of the sixty-fourth regiment New York volunteers, out of any money appropriated, or which may hereafter be appropriated, for the pay of the army, a sum equal to the pay and emoluments of a first lieutenant of infantry, from the twenty-third day of June, eighteen hundred and sixty-four, to the tenth day of May, eighteen hundred and sixty-five, deducting whatever pay he may have received for that period.
+That the proper accounting officer Claim of P. W. Standefer to be allowed.of the United States be authorized and directed to audit and allow the claim of P. W. Standefer, for services rendered as a telegraph operator by direction of the military authorities of the United States in the war of the rebellion, for a period not exceeding six months, at the rate of one hundred dollars per month, and that the same be paid out of any money in the treasury not otherwise appropriated: Provided, That it shall be Proviso.satisfactorily proved that such services were actually rendered.
 
-Payment to Jefferson W. Davis.
+Claim of P. W. Standefer to be allowed.
 
-Approved, June 8, 1872.
+Proviso.
+
+Approved, March 3, 1873.
