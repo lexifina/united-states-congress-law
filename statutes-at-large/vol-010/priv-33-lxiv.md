@@ -1,9 +1,11 @@
 ## An Act
 
-to authorize a Register to be issued to the Steamer “El Paraguay,” by a new name.
+for the Relief of John Steene.
 
-June 22, 1854.
+Feb. 10, 1855.
 
-That the Secretary of the Treasury be, and hereby is, authorized and directed to cause to be issued a register to the American-built steamer “El Paraguay,” by the name of “V. H. Joy,” the said steamer having been condemned as unseaworthy, and sold in a Brazilian port, but now lying at the port of New Orleans, and owned by an American citizen.
+John Steene to be placed on pension roll for life at $8 per month from Jan. 1, 1853.
 
-Approved, June 22, 1854.
+That the Secretary of the Interior be instructed to place the name of John Steene upon the roll of invalid pensions, and to pay him a pension, at the rate of eight dollars per month, during his natural life, commencing on the first day of January, eighteen hundred and fifty-three.
+
+Approved, February 10, 1855.
