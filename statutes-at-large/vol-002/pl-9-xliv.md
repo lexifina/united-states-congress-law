@@ -1,11 +1,11 @@
 ## An Act
 
-making a further appropriation towards completing the south wing of the Capitol, at the city of Washington.
+disapproving of an act passed by the governor and judges of the territory of Michigan, intituled “An act concerning the Bank of Detroit.”
 
-April 21, 1806.
+March 3, 1807.
 
-Specific approriation.
+That an act, intituled “An act Establishment of the bank of Detroit disapproved of.concerning the bank of Detroit,” adopted and published by the governor and judges of the territory of Michigan, on the nineteenth day of September, in the year of our Lord one thousand eight hundred and six, is hereby disapproved of by Congress, and that the same shall be of no force or effect.
 
-That a sum not exceeding forty thousand dollars, shall be, and the same is hereby appropriated, to be applied under the direction of the President of the United States, towards completing the south wing of the Capitol, at the city of Washington, which said sum shall be paid out of any money in the treasury, not otherwise appropriated.
+Establishment of the bank of Detroit disapproved of.
 
-Approved, April 21, 1806.
+Approved, March 3, 1807.
