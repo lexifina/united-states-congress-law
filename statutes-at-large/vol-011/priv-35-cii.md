@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Simeon Stedman.
+for the Relief of John Perry, of Illinois.
 
-June 5, 1858.
+March 3, 1859.
 
-That the Secretary of War be, and hereby is, directed to instruct the proper disbursing officer to pay to Simeon Stedman, who served in Captain Christopher Ripley’s company Simeon Stedman to be paid for services in the war of 1812.of the thirty-seventh infantry during the war with Great Britain in eighteen hundred and twelve, such sum or sums as may have accrued to him from the time of his last receiving payment for services till the end of the war; and that said payment shall be made out of any moneys in the treasury not otherwise appropriated.
+That the Secretary of the Interior be, and he is hereby, authorized and directed to place the name of John Perry to have pension at $8 a month from Feb. 15, 1858.John Perry, of Illinois, on the list of invalid pensioners, at the rate of eight dollars per month, commencing on the fifteenth day of February, Anno Domini one thousand eight hundred and fifty-eight, and continue during his natural life.
 
-Simeon Stedman to be paid for services in the war of 1812.
+John Perry to have pension at $8 a month from Feb. 15, 1858.
 
-Approved, June 5, 1858.
+Approved, March 3, 1859.
