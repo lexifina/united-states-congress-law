@@ -1,13 +1,13 @@
 ## An Act
 
-to authorize the adjournment of District Courts by Marshals, in certain cases.
+in addition to “An act to make provision for persons that have been disabled by known wounds received in the actual service of the United States, during the revolutionary war.”
 
-March 26, 1804.
+March 3, 1805.
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That in case of the inabilityAct of Sept. 24, 1789, ch. 20.In case of the inability of the judge of any district court to attend, the marshal may adjourn the court. of the judge of any district court to attend on the day appointed for holding a special or an adjourned district court, such court may, by virtue of a written order from the judge thereof, directed to the marshal of the district, be adjourned by the marshal to the next stated term of said court, or to such day prior thereto, as in the said order shall be appointed.
+The provisions contained in the first section of the act of March 3, 1803, ch. 37, relating to pensions extended.
 
-Act of Sept. 24, 1789, ch. 20.
+That the provisions contained in the first section of “An act to make provision for persons that have been disabled by known wounds, received in the actual service of the 346EIGHTH CONGRESS. Sess. II. Ch. 47. Resolutions. 1805. United states, during the revolutionary war,” passed the third day of March, one thousand eight hundred and three, are hereby extended to all those persons in the service of the United States, who, in consequence of their disability by known wounds, received in actual service during the revolutionary war, resigned their commissions, or took discharges; or who, after incurring their disability, were taken captive by the enemy, and remained either in captivity or on parole, until the close of the war; or who, in consequence of known wounds received in the actual service of the United States, have at any period since, become and continued Persons who apply for a pension must conform to the requirements of the act of March 3, 1803, ch. 37. disabled, in such manner as to render them unable to procure a subsistence by manual labour: Provided, that every person of the several descriptions herein mentioned, applying for a pension, shall in all other respects conform to the requirements of the act to which this is an addition.
 
-In case of the inability of the judge of any district court to attend, the marshal may adjourn the court.
+Persons who apply for a pension must conform to the requirements of the act of March 3, 1803, ch. 37.
 
-Approved, March 26, 1804.
+Approved, March 3, 1805.
