@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Julia M. Molin.
+granting a Pension to Benjamin T. Raines of Indiana.
 
-July 13, 1868.
+March 3, 1869.
 
-That the Secretary of the InteriorPayment to Julia M. Molin. is hereby authorized and directed to allow and to pay to Julia M. Molin, of Stockholm, Sweden, widow of Charles G. Molin, late a private in the second regiment of Minnesota volunteers, at the rate of eight dollars per month, from the eighteenth day of May, in the year eighteen hundred and sixty-two, the date of the death of her said husband, until the nineteenth day of December, in the year eighteen hundred and sixty-seven, the date of the commencement of the pension heretofore allowed her.
+That the Secretary of the Inte- 460 FORTIETH CONGRESS. Sess. III. Ch. 168, 169, 170, 171, 172. 1869. Pension to Benjamin T. Eames.rior be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of Benjamin T. Raines, of Indiana, late a private in Captain Branham’s company, one hundred and fifth regiment Indiana militia, and to pay him a pension at the rate of fifteen dollars per month, to commence on the fourteenth day of July, eighteen hundred and sixty-three.
 
-Payment to Julia M. Molin.
+Pension to Benjamin T. Eames.
 
-Approved, July 13, 1868.
+Approved, March 3, 1869.
