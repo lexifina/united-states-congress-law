@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to Cornelia K. Schmidt, Widow of Adam Schmidt, deceased, late a Private in Company A, Thirty-Seventh Ohio Volunteers.
+for the Relief of Lieutenant Leonidas Smith, late of the Twenty-second Regiment Indiana Volunteer Infantry.
 
-June 25, 1868.
+March 1, 1869.
 
-That the Secretary of the InteriorPension to Cornelia K. Schmidt. be, and is hereby, authorized and directed to place on the pension rolls the name of Cornelia K. Schmidt, widow of Adam Schmidt, deceased, a private in company A, thirty-seventh regiment of Ohio volunteers, and that she be paid a pension allowed a private during her widowhood, subject to the provisions and limitations of the pension laws, to commence on the tenth day of April, eighteen hundred and sixty-four; and in case of her death or marriage, then the pension to be paid to the minor children of said Adam Schmidt, deceased, as may be under sixteen years of age, subject to the provisions of the general pension laws.
+Allowance to Leonidas Smith.
 
-Pension to Cornelia K. Schmidt.
+That the Secretary of the Treasury be, and he is hereby, authorized and required to audit and allow to Lieutenant Leonidas Smith, late of company K, twenty-second regiment Indiana volunteer infantry, the full pay and allowances of a first lieutenant in the active service in the army in the late war, from the twenty-eighth day of February, eighteen hundred and sixty-three, to the twenty-third day of January, eighteen hundred and sixty-four, in full payment for unpaid salary and allowances for said period of time.
 
-Approved, June 25, 1868.
+Approved, March 1, 1869.
