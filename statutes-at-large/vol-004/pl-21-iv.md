@@ -1,17 +1,21 @@
-## An Act
+## Resolution
 
-extending the term within which merchandise may he exported with the benefit of drawback.
+for obtaining the aggregate returns of former enumerations of the population of the United States.
 
-Jan. 6, 1829.
+May 28, 1830.
 
-All merchandise now entitled to debenture, or which may be hereafter imported, to be allowed the benefit of drawback, &c.
+Resolved by the Senate and House of Representatives of the United States of America, in Congress assembled,
 
-That from and after the passage of this act, all goods, wares, and merchandise which are now entitled to debenture, or which may be hereafter imported, may be exported with the benefit of drawback, and without any deduction from the amount of the duty on the same, at any time within three years from the date when Proviso.the same may have been, or shall be imported: Provided, That all existing laws regulating the exportation of goods, wares, and merchandise, shall have been in all other respects complied with.
+Returns to be transmitted to Department of State.
 
-Proviso.
+That the clerks of the several district and superior courts of the United States be, and they are hereby, directed to transmit to the Secretary of State, the several returns of the enumeration of the inhabitants of the United States, filed in their Act of March 1, 1790, ch. 2.Act of Feb. 28, 1800, ch. 12.Act of March 26, 1810, ch.17.Act of March 14, 1820, ch. 24.respective offices by direction of the several acts of Congress, passed the first of March, one thousand seven hundred and ninety; the twenty-eighth of February, one thousand eight hundred; the twenty-sixth of March, one thousand eight hundred and ten; and the fourteenth of March, one thousand eight hundred and twenty.
 
-Proviso.And provided further, That this act shall not be so construed as to alter in any manner the terms of credit now allowed by law for the duties on goods, wares, or merchandise, imported.
+Act of March 1, 1790, ch. 2.
 
-Proviso.
+Act of Feb. 28, 1800, ch. 12.
 
-Approved, January 6, 1829.
+Act of March 26, 1810, ch.17.
+
+Act of March 14, 1820, ch. 24.
+
+Approved, May 28, 1830.
