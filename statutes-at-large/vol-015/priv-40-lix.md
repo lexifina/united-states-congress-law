@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to Sarah Webb, Widow of William R. and her minor Child.
+providing for the Payment of Captain Goldman Bryson’s Mounted Company.
 
-June 11, 1868.
+March 1, 1869.
 
-That the Secretary of the InteriorPension to Sarah Webb. is hereby authorized and directed to place the name of Sarah Webb, widow of William R. Webb, a private in company K, first regiment Tennessee infantry volunteers, on the pension roll, and to pay her at the rate of eight dollars per month, to commence from the fourteenth day of May, eighteen hundred and sixty-three, to continue during her widowhood, and the additional sum of two dollars per month for the minor child of said William R. Webb, to commence from the twenty-fifth day of July, eighteen hundred and sixty-six, and to continue until the said child shall have attained the age of sixteen years.
+Payment of Captain Goldman Bryson’s company of mounted volunteers.
 
-Pension to Sarah Webb.
+That the company of mounted volunteers raised and commanded by Captain Goldman Bryson, of Cherokee county, State of North Carolina, under authority of Major-General Rosecrans, and received into the service of the United States by Major-General Burnside, September twenty-ninth, eighteen hundred and sixty-three, and such men as were accepted into the service of the United States by the said Captain Goldman Bryson within one month thereafter, and the widows, heirs, and legal representatives of the officers and enlisted men, shall be entitled to pay, bounty, pension, and allowances according to their grade and time of service as other volunteers in the service of the United States, notwithstanding any informality in their muster or enlistment into the service of the United States, under such rules and regulations as may be adopted by the proper accounting officer of the treasury.
 
-Approved, June 11, 1868.
+Approved, March 1, 1869.
