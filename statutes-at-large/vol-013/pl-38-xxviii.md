@@ -1,0 +1,11 @@
+## An Act
+
+to constitute Parkersburg, in the State of West Virginia, a Port of Delivery.
+
+March 11, 1864.
+
+Parkersburg, in West Virginia, made a port of delivery.
+
+That Parkersburg, in the State of West Virginia, shall be, and is hereby, constituted a port of delivery, within the collection district of New Orleans; and there shall be appointed a surveyor of customs to reside at said port, who shall, in addition to his own duties, perform the duties and receive the salary and emoluments prescribed by the act of congress approved on the second of March, eighteen hundred and thirty-one, for importing merchandise into Pittsburg, Wheeling, and other places.
+
+Approved, March 11, 1864.
