@@ -1,11 +1,11 @@
 ## An Act
 
-granting a pension to Benjamin Leslie.
+for the relief of Joseph W. Wormstead of Marblehead, master and owner of the schooner Sally, and the crew of said vessel.
 
-March 3, 1835.
+May 14, 1836.
 
-That the Secretary of War be authorized andTo be placed on pension roll. directed to place the name of Benjamin Leslie on the roll of invalid pensioners, at the rate of eight dollars per month to commence on the first day of January, one thousand eight hundred and thirty-four.
+That the collector of the port of Marblehead, in the state of Massachusetts be, and he is hereby, authorized to pay toAllowance to a fishing schooner lost at sea. Joseph W. Wormstead and the crew of the schooner Sally, which was lost at sea, to be distributed according to law, the same allowance or bounty as they would have been entitled to receive if the said vessel had arrived in port after having completed her fishing term, and complied’ with all the requirements of law necessary to secure such bounty.
 
-To be placed on pension roll.
+Allowance to a fishing schooner lost at sea.
 
-Approved, March 3, 1835.
+Approved, May 14, 1836.
