@@ -1,11 +1,15 @@
 ## An Act
 
-for the relief of the legal representatives of Daniel Duval, deceased.
+for the relief of E. H. Williams, administrator of the estate of Doctor Hazel W. Crouch.
 
-June 13, 1838.
+March 3, 1839.
 
-That the proper accounting officers of the treasury be,Five years’ full pay of a captain allowed. and they are hereby, required to pay to the legal representatives of Daniel Duval, deceased, who was a captain in the Virginia line, on the continental establishment, during the Revolutionary war, the aggregate amount of five years’ full pay of the said decedent, as a captain of sappers and miners in said service without interest: which five years’ full pay is the commutation for the half pay for life of said decedent, and is to be paid out of any money in the treasury not otherwise appropriated.
+That the Secretary of War ascertain the time that Doctor Hazel W. Crouch attended on the sick at Fort MoultrieAllowance for medical attendance, doc. and at the Charleston depot, under a contract made on behalf of the United States by Major Pool, of the army; and that he allow therefor the sum due under said contract, and for such medicine as was furnished by Doctor Crouch.
 
-Five years’ full pay of a captain allowed.
+Allowance for medical attendance, doc.
 
-Approved, June 13, 1838.
+And be it further enacted, That the Secretary of the TreasuryAppropriation. pay the amount so allowed out of any money in the treasury not otherwise appropriated.
+
+Appropriation.
+
+Approved, March 3, 1839.
