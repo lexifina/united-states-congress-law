@@ -1,47 +1,25 @@
 ## An Act
 
-making appropriations for the support of the Navy of the United States, for the year one thousand eight hundred and twelve.
+to impose a duty on the importation of Iron wire.
 
-Feb. 24, 1812.
+Feb. 25, 1813.
 
-[Obsolete.]
+[Repealed.]
 
-Appropriation for the expenses of the navy.
+Act of March 3, 1815, ch. 76.
 
-That for defraying the expenses of the navy, during the year one thousand eight hundred and twelve, the following sums, including therein the sum of four hundred thousand dollars already appropriated by the act, entituled “An act 685TWELFTH CONGRESS. Sess. I. Ch. 31. 1812.authorizing the purchase of ordnance and ordnance stores, camp equipageSpecific appropriations.1812, ch. 16. and other quartermaster’s stores and small arms,” be, and the same hereby are respectively appropriated, that is to say:
+Act of Feb. 5, 1816, ch. 10.
 
-Specific appropriations.
+Duties upon iron wire.
 
-1812, ch. 16.
+That iron wire, which, from and after the passage of this act, shall be imported into the United States and the territories thereof, shaft be subject to the same duty as is paid on the importation of iron, steel, or brass locks, hinges, hoes, anvils, and vices.
 
-For the pay and subsistence of the officers, and pay of the seamen, one million one hundred and twenty-three thousand three hundred and forty-one dollars.
+Additional duty imposed on wire imported in vessels of the United States.
 
-For provisions, five hundred and fifty-nine thousand seven hundred and fifty-seven dollars.
+How collected, &c. &c.
 
-For medicines, instruments, hospital stores, and all expenses on account of the sick, forty thousand dollars.
+And be it further enacted, That an addition of ten per centum shaft be made on the rate of duty hereby directed to be collected on the importation of iron wire as aforesaid, in ships or vessels not of the United States.
 
-For repairs of vessels, three hundred and fifteen thousand dollars.
+And be it further enacted, That the duty laid by this act shall be levied and collected in the same manner, and under the same regulations and allowances as to drawbacks, mode of security, and time of payment, as the duties now in force on the articles herein before enumerated.
 
-For freight, store rent and all other contingent expenses, one hundred and fifteen thousand dollars.
-
-For the expenses of navy yards, comprising docks and other improvements, pay of superintendents, storekeepers, clerks and labourers, sixty thousand dollars.
-
-For ordnance and ordnance stores, comprising cannon, carronades, muskets, pistols and other small arms, cannon ball and shot of every description, two hundred and eighty thousand dollars.
-
-For the purchase of saltpetre and sulphur, and for making the same into powder, one hundred and eighty thousand dollars.
-
-For pay and subsistence of the marine corps, including provisions for those on shore and forage for the staff, one hundred and fifty-four thousand three hundred and forty-six dollars and eighty cents.
-
-For clothing for the same, forty-nine thousand two hundred and eighty-one dollars and sixty cents.
-
-For military stores for the same, one thousand seven hundred and seventy-seven dollars and fifty cents.
-
-For medicines, medical services, hospital stores, and all other expenses on account of the sick, belonging to the marine corps, three thousand five hundred dollars.
-
-For quartermasters and barrack-masters’ stores, officers’ travelling expenses, armorers and carpenters’ bills, fuel, premiums for enlisting men, musical instruments, bounty to music and other contingent expenses of the marine corps, twenty thousand dollars.
-
-For the relief of the legal representatives of David Valenzin, deceased, being the amount of a former appropriation for that object, carried to the surplus fund, two thousand six hundred and sixty-five dollars and seventy cents.
-
-And be it further enacted, That the several sums, specifically appropriated by this act, shall be paid out of any monies in the treasury, not otherwise appropriated.
-
-Approved, February 24, 1812.
+Approved, February 25, 1813.
