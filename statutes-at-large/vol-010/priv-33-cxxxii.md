@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Joseph Mitchell.
+for the Relief of Lot Davis.
 
-July 27, 1854.
+Feb. 28, 1855.
 
-That the proper officers of the government be, and they are hereby, authorized and directed to examine A warrant for bounty land and back pay to be made to Joseph Mitchell.the claim of Joseph Mitchell, of the State of Maine, a soldier in the late war with Great Britain, for bounty land and for arrearages of pay and bounty, and that they issue to him a warrant for such land, and pay him such arrearages as would be his due if he had received an honorable discharge on the expiration of his term of enlistment at the close of the war.
+Lot Davis to be placed on pension roll for life, at $6 per month, from Jan. 1, 1850.
 
-A warrant for bounty land and back pay to be made to Joseph Mitchell.
+That the Secretary of the Interior cause the name of Lot Davis to be placed upon the roll of invalid pensioners, at the rate of six dollars per month, during his life, to commence January first, eighteen hundred and fifty.
 
-Approved, July 27, 1854.
+Approved, February 28, 1855.
