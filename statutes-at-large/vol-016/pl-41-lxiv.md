@@ -1,17 +1,17 @@
 ## An Act
 
-to re-define a Portion of the Boundary Line between the State of Nebraska and the Territory of Dakota.
+to provide for the Apportionment of the Members of the legislative Assembly of the Territory of Colorado.
 
-April 28, 1870.
+Feb. 21, 1871.
 
-Boundary between Nebraska and Dakota.
+Apportionment of members of the legislative assembly of Colorado.
 
-That so soon as the State of Nebraska, through her legislature, has given her consent thereto, the centre of the main channel of the Missouri river shall be the boundary line between the State of Nebraska and the Territory of Dakota, between the following points, to wit: Commencing at a point in the centre of said main channel, north of the west line of section twenty-four in township twenty-nine north, of range eight east of the sixth principal meridian, and running along the same to a point west of the most northerly portion of fractional section seventeen, of township twenty-nine north, of range nine cast of said meridian, in the State of Nebraska, as meandered and shown by the plats and surveys of said sections originally made and now on file in the general land office.
+That it shall be the duty of the governor, chief justice, and United States attorney for the Territory of Colorado, on or before the first day of June next, to make an apportionment of the members of the council and house of representatives of the said Territory, among the several districts, for the election of members of the council and house of representatives, giving to each section of the Territory representation in ratio of its population, as near as may be,Ratio of population. as ascertained by the census taken by authority of the United States in the year eighteen hundred and seventy.
 
-And be it further enacted, That the respective jurisdictions ofJurisdictions. said State and Territory (and of the United States) shall extend to and over all of the territory, within their limits, according to the line herein designated, to all intents and purposes as fully and completely as if no change had taken place in the channel of said Missouri river. And the Secretary of the Interior is hereby authorized and required to cause toSurveys and transfer of plats, papers, &c. be made all necessary surveys and meanderings, and to order the transfer of all plats, papers, and documents which may be necessary in the premises.
+Ratio of population.
 
-Jurisdictions.
+And be it further enacted, That it shall be the duty of saidOfficial certificate of apportionment. governor, chief justice, and United States attorney to make an official certificate showing the number of members of the council and house of representatives the several districts of said Territory are entitled [to] as apportioned under the provisions of this act, and file said certificate in the office of the secretary of said Territory, on or before the first day of July next, and said apportionment so made shall be held to be the proper and legal apportionment for the members of the next legislative assembly of the Territory of Colorado.
 
-Surveys and transfer of plats, papers, &c.
+Official certificate of apportionment.
 
-Approved, April 28, 1870.
+Approved, February 21, 1871.
