@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to Margaret Lee.
+granting a Pension to John Nolan.
 
-April 12, 1872.
+Feb. 1, 1873.
 
-That the Secretary of the InteriorPension to Margaret Lee. be, and he is hereby, authorized and directed to place on the pension roll, subject to to the provisions and limitations of the pension laws, the name of Margaret Lee, mother of David Lee, late a private in company B, fourteenth Ohio volunteers, and to pay her a pension from and after the passage of this act.
+Pension to John Nolan.
 
-Pension to Margaret Lee.
+That the Secretary of the Interior be, and be is hereby, authorized and directed to place upon the pension roll, subject to the provisions and limitations of the pension laws, the name of John Nolan, of Quincy, Illinois, and pay him a pension from and after the passage of this act.
 
-Approved, April 12, 1872.
+Approved, February 1, 1873.
