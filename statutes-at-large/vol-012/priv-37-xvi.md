@@ -1,17 +1,11 @@
 ## An Act
 
-for the Relief of the Ohio and other Volunteers.
+for the Relief of William Y. Strong.
 
-July 24, 1861.
+January 31, 1862.
 
-Preamble.
+That the Secretary of the Treasury$50 to be paid to William Y. Strong. be, and is hereby, authorized and required to pay to William Y. Strong, out of any money in the Treasury not otherwise appropriated, fifty dollars; being the amount so by him paid into the public Treasury on the twenty-seventh of January, eighteen hundred and forty-five.
 
-1795, ch. 36, § 2. Vol. i. p. 424.
+$50 to be paid to William Y. Strong.
 
-That the proper disbursing officerVolunteers to be paid from the date of their organization and acceptance as companies by the governor of the State. compute and pay to the said volunteers compensation from the day of their organization and acceptance as companies by the Governor of the State of Ohio, as aforesaid, until the expiration of their term of service.
-
-Volunteers to be paid from the date of their organization and acceptance as companies by the governor of the State.
-
-And be it further enacted, That where the militia of other States are situated similarly with those of Ohio, the War Department pay them according to the provisions of the foregoing section.
-
-Approved, July 24, 1861.
+Approved, January 31, 1862.
