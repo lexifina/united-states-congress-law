@@ -1,63 +1,33 @@
 ## An Act
 
-in addition to the several acts for the establishment and regulation of the Treasury, War, and Navy Departments.
+to authorize the building of lighthouses therein mentioned, and for other purposes.
 
-May 1, 1820.
+March 3, 1821.
 
-Act of March 2, 1809, ch. 28.
+That the Secretary of the The Secretary of the Treasury to provide for building the lighthouses and placing the buoys mentioned.Treasury be, and he is hereby, authorized and empowered to provide, by contract, for building lighthouses, and placing buoys, on the following 644SIXTEENTH CONGRESS. Sess. II. Ch. 52. 1821.sites and shoals, to wit: five lighthouses; one on Cross Island, near Machias; one in the harbour of Boothbay, at such place as the Secretary of the Treasury shall designate; and one on Pond island, at the mouth of the Kennebeck river; one on the Stratford Point, in Connecticut; and one on Throg’s Neck, in New York; and on the shoals of Nantucket, and the Vineyard sound, a number of buoys, not exceeding ten, in the state of Massachusetts. A lighthouse at the mouth of Oswego river, at such place as shall be designated by the Secretary of the Treasury, in the state of New York. And two buoys, one on James’ Ledge, and one on the rock called Old Gay; and a spindle on the Brothers, in the state of Rhode Island.
 
-That it shall be the duty of the Secretary of the Treasury, to cause to be carried to the account of Unexpended moneys to be carried to the surplus fund. the surplus fund, any moneys appropriated for the Department of War, or of the Navy, which may remain unexpended in the treasury, or in the hands of the treasurer, as agent for those departments, whenever he shall be informed, by the secretaries of those departments, that the object for which the appropriation was made has been effected. And it shall Balances of moneys drawn, after the object has been effected, to be repaid to the treasury, &c. be the duty of the Secretaries of War and Navy Departments, to cause any balance of moneys drawn out of the treasury, which shall remain unexpended, after the object for which the appropriation was made shall be effected, to be repaid to the treasury of the United States; and such moneys, when so repaid, shall be carried to the surplus fund.
+The Secretary of the Treasury to provide for building the lighthouses and placing the buoys mentioned.
 
-Unexpended moneys to be carried to the surplus fund.
+Appropriations for the lighthouses and buoys.
 
-Balances of moneys drawn, after the object has been effected, to be repaid to the treasury, &c.
+And be it further enacted, That there be appropriated, out of any money in the treasury not otherwise appropriated, the following sums of money, to wit: For building three light-houses; one on Cross island, near Machias; one in the harbour of Boothbay; and one on Pond island; ten thousand five hundred dollars: for building the lighthouses on Strat ford point and Throg’s Neck, four thousand dollars; for a lighthouse at the mouth of Oswego river, three thousand five hundred dollars; for ten buoys on Nantucket shoals, and the Vineyard sound, one thousand five hundred dollars; for two buoys and a spindle for the rocks called James’ Ledge, Old Gay, and the Brothers, four hundred and fifty dollars: and for placing buoys, and anchors with buoys, in the Altamaha river, between the port of Darien and Doboy sound, in the state of Georgia, a sum not exceeding one thousand five hundred dollars.
 
-And be it further enacted, That it shall be the duty of the Secretaries of War and Navy to lay before Congress, annually, a statement of appropriations, &c. Secretaries of the War and Navy Departments, to lay before Congress, on the first day of February, of each year, a statement of the appropriations of the preceding year, for their departments respectively, showing the amount appropriated under each specific head of appropriation, the amount expended under each, and the balance remaining unexpended, either in the treasury, or in the treasurer’s hands, as agent of the War or Navy Departments, on the thirty-first December preceding: And it shall Secretaries to estimate the probable demands, and the balance to he deducted, &c. Accounts to be annually rendered. be further the duty of the Secretaries aforesaid, to estimate the probable demands which may remain on each appropriation, and the balance shall be deducted from the estimates of their departments, respectively, for the service of the current year; and accounts shall also be annually rendered, in manner and form as aforesaid, exhibiting the sums expended out of the estimates aforesaid, and the balance, if any, which may remain on 568 hand, together with such information, connected with the same, as shall be deemed proper. And whenever any moneys, appropriated to the Department Unexpended moneys in the hands of the treasurer, as agent of War and Navy Departments, for more than two years, &c. to be carried to the surplus fund. Proviso. of War, or of the Navy, shall remain unexpended in the hands of the treasurer, as agent of either of those departments, for more than two years after the expiration of the calendar year in which the act of appropriation shall have been passed, or to which it refers, it shall be the duty of the Secretary of such department to inform the Secretary of the Treasury of the fact, and the Secretary of the Treasury shall thereupon cause such moneys to be carried to the account of the surplus fund: Provided, That when an act making an appropriation, shall assign a longer duration for the completion of its object, no transfer of any unexpended balance, to the account of the surplus fund, shall be made until the expiration of the time fixed in such act.
+No lighthouse previous to cession of jurisdiction.
 
-Secretaries of War and Navy to lay before Congress, annually, a statement of appropriations, &c.
+And be it further enacted, That no lighthouse shall be built on any site previous to the cession of jurisdiction over the same to the United States.
 
-Secretaries to estimate the probable demands, and the balance to he deducted, &c.
+President requested to cause a survey of the Isles of Shoals, &c.
 
-Accounts to be annually rendered.
+And be it further enacted, That the President of the United States be, and he is hereby, authorized and requested to cause such an examination or survey of the Isles of Shoals, on the coast of New Hampshire and Maine, to be made, by proper and intelligent persons, as may be requisite to ascertain the expediency and practicability of repairing the sea-wall, at Smutty Nose island, and of building a sea-wall between said island and Cedar island. And that the President be further requested in like manner, to ascertain the expediency of erecting a stone pier on Sunken rocks, in the harbour of Portsmouth, in the state of New Hampshire. President authorized to cause the seawall to be repaired, if, &c. Result to be communicated to Congress.And the President is hereby authorized to cause the sea-wall afore said to be repaired, and the pier aforesaid to be erected, by contract, under the direction of the collector of the district of Portsmouth, if, on the report of such persons, he shall deem it necessary. And the President is further requested to communicate to Congress, at their next session, the result of so much of the examination and survey, as relates to the expediency and practicability of building the sea-wall aforesaid: Provided, Proviso.That no money shall be expended in erecting the pier aforesaid, until the jurisdiction of the site thereof shall be ceded by the state of New Hampshire to the United States.
 
-Unexpended moneys in the hands of the treasurer, as agent of War and Navy Departments, for more than two years, &c. to be carried to the surplus fund.
+President authorized to cause the seawall to be repaired, if, &c.
+
+Result to be communicated to Congress.
 
 Proviso.
 
-And be it further enacted, That in the settlement of the accounts Expenditures for services, &c. under the War Department, and balances to be returned and carried to the surplus fund. of the War Department, for services or supplies accruing prior to the first of July, one thousand eight hundred and fifteen, the expenditures shall be charged to arrearages, and the balances of public money hereafter recovered out of advances made in the War Department, for services or supplies prior to the date aforesaid, shall be returned to the treasury, and, by the Secretary of the Treasury, be carried to the surplus fund.
+2500 dollars appropriated, &c.
 
-Expenditures for services, &c. under the War Department, and balances to be returned and carried to the surplus fund.
+And be it further enacted, That a sum, not exceeding two thousand five hundred dollars, is hereby appropriated for the purposes aforesaid; to be paid out of any money in the treasury not otherwise appropriated.
 
-And be it further enacted, That nothing contained in the act Appropriations for the service of one year not to be transferred to another branch of expenditure in a different year, under act of 3d March, 1809. Act of 3d March, 1809, ch. 28. amended. of March third, one thousand eight hundred and nine, entitled “An act further to amend the several acts for the establishment and regulation of the Treasury, War, and Navy Departments,” shall be so construed, as to allow any appropriation whatever for the service of one year to be transferred to another branch of expenditure in a different year, nor shall any appropriations be deemed subject to be transferred, under the provisions of the above-mentioned act, after they shall have been placed in the hands of the treasurer, as agent of the War or Navy Departments.
-
-Appropriations for the service of one year not to be transferred to another branch of expenditure in a different year, under act of 3d March, 1809.
-
-Act of 3d March, 1809, ch. 28. amended.
-
-And be it further enacted, That the above-mentioned act of the third of March, one thousand eight hundred and nine, shall be, and the same is hereby, so amended, that the President shall be authorized to Branches of expenditure in the War Department. direct a portion of the moneys appropriated for any one of the following branches of expenditure in the military department, viz: For the subsistence of the army, for forage, for the medical and hospital department, for the quartermaster’s department; to be applied to any other of the above-mentioned branches of expenditure in the same department: And that the President shall be also further authorized, to direct a portion of the moneys appropriated for any of the following branches of expenditure in Branches of expenditure in the Navy Department. the Naval Department, viz: for provisions, for medicine and hospital stores, for repairs of vessels, for clothing; to be applied to any other of the above-mentioned branches of expenditure in the same department: and that no transfers of appropriation, from or to other branches of expenditure, shall be hereafter made.
-
-Branches of expenditure in the War Department.
-
-Branches of expenditure in the Navy Department.
-
-And be it further enacted, That no contract shall hereafter be No contracts to be made except under authority of a law, or an adequate appropriation. Exceptions. made by the Secretary of State, or of the Treasury, or of the Department of War, or of the Navy, except under a law authorizing the same, or under an appropriation adequate to its fulfilment; and excepting also, contracts for the subsistence and clothing of the army or navy, and contracts by the quartermaster’s department, which may be made by the Secretaries of those departments.
-
-No contracts to be made except under authority of a law, or an adequate appropriation.
-
-Exceptions.
-
-And be it further enacted, That no land shall be purchased on No land to be purchased for the United States except under authority of a law. account of the United States, except under a law authorizing such purchase.
-
-No land to be purchased for the United States except under authority of a law.
-
-And be it further enacted, That it shall be the duty of the Secretary of the Treasury to annex to the annual estimates of the Secretary of the Treasury to annex to annual estimates, a statement of appropriations for the service of the year, &c. appropriations required for the public service, a statement of the appropriations for the service of the year which may have been made by former acts; and, also, a statement of the sums remaining in the 569SIXTEENTH CONGRESS. Sess. I. Ch. 53. 1820. treasury, or in the hands of the treasurer, as agent of the War and Navy Departments, from the appropriations of former years, estimating the amount of those sums which will not be required to defray expenses incurred in a previous year, and showing the whole amount which will be subject to the disposition of the executive government in the year to which the estimates apply.
-
-Secretary of the Treasury to annex to annual estimates, a statement of appropriations for the service of the year, &c.
-
-And be it further enacted, That the second section of the act, Secretary of the Treasury to annex to annual estimates, a statement of appropriations for the service of the year, &c.The 2d section of the appropriation act for military arrearages of the 16th Feb. ch. 10, 1818, repealed. entitled “An act making appropriations for the payment of the arrearages which have been incurred for the support of the military establishment previous to the first day of January, one thousand eight hundred and seventeen,” passed on the sixteenth day of February, one thousand eight hundred and eighteen, be, and is hereby, repealed.
-
-Secretary of the Treasury to annex to annual estimates, a statement of appropriations for the service of the year, &c.
-
-The 2d section of the appropriation act for military arrearages of the 16th Feb. ch. 10, 1818, repealed.
-
-Approved, May 1, 1820.
+Approved, March 3, 1821.
