@@ -1,47 +1,45 @@
 ## An Act
 
-laying duties on carriages for the conveyance of persons.(a)(a) See act of December 15, 1814, chap. 12.
+supplementary to the act, entitled “An act providing for the indemnification of certain claimants of public lands in the Mississippi territory.”
 
-July 24, 1813.
+Jan. 23, 1815.
 
-Repealed by act of December 23, 1817, ch. 1.
+Act of March 31, 1814, ch. 39.
 
-Rate of duties on carriages.
+President authorized to appoint three commissioners, to act as a board in the place of the one formerly constituted.
 
-That from and after the last day of December next, there shall be levied, collected, and paid the following yearly rates and duties upon all carriages for the conveyance of persons, which shall be kept by or for any person, for his or her own use, or to be let out for hire, or for the conveyance of passengers, to wit: for and upon every coach, the yearly sum of twenty dollars; for and upon every chariot and post-chaise, the yearly sum of seventeen dollars; for and upon every phaeton and on every coachee having pannel work in the upper division thereof, the yearly sum of ten dollars; for and upon every other four wheel carriage hanging on steel or iron springs, the yearly sum of seven dollars; for and upon every four wheel carriage hanging upon wooden springs and on every two wheel Carriages chiefly employed in husbandry, &c. not to be charged with the duty.carriage hanging on steel or iron springs, the yearly sum of four dollars; and for and upon every other four or two wheel carriage the yearly sum of two dollars: Provided always, That nothing herein contained shall be construed to charge with a duty, any carriage usually and chiefly employed in husbandry, or for the transportation or carrying of goods, wares, merchandise, produce, or commodities.
+That the President of the United States be, and he is hereby authorized, by and with the advice and consent of the Senate, to appoint three fit and disinterested persons, to be and act as commissioners, by virtue of an act, entitled “An act providing for the indemnification of certain claimants of public lands in the Mississippi territory,” in the place of the Secretary of State, the Secretary of the Treasury, and the attorney general of the United States, for the time being; and the said persons are hereby constituted and appointed a board of commissioners, any two of whom may act as a quorum, as in and by the act aforesaid is provided. Which board is hereby declared to be intended to effect the same purposes and services as the said original board; and is, in every respect, substituted for the same; and is hereby authorized to execute all the powers granted to, and Act of March 3, 1815, ch. 96.directed to perform all the duties enjoined upon, the said original board of commissioners, according to the intent and provisions of the act aforesaid.
 
-Carriages chiefly employed in husbandry, &c. not to be charged with the duty.
+Act of March 3, 1815, ch. 96.
 
-Upon what species of carriages duties to be paid.
+Board to meet at some place in the District of Columbia, and to proceed forthwith to business.
 
-And be it further enacted, That the duties aforesaid shall be levied and collected upon all carriages usually and chiefly employed for the conveyance of persons, by whatever name or description the same have been or shall hereafter be known and called. And in cases of doubt, any carriage shall be deemed to belong to that class to which the same shall bear the greatest resemblance, and shall be subject to duty accordingly.
+Reports to be made by it to the President.
 
-Carriages to be entered.
+And be it further enacted, That the commissioners to be appointed in pursuance of this act, shall meet at some suitable place within the District of Columbia, on the fourth Monday of January current, or as soon thereafter as may be, to enter on the duties assigned them. And that they shall proceed therein, as expeditiously as may be, and from time to time shall certify and report to the President of the United States, as to the sufficiency of the releases that shall have been made, and the claims they shall have finally adjudged and allowed, agreeably to the third section of the act to which this act is supplementary.
 
-Regulations in relation thereto.
+Commissioners to take an oath of office.
 
-And be it further enacted, That every person having or keeping a carriage or carriages, upon which a duty or duties shall be payable, according to this act, shall yearly and in every year in the month of January, make and subscribe a true and exact entry of each and every such carriage, therein specifying distinctly, each carriage owned or kept by him or her, for his or her use, or for hire, with the description and denomination thereof, and the rate of duty to which each and every such carriage is liable: which entry shall be lodged with the collector appointed by virtue of the act, entitled “An act for the assessment and Act of July 22, 1813, ch. 16.collection of direct taxes and internal duties,” for the district in which such owner or person liable for the payment of such duty shall reside. And that it shall be the duty of the collectors aforesaid to attend within the month of January in each year, at one or more of the most public THIRTEENTH CONGRESS. Sess. I. Ch. 24. 1813. 41 and convenient places in each county within their respective districts, and to give public notice at least ten days previous to such day, of the time and place of such attendance, and to receive such entry, made in the manner before directed, at such place, or at any other where he may happen to be, within the said month of January, and on tender and payment being made of the duty or duties therein mentioned, to grant a certificate for each and every carriage mentioned in such entry, therein specifying the name of the owner, the description and denomination of the carriage, and the sum paid, with the time when, and the period for which such duty shall be so paid: And the forms of the certificates to be so granted shall be prescribed by the Treasury Department; and such certificates or the acknowledgments of the collector aforesaid by a credit in his public accounts, shall be the only evidence to be exhibited and admitted, that any duty imposed by this act has been discharged: Provided nevertheless, That no certificate shall be deemed of validityProviso. any longer than while the carriage for which the said certificate was granted, is owned by the person mentioned in such certificate, unless such certificate shall be produced to the collector by whom it was granted, and an entry shall be thereon made, specifying the name of the then owner of such carriage, and the time when he or she became possessed of the same.
+And be it further enacted, That each of the said commissioners, before they proceed to execute their duties as such, shall take the following oath or affirmation, to wit: “I, A B, do solemnly swear (or affirm) that I am not interested in the event of any decision that may be made by this board of commissioners, and that I will faithfully and impartially discharge and perform all the duties incumbent on me as a member thereof: and will adjudge and determine all the matters, claims, and controversies, subject to the adjudication and determination of this board, according to the best of my abilities, agreeably to the laws of the United States, and the principles of justice and equity.”
 
-Act of July 22, 1813, ch. 16.
+Board may appoint a secretary.
 
-Proviso.
+His duty,
 
-And be it further enacted, That any and all persons who shallDuties to be paid according to the proportions of the year in which they shall be used. commence the having or keeping of any carriage subject to duties after the month of December, shall and may at any time during the month in which they shall so commence the having or keeping of such carriage, make like entry in manner before prescribed; and on payment of such proportion of the duties laid by this act on such carriage, as the time at which he shall commence the keeping of such carriage to the end of the month of December then next ensuing shall bear to the whole year, shall be entitled to and may demand like certificates, subject nevertheless, to the conditions before and hereinafter provided.
+And be it further enacted, That the said board of commissioners shall have power and authority to appoint a secretary, whose duty it shall be to receive, file, and preserve, the papers, documents, and claims, that may be presented to, and received by said board of commissioners, and to enter and record all the orders, proceedings, judgments, and determinations, of said board of commissioners. And one of said commissioners shall administer an oath to such secretary for the faithful and pay—as well as the pay of the commissioners.discharge of his duty. And there shall be allowed and paid out of the treasury of the United States, to each of the said commissioners, as well as to the secretary by them to be appointed, as a compensation for their THIRTEENTH CONGRESS. Sess. III. Ch. 25. 1815. 193 respective services under this act, and in full for the same, the sum of fifteen hundred dollars.
 
-Duties to be paid according to the proportions of the year in which they shall be used.
+and pay—as well as the pay of the commissioners.
 
-And be it further enacted, That any person having or keepingPenalties for making untrue and false entries. any carriage subject to duty, who shall make an untrue or defective entry, to evade the whole or any part of the duty justly and truly payable according to this act, shall lose the sum paid pursuant to such untrue or defective entry; and where such untrue or defective entry hath been made, or where no entry shall be made, or where there shall be a neglect of payment after entry, such person shall moreover in addition thereto, at any time thereafter, on personal application and demand, at the house, dwelling, or usual place of abode of such person, by the proper collector, be liable, and shall pay the duties by this act imposed, with a further sum, for the benefit of such officer, of twenty-five per centum; which duties, with the said addition, shall be collected by distress and sale of the goods and chattels of the person by whom the same shall be due and payable: Provided always, That such application and demand, shallProviso. not be made until sixty days after the day on which any duty shall commence: and if entry and payment shall be made within the said sixty days, the owner of the carriage shall be exempted from the payment of the said sum of twenty-five per centum.
+And be it further enacted, That further time be, and herebyFurther time allowed for making releases. is allowed to deposit in the office of the Secretary of State, releases to the United States of claims, under the act or pretended act of the state of Georgia, passed on the seventh day of January, seventeen hundred and ninety-five, and assignments of rights or claims to moneys paid into the treasury of the state of Georgia, and power to sue therefor; and also for recording in the office of the Secretary of State, any deed or evidence of any title or claim that hath been released to the United States, or that shall be released on or before the day hereby appointed, to wit: the third Monday in March next. And so much of the act of Congress, passed the third day of March, one thousand eight hundred and three, entitled “An act regulating the grants of lands of the United States, south ofAct of March 3, 1803, ch. 27.Act of March 3, 1815, ch. 96. the state of Tennessee,” and so much of the act to which this is supplementary as exclude claimants from recording their claims after the first day of January, one thousand eight hundred and four, be, and the same are hereby repealed.
 
-Penalties for making untrue and false entries.
+Further time allowed for making releases.
 
-Proviso.
+Act of March 3, 1803, ch. 27.
 
-And be it further enacted, That in all cases where any dutyIn what cases certificates to be granted. shall be collected pursuant to this act, whether by distress or otherwise, certificates shall be granted for each carriage in manner as before prescribed.
+Act of March 3, 1815, ch. 96.
 
-In what cases certificates to be granted.
+And be it further enacted, That the said commissioners be, andBoard empowered to consider and determine upon releases preferred by representatives of bankrupts, &c. hereby are authorized and empowered to consider and determine all claims, that shall have been duly released to the United States, on or before the said third Monday of March, which may be made and preferred by assignees of bankrupts, or executors or administrators on estates of deceased persons, which may be insolvent and subject to distribution among the creditors of the persons so deceased.
 
-And be it further enacted, That this act shall continue inDuration of this act. force until the termination of the war in which the United States are now engaged with the United Kingdom of Great Britain and Ireland, and the dependencies thereof, and for one year thereafter, and no longer.
+Board empowered to consider and determine upon releases preferred by representatives of bankrupts, &c.
 
-Duration of this act.
-
-Approved, July 24, 1813.
+Approved, January 23, 1815.
