@@ -1,17 +1,19 @@
 ## An Act
 
-to authorize the Secretary of the Treasury, under the direction if the President of the United States, to purchase of Winslow Lewis, his patent right to the new and improved method of lighting Lighthouses, and for other purposes.
+in addition to an act regulating the Post-office establishment.
 
-March 2, 1812.
+Feb. 27, 1813.
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, Secretary of the Treasury authorized to purchase Winslow Lewis’ patent right for lighting light, houses. That the Secretary of the Treasury be, and he is hereby authorized and empowered, under the directions of the President of the United States, to purchase of Winslow Lewis, his patent right to the plan of lighting lighthouses, by reflecting and magnifying lanterns, if the same shall be proved to be a discovery made by him; and to contract with the said Winslow Lewis, for fitting up and keeping in repair, any or all the lighthouses in the United States or the territories thereof, upon the new and improved plan of the reflecting and magnifying lanterns; or to contract with the said Winslow Lewis, for such sum as he may think for the interest of the United States: Provided, the sum so to be allowed, shall not in any case annuallyThe sum to be allowed for lighting not to exceed the annual appropriation for the last seven years. exceed the appropriation made for supplying the lighthouse establishment with oil in any given year, which has passed for a term not exceeding seven years, the said Lewis covenanting, with sufficient sureties, to fit up and keep in repair all the lighthouses in the United States or territories thereof, on the new and improved plan of lighting lighthouses by reflecting and magnifying lanterns; and the same to furnish and keep in repair for a term of years not less than seven, at the sole expense of the said Winslow Lewis, and to deliver over at the expiration of the term aforesaid, all the lighthouses fitted up according to the new and improved plan, to the United States in good repair, be, the said Winslow Lewis, warranting the same to remain in good repair for seven years more, from and after the expiration of the said contract.
+Act of Feb. 27, 1815, ch. 65, sec. 3, 4.
 
-Secretary of the Treasury authorized to purchase Winslow Lewis’ patent right for lighting light, houses.
+Act of March 3, 1819, ch. 106.
 
-The sum to be allowed for lighting not to exceed the annual appropriation for the last seven years.
+Steamboats may carry the mail.
 
-And be it further enacted, That a sum not exceeding sixtyAppropriation. thousand dollars be, and the same is hereby appropriated, out of any monies in the treasury not otherwise appropriated, to carry this law into effect.
+Terms.
 
-Appropriation.
+Proviso.
 
-Approved, March 2, 1812.
+That the Postmaster-General be, and he is hereby authorized to contract for carrying mails of the United States in any steamboat or boats, which are or may be established to ply between one post town and another post town: Provided, that such con- tract shall not be made for a longer period than four years: And provided also, that the pay for such service, shall not be at a greater rate, taking into consideration distance, expedition, and frequency, than is paid for carrying the mail by stages on the post road, or roads, adjacent to the course of such steamboats, and that such contract shall secure the regular transportation of the mail throughout each year.
+
+Approved, February 27, 1813.
