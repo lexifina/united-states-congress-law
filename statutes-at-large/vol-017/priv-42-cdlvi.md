@@ -1,13 +1,11 @@
 ## An Act
 
-granting a Pension to J. W. Cronkite.
+confirming the Title of Louis Grignon to a certain Tract of Land at Green Bay, Wisconsin
 
-June 10, 1872.
+March 3, 1873.
 
-Pension to
+That the claim of Louis Grignon, Title of Louis Grignon to certain land in Wisconsin.to a certain tract of land at Green Bay, Wisconsin, situated in township twenty-four north, of range twenty east of the fourth principal meridian, lying on the west bank of Fox river, between the claim of Alexis Gardapier, as confirmed and finally surveyed, and the claim of said Louis Grignon, as surveyed and patented, (said tract having been excluded from the final survey of the said claim of Louis Grignon because within the former Fort Howard military reservation,) be and the same is hereby, confirmed, and the commissioner of the general land-office is hereby authorized to cause the said tract of land to be surveyed at the expense of the parties in interest, and to issue a patent therefor in favor of the said Louis Grignon, subject to such legal transfers or assignments as may have been made by him or by his heirs or assigns according to the provisions of the fifth section of the act of Congress approved February twenty-first, eighteen hundred and twenty-three, entitled “An act to revive and continue in force certain acts for the adjustment of land claims in the Territory of Michigan;” such survey and patent to be held as a relinquishment on the part of the United States, and as in no way impairing any valid adverse rights, if such exist
 
-That the Secretary of the In- FORTY-SECOND CONGRESS. Sess. II. Ch. 456–461. 1872. 701 terior be, and he is hereby, authorized and directed to place on the pensionJ. W. Cronkite. roll, subject to the provisions and limitations of the pension laws, the name of J. W. Cronkite, late acting lieutenant-colonel, one hundred and twenty-first regiment New York volunteers, and to pay him a pension as a lieutenant-colonel in lieu of his pension as a major.
+Title of Louis Grignon to certain land in Wisconsin.
 
-J. W. Cronkite.
-
-Approved, June 10, 1872.
+Approved, March 3, 1873.
