@@ -1,31 +1,55 @@
 ## An Act
 
-to regulate and fix the compensations of the officers of the Senate and House of Representatives.
+to reduce the expenses attending the administration of justice in the district of Columbia.
 
-April 10, 1806.
+March 3, 1807.
 
-[Obsolete.]
+That for the service of any Act of Feb. 27, 1801, ch. 15. Service fees, &c. to the marshal.writ, warrant, attachment, summons, or order of court, the marshal for the district of Columbia shall be entitled to receive the fee of fifty cents only, for each person on whom served; and for the taking any bond required by Jaw, a fee of fifty cents only; and for such services as are not enumerated in this, or some other act of Congress, he shall receive the like fees and compensation, if they be performed in the county of Alexandria, as by the laws of Virginia, in force on the first Monday of December, in the year eighteen hundred, were allowed to the sheriff of a county, for the like services; and if they be performed in the county of Washington, the like fees and compensation, as by the laws of Maryland, in force on the day last mentioned, were allowed to a sheriff of a county, in Maryland, for the like services.
 
-Compensations.
+Act of Feb. 27, 1801, ch. 15.
 
-That the officers of the Senate and House of Representatives herein after mentioned, shall be, and hereby are entitled to receive, in lieu of their compensations fixed by law, the following sums, that is to say: The secretary of the Senate, and clerk of the House of Representatives, two thousand dollars each; their principal clerks, one thousand three hundred dollars each; and each of their engrossing clerks, one thousand dollars per annum.
+Service fees, &c. to the marshal.
 
-And be it further enacted, That the sergeant at arms of the Compensations to the sergeants at arms of the Senate and House of Representatives. Senate, who also performs the duty of a doorkeeper, the sergeant at arms, and the doorkeeper of the House of Representatives, shall be, and they are hereby entitled to receive, nine hundred and fifty dollars per annum, each; and that the assistant doorkeeper of the Senate, and the assistant doorkeeper of the House of Representatives, shall be, and they are hereby entitled to receive nine hundred dollars, per annum, each.
+Clerk of Alexandria county entitled to the same fees as clerks of district courts in Virginia, &c.
 
-Compensations to the sergeants at arms of the Senate and House of Representatives.
+In chancery proceedings, fees allowed to clerk of the high court of chancery in Virginia.
 
-And be it further enacted, That any appropriation which shall Appropriations out of the contingent fund of either house, to be taken as part of the salary. be made by the Senate, or House of Representatives, out of the contingent fund of either house, towards the compensation of any of the officers of the Senate, or House of Representatives, shall be taken and considered as a part of the salary allowed by this act.
+And be it further enacted, That the clerk of the circuit court of the district of Columbia, for the county of Alexandria, shall be entitled to receive for his services, the same fees only, as by the laws of Virginia, in force on the day last mentioned, were allowed to the clerk of the district court in that state, for the like services; in chancery proceedings, the same fees only, as were allowed by the said laws to the clerk of the high court of chancery, in the said state, for like services; and for such services as were not, by the said laws, to be performed by the clerk of either of the said courts in Virginia, he shall receive such fees only, as 431NINTH CONGRESS. Sess. II. Ch. 25. 1807.were allowed by the said Jaws, to the cleric of a county court in the said state, for the like services.
 
-Appropriations out of the contingent fund of either house, to be taken as part of the salary.
+And be it further enacted, That the clerk of the said circuit For services not incident to the offices of the clerks of the district or chancery courts, the fees allowed hi the county courts. General court fees of Maryland to be charged by the clerk of Washington county. For services in chancery, the fees of the register of the court of chancery.court of the district of Columbia, for the county of Washington, shall be entitled to receive the same fees only, for his services, as by the laws of Maryland, in force on the said first Monday of December, in the year eighteen hundred, were allowed to the clerk of the general court of Maryland, for the like services; and for his services in chancery proceedings, the same fees only, as by the said laws, were allowed to the register of the court of chancery of Maryland, for the like services; and for such services as were not, by the said laws, to be performed by the said clerk of the said general court, or by the said register, he shall be allowed such fees and compensation only, as by the said laws, were allowed to a clerk of a county court in Maryland, for the like services; Provided, that nothing in this act shall prevent the said marshal and clerk from receiving their daily compensation for attending court as heretofore.
 
-And be it further enacted, That the compensations provided Time at which the compensations are to commence. for in this act, shall commence and take effect from and after the thirty-first day of March, one thousand eight hundred and six.
+For services not incident to the offices of the clerks of the district or chancery courts, the fees allowed hi the county courts.
 
-Time at which the compensations are to commence.
+General court fees of Maryland to be charged by the clerk of Washington county.
 
-And be it further enacted, That the act intituled “An act to Repeal of a former act. Act of April 29, 1802, ch. 35. regulate and fix the compensations of the officers of the Senate and House of Representatives,” passed on the twenty-ninth of April, one thousand eight hundred and two, shall, from and after the thirty-first of March, one thousand eight hundred and six, be, and the same is hereby repealed.
+For services in chancery, the fees of the register of the court of chancery.
 
-Repeal of a former act.
+And be it further enacted, That such of the said fees as by the laws aforesaid, are chargeable in tobacco, shall be paid in money, In cases not of a nature of the service performed in either of these courts, the fees allowed in the county courts of Maryland to be paid. Marshal and clerk of Washington still entitled to their daily allowance.at the rate of one dollar and seventy-five cents for one hundred pounds of tobacco. And it shall be the duty of the said marshal, and the said clerk, of the said circuit court, respectively, to make a table of their respective fees, in dollars and cents, according to this act; and to keep a copy thereof, at all times, exposed to public view, in their respective offices; and all fees and costs shall be taxed, and fee bills for collection, stated in money only.
 
-Act of April 29, 1802, ch. 35.
+In cases not of a nature of the service performed in either of these courts, the fees allowed in the county courts of Maryland to be paid.
 
-Approved, April 10, 1806.
+Marshal and clerk of Washington still entitled to their daily allowance.
+
+And be it further enacted, That in suits at common law in the said circuit court, the taxable fee to an attorney, shall be five dollars only; and in suits in chancery, the taxable fee to a solicitor, shall be ten At what rate fees in tobacco are to be paid. Tables of fees to be set up in the marshal’s and clerk’s offices.dollars only: Provided, that nothing in this act shall extend to the official services of the attorney of the United States, for the district of Columbia.
+
+At what rate fees in tobacco are to be paid.
+
+Tables of fees to be set up in the marshal’s and clerk’s offices.
+
+And be it further enacted, That all temporary statutes of the states of Virginia and Maryland, which by the first section of the act concerning the district of Columbia, passed on the twenty-seventh Attorney’s and solicitor’s fees. Proviso. Temporary statutes of Virginia and Maryland, adopted for Columbia, continued in force.of February, one thousand eight hundred and one, were adopted for the said district, shall not expire within the said district, by virtue of any limitation in said statutes contained; but shall remain in force as at the time of their adoption, unless other provision has been or shall be made by Congress, respecting the same.
+
+Attorney’s and solicitor’s fees.
+
+Proviso.
+
+Temporary statutes of Virginia and Maryland, adopted for Columbia, continued in force.
+
+That all laws, and parts of laws, contrary to, or inconsistent with this act, shall be, and the same are hereby repealed.
+
+This act shall commence and be in force from and after the passing thereof.
+
+Act of Feb. 27, 1801, ch. 15.
+
+Repeal of acts inconsistent with this law.
+
+Approved, March 3, 1807.
