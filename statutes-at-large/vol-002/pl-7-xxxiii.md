@@ -1,13 +1,15 @@
 ## An Act
 
-for the relief of the widows and orphans of certain persons who have died in the naval service of the United States.
+to alter the time of holding the court of the United States in Kentucky district.
 
-April 29, 1802.
+March 2, 1803.
 
-[Obsolete.]
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That from and afterAltered by act of 1806,ch. 13. the first day of April next, the sessions of the court of the United States for Kentucky district shall commence on the first Mondays in March, July, and November in every year; any law to the contrary notwithstanding.
 
-Appropriation for the children of officers, seamen and marines lost in the ship Insurgent, and brigantine Pickering.
+Altered by act of 1806,ch. 13.
 
-That the widows, if any such there be, and in case there be no widow, the child or children of the officers, seamen and marines, who were in the service of the United States, and lost in the ship Insurgent and brigantine Pickering, shall be entitled to, and receive out of any money in the treasury not otherwise appropriated, a sum equal to four months pay of their respective husbands or fathers, as aforesaid.
+And be it further enacted, That all suits, process, and proceedings1807, ch. 16. of what nature or kind soever, pending in, or made returnable to the said court, shall, after the said first day of April next, be continued over until the next court to be held in conformity to this act.
 
-Approved, April 29, 1802.
+1807, ch. 16.
+
+Approved, March 2, 1803.
