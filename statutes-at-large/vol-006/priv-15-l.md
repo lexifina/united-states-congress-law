@@ -1,11 +1,13 @@
 ## An Act
 
-for the relief of Ashael Clark.
+confirming the claim of Alexander Macomb to a tract of land in the Territory of Michigan.
 
-April 11, 1818.
+March 2, 1819.
 
-That the accounting officers of the treasury Accounts to be settled, &c.department be, and they are hereby authorized and directed to settle the accounts of Ashael Clark, on account of two judgments obtained against him in the Supreme Court of New York, at the suits of Peter Silvermail and Abraham Silvermail, with reasonable costs and charges; and the sum so found due shall be paid to the said Ashael Clark, out of any money in the treasury not otherwise appropriated.
+That Alexander Macomb of the territory of Michigan,Land title confirmed. be, and he hereby is, confirmed in his right and claim to a tract of land, being an island, situated in the mouth of Detroit river, known by the name of Stoney Island, which was formerly occupied and improved for the benefit of the heirs of William Macomb, deceased, under whom the said Alexander Macomb now claims title; and upon a regular plat and survey of the said island being returned into the office of the Commissioner of the General Land Office, a patent shall be granted Proviso.for the aforesaid island or tract of land: Provided, That the confirmation and grant, to Alexander Macomb, hereby made and directed, shall not prejudice the legal claim (if such there be) of any other person to the same tract of land.
 
-Accounts to be settled, &c.
+Land title confirmed.
 
-Approved, April 11, 1818.
+Proviso.
+
+Approved, March 2, 1819.
