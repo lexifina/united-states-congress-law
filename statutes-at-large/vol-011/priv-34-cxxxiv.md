@@ -1,11 +1,25 @@
 ## An Act
 
-granting a Revolutionary Pension to Sarah Blount.
+for the Relief of Martin Fenwick.
 
-August 18, 1856.
+March 3, 1857.
 
-ThatSarah Blount to be placed on the pension roll at $20 per annum for life, from July 4, 1888. the Secretary of the Interior be, and he is hereby directed to place the name of Sarah Blount, widow of John Blount, deceased, a soldier of the Revolution, on the roll of revolutionary pensioners, and pay her the sum of twenty dollars per annum, from the fourth of July, eighteen hundred and thirty-six, during her natural life.
+That Martin Fenwick be and Martin Fenwick confirmed in certain land in Missouri.be is hereby confirmed in his claim to five hundred arpens of land, situated on the west bank of the Mississippi River, in the State of Missouri, and described as follows, to wit: Fractional sections five and six, lying north of the private land claim surveyed to George A. Hamilton, number one thousand two hundred and forty-four, in township thirty-four: the southeast fractional quarter and the northwest fractional quarter of fractional section thirty-one, and fractional section thirty-two, in township thirty-five, all of range fourteen east, of the lands subject to sale at Jackson, Missouri, and containing in the aggregate four hundred and twenty-five acres and forty-six hundredths of an acre.
 
-Sarah Blount to be placed on the pension roll at $20 per annum for life, from July 4, 1888.
+Martin Fenwick confirmed in certain land in Missouri.
 
-Approved, August 18, 1856.
+And be it further enacted, That said Martin Fenwick shall have the exclusive right, within one year from the passage of this act, to Authorized to enter certain land in Missouri.enter at the minimum price of public lands, subject to private sale, the southwest quarter, and the fractional northeast quarter of fractional section thirty-one, township thirty-five north, of range fourteen east, of the lands subject to sale at Jackson, Missouri.
+
+Authorized to enter certain land in Missouri.
+
+And be it further enacted, That the lands hereby confirmed, Said lands to embrace said Fenwick’s claim.together with the lands authorized to be entered, are intended to embrace the claims of Martin Fenwick, as reserved on the plats of the land-office at Jackson, Missouri, on the twenty-seventh day of January, eighteen hundred and twenty-four, deducting therefrom any part thereof that may have been sold by the United States prior to the passage of this act.
+
+Said lands to embrace said Fenwick’s claim.
+
+And be it further enacted, That the Commissioner of the General Land Office shall cause a patent to be issued to the said Martin Patent to issue. To operate only as a relinquishment of title.Fenwick for the lands hereby confirmed: Provided, That such patent shall only operate as a relinquishment of title on the part of the United States, and shall not affect the rights of any third person.
+
+Patent to issue.
+
+To operate only as a relinquishment of title.
+
+Approved, March 3, 1857.
