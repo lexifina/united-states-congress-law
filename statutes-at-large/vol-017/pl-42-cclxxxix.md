@@ -1,13 +1,17 @@
 ## An Act
 
-directing the Conveyance of certain Lots of Ground, with the Improvements thereon, for the Use of the public Schools of the City of Washington.
+to provide for a Building suitable for a Post-office, for the Accommodation of the Revenue Officers, and the United States Courts and their officers, in the City of Parker sburgh, West Virginia.
 
-June 4, 1872.
+March 3, 1873.
 
-That the following describedTwo pieces of land in Washington, D. C., with the improvements thereon set apart for the use of the public schools in that city. lands in the city of Washington, to wit: a parcel of land marked and designated upon the map of the city of Washington as part of lot numbered eleven, in square numbered one hundred and forty-one, beginning at the northwest corner of said lot, and running thence due south on the west line of said square, fifty feet; thence due east, thirty feet; thence due north, fifty feet; thence due west on the north line of said square, to the point of beginning. Also a certain piece of land, marked and designated upon the map of the city of Washington as a public reservation, located between Eighth and Ninth streets and K street and Virginia avenue southeast, known as the Anacostia engine-house; and the buildingsAnacostia engine-house. and improvements on said lot are hereby set apart and appropriated for the use of the public schools in said city of Washington, so long as they shall be occupied for that purpose, and no longer.
+ThatBuilding to be constructed in Parkersburgh, West Virginia, for post-office, courts, &c.Appropriation.Plans and estimates.No money to be expended until title is obtained, jurisdiction ceded, and right to tax released. the Secretary of the Treasury be, and hereby is authorized and directed to cause to be constructed a suitable brick building, with a fireproof brick vault extending to each story, in the city of Parkersburgh, West Virginia, for a post-office, and for the accommodation of the United States revenue officers, and the United States courts and their officers; and the sum of one hundred and fifty thousand dollars is hereby appropriated for the purpose aforesaid out of any money in the treasury not otherwise appropriated; and the Secretary of the Treasury shall cause proper plans and estimates to be made, so that no expenditures shall lie made or authorized, for the full completion of said building, beyond the sum herein appropriated: Provided, That no money hereby appropriated shall be used or expended until the valid title to the land for a site, independent and unexposed to danger from fire in adjacent buildings, shall be vested in the United States, nor until the State of West Virginia shall cede its jurisdiction over the same, and also duly release and relinquish to the United States the right to tax or in any way assess said site, or the property of the United States that may be thereon, during the time that the United States shall be or remain the owner thereof.
 
-Two pieces of land in Washington, D. C., with the improvements thereon set apart for the use of the public schools in that city.
+Building to be constructed in Parkersburgh, West Virginia, for post-office, courts, &c.
 
-Anacostia engine-house.
+Appropriation.
 
-Approved, June 4, 1872.
+Plans and estimates.
+
+No money to be expended until title is obtained, jurisdiction ceded, and right to tax released.
+
+Approved, March 3, 1873.
