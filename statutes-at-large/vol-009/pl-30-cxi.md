@@ -1,17 +1,25 @@
 ## An Act
 
-to revive an Act authorizing certain Soldiers in the late War [with Great Britain] to surrender the Bounty Lands drawn by them, and to locate others in lieu thereof
+to extend the Provisions of all Laws now in Force relating to the Carriage of Passengers in Merchant Vessels, and the Regulation thereof.
 
-July 25, 1848.
+March 3, 1849.
 
-1826, ch. 147.
+That all vessels Provisions of laws in relation to carriage of passengers in merchant vessels extended.bound from any port in the United States to any port or place in the Pacific Ocean, or on its tributaries, or from any such port or place to any port in the United States on the Atlantic, or its tributaries, shall be subject to the provisions of all the laws now in force relating to the carriage of passengers in merchant vessels, sailing to and from foreign countries, and the regulation thereof; except the fourth section of the “Act to provide for the ventilation of passenger vessels, and for other purposes,” approved May seventeenth, eighteen hundred and forty-eight, 1848, ch. 41.relating to provisions, water, and fuel; but the owners and masters of all such vessels shall in all cases furnish to each passenger the daily supply of water therein mentioned, and they shall furnish, or cause the passengers to furnish for themselves, a sufficient supply of good and wholesome food; and in case they shall fail so to do, or shall provide unwholesome or unsuitable provisions, they shall be subject to the penalty provided in said fourth section in case the passengers are put on short allowance of water or provisions.
 
-That it shall and Certain soldiers in the late war with Great Britain may surrender the bounty lands drawn by them in Arkansas, and receive other lands in lieu thereof. Proviso.may be lawful for any soldier in the late war with Great Britain, to whom bounty land has been allotted and patented in the State of Arkansas, which was and is unfit for cultivation, to surrender said patent, and to receive in lieu thereof the same quantity of any of the public land subject to private entry as he may select: Provided, That before receiving such new land, it shall be proved, to the satisfaction of the Commissioner of the General Land Office, that the land so allotted and patented to said soldier is unfit for cultivation, and that said soldier has never disposed of his interest in said land by any sale of his own, and that the same had not been taken or disposed of for his debts due to any individual, and that he shall release all his interest in the same to the United States, in such way as said Commissioner shall prescribe; and such surrender and location shall be made within five years from Limitation of time.the passing of this act.
+Provisions of laws in relation to carriage of passengers in merchant vessels extended.
 
-Certain soldiers in the late war with Great Britain may surrender the bounty lands drawn by them in Arkansas, and receive other lands in lieu thereof.
+1848, ch. 41.
 
-Proviso.
+And be it further enacted, That the act entitled “An Act Number of passengers allowed on vessels passing in and through the tropics. 1847, ch. 16.to regulate the carriage of passengers in merchant vessels,” approved February twenty-second, eighteen hundred and forty-seven, shall be so amended as that a vessel passing into or through the topics shall be allowed to carry the same number of passengers as vessels that do not enter the tropics.
 
-Limitation of time.
+Number of passengers allowed on vessels passing in and through the
 
-Approved, July 25, 1848.
+tropics.
+
+1847, ch. 16.
+
+When this act shall take effect.
+
+And be it further enacted, That this act shall take effect on and after the fifteenth day of March, eighteen hundred and forty-nine.
+
+Approved, March 3, 1849.
