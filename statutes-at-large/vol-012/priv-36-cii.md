@@ -1,11 +1,13 @@
 ## An Act
 
-granting a Pension to Abraham Crum.
+to enable the Trustees of the Bluemont College to preëmpt a certain Quarter Section of Land, and for other Purposes.
 
-June 9, 1860.
+March 2, 1861.
 
-That the Secretary of the Interior be, and he is hereby, authorized and directed to place the name ofPension to Abraham Crum. Abraham Crum, of the State of Ohio, on the invalid pension roll, and pay him a pension, at the rate of eight dollars per month, from the first day of April, Anno Domini one thousand eight hundred and fifty-eight, and continue during his natural life.
+That the following persons: IsaacBluemont College Association to preempt certain land in Kansas. Goodnow, S. D. Houston, Washington Marlatt, Charles E. Blood, Joseph Dennison, William H. McCollom, John Paulson, John Pipher, and John Kimball, trustees of the Bluemont College Association be, and they are hereby, empowered to enter at the proper land-office, the following described quarter section of land, to wit:
 
-Pension to Abraham Crum.
+Bluemont College Association to preempt certain land in Kansas.
 
-Approved, June 9, 1860.
+The southwest quarter of section twelve, (12,) township ten south, of range seven east, in the district of lands subject to sale at Junction City, in Kansas Territory; for the use and benefit of the said college association, the said property to be held exclusively for the benefit of the said college, and to be regulated or disposed of under such rules and regulations as the legislature of the Territory or State may prescribe.
+
+Approved, March 2, 1861.
