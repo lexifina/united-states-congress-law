@@ -1,15 +1,11 @@
 ## An Act
 
-for the Relief of Stephen R. Rowan.
+for the Relief of Anthony Caslo, a Soldier in the War of eighteen hundred and twelve.
 
-June 1, 1858.
+March 2, 1859.
 
-That the attorney of the United Judgment in favor of United States against Stephen R. Rowan, to be satisfied on payment of costs. Correction, see Post, p. 554.States of America for the southern district of Illinois be, and he is hereby, authorized and directed to enter satisfaction of a judgment rendered by the district court of the United States tor the said southern district of Illinois, at its June term, anno Domini eighteen hundred and fifty-six, in favor of the United States of America against Stephen R. Rowan, on his paying all the costs in said ease.
+That the Secretary of the Interior $2.66 a month from May 25, 1816 to May 25, 1851, to be paid Anthony Caslo.be, and he is hereby, directed to allow and pay to Anthony Caslo, otherwise known as Anthony Castle, an invalid pensioner, an amount equal to two dollars and sixty-six cents per month, from the twenty-fifth day of May, one thousand eight hundred and sixteen, to the twenty-fifth day of May, one thousand eight hundred and fifty-one, the date at which his name was entered on the roll of invalid pensioners.
 
-Judgment in favor of United States against Stephen R. Rowan, to be satisfied on payment of costs.
+$2.66 a month from May 25, 1816 to May 25, 1851, to be paid Anthony Caslo.
 
-Correction, see
-
-Post, p. 554.
-
-Approved, June 1, 1858.
+Approved, March 2, 1859.
