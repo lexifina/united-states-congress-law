@@ -1,11 +1,15 @@
 ## An Act
 
-for the Relief of the Heirs of Lieutenant Joshua D. Todd, late of the United States Navy, deceased.
+granting Arrears of Pension to Sally Allen.
 
-June 21, 1866.
+Feb. 28, 1867.
 
-Payment to James Todd, administrator of Joshua D. Todd.
+Payment to Sally Allen of arrears of pension.
 
-That the proper accounting officers of the treasury be, and they are hereby, directed to pay to James Todd, administrator of Joshua D. Todd, late of the United States navy, deceased, the pay of a master in the navy of the United States, from the seventeenth day of June, eighteen hundred and forty-four, to the tenth day of August, eighteen hundred and forty-six, after deducting therefrom the amount already received by said Joshua D. Todd, deceased, as passed midshipman, during said period, and the said sum shall be paid out of any money in the treasury not otherwise appropriated.
+1864, ch. 161.
 
-Approved, June 21, 1866.
+Vol. xiii. p. 681.
+
+That the Secretary of the Interior be, and he is hereby, authorized and directed to cause to be paid to Sally Allen, widow of Isaac Allen, of Maine, twenty-five dollars and thirty-three cents, being the amount due her husband by special act of April twenty-sixth, eighteen hundred and sixty-four, at the time of his death.
+
+Approved, February 28, 1867.
