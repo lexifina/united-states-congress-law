@@ -1,19 +1,25 @@
 ## An Act
 
-to provide for the further Defence of the Ports and Harbors of the United States.
+respecting Balances reported against certain States, by the Commissioners appointed to settle the Accounts between the United States and the several States.
 
-June 23, 1797.
+Feb. 15, 1799.
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,Appropriation of $115,000 for fortifying ports;Post, p. 554. That for fortifying certain ports and harbors of the United States, there be appropriated a sum not exceeding one hundred and fifteen thousand dollars.
+[Expired.]
 
-Appropriation of $115,000 for fortifying ports;
+Debtor states assuming to pay or to expend in fortifications a sum in money or in stock, equal to their debts, may obtain a discharge, &c.
 
-Post, p. 554.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That if any state, against which a balance was reported by the commissioners appointed to settle the accounts between the United States and the several states, shall, on or before the first day of April, one thousand eight hundred, by a legislative act, engage to pay into the treasury of the United States within five years after passing such legislative act, or to expend, within the time last mentioned, in erecting, enlarging or Ante, p. 49.completing any fortifications for the defence of the United States at. such place or places the jurisdiction whereof, having been, previously to such expenditure, ceded by such state to the United States, with reservation that process civil and criminal issuing under authority of such state, may be served and executed therein, and according to such plan or plans as shall be approved by the President of the United States, a sum in money, or in stock of the United States, equal to the balance reported as aforesaid, against such state, or to the sum assumed by the United States in the debt of such state, such payment or expenditure, when so made, shall be accepted by the United States as a full discharge of all demands on account of said balance; and the President of the Ante, p. 554.United States shall be, and hereby is authorized to cause credit to be Limitation of the descriptions of stock to be paid or expended.given to such state on the books of the treasury of the United States accordingly: Provided however, that no more than one third part of the whole payment or expenditure that may be made by any such state shall be made in three per cent stock, nor more than one third part of Such state may obtain a discharge by the payment or expenditure of a sum of money, &c.the remaining two thirds shall be made in deferred stock: And provided also, that any such state may obtain a full discharge, as aforesaid, by the payment or expenditure of a sum of money, sufficient in the opinion of the Secretary of the Treasury, to purchase, at market price, the different species of stock, the payment or expenditure of which would be accepted as a full discharge, as aforesaid.
 
-And be it further enacted, That the said appropriation shall be paid and discharged out of the surplus of the revenue and income, beyond the appropriations heretofore charged thereon.
+Ante, p. 49.
 
-And be it further enacted, That the President of the United States be, and he is hereby empowered to authorize any of the states which were found indebted to the United States in a settlement of the FIFTH CONGRESS. Sess. I. Ch. 4. 1797.522out of which funds payable debtor states may expend under direction of the President, the sums due from them, provided they cede the lands.accounts between them and the respective states, to expend under his direction the sums respectively due from them in fortifying their ports and harbors; and the sums which may be so expended shall be passed to the credit of the said states, on account of the balances found and reported by the commissioners for settling the accounts between the United States and the individual states, to be due from the said states to the United States. Provided, the said states shall and do cede to the United States the lands or places on which such fortifications shall be so erected, in cases where the lands are the property of such states.
+Ante, p. 554.
 
-out of which funds payable debtor states may expend under direction of the President, the sums due from them, provided they cede the lands.
+Limitation of the descriptions of stock to be paid or expended.
 
-Approved, June 23, 1797.
+Such state may obtain a discharge by the payment or expenditure of a sum of money, &c.
+
+Provision including expenditures on fortifications before their cession to the U. States.
+
+Provided always, and be it further enacted, That if any such state as is aforesaid shall have expended, since the establishment of the present government of the United States, any sum of money in fortifying any place since ceded by such state to the United States, or FIFTH CONGRESS. Sess. III. Ch. 6, 8. 1799.617which may be so ceded, within one year after the passing of this act, such expenditure having been ascertained and proved to the satisfaction of the Secretary of the Treasury, shall be taken and allowed as part of the expenditure intended by this act.
+
+Approved, February 15, 1799.
