@@ -1,15 +1,75 @@
 ## An Act
 
-to apportion the Expenses of the Levy Court of the County of Washington upon the Basis of Population.
+making Appropriations for the Service of the Post-Office Department during the fiscal Year ending the thirtieth of June, eighteen hundred and sixty-six.
 
-March 8, 1864.
+Jan. 28, 1865.
 
-That from and after the passageExpenses of Levy Court, how apportioned. of this act the corporate authorities of the city of Washington, the corporate authorities of the city of Georgetown, and the county authorities of the county of Washington, in the District of Columbia, shall con-tribute to the expenses of the levy court of the county of Washington, incurred on account of the orphans’ court, the office of coroner, and the jail of said county, whenever hereafter imposed by law, in the following proportions, to wit: the city of Washington twelve fifteenths, the city of Georgetown two fifteenths, and the county of Washington one fifteenth of said expenses.
+That the following sums be, Post-office appropriation.and the same are hereby, appropriated, for the service of the Post-Office Department for the year ending June thirtieth, eighteen hundred and sixty-six, out of any moneys in the treasury arising from the revenues of the said department, in conformity to the act of the second of July, eighteen hundred and thirty-six:—
 
-Expenses of Levy Court, how apportioned.
+Post-office appropriation.
 
-And be it further enacted, That all laws and parts of laws inconsistentRepeal of inconsistent laws. with the provisions of this act, be, and they are hereby, repealed.
+For transportation of the mails, (inland,) seven million eight hundred Transportation of mails.thousand dollars.
 
-Repeal of inconsistent laws.
+Transportation of mails.
 
-Approved, March 8, 1864.
+For ship, steamboat, and way letters, eight thousand dollars.
+
+Ship, &c., letters.
+
+For compensation to postmasters, three million one hundred and seventy-five thousand dollars.
+
+Postmasters.
+
+For clerks for post-offices, one million three hundred thousand dollars.
+
+Clerks.
+
+For payment to letter-carriers, four hundred thousand dollars.
+
+Letter-carriers.
+
+For wrapping paper, seventy-five thousand dollars.
+
+Wrapping paper, twine, stamps, &c.
+
+For twine, seventeen thousand dollars.
+
+For office stamps, six thousand dollars.
+
+For letter balances, two thousand five hundred dollars.
+
+For compensation to blank agents and assistants, seven thousand dollars.
+
+Blank agents, &c.
+
+For office furniture, two thousand dollars.
+
+For advertising, sixty-eight thousand dollars.
+
+For postage stamps and stamped envelopes, two hundred and fifty Advertising. Postage stamps and envelopes.thousand dollars.
+
+Advertising.
+
+Postage stamps and envelopes.
+
+For mail depredations and special agents, seventy thousand dollars.
+
+Special agents.
+
+For mail-bags, sixty thousand dollars.
+
+Mail bags, locks and keys.
+
+For mail locks and keys, eight thousand dollars.
+
+Balances to foreign countries.
+
+For payment of balances due to foreign countries, three hundred and fifty thousand dollars.
+
+For miscellaneous payments, two hundred and fifty thousand dollars.
+
+Foreign mail transportation.
+
+For foreign mail transportation, two hundred and fifty thousand dollars.
+
+Approved, January 28, 1865.
