@@ -1,21 +1,23 @@
 ## An Act
 
-for the construction of the Cumberland road, westwardly of Zanesville.(a)(a) See notes of the acts which have been passed relative to the Cumberland road, vol. ii. p. 357.
+to alter and amend “An act to set apart and dispose of certain public lands far the encouragement of the cultivation of the vine and olive.”
 
-March 2, 1829.
+Feb. 19, 1831.
 
-Opening and making Cumberland road, west of Zanesville.
+Persons entitled to lands under, &c.
 
-That the sum of one hundred thousand dollars, of any money not otherwise appropriated, be, and the same is hereby appropriated, for the purpose of opening and making the Cumberland road, westwardly from Zanesville, in the state of Ohio; which said sum of one hundred thousand dollars shall be replaced out ofAppropriation to be replaced from road fund, &c. the fund reserved for laying out and making roads, under the direction of Congress, by the several acts passed for the admission of the states of Ohio, Indiana, Illinois, and Missouri, into the union on an equal footing with the original states.
+That all persons entitled to lands, under a contract entered into, on the eighth of January, eighteen hundred and nineteen, by the Secretary of the Treasury on the pan of the United States, and Charles Villar, agent of the Tombecbee association, Act of March 3, 1817, ch. 61.in pursuance of “An act to set apart and dispose of certain public lands for the encouragement of the cultivation of the vine and olive,” approved on the third of March, eighteen hundred and seventeen, their Who appear, &c. to have emption right.heirs, devisees or assigns, who appear by the report of William L. Adams, special agent of the treasury, appointed in compliance with a resolution of the senate, passed the twentieth of May, eighteen hundred and twenty-six, to have complied with the conditions of settlement and cultivation, as stipulated for in said contract, or who shall hereafter make it appear to the satisfaction of the Secretary of the Treasury, that they have so complied, shall, on paying into the treasury one dollar and twenty-five cents the acre previous to the third of March, eighteen hundred and thirty-three, receive a patent for the same.
 
-Appropriation to be replaced from road fund, &c.
+Act of March 3, 1817, ch. 61.
 
-And be it further enacted, That, for the immediate accomplishmentAppointment of superintendent. of this object, the second and third sections of the act, entitled “An act for the continuation of the Cumberland road,” that passed the third of March, eighteen hundred and twenty-five, which authorize the1825, ch. 98. appointment, prescribe the duties, and fix the compensation of a superintendentHis duties and compensation. of said road, shall be in force, and apply to the construction of the road authorized by this act.
+Who appear, &c. to have emption right.
 
-Appointment of superintendent.
+Other persons to have same right.And be it further enacted, That all persons who became entitled to an allotment of land under said contract, their heirs, devisees or assigns, who have failed to comply with the conditions of settlement and cultivation within the period required thereby, who at the time of the passage of this act shall be in the actual occupancy and cultivation of the same, shall, on paying into the treasury one dollar and twenty-five [cents] the acre, previous to the third of March, eighteen hundred and thirty-three, receive a patent for the same.
 
-1825, ch. 98.
+Other persons to have same right.
 
-His duties and compensation.
+Widows and children.And be it further enacted, That the widow and children of any person who became entitled to an allotment of land under said contract, and died without performing the conditions required, shall, on paying into the treasury one dollar and twenty-five cents per acre, previous to the third of March, eighteen hundred and thirty-three, receive a patent for the same.
 
-Approved, March 2, 1829.
+Widows and children.
+
+Approved, February 19, 1831.
