@@ -1,75 +1,141 @@
 ## An Act
 
-granting Lands to aid in the Construction of certain Railroads in the State of Wisconsin.
+amendatory of certain Acts imposing Duties upon foreign Importations.
 
-May 5, 1864.
+March 3, 1865.
 
-Land granted to Wisconsin for certain railroad;
+1864, ch. 171, § 6.
 
-That there be, and is hereby, granted to the stale of Wisconsin, for the purpose of aiding in the construction of a railroad from a point on the Saint Croix river or lake, between from Saint Croix river or lake to Lake Superior.townships twenty-five and thirty-one, to the west end of Lake Superior, and from some point on the line of said railroad, to be selected by said state, to Bayfield, every alternate section of public land designated by odd numbers, for ten sections in width on each side of said road, deducting any and all lands that may have been granted to the state of Wisconsin for the same purpose, by the act of congress of June three, 1856, ch. 43.Vol. xi. p. 20.eighteen hundred and fifty-six, upon the same terms and conditions as are contained in the act granting lands to the state of Wisconsin, to aid in the construction of railroads in said state, approved June three, eighteen hundred and fifty-six. But in case it shall appear that the United States Reserved or preempted lands.have, when the line or route of said road is definitely fixed, sold, reserved, or otherwise disposed of, any sections or parts thereof, granted as aforesaid, or that the right of preemption or homestead has attached to the same, then it shall be lawful for any agent or agents, to be appointed by said company, to select, subject to the approval of the Secretary of the Interior, from the public lands of the United States nearest to the tier of sections above specified, as much land in alternate sections or parts of sections, as shall be equal to such lauds as the United States have sold or otherwise appropriated, or to which the right of preemption or homestead has attached as aforesaid, which lands (thus selected in lieu of those sold, and to which preemption or homestead right has attached as aforesaid, together with sections and parts of sections designated by odd numbers as aforesaid, and appropriated as aforesaid,) shall be held by said state Lands not to be located more than twenty miles from the road.for the use and purpose aforesaid: Provided, That file lands to be so located shall to no case be further than twenty miles from the line of the said roads, nor shall such selection or location be made in lieu of lands received under the said grant of June three, eighteen hundred and fifty-six, but such selection and location may be made for the benefit of said State, and for the purpose aforesaid, to supply any deficiency under the said grant of June third, eighteen hundred and fifty-six, should any such deficiency exist.
+Ante, p. 208.
 
-from Saint Croix river or lake to Lake Superior.
+Amendments.
 
-1856, ch. 43.
+On all manufactures of cotton (except jeans, denims, drillings, 492 THIRTY-EIGHTH CONGRESS. Sess. II. Ch. 80. 1865. Manufactured of cotton.bed-tickings, ginghams, plaids, cottonades, pantaloon stuff, and goods of like description) not bleached, colored, stained, painted, or printed, and not exceeding one hundred threads to the square inch, counting the warp and filling, and exceeding in weight five ounces per square yard, five cents per square yard; if bleached, five cents and a half per square yard; if col-ored, stained, painted, or printed, five cents and a half per square yard, and, in addition thereto, ten per centum ad valorem. On finer and lighter goods of like description, not exceeding two hundred threads to the square inch, counting the warp and filling, unbleached, five cents per square yard; . if bleached, five and a half cents per square yard; if colored, stained, painted, or printed, five and a half cents per square yard, and, in addition thereto, twenty per centum ad valorem. On goods of like de-scription, exceeding two hundred threads to the square inch, counting the warp and filling, unbleached, five cents per square yard; if bleached, five and a half cents per square yard; if colored, stained, painted, or printed, five and a half cents per square yard, and, in addition thereto, twenty per centum ad valorem.
 
-Vol. xi. p. 20.
+Manufactured of cotton.
 
-Reserved or preempted lands.
+Cotton jeans, denims, &c.
 
-Lands not to be located more than twenty miles from the road.
+On all cotton jeans, denims, drillings, bed-tickings, ginghams, plaids, cottonades, pantaloon stuffs, and goods of like description, or for similar use, if unbleached, and not exceeding one hundred threads to the square inch, counting the warp and filling, and exceeding five ounces to the square yard, six cents per square yard; if bleached, six cents and a half per square yard; if colored, stained, painted, or printed, six cents and a half per square yard, and, in addition thereto, ten per centum ad valorem. On finer or lighter goods of like description, not exceeding two hundred threads to the square inch, counting the warp and filling, if un-bleached, six cents per square yard; if bleached, six and a half cents per square yard; if colored, stained, painted, or printed, six and a half cents per square yard, and, in addition thereto, fifteen per centum ad valorem. On goods of lighter description, exceeding two hundred threads to the square inch, counting the warp and filling, if unbleached, seven cents per square yard; if bleached, seven and a half cents per square yard; if col-ored, stained, painted, or printed, seven and a half cents per square yard, Proviso.and, in addition thereto, fifteen per centum ad valorem: Provided, That upon all plain woven cotton goods, not included in the foregoing schedule, unbleached, valued at over sixteen cents per square yard, bleached, valued at over twenty cents per square yard, colored, valued at over twenty-five cents per square yard, and cotton jeans, denims and drillings, unbleached, valued at over twenty cents per square yard, and all other cotton goods of every description, the value of which shall exceed twenty-five cents per square yard, there shall be levied, collected, and paid a duty of thirty-five Proviso.per centum ad valorem: And provided further, That no cotton goods hav-ing more than two hundred threads to the square inch, counting the warp and filling, shall be admitted to a less rate of duty than is provided for goods which are of that number of threads.
 
-Road from Tomah to Saint Croix river.
+Proviso.
 
-And be it further enacted, That there be, and is hereby, granted to the state of Wisconsin, for the purpose of aiding in the construction of a railroad from the town of Tomah, in the county of Monroe, in said state, to the Saint Croix river or lake, between townships twenty-five and thirty-one, every alternate section of public land designated by odd numbers for ten sections in width on each side of said road, deducting any and all lands that may have been granted to the state of Wisconsin for the same purpose, by the act of congress granting lands to said state to aid in the construction of certain railroads, approved June three, eighteen hundred 1856, ch. 43.Vol. xi. p. 20.and fifty-six, upon the same terms and conditions as are contained in the said act of June three, eighteen hundred and fifty-six. But in case it shall appear that the United States have, when the line or route of said road is definitely fixed, sold, reserved, or otherwise disposed of any sections, or Reserved or preempted lands.parts of sections, granted as aforesaid, or that the right of preemption or homestead has attached to the same, then it shall be lawful for any agent or agents to be appointed by said state to select, subject to the. approval of the Secretary of the Interior, from the public lands of the United States nearest to the tier of sections above specified, as much land, in alternate sections, or parts of sections, as shall be equal to such lands as the United States have sold, or otherwise appropriated, or to which the right of preemption or homestead has attached, as aforesaid, which lands (thus selected in lieu of those sold, and to which preemption or homestead right has 67attached as aforesaid, together with sections and parts of sections, designated by odd numbers as aforesaid, and appropriated as aforesaid) shall be held by said state for the rise and purpose aforesaid: Provided, ThatLands not to be located more than twenty miles from the road. the lands to be so located shall in no case be further than twenty miles from the line of the said road, nor shall such selection or location be made in lieu of lands received under the said grant of June three, eighteen hundred and fifty-six, but such selections and locations may be made for the benefit of said state, and for the purpose aforesaid, to supply any deficiency under the said grant of June three, eighteen hundred and fifty-six, should any such deficiency exist.
+Proviso.
 
-1856, ch. 43.
+Spool thread of cotton, &c.
 
-Vol. xi. p. 20.
+On spool thread of cotton, six cents per dozen spools, contain-ing on each spool not exceeding one hundred yards of thread, and, in addition thereto, thirty per centum ad valorem; exceeding one hundred yards, for every additional hundred yards of thread on each spool or frac-tional part thereof, in excess of one hundred yards, six cents per dozen, and thirty-five per centum ad valorem. On cotton thread or yarn when advanced beyond single yam, by twisting two or more strands together, if not wound upon spools, four (4) cents per skein or hank of eight hundred and forty (840) yards, and thirty per cent, ad valorem.
 
-Reserved or preempted lands.
+Additional duty on brandy, rum. &c.
 
-Lands not to be located more than twenty miles from the road.
+And be it further enacted, That from and after the day when this act takes effect, in addition to the duties heretofore imposed by law on the importation of the articles mentioned in this section, there shall be levied, collected, and paid the following duties and rates of duty, that is to say: On brandy, rum, gin, and whiskey, and on cordials, liquors, [li-493queues,] arrack, absynthe, and all other spirituous liquors and spirituous beverages, fifty cents per gallon, of first proof and less strength, and shall be increased in proportion for any greater strength that [than] the strength of first proof. On spun silk for filling in skins or cops, ten per centum Spun silk. Railroad iron. &c.ad valorem. On iron bars for railroads or inclined planes, ten cents per one hundred pounds. On wrought-iron tubes, one cent per pound.
 
-And be it further enacted, That there be, and is hereby,Road from Portage city, or Fon du Lac to Bayfield, &c. granted to the state of Wisconsin, for the purpose of aiding in the construction of a railroad from Portage city, Berlin, Doty’s Island, or Fon du Lac, as said state may determine, in a northwestern direction, to Bayfield, and thence to Superior, on Lake Superior, every alternate section of public laud, designated by odd numbers, for ten sections in width on each side of said road, upon the same terms and conditions as are contained in the act granting lands to said state to aid in the construction of railroads in said state, approved June three, eighteen hundred1856, ch, 43.Vol. xi. p. 20. and fifty-six. But in case it shall appear that the United States have, when the line or route of said road is definitely fixed, sold, reserved, or otherwise disposed of any sections or parts thereof, granted as aforesaid, or that the right of preemption or homestead has attached to theReserved and preempted lands. same, that it shall be lawful for any agent or agents of said state, appointed by the governor thereof, to select, subject to the approval of the Secretary of the Interior, from the lands of the United States nearest to the tier of sections above specified, as much public land in alternate sections, or parts of sections, as shall be equal to such lands as the United States have sold or otherwise appropriated, or to which the right of preemption or homestead has attached as aforesaid, which lands (thus selected in lieu of those sold and to which the right of preemption or homestead has attached as aforesaid, together with sections and parts of sections designated by odd numbers as aforesaid, and appropriated as aforesaid) shall be held by said state, or by the. company to which she may transfer the same, for the use and purpose aforesaid: Provided, That the landsLimit and location of lands. to be so located shall in no case be further than twenty miles from the line of said road.
+Spun silk.
 
-Road from Portage city, or Fon du Lac to Bayfield, &c.
+Railroad iron. &c.
 
-1856, ch, 43.
+And be it further enacted, That from and after this act takes effect, in lieu of the duties heretofore imposed by law on the importation of the articles mentioned in this section, there shall be levied, collected, and paid the following duties and rates of duty, that is to say: On cotton, Duty on cotton. Illuminating oil, &c., Ante, p. 213.five cents per pound. On illuminating oil and naphtha, benzine, and benzole, relined or produced from the distillation of coal, asphaltum, shale, peat, petroleum, or rock-oil, or other bituminous substances used for like purposes, forty cents per gallon. On crude petroleum, or rock-oil, twenty Petroleum. Tobacco stems. Clothing of silk.cents per gallon; on crude coal-oil, fifteen cents per gallon. On tobacco stems, fifteen cents per pound. On ready-made clothing of silk, or of which silk shall be a component material of chief value, sixty per centum ad valorem. On quicksilver, fifteen per centum ad valorem.
 
-Vol. xi. p. 20.
+Duty on cotton.
 
-Reserved and preempted lands.
+Illuminating oil, &c.,
 
-Limit and location of lands.
+Ante, p. 213.
 
-And be it further enacted, That the sections and parts of sectionsMinimum price of remaining lands. of lands which shall remain to the United States within ten miles on each side of said roads shall not be sold for less than double the minimum price of the public hinds when sold; nor shall any of the said reserved lands become subject to private entry until the same have been first offered at public sale at the increased price.
+Petroleum.
 
-Minimum price of remaining lands.
+Tobacco stems.
 
-And be it further enacted, That the time fixed and limited forTime for completion of former roads extended. the completion of said roads in the act aforesaid of June three, eighteen hundred and fifty-six, be and the same is hereby extended to a period of five years from and after the passage of this act.
+Clothing of silk.
 
-Time for completion of former roads extended.
+And be it further enacted, That section fifteen of an act entitled Quicksilver. Tonnage duty. 1862, ch. 161, § 15. Vol. xii. p. 558.“An act increasing temporarily the duties on imports, and for other purposes,” approved July fourteen, eighteen hundred and sixty-two, be, and the same hereby is, amended so as to impose a tax or tonnage duty of thirty cents per ton, in lieu of “ten cents,” as therein mentioned: Provided, Proviso.That the receipts of vessels paying tonnage duty shall not be subject to the tax provided in section one hundred and three of “An act to provide 1864, ch. 172; § 103. Ante, p. 278.internal revenue to support the government, to pay interest on the public debt, and for other purposes,” approved June thirtieth, eighteen hundred and sixty-four, nor by any act amendatory thereof: Provided further, That no ship, vessel, or steamer, having a license to trade, between differ ent districts of the United States, or to carry on the bank, whale, or other fisheries, or on [nor] any ship, vessel, or steamer to or from any-port or place in Mexico, the British provinces of North America, or any of the West India islands, or in all the se trades, shall be required to pay the tonnage duty, contemplated by this act, more than once a year.
 
-And be it further enacted, That any and all lands reserved toLands formerly granted and mineral lands exempted from this act, except as to right of way. the United States by any act of congress for the purpose of aiding in any object of internal improvement, or in any manner for any purpose what-soever, and all mineral lands be and the same are hereby reserved and excluded from the operation of this act, except so far as it may be found necessary to locate the route of such railroads through such reserved lands, in which case the right of way only shall be granted, subject to the approval of the President of the United States.
+Quicksilver.
 
-Lands formerly granted and mineral lands exempted from this act, except as to right of way.
+Tonnage duty.
 
-And be it further enacted, That whenever the companies toPatents for the granted lands, when and how to issue. which this grant is made, or to which the same may be transferred, shall have completed twenty consecutive miles of any portion of said railroads, supplied with all necessary drains, culverts, viaducts, crossings, sidings, 68THIRTY-EIGHTH CONGRESS. Sess. I. Ch. 81. 1864.bridges, turn-outs, watering-places, depots, equipments, furniture, and all Other appurtenances of a first-class railroad, patents shall issue conveying the right and title to said lands to the said company entitled thereto, on each side of the road, so far as the same is completed, and coterminous with said completed section, not exceeding the amount aforesaid, and patents shall in like manner issue as each twenty miles of said road is completed: Provided, however, That no patents shall issue for any of said lands unless there shall be presented to the Secretary of the Interior a statement, verified on oath or affirmation by the president of said company, Certificate of the governor of Wisconsin.and certified by the governor of the state of Wisconsin, that such twenty miles have been completed in the manner required by this act, and setting forth with certainty the points where such twenty miles begin and where the same end; which oath shall be taken before a judge of a court of record of the United States.
+1862, ch. 161, § 15.
 
-Patents for the granted lands, when and how to issue.
+Vol. xii. p. 558.
 
-Certificate of the governor of Wisconsin.
+Proviso.
 
-Lands to be applied only to the purposes of the roads.
+1864, ch. 172; § 103.
 
-And be it further enacted, That the said lands hereby granted shall, when patented as provided in section seven of this act, be subject to the disposal of the companies respectively entitled thereto, for the purposes aforesaid, and no other, and the said railroads be, and shall remain, Roads to be public highways for the use of the United States.public highways for the use of the government of the United States, free from all toll or other charge, for the transportation of any property or troops of the United States.
+Ante, p. 278.
 
-Roads to be public highways for the use of the United States.
+And be it further enacted, That the term “statuary,” as used Statuary.in the laws now in force imposing duties on foreign importations, shall be understood to include professional productions of a statuary or of a sculp tor only.
 
-Roads, when to be completed.
+Statuary.
 
-If not, lands unsold to revert to the United States.
+And be it further enacted, That there shall be hereafter collected Ten per cent, additional on products east of Cape of Good Hope imported, &c.and paid on all goods, wares, and merchandise of the growth or produce of countries [east] of the Cape of Good Mope, (except raw cotton and raw silk, ns reeled from the cocoon, or not further advanced than tram, thrown, or organize when imported from places west of the Cape of Good Hope, a duty of ten per centum ad valorem, in addition to the Ante, p. 216.duties imposed on any such article when imported directly from the place or places of their growth or production.
 
-And be it further enacted, That if said road mentioned in the third section aforesaid is not completed within ten years from the time of the passage of this act, as provided herein, no further patents shall be issued to said company for said lands, and no further sale shall be made, and the lands unsold shall revert to the United States.
+Ten per cent, additional on products east of Cape of Good Hope imported, &c.
 
-Approved, May 5, 1864.
+Ante, p. 216.
+
+And be it further enacted, That in all cases where there is or Assessment of ad valorem duties.shall be imposed any ad valorem rate of duty on any goods, wares, or merchandise imported into the United States, and in all cases where the duty infixed by law shall be regulated by, or directed to be estimated or based upon, the value of the square yard, or of any specified quantity or parcel of such goods, wares, or merchandise, it shall be the duty of the collector, within whose district the same shall be imported or entered, to cause the actual market value, or wholesale price thereof, at the period of the exportation to the United States, in the principal markets of the country from which the same shall have been imported into the United States, to be appraised, and such appraised value shall be considered the value upon which duty shall be assessed. That it shall be lawful for the owner, consignee, or agent of any goods, wares, or merchandise, which 494 Additions to invoice value.shall have been actually purchased, or procured otherwise than by purchase, at the time, and not afterwards, when he shall produce his original invoice, or invoices, to the collector and make and verify his written entry of his goods, wares, or merchandise, as provided by section thirty-six of 1799. ch. 22, § 6. Vol. i. p. 655.the act of March two, seventeen hundred and ninety-nine, entitled “An act to regulate the collection of duties on imports and tonnage,” to make such addition in the entry to the cost or value given in the invoice as in his opinion may raise the same to the Actual market value to be appraised. Penalty for undervaluation.actual market value or wholesale price of such goods, wares, or merchandise, at the period of exportation to the United States, in the principal markets of the country from which the same shall have been imported; and it shall be the duty of the collector, within whose district the same may be imported or entered, to cause, such actual market value or wholesale price to be appraised in accordance with the provisions of existing laws, and if such appraised value shall exceed by ten per centum or more the value so declared in the entry, then, in addition to the duties imposed by law on the same, there shall be levied, collected, and paid a duty of twenty per centum ad valorem on such appraised Proviso.value: Provided, That the duty shall not be assessed upon an amount less than the invoice or entered vaine, any act of congress to the Repeal of 1864, ch. 171, §§ 23, 24. Ante, pp. 216, 217.contrary notwithstanding: And provided further, That the sections twenty-third and twenty-fourth of the act approved June thirtieth, eighteen hundred and sixty-four, entitled “An act to increase duties on imports, and for other purposes,” and all acts and parts of acts requiring duties to be assessed upon commissions, brokerage, costs of transportation, shipment, transhipment, and other like costs and charges incurred in placing any goods, wares, or merchandise on shipboard, and all acts or parts of acts inconsistent with the provisions of this act, are hereby repealed.
+
+Assessment of ad valorem duties.
+
+Additions to invoice value.
+
+1799. ch. 22, § 6.
+
+Vol. i. p. 655.
+
+Actual market value to be appraised.
+
+Penalty for undervaluation.
+
+Proviso.
+
+Repeal of 1864, ch. 171, §§ 23, 24.
+
+Ante, pp. 216, 217.
+
+Guano.
+
+And be it further enacted, That so much of an act entitled “An act to authorize protection to be given to citizens of the United States who may discover deposits of guano,” approved August eighteen, eighteen export of. 1856, ch. 164. Vol. xi. p. 119.hundred and fifty-six, as prohibits the export thereof, is hereby suspended in relation to all persons who have complied with the provisions of section second of said act for two years from and after July fourteenth, eighteen hundred and sixty-five.
+
+export of.
+
+1856, ch. 164.
+
+Vol. xi. p. 119.
+
+When act takes effect.
+
+And be it further enacted, That this act shall take effect on and after the first day [of] April, eighteen hundred and sixty-five.
+
+Act of 1799, §§ 39–44 revived.
+
+Vol. i. p. 659.
+
+Flax, &c., machinery.
+
+Ante, p. 216.
+
+And be it further enacted, That so much of sections thirty-nine, forty, forty-one, forty-two, forty-three, and forty-four of the act entitled “An act to regulate the [collection of] duties on imports and tonnage,” approved March second, seventeen hundred and ninety-nine, as requires the branding or marking and certifying of casks, chests, vessels, and cases containing distilled spirits, or teas, be and the same is hereby revived, to be executed under such rules and regulations as shall be prescribed by the Secretary of the Treasury.
+
+Flax, &c., machinery.
+
+Ante, p. 216.
+
+And be it further enacted, That flax and hemp machinery and steam agricultural machinery, as designated in section 21 [twenty-one] of the act “to increase duties on imports, and for other purposes,” approved June thirtieth, eighteen hundred and sixty-four, may be imported free from duty for one year from the passage of tins act.
+
+Judgment for duties, &c., to be collected in coin.
+
+And be it further enacted, That in all proceedings brought by the United States in any court for due recovery as well of duties upon imports alone as of penalties for the non-payment thereof, the judgment shall recite that the same is rendered for duties, and such judgment, interest, and costs shall be payable in the coin by law receivable for duties, and the execution issued on such judgment shall set forth that the recovery is for duties, and shall require the marshal to satisfy the same in the coin by law receivable for duties; and in case of levy upon and sale of the property of the judgment debtor, the marshal shall refuse payment from any purchaser at such sale in any other money than that specified iu the execution.
+
+And be it further enacted, That the eighth section of the act Duties upon certain goods destroyed by casualty to be abated. 1854, ch. 30, § 8. Vol. x. p. 273.of March twenty-two, [eight] eighteen hundred and fifty-four, “to extend the warehousing system by establishing private bonded warehouses, and for other purposes,” which authorized the Secretary of the Treasury, in ease of the actual injury or destruction of goods, wares, or merchandise by accidental fire or other casualty, while in warehouse under bond, &c., to abate or refund the duties paid or accruing thereon, be extended so as to include goods, wares, or merchandise injured or destroyed in like man ner while in the custody of the officers of the customs, and not in bond, and also to goods, wares, and merchandise so injured or destroyed after their arrival within the limits of any port of entry of the United States, and before the same have been bonded [landed] under the suspension [supervision] of the officers of the customs: Provided, That this act shall Proviso.apply only to cases arising from and after its passage, and to cases where the duties have not already been paid.
+
+Duties upon certain goods destroyed by casualty to be abated.
+
+1854, ch. 30, § 8.
+
+Vol. x. p. 273.
+
+Proviso.
+
+Approved, March 3, 1865.
