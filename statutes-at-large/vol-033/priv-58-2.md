@@ -1,17 +1,21 @@
-## An Act
+## Joint Resolution
 
-Granting an increase of pension to Thomas Howard.
+For the relief of Julius A. Kaiser.
 
-December 19, 1904.
+January 5, 1905.
 
-[S. 2745.]
+[H. J. R. 158.]
 
-[Private, No. 2.]
+[Priv. Res. No. 1.]
 
-That the Secretary of the Thomas Howard.Pension increased.Interior be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of Thomas Howard, late of Company G, Fifth Regiment Maryland Volunteer Infantry, and pay him a pension at the rate of twenty-four dollars per month in lieu of that he is now receiving.
+Resolved by the Senate and House of Representatives of the United States of America in Congress assembled,
 
-Thomas Howard.
+That there is hereby appropriated, Julius A. Kaiser.Payment to.out of any money in the Treasury not otherwise appropriated, to pay to Julius A. Kaiser the sum of three thousand seven hundred Ante, p. 1585.and fifty-eight dollars and forty-five cents, being the amount disallowed by the accounting officers of the Treasury for difference between active-duty pay of a second assistant engineer and retired pay of a first assistant engineer from October thirteenth, eighteen hundred and sixty-eight, to July eighth, eighteen hundred and seventy-three, while on the active list of officers of the Navy.
 
-Pension increased.
+Julius A. Kaiser.
 
-Approved, December 19, 1904.
+Payment to.
+
+Ante, p. 1585.
+
+Approved, March 3, 1905.
