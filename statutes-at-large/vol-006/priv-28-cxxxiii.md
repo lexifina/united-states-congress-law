@@ -1,11 +1,13 @@
 ## An Act
 
-for the relief of Charles Gordon, owner of the schooner Two Sons, and the legal representatives of the crew of said vessel.
+for the relief of David Allspach.
 
-March 3, 1843.
+June 17, 1844.
 
-That the collector of the port of Belfast, in the state of Maine, be authorized and directed to pay to Charles Gordon,Allowance to a fishing schooner lost at sea. owner of the schooner Two Sons, of Belfast, burden seventy-five and fifty-four ninety-fifths tons, such sum as he would have been entitled to as bounty had she completed her voyage, said vessel having been lost after having been employed in the fishing season upwards of three months; which sum shall be distributed according to law, among the heirs and legal representatives of the persons composing the crew of said vessel, in such proportions as said crew would have been entitled to if they had survived.
+That David Allspach, surety for Michael Allspach, late collector of the excise duty, in two official bonds, be, and he isReleased on payment of costs as surety of M. Allspacn, on two official bonds.Proviso. hereby, released and discharged from all of his liabilities as such surety, on paying any costs that may have accrued by reason of the prosecution of any suit or suits against him on account of his liability aforesaid: Provided, That nothing in this act contained shall he held to discharge the estate of the said Michael Allspach from the payment of any balance that may be due the United States on account of the said bonds.
 
-Allowance to a fishing schooner lost at sea.
+Released on payment of costs as surety of M. Allspacn, on two official bonds.
 
-Approved, March 3, 1843.
+Proviso.
+
+Approved, June 17, 1844.
