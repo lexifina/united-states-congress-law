@@ -1,21 +1,31 @@
 ## An Act
 
-for the Relief of the Citizens of Denver, in the Territory of Colorado.
+to provide for the Construction of certain Wagon-Roads in the Territories of Idaho, Montana, Dakota, and Nebraska.
 
-May 28, 1864.
+March 3, 1865.
 
-Certain lands in Denver may be entered, for the use of the town, at the minimum price.1844, ch. 17,Vol. v. p. 657.That the provisions of an act of congress entitled “An act for the relief of the citizens of towns upon the lands of the United States, under certain circumstances,” approved May twenty-third, eighteen hundred and forty-four, be so extended as to authorize the probate judge of Arapahoe county, in the territory of Colorado, to enter, at the minimum price, in trust for the several use and benefit of the rightful occupants of said land and the bona fide owners of the improvements thereon, according to their respective interests, the following legal subdivisions of land, or such portions thereof as are settled and actually occupied for town purposes by the town of Denver aforesaid, THIRTY-EIGHTH CONGRESS. Sess. I. Ch. 101, 102, 103. 1864.95Lots for government purposes to be reserved.to wit: Section number thirty-three, and the west half of section number thirty-four, in township number three south of range number sixty-eight west of the sixth principal meridian: Provided, however, That there shall be reserved from such sale and entry such blocks or lots in the town of Denver as may be necessary for government purposes, to be designated by the commissioner of the general land-office.
+Certain wagon-roads authorized in Idaho, Montana, Dakota, and Nebraska.
 
-Certain lands in Denver may be entered, for the use of the town, at the minimum price.
+From Niobrara to mouth of Turtle Hill River, and thence to Virginia City, with branch to Omaha.
 
-1844, ch. 17,
+A road from Niobrara to the mouth of the Turtle Hill River, and thence, upon the most direct practicable route, to Virginia City, in THIRTY-EIGHTH CONGRESS. Sess. II. Ch. 99, 100. 1865. 517Montana Territory, with a branch from the mouth of Turtle Hill River, or such other point as may be selected, to Omaha.
 
-Vol. v. p. 657.
+A road from a point at or near the mouth of the Big Sioux River, via Yancton, Dakota Territory, to a point at or near the mouth of the Big Sheyenne River, thence up said river to its main forks, thence up From Big Sioux River, via Yancton, &c.the north fork to a point of intersection with the road from Niobrara.
 
-Lots for government purposes to be reserved.
+From Big Sioux River, via Yancton, &c.
 
-And be it further enacted, Provisions of act of 1844, ch. 17, &c., otherwise to apply.That in all respects, except as herein modified, the execution of the foregoing provisions shall be controlled by the provisions of said act of twenty-third May, eighteen hundred and forty-four, and the rules and regulations of the commissioner of the general land-office.
+For a road from a point on the western boundary of Minnesota, From western boundary of Minnesota to Big Sheyenne River.to be determined by the Secretary of the Interior, to a point at or near the mouth of the Big Sheyenne River.
 
-Provisions of act of 1844, ch. 17, &c., otherwise to apply.
+From western boundary of Minnesota to Big Sheyenne River.
 
-Approved, May 28, 1864.
+A road from Virginia City, in Montana, upon the most practicable From Virginia City to Lewiston, in Idaho.route, to Lewiston, in Idaho.
+
+From Virginia City to Lewiston, in Idaho.
+
+And be it further enacted, That, to enable the Secretary of the Interior to carry out the provisions of the foregoing section, the Appropriation, and apportionment thereof.sum of one hundred and forty thousand dollars be, and the same is hereby, appropriated out of any money in the treasury not otherwise appropriated, fifty thousand dollars of which shall be applied to the construction of the road from Virginia City to Lewiston; fifty thousand dollars shall be applied to the construction of the road from Niobrara and branch to Omaha; twenty thousand dollars shall be applied to the con struction of the road from the mouth of the Big Sheyenne to its intersection with the Niobrara road; ten thousand dollars shall be applied to the construction of a bridge over the Big Sioux River, or so much of this sum as may be necessary, and any balance remaining to be applied to continuing and improving the road from Sioux City, Iowa, to the Big Sheyenne, Dakota Territory, and the remainder shall be applied to the construction of the road from the western boundary of Minnesota to the Big Sheyenne River: Provided, That any unexpended money now in the Proviso.treasury, appropriated for the construction of a road from Sioux City to Fort Randall, Dakota Territory, shall be, and is hereby, transferred from the War Department to the Department of the Interior.
+
+Appropriation, and apportionment thereof.
+
+Proviso.
+
+Approved, March 3, 1865.
