@@ -1,11 +1,11 @@
 ## An Act
 
-granting a pension to William Wilges.
+for the relief of Benedict Alford, and Robert Brush.
 
-March 3, 1835.
+May 14, 1836.
 
-That the Secretary of War be and he is hereby,To be placed on pension roll. required to place the name of William Wilges, of Harford county, in the state of Maryland, upon the roll of invalid pensioners, and to pay him at the rate of eight dollars a month during his natural life, commencing on the first day of January, one thousand eight hundred and thirty-four.
+That the Secretary of War be required to place the names of Benedict Alford and Robert Brush on the list of revolutionaryTo be placed on pension list. pensioners, who shall be entitled to and receive, pensions at the rates following: The said Benedict Alford at the rate of sixty dollars, and the said Robert Brush at the rate of forty dollars, per annum, from the fourth day of March, eighteen hundred and thirty-one, and to continue during their natural lives.
 
-To be placed on pension roll.
+To be placed on pension list.
 
-Approved, March 3, 1835.
+Approved, May 14, 1836.
