@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Richard Bloss and others.
+for the Relief of George Newton.
 
-June 13, 1848.
+Feb. 22, 1849.
 
-The Secretary of the Treasury to ascertain and pay Richard Bloss and others the amount of their forfeited recognizances for the appearance of Thaddeus P. Haskell, after deducting all costs, charges, &c.
+$610 93 to be paid George Newton for certain arrears of pension.
 
-That the Secretary of the Treasury be, and he is hereby, authorized, after ascertaining and deducting all the costs, charges, and expenses incurred by the United States in and about the arrest, detention, and commitment of Thaddeus P. Haskell, to the custody of the marshal of the United States for the northern district of the State of New York, in October, eighteen hundred and forty-five, on a charge for passing counterfeit money, to repay to the bail of said Thaddeus, Richard Bloss, and others, the amount paid by them on the forfeited recognizance and bond for the appearance of said Thaddeus; the said Thaddeus having since his default been retaken and convicted and imprisoned for said offence.
+That the Secretary of War be, and he is hereby, authorized and required to pay to George Newton, of the town of Johnstown, and State of New York, six hundred and ten dollars and ninety-three cents, for arrears of pension from the fourth day of March, eighteen hundred and nineteen, to the seventh day of April, eighteen hundred and thirty-eight, being at the rate of two dollars and sixty-six cents and two thirds of a cent per month, out of any money not otherwise appropriated.
 
-Approved, June 13, 1848.
+Approved, February 22, 1849.
