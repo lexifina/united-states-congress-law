@@ -1,11 +1,11 @@
 ## An Act
 
-to authorize the payment of the seven years’ half pay due on account of the revolutionary services of John McClelland, deceased.
+for the relief of Susan Gratiot, administratrix, and Charles II. Gratiot, administrator, of Henry Gratiot, deceased.
 
-July 7, 1838.
+March 3, 1839.
 
-That the Secretary of the Treasury be, and he is hereby, authorized and directed to pay, out of any money in theSeven years’ half pay of a first lieutenant of infantry, allowed. treasury not otherwise appropriated, the full amount of seven years’ half pay of a first lieutenant of infantry in the army of the revolution, to such person or persons as may be entitled to the same under the resolution of Congress of the twenty-fourth of August, seventeen hundred and eighty, on account of the services of John McClelland, late a first lieutenant in the army of the revolution, who died in the service.
+That the Secretary of the Treasury be, and hePayment for extra services, Ac., of Henry Gratiot hereby is, authorized to pay, out of any money in the treasury not otherwise appropriated, to Susan Gratiot, administratrix, and Charles II. Gratiot, administrator, of Henry Gratiot, deceased, the sum of fourteen hundred and thirteen dollars and seventy cents, for extra services of the said Henry Gratiot while sub-agent of the Winnebago Indians, and for money paid by him to effect his redemption from Indian captivity.
 
-Seven years’ half pay of a first lieutenant of infantry, allowed.
+Payment for extra services, Ac., of Henry Gratiot
 
-Approved, July 7, 1838.
+Approved, March 3, 1839.
