@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of John Crawford.
+for the Relief of Ransdell Pegg.
 
-May 29, 1856.
+Feb. 5, 1857.
 
-ThatJohn Crawford authorized to locate certificate 3150 of forfeited land-stock on any public land. John Crawford be, and he is hereby, authorized to locate certificate number three thousand one hundred and fifty, for eight hundred and ninety dollars and ninety cents, forfeited land-stock in the State of Mississippi, on any public lands in the United States subject to private entry, at not exceeding one dollar and twenty-five cents per acre.
+That the Secretary of the Treasury pay to Bansdell Pegg the sum of one hundred and eight dollars $108.50 to be paid to Ransdell Pegg.and fifty cents out of any money in the treasury not otherwise appropriated, being the amount of difference of pay received by him as a watchman at the east wing of the Patent-Office and that received by the other watchman of said building from the twenty-third July eighteen hundred and forty-nine to first October eighteen hundred and fifty.
 
-John Crawford authorized to locate certificate 3150 of forfeited land-stock on any public land.
+$108.50 to be paid to Ransdell Pegg.
 
-Approved, May 29, 1856.
+Approved, February 5, 1857.
