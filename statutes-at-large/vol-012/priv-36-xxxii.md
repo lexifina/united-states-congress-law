@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Angelina C. Bowman, Widow of Francis L. Bowman, late Captain United States Army.
+for the Relief of Moses Meeker.
 
-April 19, 1860.
+February 8, 1861.
 
-That the Secretary of the Interior is hereby authorized and directed to place the name of Mrs. Angelina C.Pension to Angelina C. Bowman of $30 a month, from Jan. 13, 1859, during life. Bowman, widow of the late Captain Francis L. Bowman of the ninth regiment of United States infantry, upon the pension roll, and to pay her at the rate of thirty dollars per month, from the thirteenth day of January, eighteen hundred and fifty-nine, to continue for life.
+That the Secretary of the TreasuryPayment to Moses Meeker. be instructed to ascertain, as in the case of John P. B. and Henry Gratiot, what amount, if any, of rent was exacted by the United States agents of lead mines from Moses Meeker for lead mined and smelted upon the lands of the Ottawa, Pottawatomie, Chippewa, Winnebago, or other tribes of Indians, prior to the purchase thereof by the United States, and pay such amount as may be legally proved to have been actually paid by the said Moses Meeker to such agents of the United States, to Moses Meeker, or his legal representatives, out of any money in the treasury not otherwise appropriated.
 
-Pension to Angelina C. Bowman of $30 a month, from Jan. 13, 1859, during life.
+Payment to Moses Meeker.
 
-Approved, April 19, 1860.
+Approved, February 8, 1861.
