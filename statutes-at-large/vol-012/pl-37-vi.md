@@ -1,63 +1,27 @@
 ## An Act
 
-making Appropriations for the Payment of Invalid and other Pensions of the United States for the Year ending the thirtieth of June, eighteen hundred and sixty-three.
+for the Admission of the State of “West Virginia” into the Union, and for other Purposes.
 
-January 8, 1862.
+Dec. 31, 1862.
 
-That the following sums be, andAppropriation. the same are hereby, appropriated, out of any money in the Treasury not otherwise appropriated, for the payment of pensions for the year ending the thirtieth of June eighteen hundred and sixty-three:
+West Virginia.
 
-Appropriation.
+Preamble.
 
-For invalid pensions under various acts, six hundred and forty thousandInvalid pensions. dollars.
+Counties composing the State
 
-Invalid pensions.
+That the State of West Virginia be,West Virginia admitted into the Union. and is hereby, declared to be one of the United States of America, and admitted into the Union on an equal footing with the original States in all respects whatever, and until the next general census shall be entitled to three members in the House of Representatives of the United States: Provided, always, That this act shall not take effect until afterafter proclamation of the President. the proclamation of the President of the United States hereinafter provided for.
 
-For pensions under acts of eighteenth March, eighteen hundred and1818, ch. 19.1828, ch. 531832, ch. 126. eighteen, fifteenth May, eighteen hundred and twenty-eight, and seventh June, eighteen hundred and thirty-two, twenty-five thousand dollars.
+West Virginia admitted into the Union.
 
-1818, ch. 19.
+after proclamation of the President.
 
-1828, ch. 53
+It being represented to Congress that since the Convention of the twenty-sixth of November, eighteen hundred and sixty-one, that framed and proposed the Constitution for the said State of West Virginia, the people thereof have expressed a wish to change the seventh section ofProposed change of the Constitution of the State. the eleventh article of said Constitution by striking out the same and inserting the following in its place, viz: “The children of slaves born within the limits of this State after the fourth day of July, eighteen hundred and sixty-three, shall be free; and that all slaves within the said State who shall, at the time aforesaid, be under the age of ten years, shall be free when they arrive at the age of twenty-one years; and all slaves over ten and under twenty-one years shall be free when they arrive at the age of twenty-five years; and no slave shall be permitted to come into the State for permanent residence therein:” Therefore—
 
-1832, ch. 126.
+Proposed change of the Constitution of the State.
 
-For pensions to widows of those who served in the Revolutionary war,Pensions to widows.1836, ch. 362.1838, ch. 189.1843, ch. 102. under the third section of the act of fourth July, eighteen hundred and thirty-six, the acts of seventh July, eighteen hundred and thirty-eight,1844, ch. 144.1848, ch. 8 & 1261853, ch. 41. third March, eighteen hundred and forty-three, seventeenth June, eighteen hundred and forty-four, second February and twenty-ninth July, eighteen hundred and forty-eight, and second section act of third February, eighteen hundred and fifty-three, two hundred thousand dollars.
+And be it further enacted, That whenever the people of West VirginiaThis act to take effect when change is ratified and proclaimed by the President. shall, through their said Convention, and by a vote to be taken at an election to be held within the limits of the said State, at such time as the Convention may provide, make, and ratify the change aforesaid, and properly certify the same under the hand of the president of the Convention, it shall be lawful for the President of the United States to issue his proclamation stating the fact, and thereupon this act shall take effect and be in force from and after sixty days from the date of said proclamation.
 
-Pensions to widows.
+This act to take effect when change is ratified and proclaimed by the President.
 
-1836, ch. 362.
-
-1838, ch. 189.
-
-1843, ch. 102.
-
-1844, ch. 144.
-
-1848, ch. 8 & 126
-
-1853, ch. 41.
-
-Widows and orphans.For pensions to widows and orphans, under first section act fourth July, eighteen hundred and thirty-six, act of twenty-first July, eighteen hundred 1848, ch. 108.1858, ch. 85.and forty-eight, first section act of third February, eighteen hundred and fifty-three, and act third June, eighteen hundred and fifty-eight, three hundred and forty thousand dollars.
-
-Widows and orphans.
-
-1848, ch. 108.
-
-1858, ch. 85.
-
-Navy invalid pensions.For navy invalid pensions, forty-five thousand dollars.
-
-Navy invalid pensions.
-
-Navy pensions.1848, ch. 155.For navy pensions to widows and orphans, under act of eleventh August, eighteen hundred and forty-eight, two hundred thousand dollars.
-
-Navy pensions.
-
-1848, ch. 155.
-
-Privateer.Pensions not to be paid to those in rebellion, &c.For privateer invalid pensions, six hundred dollars Provided, That no pension shall be paid under this act to any person who has been engaged in the present rebellion against the Government of the United States, or who has in any way given aid and comfort to those engaged in the rebellion.
-
-Privateer.
-
-Pensions not to be paid to those in rebellion, &c.
-
-Approved, January 8, 1862.
+Approved, December 31, 1862.
