@@ -1,17 +1,11 @@
 ## An Act
 
-in Relation to taxing Shares in national Banks.
+authorizing the Admission in Evidence of Copies of certain Papers, Documents, and Entries.
 
-Feb. 10, 1868.
+January 8, 1869.
 
-Shares in national banks to be taxed where;That the words “place where the bank is located, and not elsewhere,” in section forty-one of the “ act to 1864, ch. 106, § 41.provide a national currency,” approved June third, eighteen hundred and sixty-four, shall be construed and held to mean the State within which Vol. xiii. p. 111. how to be taxed.the bank is located; and the legislature of each State may determine and direct the manner and place of taxing all the shares of national banks located within said State, subject to the restriction that the taxation shall not be at a greater rate than is assessed upon other moneyed capital in the hands of individual citizens of such State: And provided always, Shares of non-residents.That the shares of any national bank owned by non-residents of any State shall be taxed in the city or town where said bank is located, and not elsewhere.
+That copies of all official papers Copies of papers in office of consuls, &c. of the United States, when certified, &c. to be evidence in courts of the United States.and documents belonging to and filed or remaining in the office of any consul, vice-consul, or commercial agent of the United States, and of all official entries in the books or records of any such office, shall, when certified under the hand and official seal of the proper consul, vice-consul, or commercial agent, be admissible in evidence in all the courts of the United States.
 
-Shares in national banks to be taxed where;
+Copies of papers in office of consuls, &c. of the United States, when certified, &c. to be evidence in courts of the United States.
 
-1864, ch. 106, § 41.
-
-Vol. xiii. p. 111. how to be taxed.
-
-Shares of non-residents.
-
-Approved, February 10, 1868.
+Approved, January 8, 1869.
