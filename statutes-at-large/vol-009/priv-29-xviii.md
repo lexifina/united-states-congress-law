@@ -1,13 +1,11 @@
 ## An Act
 
-for the Relief of Charles W. Bingley, of Charleston, South Carolina.
+for the Relief of Ray Tompkins and others, the Children and Heirs-at Law of the late Daniel D. Tompkins.
 
-May 13, 1846.
+Feb. 22, 1847.
 
-That under the special circumstances of the case, as set forth in the report of the committee of the Senate on this subject, there shall be issued, under Register to be issued under the name of “Jane Gano” for the barque Emile.the direction of the Secretary of the Treasury, a register under the name of “Jane Gano” for the barque Emile, built in France, but now owned by Charles W. Bingley, a citizen of the United States, and now lying at the port of Charleston, in the State of South Carolina, unseaworthy, whenever the said Charles W. Bingley shall furnish Proof to be furnished that the barque has been repaired in the United States.the Secretary of the Treasury with satisfactory proof that the said barque has been repaired in the United States, and that the costs of repairing her by her present owner exceeds three fourths of the original cost of building a vessel of the same tonnage in the United States.
+The sum of $49,795 02 to be paid to heirs, &c., of D. D. Tompkins.
 
-Register to be issued under the name of “Jane Gano” for the barque Emile.
+That the Secretary of the Treasury be, and he is hereby, authorized and directed to pay, out of any money in the treasury not otherwise appropriated, to the children and heirs of Daniel D. Tompkins, late governor of the State of New York, deceased, the sum of forty-nine thousand seven hundred and ninety-five dollars and two cents.
 
-Proof to be furnished that the barque has been repaired in the United States.
-
-Approved, May 13, 1846.
+Approved, February 22, 1847.
