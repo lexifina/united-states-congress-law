@@ -1,11 +1,13 @@
 ## An Act
 
-for the relief of Susannah Stewart.
+for the relief of Shubael Conant.
 
-May 13, 1820.
+March 3, 1835.
 
-That the Secretary of State be, and he hereby is, authorized and required, upon the surrender of a certificate given at the 250 SIXTEENTH CONGRESS. Sess. I. Ch. 105, 106, 114. 1820. Sec. of State authorized, on surrender of certificate, &c., to deliver the papers mentioned therein.department of state, on the thirtieth December, one thousand eight hundred and fourteen, and signed by S. Pleasonton, acknowledging the deposit of certain papers, therein specified, by Charles J. Ingersoll, attorney in fact of Susannah Stewart, to deliver to the said Susannah Stewart, or to her agent, duly empowered, the several papers in the said certificate mentioned and contained.
+That the Secretary of the Treasury pay to ShubaelPayment to him. Conant, out of any money in the treasury not otherwise appropriated, the sum of one thousand and seventy-six dollars and twenty-four cents: Provided, That he shall prove to the satisfaction of the said Secretary that he is the legal owner of the three accounts whose aggregateProviso. amount is the sum above mentioned, and which accompanied the said Shubael Conant’s petition; the said accounts being for forage purchased for a company of rangers in the service of the United States, in the year eighteen hundred and fifteen, under the command of Captain Audrain.
 
-Sec. of State authorized, on surrender of certificate, &c., to deliver the papers mentioned therein.
+Payment to him.
 
-Approved, May 13, 1820.
+Proviso.
+
+Approved, March 3, 1835.
