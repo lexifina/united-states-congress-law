@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of the houses of Thomas and John Clifford, Elisha Fisher and Company, Thomas Clifford and Son, and Thomas Clifford, of Philadelphia, and Charles Wirgman, of Baltimore.
+for the relief of Nathan G. Birdseye and Daniel Booth.
 
-April 20, 1818.
+March 3, 1819.
 
-That there be refunded and paid, to the houses Certain duties refunded.of Thomas and John Clifford, Elisha Fisher and Company, Thomas Clifford and Son, and Thomas Clifford, of Philadelphia, the sum of six hundred and ninety dollars sixty-eight cents, and to Charles Wirgman, of Baltimore, the sum of six hundred and ninety dollars and forty-six cents; the said several sums of money having been paid by the persons above named, to the collectors of Philadelphia and Baltimore, on the importation, into the United States, of sundry copper bottoms, and bolts or bars, the same not being by law subject to the payment of duties.
+That the marshal of the district of Connecticut be, and he hereby is, authorized and empowered to release, by properRight of U. S. to certain lands released to them. deed or deeds, unto Nathan G. Birdseye and Daniel Booth, all the right, title, and interest, acquired by the United States in and to certain lands and buildings, situated in Derby, in the state of Connecticut, by the levy of an execution, on the fourteenth of August, one thousand eight hundred and thirteen, against Nicholas Moss, on a judgment of the district court of the district of Connecticut, in August, one thousand eight hundred and nine; the President of the United States having, on the fourth day of June, one thousand eight hundred and fourteen, pardoned and remitted to the aforesaid Moss the judgment aforesaid; and the aforesaid Moss having, by deeds duly authenticated, for a good and sufficient consideration, on the twenty-ninth December, one thousand eight hundred and fifteen, conveyed the premises to the aforesaid Birdseye and Booth.
 
-Certain duties refunded.
+Right of U. S. to certain lands released to them.
 
-Approved, April 20, 1818.
+Approved, March 3, 1819.
