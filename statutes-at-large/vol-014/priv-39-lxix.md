@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of George R. Frank, late Captain Thirty-third Regiment Wisconsin Volunteer Infantry.
+granting an increased Pension to John J. Sohan.
 
-April 26, 1866.
+Feb. 22, 1867.
 
-Payment to George K. Frank.
+Pension to John J. Sohan.
 
-That the Paymaster-General of the United States army be, and he is hereby, authorized and directed to settle and pay out of any money appropriated, or hereafter to be appro-THIRTY-NINTH CONGRESS. Sess. I. Ch. 69, 77,78, 90, 91. 1866.585printed, for the payment of the army, the account of George R. Frank, late a captain in the thirty-third regiment of Wisconsin volunteer infantry, for his services, and all allowances as captain in said regiment, in the service of the United States, from the date of his last payment to the time of the final muster out and payment of said regiment, the same as though the said George R. Frank had not been mustered out as captain for the purpose of being mustered in as major or otherwise.
+That the Secretary of the Interior be, and he is hereby, directed to allow and pay John J. Sohan, in consequence of total blindness, resulting from disease contracted in the line of his duty as a marine in the United States navy, a pension at the rate of twenty-five dollars per month, commencing on the sixteenth day of August, eighteen hundred and sixty-six, and to continue during said disability, in lieu of the pension heretofore allowed to said Sohan by the Secretary of the Interior on the thirteenth day of October, eighteen hundred and sixty-six, to be paid out of the naval pension fund.
 
-Approved, April 26, 1866.
+Approved, February 22, 1867.
