@@ -1,11 +1,15 @@
 ## An Act
 
-for the relief of Ephraim Shaler.
+for the relief of Caleb Nicholls.
 
-April 26, 1816.
+March 3, 1817.
 
-Account to be settled, &c.
+That the proper accounting officers of the departmentClaim for damage to his property, to be settled. of war be, and they are hereby, authorized to adjust and settle the claim of Caleb Nicholls, for the damage done to his house and store, under the orders of General Macomb, in the month of September, eighteen hundred and fourteen, at Plattsburg, in the state of New York.
 
-That the proper accounting officers of the war department be, and they are hereby authorized and directed to audit and settle the accounts of Ephraim Shaler, late a lieutenant in the army of the United States, and to allow him, in the settlement thereof, such credits as may be equitable and just.
+Claim for damage to his property, to be settled.
 
-Approved, April 26, 1816.
+Appropriation.
+
+And be it further enacted, That the amount of such damage, when ascertained, shall be paid to the said Caleb Nicholls, out of any money in the treasury not otherwise appropriated.
+
+Approved, March 3, 1817.
