@@ -1,13 +1,17 @@
-## Resolution
+## An Act
 
-requesting the President to present medals to Captain James Biddle, and the officers of the sloop of war Hornet.
+to authorize a new edition of the collection of laws respecting the public lands.
 
-February 22, 1816.
+Jan. 20, 1817.
 
-Resolved by the Senate and House of Representatives of the United Medals to Captain Biddle, and the officers of the Hornet. States of America, in Congress assembled,
+[Obsolete.]
 
-Medals to Captain Biddle, and the officers of the Hornet.
+The collection of land laws to be revised, &c.
 
-That the President of the United States be, and he is hereby requested, to present to Captain James Biddle, of the sloop of war Hornet, a gold medal, with suitable emblems and devices, and a silver medal, with suitable emblems and devices, to each commissioned officer of the said sloop of war, in testimony of the high sense entertained by Congress of the gallantry, good conduct and services of Captain Biddle, his officers and crew, in capturing the British sloop of war, Penguin, after a brave and skilful combat.
+That the President of the United States be, and hereby is, authorized to cause the collection of laws, resolutions, and treaties, printed under authority of an act, entitled 344FOURTEENTH CONGRESS. Sess. II. Ch. 7, 9, 10, 13. 1817.345 “An act providing for the printing and distributing of such laws of the Act of April 27, 1810, ch. 33. United States as respect the public lands,” passed on the twenty-seventh day of April, one thousand eight hundred and ten, to be revised, and the acts passed, and treaties formed, subsequent to the publication of the said collection, and relating to the public lands, to be embraced therein; The acts to be digested, &c. and 1500 copies to be printed, &c. the acts to be digested and arranged in their proper order, and fifteen hundred copies thereof to be printed and preserved for the future disposition of Congress.
 
-Approved, February 22, 1816.
+Act of April 27, 1810, ch. 33.
+
+The acts to be digested, &c. and 1500 copies to be printed, &c.
+
+Approved, January 20, 1817.
