@@ -1,13 +1,13 @@
-## An Act
+## Resolution
 
-supplementary to an act to grant pre-emption rights to settlers on public lands.(a)(a) Notes of the acts which have been passed relating to pre-emption of public lands. Act of May 29, 1830, ch. 208.
+in relation to the execution of an act supplementary to the act for the relief of certain surviving officers and soldiers of the revolution.
 
-Jan. 23, 1832.
+July 14, 1832.
 
-Act of May 29, 1830, ch. 208.
+Resolved by the Senate and House of Representatives of the United States of America, in Congress assembled,
 
-Purchasers under the act may assign their certificates of purchase, &c.
+Act of June 7, 1832, ch. 126.
 
-That from and after the passage of this act, all persons who have purchased under an act, entitled “An act to grant pre-emption rights to settlers on the public lands,” approved the twenty-ninth of May, one thousand eight hundred and thirty, may assign and transfer their certificates of purchase, or final receipts, and patents may issue in the name of such assignee, any thing in the act aforesaid to the contrary notwithstanding.
+That, in the execution of the act supplementary to the act for the relief of certain surviving officers and soldiers of the revolution, approved June seventh, one thousand eight hundred and thirty-two, the time of imprisonment as a prisoner of war, shall be taken and computed as a part of the period of service.
 
-Approved, January 23, 1832.
+Approved, July 14, 1832.
