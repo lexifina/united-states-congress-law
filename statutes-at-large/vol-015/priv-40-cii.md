@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to Zephaniah Knapp, of Luzerne County, Pennsylvania.
+granting a Pension to Mahala M. Freeman.
 
-June 25, 1868.
+March 1, 1869.
 
-That the Secretary of the InteriorPension to Zephaniah Knapp. be, and is hereby, authorized and required to place the name of Zephaniah Knapp on the pension roll, at the rate of eight dollars per month, to be computed from the first day of January, anno Domini one thousand eight hundred and sixty-seven, and to continue during his natural life.
+That the Secretary of the InteriorPension to Mahala M. Freeman. be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of Mahala M. Freeman, widow of Benjamin F. Freeman, late a recruit, company D, eighteenth regiment Illinois volunteers, commencing March nineteenth, eighteen hundred and sixty-four.
 
-Pension to Zephaniah Knapp.
+Pension to Mahala M. Freeman.
 
-Approved, June 25, 1868.
+Approved, March 1, 1869.
