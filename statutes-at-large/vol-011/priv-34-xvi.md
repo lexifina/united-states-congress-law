@@ -1,11 +1,11 @@
 ## An Act
 
-providing an Increase of Pension to Daniel Waldo, of Onondaga county, New York.
+for the Relief of Amos B. Carwine.
 
-August 23, 1856.
+Jan. 17, 1857.
 
-That the Secretary of the Pension of Daniel Waldo to be increased to $8 per month, from March 4, 1831, for life.Interior cause the pension of Daniel Waldo, of Onondaga county, New York, to be changed on the pension roll from twenty-six dollars and sixty-six cents per annum, to eight dollars per month, commencing from the fourth of March, eighteen hundred and thirty-one, and to continue during his natural life.
+That That the Secretary of the 488 THIRTY-FOURTH CONGRESS. Sess. III. Ch. 17, 20, 21. 1857. $27,804.33 to be paid to Amos B. Corwine.Treasury pay, from any money in the treasury not otherwise appropriated, to Amos B. Corwine, the sum of twenty-seven thousand eight hundred and four dollars and thirty-three cents, in full compensation for moneys expended by him in forwarding destitute citizens of the United States from Panama to San Francisco.
 
-Pension of Daniel Waldo to be increased to $8 per month, from March 4, 1831, for life.
+$27,804.33 to be paid to Amos B. Corwine.
 
-Approved, August 23, 1856.
+Approved, January 17, 1857.
