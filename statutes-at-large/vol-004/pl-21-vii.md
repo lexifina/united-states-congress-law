@@ -1,11 +1,13 @@
-## An Act
+## Resolution
 
-to amend an act, entitled “An act for the better organization of the medical department of the navy,” approved twenty-fourth May, eighteen hundred and twenty-eight.(a)(a) See notes to act of May 24, 1828, ch. 121.
+requiring annual reports to be made to Congress, in relation to applications for pensions.
 
-Jan. 21, 1829.
+May 29, 1830.
 
-Exemption of certain surgeons in the navy from certain requisites to the allowance of pay and rations provided for by act of May 1828, ch. 121.
+Resolved by the Senate and House of Representatives of the United States of America, in Congress assembled,
 
-That every surgeon who was in the navy, at the time of the passage of the act for the better organization of the medical department. of the navy, approved twenty-fourth May, one thousand eight hundred and twenty-eight, shall be entitled to the additional pay and rations (according to length of service) provided for by the fourth section of that act, notwithstanding such surgeons may not have been examined, or received their appointments in the manner prescribed by the first section thereof.
+Returns of applicants, for pensions to be made to Congress, &c.
 
-Approved, January 21, 1829.
+That the heads of department, who may severally [be] charged with the administration of the pension laws of the United States of America, be, and they hereby are, respectively, directed and required, as soon as may be after the opening of each session of Congress, to present to the Senate and House of Representatives, a several list of such persons, whether revolutionary, invalid, or otherwise, as shall have made application for a pension, or an increase of pension, and as, in their opinion, respectively, ought to be placed upon the pension roll, or otherwise provided for, and for doing which they have no sufficient power or authority, with the names and residence of such persons, the capacity in which they served, the degree of relief proposed, and a brief statement of the grounds thereof, to the end that Congress may consider the same.
+
+Approved, May 29, 1830.
