@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of F. B. Brayton.
+for the Relief of Galen E. Green.
 
-April 16, 1872.
+Feb. 4, 1873.
 
-That the Postmaster General beCredit to be allowed F. B. Brayton. and hereby is, authorized and directed to credit (as of the twenty-fourth day of May, anno Domini eighteen hundred and sixty-eight) to F. B. Brayton, postmaster of Mount Morris, Ogle county, in the State of Illinois, the sum of three hundred and fifteen dollars, in consideration of the loss of that amount in postage-stamps robbed from his post-office in Mount Morris, without his fault or negligence.
+That the paymaster-generalPayment to Galen E. Green. of the army be, and he is hereby, required to pay out of the appropriation for the pay of the army for the current year to Galen E. Green, late lieutenant of the seventh Wisconsin battery, the amount of pay that would be due him from the thirtieth day of September, one thousand eight hundred and sixty-three, to the fifteenth day of January, one thousand eight hundred and sixty-four, the same as though the name of the said Green had been borne on the rolls of the army to the date last named.
 
-Credit to be allowed F. B. Brayton.
+Payment to Galen E. Green.
 
-Approved, April 16, 1872.
+Approved, February 4, 1873.
