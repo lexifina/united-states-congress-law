@@ -1,43 +1,25 @@
 ## An Act
 
-to prevent the Importation of adulterated and spurious Drugs and Medicines.
+to establish an additional Land Office in the State of Missouri.
 
-June 26, 1848.
+Feb. 26, 1849.
 
-That from and after All drags, medicines, &c., shall, before passing the custom-house, be examined and appraised.the passage of this act, all drugs, medicines, medicinal preparations, including medicinal essential oils, and chemical preparations used wholly or in part as medicine, imported into the United States from abroad, shall, before passing the custom-house, be examined and 238 THIRTIETH CONGRESS. Sess. I. Ch. 70. 1848.appraised, as well in reference to their quality, purity, and fitness for medical purposes, as to their value and identity specified in the invoice.
+That so much of Part of Fayette land district formed into new land district.the public lands of the United States included in the present Fayette district, in the State of Missouri, as lies within the following bounda-348THIRTIETH CONGRESS. Sess. II. Ch. 71, 72. 1849.ries, to wit: Beginning at the point on the northern boundary of the State intersected by the line between ranges thirteen and fourteen; thence south along that line until it intersects the line between townships fifty-five and fifty-six; thence west along that line until it intersects the line between ranges twenty-three and twenty-four; thence north along the last mentioned line to the northern boundary of the State; thence east with said boundary line to the beginning, shall be To be called Chariton district. Land office to be established.formed into a new land district, to be called the “Chariton district;” and for the sale of the public lands within the district hereby constituted, a land office shall be established at such most convenient place within the said district as the President of the United States may designate.
 
-All drags, medicines, &c., shall, before passing the custom-house, be examined and appraised.
+Part of Fayette land district formed into new land district.
 
-Medicinal preparations to have the name of the manufacturer, &c., affixed to each parcel.
+To be called Chariton district.
 
-And be it further enacted, That all medicinal preparations, whether chemical or otherwise, usually imported with the name of the manufacturer, shall have the true name of the manufacturer, and the place where they are prepared, permanently and legibly affixed to each parcel, by stamp, label, or otherwise; and all medicinal preparations imported without such names affixed as aforesaid, shall be adjudged to be forfeited.
+Land office to be established.
 
-Adulterated or deteriorated drugs, medicines, &c., shall not pass the custom-house.
+Register and receiver to be appointed.
 
-And be it further enacted, That if, on examination, any drugs, medicines, medicinal preparations, whether chemical or otherwise, including medicinal essential oils, are found, in the opinion of the examiner, to be so far adulterated, or in any manner deteriorated, as to render them inferior in strength and purity to the standard established by the United States, Edinburgh, London, French, and German pharmacopoeias and dispensatories, and thereby improper, unsafe, or dangerous to be used for medicinal purposes, a return to that effect shall be made upon the invoice, and the articles so noted shall not pass the custom-house, unless, on a reexamination of a strictly analytical character, called for by the owner or consignee, the return of the examiner shall be found erroneous; and it shall be declared as the result of such analysis, that the said articles may properly, safely, and without danger, be used for medicinal purposes.
+To give bond.
 
-Owner or consignee to have the privilege of calling for a reexamination.
+And be it further enacted, That for the office in the land district hereby created, a register and receiver shall be appointed by the President, by and with the advice and consent of the Senate, who shall severally give bond and security, according to law, before entering on the duties of their respective offices. They shall receive the same compensation, fees, and emoluments, and shall perform similar duties, and possess the same powers with all other registers and receivers of land offices, and shall, in all respects, be governed by the laws of the United States providing for the sale of the public lands.
 
-And be it further enacted, That the owner or consignee shall at all times, when dissatisfied with the examiner’s return, have the privilege of calling, at his own expense, for a reexamination; and, on depositing with the collector such sum as the latter may deem sufficient to defray such expense, it shall be the duty of that officer to procure some competent analytical chemist possessing the confidence of the medical profession, as well as of the colleges of medicine and pharmacy, if any such institutions exist in the State in which the collection district is situated, a careful analysis of the articles included in said return, and a report upon the same under oath; and in case the report, which shall be final, shall declare the return of the examiner to be erroneous, and the said articles to be of the requisite strength and purity, according to the standards referred to in the next preceding section of this act, the entire invoice shall be passed without reservation, on payment of the customary duties; but, in case the examiner’s return shall be sustained by the analysis and report, the said articles shall remain in charge of the collector, and the owner or consignee, on payment of the charges of storage, and other expenses necessarily incurred by the United States, and on giving a bond with sureties satisfactory to the collector to land said articles out of the limits of the Medicines adulterated, &c., may be reexported within six months.United States, shall have the privilege of reexporting them at any time within the period of six months after the report of the analysis; but if the said articles shall not be sent out of the United States within the time specified, it shall be the duty of the collector, at the expiration of said time, to cause the same to be destroyed, holding the owner or consignee responsible to the United States for the payment of all charges, in the same manner as if said articles had been reexported.
+Books, maps, &c., of the Fayette land district, transferred to new office.
 
-Medicines adulterated, &c., may be reexported within six months.
+And be it further enacted, That the Commissioner of the General Land Office shall cause to be transferred to the land office hereby created all such books, maps, records, field notes, and plats, or transcripts thereof, relating to the surveys and entries of the public lands in this district, as may be necessary for the sale of the public lands, in compliance with the provisions of this act.
 
-Secretary of the Treasury to appoint special examiners of drugs, medicines, &c.
-
-And be it further enacted, That, in order to carry into effect the provisions of this act, the Secretary of the Treasury is hereby authorized and required to appoint suitably qualified persons as special examiners of drugs, medicines, chemicals, &c., namely: one examiner in each of the ports of New York, Boston, Philadelphia, Baltimore, Charleston, and New Orleans, with the following salaries, viz.: at Their salaries.New York, sixteen hundred dollars per annum; and at each of the other ports above named, one thousand dollars per annum; which said THIRTIETH CONGRESS. Sess. I. Ch. 71. 1848. 239salaries shall be paid each year, quarterly, out of any moneys in the treasury not otherwise appropriated; and it shall be the duty of the said secretary to give such instructions to the collectors of the customs Necessary instructions to be given to collectors of customs.in the other collection districts, as he may deem necessary to prevent the importation of adulterated and spurious drugs and medicines.
-
-Their salaries.
-
-Necessary instructions to be given to collectors of customs.
-
-And be it further enacted, That the special examiners to be Special examiners to take the oath required by the act of 30th July, 1846, ch. 74.appointed under this act shall, before entering on the discharge of their duties, take and subscribe the oath or affirmation required by the ninth section of the act of the thirtieth of July, eighteen hundred and forty-six, entitled “An Act reducing the duty on imports, and for other purposes.”
-
-Special examiners to take the oath required by the act of 30th July, 1846, ch. 74.
-
-And be it further enacted, That the special examiners The special examiners to be taken from officers now employed in the customs.authorized to be appointed by the fifth section of this act shall, if suitably qualified persons can be found, be taken from the officers now employed in the respective collection districts; and if new appointments shall be necessary for want of such persons, then, as soon as it can be done consistently with the efficiency of the service, the officers Present number of officers not to be increased, except temporarily.in said districts shall be reduced, so that the present number of said officers shall not be permanently increased by reason of such new appointments.
-
-The special examiners to be taken from officers now employed in the customs.
-
-Present number of officers not to be increased, except temporarily.
-
-Approved, June 26, 1848.
+Approved, February 26, 1849.
