@@ -1,19 +1,15 @@
 ## An Act
 
-to erect a Lighthouse on Point Judith, in the state of Rhode Island.
+to revive and continue for a further time, the authority of the Commissioners of Kaskaskia.
 
-Feb. 10, 1808.
+Feb. 15, 1809.
 
-That the Secretary of the Lighthouse to be built on Point Judith.Treasury shall be, and he hereby is authorized and required, to cause a good and sufficient lighthouse to be erected on Point Judith, in the state of Rhode Island, and to appoint the keeper of the said lighthouse, under the direction of the President of the United States, and otherwise to provide for such lighthouse at the expense of the United States: Provided, Proviso.that sufficient land for accommodation of such lighthouse can be obtained at a reasonable price, and the legislature of Rhode Island shall Appropriation.cede the jurisdiction over the same to the United States. And the sum not exceeding five thousand dollars is hereby appropriated for the purpose of defraying the expense of erecting the said lighthouse; to be paid out of any monies in the treasury not otherwise appropriated.
+[Expired.]
 
-Lighthouse to be built on Point Judith.
+Powers vested in the register and receiver of Kaskaskia revived and continued to Jan. 1, 1810.
 
-Proviso.
+1806, ch. 40.
 
-Appropriation.
+That the powers heretofore vested in the register and receiver of public monies for the district of Kaskaskia be, and the same are hereby revived; and the said register and receiver shall be allowed until the first day of January next, to complete the investigation of claims to land in said district; they shall have full power to revise any of their former decisions, and also the same power and authority in relation to claims to land in the village of Pioria; notices of which have heretofore been filed as they have in relation to other claims in the said district; and the said register and receiver, and the clerk of the board, shall each be allowed an additional compensation of five hundred dollars, in full for his services in relation to such claims.
 
-Lighthouse to be so construct ed as that the light may be distinguished.
-
-And be it further enacted, That it shall be the duty of the Secretary of the Treasury, to cause the said lighthouse to be so constructed, that the light on being discovered, may with certainty be distinguished from that of other lighthouses, heretofore erected in its neighbourhood.
-
-Approved, February 10, 1808.
+Approved, February 15, 1809.
