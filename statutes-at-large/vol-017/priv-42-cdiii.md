@@ -1,11 +1,11 @@
 ## An Act
 
-for the Settlement of the Accounts of Major Abram Beeler, late Paymaster of United States Volunteers.
+granting a Pension to Cordelia C. Dougherty
 
-June 8, 1872.
+March 3, 1873.
 
-Credit to be allowed Major Abram Beeler in the settlement of his accounts.
+That the Secretary of the Interior Pension to Cordelia C. Dougherty.be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of Cordelia C, Dougherty, widow of Charles Dougherty, late a private in company “I,” second regiment of Maine volunteers, and also late a private in company “D,” thirteenth regiment of Maine volunteers, together with the children of said Charles and Cordelia C. Dougherty who are under sixteen years of age, to take effect from the passage of this act.
 
-That the accounting officers of the Treasury Department be, and they are hereby, authorized to settle the account of Major Abram Beeler, late paymaster of United States volunteers, and credit him with such amount and items as stand charged against him, and which they may reasonably believe he could have accounted for and had credited to his account had he not been suddenly killed by guerillas, while in the discharge of his duty, on the twenty-seventh of October, anno Domini eighteen hundred and sixty-four.
+Pension to Cordelia C. Dougherty.
 
-Approved, June 8, 1872.
+Approved, March 3, 1873.
