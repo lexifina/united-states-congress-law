@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Edward N. Kent.
+for the Relief of Azel Spalding.
 
-May 22, 1860.
+February 23, 1861.
 
-That the Secretary of the Treasury be, and he hereby is, authorized and directed to pay to Edward N.$20,000 to be paid Edward N. Kent, for use of his apparatus for separating gold, &c. Kent, of New York, out of any money in the treasury not otherwise appropriated, the sum of twenty thousand dollars in full compensation for the perpetual use in all the present and future minting establishments of the United States, of the apparatus for separating gold and other precious metals from foreign substances, of which the said Edward N. Kent is the inventor and patentee: Provided, The said Edward N. Kent shall have first secured to the United States the perpetual use of the said apparatus as aforesaid, to the satisfaction of the Secretary of the Treasury.
+That the Secretary of the Treasury be, and he is hereby, directed to pay to Azel Spalding, out of anyPayment to Azel Spalding for disbursements as pension agent. money in the treasury not otherwise appropriated, two hundred and twenty-six dollars and sixty-nine cents, being two per centum on moneys disbursed by him as pension agent in the year eighteen hundred and forty-one.
 
-$20,000 to be paid Edward N. Kent, for use of his apparatus for separating gold, &c.
+Payment to Azel Spalding for disbursements as pension agent.
 
-Approved, May 22, 1860.
+Approved, February 23, 1861.
