@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to Michael Kelly.
+granting a Pension to Mary R. Brown.
 
-June 19, 1868.
+March 1, 1869.
 
-That the Secretary of the InteriorPension to Michael Kelly. is hereby authorized and directed to place the name of Michael Kelly, late a private in the first Vermont battery volunteers, on the pension roll, at the rate of fifteen dollars per month, to commence from and after the passage of this act, and to continue during his natural life.
+That the Secretary of the InteriorPension to Mary R. Brown. be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of Mary R. Brown, step-mother of Benjamin R. Brown, late a member of company F, sixth regiment of United States infantry, and pay her a pension at the rate of eight dollars per month, commencing July sixteenth, eighteen hundred and sixty-seven.
 
-Pension to Michael Kelly.
+Pension to Mary R. Brown.
 
-Approved, June 19, 1868.
+Approved, March 1, 1869.
