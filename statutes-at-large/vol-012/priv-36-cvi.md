@@ -1,15 +1,11 @@
 ## An Act
 
-for the Relief of Anthony Schlander.
+for the Relief of Daniel B. Hibbard.
 
-June 9, 1860.
+March 2, 1861.
 
-That the title of Anthony Schlander to the east half of the southeast quarter of section fifteen, in townshipLand title of Anthony Schlander confirmed, and patent to issue. thirty-four, north, of range thirteen east of the principal meridian, being in the Chicago land district, is hereby confirmed to him, and the Commissioner of the General Land Office is hereby authorized and directed to issue a patent to him therefor.
+That the Postmaster-General of the United States be, and he is hereby, authorized and directed to pay, outPayment to Daniel B. Hibbard for carrying the mail. of any moneys in the treasury not otherwise appropriated, to Daniel B. Hibbard the sum of eight hundred and thirty dollars, in full compensation for his services in transporting the United States mail between the villages of St. Johns and Lyons, in the State of Michigan, under his agreement with the deputy postmaster at said St. Johns.
 
-Land title of Anthony Schlander confirmed, and patent to issue.
+Payment to Daniel B. Hibbard for carrying the mail.
 
-And be it further enacted, That all acts or parts of acts heretoforeRepealing clause. passed are hereby repealed, so far as they may, in any manner, interfere with the legal rights conferred by this act, and no further.
-
-Repealing clause.
-
-Approved, June 9, 1860.
+Approved, March 2, 1861.
