@@ -1,13 +1,15 @@
 ## An Act
 
-for the relief if Jesse Carpenter.
+for the relief of Jacob White.
 
-June 27, 1842.
+Feb. 27, 1843.
 
-That the receiver of public moneys in the land office at Montgomery, Alabama, be, and he is hereby, required to re-fundPurchase money for land to be refunded. to Jesse Carpenter, of Russell county, in said state, the purchase money heretofore paid by Joshua Threadgill, for the west half of the south-east quarter of section thirty-four, in township seventeen, of range twenty-seven, in the district of lands subject to sale at the aforesaid land office: Provided, Said Carpenter shall first produce the certificateProviso. of purchase, issued to said Threadgill, together with satisfactory proof that he, the said Carpenter, holds the same by fair, legal, or equitable transfer from said Threadgill; and shall also surrender said certificate to be cancelled.
+That the Secretary of War be, and he is hereby,To be placed on pension roll. directed to place the name of Jacob White on the revolutionary pension roll, and that he be allowed and paid annually, during his natural life, a pension under the act of June seventh, one thousand eight hundred andAct of June 7, 1832, ch. 126. thirty-two, for twenty-two months’ service as a captain and six months’ service as a private, to commence on the fourth day of March, one thousand eight hundred and thirty-one: Provided, That the full amountProviso. of pension already received by the said Jacob White be deducted from the pension granted him by the provisions of this act.
 
-Purchase money for land to be refunded.
+To be placed on pension roll.
+
+Act of June 7, 1832, ch. 126.
 
 Proviso.
 
-Approved, June 27, 1842.
+Approved, February 27, 1843.
