@@ -1,17 +1,17 @@
 ## An Act
 
-making further appropriations for the construction of the Cumberland road.
+extending the term of half-pay pensions to the widows and children of certain officers, seamen, and marines, who died in the public service.
 
-April 14, 1818.
+March 3, 1819.
 
-[Obsolete.]
+That in all cases where provision Act of March 4, 1814, ch. 20. Act of April 16, 1818, ch. 65. Act of April 9, 1824, ch. 34. Five years’ additional half pay to the widows and children of officers, seamen, and marines, killed in battle, &c. or who died in service.has been made by law for five years, half pay to the widows and children of officers, seamen, and marines, who were killed in battle, or died of wounds received in battle, or who died in the naval service of the United States, during the late war, the said provision shall be continued for the additional term of five years, to commence at the end of the first term of five years, in each case, respectively, making the provision equal to ten years half pay: which shall be paid in the manner, and out of the fund, heretofore designated by law; and the said pensions shall also cease for the reasons mentioned in the said law.
 
-That the sum of fifty-two thousand 52,984 dolls. 60 cents appropriated for claims due on account of the Cumberland road, &c.nine hundred and eighty-four dollars and sixty cents be appropriated for the claims due and remaining unpaid at the treasury, on account of the Cumberland road, to be paid out of any money in the treasury not otherwise appropriated.
+Act of March 4, 1814, ch. 20.
 
-52,984 dolls. 60 cents appropriated for claims due on account of the Cumberland road, &c.
+Act of April 16, 1818, ch. 65.
 
-260,000 dolls, appropriated to meet demands under existing contracts.
+Act of April 9, 1824, ch. 34.
 
-And be it further enacted, That to meet the demands which will be made under existing contracts, on account of the Cumberland road, the sum of two hundred and sixty thousand dollars be, and the same is hereby, appropriated, to be paid out of any money in the treasury not otherwise appropriated.
+Five years’ additional half pay to the widows and children of officers, seamen, and marines, killed in battle, &c. or who died in service.
 
-Approved, April 14, 1818.
+Approved, March 3, 1819.
