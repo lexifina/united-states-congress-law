@@ -1,21 +1,23 @@
 ## An Act
 
-to provide for the adjustment of titles of land in the town of Detroit and territory of Michigan, and for other purposes.(a)(a) See notes to act of March 3, 1807, ch. 34.
+to establish certain Post Roads; and for other purposes.
 
-April 21, 1806.
+March 3, 1807.
 
-Act of March 3, 1807, ch. 34.
+That the following post roads [Repealed.] Act of April 28, 1810, ch. 30, sec. 2. Post roads established.be established:
 
-A town to be laid out by the governor and judges of Michigan.
+[Repealed.]
 
-Titles to lots to be adjusted and settled by them.
+Act of April 28, 1810, ch. 30, sec. 2.
 
-Lots to be given to actual settlers of the town of Detroit when it was burnt, if they were citizens of the United States.
+Post roads established.
 
-That the governor and the judges of the territory of Michigan shall be, and they, or any three of them, are hereby authorized to lay out a town, including the whole of the old town of Detroit, and ten thousand acres adjacent, excepting such parts as the President of the United States shall direct to be reserved for the use of the military department, and shall hear, examine, and finally adjust all claims to lots therein, and give deeds for the same. And to every person, or the legal representative or representatives of every person, who not owning or professing allegiance to any foreign power, and being above the age of seventeen years, did on the eleventh day of June, one thousand eight hundred and five, when the old town of Detroit was 399NINTH CONGRESS. Sess. I. Ch. 44, 45. 1806. burnt, own or inhabit a house in the same, there shall be granted by the governor and the judges aforesaid, or any three of them, and where they shall judge most proper, a lot not exceeding the quantity of five thousand square feet.
+In Orleans.—From New Orleans to the Balize, and from New Orleans, by the mouth of the Fourche, mouth of the canal of Attakapas, lake Veret, the ferry of lake Veret, the mouth of Teache, the church of Attacapas, and the church of Appelousas, to Rapides. And the Postmaster-General be, and he is hereby authorized to allow and pay to the postmaster, which may be appointed at the Balize, in addition to the legal fees of office, such sum as he may judge reasonable, not exceeding four hundred dollars per annum, as a compensation for his services.
 
-And be it further enacted, That the land remaining of the said Land undisposed of according to the preceding section to be sold by the governor and judges. ten thousand acres, after satisfying claims provided for by the preceding section, shall be disposed of by the governor and judges aforesaid, at their discretion, to the best advantage, who are hereby authorized to make deeds to purchasers thereof, and the proceeds of the lands so disposed of, shall be applied by the governor and judges aforesaid, towards building a courthouse and jail in the town of Detroit, and the said governor and judges are required to make a report to Congress, in writing, of their proceedings under this act.
+A road to be opened, on the route from Athens to New Orleans.
 
-Land undisposed of according to the preceding section to be sold by the governor and judges.
+Unexpended balance of a former appropriation to be applied to this object.
 
-Approved, April 21, 1806.
+And be it further enacted, That the President of the United Stales is hereby authorized, to cause to be opened a road from the thirty-first degree of north latitude to New Orleans, on the route from Athens to New Orleans, under such regulations as may be agreed upon for that purpose, between the executive of the United Stales and the Spanish government; and he is hereby authorized to expend, in opening the same, any part of the money heretofore appropriated for opening a road on the said route, from the frontier of Georgia to the thirty-first degree of north latitude, which remains unexpended.
+
+Approved, March 3, 1807.
