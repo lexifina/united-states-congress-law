@@ -1,17 +1,31 @@
 ## An Act
 
-to allow further time to complete the issuing and locating of military land warrants.
+making provision for the compensation of witnesses, and payment of other expenses attending the trial of the impeachment of James H. Peck.
 
-Feb. 5, 1829.
+Feb. 3, 1831.
 
 [Obsolete.]
 
-Acts extending time for issuing and locating land warrants, continued.
+Witnesses, four dollars per diem, and twenty cents per mile.
 
-1824, ch. 177.
+That to every witness summoned to attend the trial of the impeachment of James II. Peck, there shall be allowed and paid, for every day’s attendance upon the said trial, the sum of four dollars; and also for mileage, at the rate of twenty cents for every mile distance coming to the city of Washington, and returning to the usual place of residence of the witnesses respectively, computing the said distance by the usual route of travel by land.
 
-1819, ch. 41.
+And be it further enacted, That it shall be the duty of theSecretary of the Senate to certify. secretary of the Senate to ascertain and certify the amount due to each witness for attendance and mileage; which certificate shall be a sufficient voucher to entitle the witness to receive from the treasury of the United States, the amount certified to be due, unless otherwise ordered by the Senate.
 
-That the act entitled “An act to allow further time to complete the issuing and locating of military land warrants,” approved the twenty-sixth day of May, one thousand eight hundred and twenty-four, and, also, the operations of the act, approved the twenty-fourth day of May, one thousand eight hundred and nineteen, which by the said act of one thousand eight hundred and 334 TWENTIETH CONGRESS. II. Ch. 15, 18. 1829. twenty-four is revived, be, and the said acts are hereby, extended and continued in force for the term of five years from and after the twenty-sixth day of May next.
+Secretary of the Senate to certify.
 
-Approved, February 5, 1829.
+Marshal of the District of Columbia, five dollars per diem.And be it further enacted, That to the marshal of the District of Columbia there shall be allowed and paid, for every day’s attendance upon the court of impeachment, during the said trial, the sum of five dollars, the amount to be ascertained and certified by the secretary of the Senate; which certificate shall be a sufficient voucher to entitle the said marshal to receive from the treasury of the United Slates, the amount certified to be due, unless otherwise ordered by the Senate.
+
+Marshal of the District of Columbia, five dollars per diem.
+
+Marshal of Missouri, fifty dollars.Marshal of Arkansas, five dollars.13,500 dollars appropriated.And be it further enacted, That there shall be paid to the marshal of the state of Missouri, the sum of fifty dollars: and to the marshal of the territory of Arkansas, the sum of five dollars, for serving and returning subpoenas for witnesses, issued by order of the said court.
+
+Marshal of Missouri, fifty dollars.
+
+Marshal of Arkansas, five dollars.
+
+13,500 dollars appropriated.
+
+And be it further enacted, That the sum of thirteen thousand five hundred dollars be, and the same is hereby, appropriated to defray the expenses incurred under the provisions of this act, to be paid out of any money in the treasury not otherwise appropriated.
+
+Approved, February 3, 1831.
