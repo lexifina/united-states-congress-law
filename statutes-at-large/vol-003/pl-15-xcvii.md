@@ -1,61 +1,25 @@
 ## An Act
 
-making appropriations for the public buildings, and for furnishing the Capitol and President’s house.
+to continue in force an act regulating the currency, within the United States, of the gold coins of Great Britain, France, Portugal, and Spain, and the crowns of France, and five-franc pieces.
 
-April 20, 1818.
+March 3, 1819.
 
-That there be appropriated, Appropriations. For the capitol.for the completion of the wings of the capitol, in addition to the sum of two hundred thousand dollars already appropriated, the further sum of eighty thousand dollars.
+That the gold coins of Great Act of March 3, 1821, ch. 53. Gold coins of Great Britain and Portugal.Britain and Portugal, of their present standard, shall be a legal tender in the payment of all debts, at the rate of one hundred cents for every twenty-seven grains, or eighty-eight cents and eight-ninths per pennyweight. The gold coins of France, of their present standard, at the rate of one Of France.hundred cents for every twenty-seven and a half grains, or eighty-seven and a quarter cents per pennyweight: The gold coins of Spain at the rate of one Of Spain. Current until first Nov., 1819; then to cease.hundred cents for every twenty-eight and a half grains, or eighty-four cents per pennyweight until the first day of November next: And that, from and after that day, foreign gold coins shall cease to be a tender within the United States, for the payment of debts or demands.
 
-Appropriations.
+Act of March 3, 1821, ch. 53.
 
-For the capitol.
+Gold coins of Great Britain and Portugal.
 
-Centre building of the Capitol.
+Of France.
 
-For procuring materials, laying the foundation, and other preparations, for the centre building of the Capitol, one hundred thousand dollars.
+Of Spain.
 
-Finishing President’s house.
+Current until first Nov., 1819; then to cease.
 
-For finishing the President’s house, fifteen thousand two hundred and fourteen dollars.
+And be it further enacted, That so much of the act, entitled So much of the act of 29th April, 1816, as relates to foreign silver coins, in force until 29th April, 1821. Act of April 29, 1816, ch. 139.“An act regulating the currency, within the United States, of the gold coins of Great Britain, France, Portugal, and Spain,” passed on the twenty-ninth day of April, eighteen hundred and sixteen, as relates to foreign silver coins, shall be, and the same is hereby, continued in force two years from and after the twenty-ninth day of April next, and no longer.
 
-Offices to President’s house.
+So much of the act of 29th April, 1816, as relates to foreign silver coins, in force until 29th April, 1821.
 
-For offices to the President’s house, seven thousand dollars.
+Act of April 29, 1816, ch. 139.
 
-Walls, gates, and iron railing.
-
-For the wall north of the President’s house, with gates and iron railing the width of the house, three thousand five hundred and eighteen dollars.
-
-Contingencies.
-
-For contingencies, four hundred and thirty-seven dollars.
-
-President’s square.
-
-For graduating and improving the President’s square, ten thousand dollars.
-
-Committee rooms.
-
-For erecting a temporary building for committee rooms near the capitol, three thousand six hundred and thirty-four dollars.
-
-Representative chamber, &c.
-
-For furnishing the representative chamber and committee rooms, thirty thousand dollars.
-
-Senate chamber, &c.
-
-For furnishing the Senate chamber and committee rooms, twenty thousand dollars.
-
-Furnishing President’s house.
-
-For furnishing the President’s house, twenty thousand dollars.
-
-For deficiency of appropriation, &c.
-
-For making good a deficiency in the appropriation of the past year for furnishing the President’s house, ten thousand dollars.
-
-Which said several sums of money, hereby appropriated, shall be paid out of any money in the treasury not otherwise appropriated.
-
-And be it further enacted, That the sum hereby appropriated for furnishing the representative chamber, shall be expended under the direction of the Speaker of the House of Representatives; that for the Senate, under the direction of the Vice President of the United States; and the remaining sums under the direction of the President of the United States.
-
-Approved, April 20, 1818.
+Approved, March 3, 1819.
