@@ -1,11 +1,13 @@
 ## An Act
 
-prescribing the Duty of the Secretary of the Treasury in certain Cases therein named.
+to enable Ann M. Rodefer, Administratrix of Joseph Rodefer, deceased, to make Application for the Extension of Letters-Patent for an Improvement in Bedstead Fastenings.
 
-March 25, 1870.
+Jan. 30, 1871.
 
-Moneys due from the United States to any State to be withheld, &c. if State is in default in payment of interest or principal on stocks, &c. issued, &c. by it, and held in trust by the United States.
+Application of Ann M. Rodefer for extension of patent may be heard and granted, if, &c.
 
-That whenever any State shall have been, or may be, in default in the payment of interest or principal on investments in stocks or bonds issued or guaranteed by such State and held by the United States in trust, it shall be the duty of the Secretary of the Treasury to retain the whole, or so much thereof as may be necessary, of any moneys due on any account from the United States to such State, and to apply the same to the payment of such principal and interest, or either, or to the reimbursement, with interest thereon, of moneys advanced by the United States on account of interest due on such stocks or bonds.
+That Ann M. Rodefer, administratrix of Joseph Rodefer, deceased, have leave to make application to the commissioner of patents for the extension of letters-patent granted to Joseph Rodefer for an improvement in bedstead fastenings on the tenth day of April, A. D. eighteen hundred and fifty-five, for fourteen years, in the same manner as if the petition for said extension had been filed at least ninety days before the expiration of said patent; and that the commissioner of patents be authorized to consider and determine said application in the same manner as if it had been filed ninety days prior to the expiration of said patent, and with the same effect as if it had been regularly filed and acted upon under existing laws: Provided,Proviso. That any such extension of said patent shall not affect the right to continue to use said machine of any person who, since the tenth day of April, A. D. eighteen hundred and sixty-nine, and prior to the approval of this act, may have procured, and at the time of such approval shall be using, said machine.
 
-Approved, March 25, 1870.
+Proviso.
+
+Approved, January 30, 1871.
