@@ -1,13 +1,15 @@
 ## An Act
 
-supplementary to the Act to regulate trade and intercourse with the Indian Tribes, and to preserve peace on the Frontiers.
+in addition to an act intituled “An act making provision for the further accommodation of the household of the President of the United States.”
 
-April 22, 1800.
+March 3, 1801.
 
-That from and after the pass-40 SIXTH CONGRESS. Sess, I. Ch. 31. 1800. Military officers, who may arrest any one in the Indian territory for violating the laws for the protection of the Indian territory, to take the person before a magistrate.ing of this act, it shall be lawful for any military officer, who may have charge or custody of any person or persons, who may have been, or shall be apprehended in the Indian country, over and beyond the boundary line between the United States and the said Indian tribes, in violation of any of the provisions or regulations of the act, intituled “An act to regulate trade and intercourse with the Indian tribes, and to preserve peace on the. frontiers,” to conduct him or them to some one of the justices of the inferior or county court of any county nearest to the place of his arrest, who, if the offence is bailable, is hereby authorized to take proper bail, if offered, in like manner as the judge of the superior court Act of March 3, 1799, ch. 46.of any state is authorized to do, in and by the act above recited; unless such person, holden in custody as aforesaid, shall be charged upon oath with murder, or any other offence punishable with death, in which case such justice of any inferior or county court shall not have authority to take bail for such person.
+Be it enacted by the. Senate and House of Representatives of the United States of America in Congress assembled, [Obsolete.]1797, ch. 6.That the Secre-122 SIXTH CONGRESS. Sess. II. Ch. 31. 1801. tary of the Treasury be authorized to appoint a proper person, who shall receive the public property belonging to the household of the President of the United States, and, after taking an inventory of the same, shall deliver it, after the third day of March instant, to the President of the United States.
 
-Military officers, who may arrest any one in the Indian territory for violating the laws for the protection of the Indian territory, to take the person before a magistrate.
+[Obsolete.]
 
-Act of March 3, 1799, ch. 46.
+1797, ch. 6.
 
-Approved, April 22, 1800.
+And be it further enacted, That such articles of the furniture belonging to the President’s household as may be decayed, out of repair, or unfit for use, and as the President of the United States for the time being, may direct, and all the public property, other than furniture, now belonging to the said household, shall be sold, under the direction of the heads of the several departments of state, of the treasury, of war, and of the navy: and that the proceeds of such sales be expended, in addition to the funds already appropriated for that purpose, under the direction of the same officers, for the purpose of providing furniture for the house erected for the accommodation of the President of the United States.
+
+Approved, March 3, 1801.
