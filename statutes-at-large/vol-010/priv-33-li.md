@@ -1,13 +1,11 @@
 ## An Act
 
-for the Relief of the Legal Representatives of Isaac P. Simonton.
+for the Relief of Zebina Rawson.
 
-April 20, 1854.
+Jan. 31, 1855.
 
-That the sum of eight The representatives of Isaac P. Simonton to be paid $800 on proof of his claim for the same.hundred dollars be paid to the legal representatives of Isaac P. Simon ton, under the direction of the Secretary of War, out of any money in the treasury not otherwise appropriated, on due and satisfactory proof being furnished that the claim of Isaac P. Simonton for said sum in schedule B, annexed to the treaty with the Saginaw band of Chippewa Vol. 7, p. 532.Indians, on the fourteenth of January, eighteen hundred and thirty-seven, has regularly and legally descended to them.
+Zebina Rawson to be placed on pension roll for life, at $8 per month, from March 1, 1852.
 
-The representatives of Isaac P. Simonton to be paid $800 on proof of his claim for the same.
+That the Secretary of the Interior be instructed to place the name of Zebina Rawson upon the pension roll, and to pay him eight dollars per month, from March the first, eighteen hundred and fifty-two, during his natural life.
 
-Vol. 7, p. 532.
-
-Approved, April 20, 1854.
+Approved, January 31, 1855.
