@@ -1,13 +1,11 @@
 ## An Act
 
-for the relief of Robert Dickey, of New York.
+for the relief of Sarah Angel, and the other heirs at law of Benjamin King, deceased.
 
-March 2, 1838.
+Feb. 6, 1839.
 
-That the Secretary of the Treasury is hereby authorizedPayment of amount of debenture on certain wine. and directed to pay, out of any money in the treasury not otherwise appropriated, to Robert Dickey, of New York, the amount of the debenture on fifty casks of claret wine, exported from the port of New York on board the brig Generous Friends, Gardner, master, to Cuba, in February, eighteen hundred and seven, for which a certificate was not issued, in consequence of an omission to sign the export bond Proviso.within ten days, as prescribed by the then existing law: Provided, That the Secretary of the Treasury shall be satisfied that the other provisions of the debenture law have been complied with.
+That the Secretary of War be, and he hereby is, directed to cause to be issued to Sarah Angel, and the other heirs at law of Benjamin King, deceased, who was a corporal in the RhodeDuplicate land warrant to be issued. Island line during the revolutionary war, a duplicate of the warrant which was issued in their favor on the eighteenth of December, eighteen hundred and nineteen, and numbered eight hundred and thirty-one, for one hundred acres of land; the original of which has been lost, and is hereby revoked.
 
-Payment of amount of debenture on certain wine.
+Duplicate land warrant to be issued.
 
-Proviso.
-
-Approved, March 2, 1838.
+Approved, February 6, 1839.
