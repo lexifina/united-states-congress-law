@@ -1,17 +1,13 @@
 ## An Act
 
-repealing so much of the Act of August eighth, one thousand eight hundred and forty-six, as declared the Des Moines River, in the then Territory of Iowa, a public Highway.
+making Appropriation for Revenue Cutters.
 
-Jan. 20, 1870.
+Dec. 22, 1870.
 
-1846, ch. 103, § 3.
+Appropriation for construction of steam cutters for the revenue service.
 
-Vol ix. p. 78.
+That the sum of three hundred thousand dollars be, and the same hereby is, appropriated, out of any moneys in the treasury not otherwise appropriated, to enable the Secretary of the Treasury to construct steam cutters for the revenue marine service, the same not to exceed in tonnage the maximum recommendedTonnage not to exceed, &c. by the commission appointed by the Secretary of the Treasury, December sixteenth, eighteen hundred and sixty-nine.
 
-That so much of the act of August eighth, one thousand eight hundred and forty-six, entitled “AnRepeal of act making the Des act granting certain lands to the Territory of Iowa to aid in the improve-62FORTY-FIRST CONGRESS. Sess. II. Ch. 7, 8, 9, 10. 1870.ment Moines river a public highway.of the navigation of the Des Moines river, in said Territory," as makes said river a public highway be, and the same is hereby, repealed.
+Tonnage not to exceed, &c.
 
-Repeal of act making the Des
-
-Moines river a public highway.
-
-Approved, January 20, 1870.
+Approved, December 22, 1870.
