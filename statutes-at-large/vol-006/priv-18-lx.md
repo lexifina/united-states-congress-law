@@ -1,11 +1,11 @@
 ## An Act
 
-to authorize the settlement of the accounts of Benjamin Lincoln, and others.
+for the relief of the heirs and devisees of John Ferrell, deceased.
 
-May 5, 1824.
+March 3, 1825.
 
-That the Secretary of the Treasury be, and he hereby is, authorized and directed, to cause the accounts standing uponAccounts to be balanced and cancelled. the books of his department, against Benjamin Lincoln, David Humphreys, and Cyrus Griffin, to be balanced and cancelled, said accounts consisting of charges against them as Commissioners for negotiating a treaty with the Creek Indians, in the year one thousand seven hundred and eighty-nine.
+That the executors of the last will and testament His executors to relinquish to the U. S. the east quarter of section 31, township 5, in Marietta district, Ohio, and receive the west half in return.of John Ferrell, deceased, late of the state of Ohio, be, and they are hereby, authorized to relinquish to the United States, the east half of the south-east quarter of section thirty-one, in township five, range five, in the Marietta land district, in the state of Ohio, according to the directions of the said last will and testament; upon which relinquishment, in the manner directed by the Secretary of the Treasury of the United States, the west half of the said quarter section, heretofore relinquished to the United States by the said executors, shall revert to, and become vested in, the heirs or devisees of the said John Ferrell, as fully as if the same had not been so relinquished.
 
-Accounts to be balanced and cancelled.
+His executors to relinquish to the U. S. the east quarter of section 31, township 5, in Marietta district, Ohio, and receive the west half in return.
 
-Approved, May 5, 1824.
+Approved, March 3, 1825.
