@@ -1,17 +1,11 @@
-## An Act
+## Resolution
 
-making an appropriation to defray expenses incurred, or to be incurred, under an act entitled, “An act to authorize a detachment from the militia of the United States;” and the act, entitled “An act for calling forth the militia to execute the laws of the Union, suppress insurrections, and repel invasions, and to repeal the act now in force for those purposes, passed the twenty-eighth day of February, one thousand seven hundred and ninety-five.”
+requesting the President of the United States to present medals to Captain William Bainbridge and. the officers of the frigate Constitution.
 
-Dec. 12, 1812.
+March 3, 1813
 
-[Obsolete.]
+Resolved by the Senate and House of Representatives of the United States of America in Congress assembled,
 
-Specific appropriation.
+That the President of the United States be, and he is hereby requested to present to Captain William Bainbridge, of the frigate Constitution, a gold medal, with suitable emblems and devices, and a silver medal, with suitable emblems and devices, to each commissioned officer of the said frigate, in testimony of the high sense entertained by Congress of the gallantry, good conduct and services of Captain Bainbridge, his officers and crew, in the capture of the British frigate Java, after a brave and skilful combat.
 
-That the sum of one million of dollars be, and the same is hereby appropriated towards defraying any 787 788 TWELFTH CONGRESS. Sess. II. Ch. 4,5. 1812. Act of April 10, 1812, ch. 56.expense incurred, or to be incurred, under an act, entitled “An act to authorize a detachment from the militia of the United States,” passed the tenth day of April, one thousand eight hundred and twelve: and Act of Feb. 28, 1795, ch. 36.also, under an act, entitled “An act fur calling forth the militia to execute the laws of the Union, suppress insurrections and repel invasions, and to repeal the act now in force for those purposes,” passed the twenty-eighth day of February, one thousand seven hundred and ninety-five, to be paid out of any monies in the treasury not otherwise appropriated.
-
-Act of April 10, 1812, ch. 56.
-
-Act of Feb. 28, 1795, ch. 36.
-
-Approved, December 12, 1812.
+Approved, March 3, 1813.
