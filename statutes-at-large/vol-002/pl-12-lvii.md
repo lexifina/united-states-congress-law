@@ -1,19 +1,55 @@
 ## An Act
 
-to enlarge the limits of the state of Louisiana.
+making appropriations for the support of the military establishment and of the volunteer militia in the actual service of the United States, for the year one thousand eight hundred and thirteen.
 
-April 14, 1812.
+March 3, 1813.
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, Act of Feb. 15, 1811, ch. 14.Act of April 8, 1812, ch. 50.Limits of the state enlarged. That in case the legislature of the state of Louisiana shall consent thereto, all that tract of country comprehended within the following bounds, to wit: Beginning at the junction of the Iberville, with the river Mississippi; thence along the middle of the Iberville, the river Amite, and of the lakes Maurepas and Pontchartrain to the eastern mouth of the Pearl river; thence up the 709TWELFTH CONGRESS. Sess. I. Cu. 58. 1812.eastern branch of Pearl river to the thirty-first degree of north latitude; thence along the said degree of latitude to the river Mississippi; thence down the said river to the place of beginning, shall become and form a part of the said state of Louisiana, and be subject to the constitution and laws thereof, in the same manner, and for all intents and purposes as if it had been included within the original boundaries of the said state.
+[Obsolete.]
 
-Act of Feb. 15, 1811, ch. 14.
+Specific appropriations for the military establishment.
 
-Act of April 8, 1812, ch. 50.
+That for defraying the expense: of the military establishment of the United States, including the volunteers and militia, in their actual service, for the year one thousand eight hundred and thirteen, for the Indian department, and for the expense of fortifications, arsenals, and armories, the following sums, including the sum of one million of dollars already appropriated by the first section Act of January 20, 1813, ch. 11.of the act, entitled “An act making certain partial appropriations for the year one thousand eight hundred and thirteen,” be, and the same are hereby respectively appropriated, that is to say:
 
-Limits of the state enlarged.
+Act of January 20, 1813, ch. 11.
 
-And be it further enacted, That it shall be incumbent uponLegislature to make provision for the representation of the people and territory thus incorporated at their first session. the legislature of the state of Louisiana, in case they consent to the incorporation of the territory aforesaid, within their limits, at their first session, to make provision by law for the representation of the said territory in the legislature of the state, upon the principles of the constitution, and for the securing to the people of the said territory, equal rights, privileges, benefits and advantages with those enjoyed by the people of the other parts of the state; which law shall be liable to revision, modification and amendment by Congress, and also in the manner provided for the amendment of the state constitution, but shall not be liable to change or amendment by the legislature of the state.
+For the pay of the army of the United States, including the pay of the artificers and labourers in the quartermaster general’s and ordnance departments, and of the private servants kept by officers, and for the pay of the volunteers and militia in the actual service of the United States five million one hundred and sixty-eight thousand eight hundred and three dollars.
 
-Legislature to make provision for the representation of the people and territory thus incorporated at their first session.
+For forage to officers, one hundred and nine thousand two hundredSpecific appropriations. and twenty-four dollars.
 
-Approved, April 14, 1812.
+Specific appropriations.
+
+For the subsistence of the army, and volunteers and militia, two million nine hundred and seventy-seven thousand five hundred and thirty-one dollars.
+
+For clothing, two million fifteen thousand eight hundred and eighty-four dollars.
+
+For bounties and premiums, five hundred and fifty-seven thousand seven hundred and forty dollars.
+
+For camp and field equipage, two hundred and Seventy thousand dollars.
+
+For the medical and hospital department, two hundred thousand dollars.
+
+For ordnance and ordnance stores, nine hundred and twenty-eight thousand dollars.
+
+For fortifications, four hundred and ninety-seven thousand dollars.
+
+For arsenals, magazines, and armories, three hundred and fifty-two thousand two hundred and eight dollars.
+
+For the quartermaster general’s department, including fuel, straw, barrels, quarters, tools, and all the expenses incident to transportation, two million three hundred thousand dollars.
+
+For contingencies, three hundred and five thousand three hundred and seventeen dollars.
+
+For purchasing books, maps, and plans, two thousand five hundred dollars.
+
+For the salary of the commissary general of purchases, three thousand dollars.
+
+For the salary of the clerks employed in the offices of the adjutant general, of the commissary general, and of the quartermaster general, eight thousand dollars.
+
+For the purchase of books and apparatus for the military academy, twelve thousand dollars,
+
+For the Indian department, one hundred and sixty-four thousand five hundred dollars.
+
+For the repayment of the sum of five hundred and twenty-seven dollars, being a balance due the state of Maryland, of monies paid by that state to the United States, as the purchase money of public arms, which have not been fully supplied.
+
+And be it further enacted, That the several sums specifically appropriated by this act shall be paid out of any monies in the treasury not otherwise appropriated.
+
+Approved, March 3, 1813.
