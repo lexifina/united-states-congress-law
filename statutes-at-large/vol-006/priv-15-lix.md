@@ -1,13 +1,13 @@
 ## An Act
 
-in addition to an act, entitled “An act for the relief of John Thompson.”
+for the relief of Aquila Giles.
 
-April 14, 1818.
+March 3, 1819.
 
-That the proper accounting officers of the treasuryAccount to be settled, and interest allowed.Act of May 11, 1812, ch. 81. department be, and they are hereby, authorized and required to review the settlement of the account of John Thompson, made under the authority of the act to which this is in addition, approved the eleventh day of May, one thousand eight hundred and twelve, and to allow the said John Thompson interest, at six per centum per annum, from the fourth of March, seventeen hundred and eighty-seven, to the twentieth of May, eighteen hundred and twelve, on the sum which was found due to him, and paid under the act aforesaid; and that the amount of interest, which shall be so found to be due him, be paid out of any money in the treasury not otherwise appropriated.
+That the proper accounting officers of the treasuryClaim to be settled. department be, and they are hereby, authorized and directed to settle the claim of Aquila Giles, on account of a warrant issued by B. Lincoln, dated December twenty-eighth, seventeen hundred and eighty-two, and attested by Joseph Carleton, expressing on its face to have issued for the balance of his pay as a major for that year, for five hundred dollars; and the amount which may be found due shall be paid to the said Aquila Giles, out of any moneys in the treasury not otherwise Proviso.appropriated: Provided, That any sum or sums of money, with which he may stand charged on the books of the treasury, be first deducted out of said amount.
 
-Account to be settled, and interest allowed.
+Claim to be settled.
 
-Act of May 11, 1812, ch. 81.
+Proviso.
 
-Approved, April 14, 1818.
+Approved, March 3, 1819.
