@@ -1,27 +1,31 @@
 ## An Act
 
-to authorize the Postmaster General to establish Branch Post Offices in Cities.
+to provide a temporary Government for the Territory of Arizona, and for other Purposes.
 
-April 16, 1862.
+Feb. 24, 1863.
 
-1863, ch. 71 § 13. Post. p. 703
+That all that part of the presentTerritory of Arizona. Territory of New Mexico situate west of a line running due south from665 THIRTY-SEVENTH CONGRESS. Sess. III. Ch. 56, 58. 1863. the point where the southwest corner of the Territory of Colorado joins the northern boundary of the Territory of New Mexico to the southernBoundaries. boundary line of said Territory of New Mexico be, and the same is hereby, erected into a temporary government by the name of the Territory of Arizona: Provided, That nothing contained in the provisions of this actMay be divided hereafter. shall be construed to prohibit the Congress of the United States from dividing said Territory or changing its boundaries in such manner and at such time as it may deem proper: Provided, further, That said government shall be maintained and continued until such time as the people residingTerritorial government to remain until, &c. in said Territory shall, with the consent of Congress, form a State government, republican in form, as prescribed in the Constitution of the United States, and apply for and obtain admission into the Union as a State, on an equal footing with the original States.
 
-That the Postmaster Gen-380THIRTY-SEVENTH CONGRESS. Sess. II. Ch. 56, 57. 1862.eral Branch post offices may be established in cities, &c.be authorized and directed. when in his judgment the public interest or convenience may require it. to establish one or more branch post offices, to facilitate the operation of the post office in any city or place which, in the opinion of the Postmaster General, may require such additional Postmaster General to establish rules and regulations.accommodations for the convenience of the inhabitants; and it shall be the duty of the Postmaster General to prescribe the rules and regulations for the branch post office which may lie established by virtue of this act. And the Postmaster General is hereby authorized to charge One cent additional postage on each letter deposited and deivered—prepayment required.one cent, in addition to the regular postage, for every letter deposited in any branch post office to be forwarded by mail from the principal office, and which shall be prepaid by stamp, and one cent for every letter delivered Provisoat such branch office, to be paid on delivery: Provided, That no letter shall be sent from the principal office to such branch office for delivery contrary to the request of the party to whom the same may be Branch service to pay for itself.addressed: And provided, The expense of such branch service shall not exceed the receipts on account thereof.
+Territory of Arizona.
 
-Branch post offices may be established in cities, &c.
+Boundaries.
 
-Postmaster General to establish rules and regulations.
+May be divided hereafter.
 
-One cent additional postage on each letter deposited and deivered—prepayment required.
+Territorial government to remain until, &c.
 
-Proviso
+And be it further enacted, That the government hereby authorizedGovernment, executive, legislative, judicial. shall consist of an executive, legislative, and judicial power. The executive power shall be vested in a governor. The legislative power shall consist of a council of nine members, and a house of representatives of eighteen. The judicial power shall be vested in a supreme court, to consist of three judges, and such inferior courts as the legislative council may by law prescribe; there shall also be a secretary, a marshal,Officers, how appointed, &c. a district attorney, and a surveyor-general for said Territory, who, together with the governor and judges of the supreme court, shall be appointed by the President, by and with the advice and consent of the Senate, and the term of office for each, the manner of their appointment, and the powers, duties, and the compensation of the governor, legislative assembly, judges of the supreme court, secretary, marshal, district attorney, and surveyor-general aforesaid, with their clerks, draughtsman, deputies, and sergeant-at-arms, shall be such as are conferred upon the same officers by the act organizing the Territorial government of New Mexico, which subordinate officers shall be appointed in the same manner, and not exceed in number those created by said act; and acts amendatoryActs governing New Mexico extended to this territory. thereto, together with all legislative enactments of the Territory of New Mexico not inconsistent with the provisions of this act, are hereby extended to and continued in force in the said Territory of Arizona, until repealed or amended by future legislation: Provided, That no salaryProviso. shall be due or paid the officers created by this act until they have entered upon the duties of their respective offices within the said Territory.
 
-Branch service to pay for itself.
+Government, executive, legislative, judicial.
 
-And be it further enacted, Repeal of act of 1847, ch. 63, § 10.Vol. ix. p. 201.That the tenth section of an act entitled “An act to establish certain post-routes, and for other purposes,” approved March third, eighteen hundred and forty-seven, be and hereby is repealed.
+Officers, how appointed, &c.
 
-Repeal of act of 1847, ch. 63, § 10.
+Acts governing New Mexico extended to this territory.
 
-Vol. ix. p. 201.
+Proviso.
 
-Approved, April 16, 1862.
+And be it further enacted, That there shall neither be slaverySlavery not to exist therein. nor involuntary servitude in the said Territory, otherwise than in the punishment of crimes, whereof the parties shall have been duly convicted; and all acts and parts of acts, either of Congress or of the Territory of New Mexico, establishing, regulating, or in any way recognizing the relation of master and slave in said Territory, are hereby repealed.
+
+Slavery not to exist therein.
+
+Approved, February 24, 1863.
