@@ -1,13 +1,15 @@
 ## An Act
 
-giving further Time for Satisfying Claims for Bounty Lands and for other purposes.
+to authorise the issue of Patents to Lands in any State or Territory, in certain Cases.
 
-Feb. 8, 1854.
+Dec. 22, 1854.
 
-Acts of 1835, ch. 6, and chap. 7, and 1842, ch. 69, respecting bounty lands, continued in force.
+1854, ch. 201.
 
-1848, ch. 74.
+That in case of any claim to land in any State or Territory which has heretofore been confirmed by law, and in which no provision is made by the confirmatory statute for Patents to issue for all lands heretofore granted.the issue of patents, it shall and may be lawful, where surveys for the land have been or may hereafter be made, to issue patents for the claims to confirmed, upon the presentation to the Commissioner of the General Land-Office of plats of survey thereof, duly approved by the surveyor-general of any State or Territory, if the same be found correct by the said commissioner: Provided, That such patents shall only operate as a Effect of the patent.relinquishment of title on the part of the United States, and shall in no manner interfere with any valid adverse right, if such exist, to the same land, nor be construed to preclude a legal investigation and decision by the proper judicial tribunal between adverse claimants to the same land.
 
-That the act entitled “An act to provide for satisfying claims for bounty lands for military services in the late war with Great Britain, and for other purposes,” approved July twenty-seven, eighteen hundred and forty-two, and also the two acts approved January twenty-seventh eighteen hundred and thirty-five, therein and thereby revived, shall be and the same are hereby revived and continued in force for five years, to be computed from the twenty-sixth day of June, one thousand eight hundred and fifty-three.
+Patents to issue for all lands heretofore granted.
 
-Approved, February 8, 1854.
+Effect of the patent.
+
+Approved, December 22, 1854.
