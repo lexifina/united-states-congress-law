@@ -1,11 +1,15 @@
-## Resolution,
+## An Act
 
-empowering the joint library committee of Congress to contract for the purchase of Mr. Jefferson’s library.
+authorizing the President of the United States to cause to be built or purchased the vessels therein described.(a)(a) Repealed by act of Feb. 27, 1815, ch. 62.
 
-Resolved by the Senate and House of Representatives of the United States of America, in Congress assembled,
+Nov. 15, 1814.
 
-Purchase of the library of Mr. Jefferson.
+Vessels to be built.
 
-That the joint library committee of the two houses of Congress be, and they are hereby authorized and empowered to contract on their part for the purchase of the library of Mr. Jefferson, late President of the United States, for the use of both houses of Congress; and that the committee lay the terms of said contract before Congress, for their ratification.
+That in addition to the present naval establishment, the President of the United States be, and he is hereby authorized to cause to be built or purchased, manned, equipped and officered, any number of vessels, not exceeding twenty, which, in his opinion, the public service may require, to carry not less than eight, nor more than sixteen guns, each.
 
-Approved, October 21, 1814.
+Appropriation.
+
+And be it further enacted, That for the building, or purchase, and equipping of these vessels, the sum of six hundred thousand dollars be, and the same is hereby appropriated, to be paid out of any money in the treasury not otherwise appropriated.
+
+Approved, November 15, 1814.
