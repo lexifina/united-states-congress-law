@@ -1,13 +1,13 @@
 ## An Act
 
-to amend the act entitled “An act for the relief of Chauncey Calhoun” passed March third, eighteen hundred and thirty-nine.
+for the relief of Joseph Hover, Abelard Guthrie and Edmund Ogden.
 
-July 9, 1842.
+March 1, 1843.
 
-That the.Secretary of the Treasury pay to Chauncey Calhoun, out of any money in the treasury not otherwise appropriated,To be paid the amount which shall be found due.Act of March 3, 1839, ch. 167. the sum which shall be found due him, upon auditing and settling his account, according to the provisions of an act entitled “ An act for the relief of Chauncey Calhoun,” passed the third of March, eighteen hundred and thirty-nine.
+That the President of the United States be, and he hereby is,Patents to be issued for lands entered by them. authorized and directed to cause patents to be issued to Joseph Hover, Abelard Guthrie, and Edmund Ogden, their heirs or legal representatives, for the lands by them entered at the land office at Lima, in the state of Ohio, in the month of July, in the year one thousand eight hundred and forty-one, agreeably to the entries. The patents to said lands having been withheld on account of informality in the Proviso.entries: Provided, Said lands shall not have been sold to other purchasers by the United States before the date of this act.
 
-To be paid the amount which shall be found due.
+Patents to be issued for lands entered by them.
 
-Act of March 3, 1839, ch. 167.
+Proviso.
 
-Approved, July 9, 1842.
+Approved, March 1, 1843.
