@@ -1,13 +1,11 @@
 ## An Act
 
-granting a Pension to Sarah Fitzgibbon.
+for the Relief of E. J. Curley.
 
-April 10, 1866.
+Feb. 8, 1867.
 
-That the Secretary of the Interior be, and he hereby is, authorized and directed to place the name of Sarah Fitzgibbon, widow of Thomas C. Fitzgibbon, late major of the fourteenthPension to Sarah Fitzgibbon. Michigan volunteer infantry, upon the pension rolls, at twenty-five dollars per month from the first day of May, one thousand eight hundred and sixty-five: Provided, That in the event of the marriage or death ofProviso. said Sarah Fitzgibbon, that the pension allowed by this act shall be continued to the children of the late Major Thomas C. Fitzgibbon, subject to the limitation and restrictions now imposed by existing pension laws.
+Payment to E. J. Curley, for Corn.
 
-Pension to Sarah Fitzgibbon.
+That the Secretary of the Treasury be, and he is hereby, authorized and required to pay, or cause to be paid, E. J. Curley, out of any money in the treasury not otherwise appropriated, the sum of thirty-four thousand two hundred and forty-eight dollars and fifty-two cents, as compensation in full for corn purchased of him by Captain E. B. W. Reslieaux, assistant-quartermaster, on the part of the government.
 
-Proviso.
-
-Approved, April 10, 1866.
+Approved, February 8, 1867.
