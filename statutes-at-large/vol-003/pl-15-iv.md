@@ -1,17 +1,13 @@
-## An Act
+## Resolution
 
-further to prolong the continuance of the Mint at Philadelphia.(a)(a) Act of April 2, 1792, vol. i. 246.
+directing the procurement of certain laws.
 
-Jan. 14, 1818.
+Jan. 22, 1818.
 
-That the act entitled “An Act to continue the mint at Philadelphia, continued for five years.act concerning the mint,” approved March the third, one thousand eight hundred and one, is hereby revived, and continued in force and operation for the further term of five years from the fourth day of March next.
+Resolved by the Senate and House of Representatives of the United States of America, in Congress assembled,
 
-Act to continue the mint at Philadelphia, continued for five years.
+That, of the laws passed at Laws of Fourteenth Congress to be procured.the first and second sessions of the fourteenth Congress, remaining in the office of the Secretary of State, thirty copies be by him deposited in the office of the clerk of the House of Representatives, and fifteen copies in the office of the secretary of the Senate, for the use of their members, respectively.
 
-And be it further enacted, That during the continuance of The collector of the port to perform the duties enjoined on the commissioner of loans. Act of March 3, 1801, ch. 21.the mint at the city of Philadelphia, the duties which were enjoined on the commissioner of loans for the state of Pennsylvania, by the second section of the act, entitled “An act concerning the mint,” passed on the third day of March, one thousand eight hundred and one, shall be performed by the collector of the port of Philadelphia for the time being.
+Laws of Fourteenth Congress to be procured.
 
-The collector of the port to perform the duties enjoined on the commissioner of loans.
-
-Act of March 3, 1801, ch. 21.
-
-Approved, January 14, 1818.
+Approved, January 22, 1818.
