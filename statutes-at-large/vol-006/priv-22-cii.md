@@ -1,13 +1,11 @@
 ## An Act
 
-for the relief of Ann D. Baylor.
+for the relief of the legal representations of John Miller, deceased.
 
-May 25, 1832.
+March 2, 1833.
 
-That the Secretary of the Treasury be, and he is hereby, directed to pay Ann D. Baylor, as trustee for the heirs andFive years’ full pay as colonel allowed. distributees of John Walker Baylor, deceased, who was only son and heir-at-law of the late Col. George Baylor, five years’ full pay as a Colonel of Cavalry in the war of the revolution, together with such interest as would have accrued on said five years’ full pay, if a certificate for that amount had been issued by the United States on the fifteenth day of November, one thousand seven hundred and eighty-three, and the said certificate, with its accruing interest, had been subscribed to the loan of the United States under the act, entitled “An act making provisionAct of August 4, 1790, ch. 34. for the debt of the United States,” passed August fourth, one thousand seven hundred and ninety: making up the account, and settling and paying the same, in all respects, as if the same had been so subscribed, and was now outstanding and unpaid; and that the same be paid to the said Ann D. Baylor, trustee as aforesaid, out of any money in the treasury not otherwise appropriated by law.
+That the proper accounting officers of the treasury Accounts to be settled, and allowance made. be, and they are hereby, authorized, to audit the accounts of John Miller, late clerk of the superior and district courts for the Territory of West Florida, upon the following principles, namely: they are to allow the legal representative of said Miller, a per diem allowance for attendance on the several courts, a reasonable compensation for office rent, fuel, and stationery, on the same terms as such allowances have hitherto been made to the clerks of the circuit and district courts of the several states and territories.
 
-Five years’ full pay as colonel allowed.
+Accounts to be settled, and allowance made.
 
-Act of August 4, 1790, ch. 34.
-
-Approved, May 25, 1832.
+Approved, March 2, 1833.
