@@ -1,15 +1,11 @@
 ## An Act
 
-for the relief of John M. Oliver.
+for the relief of William B. Ferguson anti sureties.
 
-March 7, 1838.
+Feb. 13, 1839.
 
-That the Secretary of the Treasury be, and he hereby is, authorized and required to cause a credit to be given to JohnA credit allowed him. M. Oliver, on the books of the treasury, for the sum of nine hundred and ninety-one dollars and thirty-nine cents, in satisfaction of that amount now to his debit on the said books, for an alleged deficiency of work done and executed by the said John M. Oliver on a section of the Cumberland road.
+That the Postmaster-General pay out of the postPayment of a judgment and costs against special agent, &c. office fund for mail depredations and special agents, four hundred and fifty dollars, the amount of a judgment and costs in the superior court of law in Guilford county, North Carolina, obtained at the Spring term, eighteen hundred and thirty-eight, of said court, by John A. Mebane, against William B. Ferguson, and for which judgment and costs J. J. M. Lindsay and William Adams are liable as bail of said Ferguson, who was special and confidential agent for the Post Office Department, and in consequence of his acts as such, said judgment and costs were recovered against him.
 
-A credit allowed him.
+Payment of a judgment and costs against special agent, &c.
 
-And he it further enacted, That the Solicitor of the TreasurySuit against him to be discontinued. be, and he. is hereby, instructed to discontinue the suit instituted and now depending against the aforesaid John M. Oliver, to recover from him the aforesaid sum of nine hundred and ninety-one dollars and thirty-nine cents.
-
-Suit against him to be discontinued.
-
-Approved, March 7, 1838.
+Approved, February 13, 1839.
