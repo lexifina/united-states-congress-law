@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of John Rodriguez.
+for the relief of Joseph Russ and Stephen J. Roach.
 
-March 2, 1821.
+Feb. 17, 1836.
 
-That there be paid to John Rodriguez, or his legal representatives, out of any money in the treasury not otherwiseTo be paid for injuries to his property by U. S. troops. appropriated, the sum of eighteen hundred and fifty-seven dollars, in full for the injuries sustained by him, in consequence of his plantation and buildings having been occupied by the troops of the United States, during the invasion of New Orleans by the British, in the years eighteen hundred and fourteen—fifteen.
+That the Quartermaster-General settle the account Accounts for constructing a road, to be settled, &c.of Joseph Russ and Stephen J. Roach, for labor bestowed and money expended in repairing or constructing a road leading from Pensacola to Tallahassee, in Florida, under a contract made on the twenty-sixth of November, eighteen hundred and thirty-two, of which they are the holders, and to allow them therefor, such sum, so far as the labor be-stowed and the money expended were advantageously applied, taking as the data for making the allowance, the price to have been paid for making or repairing the entire road, on completing it according to the contract.
 
-To be paid for injuries to his property by U. S. troops.
+Accounts for constructing a road, to be settled, &c.
 
-Approved, March 2, 1821.
+Approved, February 17, 1836.
