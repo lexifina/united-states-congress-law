@@ -1,23 +1,13 @@
 ## An Act
 
-making appropriation for certain improvements in the Territory of Iowa.
+regulating commercial intercourse with the Islands of Miquelon and St. Pierre.(a)(a) See the acts relating to discriminating duties, vol. 4, 2.
 
-June 15, 1844.
+March 3, 1845.
 
-That the following Appropriations, how to be expended. sums of money be, and they are hereby, appropriated, to be paid out of any money in the treasury not otherwise appropriated, to be expended under the direction of the Secretary of War.
+Duties.That all French vessels coming directly from the islands of Miquelon and St. Pierre, either in ballast or laden with articles the growth or manufacture of either of said islands, and which are permitted to be exported therefrom in American vessels, may be admitted into the ports of the United States on payment of no higher duties on tonnage, or on their cargoes as aforesaid, than are imposed on American vessels, and on Proviso.like cargoes, imported in American vessels: Provided, That this act shall not take effect until the President of the United States shall have received satisfactory information that similar privileges have been allowed to American vessels and their cargoes at said islands by the Government of France, and shall have made proclamation accordingly, and whenever said privileges shall have been revoked or annulled, the President is hereby authorized, by proclamation, to suspend the operation of this act.
 
-Appropriations, how to be expended.
+Duties.
 
-For the improvement of the harbor at the town of Dubuque, seven Dubuque harbor, provided it will make a permanent improvement. thousand five hundred dollars; Provided, upon due examination and survey, under the direction of the Secretary of War, it shall appear that a permanent improvement can be accomplished and completed for this amount, so as to admit the landing of steamers of the largest class navigating the river at the town of Dubuque at all seasons of the year.
+Proviso.
 
-Dubuque harbor, provided it will make a permanent improvement.
-
-For the construction and keeping in repair bridges on the ‘Agency’ Bridges on the ‘Agency’ road. road, (so called,) laid out by the United States in the year eighteen hundred and thirty-nine, five thousand dollars.
-
-Bridges on the ‘Agency’ road.
-
-For the construction and keeping in repair bridges on the Military Bridges on military road from Dubuque to Missouri. road, (so called,) from Dubuque to the northern boundary of the State of Missouri, which road was laid out by the United States in the year eighteen hundred and thirty-nine, ten thousand dollars.
-
-Bridges on military road from Dubuque to Missouri.
-
-Approved, June 15, 1844.
+Approved, March 3, 1845.
