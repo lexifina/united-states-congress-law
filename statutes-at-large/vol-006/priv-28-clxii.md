@@ -1,11 +1,11 @@
 ## An Act
 
-to revive an act entitled “ An act for the relief of John Davlin.”.
+for the relief of John Atchison.
 
-March 3, 1843.
+June 17, 1844.
 
-That the act entitled “ An act for the relief of John Davlin,” approved on the. second day of March, eighteen hundred 902 TWENTY-SEVENTH CONGRESS. Sess. III. Ch. 163, 164, 165, 166. 1843. Act of March 2, 1839, ch. 66, revived. and thirty-nine, be, and the same is hereby, revived in favor of the said John Davlin, or his legal representatives, and shall continue in force twelve months from and after the passage of this act.
+That the Secretary of the Treasury be, and heSatisfaction to be eniered on a judgment against him. is hereby, directed to cause satisfaction to be entered on a judgment obtained by the United States against John Atchison in the United States court for the district of Illinois, it appearing that the sum agreed to be received by the proper department, in satisfaction of the same, has been paid by the said John Atchison.
 
-Act of March 2, 1839, ch. 66, revived.
+Satisfaction to be eniered on a judgment against him.
 
-Approved, March 3, 1843.
+Approved, June 17, 1844.
