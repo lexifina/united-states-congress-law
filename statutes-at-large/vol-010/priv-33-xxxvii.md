@@ -1,0 +1,11 @@
+## An Act
+
+for the Relief of the Executors of the late Lieutenant John E. Bispham.
+
+April 12, 1854.
+
+That the sum of nine hundred Caleb J. Good, ex’r, to be paid $913.69.and thirteen dollars and sixty-nine cents be, and the same is hereby, appropriated, out of any money in the Treasury not otherwise appropriated, to be paid to Caleb J. Good, executor of John E. Bispham, late of the United States Navy, deceased, for expenses incurred by the deceased in a suit arising out of the seizure of the Brig “Malaga,” off the coast of Africa, by the United States Brig “Boxer,” while under the command of the said Bispham.
+
+Caleb J. Good, ex’r, to be paid $913.69.
+
+Approved, April 12, 1854.
