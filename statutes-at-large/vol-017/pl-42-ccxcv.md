@@ -1,13 +1,19 @@
 ## An Act
 
-to authorize the Issue of an American Register to the Brig Delphine.
+to provide for the Erection of a public Building for Post-office and other U. S. Offices at Jersey City, New Jersey.
 
-June 4, 1872.
+March 3, 1873.
 
-That there be issued, under theAmerican register to be issued to the brig Delphine. direction of the Secretary of the Treasury, a register for the brig Delphine, formerly a French vessel, but now owned by Messrs. B. S. Rhett and Son, of Charleston, South Carolina, and which said vessel, having been brought into the harbor of Charleston in a damaged condition, was ordered by the French consul at that port to be sold at public auction, and was purchased by said B. S. Rhett & Son, who have caused the said vessel to be repaired: Provided, That it shall be proved to the satisfaction of the Secretary of theProviso. Treasury that the cost of the repairs made in the United States, after the purchase of said vessel by the present owners, equals three times the amount paid by said B. S. Rhett & Son at said auction.
+ThatSite for post-office, &c., in Jersey city, New Jersey, to be purchased.Appropriation.Plans, &c., for building.Limit to cost.No money to be expended until, &c. the Secretary of the Treasury be and he is hereby authorized and directed to purchase a site suitable for post-office and other United States offices in Jersey citv, New Jersey, such as will be sufficient for the accommodation of the post-offices at Hudson city. Bergen city and Greenville when consolidated in Jersey city and for this purpose one hundred thousand dollars, or so much thereof as may be necessary is hereby appropriated out of any money in the treasury not otherwise appropriated. Provided, That the Secretary of the Treasury shall cause proper plans and estimates to be made for the erection of such a building on the site aforesaid as he may judge necessary, so that no expenditure shall be made for the full completion of said building, including the cost of site, exceeding three hundred thousand dollars, and no money hereby appropriated shall be used or applied until a valid title to the land for the site as aforesaid shall be vested in the United States and until the State of New Jersey shall cede its jurisdiction over the same and shall also release and relinquish to the United States the right to tax or in any way assess said site or the property of the United614FORTY-SECOND CONGRESS. Sess. III. Ch. 296, 297. 1873. States that may be thereon during the time that the United States shall be or remain the owner thereof.
 
-American register to be issued to the brig Delphine.
+Site for post-office, &c., in Jersey city, New Jersey, to be purchased.
 
-Proviso.
+Appropriation.
 
-Approved, June 4, 1872.
+Plans, &c., for building.
+
+Limit to cost.
+
+No money to be expended until, &c.
+
+Approved, March 3, 1873.
