@@ -1,13 +1,23 @@
 ## An Act
 
-continuing the salaries of certain officers of government.
+respecting the assessment and collection of the direct tax.
 
-April 27, 1816.
+March 3, 1817.
 
-Act of Feb. 20, 1804, ch. 12.
+Where appeals have been taken and not legally acted on, &c., the Secretary of the Treasury shall direct the appeals to be acted on by the principal assessor, &c.
 
-That the annual compensations of the different officers enumerated in the act passed the 310FOURTEENTH CONGRESS. Sess. I. Ch. 104, 107. 1816. twentieth day of February, one thousand eight hundred and four, entitled “An act continuing, for a limited time, the salaries of the officers of government Act of Feb. 20, 1819, ch. 27. therein mentioned,” shall be continued as if the said act had not expired, or contained any provision for limiting its continuance.
+Act of Jan. 9, 1815, ch. 21.
 
-Act of Feb. 20, 1819, ch. 27.
+That in all cases in which appeals have been taken, and the same shall not have been legally acted on by a principal assessor, in any collection district, in regard to the enumerations, valuations, or revisions, of property, subject to the direct tax, the Secretary of the Treasury shall be, and he is hereby, authorized to direct the said appeals to be acted on by the principal assessor of such collection district, and such appeals shall be conducted, as nearly as may be, in conformity with the provisions of the act “to provide additional revenues for defraying the expenses of government, and maintaining the public credit, by laying a direct tax upon the United States, and to provide for assessing and collecting the same,” passed the ninth day of January, one thousand eight hundred and fifteen, so far as respects the direct tax imposed in that year, and with the provisions of an act supplementary thereto, passed the twenty-sixth day of April, one thousand eight hundred Act of April 26, 1816, ch. 82. and sixteen, so far as respects the direct tax imposed in that year.
 
-Approved, April 27, 1816.
+Act of April 26, 1816, ch. 82.
+
+And be it further enacted, That all deeds for real estate, sold Deeds to be acknowledged by collectors, &c. for taxes by any designated collector, or by the collector for the District of Columbia, shall be made, executed, and acknowledged, by such collector, or proved in due form; and for every such deed the purchaser, or grantee, shall pay to the said collector, for his use, the sum of one dollar.
+
+Deeds to be acknowledged by collectors, &c.
+
+And be it further enacted, That to defray the expenses 5000 dollars appropriated. authorized by this act, there is hereby appropriated a sum not exceeding five thousand dollars, to be paid out of any money in the treasury not otherwise appropriated.
+
+5000 dollars appropriated.
+
+Approved, March 3, 1817.
