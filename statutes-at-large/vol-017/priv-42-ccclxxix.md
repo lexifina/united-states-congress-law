@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to Margaret Nelson.
+for the Relief of Anna E. Peale.
 
-June 8, 1872.
+March 3, 1873.
 
-Pension to Margaret Nelson.
+That the Secretary of the Treasury Payment to Anna E. Peale.is hereby authorized to pay, out of any money in the treasury not otherwise appropriated, to Anna E. Peale, only child of Franklin Beale, late of the city of Philadelphia, the sum of ten thousand dollars, in full for the services rendered by him to the government of the United States, from the discoveries, inventions, and improvements, in the machinery and process, for refining and coming the precious metals, introduced and per fected by him, and now used in the United States mint, and its several branches.
 
-That the Secretary of the Interior be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of Margaret Nelson, widow of John Nelson, late private in company H, seventeenth United States infantry, and to pay her a pension from the passage of this act.
+Payment to Anna E. Peale.
 
-Approved, June 8, 1872.
+Approved, March 3, 1873.
