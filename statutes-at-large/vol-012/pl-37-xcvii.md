@@ -1,15 +1,41 @@
 ## An Act
 
-supplemental to “An Act granting the Right of Way to the State of Missouri, and a Portion of the Public Lands to aid in the Construction of certain Railroads in said State,” approved June tenth, eighteen hundred and fifty-two.
+to provide for the Disposal of certain Lands therein named.
 
-June 5, 1862.
+March 3, 1863.
 
-1852, ch. 45. Vol. x. p. 8.
+ThatFort Howard Military Reserve to be surveyed and subdivided into lots. the commissioner of the general land-office shall, as soon as may be, cause that portion of the public domain known as the Fort Howard Military Reserve, including the site of the fort, containing three acres and four-hundredths of an acre, which is situated in the county of Brown and State of Wisconsin, between Fox River and Beaver Dam Run, and which is not included in the confirmations to Talbot C. Dousman and Daniel Whitney, nor in the grant to the State of Wisconsin under the resolution of Congress approved April twenty-fifth, eighteen hundred and sixty-two, entitled “A resolutionResolution number 30.1856, ch. 43.Vol. xi. p. 20. explanatory of, and in addition to, the act of June third, eighteen hundred and fifty-six, granting public lands to the State of Wisconsin to aid in the construction of railroads in said State,” as heretofore surveyed under the direction of the surveyor-general of Wisconsin and Iowa, to be surveyed and subdivided into lots of such form and of such size, not less than one fourth of an acre, and not more than forty acres, as he may deem expedient, dedicating such portions of the same to the use of the public for streets and highways as he may think the public interest and convenienceStreets.Plats to be certified and recorded.Lots to be sold separately at public auction. may require; and shall cause a plat thereof to be duly and properly certified by such surveyor-general, and recorded in the office of the register of deeds for said county of Brown; and when so surveyed, platted, and recorded, he shall cause each and all said lots to be sold separately at public auction, giving not less than two months’ notice of the time and place of such sale by advertising the same in such newspapers and for such period of time as he may deem best. Every such lot shall be sold to the highest bidder for cash, and when not paid for within twenty-four hours from the time of purchase, it shall be liable to be resold under theSale not binding unless approved. older of the commissioner of the general land-office aforesaid, but no sale shall be binding until approved by the Secretary of the Interior.
 
-That the time required by Time for completion of road extended for ten years.the act to which this is supplemental, tor the completion of the road therein described, “from the city of Saint Louis to such point on the western boundary of said State as may be designated by the authority of said State,” as well as the time of reversion to the United States of the lands thereby granted to the State of Missouri for the use of said road, is hereby extended for ten years from the tenth day of June, eighteen hundred and If not completed within that time, lands to revert.sixty-two: Provided, That in case said company fail to complete said road within the time as thus extended, the said lands shall then revert to the United States.
+Fort Howard Military Reserve to be surveyed and subdivided into lots.
 
-Time for completion of road extended for ten years.
+Resolution number 30.
 
-If not completed within that time, lands to revert.
+1856, ch. 43.
 
-Approved, June 5, 1862.
+Vol. xi. p. 20.
+
+Streets.
+
+Plats to be certified and recorded.
+
+Lots to be sold separately at public auction.
+
+Sale not binding unless approved.
+
+And be it further enacted, ThatPatents. it shall be the duty of the President to cause patents to be issued in due form of law for each and every such lot as soon as may be after the purchase of and payment for the same.
+
+Patents.
+
+And be it further enacted, ThatPortion of the public domain adjacent to Fort Howard Military Reserve to be surveyed into lots, it shall also be the duty of the commissioner of the land-office to cause so much of the public domain adjacent to said reserve as lies between said Beaver Dam Run and Duck Creek to be resurveyed into lots, the lines of which shall conform as772THIRTY-SEVENTH CONGRESS. Sess. III. Ch. 97, 98. 1863. near as may be to the lines of the survey formerly made by Albert G. Ellis, and shall cause certified plats thereof to be returned as is provided by law in the case of other surveys of the public domain; and he shall thereuponand disposed of. proceed to dispose of the same as other public lands are disposed of, saving to every person who upon the passage of this act may be in possessionRights of persons in possession, who have made improvements. of any part of said lands, and shall have made improvements thereon, as provided under the preemption laws of the United States, the right to purchase any lots so improved, lying contiguous to each other, and not exceeding in the aggregate eighty acres, upon making proof of such possession and improvements, and paying for such lots the sum of one dollar and twenty-five cents per acre, within six months after public notice shall be given of the time and place for making such proof and payment.
+
+Portion of the public domain adjacent to Fort Howard Military Reserve to be surveyed into lots,
+
+and disposed of.
+
+Rights of persons in possession, who have made improvements.
+
+And be it further enacted, ThatMilitary reserve of Fort Crawford to be surveyed and disposed of. the commissioner of the general land-office shall cause the military reserve of Fort Crawford, in the county of Crawford, in the same State, to be surveyed and disposed of in the manner prescribed in the first and second sections of this act for the disposition of the Fort Howard Reserve.
+
+Military reserve of Fort Crawford to be surveyed and disposed of.
+
+Approved, March 3, 1863.
