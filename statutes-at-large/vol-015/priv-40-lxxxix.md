@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to Mrs. Susan Ten Eyck Williamson.
+granting a Pension to Rachel C. Floyd.
 
-June 25, 1868.
+March 1, 1869.
 
-That the Secretary of the InteriorPension to Mrs. Susan Ten Eyck Williamson. be, and he is hereby, authorized and directed to place the name of Mrs. Susan Ten Eyck Williamson, widow of Charles L. Williamson, late a captain in the United States navy, on the pension roll, at the rate of thirty dollars per month, to commence from and after the passage of this act and to continue during her widowhood, said pension to be paid out of the naval pension fund.
+Pension to Rachel C. Floyd.
 
-Pension to Mrs. Susan Ten Eyck Williamson.
+That the Secretary of the Interior be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of Rachel C. Floyd, widow of Joseph Floyd, late a private in company B, of the twentieth regiment of Iowa volunteer infantry, and pay her a pension, commencing November twenty-seven, eighteen hundred and sixty-three.
 
-Approved, June 25, 1868.
+Approved, March 1, 1869.
