@@ -1,11 +1,13 @@
 ## An Act
 
-for the Relief of Griffen Kelly.
+for the Relief of Jacob L. Vance.
 
-Aug. 8, 1846.
+March 3, 1847.
 
-Pension of $3 per month allowed to Griffen Kelly.
+Jacob L. Vance to be paid $50 for horse lost in the service of United States.
 
-That the name of Griffen Kelly be placed upon the roll of invalid pensions, and that he be allowed and paid the sum of eight dollars per month, for and during his life, to be computed from the first day of January, eighteen hundred and forty-six.
+That the Secretary of the Treasury be, and he is hereby, authorized and directed to pay to Jacob L. Vance, of the State of Ohio, out of any money in the treasury not otherwise appropriated, the sum of fifty dollars, being in full compensation for a horse lost in the year one thousand eight hundred and thirteen, while in the service of the United States; also Also $54 for the services of his wagon and team.the sum of fifty-four dollars, being in full compensation for the use of his team of four horses and a wagon eighteen days in the year eighteen hundred and thirteen, which said team was employed in conveying flour to the army of the United States.
 
-Approved, August 8, 1846.
+Also $54 for the services of his wagon and team.
+
+Approved, March 3, 1847.
