@@ -1,11 +1,15 @@
 ## An Act
 
-to alter the time for the next Annual Meeting of Congress.
+making addition to the Compensation of certain Public Officers.
 
-May 5, 1792.
+March 2, 1793.
 
-Be it enacted by the Senate and House of[Obsolete.] Representatives of the United States of America in Congress assembled, That after the adjournment of the present session, the next annual meeting of Congress shall be on the first Monday in November next.
+Additional annual allowance to certain officers of the Treasury.Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That there be allowed to the Auditor of the Treasury, the sum of five hundred dollars; to the Commissioner of the Revenue, the sum of five hundred dollars; to the Comptroller of the Treasury, the sum of two hundred and fifty dollars, 1799, ch. 38.and to the Register of the Treasury, the sum of two hundred and fifty 1792, ch. 37, sec. 6, 10.dollars per annum, in addition to the compensation already allowed to them respectively, to commence on the first day of April next, payable in like manner as the present compensations are payable.
 
-[Obsolete.]
+Additional annual allowance to certain officers of the Treasury.
 
-Approved, May 5, 1792.
+1799, ch. 38.
+
+1792, ch. 37, sec. 6, 10.
+
+Approved, March 2, 1793.
