@@ -1,17 +1,21 @@
 ## An Act
 
-making Appropriations to supply a Deficiency in the Appropriations for Salaries and contingent Expenses of the Post-office Department for the current fiscal Year.
+to provide for the Expenses of the Commission to enquire into Depredations on the Frontiers of the State of Texas.
 
-Feb. 20, 1872.
+Jan. 8, 1873.
 
-Deficiency appropriation for post-office department.
+Appropriation for commission upon depredations on the frontiers of Texas.
 
-ForSalaries. salaries, eleven thousand four hundred and eighty-three dollars and twenty-five cents.
+Ante, p. 395.
 
-Salaries.
+That the following sums be, and the same are hereby, appropriated, out of any money in the treasury not otherwise appropriated, to meet the expenses of the commission appointed under joint resolution, approved May seventh, eighteen hundred and seventy-two, “to enquire into depredations on the frontiers of the State of Texas,” viz.:
 
-ForContingent expenses. contingent expenses, twelve thousand two hundred and sixty-eight dollars and twenty-six cents.
+For salaries and travelling expenses of three commissioners, twelve thousand three hundred and ninety dollars.
 
-Contingent expenses.
+For salaries of secretary and translator, at eighteen hundred dollars each, three thousand six hundred dollars.
 
-Approved, February 20, 1872.
+For travelling expenses of the secretary and the translator, one thousand five hundred dollars.
+
+For contingent expenses of the commission, one thousand dollars; and the work of said commission shall be completed within the current fiscal year, and at the termination of said year the duties and powers of said commission shall cease.
+
+Approved, January 8, 1873.
