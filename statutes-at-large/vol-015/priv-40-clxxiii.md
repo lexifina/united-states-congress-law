@@ -1,11 +1,15 @@
 ## An Act
 
-for the Relief of Sylvester Nugent.
+for the Relief of Henry C. Noyes.
 
-July 13, 1868.
+March 3, 1869.
 
-That the Secretary of the InteriorPension to Sylvester Nugent. is hereby authorized and directed to place on the pension rolls the name of Sylvester Nugent, late a private in company F, eleventh regiment Massachusetts volunteers, and to allow and pay him a pension at the rate of eight dollars per month, from the nineteenth day of October, eighteen hundred and sixty-two, the date of his discharge, until the fourteenth day of July, eighteen hundred and sixty-five, on which date his present pension commenced.
+That the Secretary of the TreasuryNew coupon bond to be issued to Henry C. Noyes, for one lost.1865, ch. 77, Vol. xiii. p. 468. be, and he is hereby, authorized to issue a new bond for one thousand dollars, with coupons from and including that of July first, eighteen hundred and sixty-seven, to Henry C. Noyes, of Claremont, New Hampshire, in place of his coupon bond for a like amount, number fifty-five thousand three hundred and thirty-seven, act of March third, eighteen and sixty-five, July issue, eighteen hundred and sixty-five, destroyed : Provided, That before issuing a new bond the Secretary of the Treasury shall requireBond of indemnity. a sufficient bond of indemnity securing the government against the presentation of the bond alleged to be lost.
 
-Pension to Sylvester Nugent.
+New coupon bond to be issued to Henry C. Noyes, for one lost.
 
-Approved, July 13, 1868.
+1865, ch. 77, Vol. xiii. p. 468.
+
+Bond of indemnity.
+
+Approved, March 3, 1869.
