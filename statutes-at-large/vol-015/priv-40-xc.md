@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to George Bennett.
+granting a Pension to Allen E. Rector.
 
-June 25, 1868.
+March 1, 1869.
 
-That the Secretary of the InteriorPension to George Bennett is hereby authorized and directed to place upon the pension roll the name of George Bennett, late a private in company E, sixth regiment Michigan cavalry volunteers, and allow and pay him a pension subject to the provisions and limitations of the pension laws, commencing April seven, eighteen hundred and sixty-three.
+Pension to Allen E. Rector.
 
-Pension to George Bennett
+That the Secretary of the Interior be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name FORTIETH CONGRESS. Sess. III. Ch. 91, 92, 93, 94, 95. 1869. 449 of Allen E. Rector, late a private in company H, of the twenty-eighth regiment of Pennsylvania volunteers, and pay him a pension, commencing July eighteenth, eighteen hundred and sixty-five.
 
-Approved, June 25, 1868.
+Approved, March 1, 1869.
