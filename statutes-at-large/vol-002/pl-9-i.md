@@ -1,19 +1,29 @@
 ## An Act
 
-making an additional appropriation for the Naval service, during the year one thousand eight hundred and five.
+to suspend the operation of an act, intituled “An act to prohibit the importation of certain goods, wares and merchandise,” and to remit the penalties incurred under the same.
 
-Dec. 11, 1805
+Dec. 19, 1806.
 
 [Obsolete.]
 
-Additional sum appropriated for 1805.
+That the operation of the Operation of a former act suspended. Act of April 18, 1806, ch. 29. Operation of a former act suspended. Act of April 18, 1806, ch. 29.act, passed on the eighteenth day of April last, intituled “An act to prohibit the importation of certain goods, wares and merchandise,” be, and the same hereby is suspended until the first day of July next.
 
-That in addition to the sum heretofore appropriated for that object, the sum of two hundred and fifty thousand dollars be, and the same hereby is appropriated towards defraying the expenses of the navy of the United States, during the year one thousand eight hundred and five.
+Operation of a former act suspended.
 
-And be it further enacted, That the aforesaid sum shall be Out of what fund it is to be paid. paid, first, out of the monies accruing at the end of the year one thousand eight hundred and five, from the duties laid by the act, passed on the twenty-fifth day of March, one thousand eight hundred and four, intituled “An act further to protect the commerce and seamen of the 1804, ch. 46. United States against the Barbary powers;” and secondly, out of any monies in the treasury not otherwise appropriated.
+Act of April 18, 1806, ch. 29.
 
-Out of what fund it is to be paid.
+Operation of a former act suspended.
 
-1804, ch. 46.
+Act of April 18, 1806, ch. 29.
 
-Approved, December 11, 1805.
+And be it further enacted, That all penalties, fines and for forfeitures, Remission of certain penalties, &c.which may have been incurred by virtue of the provisions of the aforesaid act, be, and the same hereby are, respectively, remitted, on payment, by the parties, by whom such penalty, fine or forfeiture may have been incurred, of all costs which have accrued, or may accrue before notice of this act shall have been received by the attornies of the several districts of the United States.
+
+Remission of certain penalties, &c.
+
+And be it further enacted, That the President of the United Further suspension.States be, and he is hereby authorized further to suspend the operation of the aforesaid act, if in his judgment the public interest should require it: Provided, that such suspension shall not extend beyond the second Proviso.Monday in December next.
+
+Further suspension.
+
+Proviso.
+
+Approved, December 19, 1806.
