@@ -1,19 +1,19 @@
 ## An Act
 
-to amend an act, entitled “An act to provide for the payment of horses lost, or destroyed in the military service of the United States, approved January 18, 1837.”
+making an appropriation for the protection of the northern frontier of the United States.
 
-Oct. 14, 1837.
+Jan. 30, 1838.
 
-Act of Jan. 18, 1837, ch. 5.
+[Obsolete.]
 
-Horses, &c. turned over to the service of U. S. by order of a commanding officer, to be paid for.
+That the sum of six Appropriation. hundred and twenty-five thousand five hundred dollars shall be, and the same is hereby, appropriated, out of any unappropriated money in the 210TWENTY-FIFTH CONGRESS. Sess. II. Ch. 12. 1838. Treasury, to defray any expenses which have been or may be incurred in protecting the northern frontier of the United States, by calling out, under the direction of the President of the United States, any part of the militia or volunteers, according to the provisions of the Constitution and laws; which sum, if required, shall be expended under the direction Which sum, if required, shall be expended under the direction of the Secretary of War, conformably, &c. 1795, ch. 9. 1836, ch. 44. of the Secretary of War, conformably to the provisions of the act of Congress of January second, seventeen hundred and ninety-five; of the act of April fifth, eighteen hundred and thirty-two, making appropriations for the support of the army; and of the act of March nineteenth, eighteen hundred and thirty-six, providing for the payment of volunteers and militia corps in the service of the United States.
 
-Claims to be adjusted by the 3d Auditor, &c.
+Appropriation.
 
-This act and the act to which it is an amendment to extend to mules.
+Which sum, if required, shall be expended under the direction of the Secretary of War, conformably, &c.
 
-This act extended to cases where persons mentioned in former act have died in service, and his horse, &c.
+1795, ch. 9.
 
-That any person who has turned over to the service of the United States, his horse, saddle, bridle, or equipments, by the order of the commanding general, or other commanding officer, shall be paid the value thereof; That the claims provided for under this act shall be adjusted by the Third Auditor, under such rules as shall be prescribed by the Secretary of War, with the assent of the President. This act, and the act to which this is an amendment, shall extend to mules as well as to horses. Decisions under this act shall be recorded as they are required to be recorded by the act aforesaid, and payment shall be made as is required by that act. This act shall extend to cases where any person mentioned in the act of which 205TWENTY-FIFTH CONGRESS. Sess. I. Ch. 6, 7, 8. 1837. this is an amendment shall have died in the service, and his horse, saddle, bridle, or equipments, shall have been turned over to an officer, or other person, for the benefit of the United States, by order of the officer commanding, and not restored to the representative of the deceased or paid for by the United States.
+1836, ch. 44.
 
-Approved, October 14, 1837.
+Approved, January 30, 1838.
