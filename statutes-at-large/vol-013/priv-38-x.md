@@ -1,11 +1,11 @@
 ## An Act
 
-to indemnify the Owners of the British Schooner Glen.
+for the Relief of Charles M. Pott.
 
-Feb. 13, 1864.
+Dec. 22, 1864.
 
-That there be paid to theIndemnity to owners of British schooner Glen. owners of the British schooner “Glen,” out of any money in the treasury not otherwise appropriated, the sum of seventeen thousand one hundred and fifty dollars and sixty-six cents, the same being the amount awarded as an indemnification to the parties interested, by the district court of the United States of America for the southern district of New York, for costs, damages, and expenses, by reason of the illegal seizure of the said vessel and cargo as prize.
+That the Secretary of the InteriorPension to Charles M. Pott. be, and is hereby, required to place the name of Charles M. Pott, late of company K, one hundred and seventy-ninth P. M., on the pension roll, at the rate of eight dollars per month, from the date of his discharge, March seventh, eighteen hundred and sixty-three, for total disability sustained by the loss of an arm by accident while in the hospital detained for his pay after his discharge had been ordered.
 
-Indemnity to owners of British schooner Glen.
+Pension to Charles M. Pott.
 
-Approved, February 13, 1864.
+Approved, December 22, 1864.
