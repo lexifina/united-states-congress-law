@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of John H. Scranton and James M. Hunt.
+for the Relief of Thomas Crown.
 
-August 18, 1856.
+March 3, 1857.
 
-That the Secretary of the Treas-THIRTY-FOURTH CONGRESS. Sess. I. Ch. 139, 140, 141. 1856.469ury be,Payment to J. H. Scranton and J. M. Hunt, for mail services on Puget’s Sound. and lie is hereby authorized and directed to pay out of any money in the treasury not otherwise appropriated, to John II. Scranton and James M. Hunt, the sum of seven thousand three hundred and thirty-three dollars and thirty-three cents, for conveying the United States mail on Puget’s Sound, in the years one thousand eight hundred and fifty-four and one thousand eight hundred and fifty-five.
+That the Secretary of the Treasury be and he hereby is directed, out of any money in the treasury $3,500 to be paid to Thomas Crown in full.not otherwise appropriated, to pay to Thomas Crown the sum of three thousand and five hundred dollars, being in full for the sum to which he is entitled under a contract made by him on the sixteenth day of March, eighteen hundred and twenty-six, for the delivery of bricks to be used in the fortifications at Oak Island, at the mouth of Cape Fear River, in North Carolina.
 
-Payment to J. H. Scranton and J. M. Hunt, for mail services on Puget’s Sound.
+$3,500 to be paid to Thomas Crown in full.
 
-Approved, August 18, 1856.
+Approved, March 3, 1857.
