@@ -1,13 +1,21 @@
 ## Resolution
 
-authorizing the transportation of certain documents free of postage.
+declaring the manner in which the vessels composing the navy of the United States shall be named.
 
-March 18, 1818.
+March 3, 1819.
 
-Resolved by the Senate and House of Representatives of the United States of America, in Congress assembled,
+Resolved by the Senate and House of Representatives of the Unite d States of America, in Congress assembled,
 
-That the members of Congress, Members of Congress, &c. authorized to transmit the President's message of 14th March, 1818.the delegates from territories, the secretary of the Senate, and the clerk FIFTEENTH CONGRESS. Sess. I. Res. 8, 9, 10. 1818.475of the House of Representatives, be, and they are hereby authorized to transmit, free of postage, the message of the President of the United States, of the fourteenth day of March, one thousand eight hundred and eighteen, and the documents accompanying the same, printed by order of the Senate and by order of the House of Representatives, to any post office within the United States and the territories thereof.
+That all the ships of the navy Ships of the navy to be named by the Secretary, under direction of the President. First class after states. Second after rivers. Third after principal cities and towns. No two of the same name.of the United States, now building, or hereafter to be built, shall be named by the Secretary of the Navy, under the direction of the President of the United States, according to the following rule, to wit: Those of the first class shall be called after the states of this Union; those of the second class after the rivers; and those of the third class after the principal cities and towns; taking care that no two vessels in the navy shall bear the same name.
 
-Members of Congress, &c. authorized to transmit the President's message of 14th March, 1818.
+Ships of the navy to be named by the Secretary, under direction of the President.
 
-Approved, March 19, 1818.
+First class after states.
+
+Second after rivers.
+
+Third after principal cities and towns.
+
+No two of the same name.
+
+Approved, March 3, 1819.
