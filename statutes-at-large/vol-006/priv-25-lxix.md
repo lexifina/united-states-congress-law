@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Thomas Tyner, and others.
+for the relief of John H. Peaxe.
 
-April 20, 1838.
+March 2, 1839.
 
-That the Secretary of War pay to Thomas Tyner, Harry Pierson, John Walker, Morris Pierson, and Nathaniel Teal, the money withheld from them for work actually done on the CumberlandPayment for work on Cumberland road. road in Indiana, under a contract made for grading a section of said road, on the twenty-ninth of August, eighteen hundred and thirty-three, they not having forfeited said contract by their own act; the said money to be paid out of any money not otherwise appropriated.
+That the Secretary of the Treasury be, and he is hereby, authorized and directed to pay to John II. Pease, of Nantucket,Payment to him of one-half of a certain forfeiture. Massachusetts, out of any moneys in the treasury not otherwise appropriated, the sum of twenty-five dollars; being one-half the amount of a forfeiture incurred by him as master of. a coasting vessel between said Nantucket and New Bedford, in the month of April, one thousand eight hundred and thirty-six, which has been paid into the treasury.
 
-Payment for work on Cumberland road.
+Payment to him of one-half of a certain forfeiture.
 
-Approved, April 20, 1838.
+Approved, March 2, 1839.
