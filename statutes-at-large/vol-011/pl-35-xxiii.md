@@ -1,35 +1,15 @@
 ## An Act
 
-to incorporate Gonzaga College, in the City of Washington and District of Columbia.
+for the Punishment of the Crime of Forgery [of] or Counterfeiting Military Bounty-Land Warrants, Military Bounty-Land Certificates, Certificates of Location, Certificate of Purchase and Receivers’ Receipts.
 
-May 4, 1858.
+Feb. 5, 1859.
 
-That Burcard Villiger,Corporators. Charles H. Stonestreet, Daniel Lynch, Edward X. Hand, and Charles Jenkins, and their successors, be, and they are hereby, made a body politic and corporate forever, by the name of the President and Directors of GonzagaCorporate name. College, for purposes of charity and education; and by that name may sue and be sued, prosecute and defend; may have and use a common seal, and the same alter and renew at pleasure; may adopt rules,Objects and powers. regulations, and by-laws not repugnant to the constitution and laws of the United States, for properly conducting the affairs of said corporation; may take, receive, purchase, and hold estate, real, personal, and mixed, not exceeding in value the sum of two hundred thousand dollars at any one time, and may manage and dispose of the same at pleasure, and apply the same, or the proceeds of the sales thereof, to the uses and purposes of the said corporation, according to the rules and regulations which now are, or may hereafter be, established.
+That if any person or personsForging, or counterfeiting military bounty-land warrants, &c., or knowingly passing, &c. such forged warrants, made a felony. shall falsely make, alter, forge, or counterfeit, or cause or procure to be falsely made, altered, forged, or counterfeited, or willingly aid or assist in falsely making, altering, forging, or counterfeiting, any military bounty-land warrant, or military bounty-land warrant certificate, issued or purporting to have been issued by the Commissioner of Pensions under any act of Congress, or any certificate of location of any military bounty-land warrant, or any duplicate certificate of the location of any military bounty-land warrant, or military bounty-land warrant certificate, upon any of the lands of the United States, or any certificate of the purchase of any of the lands of the United States, or any duplicate certificate of the purchase of any of the lands of the United States, or any receipt for the purchase-money of any of the lands of the United States, or any duplicate receipt for the purchase-money of any lands of the United States, issued or purporting to have been issued by the register and receiver at any land-office of the United States, or by either of them; or if any person or persons shall pass, utter or publish as true any false, forged, or counterfeited military bounty-land warrant, military bounty-land warrant certificate, certificate of location, or duplicate certificate of location, certificate of purchase, duplicate certificate of purchase, receipt or duplicate receipt, for the purchase money of any of the lands of the United States, knowing the same to be false or forged, such person or persons so offending shall be deemedPenalty. and adjudged guilty of felony, and, being thereof duly convicted, shall be sentenced to be imprisoned and kept at hard labor for a period not less than three years nor more than ten years: Provided, nevertheless, ThatProviso. nothing herein contained shall be construed to deprive the courts of the several States of jurisdiction under the laws thereof over offences declared punishable by this law.
 
-Corporators.
+Forging, or counterfeiting military bounty-land warrants, &c., or knowingly passing, &c. such forged warrants, made a felony.
 
-Corporate name.
+Penalty.
 
-Objects and powers.
+Proviso.
 
-And be it further enacted, That the said corporation shall have and enjoy the power and faculty to confer and confirm upon such pupilsMay confer degrees. in the institution, or others, who, by their proficiency in learning or other meritorious distinctions, they shall think entitled to them, such degrees in the liberal arts and sciences as are usually granted in colleges.
-
-May confer degrees.
-
-And be it further enacted, That the president and directors ofAuthorities of Georgetown College may convey. Georgetown College be, and they are hereby, authorized and empowered to convey to the said president and directors of Gonzaga College and their successors forever, who are hereby authorized and empowered to receive the same, such lands and property, and such estate, real, personal, or mixed, as the said president and directors of Georgetown College may receive, or may have received, for the use or benefit of said president and directors of Gonzaga College.
-
-Authorities of Georgetown College may convey.
-
-And be it further enacted, That nothing in this act shall be soShall not issue notes, &c. as currency. construed as to authorize this said corporation to issue any note, token, device, scrip, or other evidence of debt, to be used as a currency.
-
-Shall not issue notes, &c. as currency.
-
-And be it further enacted, That each of the corporaters inCorporators individually liable. said corporation shall be held liable, in his individual capacity, for all the debts and liabilities of said corporation, however contracted or incurred, to be recovered by suit, as other debts or liabilities, before any court of competent jurisdiction.
-
-Corporators individually liable.
-
-And be it further enacted, That congress may at any timeCongress may alter, &c. this act. hereafter alter, amend, or repeal the foregoing act.
-
-Congress may alter, &c. this act.
-
-Approved, May 4, 1858.
+Approved, February 5, 1859.
