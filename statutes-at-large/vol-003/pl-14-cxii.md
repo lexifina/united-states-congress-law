@@ -1,11 +1,11 @@
 ## An Act
 
-making appropriations for repairing certain roads therein described.
+for the relief of certain officers.
 
-April 27, 1816.
+March 3, 1817.
 
-Repairs of certain roads.
+Relief of officers of Illinois territory.
 
-That the sum of ten thousand dollars be, and the same is hereby appropriated, and payable out of any moneys in the treasury not otherwise appropriated, for the purpose of repairing, and keeping in repair the road between Columbia, on Duck river, in the state of Tennessee, and Madisonville, in the state of Louisiana, by the Choctaw agency; and also the road between Fort Hawkins, in the state of Georgia, and Fort Stoddard, under the direction of the Secretary of War.
+That the paymaster general be authorized, and is hereby required, to pay the general staff (the volunteer aids excepted) of the governor of the Illinois territory, while in service in the year one thousand eight hundred and twelve; and that to each one be allowed the pay and emoluments of a major of infantry.
 
-Approved, April 27, 1816.
+Approved, March 3, 1817.
