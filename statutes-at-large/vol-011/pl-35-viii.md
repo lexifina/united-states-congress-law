@@ -1,17 +1,15 @@
 ## An Act
 
-to enable the President of the United States to fulfil the Stipulations contained in the third and sixth Articles of the Treaty between the United States and the King of Denmark of the eleventh April, eighteen hundred and fifty-seven, for the Discontinuance of the Sound Dues.
+to repeal an Act entitled “An Act authorizing the Secretary of the Treasury to change the Names of Vessels in certain Cases,” approved the fifth of March, one thousand eight hundred and fifty-six.
 
-March 4, 1858.
+Jan. 17, 1859.
 
-That the following sums be and the same are hereby appropriated out of any money in the treasury not otherwise appropriated, to enable the President of the United StatesAppropriation. to fulfil the stipulations contained in the third and sixth articles of thePost, pp. 719, 720. treaty between the United States and the King of Denmark, of the eleventh April, eighteen hundred and fifty-seven, viz:
+1856, ch. 4.
 
-Appropriation.
+Ante, p. 1.
 
-Post, pp. 719, 720.
+That the act entitled, “An actAct of 1856, ch. 4, repealed. authorizing the Secretary of the Treasury to change the names of vessels in certain cases,” approved fifth March, one thousand eight hundred and fifty-six, be, and the same is hereby, repealed.
 
-To carry out the stipulation contained in the third article of said treaty, three hundred and ninety-three thousand and eleven dollars.
+Act of 1856, ch. 4, repealed.
 
-To carry out the stipulation contained in the sixth article of said treaty, fifteen thousand seven hundred and twenty dollars and forty-four cents, or so much thereof as may be necessary to pay the interest provided for in said article.
-
-Approved, March 4, 1858.
+Approved, January 17, 1859.
