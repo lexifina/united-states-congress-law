@@ -1,11 +1,21 @@
 ## An Act
 
-authorizing the sale of sundry lots, the property of the United States, in the borough of Pittsburg.
+giving further time to complete the surveys and obtain the patents for lands located under Virginia resolution warrants.
 
-August 2, 1813.
+Feb. 22, 1815.
 
-The President to cause lots in the borough of Pittsburg to be sold.
+Act of March 3, 1807, ch. 31.
 
-That the President of the United States be, and he is hereby authorized, to cause to be sold certain lots of ground in the borough of Pittsburg, in the State of Pennsylvania, being the property of the United States, and the same on which fort Fayette now stands, the proceeds whereof are hereby appropriated, under the direction of the President, to the erection of arsenals, armories, and laboratories.
+Act of April 11, 1818, ch. 43.
 
-Approved, August 2, 1813.
+Act of Feb. 9, 1821, ch. 11.
+
+Act of March 1, 1823, ch. 38.
+
+Further time allowed to complete surveys, &c.
+
+That the officers and soldiers of the Virginia line on continental establishment, or their legal representatives, to whom land warrants have issued by virtue of any resolution of the legislature of Virginia, as a bounty for services, which by the laws of Virginia, passed prior to the cession of the north-western territory to the United States, entitled such officers or soldiers to bounty lands, and whose location of such warrants shall have been made prior to the twenty-third day of March, one thousand eight [hundred] and eleven, shall be allowed the further time of two years from the passing of this act to complete their surveys and obtain their patents for the land located as aforesaid: Provided, That surveys shall be made and patents granted on the aforesaid locations, under the same regulations, restrictions and provisions, in every respect, as were prescribed for the making of surveys Act of March 3, 1807, ch. 31.and granting of patents by the act, entitled “An act authorizing patents to issue for lands located and surveyed by virtue of certain ‘Virginia resolution warrants,’” passed on the third day of March, one thousand eight hundred and seven.
+
+Act of March 3, 1807, ch. 31.
+
+Approved, February 22, 1815.
