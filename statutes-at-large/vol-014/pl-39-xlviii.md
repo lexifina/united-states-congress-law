@@ -1,11 +1,15 @@
 ## An Act
 
-to provide that the “Soldier’s Individual Memorial” shall be carried through the Mails at the usual Rate of Printed Matter.
+concerning the Fire Department of Washington City.
 
-April 17, 1866.
+Feb. 18, 1867.
 
-The “Soldier’s individual memorial” to pass through the mails as printed matter.
+See Post, p. 544.
 
-That the ornamental records of the personal services of federal officers and soldiers, composed partly of written and partly of printed matter, but containing no private communications, and known as the “soldier’s individual memorial,” shall be allowed to pass through the mails upon the payment of the usual postage on printed matter.
+That the right to have, use, andThe city of Washington may use certain buildings and engine-houses for the purposes of the fire department during the pleasure of Congress.Proviso. occupy all the several buildings, with their appurtenances, known as the Union, Franklin, Columbia, and Anacostia Engine-houses, be, and is hereby, granted to the city of Washington, in the District of Columbia, said possession and occupation to continue so long as used for the purposes of the fire department and the pleasure of the Congress of the United States: Provided, That said use and occupancy of the Columbia Enginehouse shall not in any way interfere with the possession and occupancy by the Columbia Fire Company of the rooms now used as library rooms in said building.
 
-Approved, April 17, 1866.
+The city of Washington may use certain buildings and engine-houses for the purposes of the fire department during the pleasure of Congress.
+
+Proviso.
+
+Approved, February 18, 1867.
