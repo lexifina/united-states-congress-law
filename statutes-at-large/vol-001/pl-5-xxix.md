@@ -1,17 +1,13 @@
 ## An Act
 
-authorizing an expenditure, and making an appropriation for the reimbursement of monies advanced by the Consuls of the United States, in certain cases.
+to amend the act intituled “An act regulating the grants of land appropriated for military services, and for the Society of the United Brethren, for propagating the Gospel among the Heathen.”
 
-April 18, 1798.
+March 2, 1799.
 
-[Obsolete.]
+1796, ch. 46.
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,Secretary of State authorized to reimburse advances made by the consuls. That the Secretary of State be, and hereby is authorized, under the direction of the President of the United States, to reimburse such reasonable advances of money as have been made, or, during the present year, shall be made by the consuls of the United States, in making and supporting the claims of American citizens to captured property, before the tribunals of foreign countries; or for the relief of sick and destitute seamen in foreign countries, beyond the sum already allowed by law for that purpose.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That the fourth section of an act, intituled “An act regulating the grants of land appropriated for military services, and for the society of the United Brethren, for propagating the gospel among the Heathen,” be, and the same is hereby repealed.
 
-Secretary of State authorized to reimburse advances made by the consuls.
+And be it further enacted, That all the lands set apart by the first section of the above mentioned act, which shall remain unlocated on the first day of January, in the year one thousand eight hundred and two, shall be released from the said reservation, and shall be at the free disposition of the United States, in like manner as any other vacant territory of the United States. And that all warrants or claims for lands on account of military services, which shall not, before the day aforesaid, be registered and located, shall be for ever barred.
 
-And be it further enacted, That for the purposes aforesaid,$30,000 appropriated. there be, and hereby is appropriated, a sum not exceeding thirty thousand dollars, which shall be paid from any monies which may be in the treasury, not otherwise appropriated.
-
-$30,000 appropriated.
-
-Approved, April 18, 1798.
+Approved, March 2, 1799.
