@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of the Sureties of James T Miller, late Collector and Depositary at Wilmington, North Carolina.
+granting a Pension to Ann Hensley.
 
-June 8, 1872.
+March 3, 1873.
 
-That the sureties of James T.Sureties of James T. Miller released. Miller, late of Wilmington, North Carolina, upon his bonds as collector and public depositary at Wilmington, are hereby released and discharged from all liability on said bonds to the United States.
+That the Secretary of the Interior Pension to Ann Hensley.be, and he is hereby, authorized and directed to place upon the pension roll, subject to the provisions and limitations of the pension laws, the name of Ann Hensley, mother of William Hensley, late a sergeant of the first provisional regiment of Missouri volunteers, and pay her a pension at the rate of eight dollars per month, from the passage of this act.
 
-Sureties of James T. Miller released.
+Pension to Ann Hensley.
 
-Approved, June 8, 1872
+Approved, March 3, 1873.
