@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of William Gale.
+for the relief of Josiah Dillon, late assistant quartermaster of the army.
 
-March 3, 1843.
+June 17, 1844.
 
-That so much of the eighteenth section of the act entitled “An act to promote the progress of useful arts, and to repealRenewal of a patent for an improvement in the manufacture of silver spoons, &c., authorized. all acts and parts of acts heretofore made for that purpose,” passed the fourth day of July, one thousand eight hundred and thirty-six, as prohibits the extension of a patent after the expiration of the term for which it was originally issued, be, and the same is hereby, suspended, so far as shall be necessary to authorize the renewal of a patent to William Gale, of the city of New York, for his invention of what is denominated in his former letters patent “ a new and useful improvement in the manufacture of silver spoons and forks;” subject, however, to all other restrictions and conditions in said act contained.
+That the Secretary of War pay to Josiah Dillon, late assistant quartermaster-general, out of any money in the treasuryPayment of a suspended balance due him. not otherwise appropriated, the sum of one hundred and thirty-eight dollars and fifty cents, being the balance found to be due to said Dillon, on vouchers suspended for the want of form in the settlement of his accounts.
 
-Renewal of a patent for an improvement in the manufacture of silver spoons, &c., authorized.
+Payment of a suspended balance due him.
 
-Approved, March 3, 1843.
+Approved, June 17, 1844.
