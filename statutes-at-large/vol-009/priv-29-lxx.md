@@ -1,13 +1,13 @@
 ## An Act
 
-for the Relief of Amos Kendall.
+for the Relief of the Citizens of Beetown, in the Territory of Wisconsin.
 
-July 29, 1846.
+March 3, 1847.
 
-Account of Amos Kendall for counsel fees and other expenses to be audited and settled.
+Citizens of Beetown authorized to enter a certain quantity of land.
 
-That the first auditor and comptroller of the treasury be, and they are hereby, authorized and directed to settle the account of Amos Kendall, late Postmaster-General of the United States, for such counsel fees as said Amos Kendall has paid, or bound himself to pay, and ail other necessary and usual expenses incurred, and not repaid by the plaintiffs, by reason of the suit instituted against him by William B. Stokes and others, in the Circuit Court of the District of Columbia, and decided in his favor by the Supreme Court of the United States at January term, eighteen hundred and forty-five; and that the Secretary of the Treasury be, and he is hereby, authorized and directed to pay, out ofTo be paid the amount found to be due him. any moneys in the treasury not otherwise appropriated, whatever sums of money may be allowed to him by said accounting officers pursuant to the provisions of this act.
+That the citizens of the town of Beetown, in the Territory of Wisconsin, shall be entitled to enter, at the proper land office, the north-east quarter, and the north-east quarter of the south-east quarter, of section thirty, in township number four north, in range four west, in said Territory, at the minimum price, for the use and benefit of the occupants thereof, according Entry, how made.to their respective interests: Provided, that such entry may be made in the name of the corporate authorities of said town; and if said town shall not be incorporated, in the name of the district judge of the district in which such town is situated, in trust for the use and benefit of the citizens of said town, the execution of which trust as to the disposal of the lots in such town, and the proceeds of the sales thereof, to be conducted under such rules and regulations as may be prescribed by the Legislature of the Territory or State of Wisconsin.
 
-To be paid the amount found to be due him.
+Entry, how made.
 
-Approved, July 29, 1846.
+Approved, March 3, 1847.
