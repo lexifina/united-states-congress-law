@@ -1,13 +1,11 @@
 ## An Act
 
-for the relief of the administrator of Wharton Quarles, deceased.
+for the relief of Thomae Cushing.
 
-July 7, 1838.
+March 3, 1839.
 
-That the Secretary of the Treasury of the United StatesPayment of balance of a judgment for revolutionary services. be authorized to pay, out of any money in the treasury not otherwise appropriated, to the administrator of Wharton Quarles, deceased, late a lieutenant in the second Virginia state regiment in the revolutionary war, the sum of three hundred and forty-six dollars and sixty-six cents, the balance of a judgment obtained by the administrator of said Wharton Quarles in the courts of the state of Virginia, for half pay for revolutionary services; which said judgment was assumed by the United 1832, ch. 173.States, by the act of the fifth of July, eighteen hundred and thirty-two.
+That the Secretary of the Treasury be, and he is hereby, authorized to allow and cause to be paid to Thomas CushingAllowance of bounty to fishing schooner. as managing owner of the fishing schooner Commerce, of Boston, and to the crew thereof, to be divided and distributed to and among them as the law in such cases provides, the bounty allowed to vessels engaged in the cod-fishery, the said schooner being of the burden of sixty-five tons, and employed four months and fourteen days in such fishery, actually at sea, in the year eighteen hundred and thirty-five, and having taken five hundred and fifteen quintals of fish in that time: to be paid out of any money in the treasury not otherwise appropriated.
 
-Payment of balance of a judgment for revolutionary services.
+Allowance of bounty to fishing schooner.
 
-1832, ch. 173.
-
-Approved, July 7, 1838.
+Approved, March 3, 1839.
