@@ -1,33 +1,25 @@
 ## An Act
 
-to incorporate Providence Hospital of the City of Washington, District of Columbia.
+to amend an Act entitled “An Act to incorporate the Columbia Institution for the Instruction of the Deaf and Dumb and the Blind,” approved February sixteen, eighteen hundred and fifty-seven.
 
-April 8, 1864.
+Feb. 23, 1865.
 
-That Lucy Gwynn, TeresaProvidence hospital incorporated. Angela Costello, Sarah McDonald, Mary E. Spalding, and Mary Carroll, and their successors in office, are hereby made, declared, and constituted a corporation and body politic, in law and in fact, under the name andName. style of the directors of Providence Hospital, and by that name they shall be and are hereby made capable in law to sue and be sued, to plead and be impleaded, in any court within the county of Washington, in the District of Columbia; to have and use a common seal, and to alter orPowers. amend the same at pleasure; to have, purchase, receive, possess, and enjoy, any estate in lands, tenements, annuities, goods, chattels, mane vs, or effects, and to grant, devise, or dispose of the same in such manner as they may deem most for the interest of the hospital: Provided, That the 44THIRTY-EIGHTH CONGRESS. Sess. I. Ch. 51. 1864.Real estate not to exceed, &c.real estate held by said corporation shall not exceed in value the sum of one hundred and fifty thousand dollars.
+1857, ch. 46.
 
-Providence hospital incorporated.
+Vol. xi. p. 161.
 
-Name.
+That so much of said act as Teaching the blind not required. Change of corporate name.requires the teaching of the blind in said institution be, and the same is hereby, repealed, and the corporate name and style thereof shall here after be “The Columbia Institution for the instruction of the Deaf and Dumb.”
 
-Powers.
+Teaching the blind not required.
 
-Real estate not to exceed, &c.
+Change of corporate name.
 
-Officers of corporation.
+Indigent blind, where to be educated.
 
-And be it further enacted, That the said corporation and body politic shall have full power to appoint from their own body a president and such other officers as they may deem necessary for the purposes of Vacancies.their creation; and in ease of the death, resignation, or refusal to serve, of any of their number, the remaining members shall elect and appoint other persons in lieu of those whose places may have been vacated; and the Powers.said corporation shall have full power and all the rights of opening and keeping a hospital in the city of Washington for the care of such sick and invalid persons as may place themselves under the treatment and care of the said corporation.
+And be it further enacted, That the Secretary of the Interior be, and he is hereby, authorized to cause all indigent blind children who are now, or may hereafter become entitled, under the law as it now exists, to instruction in said institution, to be instructed in some institution for the education of the blind, in Maryland, or some other state, at a cost not greater for each pupil than is, or may be for the time being, paid by such state, and to cause the same to be paid out of the treasury of the United States.
 
-Vacancies.
+When act to take effect.
 
-Powers.
+And be it further enacted, That this act shall take effect from and after the thirtieth day of June, eighteen hundred and sixty-five.
 
-And be it further enacted, That the said corporation shall also By-laws.have and enjoy full power and authority to make such by-laws, rules, and regulations, as may be necessary for the general accomplishment of the Proviso.objects of said hospital: Provided, That they be not inconsistent with the laws in force in the District of Columbia: And provided, further, That this Act may be altered, &c.act shall be liable to be amended, altered, or repealed, at the pleasure of Congress.
-
-By-laws.
-
-Proviso.
-
-Act may be altered, &c.
-
-Approved, April 8, 1864.
+Approved, February 23, 1865.
