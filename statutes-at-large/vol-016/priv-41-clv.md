@@ -1,11 +1,17 @@
 ## An Act
 
-for the Relief of George W. Tarleton.
+increasing the Pension of Isabella Fogg.
 
-June 23, 1870.
+March 3, 1871.
 
-That the Secretary of the TreasuryPayment to George W. Tarleton. be, and he hereby is, directed to pay to George W. Tarleton the sum of four hundred and fourteen dollars and forty-five cents out of any moneys in the treasury not otherwise appropriated, that being the sum paid under order of the district court of the northern district of New York to the United States depositary at Buffalo, as the distributive share of the United States in the proceeds of the sale of said Tarleton’s property made under a judgment of forfeiture pronounced by said court, which judgment was subsequently vacated.
+That the Secretary of the InteriorPension of Mrs. Isabella Fogg increased.1866, ch. 51.1867, ch. 128.Vol. xiv. pp. 581, 630. be, and he is hereby, authorized and directed to increase the pension now paid to Mrs. Isabella Fogg, by virtue of a special act approved February twenty-eighth, eighteen hundred and sixty-seven, to thirty dollars per month, and to pay her the said sum of thirty dollars per month from and after the passage of this act.
 
-Payment to George W. Tarleton.
+Pension of Mrs. Isabella Fogg increased.
 
-Approved, June 23, 1870.
+1866, ch. 51.
+
+1867, ch. 128.
+
+Vol. xiv. pp. 581, 630.
+
+Approved, March 3, 1871.
