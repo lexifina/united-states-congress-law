@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Thomas Buford.
+for the relief of the legal representative of Thomas Holiday, deceased.
 
-March 3, 1835.
+June 14, 1836.
 
-To be paid for advances to militia-men.That the sum of seven hundred and sixty-five dollars and sixty-five cents be paid to Thomas Buford, out of any money in the treasury not otherwise appropriated, to reimburse him for advances to that amount made by him to several American militia-men, to furnish themselves with provisions and clothes upon their way to their homes, after having been released from captivity by the enemy during the late war.
+That the Secretary of the Treasury pay, out of any money in the treasury not otherwise appropriated, to the legal representativePayment for money expended in the public service. of Thomas Haliday, deceased, the sum of sixty-two dollars and thirty-five cents, for that amount expended in the public service, under an order from the commandant of the marine corps in Washing-ton, in looking after public property stolen from the marine quarter-master in the year eighteen hundred and fourteen, and while attending court, under a like order, on the trial of a person apprehended for secreting said property.
 
-To be paid for advances to militia-men.
+Payment for money expended in the public service.
 
-Approved, March 3, 1835.
+Approved, June 14, 1836.
