@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Captain John Burnham.
+for the relief of Lieutenant George D. Ramsay, of the Army of the United States.
 
-May 31, 1832.
+March 2, 1833.
 
-That the sum of two hundred and sixty-seven dollars and fifty-seven cents be allowed and paid to Captain John Burnham,Payment to him. or his legal representatives, out of any money in the treasury not otherwise appropriated.
+That the pay department be directed to refund Certain payments to be refunded. to Lieutenant George D. Ramsay, one hundred and twenty dollars and eighty-one cents; which sum appears to have been charged to said Ramsay’s account by the treasury department, and deducted out of his pay as lieutenant for an alleged omission of duty in turning over to the fifth regiment of infantry certain military convicts, with the papers and orders relating to the same.
 
-Payment to him.
+Certain payments to be refunded.
 
-Approved, May 31, 1832.
+Approved, March 2, 1833.
