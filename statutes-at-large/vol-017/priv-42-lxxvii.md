@@ -1,11 +1,11 @@
 ## An Act
 
-to pay William P. Preston the Sum therein mentioned.
+granting a Pension to Susan Schofield.
 
-April 1, 1872.
+Jan. 28, 1873.
 
-That there be paid out of thePayment to William P. Preston. Treasury of the United States, to William P. Preston, the sum of fourteen hundred and thirty-seven dollars and ninety-three cents, the same being for his expenses in contesting the seat of J. M. Harris, of Maryland, in the thirty-sixth Congress.
+Pension to Susan Schofield.
 
-Payment to William P. Preston.
+That the Secretary of the Interior be, and he is hereby, authorized and directed to place upon the pension roll, subject to the provisions and limitations of the pension laws, the name of Susan Schofield, widow of Alfred F. Schofield, late a first lieutenant in the third regiment of Kentucky cavalry volunteers, in lieu of the pension now received by her, and to take effect from the passage of this act.
 
-Approved, April 1, 1872.
+Approved, January 28, 1873.
