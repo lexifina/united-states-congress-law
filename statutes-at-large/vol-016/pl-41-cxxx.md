@@ -1,11 +1,23 @@
 ## An Act
 
-to regulate the Salaries of chief Justices and associate Justices in the Territories.
+to create Ports of Delivery at Eureka and Wilmington, in California, and provide for Appointment of Deputy Collector of Vallejo, California, and to abolish the Office of Surveyor of said Port.
 
-June 17, 1870.
+March 3, 1871.
 
-Salaries of chief justices and associates in the Territories established. See Post, p. 813.
+Eureka and Wilmington, in California, made ports of delivery.
 
-That from and after the passage of this act the salaries of the chief justices and associate justices of the Territories of New Mexico, Washington, Wyoming, Arizona, Colorado, Montana, Idaho, Dakota, and Utah, shall be three thousand dollars each per annum.
+Deputy collector, duties, pay, &c.
 
-Approved, June 17, 1870.
+That Eureka, in the county of Humboldt, and Wilmington, in the county of Los Angeles, State of California, shall be, and are hereby, respectively, constituted ports of delivery, within the collection district of San Francisco; and there may be appointed a deputy collector of customs for each of said ports, who shall perform the duties of such office and receive the compensation of one thousand five hundred dollars per annum as salary.
+
+That any vessel of one hundred tons, or over, coming from orCertain vessels may proceed directly, &c. going to sea, may proceed directly to or from Eureka or Wilmington, and report, through the deputy collector of said port, to the collector of customs at San Francisco.
+
+Certain vessels may proceed directly, &c.
+
+That the office of surveyor of customs, created by act of CongressOffice of surveyor of customs at Vallejo abolished.Deputy collector authorized. July one, eighteen hundred and seventy, for the port of Vallejo, in California, is abolished, and in lieu of such surveyor of customs a deputy collector of customs is hereby authorized to perform the same services and receive the same rate of compensation as is provided in this act for the deputy collector at the port of Eureka or the port of Wilmington.
+
+Office of surveyor of customs at Vallejo abolished.
+
+Deputy collector authorized.
+
+Approved, March 3, 1871.
