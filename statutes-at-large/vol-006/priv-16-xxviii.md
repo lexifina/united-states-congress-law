@@ -1,13 +1,11 @@
 ## An Act
 
-for the relief of Joseph McNiel.
+for the relief of Jacob B. Gilbert.
 
-March 2, 1821.
+Feb. 17, 1836.
 
-That there be paid to Joseph NcNiel, or his legalTo be paid for injuries sustain- representative, out of any money in the treasury not otherwise appro- 260 SIXTEENTH CONGRESS. Sess. II. Ch. 29, 30, 31. 1821. ed during the invasion of New Orleans by the British.priated, the sum of seven hundred dollars, in full for his claim for injuries sustained during the invasion of New Orleans by the British, in the years eighteen hundred and fourteen—fifteen.
+That the Secretary of the Treasury pay to Jacob B. Gilbert, out of any money in the treasury not otherwise appropriated,Payment for a house destroyed. the sum of six hundred dollars, being the value of a house destroyed by the enemy during the late war, on the Niagara frontier, which belonged to the said Jacob B. Gilbert, and at the time of its destruction, was used as a place of military deposit.
 
-To be paid for injuries sustain-
+Payment for a house destroyed.
 
-ed during the invasion of New Orleans by the British.
-
-Approved, March 2, 1821.
+Approved, February 17, 1836.
