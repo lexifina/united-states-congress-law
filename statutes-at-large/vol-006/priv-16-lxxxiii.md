@@ -1,13 +1,11 @@
 ## An Act
 
-for the relief of Silas Fisher, a Choctaw Indian.
+granting an increase of pension to Empson Hamilton.
 
-May 28, 1836.
+March 3, 1837.
 
-That the location of the reservation secured to Silas Fisher, by the second article of supplement to the treaty of DancingLocation of reservation confirmed. Rabbit creek, concluded with the Choctaw Indians, on the twenty-eighth day of September, eighteen hundred and thirty, and recognised by the act of Congress, of the thirteenth of February, eighteen hundredAct of Feb. 13, 1835, ch. 20. and thirty-five, which has been located on the north half of section fifteen, and the south half of section ten, township twenty-four, range eight west of the north-western district of the state of Mississippi, be, and the same is hereby confirmed, and a patent may issue, as in other cases, agreeably to said treaty.
+That there be paid to Empson Hamilton, an in-valid pensioner, an increase of pension of one dollar per month, to bePension to be increased. paid out of the privateer pension fund, and to commence from the time that he was placed upon the list of pensioners, payable out of said fund.
 
-Location of reservation confirmed.
+Pension to be increased.
 
-Act of Feb. 13, 1835, ch. 20.
-
-Approved, May 28, 1836.
+Approved, March 3, 1837.
