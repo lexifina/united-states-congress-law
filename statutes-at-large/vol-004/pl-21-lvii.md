@@ -1,0 +1,17 @@
+## An Act
+
+providing for ceding to the state of South Carolina the jurisdiction over, and the title to, a certain tract of land, called Mount Dearborn, in the said state.
+
+March 3, 1829.
+
+United States commissionerto
+
+That the Secretary of War TWENTIETH CONGRESS. Sess. II. Ch. 65. 1829. 365 be, and he is hereby, authorized and required to appoint a commissioner,be appointed to assess, with S. Carolina commissioner, the value of Mount Dearborn, &c. to meet such commissioner as may be appointed on the part of the state of South Carolina, to assess the value of a tract of land on the Catawba river, at or near Rocky Mount, (and commonly known as Mount Dearborn,) or so much thereof as in the opinion of the superintendent of public works in South Carolina may be important or necessary for the completion or preservation of the public works of said state: And if said commissioners shall disagree as to the value of said land, they are hereby authorized to choose, jointly, a third commissioner, the assessment and valuation of any two of whom, when certified under their hands and seals, shall be conclusive.
+
+be appointed to assess, with S. Carolina commissioner, the value of Mount Dearborn, &c.
+
+And be it further enacted, That so soon as the state of SouthSouth Carolina to pay the valuation, and the land to be retroceded to her. Carolina shall pay into the treasury of the United States the amount of such valuation, the Secretary of War be, and he is hereby, directed to convey to the state of South Carolina, all the right and title of the United States in or to said land so assessed: and from and after the execution of said conveyance, the jurisdiction of the United States over the soil so conveyed, be, and the same is hereby, retroceded to the state of South Carolina.
+
+South Carolina to pay the valuation, and the land to be retroceded to her.
+
+Approved, March 3, 1829.
