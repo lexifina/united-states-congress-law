@@ -1,13 +1,19 @@
 ## An Act
 
-for the Relief of Edna Hickman, Wife of Alexander D. Peck.
+granting a Half Section of Land for the Use of Schools within fractional Township Nineteen south, of Range Eighteen west, County of Lowndes, State of Mississippi.
 
-June 28, 1848.
+March 2, 1849.
 
-Title to two arpens of land in Louisiana confirmed to Edna Hickman.
+School commissioners within fractional township 19 south, of range 18 west, to select one half section of land.
 
-That the title to two tracts of land, ten arpens front by forty deep, each, in all amounting to eight hundred acres, situated on the Bayou Bartholomew, in the parish of Morehouse, State of Louisiana, being a part of a Spanish grant to Baron de Bastrop, of date first June, seventeen hundred and ninety-seven, be, and the same is hereby, confirmed to Edna Hickman: Proviso.Provided, That this act shall not be so construed as in any manner to confirm any part of said de Bastrop grant, save the two tracts, or to affect the rights of third persons in said two tracts hereby confirmed.
+That the school commissioners, or other authority, having official cognizance over school lands within fractional township nineteen south, of range eighteen west, State of Mississippi, be, and they are hereby, authorized to select by legal subdivisions, from any of the public lands within the said State not otherwise appropriated, a quantity of land not exceeding one half section, for the use and support of schools within the said fractional township.
+
+How lands so selected shall be held.And be it further enacted, That when the lands hereby authorized to be selected shall have been approved by the Secretary of the Treasury, they shall be held by the inhabitants of the township herein designated by the same tenure, and upon the same terms, for the support of schools in the said township, as if they had been selected under the provisions of the general school law of the twentieth of May, Proviso.one thousand eight hundred and twenty-six: Provided, nevertheless, That the said commissioners, or other authority mentioned in the first section of this act, shall not be authorized, by any thing herein contained, to select lands out of the land district in which said fractional township is situated, if there be land within said district applicable to 1826, ch. 83.school purposes under the provisions of the act of May twentieth, eighteen hundred and twenty-six.
+
+How lands so selected shall be held.
 
 Proviso.
 
-Approved, June 28, 1848.
+1826, ch. 83.
+
+Approved, March 2, 1849.
