@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of the legal representatives of Henry Fisher, deceased.
+for the relief of Cornelius Taylor.
 
-July 7, 1838.
+March 3, 1839.
 
-That the proper accounting officers of the treasury be,Account to be settled, and allowance made. and they are hereby, authorized and required to settle the account of the legal representatives of Henry Fisher, late of Delaware, deceased, and to allow and pay them the sum of one thousand nine hundred and ninety-five dollars and eleven cents; to be paid out of any money in the treasury not otherwise appropriated.
+That the Postmaster General be, and he is hereby, authorized to settle the claim of Cornelius Taylor, for extraordinary expenseClaim for carrying the mail to be settled and paid. incurred in carrying the mail between St. Augustine and Jacksonville, and St. Augustine and San Pablo, caused by the war with the Indians; ‘and that he pay the said Taylor such amount as he is equitably entitled to, out of the funds of the Department; which amount is hereby appropriated for that object.
 
-Account to be settled, and allowance made.
+Claim for carrying the mail to be settled and paid.
 
-Approved, July 7, 1838.
+Approved, March 3, 1839.
