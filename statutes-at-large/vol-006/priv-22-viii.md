@@ -1,13 +1,15 @@
 ## An Act
 
-for the relief of Dixon Spears.
+for the relief of Matthew Flournoy, and R. J. Ward of the state of Mississippi.
 
-Jan. 19, 1832.
+Jan. 28, 1833.
 
-That Dixon Spears, of the county of Laurence, Authorized to surrender a section certificate, &c.in the state of Alabama, be, and he is hereby authorized, to surrender to the Register and Receiver of the Land Office at Huntsville, in said state of Alabama, the certificate heretofore issued to him, for the west half of the north-east quarter of section twenty-three, township six, and range eight, west of the meridian of Huntsville, which was purchased by him through mistake; and said Dixon Spears on filing his relinquishment to all right and title thereto, is authorized to enter in the said Land Office at Huntsville, the east half of the north-east quarter, in the township and range aforesaid, and in payment therefor, shall be credited with the amount of money which was paid for the tract first named: Proviso.Provided, The said half quarter section shall remain unsold until application to purchase be made by said Spears, and in the event that it shall have been sold before such application, then said Dixon Spears shall be entitled to a certificate from the Register and Receiver, stating the amount which has been by him so paid by mistake, which shall be received in payment for any land of the United States, which may hereafter be offered for sale.
+That section number eleven, in township number fourteen, and range eight, west, in the state of Mississippi, be, and the Exchange of reservation, for schools. same is hereby, reserved from sale, and appropriated for the use of schools in the said township, in lieu of section number sixteen, in that township; and the section number eleven shall be taken and held in all respects, and for the same purposes, as section number sixteen would have been held and taken, if this act had not been passed: Provided,Proviso. That the Secretary of the Treasury shall first be satisfied, that the majority of the inhabitants of said township, desire said exchange.
 
-Authorized to surrender a section certificate, &c.
+Exchange of reservation, for schools.
 
 Proviso.
 
-Approved, January 19, 1832.
+And be it further enacted, That the said sixteenth section shall be liable to be sold in the same manner as section number eleven would have been, if this act had not been passed.
+
+Approved, January 28, 1833.
