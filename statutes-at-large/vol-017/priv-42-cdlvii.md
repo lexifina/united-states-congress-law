@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Elbridge Gerry.
+to authorize the Secretary of the Treasury to settle the Account of Henry Warren, late Depositary at Oregon City, Oregon.
 
-June 10, 1872.
+March 3, 1873.
 
-That there be, and is hereby,Payment to Elbridge Gerry. appropriated, out of any moneys in the treasury of the United States not otherwise appropriated, the sum of thirteen thousand and two hundred dollars, to be paid by the Secretary of the Treasury to Elbridge Gerry, in full compensation for valuable services rendered the government in eighteen hundred and sixty-four, and for all claims for Indian depredations up to the date of the passage of this act.
+That the Secretary of the Treasury Credit to be allowed Henry Warren in settlement of account.be, and hereby is, directed to credit Henry Warren, late United States depositary at Oregon City, Oregon, with two thousand dollars, in settlement of his account for money paid Horace C. Gilsen, secretary of Idaho Territory, on the twenty-eighth of February, eighteen hundred and sixty-six, and that the said sum be charged against said Gilsen.
 
-Payment to Elbridge Gerry.
+Credit to be allowed Henry Warren in settlement of account.
 
-Approved, June 10, 1872.
+Approved, March 3, 1873.
