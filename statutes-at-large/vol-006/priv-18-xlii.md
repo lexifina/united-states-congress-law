@@ -1,13 +1,11 @@
 ## An Act
 
-for the relief of Barbara Paulas.
+for the relief of Sarah Shillito.
 
-April 22, 1824.
+March 3, 1825.
 
-That there shall be paid to Barbara Paulas, motherPayment to Barbara Paulas, mother of John Zeabold, seaman on board U. S. sloop of war Wasp.Act of April 20, 1816, ch. 65. and heir at law of John Zeabold, late a seaman on board the United States’ sloop of war Wasp, the amount of gratuity, and prize money, to which she was entitled, by an act passed on the twentieth day of April, eighteen hundred and sixteen, entitled “An act respecting the late officers and crew of the sloop of war Wasp,” in the same manner as if she had made application therefor within the time limited by said act; and that the same shall be paid out of the navy pension fund, of which, by the provision of said act, it has become apart; the limitation, as to the time within which application was required to be made, contained in said act, to the contrary notwithstanding.
+That the Secretary of the Treasury pay to Sarah Shillito, out of any moneys in the treasury not otherwise appropriated,$350 to be paid to her for the destruction of her house while occupied by U. S. troops. the sum of three hundred and fifty dollars for a house destroyed in the summer of one thousand eight hundred and thirteen, while in the occupation of the United States’ troops; deducting, however, from the above sum, the amount that has been paid for the rent of said house, by any officer of the army of the United States.
 
-Payment to Barbara Paulas, mother of John Zeabold, seaman on board U. S. sloop of war Wasp.
+$350 to be paid to her for the destruction of her house while occupied by U. S. troops.
 
-Act of April 20, 1816, ch. 65.
-
-Approved, April 22, 1824.
+Approved, March 3, 1825.
