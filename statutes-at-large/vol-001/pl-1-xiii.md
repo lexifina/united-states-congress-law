@@ -1,13 +1,21 @@
 ## An Act
 
-to continue in force an act passed at the last session of Congress, entituled “An act to regulate processes in the Courts of the United States.”
+to explain and amend an act intituled “An act making further provision for the payment of the debts of the United States.”
 
-May 26, 1790.
+March 2, 1791.
 
-Be it enacted by the Senate and House of Representatives of the[Expired.] United States of America in Congress assembled, That the act, entituledAct of Sept. 29, 1789, ch. 21. “An act to regulate processes in the courts of the United States,” passed on the twenty-ninth day of September last, shall be, and the same is hereby continued in force until the end of the next session of Congress, and no longer.
+Duty laid on bar lead extended to manufactures of lead.
 
-[Expired.]
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That the duty of one cent per pound, laid by the act “making further provision 1790, ch. 39.for the payment of the debts of the United States,” on barr and other lead, shall be deemed and taken to extend to all manufactures wholly of lead, or in which lead is the chief article, which shall hereafter be brought into the United States, from any foreign port or place.
 
-Act of Sept. 29, 1789, ch. 21.
+1790, ch. 39.
 
-Approved, May 26, 1790.
+Duty laid on chintzes, &c. extended to manufactures of coloured linen or cotton.
+
+And be it further enacted, That the duty of seven and a half per cent, ad valorem, laid by the act aforesaid on chintzes and coloured calicoes, shall be deemed and taken to extend to all printed, stained, and coloured goods, or manufactures of cotton, or of linen, or of both, which hereafter shall be brought into the United States from any foreign port or place.
+
+1790, ch. 39.
+
+Provided always, That nothing in this act shall in any wise affect the true construction or meaning of the act aforesaid in relation to any of the above described articles brought into the United States before the passing of this act.
+
+Approved, March 2, 1791.
