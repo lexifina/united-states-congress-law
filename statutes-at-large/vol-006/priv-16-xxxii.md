@@ -1,13 +1,11 @@
 ## An Act
 
-for the relief of the legal representatives of John O’Connor, deceased.
+for the relief of Joel Sartain.
 
-April 5, 1820.
+Feb. 17, 1836.
 
-That the legal representatives of John O’Connor, deceased, be, and they are hereby, confirmed in their title to a tract of land situated on Buffaloe Creek, in the state of Mississippi, containingLand title con firmed. eight hundred arpens, granted by the Spanish government to William Conway, by patent, dated the fourteenth day of June, in the year of our Lord one thousand seven hundred and eighty-seven, and conveyed to John O’Connor, by the said Conway, on the twenty-sixth day of January, one thousand seven hundred and ninety-seven: Provided, ThatProviso. nothing in this act contained shall affect the claim or claims of any other person or persons to the said land, or any part thereof, derived from the United States, or any other source whatever.
+That the Secretary of the Treasury be directed Payment for a horse lost.to pay, out of any money in the treasury not otherwise appropriated, the sum of fifty-five dollars to Joel Sartain, the value of his horse lost in the military service of the United States.
 
-Land title con firmed.
+Payment for a horse lost.
 
-Proviso.
-
-Approved, April 5, 1820.
+Approved, February 17, 1836.
