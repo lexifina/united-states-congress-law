@@ -1,57 +1,25 @@
 ## An Act
 
-for establishing Trading Houses with the Indian Tribes.
+to provide for mitigating or remitting the Forfeitures, Penalties and Disabilities accruing in certain cases therein mentioned.(a)(a) The remission of a forfeiture or penalty by the Secretary of the Treasury, accruing under the revenue laws, under the remission act of March 3, 1797, before the final judgment, and until the actual payment over to the collector for distribution of the money arising from such forfeiture, extends to the shares of the forfeiture or penalty to which the officers of the customs are entitled, as well as to the interests of the United States. United States v. Morris, 10 Wheat. 246; 6 Cond. Rep. 90. United States v. Lancaster, 4 Wash. C. C. R. 64. M‘Lane v. The United States, 6 Peters, 404.
 
-April 18, 1796.
+March 3, 1797.
 
-Act of March 30, 1792.
+[Obsolete.]
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That it shall President to establish trading houses,be lawful for the President of the United States, to establish trading houses at such posts and places on the western and southern frontiers, or in the Indian country, as he shall judge most convenient for the purpose 1806, ch. 48.of carrying on a liberal trade with the several Indian nations, within the limits of the United States.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That whenever any person or persons, who shall have incurred any fine, penalty, forfeiture or disability, or shall have been interested in any vessel, goods, wares or merchandise, which shall have been subject to any seizure, forfeiture, or disability, by force of any present or future law of the United States, for the laying, levying or collecting any duties or taxes, or by force of any present or future act, concerning the registering and recording of ships or vessels, or any act concerning the enrolling and licensing ships or vessels employed in the coasting trade or fisheries, and for regulating the same, shall prefer his petition to the judge of the district, in which such fine, penalty, forfeiture, or disability shall have accrued, truly and particularly setting forth the circumstances of his case; and shall pray, that the same may be mitigated or remitted, the said judge shall inquire, in a summary manner into the circumstances of the case; first, causing reasonable notice to be given to the person or persons claiming such fine, penalty, or forfeiture, and to the attorney of the United States, for such district, that each may have an opportunity of showing cause against the mitigation or remission thereof; and shall cause the facts which shall appear upon such inquiry, to be stated and annexed to the petition, and direct their transmission to the Secretary of the Treasury of the United States, who shall thereupon, have power to mitigate or remit such fine, forfeiture, or penalty, or remove such disability, or any part thereof, if, in his opinion, the same shall have been incurred without wilful negligence, or any intention of fraud in the person or persons incurring the same; and to direct the prosecution, if any shall have been instituted for the recovery thereof, to cease and be 1814, ch. 14.discontinued, upon such terms or conditions as he may deem reasonable and just.
 
-President to establish trading houses,
+1814, ch. 14.
 
-1806, ch. 48.
+Courts of the states have the same power as district courts.
 
-and appoint agents for them,
+And be it further enacted, That the judicial courts of the several states, to whom, by any of the said acts, a jurisdiction is given, shall and may exercise all and every power in the cases cognizable before them, for the purpose of obtaining a mitigation, or remission of any fine, penalty or forfeiture, which may be exercised by the judges of the district courts, in cases depending before them.
 
-And be it further enacted, That the President be authorized to appoint an agent for each trading house established, whose duty it shall be, to receive, and dispose of, in trade, with the Indian nations their duties,afore-mentioned, such goods as he shall be directed by the President of the United States to receive and dispose of, as aforesaid, according to the rules and orders which the President shall prescribe; and every such and oath.agent shall take an oath or affirmation, faithfully to execute the trust committed to him; and that he will not, directly or indirectly, be concerned or interested in any trade, commerce or barter, with any Indian To give bond.or Indians whatever, but on the public account; and shall also give bond, with sufficient security, in such sum as the President of the United States shall direct, truly and honestly to account for all the money, goods and other property whatever, which shall come into his hands, or for which, in good faith, he ought so to account, and to perform all the duties required of him by this act: And his accounts shall be made up half yearly, and transmitted to the Secretary of the Treasury of the United States.
+Rights of individuals not to be affected in cases where a prosecution shall have been commenced or information given.
 
-their duties,
+Provided always, and be it further enacted, That nothing herein contained, shall be construed to affect the right or claim of any person, to that part of any fine, penalty, or forfeiture, incurred by the breach of any of the laws aforesaid, which such person shall, or may be entitled to, by virtue of the said laws in cases where a prosecution has been commenced, or information has been given, before the passing of FOURTH CONGRESS. Sess. II. Ch. 14, 15, 16. 1797.507this act, or any other act relative to the mitigation or remission of such fines, penalties, or forfeitures; the amount of which right and claim shall be assessed and valued by the proper judge, or court, in a summary manner.
 
-and oath.
+And be it further enacted, That this act shall continue inLimitation. Repealed 1800, ch. 6. force for the term of two years, and from thence to the end of the next session of Congress, and no longer.
 
-To give bond.
+Limitation. Repealed 1800, ch. 6.
 
-Agents, clerks, &c. not to carry on trade but on account of the United States, nor take other emolument than such as is provided by this act.
-
-And be it further enacted, That the agents, their clerks, or other persons employed by them, shall not be, directly or indirectly, concerned or interested in carrying on the business of trade or commerce, on their own, or any other than the public account, or take, or apply to his or their own use, any emolument or gain for negotiating or transacting any business or trade, during their agency or employment, other than is provided by this act. And if any such person shall offend FOURTH CONGRESS. Sess. I. Ch. 14. 1796.453against any of the prohibitions aforesaid, he or they shall be deemedPenalty. guilty of a misdemeanor, and shall, upon conviction thereof, forfeit, to the United States, a sum not exceeding one thousand dollars, and shall be removed from such agency or employment, and forever thereafter beHalf of the penalty to be for the use of the informer, if he is not a public prosecutor. incapable of holding any office under the United States: Provided, That if any other person, than a public prosecutor, shall give information of any such offence, upon which a prosecution and conviction shall be had, one half the aforesaid penalty, when received, shall be for the use of the person giving such information.
-
-Penalty.
-
-Half of the penalty to be for the use of the informer, if he is not a public prosecutor.
-
-And be it further enacted, That the prices of the goodsPrices of goods how to be regulated. supplied to, and to be paid for by the Indians, shall be regulated in such manner, that the capital stock furnished by the United States may not be diminished.
-
-Prices of goods how to be regulated.
-
-Be it further enacted, That during the continuance ofPay and allowance to agents and clerks. this act, the President of the United States be, and he is hereby authorized to draw annually from the treasury of the United States, a sum not exceeding eight thousand dollars, to be applied, under his direction, for the purpose of paying the agents and clerks; which agents shall be allowed to draw out of the public supplies, two rations each, and each clerk one ration per day.
-
-Pay and allowance to agents and clerks.
-
-And be it further enacted, That one hundred and fiftyAppropriation for the trade with the Indians. thousand dollars, exclusive of the allowances to agents and clerks, be and they are hereby appropriated for the purpose of carrying on trade and intercourse with the Indian nations, in the manner aforementioned, to be paid out of any monies unappropriated in the treasury of the United States.
-
-Appropriation for the trade with the Indians.
-
-And be it further enacted, That if any agent or agents, theirPenalty of agents, clerks, &c. purchasing certain articles from the Indians. clerks, or other persons employed by them, shall purchase, or receive of any Indian, in the way of trade or barter, a gun or other article commonly used in hunting; any instrument of husbandry, or cooking utensil, of the kind usually obtained by Indians in their intercourse with white people; any article of clothing (excepting skins or furs) he or they shall, respectively, forfeit the sum of one hundred dollars for each offence, to be recovered by action of debt, in the name, and to the use of the United States, in any court of law of the United States, or of any particular state having jurisdiction in like cases, or in the supreme or superior courts of the territories of the United Stats: Provided, thatSuit therefor where to be commenced. no suit shall be commenced except in the state or territory within which the cause of action shall have arisen, or the defendant may reside : AndDuty herein of superintendents of Indian affairs. it shall be the duly of the superintendents of Indian affairs and their deputies, respectively, to whom information of every such offence shall be given, to collect the requisite evidence, if attainable, and to prosecute the offender, without delay.
-
-Penalty of agents, clerks, &c. purchasing certain articles from the Indians.
-
-Suit therefor where to be commenced.
-
-Duty herein of superintendents of Indian affairs.
-
-And be it further enacted, That this act shall be in force forLimitation of this act. the term of two years, and to the end of the next session of Congress thereafter, and no longer.
-
-Limitation of this act.
-
-Approved, April 18, 1796.
+Approved, March 3, 1797.
