@@ -1,11 +1,19 @@
 ## An Act
 
-for the relief of Charles Levaux Trudeau.
+for the relief of the widow and children of Arnold Henry Dohrman, deceased.
 
-April 26, 1816.
+March 3, 1817.
 
-May enter six quarter sections of land, &c.
+That there be, and hereby is, granted to Rachel Dohrman, widow of Arnold Henry Dohrman, late of Steubenville, in$300 annually to the widow during life. the State of Ohio, deceased, the sum of three hundred dollars, annually, during her life, payable quarterly, from and after the thirty-first day of December, one thousand eight hundred and sixteen.
 
-That Charles Levaux Trudeau, or his legal representatives, be authorized to enter with the register of the land office, without payment, any six quarter sections of land in place of other lands confirmed by the board of commissioners west of Pearl river, in the Mississippi territory, provided the same do not exceed one thousand acres, which has been offered at public sale in the Mississippi territory; and on return being made to the commissioner of the general land office, a patent shall issue as in other cases.
+$300 annually to the widow during life.
 
-Approved, April 26, 1816.
+And be it further enacted, That there be, and hereby is,$100 to each of the children until they arrive at twenty-one. granted to each of the minor children of the said Dohrman, until they shah respectively arrive at the age of twenty-one years, the sum of one hundred dollars, payable quarterly, from and after the thirty-first day of December, one thousand eight hundred and sixteen: the said grants to the said minor children shall be received and applied for their support and education, and shall be accounted for in conformity to the laws that now are, or hereafter may be, in force in the State of Ohio, providing for the management of the estates of orphans.
+
+$100 to each of the children until they arrive at twenty-one.
+
+And be it further enacted, That the grants herein made shallAppropriation. be paid out of any moneys in the treasury not otherwise appropriated.
+
+Appropriation.
+
+Approved, March 3, 1817.
