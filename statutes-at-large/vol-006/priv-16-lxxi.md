@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of the widow of John Heaps, deceased.
+for the relief of Joseph Swartwood.
 
-May 8, 1820.
+March 3, 1835.
 
-That the Postmaster General be, and he hereby is, authorized and directed to pay to the widow of John Heaps, late of$500 to be paid her in ten semiannual instalments. the city of Baltimore, who, while employed as a carrier of the mail of the United States, and having the said mail in his custody, was beset by ruffians, and murdered; out of the money belonging to the United States arising from the postage of letters and packets, five hundred dollars, in ten equal semi-annual payments; the first payment to be made on the first day of June next.
+That the Secretary of War be authorized, em-powered, and directed, and he is hereby authorized, empowered,Payment of arrears of pension. and directed to pay to Joseph Swartwood, now an invalid pensioner, at and after the rate of four dollars per month, from and after the time when, by reason of the loss of his certificate, his pay ceased, until the time when the pension of the said Swartwood began to be paid under his present certificate; that amount being due to him, the said Swartwood, as arrears of his pension, and not having been paid by reason of the loss of his said certificate.
 
-$500 to be paid her in ten semiannual instalments.
+Payment of arrears of pension.
 
-Approved, May 8, 1820.
+Approved, March 3, 1835.
