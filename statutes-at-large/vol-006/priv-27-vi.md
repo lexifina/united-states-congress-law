@@ -1,13 +1,11 @@
 ## An Act
 
-to revive and continue in force for ten years an act entitled “An act to incorporate the Mechanic Relief Society of Alexandria,”
+for the relief of James M. Morgan.
 
-August 9, 1841.
+January 20, 1843.
 
-That the act entitled “An act to incorporate the Mechanic Relief Society of Alexandria,” approved April thirteenth,Act of April 13, 1818, revived and continued for ten years. eighteen hundred and eighteen, be, and the same is hereby, revived, and shall continue in force for the term of ten years from and after the passage of this act; and all the rights, privileges, and powers granted by the said act to the Mechanic Relief Society of Alexandria,” and the corporate existence of the said society, are hereby revived and continued in full force for the term of ten years from and after the passage of this act: Provided, however, It shall and may be lawful for the trustees ofProviso. said Corporation, at any time before the expiration of the said ten years, to dissolve the same; to sell and convey the estate, real and personal, which has been or may hereafter be, vested in said corporation; and to make such disposition of the proceeds, after paying all just debts of said corporation, as they may deem proper.
+That the Secretary of the Treasury pay, out of any money in the treasury not otherwise appropriated, to James M.Payment for services as bearer of despatches. Morgan, three hundred and seventy-eight dollars in full for his services and expenses as bearer of despatches from the Governor of Iowa to the Secretary of Stale in eighteen hundred and thirty-nine.
 
-Act of April 13, 1818, revived and continued for ten years.
+Payment for services as bearer of despatches.
 
-Proviso.
-
-Approved, August 9, 1841.
+Approved, January 20, 1843.
