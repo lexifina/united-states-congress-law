@@ -1,27 +1,11 @@
 ## An Act
 
-to incorporate St. Thomas’ Literary Society in the District of Columbia.
+for the Relief of Captain Thomas Duncan, of the United States Army.
 
-June 2, 1856.
+Feb. 5, 1857.
 
-ThatIncorporation. Nicholas D. Young, George J. A. Wilson, and Sidney A. Clarkson, and their successors, be, and they are hereby, made a body politic and corporate, forever, by the name of St. Thomas’ Literary Society, for purposes ofTHIRTY-FOURTH CONGRESS. Sess. I. Ch. 37, 38. 1856.449 charity and education, and by that name may sue and be sued, prosecute and defend, may have and use a common seal, and the same alter and renew at pleasure, may adopt and establish rules, regulations, and by-laws not repugnant to the constitution and laws of the United States, for properly conducting the affairs of said corporation; may take, receive, purchase, and hold estate, real, personal, and mixed, not exceeding in value the sum of live hundred thousand dollars at any one time, and may manage and dispose of the same at pleasure, and apply the same, or the proceeds of the sales thereof, to the uses and purposes of the said corporation, according to the rules and regulations which now are or may hereafter be established; and the said corporators shall and may, from time to time, as the necessities of the said corporation shall or may require, increase their number, but so as not to exceed, at any time, ten persons, to be corporators in the same.
+That Thomas Duncan, as the Thomas Duncan authorized to locate certain bounty land warrants issued in the name of Geo. Chewning, Benj. Lindsley, Eleanor P. Pool, Turner Brown, George Bromer, and Laban Mauldin, under act of 1850, ch. 85.assignee and owner of the following warrants, issued under the act of September, eighteen hundred and fifty, viz; Number nine thousand seven hundred and forty-five, for eighty acres, in the name of George Chewning, issued July ten, eighteen hundred and fifty-one; number thirty-one thousand one hundred and thirty-eight, for forty acres, in the name of Benjamin Lindsley, issued November twenty-nine, eighteen hundred and fifty-one; number forty-four thousand seven hundred and ninety eight, for forty acres, in the name of Eleanor P. Pool, issued March six, eighteen hundred and fifty-two; number fifty-three thousand three hundred and four, for forty acres, in the name of Turner Brown, issued April twenty-eight, eighteen hundred and fifty-two; number fifty-five thousand one hundred and eight, for forty acres, in the name of George Bromer, issued April twenty-nine, eighteen hundred and fifty-two; number fifty-three thousand one hundred and forty, for forty acres, in the name of Laban Mauldin, issued April twenty-four, eighteen hundred and fifty-two; the originals of which, with assignments thereon in his favor, have been lost, be and he is hereby authorized to locate, in his name and as his property, the duplicates of said warrants, which have been or may be issued from the Commissioner of Pensions; and upon said locations being made according to the stipulations of said act of eighteen hundred and fifty, patents shall issue for the same, as in ordinary cases.
 
-Incorporation.
+Thomas Duncan authorized to locate certain bounty land warrants issued in the name of Geo. Chewning, Benj. Lindsley, Eleanor P. Pool, Turner Brown, George Bromer, and Laban Mauldin, under act of 1850, ch. 85.
 
-And be it further enacted, ThatPower to confer degrees. the said corporation shall have and enjoy the power and faculty to confer and confirm upon such pupils in the institution, or others, who, by their proficiency in learning or other meritorious distinctions, they shall think entitled to them, such degrees in the liberal arts and sciences as are usually granted in colleges.
-
-Power to confer degrees.
-
-And be it further enacted, ThatThis act not to authorize issue of currency. nothing in this act shall be so construed as to authorize the said corporation to issue any note, token, device, scrip, or other evidence of debt, to be used as a currency.
-
-This act not to authorize issue of currency.
-
-And be it further enacted, ThatIndividual liability of members. each of the corporators in said corporation shall be held liable, in his individual capacity, for all the debts and liabilities of the said corporation, however contracted or incurred, to be recovered by suit, as other debts or liabilities, before any court of competent jurisdiction.
-
-Individual liability of members.
-
-And be it further enacted, ThatAct subject to repeal. Congress may at any time hereafter alter, amend, or repeal the foregoing act.
-
-Act subject to repeal.
-
-Approved, June 2, 1856.
+Approved, February 5, 1857.
