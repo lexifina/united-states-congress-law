@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of James McCarty.
+for the relief of Joshua P. Frothingham, and the heirs of Thomas Hopping, deceased.
 
-May 31, 1832.
+March 2, 1833.
 
-That the proper accounting officers of the treasuryClaim for lime to be settled. of the United States audit and settle the claim of James McCarty, for a quantity of lime, by him deposited in the ordnance yard at Baton Rouge, in eighteen hundred and twenty, and which was used in the public works, after deducting therefrom the quantity which the said McCarty may have sold and not accounted for, and for the balance to pay the said McCarty at the rate of thirty cents per bushel, out of any money in the treasury not otherwise appropriated.
+That the Secretary of the Treasury be, and he Payment for property destroyed in the revolutionary war. is hereby, authorized and directed to pay, out of any money in the treasury not otherwise appropriated, unto Joshua P. Frothingham, and the heirs of Thomas Hopping, deceased, heirs at law of Thomas Frothingham, late of Charlestown, in the county of Middlesex, and Commonwealth of Massachusetts, joiner, deceased, the sum of one thousand five hundred dollars, in full compensation for certain buildings owned and occupied by the said Thomas Frothingham, in Charlestown, and which were burnt in the month of January, seventeen hundred and seventy-six, by order of General Putnam, then commanding 547TWENTY-SECOND CONGRESS. Sess. II. Ch. 122, 123, 124. 1833. a corps of the army of the United States, encamped at Cambridge, in the Commonwealth of Massachusetts aforesaid.
 
-Claim for lime to be settled.
+Payment for property destroyed in the revolutionary war.
 
-Approved, May 31, 1832.
+Approved, March 2, 1833.
