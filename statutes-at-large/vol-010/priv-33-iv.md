@@ -1,11 +1,15 @@
 ## An Act
 
-to change the name of the American-built Brig “John Dutton,” and to grant a Register in her name.
+for the Relief of Enoch S. More.
 
-Jan. 18, 1854.
+Dec. 15, 1854.
 
-That the Collector of the Customs Register to be issued to the John Dutton under the name of the Emma Eger.of the port of Charleston, South Carolina, be, and he is hereby, authorized under the direction of the Secretary of the Treasury, to admit to register, under the name and title of the “Emma Eger,” the brig now owned by “Mordecai and Company,” and known as the “John Dutton.”
+Preamble as to error in army rolls, in stating that Enoch S. More deserted.
 
-Register to be issued to the John Dutton under the name of the Emma Eger.
+That the Commissioner of Pensions be, and he is hereby, directed to correct the said roll, by erasing the 834 THIRTY-THIRD CONGRESS. Sess. II. Ch. 8, 9, 11, 12. 1854. words thereon which imply that the said Enoch S. More deserted, and insert in lieu thereof the words “sick and absent on furlough.”
 
-Approved, January 18, 1854.
+E. S. More to have all the rights he would have had if he had served out his enlistment.
+
+And be it further enacted, That this act shall vest in the said Enoch S. More all the rights he would have had if he had continued in good health and served in said company according to the terms of his enlistment.
+
+Approved, December 15, 1854.
