@@ -1,13 +1,13 @@
 ## An Act
 
-to authorize the issuing of a Register to the Barque Canton.
+for the Relief of Reuben Perry and Thomas P. Ligon.
 
-Jan. 14, 1848.
+Jan. 8, 1849.
 
-That there be issued,A register to be issued. under the direction of the Secretary of the Treasury, a register for the barque Canton, formerly a Haytien vessel, but now owned by William T. Sayward, J. R. Kimball, and II. C. Lowell, citizens of the State of Maine; and which said vessel, having been wrecked and condemned on one of the Muscle Ridge Islands, was purchased by them, and which they have caused to be repaired and refitted for sea again: Provided,Proviso as to cost of repairs It shall be proved to the satisfaction of the Secretary of the Treasury that the cost of the repairs made in the United States, after the purchase of the said vessel by the present owners, exceeds three fourths of the original cost of building a vessel of the same tonnage in the United States.
+The Secretary of the Treasury to ascertain the cost of the stone cornice on the branch mint at Charlotte, N. C.
 
-A register to be issued.
+That the Secretary of the Treasury be, and he is hereby, authorized and directed to ascertain the cost of the stone cornice upon the branch mint erected at Charlotte, in the State of North Carolina, under a contract made by the United States in October, eighteen hundred and thirty-five, with Reuben Perry and Thomas P. Ligon, and, if he shall find that the aforesaid stone cornice was substituted by proper authority, and was beneficial to the building, shall pay the said cost to the said Perry andAmount found due to be paid R. Perry and T. P. Ligon. Ligon in full compensation for said stone cornice.
 
-Proviso as to cost of repairs
+Amount found due to be paid R. Perry and T. P. Ligon.
 
-Approved, January 14, 1848.
+Approved, January 8, 1849.
