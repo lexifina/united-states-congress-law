@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Samuel S. Lord and the owners and crew of the fishing schooner Mary and Sally of York, in the state of Maine.
+for the relief of David Bartlett.
 
-Jan. 27, 1835.
+Feb. 17, 1836.
 
-That the Collector of the Customs for the port of Allowance to a fishing schooner lost at sea.York, in the state of Maine, is hereby authorized to pay to Samuel S. Lord, master, and the owners and crew of the fishing schooner Mary and Sally, to be distributed according to law, the same said vessel would have been entitled to receive as a bounty or drawback, if she had been actually at sea during the whole time required by law to be entitled to said bounty, she having been lost before she had accomplished her full term required by law.
+That the Secretary of the Treasury pay to David Bartlett, of the state of Rhode Island, the sum of twelve hundredPayment for money expended, &c. and thirty dollars and thirty-two cents, out of any money in the treasury not otherwise appropriated, being in full of the balance due for money paid and expended by him for the public service, as a captain in the army of the United States, during the late war.
 
-Allowance to a fishing schooner lost at sea.
+Payment for money expended, &c.
 
-Approved, January 27, 1835.
+Approved, February 17, 1836.
