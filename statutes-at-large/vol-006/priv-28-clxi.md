@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief f George C. Johnston.
+for the relief of William McPherson.
 
-March 3, 1843.
+June 17, 1844.
 
-That the Secretary of War be, and he hereby is, authorized to pay to George C. Johnston the amount due and to becomeDebt due him by Shawnee Indians to be paid out of their annuity. due to the Shawnee Indians, under the act of Congress approved July fourteenth, one thousand eight hundred and thirty-two, on account of a debt due from said Indians to said Johnston, and which the said Indians have ordered to be paid out of the annuity granted by said act; provided the sum paid pursuant to this act shall not exceed the sum due to said Johnston by said Indians, exclusive of interest, to wit: eighteen thousand five hundred and ten dollars.
+That the Secretary of the Navy be directed toTo be placed on pension roll. place the name of William McPherson on the roll of invalid naval pensioners, and that there be paid to the said William McPherson a pension at the rate of eight dollars per month during his natural life, to commence on the first day of January, one thousand eight hundred and forty-three.
 
-Debt due him by Shawnee Indians to be paid out of their annuity.
+To be placed on pension roll.
 
-Approved, March 3, 1843.
+Approved, June 17, 1844.
