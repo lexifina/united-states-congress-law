@@ -1,23 +1,17 @@
 ## An Act
 
-for the temporary establishment of the Post-Office.(a)(a)The acts passed for the establishment and regulation of the Post-office Department, and which are obsolete, have been, in addition to this act: Act of August 4, 1790, chap. 36; act of March 3, 1791, chap 23; act of February 20, 1792; act of May 8, 1794; act of March 3, 1797, chap. 19; act of March 28, 1798, chap. 24; act of March 2, 1799, chap. 43; act of December 23, 1814; act of February 27, 1815; act of February 1, 1816, chap. 7; act of April 9, 1816, chap. 43; act of March 3, 1825, chap. 64. The acts in force in reference to the Post-office Department are, the “act concerning public contracts,” April 21, 1808, chap. 48; act of March 2, 1827, chap. 61. An act to change the organization of the post-office department, and to provide more effectually for the settlement of the accounts thereof, July 2, 1836, chap. 270; resolution of March 2, 1837; act of March 3, 1845, chap. 23, 34.
+making an appropriation for the purpose therein mentioned.
 
-The acts passed for the establishment and regulation of the Post-office Department, and which are obsolete, have been, in addition to this act: Act of August 4, 1790, chap. 36; act of March 3, 1791, chap 23; act of February 20, 1792; act of May 8, 1794; act of March 3, 1797, chap. 19; act of March 28, 1798, chap. 24; act of March 2, 1799, chap. 43; act of December 23, 1814; act of February 27, 1815; act of February 1, 1816, chap. 7; act of April 9, 1816, chap. 43; act of March 3, 1825, chap. 64.
+March 3, 1791.
 
-The acts in force in reference to the Post-office Department are, the “act concerning public contracts,” April 21, 1808, chap. 48; act of March 2, 1827, chap. 61. An act to change the organization of the post-office department, and to provide more effectually for the settlement of the accounts thereof, July 2, 1836, chap. 270; resolution of March 2, 1837; act of March 3, 1845, chap. 23, 34.
+$20,000 appropriated for effecting a recognition of the treaty with emperor of Morocco; andBe it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That for the purpose of effecting a recognition of the treaty of the United States, with the new emperor of Morocco, there be, and hereby is appropriated a sum not exceeding twenty thousand dollars, to be paid out of the monies which prior to the first day of January next, shall arise from the duties imposed upon spirits distilled within the United States, and from stills 1791, ch. 15.by the act, entitled “An act repealing after the last day of June next, the duties heretofore laid upon distilled spirits imported from abroad, and laying others in their stead, and also upon spirits distilled within the United States, and for appropriating the same,” together with the excess of duties which may arise from the duties imposed by the said act, on imported spirits beyond those which would have arisen by the act entitled “An act making further provision for the payment of the debts President authorized to borrow said money.of the United States.” And the President is hereby authorized to take on loan, the whole sum by this act appropriated, or so much thereof as he may judge requisite, at an interest not exceeding six per cent, per annum, and the fund established for the above mentioned appropriation, 1790, ch. 39.is hereby pledged for the repayment of the principal and interest of any loan to be obtained in manner aforesaid, and in case of any deficiency in the said fund, the faith of the United States is hereby also pledged to make good such deficiency.
 
-Sept. 22, 1789.
+$20,000 appropriated for effecting a recognition of the treaty with emperor of Morocco; and
 
-[Obsolete.]
+1791, ch. 15.
 
-Be it enacted by the Senate and House of Representatives Powers and salary.of the United States of America in Congress assembled, That there, shall be appointed a Postmaster General; his powers and salary,(b)(b)By an act passed March 2, 1827, chap. 62, an addition was made to the salary of the Postmaster General of two thousand dollars, making the annual salary of that officer six thousand dollars. and the compensation to the assistant or clerk and deputies which he may appoint, and the regulations of the post-office shall be the same as they last were under the resolutions and ordinances of the late Congress. The Postmaster General to be subject to the direction of the President of the United States in performing the duties of his office, and in forming contracts for the transportation of the mail.
+President authorized to borrow said money.
 
-Powers and salary.
+1790, ch. 39.
 
-Limitation.
-
-And be it further enacted, That this act shall continue in Continued by act of August 4, 1790, ch. 36.force until the end of the next session of Congress, and no longer.
-
-Continued by act of August 4, 1790, ch. 36.
-
-Approved, September 22, 1789.
+Approved, March 3, 1791.
