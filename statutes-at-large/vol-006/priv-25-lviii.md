@@ -1,11 +1,13 @@
 ## An Act
 
-for the benefit of the Levy Court of Calvert county, in the State of Maryland.
+for the relief of the Louisville Savings Institution.
 
-April 20, 1838.
+March 2, 1839.
 
-That the Secretary of the Treasury is hereby authorizedSec. Troas. to pay in satisfaction for the destruction of the court-house of Calvert co. Md. by the British— and required to pay, to any one duly authorized by the levy court of Calvert county, in the state of Maryland, out of any money in the treasury not otherwise appropriated, the sum of three thousand dollars, in full satisfaction for the destruction of the court-house of said county by the enemy during the late war with Great Britain, while the same was in the military occupancy of the United States, and in consequence thereof destroyed by fire.
+That the Secretary of the Treasury revise theThe interest charged on certain public money to be deducted.Act of June 23, 1836, ch. 115. account of interest charged against said institution, under the act of June twenty-third, eighteen hundred and thirty-six, and deduct therefrom such amount as has been charged on public money deposited in said institution, while under actual orders to be transferred elsewhere.
 
-Sec. Troas. to pay in satisfaction for the destruction of the court-house of Calvert co. Md. by the British—
+The interest charged on certain public money to be deducted.
 
-Approved, April 20, 1838.
+Act of June 23, 1836, ch. 115.
+
+Approved, March 2, 1839.
