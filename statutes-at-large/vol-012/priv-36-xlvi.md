@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of George Stealey.
+for the Relief of Laura C. Humber, Widow of Charles H. Humber.
 
-May 9, 1860.
+February 20, 1861.
 
-That the account furnished by George Stealey, for services rendered and expenses incurred by him asAccount of George Stealey to be settled on principles of equity and justice. agent, appointed by the Indian commissioners of the United States for the State of California to visit the northern tribes of Indians in said State, be, and the same is hereby, referred to the Third Auditor of the Treasury, with authority to cause the same to be settled upon principles of equity and justice, and the amount thereof to be paid out of any money in the treasury not otherwise appropriated, the said settlement to be made upon satisfactory vouchers showing that the expenses were actually incurred, and that the prices paid were just and proper under the peculiar circumstances of the case.
+That the Secretary of the InteriorLaura C. Humber to have pension of $20 a month for life or widowhood. is hereby authorized and directed to place the name of Laura C. Humber, widow of Charles Humber, late captain in the seventh regiment of the United States infantry, upon the pension roll, and to pay her at the rate of twenty dollars per month, to continue for life or widowhood.
 
-Account of George Stealey to be settled on principles of equity and justice.
+Laura C. Humber to have pension of $20 a month for life or widowhood.
 
-Approved, May 9, 1860.
+Approved, February 20, 1861.
