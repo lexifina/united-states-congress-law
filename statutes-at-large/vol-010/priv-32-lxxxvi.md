@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of David Murphy.
+for the Relief of Frances E. Baden.
 
-August 21, 1852.
+March 2, 1853.
 
-That the Secretary of David Murphy to he placed on the pension roll at $5.33 1–3 per month from Feb. 27, 1846.the Interior is hereby required to place the name of David Murphy on the invalid pension roll, at the rate of five dollars and thirty-three and one third cents per month, during life, to commence the twenty-seventh of February, eighteen hundred and forty-six.
+That the Secretary of the Interior Frances E. Baden to be placed on pension roll.be, and he is hereby, authorized and required to place the name of Frances E. Baden upon the pension roll, and pay her the half pay of a major tn the United States army, for five years; her pension to commence on the first day of January, one thousand eight hundred and fifty.
 
-David Murphy to he placed on the pension roll at $5.33 1–3 per month from Feb. 27, 1846.
+Frances E. Baden to be placed on pension roll.
 
-Approved, August 21, 1852.
+Approved, March 2, 1853.
