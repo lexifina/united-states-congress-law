@@ -1,15 +1,15 @@
 ## An Act
 
-to clothe the maimed and destitute Soldiers.
+to amend an Act entitled “An Act imposing Taxes on distilled Spirits and Tobacco, and for other Purposes,” approved July twentieth, eighteen hundred and sixty-eight.
 
-March 22, 1867.
+Dec. 22, 1868.
 
-That the Secretary of War be, Secretary of War to furnish one complete suit of clothing to each invalid soldier, an inmate of any regularly constituted “Soldiers’ Home.” and is hereby, authorized and required to furnish one complete suit of clothing to each invalid soldier who is an inmate of any regularly constituted “Soldiers’ Home” in the United States, out of the stock on hand in the quartermaster’s department.
+1868, ch. 186, § 78.
 
-Secretary of War to furnish one complete suit of clothing to each invalid soldier, an inmate of any regularly constituted “Soldiers’ Home.”
+Ante, p. 159.
 
-And be it further enacted,Clothing, how to be delivered. That such clothing shall be delivered to the managers of such institutions upon their requisition therefor, accompanied with such certificates as to numbers and condition as the Secretary of War may prescribe.
+That the seventy-eighth section After Feb. 1, 1869, manufactured tobacco not to be sold, &c. unless, &c.of “An act imposing taxes on distilled spirits and tobacco, and for other purposes,” approved July twentieth, eighteen hundred and sixty-eight, be, and the same is hereby, amended by striking out the words “first day of January,” wherever they occur in said section, and inserting in lieu thereof the words “fifteenth day of February.”
 
-Clothing, how to be delivered.
+After Feb. 1, 1869, manufactured tobacco not to be sold, &c. unless, &c.
 
-Approved, March 22, 1867.
+Approved, December 22, 1868.
