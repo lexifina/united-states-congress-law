@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Webster S. Steele.
+for the Relief of John Y. Sewell.
 
-June 9, 1860.
+March 2, 1861.
 
-That the Secretary of the Interior be authorized and directed to place the name of Webster S. Steele, ofWebster S. Steele to have pension. Illinois, on the list of invalid pensioners, at the rate of eight dollars a month, commencing on the fourth day of December, eighteen hundred and fifty-seven, to continue during his lifetime.
+That John Y. Sewell, for servicesPayment to John Y. Sewell for services in recovering a lost mail. in the restoration of the United States mail lost from the steamer Southerner on the coast of Washington Territory, and for expenses incurred in obtaining the same from the Indians who had it in their possession, be, and he is hereby, allowed the sum of one thousand dollars in full for his claim therefor, to be paid out of any money in the treasury not otherwise appropriated.
 
-Webster S. Steele to have pension.
+Payment to John Y. Sewell for services in recovering a lost mail.
 
-Approved, June 9, 1860.
+Approved, March 2, 1861.
