@@ -1,11 +1,11 @@
 ## An Act
 
-referring the Claim of the Heirs and legal Representatives of Colonel Francis Vigo, deceased, to the Court of Claims for Adjustment.
+granting a Pension to Henry Riemann.
 
-June 8, 1872.
+March 3, 1873.
 
-That the claim of the heirs andClaim of Col. Francis Vigo to be referred to the Court of Caims. legal representatives of Colonel Francis Vigo, deceased, late of Terre Haute, Indiana, for money and supplies furnished the troops under command of General George Rogers Clark, in the year seventeen hundred and seventy-eight, during the revolutionary war, be, and the same is hereby, referred, along with all the papers and official documents belonging thereto, to the Court of Claims, with full jurisdiction to adjust and settle the same; and, in making such adjustment and settlement, the said court shall be governed by the rules and regulations heretofore adopted by the United States in the settlement of like cases, giving proper consideration to official acts, if any have heretofore been had in connection with this claim, and without regard to the statutes of limitations.
+That the Secretary of the Interior Pension to Henry Riemann.be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of Henry Riemann, late a private in the twelfth regiment of Maine volunteers, to take effect from the passage of this act.
 
-Claim of Col. Francis Vigo to be referred to the Court of Caims.
+Pension to Henry Riemann.
 
-Approved, June 8, 1872.
+Approved, March 3, 1873.
