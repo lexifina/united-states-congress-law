@@ -1,15 +1,41 @@
 ## An Act
 
-supplementary to the “Act making provision for the payment of claims of citizens of the United States on the government of France, the payment of which has been assumed by the United States, by virtue of the convention of the thirtieth day of April, one thousand eight hundred and three, between the United States and the French Republic.”
+making appropriations for the support of the Navy of the United States, during the year one thousand eight hundred and seven.
 
-Dec. 31, 1805
+Jan. 7, 1807.
 
 [Obsolete.]
 
-The unexpended balance of a sum heretofore appropriated for paying claims under the French convention, not to go to the surplus fund.
+That for defraying the expenses of the navy of the United States, during the year one thousand eight hundred and seven, the following sums be, and the same hereby are, respectively, appropriated; that is to say:
 
-Act of Nov. 10, 1803, ch. 3.
+For the pay and subsistence of the officers and pay of the seamen, Specific appropriations.two hundred and ninety-six thousand and forty-eight dollars.
 
-That the balance of the appropriation of three millions seven hundred and fifty thousand dollars, made by the act to which this is a supplement, which may remain unexpended on the thirty-first of December, one thousand eight hundred and five, shall not be carried to the credit of the surplus fund, but shall remain appropriated to the same purpose for which it was originally appropriated, any act to the contrary notwithstanding.
+Specific appropriations.
 
-Approved, December 31, 1805.
+For provisions, one hundred and twenty thousand eight hundred and fifty dollars and three cents.
+
+For medicines, instruments, and hospital stores, five thousand dollars.
+
+Specific appropriations.
+
+For repairs of vessels, one hundred and ninety thousand two hundred and eight dollars and sixty-seven cents.
+
+For freight, store rent, commissions to agents, and other contingent expenses, seventy-five thousand dollars.
+
+For pay and subsistence of the marine corps, including provisions for those on shore, and forage for the staff, seventy-eight thousand six hundred and seventy-eight dollars and thirty cents.
+
+For clothing for the same, fourteen thousand three hundred and sixty dollars.
+
+For military stores for the same, five hundred and sixty dollars.
+
+For medicine, medical services, hospital stores, and all other expenses on account of the sick belonging to the marine corps, one thousand one hundred and fifty dollars.
+
+For quartermaster’s and barrack master’s stores, officers’ travelling expenses, armorer’s and carpenter’s bills, fuel, premium for enlisting, musical instruments, bounty to music, and other contingent expenses, eight thousand one hundred and forty-five dollars.
+
+For the expense of navy yards, comprising docks and other improvements, pay of superintendents, store-keepers, clerks and labourers, sixty thousand dollars.
+
+For ordnance, fifty thousand dollars.
+
+And be it further enacted, That the several sums herein specifically appropriated, shall be paid out of any monies in the treasury not otherwise appropriated.
+
+Approved, January 7, 1807.
