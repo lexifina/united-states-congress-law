@@ -1,17 +1,13 @@
 ## An Act
 
-making an appropriation for the purchase of naval ordnance and ordnance stores, and for other purposes.
+to confirm certain entries of lands in the State of Louisiana, and to authorize the issuing of patents for the same.
 
-Sept. 11, 1841.
+April 14, 1842.
 
-[Obsolete.]
+That the entries of the following Entries of lands described confirmed.described tracts of land permitted to be made by the register and receiver at Ouachita, in the land district north of Red river, in the State of Louisiana, to wit: Lot number five, of section thirty-eight, and lots numbers one, two, five, and six, of section forty-five, and lots numbers three and four, of section forty-five, and lots numbers three, four, and five, of section forty-six, and lots numbers two, three, six, seven, eleven, twelve, thirteen, and fourteen, of section forty-eight, all said lots being in township number thirteen, of range number twelve east, in the said land district north of Red river, in the State of Louisiana, be, and the same are hereby, confirmed and declared to be good Patents to be issued.and valid; and patents shall issue thereon as in other cases of good and valid entries, and certificates of purchase, any law to the contrary notwithstanding.
 
-That the sum of six Appropriation to purchase ordnance and ordnance stores.hundred thousand dollars be paid out of any moneys in the Treasury not otherwise appropriated, for the purpose of purchasing ordnance and ordnance stores, for the use of the Navy of the United States.
+Entries of lands described confirmed.
 
-Appropriation to purchase ordnance and ordnance stores.
+Patents to be issued.
 
-And be it further enacted, That the Secretary of the Navy is Sec. Navy to make certain experiments.hereby authorized to apply a part of the sum herein and hereby appropriated, not exceeding fifty thousand dollars, to the purpose of making experiments to test the value of improvements in ordnance, in the construction of steamers, and other vessels of war, and in other matters connected with the naval service and the national defence; and also to the purpose of defraying any charges left unpaid on account of experiments of the like character heretofore made by authority of law.
-
-Sec. Navy to make certain experiments.
-
-Approved, September 11, 1841.
+Approved, April 14, 1842.
