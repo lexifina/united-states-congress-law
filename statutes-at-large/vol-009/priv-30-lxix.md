@@ -1,13 +1,11 @@
 ## An Act
 
-for the Relief of W. B. Slaughter, late Secretary of the Territory of Wisconsin.**Post, p. 99.
+for the Relief of Nehemiah Brush.
 
-June 24, 1848.
+Feb. 22, 1849.
 
-The accounts of W. B. Slaughter to be settled on principles of justice and equity.
+A pension of $8 per month allowed Nehemiah Brush.
 
-Balance found due to be paid him, provided that it shall not exceed $1731 51.
+That the Secretary766THIRTIETH CONGRESS. Sess. II. Ch. 73, 74, 75. 1849. of War be, and is hereby directed to place the name of Nehetniah Brush on the roll of invalid pensioners, at the rate of eight dollars per mouth, during his natural life, and that his pension commence from and after the passage of this act.
 
-That the accounting officers of the Treasury Department be authorized and directed to settle the accounts of W. B. Slaughter, late Secretary of the Treasury of Wisconsin, upon the principles of equity and justice; and that they cause to be paid to him the balance, if any be due him, out of any moneys in the treasury not otherwise appropriated: Provided, That such balance shall not exceed the sum of one thousand seven hundred and thirty-one dollars and fifty-one cents.
-
-Approved, June 24, 1848.
+Approved, February 22, 1849.
