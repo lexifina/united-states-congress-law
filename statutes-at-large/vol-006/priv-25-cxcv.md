@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Isaac Gale.
+for the relief of David Ballentine.
 
-July 7, 1838.
+March 3, 1839.
 
-That the Secretary of War be, and he is hereby,To be placed on pension list directed to place the name of Isaac Gale on the pension list of invalid pensioners of the United States; and that the said Isaac Gale be entitled to receive a pension, at the rate of six dollars a month, from the first of January, eighteen hundred and thirty-eight.
+That the Secretary of the Treasury cause to he issued to David Ballentine, of Ohio, assignee of Patrick Duffy, a certificateCertificate of forfeited land scrip to be issued to him. of forfeited land scrip for one hundred and forty-seven dollars and fifty cents, it being the amount paid by said Patrick Duffy to the receiver of public moneys at the land office at Zanesville, in the year eighteen hundred and seven, as the first instalment for a quarter section of land, and which subsequently reverted to the United States for non-payment, and was sold to another purchaser.
 
-To be placed on pension list
+Certificate of forfeited land scrip to be issued to him.
 
-Approved, July 7, 1838.
+Approved, March 3, 1839.
