@@ -1,11 +1,11 @@
 ## An Act
 
-making an Appropriation for the Purchase of Arms for the volunteers and Regular Troops of the United States.
+making an Appropriation to illuminate the Public Buildings.
 
-July 31, 1861.
+February 20, 1862.
 
-That the sum of ten millionsPurchase of arms, appropriation for. of dollars be, and the same is hereby, appropriated, out of any money in the Treasury not otherwise appropriated, to be expended under the direction of the President of the United States, for the purchase of arms for the use of the volunteers and regular troops of the United States.
+That the sum of one thousandIllumination of Public Buildings, Feb. 22, 1862, appropriation for. dollars, or so much thereof as may be necessary, be, and the same is hereby appropriated, payable out of any money in the Treasury not otherwise appropriated, to enable the Commissioner of Public Buildings to carry out the order of Congress for the illumination of the Public Buildings on the twenty-second of February, eighteen hundred and sixty-two.
 
-Purchase of arms, appropriation for.
+Illumination of Public Buildings, Feb. 22, 1862, appropriation for.
 
-Approved, July 31, 1861.
+Approved, February 20, 1862.
