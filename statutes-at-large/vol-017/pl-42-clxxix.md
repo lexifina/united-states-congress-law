@@ -1,23 +1,17 @@
 ## An Act
 
-to establish an additional Land District in the Territory of Dakota.
+to provide for the Erection of a Post-office Building at Dover, in the State of Delaware.
 
-May 21, 1872.
+Feb. 21, 1873.
 
-See 1872, ch. 241
+Building to be erected at Dover, Delaware, for a post-office.
 
-Post, p. 192
+That the Secretary of the Treasury be and he is hereby, authorized and directed to cause to be constructed a suitable brick building, with a fire-proof brick vault, at Dover, Delaware, for a post-office; and the sum of forty thousand dollars isAppropriation. hereby appropriated for the purpose aforesaid, out of any money in the treasury not otherwise appropriated; and the Secretary of the Treasury shall cause proper plans and estimates to be made, so that no expenditurePlans and estimates. shall be made or authorized for the full completion of said building beyond the sum herein appropriated: Provided, That no money hereby appropriatedMoney not to be used until title of site is obtained and jurisdiction is ceded and right to tax released. shall be used or expended until a valid title to the land for a site, independent and unexposed to danger from fire in adjacent buildings, shall be vested in the United States, nor until the State of Delaware shall cede its jurisdiction over the same, and also duly release and relinquish to the United States the right to tax or in any way assess said site or the property of the United States that may be thereon, during the time that the United States shall be or remain owner thereof.
 
-Dakota land district established in Dakota;That there lie, and hereby is, established in the Territory of Dakota, an additional land district, to be bounded and described as follows, and known as the Dakota land district, boundaries;viz. : beginning at a point on the north bank of the Missouri river, at the intersection of the line between ranges fifty-two and fifty-three; thence north, along said range-line, to the forty-sixth parallel of north latitude; thence west, along said parallel, to the line between ranges fifty-seven and fifty-eight; thence south, along said range-line, to the Missouri river; thence easterly, along the north hank of said stream, to the place of beginning.
+Appropriation.
 
-Dakota land district established in Dakota;
+Plans and estimates.
 
-boundaries;
+Money not to be used until title of site is obtained and jurisdiction is ceded and right to tax released.
 
-location of land office;That the land-office for said district shall be located at Yankton, the capital of said Territory; and the President of the United States register and receiver, their pay, &c.is hereby authorized to appoint a register and a receiver for said land-office, who shall receive the same salary and be governed by the same regulations as are provided by law for the registers and the receivers of the other land-offices in said Territory.
-
-location of land office;
-
-register and receiver, their pay, &c.
-
-Approved, May 21, 1872.
+Approved, February 21, 1873.
