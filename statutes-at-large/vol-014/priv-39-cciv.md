@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Samantha Rader.
+for the Relief of James M. Bishop.
 
-July 18, 1866.
+March 2, 1867.
 
-Pension to Samantha Rader.
+Payment to James M. Bishop for services.
 
-That the Secretary of the Interior be, and he is hereby, authorized and directed to place the name of Samantha Rader, widow of John Rader, late a private in company K, seventeenth regiment Ohio infantry, on the list of pensioners, and pay or cause to be paid to her the sum of eight dollars per month during her widowhood; and in the event of the marriage or death of the said Samantha Rader, then to the minor child or children of John Rader, subject to the limitations and restrictions of the pension laws.
+That the proper accounting officers of the Treasury Department be, and they are hereby, directed to ascertain and allow to James M. Bishop, of Quincy, Illinois, for services in March and April, anno Domini eighteen hundred and sixty-three, to finish the work left undone on the assessment lists in the fourth district of Illinois, by Mr. Sulkin, an assistant assessor, at his decease, such a sum, not exceeding two hundred and thirty-six dollars, as shall be equal to that now fixed by law to be paid assistant assessors fbr such service; the said sum of money, when ascertained, to be paid out of any money in the treasury not otherwise appropriated.
 
-Approved, July 18, 1866.
+Approved, March 2, 1867.
