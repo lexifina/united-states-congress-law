@@ -1,11 +1,13 @@
 ## An Act
 
-granting a pension to Seth Whitney, of Delaware county, New York.
+for the relief of the representatives of Henry Richardson, deceased.
 
-June 28, 1838.
+March 3, 1839.
 
-That the Secretary of War be required to place To be placed on pension list.the name of Seth Whitney, of the town of Delhi, in the county of Delaware and state of New York, upon the roll of revolutionary pensions, and pay him twenty-six dollars and sixty-seven cents per annum during life, to commence and take effect from and after the fourth of March, eighteen hundred and thirty-one.
+That the sum of two hundred and thirty-three dollars and eighty cents be, and the same is hereby, directed to be paidPayment for wages and prize money. to the legal representatives of Henry Richardson, deceased, out of any money in the treasury not otherwise appropriated, being the proportion due to them for wages and prize money, in virtue of the act entitled “An act respecting the late officers and crew of the sloop of war Wasp,” approved the twentieth day of April, one thousand eight hundred andAct of April 20, 1816, ch. 65. sixteen, and which money shall be paid and distributed according to the provisions of the said act.
 
-To be placed on pension list.
+Payment for wages and prize money.
 
-Approved, June 28, 1838.
+Act of April 20, 1816, ch. 65.
+
+Approved, March 3, 1839.
