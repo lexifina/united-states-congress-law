@@ -1,17 +1,19 @@
 ## An Act
 
-supplementary to an Act entitled “An Act to aid in the Construction of Telegraph Lines, and to secure to the Government the Use of the same for postal, military, and other Purposes,” approved July twenty-fourth, eighteen hundred and sixty-six.
+to amend an Act entitled “An Act authorizing the Secretary of War to release twenty-five Acres of the binds of the United States at Plattsburgh, Neto York, to the New York and Canada Railroad Company, and for other Purposes,” passed June eight, eighteen hundred and seventy-two.
 
-June 4, 1872.
+March 3, 1873.
 
-1866, ch. 230.
+That1872, ch. 367.Ante, p. 345.Right of way over certain lands in Plattsburgh, N. Y., to be released to the New York and Canada R. R. Co.Value thereof to be first paid. the Secretary of War be authorized and empowered to release to the New York and Canada Kailroad Company, its successors and assigns, a right of way along the banks of Lake I hamplain, upon and across the land owned and possessed by the United States in the town of Plattsburgh, Clinton county. New York, subject to such restrictions as the Secretary of War may tliink necessary to protect the interests of the United States: Provided, That before the execution of such release the said railroad company shall first pay into the treasury of the United States the value of such right of way per acre as fixed by the board of appraisers heretofore appointed under the act hereby amended, as stated in their report approved by the Secretary of War.610FORTY-SECOND CONGRESS. Sess. III. Ch. 286–288. 1873. AndTwenty-five acres may he located and released to the company upon payment of its value, if, &c. the Secretary of War is further authorized and empowered, in his discretion, to locate the twenty-five acres referred to in said act hereby amended, in the northeasterly portion of the said lands of the United States, and to release the same to the said company, its successors and assigns, subject to the conditions and provisos in said act contained, upon the payment of the full value of said twenty-five acres, to be ascertained as in said act provided: Provided, That said company shall elect to take said twenty-five acres and pay such value sofixed as aforesaid, within such reasonable time as may be fixed by the Secretary of War, and after due notice from the Secretary to said company.
 
-Vol. xiv. p. 221.
+1872, ch. 367.
 
-That the International OceanInternational Ocean Telegraph Company may pre-empt, &c., certain public lands in Florida; Telegraph Company shall have the right to pre-empt and use public lands at the following stations in Florida on the line of telegraph belonging to said telegraph company, to wit: at the two ends of the cables on Sinabel Island, the station at Punta Rasa, near the mouth of the Caloosahatchie river, the station at Fort Myers, the points where the line of telegraph crosses the Caloosahatchie river, the station at Pine island, and the stations at Branch river, Bartow, and Tuckertown, each forty acres; such lands being public lands, and now actually used by the International Ocean Telegraph Company of the State of New York: Provided, That whenever any one of the smallest legal subdivisions at any one of the stations designated is less than forty acres, by reason of the land lying adjacent to the Gulf of Mexico, or any bay or river, the said companyonly the smallest fractional subdivision. shall pre-empt only such smallest fractional subdivision upon which the buildings and offices of the company are located.
+Ante, p. 345.
 
-International Ocean Telegraph Company may pre-empt, &c., certain public lands in Florida;
+Right of way over certain lands in Plattsburgh, N. Y., to be released to the New York and Canada R. R. Co.
 
-only the smallest fractional subdivision.
+Value thereof to be first paid.
 
-Approved, June 4, 1872.
+Twenty-five acres may he located and released to the company upon payment of its value, if, &c.
+
+Approved, March 3, 1873.
