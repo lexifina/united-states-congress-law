@@ -1,31 +1,13 @@
 ## An Act
 
-to remove the Charge of Desertion from certain Soldiers of the Second North Carolina Mounted Infantry.
+for the Relief of Alfred E. Brooks, Postmaster at Ilion, New York.
 
-March 26, 1869.
+Dec. 20, 1870.
 
-Charge of desertion removed from certain soldiers of the second North Carolina mounted infantry.
+That the Secretary of theCredit to be allowed Alfred E. Brooks in settlement of his accounts. Treasury be, and he is hereby, authorized and directed in adjusting the accounts of Alfred E. Brooks, as postmaster at Ilion, in the county of Herkimer, and State of New York, to give him credit for the sum of eleven hundred and seventy-six dollars and seventeen cents, the amount of postage stamps deposited with him for sale by the United States, and money received by him on sale of postage stamps belonging to the United States, of which he was robbed on the tenth day of October, eighteen hundred and sixty-six, while acting in the aforesaid capacity: Provided,Proviso. That the said Secretary shall be satisfied upon due investigation that said Brooks was robbed as aforesaid without fault or negligence on his part.
 
-1870, ch. 206.
+Credit to be allowed Alfred E. Brooks in settlement of his accounts.
 
-Post, p. 647.
+Proviso.
 
-That the Secretary of War be, and he is hereby, authorized and directed to remove the charge of desertion or absence without leave from the following-named soldiers of the second North Carolina mounted infantry:
-
-Company A: Joseph Thompson, Job Rice, A. J. Massey, John W. Bullman, James Arrowood, Kinsey Kensley, George West, William Hunter, Alfred Fox, Allen Fox.
-
-Company B: Henry M. Revis, George M. Roberts, Jacob M. Revis, Adam F. Eller, Pinkney Fox, Robert L. Fox, Spencer Rice, Patterson Reece, Robert H. Pickens, Calvin Maney, Sheperd Deaver, Robert Sams, J. B. Gosnel, Peter M. Hughy, Alexander Beachboard, John S. West, Edward Sams, Jeremiah Buckner, Thomas D. Cole, James P. Arrowood, John B. Sage, James M. Cole, John H. Payne.
-
-Company C: Lewis W. Ramsey, Samuel Rector, Manley Ball, Hiram Rice, John H. Wild, John Ramsey, George W. Freeman, Andrew J. Freeman, Robert Anderson, David Lunsford, Jacob H. Wild, John M. Wild, Jackson Paris, William D. Perry, George N. Stines, Job Ramsey, Jackson Ramsey, Abner Brooks, Lewis Paris, Benjamin F. Freeman, Seth Freeman, Jasper Brown, James Pain.
-
-Company D: Leander Wright.
-
-Company E: John Stanton, Hackley Norton, Eliphas Shelton, EzekielCharge of desertion removed from certain soldiers of the second North Carolina mounted infantry. Sams, James Norton, Samuel Gosnel, William Hensley, Peter McCoy, Simon P. Presnel, William Gentry, William Norton, Tilman Landers, William Shelton, Balis Norton, David Norton, Francis M. Franklin, George M. Gentry, James Gosnel, William J. McCoy, William Norton, junior, Jesse Norton, John E. Griffin, Andrew J. Banks, John H. Cook, William Shelton, junior, Thomas J. Candler, David Shelton, Robert H. Hare, Larkin Stanton, James Norton, junior, George W. Gentry.
-
-Charge of desertion removed from certain soldiers of the second North Carolina mounted infantry.
-
-Company F: James M. Case, John H. Drake, Joshua F. Case, William C. Lanning, Levi Cantrell, E. F. Case, William F. Case, John Cantrell, Wilie Gosnel, William H. Walker, Richard T. Drake, James J. Camp, Voltair V. C. Cantrell.
-
-Company H: Ezekiel Kuykendoll, Daniel Gilbert.
-
-Approved, March 26, 1869.
+Approved, December 20, 1870.
