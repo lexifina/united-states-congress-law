@@ -1,11 +1,13 @@
 ## An Act
 
-for the benefit of the incorporated Kentucky Asylum, for teaching the deaf and dumb.
+for the relief of the representatives of John Kerlin, deceased.
 
-April 5, 1826.
+March 2, 1827.
 
-That there be granted to the incorporated Kentucky Asylum for teaching the deaf and dumb, one township of land,Grant of land to the Kentucky Asylum. excepting section numbered sixteen, for the use of schools therein, to be located under the direction of the Secretary of the Treasury; which lands shall be, and for ever remain, to the use of said asylum, for the education of indigent deaf and dumb persons; or, if said asylum shall sell said land, which it is authorized to do, the money arising from such sale shall be, and remain forever, to the same use: And it shall be the duty of the said corporation to sell the said lands within five years from the passage of this act, and the same shall be located in one of the territories, on lands to which the Indian title has been extinguished.
+Claim for the manufacture of muskets to be settled.
 
-Grant of land to the Kentucky Asylum.
+That the proper accounting officers of the treasury department settle and adjust the claim of the representatives of John Kerlin, deceased, for the manufacturing of one thousand two hundred and twenty-seven muskets, for the United States, and make them such fur-ther allowance for each stand of arms, as shall be equal to that allowed to others, who contracted, in eighteen hundred and eight, to manufacture arms for the United States, and who have had their contracts settled under special acts of Congress; keeping in view the quality of the arms delivered, with the additional labor bestowed, more than would have been necessary to have made muskets equal to the pattern gun, deducting from said sum so found, the sum of five hundred thirtyone dollars and sixty-six cents, the interest on an advance made by the United States, until the same was repaid; and the balance remaining to be paid out of any money in the treasury not otherwise appropriated Proviso.Provided, That, before the representatives of the said John Kerlin shall be entitled to receive any money under the provisions of this act, they shall exhibit to said officers satisfactory proof of their appointment.
 
-Approved, April 5, 1826.
+Proviso.
+
+Approved, March 2, 1827.
