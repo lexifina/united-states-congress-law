@@ -1,19 +1,11 @@
 ## An Act
 
-for the Relief of the Widows and Orphans of the Officers, Seamen, and Marines of the United States Sloop-of-war Levant, and for other Purposes.
+to pay the Expenses of the special Committee of the House of Representatives, appointed July eighth, eighteen hundred and sixty-one, to ascertain and report in regard to Contracts with any Department of the Government for Provisions, Supplies, Transportation, &c.
 
-July 24, 1861.
+January 31, 1862.
 
-That, for the. purpose of fixing the time at which shall commence the pensions under the existing laws,The Levant to be deemed as lost June 30, 1861, for certain purposes. of the widows and orphan children of the officers, seamen, marines, and others in service, who were lost in the United States sloop-of-war Levant, as well as the time to which the pay of said officers, seamen, marines, and others in the service, shall be allowed, the thirtieth day of June, one thousand eight hundred and sixty-one, shall be deemed and taken to be the day on which the said sloop-of-war Levant foundered at sea.
+Appropriation for special committee on contracts.
 
-The Levant to be deemed as lost June 30, 1861, for certain purposes.
+That there be appropriated, out of any moneys in the Treasury not otherwise appropriated, the sum of ten thousand dollars, or so much thereof as may be necessary, to pay the expenses of the special committee of the House of Representatives appointed on the eighth day of July, eighteen hundred and sixty-one, to ascertain and report in regard to contracts made with any Department of the Government for provisions, supplies, transportation, &c.; and said sum shall be drawn from the Treasury upon the order of the Sergeant-at-Arms of the House of Representatives, as the same shall be required, from time to time by the committee having such investigation in charge.
 
-And be it further enacted, That the widow, or child, or children,Additional pay to widows and children, &c. of those lost. and in case there shall be no widow, or child, or children, (as aforesaid,) then the parent or parents, and if there be no parents, the brothers and sisters of the officers, seamen, marines, and others in service, who were lost in said sloop-of-war Levant, including captain’s clerk and assistant draughtsman, shall be entitled to and receive, out of any money in the Treasury not otherwise appropriated, a sum equal to twelve months’ pay of their respective deceased relations aforesaid, in addition to the pay due to the said deceased at the date of the loss of said vessel.
-
-Additional pay to widows and children, &c. of those lost.
-
-And be it further enacted, That the proper accounting officersAccounts of Andrew J. Watson to be settled. of the Treasury Department be, and are hereby, authorized and directed to settle the accounts of Andrew J. Watson, late purser in the navy, who was lost in the sloop-of-war Levant, with all his accounts and vouchers for expenditures and payments made by him and with all the money, stores, and supplies procured for the use of said vessel and to allow him a credit for whatever sum appears to be due from him on the books of the Department.
-
-Accounts of Andrew J. Watson to be settled.
-
-Approved, July 24, 1861.
+Approved, January 31, 1862.
