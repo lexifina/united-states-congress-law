@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Peter Grover.
+for the Relief of Peyton G. King, late Receiver of Public Money at Monroe, Louisiana.
 
-Jan. 8, 1857.
+August 23, 1856.
 
-That there be paid to Peter Grover, of the State of Maine, out of any money in the treasury not otherwise appropriated, the sum of eight hundred dollars, being for injuries $800 to be paid to Peter Grover.received while in the employment of the United States in a dangerous service, and for medical and other expenses incurred in consequence thereof.
+That the Secretary of the Treasury be and he is hereby authorized and directed, in adjusting the Peyton G. King, to be credited, $7853.92 in his account.accounts of Peyton G. King, as late receiver of public money at the United States land-office at Monroe, Louisiana, to give him credit for the sum of seven thousand eight hundred and fifty-three dollars and ninety-two cents, the amount of the public money of which he was robbed on the twenty-second day of January, A. D., eighteen hundred and fifty-five, while acting in the aforesaid capacity.
 
-$800 to be paid to Peter Grover.
+Peyton G. King, to be credited, $7853.92 in his account.
 
-Approved, January 8, 1856.[7]
+Approved, August 23, 1856.
