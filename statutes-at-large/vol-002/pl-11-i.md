@@ -1,17 +1,13 @@
 ## An Act
 
-respecting the ships or vessels owned by citizens or subjects of foreign nations with which commercial intercourse is permitted.
+to authorize the transportation of certain Documents free of postage.
 
-May 30, 1809.
+Dec. 9, 1809.
 
 [Obsolete.]
 
-Act of March 1, 1809, ch. 24.
+Certain documents to be free of postage.
 
-Ships and vessels of foreign nations with which intercourse is permitted by the act of March 1, 1809, shall be permitted to take cargoes and depart for any port with which intercourse is permitted.
+That the members of Congress, the secretary of the Senate, and the clerk of the House of Representatives, be, and they are hereby respectively authorized to transmit free of postage, the message of the President of the United States, of the twenty-ninth of November, one thousand eight hundred and nine, and the documents accompanying the same, printed by order of the Senate, and by order of the House of Representatives, to any post-office within the United States, and territories thereof, to which they may direct; any law to the contrary notwithstanding.
 
-Conditions.
-
-That from and after the passing of this act, all ships or vessels owned by citizens or subjects of any foreign nation with which commercial intercourse is permitted by the act, entituled “An act to interdict the commercial intercourse between the United States and Great Britain and France, and their dependencies, and for other purposes,” be permitted to take on board cargoes of domestic or foreign produce, and to depart with the same for any foreign port or place with which such intercourse is, or shall, at the time of their departure respectively, be thus permitted, in the same manner, and on the same conditions, as is provided by the act aforesaid, for vessels owned by citizens of the United States; any thing in the said act, or in the act laying an embargo on all ships and vessels in the ports and harbors of the United States, or in any of the several acts supplementary thereto, to the contrary notwithstanding.
-
-Approved, May 30, 1809.
+Approved, December 9, 1809.
