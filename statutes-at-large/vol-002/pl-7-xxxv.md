@@ -1,27 +1,11 @@
 ## An Act
 
-to regulate and fix the compensations of the officers of the Senate and House of Representatives.
+in addition to the act intituled “An act regulating the grants of land appropriated for the refugees from the British provinces of Canada and Nova Scotia.”
 
-April 29, 1802.
+March 3, 1803.
 
-[Obsolete.]
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That Samuel Rogers, oneAct of February 18, 1801, ch. 5. of the claimants under the act intituled “An act for the relief of the refugees from the British provinces of Canada and Nova Scotia,” shall be entitled to two thousand two hundred and forty acres of land, to be located in the manner and within the boundaries of the tract designated by the act to which this act is a supplement, and shall receive a patent for the same in the manner directed by the said last-mentioned act.
 
-Salaries of the Secretary of the Senate, Clerk of the House of Representatives &c.
+Act of February 18, 1801, ch. 5.
 
-1806, ch. 23.
-
-That the officers of the Senate and House of Representatives herein after mentioned, shall be, and hereby are entitled to receive in lieu of their compensations as fixed by law, the following sums; that is to say: the secretary of the senate, and clerk of the House of Representatives, two thousand dollars, each; their principal clerks one thousand three hundred dollars, each; and each of their engrossing clerks, one thousand dollars per annum.
-
-Of the sergeant-at-arms of the Senate.
-
-And be it further enacted, That the sergeant-at-arms of the Senate, who also performs the duty of doorkeeper, and the sergeant-at-171 SEVENTH CONGRESS. Sess. I. Ch. 30. 1802. arms of the House of Representatives, shall be, and hereby are entitled to receive eight hundred dollars per annum, each.
-
-And be it further enacted, That the doorkeeper of the HouseOf the doorkeeper and assistant doorkeeper of the House of Representatives. of Representatives shall be, and hereby is entitled to receive five hundred dollars per annum, and two dollars per day, during each session of Congress; and the assistant doorkeeper of the Senate and House of Representatives, four hundred and fifty dollars per annum, each, and two dollars each, per day, during each session of Congress.
-
-Of the doorkeeper and assistant doorkeeper of the House of Representatives.
-
-And be it further enacted, That the compensations to theCommencement of the salaries. secretary of the Senate and clerk of the House of Representatives, and to their clerks, and to the other officers herein named, shall commence with the present year.
-
-Commencement of the salaries.
-
-Approved, April 29, 1802.
+Approved, March 3, 1803.
