@@ -1,11 +1,13 @@
 ## An Act
 
-for the Relief of Alton Nelson.
+for the Relief of Susan Coody, and others.
 
-April 12, 1854.
+Jan. 12, 1855.
 
-That the Secretary of the Alton Nelson placed on pension roll at $3 per month, from January 1, 1853.Interior be, and he is hereby, authorized and directed to place the name of Alton Nelson, of the county of Warren, and State of New York, on the roll of invalid pensioners, at eight dollars a month, from the first day of January, one thousand eight hundred and fifty-three.
+That the sum of nineteen hundred and ninety-two dollars and sixty-two cents be, and the same is hereby, appropriated, out of any money in the treasury not otherwise Payment to Susan Coody and other Indians for property destroyed by United States troops.appropriated, to be paid to Susan Coody and others, of the Cherokee tribe of Indians, for property destroyed near Fort Gibson, by United States soldiers, on the twelfth of March, eighteen hundred and forty-five, in the proportion and sums respectively due them according to the report of the Committee of Indian Affairs of the Senate of date June To be in full of all claims.twenty-four, eighteen hundred and fifty: Provided, That the same shall be received in full of all demands against the government on this account.
 
-Alton Nelson placed on pension roll at $3 per month, from January 1, 1853.
+Payment to Susan Coody and other Indians for property destroyed by United States troops.
 
-Approved, April 12, 1854.
+To be in full of all claims.
+
+Approved, January 12, 1855.
