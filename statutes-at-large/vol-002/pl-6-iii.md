@@ -1,11 +1,15 @@
-# Statutes at Large Vol. 2, Item 66
+## An Act
 
-Resolved by the Senate and House of Representatives of the United States of America in Congress assembled,
+to provide for the erection and support of a Lighthouse on Cape Page, at the northeasterly part of Martha’s Vineyard.
 
-Feb. 3, 1800.
+Jan. 30, 1801.
 
-Laws for North Carolina.
+Lighthouse to be erected on Cape Poge.
 
-That the Secretary of State be, and he is hereby authorized and directed to procure and transmit to the governor of the state of North Carolina, a number of the copies of the laws of the United States, equal to the number which the Secretary was heretofore authorized to transmit to the governor of the said state by an act, intituled “An act for the more general promulgation of the laws of the United States,” to be deposited and distributed agreeably to the provisions of the said act, for the use and information of the citizens of the United States within the said state.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That the Secretary of the Treasury shall be, and he is hereby authorized and directed to cause a sufficient lighthouse to be erected on Cape Poge (so called) on Martha’s Vineyard, in the state of Massachusetts, and to appoint a keeper, and otherwise to provide for the support of such light-house at the expense of the United States: Provided, that sufficient land for the accommodation of such lighthouse, together with the jurisdiction thereof, shall be duly and legally granted to, and vested in the United States.
 
-Approved, February 3, 1800.
+And be it further enacted, That there shall be, and hereby isAppropriation. appropriated for the erection of said lighthouse on Cape Poge, a sum not exceeding two thousand dollars, to be paid out of any monies which may be in the treasury of the United States, not otherwise appropriated.
+
+Appropriation.
+
+Approved, January 30, 1801.
