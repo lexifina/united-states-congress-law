@@ -1,15 +1,11 @@
 ## An Act
 
-for the Relief of the Representatives and Sureties of Robert King, deceased.
+for the Relief of Mrs. Mary Gay.
 
-August 18, 1856.
+March 3, 1857.
 
-That the district attorney ofTHIRTY-FOURTH CONGRESS. Sess. I. Ch. 147, 148, 149, 150. 1856.471 the United States for the district of East Tennessee be authorized, andSuit on the official bond of Robert King to be dismissed.Claim released.Proviso for a readjustment of his accounts and payment of any balance due. he is hereby directed, to dismiss the suit by him instituted in favor of the United States on the official bond of the late Robert King, former pension agent at Knoxville, Tennessee; and that the claim of the United States founded upon said bond, and sought to be enforced in said suit, be, and the same is hereby, released and discharged: Provided, however, That the accounting officer of the Treasury shall first adjust the accounts of Robert King as pension agent, allowing to the defendants for him two per cent, on the moneys paid out by him for all the time he acted as such agent, and for which he was never allowed, and that the defendants shall have first paid the balance, if any, which may be found due to the United States.
+That there be paid to Mrs. $2,000 to be paid Mrs. Mary Gay.Mary Gay, widow of the late William Gay, Indian agent for the Shawnees of Kansas Territory, and who was killed while in the discharge of his official duties, the sum of two thousand dollars, out of any money in the treasury not otherwise appropriated, as indemnity to cover his salary, the amount of money of which he was robbed, and the expenses of the widow and family in returning to thier home, in the State of Michigan.
 
-Suit on the official bond of Robert King to be dismissed.
+$2,000 to be paid Mrs. Mary Gay.
 
-Claim released.
-
-Proviso for a readjustment of his accounts and payment of any balance due.
-
-Approved, August 18, 1856.
+Approved, March 3, 1857.
