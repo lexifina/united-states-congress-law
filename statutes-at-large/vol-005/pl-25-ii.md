@@ -1,81 +1,21 @@
 ## An Act
 
-to authorize the issuing of Treasury Notes.(a)(a) Notes of the acts which have been passed relative to the issuing of Treasury notes, vol. 2, 766.
+to ratify and confirm certain official acts of John Pope, late Governor of Arkansas.
 
-Oct. 12, 1837.
+Jan. 16, 1838.
 
-The President to cause Treasury notes to be issued, for not exceeding $10,000,000, and not of less denomination than $50.
+The locations, &c., of John Pope, of ten sections of land granted by Congress to Arkansas for a State-house, under authority vested in him by an act of 4th July, 1832, confirmed.
 
-That the President of the United States is hereby authorized to cause Treasury notes for such sum or sums as the exigencies of the Government may require, but not exceeding, in the whole amount of notes issued, the sum of ten millions of dollars, and of denominations not less than fifty dollars for any one note, to be prepared, signed, and issued in the manner hereinafter provided.
-
-And be it further enacted, That the said Treasury notes, Notes to be reimbursed and redeemed after the expiration of one year. authorized to be issued by the first section of this act, shall be reimbursed and redeemed by the United States, at the Treasury thereof, after the expiration of one year from the dates of the said notes respectively; from which said dates, for the term of one year, and no longer, they shall bear such interest as shall be expressed upon the face Notes to bear such interest as is expressed on their face. Interest in no case to exceed the rate of six per cent. of the said notes; which rate of interest upon each several issue of the said notes shall be fixed by the Secretary of the Treasury, by and with the advice and approbation of the President; but shall in no case exceed the rate of interest of six per centum per annum. The reimbursement herein provided for shall be made at the Treasury of the United States to the holders of the said notes respectively, upon presentment, and shall include the principal of each note, and the interest which may be due thereon at the time of payment. For this reimbursement, at the time and times herein specified, the faith of the United States is hereby solemnly pledged.
-
-Notes to be reimbursed and redeemed after the expiration of one year.
-
-Notes to bear such interest as is expressed on their face.
-
-Interest in no case to exceed the rate of six per cent.
-
-And be it further enacted, That the said Treasury notes The Treasury notes to be signed by the Treasurer and countersigned by the Register of the Treasury. Those officers to act as checks upon each other. shall be prepared under the direction of the Secretary of the Treasury, and shall be signed, on behalf of the United States, by the Treasurer thereof, and countersigned by the Register of the Treasury; and that those officers respectively shall, as checks upon each other, and to secure the public safety, keep separate, full, and accurate accounts of the number, date, denomination, and amount of all the notes signed and countersigned by them respectively; which said accounts shall be carefully preserved and placed on file in the Treasury Department; and, also, similar accounts, kept and preserved in the same manner of all the said notes redeemed, as the same shall be returned and cancelled; and the Treasurer shall further account quarterly for all such notes delivered The Treasurer to account quarterly. The Treasurer and Register authorized to employ additional clerks. to him for signature or issue by the Register. The Treasurer and Register of the Treasury are hereby authorized, by and with the consent and approbation of the Secretary of the Treasury, to employ such additional temporary clerks as the duties enjoined upon them by this section may render necessary: Provided, Said number shall not exceed four, and with a salary of not more than at the rate of twelve hundred dollars to each per annum.
-
-The Treasury notes to be signed by the Treasurer and countersigned by the Register of the Treasury.
-
-Those officers to act as checks upon each other.
-
-The Treasurer to account quarterly.
-
-The Treasurer and Register authorized to employ additional clerks.
-
-And be it further enacted, That the Secretary of the Treasury The Secretary of the Treasury to cause a portion of said notes to be issued in payment of debts to such as choose to receive them, &c. The Secretary of the Treasury authorized, &c. to borrow on the credit of the notes, &c. is hereby authorized, with the approbation of the President of the United States, to cause to be issued such portion of the said Treasury notes as the President may think expedient, in payment of debts due by the United States to such public creditors or other persons as may choose to receive such notes in payment, as aforesaid, at par. And the Secretary of the Treasury is further authorized, with the approbation of the President of the United States, to borrow, from time to time, not under par, such sums as the President may think expedient, on the credit of such notes.
-
-The Secretary of the Treasury to cause a portion of said notes to be issued in payment of debts to such as choose to receive them, &c.
-
-The Secretary of the Treasury authorized, &c. to borrow on the credit of the notes, &c.
-
-And be it further enacted, That the said Treasury notes shall be transferable by delivery and assignment endorsed thereon, by The notes transferable by delivery and assignment, &c. the person to whose order the same shall, on the face thereof, have been made payable.
-
-The notes transferable by delivery and assignment, &c.
-
-And be it further enacted, That the said Treasury notes The Treasury notes to be received in payment of duties, taxes, public lands, &c. shall be received in payment of all duties and taxes laid by the authority of the United States, of all public lands sold by the said authority, and of all debts to the United States, of any character whatsoever, which may be due and payable at the time when said Treasury notes may be so offered in payment. And on every such payment, credit shall On every payment of Treasury notes, credit to be given for principal and interest, &c. be given for the amount of the principal and interest which, on the day of such payment, may be due on the note or notes thus given in payment.
-
-The Treasury notes to be received in payment of duties, taxes, public lands, &c.
-
-On every payment of Treasury notes, credit to be given for principal and interest, &c.
-
-And be it further enacted, That any person making payment Persons making payment to the United States in Treasury notes, into the hands of a collector, &c. to give duplicate certificates, &c. The collector, on payment, &c. to receive credit, &c. to the United States in such Treasury notes, into the hands of any collector, receiver of public moneys, or other public officer or agent, shall, on books kept according to such forms as shall be prescribed by the Secretary of the Treasury, give duplicate certificates of the number and respective amount of principal and interest of each and every Treasury note thus paid by such person; and every collector, receiver of public moneys, or other public officer or agent, who shall thus receive any of the said Treasury notes in payment, shall, on payment of the same, receive credit both for principal and interest computed as aforesaid, which on the day of such last mentioned payment shall appear due on the note or notes thus paid in, and he shall be charged for the interest accrued on such note or notes from the day on which the same shall have been received by him in payment as aforesaid, to the day on which the same shall be paid by him as aforesaid.
-
-Persons making payment to the United States in Treasury notes, into the hands of a collector, &c. to give duplicate certificates, &c.
-
-The collector, on payment, &c. to receive credit, &c.
-
-And be it further enacted, That the Secretary of the Treasury Secretary of the Treasury authorized to cause to be reimbursed and paid, the principal and interest of the Treasury notes. be, and he is hereby, authorized and directed to cause to be reim-203bursed and paid the principal and interest of the Treasury notes which may be issued by virtue of this act, at the several time and times when the same, according to the provisions of this act, should be thus reimbursed and paid. And the said Secretary is further authorized to make purchases of the said notes, at par, for the amount of the principal and interest due at the time of purchase on such notes. And so much of Appropriation to pay Treasury notes. any unappropriated money in the Treasury as may be necessary for that purpose, is hereby appropriated, for paying the principal and interest of said notes.
-
-Secretary of the Treasury authorized to cause to be reimbursed and paid, the principal and interest of the Treasury notes.
-
-Appropriation to pay Treasury notes.
-
-And be it further enacted, That a sum not exceeding twenty Appropriation. thousand dollars, to be paid out of any unappropriated money in the Treasury, be, and the same is hereby, appropriated, for defraying the expense of preparing, printing, engraving, signing, and otherwise incident to the issuing of the Treasury notes authorized by this act.
-
-Appropriation.
-
-And be it further enacted, That if any person shall falsely Punishment for forging of notes. make, forge, or counterfeit, or cause or procure to be falsely made, forged, or counterfeited, or willingly aid or assist in falsely making, forging, or counterfeiting, any note, in imitation of, or purporting to be, a Treasury note aforesaid; or shall falsely alter, or cause or procure to be falsely altered, or willingly aid or assist in falsely altering any Treasury note issued as aforesaid; or shall pass, utter, or publish, or attempt to pass, utter, or publish, as true, any false, forged, or counterfeited note, purporting to be a Treasury note as aforesaid, knowing the same to be falsely forged or counterfeited, or shall pass, utter, or publish, or attempt to pass, utter, or publish, as true, any falsely altered Treasury note, issued as aforesaid, knowing the same to be falsely altered, every such person shall be deemed and adjudged guilty of felony, and being thereof convicted by due course of law, shall be sentenced to be imprisoned, and kept to hard labour, for a period not less than three years, nor more than ten years, and be fined in a sum not exceeding five thousand dollars.
-
-Punishment for forging of notes.
-
-And be it further enacted, That if any person shall make Punishment for engraving notes. or engrave, or cause or procure to be made or engraved, or shall have in his custody or possession any metallic plate, engraved after the similitude of any plate from which any notes issued as aforesaid shall have been printed, with intent to use such plate, or to cause or suffer the same to be used in forging or counterfeiting any of the notes issued as aforesaid; or shall have in his custody or possession any blank note or notes engraved and printed after the similitude of any notes issued as aforesaid, with intent to use such blanks, or cause or suffer the same to be used in forging or counterfeiting any of the notes issued as aforesaid; or shall have in his custody or possession any paper adapted to the making of notes, and similar to the paper upon which any such notes shall have been issued, with intent to use such paper, or cause or suffer the same to be used in forging or counterfeiting any of the notes issued as aforesaid; every such person, being thereof convicted by due course of law, shall be sentenced to be imprisoned, and kept to hard labour, for a term not less than three nor more than ten years, and be fined in a sum not exceeding five thousand dollars.
-
-Punishment for engraving notes.
-
-And be it further enacted, That the Secretary of the Treasury The Secretary of the Treasury authorized to make and issue such rules and regulations as he may deem proper to all persons authorized to receive Treasury notes on behalf of the United States. be, and he is hereby, authorized to make and issue, from time to time, such instructions, rules, and regulations to the several collectors, receivers of public money, depositories, and all others who may be authorized to receive the said Treasury notes on behalf of and as agents in any capacity for the United States, as to the safe keeping, disposition, return, and cancelling of the said notes so paid to and received by them respectively, and as to their accounts and returns to the Department of all such receipts as may seem to him best calculated to promote the public interests and convenience, and secure the United States and the 204TWENTY-FIFTH CONGRESS. Sess. I. Ch. 3, 4, 5. 1837. holders of the said notes against fraud and losses. Provided, That Proviso. nothing herein contained shall be so construed as to authorize the Secretary of the Treasury to reissue any of said notes, but upon the return of the said notes or any of them to the Treasury, the same shall be cancelled.
-
-The Secretary of the Treasury authorized to make and issue such rules and regulations as he may deem proper to all persons authorized to receive Treasury notes on behalf of the United States.
+Act of July 4, 1832, ch. 172.
 
 Proviso.
 
-And be it further enacted, That it shall be, and hereby is, Secretary of the Treasury to cause a monthly statement to be published. Power conferred by this act to determine on the 31st December, 1838. made the duty of the Secretary of the Treasury to cause a statement to be published monthly, of the amount of all Treasury notes issued or redeemed, in pursuance of the provisions of this act; and that the power to issue Treasury notes conferred on the President of the United States by this act, shall cease and determine on the thirty-first day of December, eighteen hundred and thirty-eight.
+Further proviso.
 
-Secretary of the Treasury to cause a monthly statement to be published.
+That the locations, sales, and transfers of John Pope, late Governor of Arkansas, of a quantity of the public land, not exceeding ten sections, (or six thousand four hundred acres), which was granted by Congress to Arkansas to build a State-house at Little Rock, the seat of Government of Arkansas, to sundry citizens of Arkansas, in pursuance of an authority vested in him by an act of Congress of the fourth day of July, in the year eighteen hundred and thirty-two, be, and the same are hereby, ratified and confirmed: Provided said location, sales, and transfers, were in conformity to legal subdivisions, be those divisions fractional quarter sections or not: And provided, also, That the gross amount of acres of land thus located, sold, and transferred, for the purpose aforesaid, does not exceed six thousand four hundred acres; and the President of the United States is hereby authorized and directed to cause patents to issue to said purchasers, their heirs, or their legal representatives, for the late Governor’s several locations, sales, and transfers, whenever the applications are properly made by said purchasers or their legal representatives.
 
-Power conferred by this act to determine on the 31st December, 1838.
+And be it further enacted, That the northeast and southwest Certain lands in the Mississippi land district, Arkansas, excepted from the provisions of this act. quarters of section twenty-seven, township eighteen south, range one west, the southeast quarter of section twenty-eight, same township and 208TWENTY-FIFTH CONGRESS. Sess. II. Ch. 3, 4, 5. 1838.209 range, the southwest quarter of section fifteen, township nineteen south, range one west, the northwest and southeast quarters of section nine, same township and range, all in the Mississippi land district, State of Arkansas, be, and the same are hereby, excepted from the provisions of this act.
 
-Approved, October 12, 1837.
+Certain lands in the Mississippi land district, Arkansas, excepted from the provisions of this act.
+
+Approved, January 16, 1838.
