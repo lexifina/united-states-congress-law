@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Amos Thompson.
+for the relief of Peter Samuel Jaccard.
 
-June 28, 1838.
+March 3, 1839.
 
-That the Secretary of War be, and he is hereby, authorized and required to place the name of Amos Thompson, of Mansfield,To be placed on pension roll. in the state of Connecticut, on the roll of revolutionary pensioners, and to pay him the sum of twenty dollars per annum, during his natural life, commencing on the fourth day of March, one thousand eight hundred and thirty-one.
+That Peter Samuel Jaccard, grantee of eighty acres of land in section thirty-one, in township thirteen south, rangeAuthorized to relinquish and enter land. two east, be, and he is hereby, authorized to relinquish to the United States, in such form as the Commissioner of the General Land Office shall prescribe, the certificate to the above described eighty acres of land; and upon such relinquishment being made, as aforesaid, the said Peter Samuel Jaccard shall be, and he is hereby, authorized to enter any other half-quarter section of land in the land .district of Shawneetown, Illinois.
 
-To be placed on pension roll.
+Authorized to relinquish and enter land.
 
-Approved, June 28, 1838.
+Approved, March 3, 1839.
