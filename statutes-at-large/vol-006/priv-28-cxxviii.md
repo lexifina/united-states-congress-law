@@ -1,11 +1,11 @@
 ## An Act
 
-to allow a pension to Nancy Williams, widow of David Williams, who was one of the captors of Major Andre.
+for the relief of Harvey Heth.
 
-March 3, 1843.
+June 17, 1844.
 
-That the Secretary of War is hereby authorizedTo be placed on pension roll. and required to place Nancy Williams, widow of David Williams, who was, during the war of the Revolution, one of the captors of Major Andre, on the roll of revolutionary pensioners, and pay to her two hundred dollars annually, during her life, to commence on the second day of August, one thousand eight hundred and thirty-one, at which date the said David Williams departed this life; the same to be paid as other pensions are paid.
+That the Secretary of War cause to be paid toPayment for corn destroyed by Indians. Harvey Heth, of Cass county, Indiana, the sum of four hundred dollars, out of the annuity which is or shall be due to the Wabash band of the Pottawatomie Indians; the said sum of four hundred dollars being the value of a field of corn used and destroyed by the said Indians, of the property of said Heth, in the year eighteen hundred and thirty-six.
 
-To be placed on pension roll.
+Payment for corn destroyed by Indians.
 
-Approved, March 3, 1843.
+Approved, June 17, 1844.
