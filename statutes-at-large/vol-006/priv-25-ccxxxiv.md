@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Charles Vattier.
+for the relief of the assignees of Jacob Clements, deceased.
 
-July 7, 1838.
+March 3, 1839.
 
-That the Secretary of War be, and he is hereby, directed to place the name of Charles Vatticr, of Cincinnati, inTo be placed on pension roll. the state of Ohio, on the roll of invalid pensioners, and that he be entitled to receive the sum of eight dollars per month, during his natural life, from the first day of January, eighteen hundred and thirty-eight.
+That the Secretary of the Treasury is herebyPayment for demurrage. authorized and directed to pay to the assignees of Jacob Clements, deceased, late owner of the brig Cumberland and schooner Active Trader, the sum of four thousand six hundred and twenty-eight dollars, for demurrage on those vessels at the port of Laguira, in the year eighteen hundred and twelve: Provided, That the assignees of the said Jacob Clements, deceased, shall release the United States from all claims whatsoever on account of said vessels.
 
-To be placed on pension roll.
+Payment for demurrage.
 
-Approved, July 7, 1838.
+Approved, March 3, 1839.
