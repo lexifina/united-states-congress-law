@@ -1,13 +1,11 @@
 ## An Act
 
-for the Relief of Christian Bar, of the State of Maryland.
+for the Relief of William H. Chase.
 
-May 14, 1856.
+August 23, 1856.
 
-ThatRecord of naturalization of Christian Hax may be amended. the circuit court of the United States for the fourth circuit and Maryland district, be, and it is hereby, authorized to amend the record of the naturalization of Christian Hax, of date the twenty-third of April, eighteen hundred and thirty-eight, so as to make the word “ Hanks” read “ Hax,” if satisfactory proof shall be introduced to said court to show that the said Christian Hax is the identical person who was then naturalized by order of the court, and that lus name has been entered upon the records of said court as “ Hanks ” by mistake or misprision of the clerk of said court. And the said record, when so amended, shall have the same force and effect as if no misprision or mistake had been made by the clerk in misstating his name in the order of said court: Provided,Proviso. Said amendment shall not be so construed as to affect the rights of any other person than the said “Hax” which may, by law, have vested prior to the correction of said record.
+That the accounting officers of Capt. Wm. H. Chase to be allowed $812.50, and $130 in his accounts.the treasury be directed to pass to the credit of William H. Chase, a major in the army, in the settlement of his accounts, the sum of eight hundred and twelve dollars and fifty cents, being for the amount heretofore disallowed him in lieu of quarters and fuel in the years eighteen hundred and thirty-eight and eighteen hundred and thirty-nine; and the further sum of one hundred and thirty dollars for money paid by him for the hire of a vessel to convey him, in the course of his duty, from Key West to Havana, in the year eighteen hundred and forty-five, amounting in all to the sum of nine hundred and forty-two [dollars] and fifty cents.
 
-Record of naturalization of Christian Hax may be amended.
+Capt. Wm. H. Chase to be allowed $812.50, and $130 in his accounts.
 
-Proviso.
-
-Approved, May 14, 1856.
+Approved, August 23, 1856.
