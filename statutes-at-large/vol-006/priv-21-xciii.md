@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of the legal representatives of Richard Eppes.
+for the relief of James Belger.
 
-May 10, 1830.
+March 2, 1831.
 
-That the Secretary of the Treasury pay to the Payment for clothing refunded to him.legal representatives of Richard Eppes, out of any money in the treasury, not otherwise appropriated, the sum of two hundred ninety-four dollars twenty-five cents, for that amount paid by him into the treasury, on account of clothing which was delivered to the fourth regiment of Virginia Militia, by the Quartermaster-General of the state of Virginia, and improperly debited in the account of said Eppes.
+That the Secretary of War be, and he is hereby, authorized and required to place the name of James Belger on the listTo be placed on pension list. of invalid pensioners, and to pay him at the rate of four dollars per month, to commence on the first day of January, one thousand eight hundred and thirty-one.
 
-Payment for clothing refunded to him.
+To be placed on pension list.
 
-Approved, May 10, 1830.
+Approved, March 2, 1831.
