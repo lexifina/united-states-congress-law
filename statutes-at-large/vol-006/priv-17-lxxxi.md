@@ -1,13 +1,15 @@
 ## An Act
 
-for the relief of the legal representatives of Marie Therese.
+for the relief of Woodson Wren.
 
-May 7, 1822.
+March 3, 1823.
 
-That the legal representatives of Marie Therese be, and they are hereby, confirmed in their title to a tract of land ofConfirmed in their title to a tract of land. three and a half arpens in front and forty back, situated on the right bank of the Bayou Rapide, in the parish of Rapide, and state of Louisiana, bounded above by the lands of Joseph Renois, and below by lands 272 SEVENTEENTH CONGRESS. Sess. I. Ch. 82, 83, 84, 85. 1822. formerly owned by Bolon Layssard; which boundaries shall be more particularly designated, under the direction of the register of the land Proviso.office of the district in which the said tract lies: Provided, however, That nothing in this act shall be so construed as to weaken the claim of any third person.
+That the register and receiver of the land office at Jackson Court House be, and they are hereby authorized and required, on the application of Woodson Wren, to receive and decide onRegister and receiver at Jackson Court House to decide on the claim. the proofs of his claim to a tract of land situated on the northeast side of the Bay of Biloxi, between Belle Fontaine Point and the old French Fort, which land he claims by virtue of a purchase from Littlepage Robertson; and the said officers are to be governed, in all respects, by the act, entitled “An act for adjusting the claims to land, and establishing land offices, in the districts east of the island of New Orleans,”Act of March 3, 1819, ch. 100. passed the third of March, one thousand eight hundred and nineteen; Provided, Such application be made before the first day of July, oneProviso. thousand eight hundred and twenty-three.
 
-Confirmed in their title to a tract of land.
+Register and receiver at Jackson Court House to decide on the claim.
+
+Act of March 3, 1819, ch. 100.
 
 Proviso.
 
-Approved, May 7, 1822.
+Approved, March 3, 1823.
