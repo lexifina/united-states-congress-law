@@ -1,25 +1,25 @@
 ## An Act
 
-making Appropriations for the Expenses of the Trial of the Impeachment of Andrew Johnson and other contingent Expenses of the Senate for the Year ending June thirty, eighteen hundred and sixty-eight, and for other Purposes.
+to provide for a Term of the Circuit and District Courts of the United States for the District of Vermont.
 
-May 19, 1868.
+Feb. 22, 1869.
 
-Appropriations for expenses of impeachment trial, &c.
+That a regular term of the circuit Terms of circuit and district courts in Vermont. Proviso.and district courts of the United States for the district of Vermont shall hereafter be held at Burlington, in said district, on the fourth Tuesday in February in each year: Provided, however, That this act shall not be construed to authorize any expenditure for the use of a building for such courts.
 
-That the following sums be, and the same are hereby, appropriated out of any money in the treasury not otherwise appropriated for the payment of the expenses of the trial of the impeachment of Andrew Johnson, and other contingent expenses of the Senate of the United States for the year ending June thirty, eighteen hundred and sixty-eight:
+Terms of circuit and district courts in Vermont.
 
-For expenses of the trial of the impeachment of Andrew Johnson, President of the United States, ten thousand dollars.
+Proviso.
 
-Miscellaneous.For miscellaneous items, forty thousand dollars.
+Court-house in Burlington.
 
-Miscellaneous.
+And be it further enacted, That permission is hereby given to the authorities of the State of Vermont to erect and maintain at their own expense a court-house, and also a jail upon or partly upon the southerly side of the lot of land belonging to the United States, in said Burlington, Proviso.on which the custom-house building stands: Provided, That no part of said lot shall be built upon or used for said purpose within fifty feet of said custom-house: And provided further, That said State authorities shall permit the courts of the United States to be held in said courthouse Courts. Prisoners. Jurisdiction.without charge for the use thereof, and shall permit prisoners held under the authority of the United States to be imprisoned in such jail. And for the purposes aforesaid jurisdiction is hereby ceded to the State of Vermont over the land so to be used and occupied.
 
-Capitol police.For deficiency in the appropriation for the payment of the Capitol police, and for additional policemen and incidental expenses thereof, seventeen thousand dollars.
+Proviso.
 
-Capitol police.
+Courts.
 
-Additional Messengers.For deficiency in the appropriation for the payment of additional messengers, fifteen thousand dollars.
+Prisoners.
 
-Additional Messengers.
+Jurisdiction.
 
-Approved, May 19, 1868.
+Approved, February 22, 1869.
