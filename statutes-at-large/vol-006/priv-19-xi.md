@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of the heirs and legal representatives of Louis Chretien, deceased.
+for the relief of Von Kapffe and Brune, of Baltimore.
 
-March 3, 1826.
+Feb. 8, 1827.
 
-$12,999 to be paid them, having been illegally collected from Louis Chretien, deceased.
+That the Secretary of the Treasury be, and he is hereby, authorized to allow to Messrs. Von Kapffe and Brune, of Baltimore,Drawback on playing cards allowed them. the benefit of drawback on two boxes of Spanish playing cards, imported into that port in the month of November, eighteen hundred and twenty-four, in the brig George and Henry, from Bremen, and by the said Von Kapffe and Brune exported from Baltimore to the Havanna, in the schooner Iris, William S. Taylor, master, and to refund to them the duties thereon paid, after a deduction of two and a half per centum, therefrom, upon satisfactory proof of the landing of the said cards in the Havanna, as provided by law in other cases.
 
-That there be paid to Gerard Chretien and Hypolite Chretien, heirs, and legal representatives, of Louis Chretien, late of the state of Louisiana, deceased, out of any money in the treasury not otherwise appropriated, the principal sum of twelve thousand nine hundred and ninety-nine dollars, with interest thereon, at the rate of six per centum, from the third day of April, eighteen hundred and twenty-two, until sixty days after the passage of this act; the said sum having been illegally collected by the Marshal of the United States, under a treasury warrant, from the said Louis Chretien, as one of the sureties of John Thompson, late collector of the direct tax for the second district of Louisiana.
+Drawback on playing cards allowed them.
 
-Approved, March 3, 1826.
+Approved, February 8, 1827.
