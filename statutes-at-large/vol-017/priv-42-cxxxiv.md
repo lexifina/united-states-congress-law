@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to William Hutchison, minor Son of Joseph Hutchison, deceased.
+authorizing the Secretary of the Treasury to settle and pay the Accounts of Colonel James F. Jaques.
 
-May 2, 1872.
+Feb. 12, 1873.
 
-That the Secretary of the InteriorPension to William Hutchison. be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of William Hutchison, minor son of Joseph Hutchison, deceased, of which minor, Cicero Sims, of Clinton county, Indiana, is guardian.
+That the Secretary of the TreasuryPayment to Colonel James F. Jaques. be, and he is hereby, authorized and directed to pay to Colonel James F. Jaques, out of any money in the treasury not otherwise appropriated, such sum as the President of the United States may direct, not exceeding six thousand seven hundred and nineteen dollars, for services performed and money expended by said Jaques during the recent rebellion, under the direction of the late President Abraham Lincoln: Provided, That the sum so paid shall be in full satisfaction for said services and expenditures.
 
-Pension to William Hutchison.
+Payment to Colonel James F. Jaques.
 
-Approved, May 2, 1872.
+Approved, February 12, 1873.
