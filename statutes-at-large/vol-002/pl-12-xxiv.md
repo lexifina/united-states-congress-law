@@ -1,13 +1,25 @@
 ## An Act
 
-authorizing the Secretary of the Treasury to locale the Lands reserved for the use of Jefferson College, in the Mississippi territory.
+making provision for an additional number of general officers.
 
-Feb. 20, 1812.
+Feb. 24, 1813.
 
 [Obsolete.]
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, The Secretary of the Treasury to locate in one body the thirty-six sections of land reserved for Jefferson College by the act of March 3, 1803, sec. 12. That the Secretary of the Treasury be, and he is hereby authorized and empowered to locate in one body, the thirty-six sections of land reserved for the use of Jefferson college m the Mississippi territory, by an act, entituled “An act regulating the grants of land, and providing for the sale of the lands of the United States south of the state of Tennessee,” passed on the third day of March, one thousand eight hundred and three, on any lands within the said territory not sold, or otherwise disposed of, and to which the Indian title has been extinguished.
+Act of March 3, 1815, ch. 78.
 
-The Secretary of the Treasury to locate in one body the thirty-six sections of land reserved for Jefferson College by the act of March 3, 1803, sec. 12.
+Six major generals to be appointed.
 
-Approved, February 20, 1812.
+Two aids-decamp allowed to each.
+
+Six brigadier generals to be also appointed.
+
+Aids, &c. &c.
+
+Their pay, &c. &c.
+
+That the President be, and he is hereby authorized by and with the advice and consent of the Senate, to appoint six major generals, in addition to those already authorized by law; each of whom shall be allowed two aidsde-camp to be taken from the officers of the line, and six brigadier generals, who shall be allowed a brigade major, and one aidde-camp, each to be taken also from the officers of the line.
+
+And be it further enacted, That the officers authorized by this act shall receive the same pay, forage, rations, and other emoluments, as the officers of the same grade of the present military establishment.
+
+Approved, February 24, 1813.
