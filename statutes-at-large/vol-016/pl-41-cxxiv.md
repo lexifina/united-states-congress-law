@@ -1,11 +1,13 @@
 ## An Act
 
-to fix the Salary of the Bailiff of the Court of Claims.
+to provide for the Redemption of Copper and other Token Coins.
 
-June 7, 1870.
+March 3, 1871.
 
-Salary of bailiff of court of claims established.
+All copper and base-metal coinage to be redeemed in sums of not less than twenty dollars.
 
-That from and after the passage of this act the annual salary of the bailiff of the court of claims shall be at the rate of fifteen hundred dollars per annum, to be paid as no provided by law.
+That the Secretary of the Treasury is hereby authorized and required to redeem in lawful money, under such rides and regulations as he may from time to time prescribe, all copper, bronze, copper-nickel, and base-metal coinage of every kind heretofore authorized by law, when presented in sums of not less than twenty Such coinage may be discontinued when, &cdollars; and whenever under this authority these coins are presented for redemption in such quantity as to show the amount outstanding to be redundant, the Secretary of the Treasury is authorized to discontinue or diminish the manufacture and issue of such coinage until otherwise ordered by him.
 
-Approved, June 7, 1870.
+Such coinage may be discontinued when, &c
+
+Approved, March 3, 1871.
