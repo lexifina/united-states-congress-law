@@ -1,11 +1,15 @@
 ## An Act
 
-for the relief of the heirs of Lieutenant William Russwurm, deceased.
+for the relief of the heirs and legal representatives of the late Hubert Farmer, deceased.
 
-June 12, 1838.
+March 3, 1839.
 
-That the proper accounting officers of the treasury be, and they are hereby, required to settle the account of William Russwurm,Five years’ Full pay of a lieutenant to be allowed. deceased, and allow to his heirs five years’ full pay as a lieutenant in the North Carolina line, on continental establishment; which five years’ full pay, is the commutation of his half pay for life, to be paid to the heirs of the said William Russwurm, deceased, out of any money in the treasury not otherwise appropriated.
+That the heirs and legal representatives of the late Robert Farmer, deceased, be, and they hereby are, confirmed in Land title con-finned.their title to a certain tract, of land, commonly called the Island; bounded on the north, by the Bayou Chatague; on the south, by the Bayou Marmott; on the east, by the river Mobile; and on the west, by the said bayou, situate about a mile above or north of the city of Mobile, in the state of Alabama, and containing about four hundred acres, more or less; and the Commissioner of the General Land Office is hereby authorized to issue a patent to said heirs, agreeably to their petition: Provided, however, That this act shall be deemed and taken only asProviso. relinquishment on the part of the United States of all their right, title, claim, and interest to the said tract of land. And provided further,Proviso. 762 TWENTY-FIFTH CONGRESS. Sess. III. Ch. 106, 107, 108, 109. 1839. That this relinquishment shall not extent to more than four hundred acres of land, nor shall the same in any manner interfere with the prior legal or equitable rights of others.
 
-Five years’ Full pay of a lieutenant to be allowed.
+Land title con-finned.
 
-Approved, June 12, 1838.
+Proviso.
+
+Proviso.
+
+Approved, March 3, 1839.
