@@ -1,11 +1,13 @@
 ## An Act
 
-for the relief of George Armroyd and Company.
+for the relief of Abraham Whipple, late a Captain in the Navy of the United States.
 
-Jan. 19, 1811.
+Dec. 12, 1811.
 
-Drawback allowed them.
+That the Secretary of theA pension to Abr. Whipple. Navy be, and hereby is directed to place upon the navy list of invalid pensioners of the United States, Abraham Whipple, late a captain in t the navy of the United States, who has been so disabled in the line of his duty, while in service, that he is unable to support himself by labor; and who shall be entitled to receive one half the monthly pay of a captain in the navy, to commence from the first day of January, one thousandAct of April 23, 1800, ch. 33. eight hundred and ten, agreeably to the provisions contained in “An act for the better government of the navy of the United States.”
 
-That the collector of the customs for the port of Wilmington, in the State of Delaware, be, and he is hereby directed to allow George Armroyd and Company the drawback of duties on certain merchandise exported from the port of Philadelphia by them, in the month of October, one thousand eight hundred and nine, which merchandise, so exported, was imported into the district of Wilmington aforesaid, on the tenth of July, one thousand eight hundred and seven, in the schooner Christianstadt, and thence shipped coastwise to the port of Philadelphia, in the sloops Caroline and Anne: Provided, nevertheless, That nothing herein contained shall be so construed as to compel the collector of Wilmington to grant the allowance of the drawback of duties aforementioned, until he shall receive from the collector of the port of Philadelphia satisfactory proof that the merchandise was shipped according to the forms of the laws, in such cases made and provided; and also satisfactory proof from the said George Armroyd and Company, that the merchandise has been landed in some foreign port or place.
+A pension to Abr. Whipple.
 
-Approved, January 19, 1811.
+Act of April 23, 1800, ch. 33.
+
+Approved, December 12, 1811.
