@@ -1,163 +1,55 @@
 ## An Act
 
-making Appropriations for certain Fortifications of the United States, for the Year ending on the thirtieth of June, one thousand eight hundred and forty-seven.
+to establish a Court at Key West, in the State of Florida, and for other Purposes.
 
-May 13, 1846.
+Feb. 23, 1847.
 
-That the following sums be, and they are hereby, appropriated, to be paid out of anyAppropriation. unappropriated money in the treasury, for the preservation, repairs, and construction of certain fortifications, for the year ending the thirtieth day of June, one thousand eight hundred and forty-seven:
+ThatSupplementary act, post, p. 132.Southern District of Florida established. all that part of the State of Florida lying south of a line drawn due east and west from the northern point of Charlotte Harbor, including the islands, keys, reefs, shoals, harbors, bays and inlets, south of said line, shall be erected into a new judicial district, to be called the Southern District of Florida; a District Court shall be held in said Southern District,District Court. to consist of one judge, who shall reside at Key West, in said district, and be called a district judge; and shall in all things have and exercise the jurisdiction and powers of a District and Circuit CourtJurisdiction. of the United States within the district aforesaid; and appeals may be allowed and writs of error sued out and made returnable in the Supreme Court, in the same manner and under the same rules and regulations as appeals and writs of error are allowed and sued out from and to a Circuit Court.Clerk. The judge shall appoint a clerk, who shall reside and keep the records of the court at the place of holding the same; and shah receive for the services he may perform the same fees to which the clerk of the Louisiana District is entitled for similar services.
 
-Appropriation.
+Supplementary act, post, p. 132.
 
-For defensive works and barracks near Detroit, Michigan, thirtyDetroit. thousand dollars.
+Southern District of Florida established.
 
-Detroit.
+District Court.
 
-For defensive works and barracks near Buffalo, New York, twenty-fiveBuffalo. thousand dollars.
+Jurisdiction.
 
-Buffalo.
+Clerk.
 
-For repairing and rebuilding barracks and storehouses at FortFort Niagara. Niagara, New York, five thousand five hundred dollars.
+And be it further enacted, ThatSessions of the court. the judge of said district shall hold two regular terms of court in each year at Key West; the one commencing on the first Monday in May, the other, on the first Monday of November in each year.Extra sessions. He shall also hold extra sessions of said court from time to time, at such places in said district as occasion may require, to despatch the business of said court; and, for the purpose of hearing and deciding all cases of admiralty and maritime jurisdiction, the said court shall be at all times open.
 
-Fort Niagara.
+Sessions of the court.
 
-For Fort Ontario, at Oswego, New York, eight thousand dollars.Fort Ontario.
+Extra sessions.
 
-Fort Ontario.
+And be it further enacted, ThatWreckers to be licensed. no vessel, nor master there-of, shall be regularly employed in the business of wrecking on the coast of Florida without the license of the judge of said court; and, before licensing any vessel or master, the judge shall be satisfied that the vessel is seaworthy, and properly and sufficiently fitted and equipped for the business of saving property shipwrecked and in distress; and that the master thereof is trustworthy, and innocent of any fraud or misconduct in relation to any property shipwrecked or saved on said coast.
 
-For fortifications at the outlet of Lake Champlain, New York, forty-fiveOutlet of Lake Champlain. thousand dollars.
+Wreckers to be licensed.
 
-Outlet of Lake Champlain.
+And be it further enacted, ThatCompensation of judge. there shall be allowed to the judge aforesaid an annual salary of two thousand dollars, to be paid to him quarterly from the time of his appointment.
 
-For fort at the narrows of the Penobscot River, near Bucksport,Fort at narrows of Penobscot. Maine, thirty-five thousand dollars.
+Compensation of judge.
 
-Fort at narrows of Penobscot.
+And be it further enacted, ThatDistrict attorney to be appointed. there shall be appointed in said district a person learned in the law, to act as attorney for the United States, who shall, in addition to his stated fees,Pay. be paid by the United States two hundred dollars as a full compensation for all extra services.
 
-For repairs of Fort Preble, Portland harbor, Maine, ten thousandFort Preble. dollars.
+District attorney to be appointed.
 
-Fort Preble.
+Pay.
 
-For repairs at Fort Scammel, Portland harbor, Maine, twenty-fiveFort Scammel. thousand dollars.
+And be it further enacted, ThatMarshal to be appointed. there shall be appointed in said district a marshal, who shall perform the same duties, be subject to the same regulations and penalties, and be entitled to the same fees as are allowed to marshals in the District of Louisiana, and shall, moreover, be entitled to the sum of two hundred dollars annually,Pay. as a compensation for all extra services.
 
-Fort Scammel.
+Marshal to be appointed.
 
-For repairs of Fort McClary, Portsmouth harbor, New Hampshire,Fort McClary, and land for site. including the purchase of land for extension of site, six thousand dollars.
+Pay.
 
-Fort McClary, and land for site.
+And be it further enacted, That the provisions of the act132TWENTY-NINTH CONGRESS. Sess. 132. passedProvisions of the act of 1847, ch. 17, apply to the records, proceedings, &c. of the court established by this act. at this session, entitled “An Act to regulate the Exercise of the appellate Jurisdiction of the Supreme Court of the United States in certain Cases, and for other Purposes,” shall be held to apply to all records, proceedings, judgments, or decrees transferred to the court hereby established; and all and singular the records and proceedings, judgments or decrees specified in said act, that arose or pending, or claimed to be pending as stated in said act, in or before the superior court of the Southern District of the late Territory of Florida, and provided by said act to be transferred to the District Court of the United States for the District of Florida, shall be, and are hereby, transferred to the court hereby created, and all the provisions of said act relating to said District Court of the United States for the District of Florida, or respecting the removal of judgments or decrees in such cases to the Supreme Court of the United States, or otherwise relating to such cases, shall be deemed and held to apply to the court hereby created, the same as to said District Court of the United States for said District of Florida, and to the cases so as aforesaid transferred to the court hereby created.
 
-For repairs of fortifications on Governor’s Island, Boston harbor,Governor’s Island, Boston. Massachusetts, thirty thousand dollars.
+Provisions of the act of 1847, ch. 17, apply to the records, proceedings, &c. of the court established by this act.
 
-Governor’s Island, Boston.
+And be it further enacted, ThatSaid Court to be called the PSorthern District Court of Florida. the title and name of said District Court of the United States for the District of Florida shall hereafter be, “the District Court of the United States for the Northern District of Florida;” and that the judge of said Northern District shall, in addition to the terms of his court heretofore prescribed to be held within said Northern District,Terms of courts for said district. hold one term of the court for said district at Apalachicola on the first Monday in February of each year, and one term of said court at Pensacola on the first Mon-day in March of each year, for the trial of causes arising in the western section of the State of Florida.
 
-For Fort Warren, Boston harbor, Massachusetts, forty-five thousandFort Warren. dollars.
+Said Court to be called the PSorthern District Court of Florida.
 
-Fort Warren.
+Terms of courts for said district.
 
-For Fort Adams, Newport harbor, Rhode Island, fifteen thousandFort Adams. dollars.
-
-Fort Adams.
-
-For rebuilding Fort Trumbull, New London harbor, Connecticut,Fort Trumbull. twenty thousand dollars.
-
-Fort Trumbull.
-
-For Fort Schuyler, East River, New York, forty thousand dollars.Fort Schuyler.
-
-Fort Schuyler.
-
-For repairs at Fort Wood, and sea-wall of Bedlow’s Island, New York,Fort Wood, and sea-wall of Bedlow’s Island. forty thousand dollars.
-
-Fort Wood, and sea-wall of Bedlow’s Island.
-
-For repairs of Fort Hamilton, New York, thirty thousand dollars.Fort Hamilton.
-
-Fort Hamilton.
-
-For repairs of Fort Madison, Annapolis harbor, Maryland, tenFort Madison thousand dollars.
-
-Fort Madison
-
-Fort Washington.For repairs of Fort Washington, Potomac River, Maryland, twenty-six thousand dollars.
-
-Fort Washington.
-
-Fort Monroe.For Fort Monroe, Hampton Roads, Virginia, seventy-five thousand dollars.
-
-Fort Monroe.
-
-Fort Caswell.For preservation of the site of Fort Caswell, mouth of Cape Fear River, North Carolina, fifteen thousand dollars.
-
-Fort Caswell.
-
-Fort Moultrie.For preservation of the site of Fort Moultrie, Charleston harbor, South Carolina, fifteen thousand dollars.
-
-Fort Moultrie.
-
-Drunken Dick Shoal.For dike to Drunken Dick Shoal, Charleston harbor, South Carolina, thirty-five thousand dollars.
-
-Drunken Dick Shoal.
-
-Fort Sumter.For Fort Sumter, Charleston harbor, South Carolina, forty-five thousand dollars.
-
-Fort Sumter.
-
-Fort Pulaski.For Fort Pulaski, Savannah River, Georgia, twenty-five thousand dollars.
-
-Fort Pulaski.
-
-Fort Jackson.For repairs of Fort Jackson, Savannah River, Georgia, fifteen thousand dollars.
-
-Fort Jackson.
-
-Fort Pickens.For Fort Pickens, Pensacola harbor, Florida, ten thousand dollars.
-
-Fort Pickens.
-
-Fort Barrancas.For Fort Barrancas, and the erection of barracks thereat, Pensacola harbor, Florida, fifty thousand dollars.
-
-Fort Barrancas.
-
-Fort Morgan.For repairs of Fort Morgan, Mobile Point, Alabama, forty thousand dollars.
-
-Fort Morgan.
-
-Fort Pike.For repairs of Fort Pike, and preservation of site, Louisiana, thirteen thousand dollars.
-
-Fort Pike.
-
-Fort Wood, La.For repairs of Fort Wood, Louisiana, six thousand five hundred dollars.
-
-Fort Wood, La.
-
-Battery Bienvenue, La.For repairs of Battery Bienvenue, Louisiana, five thousand dollars.
-
-Battery Bienvenue, La.
-
-Fort Jackson.For repairs of Fort Jackson, Mississippi River, Louisiana, twenty-five thousand dollars.
-
-Fort Jackson.
-
-Fort St. Philip.For repairs of Fort St. Philip, Mississippi River, Louisiana, thirty-thousand dollars.
-
-Fort St. Philip.
-
-Fort Livingston.For Fort Livingston, Grand Terre Island, Barrataria Bay, Louisiana, forty thousand dollars.
-
-Fort Livingston.
-
-Florida Reef.For fortifications on the Florida Reef, two hundred thousand dollars.
-
-Florida Reef.
-
-Contingencies.For contingencies of fortifications, fifty thousand dollars.
-
-Contingencies.
-
-Armament.For the armament of fortifications, three hundred thousand dollars.
-
-Armament.
-
-And be it further enacted, That the President of the United When to be expended.States may, in his discretion, direct the expenditure of any of the foregoing appropriations, at any time after the passage of this act.
-
-When to be expended.
-
-Approved, May 13, 1846.
+Approved, February 23, 1847.
