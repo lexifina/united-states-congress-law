@@ -1,13 +1,15 @@
 ## An Act
 
-confirming Locations of Land Warrants under certain Circumstances.
+for the Relief of Congressional Township number twenty-seven, North, of Range Number six, East, in Wabash County, Indiana.
 
-June 3, 1858.
+March 3, 1859.
 
-That in all cases in which locationsLocations with bounty land warrants where excess was paid in cash, confirmed, if regular in other respects.Proviso. have been made with bounty-land warrants on lands which were subject to entry at private sale, but upon individual competition were put up to the highest bidder, and the excess paid for in cash, such locations shall be, and they are hereby, confirmed, if in all other respects regular, and authority is hereby given to issue patents accordingly: Provided, That such confirmation shall only extend to cases existing prior to the passage of this act.
+That the auditor of the countyAuditor of Wabash county, Indiana, may enter certain lands in lieu of deficit of school lands, &c. of Wabash, aforesaid, for the time being, be authorized and allowed to enter in his own official name for the quantity of five hundred and thirty-seven and ninety one-hundredths acres, in legal subdivisions, of any lands of the United States, on any part of the public domain subject to private entry, at the minimum price of one dollar and twenty-five cents per acre, the same, when so entered being hereby made, and declared to be for the benefit of the inhabitants of congressional township number twenty-seven, north, of range number six, east, in the county of Wabash, and State of Indiana, and to stand in lieu of a deficit of that quantity in the amount of school lands belonging to said township, and to be held and controlled in the same manner.
 
-Locations with bounty land warrants where excess was paid in cash, confirmed, if regular in other respects.
+Auditor of Wabash county, Indiana, may enter certain lands in lieu of deficit of school lands, &c.
 
-Proviso.
+And be it further enacted, That when the said lands shall have been selected and entered as aforesaid, and duly reported to and approved by the Secretary of the Interior, he shall cause a patent or patents to issuePatent to issue therefor. therefor.
 
-Approved, June 3, 1858.
+Patent to issue therefor.
+
+Approved, March 3, 1859.
