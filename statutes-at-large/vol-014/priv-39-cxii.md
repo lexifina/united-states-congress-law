@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to Mrs. Martha Stevens.
+for the Relief of J. and O. P. Cobb & Co.
 
-June 8, 1866.
+Feb. 28, 1867.
 
-Pension to Martha Stevens.
+Claim of J. and O. P. Cobb & Co. for bay to be paid.
 
-That the Secretary of the Interior be, and he is hereby, directed to place the name of Mrs. Martha Stevens, widow of John F. Stevens, late deputy provost-marshal of the fourth congressional district of the State of Indiana, on the pension roll, at the rate of seventeen dollars per month, to commence from the tenth day of June, eighteen hundred and sixty-three, and to continue during her widowhood.
+That the treasurer of the United States be, and he is hereby, authorized and directed to pay to J. and O. P. Cobb & Co., of Aurora, Indiana, the sum of seven thousand eight hundred and ninety dollars and eighteen cents, out of any money heretofore or hereafter appropriated and applicable to the payment of claims against the quartermaster’s bureau, in full discharge of all claim of the said J. and O. P. Cobb & Co. for bay taken and destroyed by order of General Boyle, on the Ohio river, in July, eighteen hundred and sixty-three.
 
-Approved, June 8, 1866.
+Approved, February 28, 1867.
