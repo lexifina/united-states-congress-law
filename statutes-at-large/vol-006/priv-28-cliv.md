@@ -1,11 +1,15 @@
 ## An Act
 
-for the relief of the legal representative of Robert T. Spence.
+granting; a pension to “ Milly,” an Indian woman of the Creek nation.
 
-March 3, 1843.
+June 17, 1844.
 
-That the Secretary of the Treasury be, and heA credit to be allowed him, tec. hereby is, authorized to allow to the legal representative of Robert T. Spence, a credit of four hundred and twenty dollars and ten cents, with interest on two hundred and forty-five dollars and ten cents thereof from the time that the United States calculated and recovered interest in the judgment obtained by them against the said representative, on account of the liability of her intestate as security of G. K. Spence, on a balance appearing upon the books of the treasury department to be due from the said G. K. Spence for treasury notes by him received in eighteen hundred and fifteen, and like interest on one hundred and seventy-five dollars thereof from the same time, provided that time be not anterior to the ninth day of November, eighteen hundred and nineteen; and if it be, then from the said ninth day of November, eighteen [hundred] and nineteen, upon a judgment in favor of the United States, and against the said representative, in a suit upon a bond executed by her intestate as the security of the said G. K. Spence.
+That the Secretary of War be, and he is hereby,A pension granted to her. authorized and directed to pay to Milly, an Indian woman of the Creek nation, and daughter of the prophet Francis, a pension at the rate of ninety-six dollars per annum, payable semi-annually during her natural life, as a testimonial of the gratitude and bounty of the United States for the humanity displayed by her in the war of one thousand eight hundred and seventeen and one thousand eight hundred and eighteen, in saving the life of an American citizen, who was a prisoner in the hands of her people and about to be put to death by them; the said pension to commence and take effect from the fourth day of September, one thousand eight hundred and forty-three.
 
-A credit to be allowed him, tec.
+A pension granted to her.
 
-Approved, March 3, 1843.
+And be it further enacted, That the Secretary of War be,A medal to be given to her. and he is hereby authorized and directed to procure, and transmit to the said Milly, a medal with appropriate devices impressed thereon, of the value of not exceeding twenty dollars, as an additional testimonial of the gratitude of the United States.
+
+A medal to be given to her.
+
+Approved, June 17, 1844.
