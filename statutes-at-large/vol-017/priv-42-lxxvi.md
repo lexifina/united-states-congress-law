@@ -1,11 +1,11 @@
 ## An Act
 
-relating to the Capture of the Albemarle.
+granting a Pension to Benjamin Clark.
 
-April 1, 1872.
+Jan. 28, 1873.
 
-That the prize case of the rebelThe prize case of the Albemarle to be re-examined, &c. iron-clad man-of-war Albemarle shall be taken up and re-examined by the proper United States court, that the captors may obtain an appraisal such as is required by the prize laws of Congress.
+Pension to Benjamin Clark.
 
-The prize case of the Albemarle to be re-examined, &c.
+That the Secretary of the Interior be, and he is hereby, authorized and directed to place upon the pension roll, subject to the provisions and limitations of the pension laws, the name of Benjamin Clark, of Beech creek, in the county of Clinton, and State of Pennsylvania, at the rate of eight dollars per month from the passage of this act.
 
-Approved, April 1, 1872.
+Approved, January 28, 1873.
