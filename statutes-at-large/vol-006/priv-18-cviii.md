@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Isaac Collyer and others.
+for the relief of Reuben Ewing and others.
 
-May 19, 1824.
+March 3, 1825.
 
-That the Collector for the District of Marblehead, in the state of Massachusetts, be, and he is hereby, directed toTo pay to him the amount of his fishing vessel’s allowance. pay to Isaac Collyer, owner of a fishing schooner, called the Dove, of sixty-eight tons, and to the persons composing the crew of the said vessel, the amount of the allowance to which the said vessel would have been entitled, had she returned into port after completing her fishing term; to be distributed according to law.
+That the Agent of the Treasury be empowered and directed to cause that the judgment recovered in the state of KentuckyJudgment against him to be endorsed satisfied. against Reuben Ewing and others, the security of William Whitsell, late Regimental Paymaster, be endorsed satisfied, on the payment of sixty dollars, the interest on this sum, and the costs of suit.
 
-To pay to him the amount of his fishing vessel’s allowance.
+Judgment against him to be endorsed satisfied.
 
-Approved, May 19, 1824.
+Approved, March 3, 1825.
