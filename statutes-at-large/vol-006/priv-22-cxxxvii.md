@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of the representatives of David Dardin, deceased.
+for the relief of William Stewart.
 
-June 15, 1832.
+March 2, 1833.
 
-That the proper accounting officers of the treasury department be, and they are hereby, required to settle the account 496 TWENTY-SECOND CONGRESS. Sess. I. Ch. 138, 139, 142, 143. 1832. David Dardin’s heirs paid for the stud horse Romulus.of the legal representatives of David Dardin, deceased, and to allow them one thousand five hundred dollars; to be paid and received in full satisfaction of a certificate of the date of sixth February, one thousand seven hundred and eighty-one, given by Epaphroditus Rudder, then a lieutenant in the American army, to the said David Dardin, for seven hundred and fifty pounds, specie, of the currency of Virginia, for a stud horse called “Romulus,” impressed for the public service; and that the same be paid out of any money in the treasury not otherwise appropriated.
+That the Secretary of the Treasury be, and Excess of purchase money for land to be refunded. he is hereby, directed to repay to William Stewart, his heirs or legal representatives, out of any moneys in the treasury not otherwise appropriated, the sum of ninety-two dollars and sixty cents; the same being an excess of purchase money paid by the same William Stewart, on the north-east quarter of section thirty-six, in township ten, of range three, east, in the district of lands subject to sale at Cincinnati, in Ohio, at the rate of two dollars per acre, for forty-six acres and thirty-hundredths of an acre, over and above the true contents of the said quarter section, as reported by the Surveyor-General in the official plat of survey.
 
-David Dardin’s heirs paid for the stud horse Romulus.
+Excess of purchase money for land to be refunded.
 
-Approved, June 15, 1832.
+Approved, March 2, 1833.
