@@ -1,11 +1,13 @@
 ## An Act
 
-for the relief of James C. Hallock.
+for the relief of Joseph Ramsey.
 
-May 23, 1844.
+Feb. 27, 1845.
 
-That the Secretary of War be, and he hereby is,To be placed on pension roll. directed to place the name of James C. Hallock, of’Dutchess county’ New York, on the pension list of invalid pensioners of the United States; and that the said James C. Hallock be entitled to receive a pension, at TWENTY-EIGHTH CONGRESS. Sess. I. Ch. 33, 34, 35, 36. 1844. 911 the rate of eight dollars per month, from the first day of January, one thousand eight hundred and thirty-six, and to continue during his natural life.
+That Joseph Ramsey, of Wythe county, Virginia, be, and he is hereby, discharged from all further liability uponDischarged from a certain judgment. a judgment had and now outstanding against him, John H. Price and Samuel McCamant, in favor of the United States in the district court oi the United States for the western district of Virginia, at September term, eighteen hundred and thirty-nine, of said court: Provided, ThatProviso. nothing herein contained shall operate to discharge the said John H. Price and the said Samuel McCamant in any way from their liability on said judgment.
 
-To be placed on pension roll.
+Discharged from a certain judgment.
 
-Approved, May 23, 1844.
+Proviso.
+
+Approved, February 27, 1845.
