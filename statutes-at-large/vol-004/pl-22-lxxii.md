@@ -1,101 +1,25 @@
 ## An Act
 
-making additional appropriations for the improvement of certain harbours, and for removing obstructions at the mouths of certain rivers, for the year one thousand eight hundred and thirty.
+providing for the postponement of the trial of certain cases now pending in the superior courts of Arkansas territory, and for withholding from sale or entry certain lands in said territory.(a)(a) Under the provisions of the act of Congress, passed 26th May, 1824, ch. 173, proceedings were instituted in the superior court of the territory of Arkansas, by which a confirmation was claimed of a grant of land alleged to have been made to the petitioner, Sampeyreac, by the Spanish government prior to their cession of Louisiana to the United States, by the treaty of April 3, 1803. This claim was opposed by the district attorney of the United States, and the court, after hearing the evidence, decreed that the petitioner recover the land from the United States. Afterwards the district attorney of the United States, proceeding on the authority of the act of Congress, May 8, 1830, filed a bill of review, founded on the allegation that the original decree was obtained by fraud and surprise; that the documents produced in support of the claim of Sampeyreac were forged, and that the witnesses who had been examined to sustain the same were perjured. At a subsequent term Stewart was allowed to become a defendant to the bill of review, and filed an answer, in which the fraud and perjury are denied, and in which he asserts that if the same were committed he is ignorant thereof; and asserts that he is a bona fide purchaser of the land, for a valuable consideration, from John J. Bowie, who conveyed to him the claim of Sampeyreac, by deed, dated the 22d October, 1828. On a final hearing the superior court of the territory of Arkansas, being satisfied of the forgery, perjury, and fraud, reversed the original decree. Held, by the Supreme Court of the United States, that those proceedings were legal, and were authorised by the act of May 5, 1830, ch. 90. Sampeyreac v. The United States. 7 Peters, 222.
 
-April 23, 1830.
+April 20, 1832.
 
-[Obsolete.]
+District attorney authorized to suspend proceedings, &c.
 
-Appropriations for continuance of certain works.
+That the district attorney of the United States for the territory of Arkansas be, and he is hereby, authorized and required to postpone until after the expiration of the next session of the Supreme Court of the United States, all further proceedings in any case which has been tried, or now is pending for trial, in the superior court of the territory of Arkansas, upon which bills of review have been filed in said superior court on the part of the United States, Act of May 26, 1824, ch. 173.Act of May 8, 1830, ch. 90.under the provisions of an act, passed May the eighth, one thousand eight hundred and thirty, entitled “An act for further extending the powers of the judges of the superior court of the territory of Arkansas, under the act of the twenty-sixth day of May, one thousand eight hundred Proviso.and twenty-four, and for other purposes.” Provided, however, that nothing in this act shall be applicable to any of the aforesaid cases now pending for trial on appeals in the Supreme Court of the United States: Proviso.And provided also, That nothing herein contained shall prejudice the rights of any of the parties: Provided, also, That no extra compensationProviso. shall be allowed said judges until after the termination of the next term of the Supreme Court of the United States, after which the judges shall proceed to dispose of said cases under the provisions of said acts, and then be allowed the additional compensation from said time, until the cases are disposed of, or tried, by the said courts of Arkansas.
 
-That the following sums of money be, and the same are hereby, appropriated for carrying on and completing certain works heretofore commenced, to be paid out of any money in the treasury, not otherwise appropriated, viz:
+Act of May 26, 1824, ch. 173.
 
-Huron river.For removing obstructions at the mouth of Huron river, Ohio, one thousand eight hundred and eighty dollars and thirty-six cents.
+Act of May 8, 1830, ch. 90.
 
-Huron river.
+Proviso.
 
-Grand river.For completing the removal of obstructions at the mouth of Grand river, Ohio, five thousand five hundred and sixty-three dollars and eighteen cents.
+Proviso.
 
-Grand river.
+Proviso.
 
-Cleaveland harbour.For completing the improvements of Cleaveland harbour, Ohio, one thousand seven hundred and eighty-six dollars and fifty-six cents.
+Lands to be withheld from sale.And be it further enacted, That the President of the United States shall pause al) the lands, the titles to which are involved in, or dependent upon, the trial of said bills of review, which are claimed by purchasers after the rendition of the original judgment, to be withheld from sale until the further order of Congress.
 
-Cleaveland harbour.
+Lands to be withheld from sale.
 
-Black river.For removing sand bar at or near the mouth of Black river, Ohio, eight thousand five hundred and fifty-nine dollars and seventy-seven cents.
-
-Black river.
-
-For improving the navigation of Conneaut creek, Ohio, six. thousandConneaut creek. one hundred and thirty-five dollars and sixty-five cents.
-
-Conneaut creek.
-
-For completing piers at the mouth of Dunkirk harbour, New York,Dunkirk harbour. one thousand three hundred and forty-two dollars and seventy-five cents.
-
-Dunkirk harbour.
-
-For completing piers at Buffalo harbour, New York, fifteen thousandBuffalo harbour. four hundred and eighty-eight dollars.
-
-Buffalo harbour.
-
-For extending the pier at Black Rock, three thousand one hundredBlack Rock. and ninety-eight dollars.
-
-Black Rock.
-
-For improving the navigation of Genesee river, New York, thirteenGenesee river. thousand three hundred and thirty-five dollars.
-
-Genesee river.
-
-For removing obstructions at the mouth of Big Sodus bay, New York,Big Sodus bay. fifteen thousand two hundred and eighty dollars.
-
-Big Sodus bay.
-
-For completing the removal of the sand bar at or near the mouth ofMerrimack river. Merrimack river, Massachusetts, three thousand five hundred and six dollars and seventy-two cents.
-
-Merrimack river.
-
-For the preservation of Plymouth beach, Massachusetts, one thousandPlymouth beach. eight hundred and fifty dollars.
-
-Plymouth beach.
-
-For erecting piers or other works at or near Stonington harbour, Connecticut,Stonington harbour. sixteen thousand four hundred and ninety-one dollars and sixty-seven cents.
-
-Stonington harbour.
-
-For deepening an inland passage between St. John’s and St. Mary’sSt. John’s, &c. rivers, fifteen hundred dollars.
-
-St. John’s, &c.
-
-For improving the navigation of the Mississippi and Ohio rivers, fiftyMississippi and Ohio rivers. thousand dollars.
-
-Mississippi and Ohio rivers.
-
-For removing obstructions to the navigation of the Kennebec river, atKennebeck river. Lovejoy’s narrows, Maine, five thousand dollars.
-
-Kennebeck river.
-
-For improving the harbours of New Castle, Marcus Hook, Chester,Harbour of N. Castle, &c. and Port Penn, in the Delaware river, ten thousand dollars.
-
-Harbour of N. Castle, &c.
-
-For improving the Cape Fear river, below Wilmington, North Carolina,Cape Fear river. twenty-five thousand six hundred and eighty-eight dollars.
-
-Cape Fear river.
-
-For completing the removal of obstructions in the Appalachicola river,Appalachicola river. in Florida, two thousand dollars.
-
-Appalachicola river.
-
-For completing the removal of obstructions in the river and harbourSt. Mark’s river. of St. Marks in Florida, ten thousand dollars.
-
-St. Mark’s river.
-
-For completing the breakwater at Hyannis harbour, in Massachusetts,Breakwater at Hyannis. six thousand five hundred and seventeen dollars and eighty-two cents.
-
-Breakwater at Hyannis.
-
-For carrying on the works of the Delaware breakwater, for the yearDelaware breakwater. one thousand eight hundred and thirty, one hundred thousand dollars; and for carrying on the same works during the first quarter of one thousand eight hundred and thirty-one, sixty-two thousand dollars.
-
-Delaware breakwater.
-
-Approved, April 23, 1830.
+Approved, April 20, 1832.
