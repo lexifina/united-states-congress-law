@@ -1,11 +1,15 @@
 ## An Act
 
-to change the Name of the Bark Abeona to Mount Vernon.
+to change the Names of the American-built vessels “J. H. Holmes” and “Franklin Pierce.”
 
-May 10, 1854.
+Feb. 6, 1855.
 
-That the Secretary of the THIRTY-THIRD CONGRESS. Sess. I. Ch. 57, 58, 63, 64, 65. 1854. 781Treasury be, and he is hereby, authorized to issue to the Register to issue to the Abeona, under the name of Mount Vernon.owners of the Bark Abeona, of New Orleans, a register under the name of Mount Vernon.
+Register to issue to the J. H. Holmes under name of The Effort.
 
-Register to issue to the Abeona, under the name of Mount Vernon.
+That the Secretary of the Treasury be, and he is hereby, authorized to grant a register to the schooner “J. H. Holmes,” an American-built vessel, now owned by Henry Gerdtz and Carston Nohrden, citizens of Charleston, in the State of South Carolina, and that the name of the said schooner be changed to that of “Effort.”
 
-Approved, May 10, 1854.
+Register to issue to the Franklin Pierce under the name of The Texana.
+
+And be it further enacted, That the Secretary of the Treasury be, and he is hereby, authorized to grant a register to the steamer “Franklin Pierce,” an American-built vessel, now owned by L. T. Murdock and W. W. Witherbury, citizens of the city of Cincinnati, in the State of Ohio, and that the name of the said boat be changed to that of “Texana.”
+
+Approved, February 6, 1855.
