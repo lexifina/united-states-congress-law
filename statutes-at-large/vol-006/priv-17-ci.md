@@ -1,13 +1,11 @@
 ## An Act
 
-for the relief of Samuel Walker.
+for the relief of James Morrison.
 
-May 7, 1822.
+March 3, 1823.
 
-Claim to be settled.
+10,000 dollars to be allowed to him.
 
-That the proper accounting officers of the treasury department be, and they are hereby, authorized to audit and settle the claim of Samuel Walker, upon the principles of equity, for provisions furnished Captain Holman’s company of militia, stationed on the frontiers of the state of Indiana in the late war, for the term of three months, from the twenty-eighth day of November, in the year eighteen hundred and twelve, to the twenty-eighth day of February, in the year eighteen SEVENTEENTH CONGRESS. Sess. I. Ch. 102, 103, 104, 105. 1822. 275 hundred and thirteen: Provided, The sum to be allowed shall not exceedProviso. two hundred and sixty-six dollars and sixty-four cents.
+That the accounting officers of the treasury department be, and they are hereby, authorized to allow James Morrison, late Deputy Quartermaster-General, in the settlement of his accounts, the sum of ten thousand dollars, which was advanced by Thomas II. Pindall, an Assistant Deputy Quartermaster-General, under the said Morrison, to Thomas Buford, late Deputy Commissary-General: Provided, That the said James Morrison shall first assign and transfer to the United States all his right and claim to the moneys mentioned in a certain receipt signed by said Thomas Buford to said James Morrison, bearing date the twenty-first day of December, in the year eighteen hundred and twelve. But, if the said James Morrison, on the final settlement of his accounts with the treasury department, should not be found indebted to the United States in the amount of the sum herein allowed him, in that event, the said sura, or so much thereof as SEVENTEENTH CONGRESS. Sess. II. Ch. 102, 103. 1823. 289 shall be found due the said Morrison, on such final settlement, shall be paid to him out of any moneys in the treasury not otherwise appropriated.
 
-Proviso.
-
-Approved, May 7, 1822.
+Approved, March 3, 1823.
