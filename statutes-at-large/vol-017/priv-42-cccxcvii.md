@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Charles Hipp, of St. Mary’s, Auglaize County, Ohio.
+granting a Pension to Antoine Brossa.
 
-June 8, 1872.
+March 3, 1873.
 
-Payment to Charles Hipp.
+That the Secretary of the Interior Pension to Antoine Brossa.be, and he is hereby, authorized and directed to place upon the pension roll, subject to the provisions and limitations of the pension laws, the name of Antoine Brossa, late a private in company I, eighty-third regiment New York volunteers; this act to take efiect from and after its passage.
 
-That the Secretary of the Treasury be, and he is hereby, directed to pay to Charles Hipp, postmaster at Saint Mary’s, Auglaize county, Ohio, the sum of two hundred and twenty-three dollars; one hundred and twenty-four dollars and fifty-eight cents of said sum being postage stamps on hand deposited with him as FORTY-SECOND CONGRESS. Sess. II. Ch. 397–399. 1872. 685 such postmaster for sale, and ninety-eight dollars and forty-two cents being cash on hand derived from the money-order business of said office; which was stolen on the night of the sixteenth of June, eighteen hundred and seventy-one, by some person or persons unknown, who burglariously entered said office and forced an entrance into the iron safe in which said money was deposited, by blowing said safe open with gunpowder; and which said sum of money has been accounted for by said Hipp.
+Pension to Antoine Brossa.
 
-Approved, June 8, 1872.
+Approved, March 3, 1873.
