@@ -1,25 +1,17 @@
 ## An Act
 
-amendatory of an Act entitled “An Act donating public Lands to the several States and Territories which may provide Colleges for the Benefit of agricultural and mechanical Arts,” passed July second, eighteen hundred and sixty-two, and Acts amendatory thereto.
+authorising joint Entry by pre-emption Settlers, and for other Purposes,
 
-June 4, 1872.
+March 3, 1873.
 
-1862, ch. 130.
+ThatWhen settlements have been made upon public lands prior to a survey, and after survey, two or more settlers are found to have improvements upon same subdivision, they may make joint entry, &c. when settlements have been made upon agricultural public lands of the United States prior to the survey thereof and it has been or shall be ascertained, after the public surveys have been extended over such lands, that two or more settlers have improvements upon i he same legal subdivision, it shall be lawful for such settlers to make joint entry of their lands at the local land-office, or for either of said settlers to enter into contract with his co-settlers to convey to them their portion of said land after a patent is issued to him, and after making said contract, to File a declaratory statement in his own name, and prove up and pay for said land, and proof of joint occupation by himself and others, and of such contract with them made shall be equivalent to proof of sole occupation anti pre-emption by the applicant:Limit to amount. Provided, That in no case shall the amount patented under this act exceed one hundred and sixty acres, nor shall this act apply to lands not subject to homestead or pre-emption entry.
 
-Vol. xii. p. 503.
+When settlements have been made upon public lands prior to a survey, and after survey, two or more settlers are found to have improvements upon same subdivision, they may make joint entry, &c.
 
-That the lands granted to theLands granted to Oregon for an agricultural college may be selected from what. State of Oregon, for the establishment of an agricultural college, by act of Congress of July second, eighteen hundred and sixty-two, and acts amendatory thereto, may be selected by said State from any lands within218FORTY-SECOND CONGRESS. Sess. II. Ch. 283, 284. 1872. said State subject to homestead or pre-emption entry under the laws of the United States; and in any case where land is selected by the State,If the price of the land selected is $2.50 per acre, such land to count double. the price of which is fixed by law at the double minimum of two dollars and fifty cents per acre, such land shall be counted as double the quantity toward satisfying the grant.
+Limit to amount.
 
-Lands granted to Oregon for an agricultural college may be selected from what.
+ThatCommissioner to make rules. effect shall be given to this act by regulations to be prescribed by the commissioner of the general land-office.
 
-If the price of the land selected is $2.50 per acre, such land to count double.
+Commissioner to make rules.
 
-That any such selections already made by said State, and theSelections already made, confirmed, except, &c.Provisos. lists duly filed in the proper district land-office, be, and the same are hereby, confirmed, except so far as they may conflict with any adverse legal right existing at the passage of this act: Provided, however, That the State shall not receive more than ninety thousand acres, the quantity granted by the act of July second, eighteen hundred and sixty-two: Provided also, That such lands shall not be sold by said State for less than two dollars and fifty cents per acre; and where settlement is made upon the same, preference in all cases shall be given to actual settlers at the pricePreference to actual settlers. for which said lands may be offered.
-
-Selections already made, confirmed, except, &c.
-
-Provisos.
-
-Preference to actual settlers.
-
-Approved, June 4, 1872.
+Approved, March 3, 1873.
