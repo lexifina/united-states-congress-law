@@ -1,53 +1,15 @@
 ## An Act
 
-making Appropriations for the Payment of invalid and other Pensions of the United States for the Year ending the thirtieth June, eighteen hundred and sixty-one.
+to amend the fourth Section of the Act for the Admission of Oregon into the Union, so as to extend the Time for selecting Salt Springs and contiguous Lands in Oregon.
 
-March 2, 1860.
+December 17, 1860.
 
-That the following sums be, Appropriations.and the same are hereby, appropriated, out of any money in the treasury not otherwise appropriated, for the payment of pensions for the year ending the thirtieth of June, eighteen hundred and sixty-one.
+1859, eh. 33, § 4.
 
-Appropriations.
+Vol. xi. p. 383.
 
-Invalid pensions.
+That the time for selecting the Time for selecting salt springs, &c., in Oregon, extended.salt springs and contiguous lands, according to the provisions of the fourth section of the act entitled “An act for the admission of Oregon into the Union,” approved February fourteenth, eighteen hundred and fifty-nine, be extended to any time within three years from the passage of this act, anything in said section to the contrary notwithstanding.
 
-For invalid pensions, under various acts, four hundred and twenty-five thousand dollars.
+Time for selecting salt springs, &c., in Oregon, extended.
 
-Pensions to widows.
-
-1836, ch. 363.
-
-1838, ch. 180.
-
-1843, ch. 102.
-
-1844, ch. 102.
-
-1848, ch. 8.
-
-1848, ch. 120.
-
-1858, ch. 41.
-
-For pensions to widows of those who served in the Revolutionary war, under the third section of the act of fourth July, eighteen hundred and thirty-six, the acts of seventh July, eighteen hundred and thirty-eight, third March, eighteen hundred and forty-three, seventeenth June, eighteen hundred and forty-four, second February, and twenty-ninth July, eighteen hundred and forty-eight, and second section act of third February, eighteen hundred and fifty-three, two hundred thousand dollars.
-
-Widows and orphans.
-
-1848, ch. 108.
-
-For pensions to widows and orphans, under first section act fourth July, eighteen hundred and thirty-six, act of twenty-first July, eighteen hundred and forty-eight, first section act of third February, eighteen hundred and fifty-three, and under special acts, sixty thousand dollars.
-
-Navy invalid pensions.
-
-For navy invalid pensions, forty-three thousand dollars.
-
-Navy pensions.
-
-1848, ch. 155
-
-For navy pensions to widows and orphans, under act of eleventh August, eighteen hundred and forty-eight, one hundred and twenty thousand dollars.
-
-Privateer invalids.
-
-For privateer invalids, one thousand dollars.
-
-Approved, March 2, 1860.
+Approved, December 17, 1860.
