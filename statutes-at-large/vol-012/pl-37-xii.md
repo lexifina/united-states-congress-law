@@ -1,11 +1,17 @@
 ## An Act
 
-in Relation to forwarding Soldiers’ Letters.
+authorizing an Increase of the Clerical Force in the War and Navy Departments.
 
-July 24, 1861.
+January 27, 1862
 
-Prepaid letters to soldiers may be forwarded, &c.
+That, in addition to the clericalAdditional clerks in the War Department. and other force now authorized by law in the War Department and its bureaus, the Secretary of War is hereby authorized to appoint as follows: In the office of the Secretary of War, four clerks of class one; in the office of the Adjutant Genera], eighteen clerks of class one, and two messengers;Post, pp. 362, 368. in the office of the Quartermaster General, ten clerks of class one, and one messenger; in the office of the Surgeon General, two clerks of class one, and one laborer; in the office of the Paymaster General, eight clerks of class one, and one messenger; in the office of the Chief of Engineers, one clerk of class one; in the office of the Chief of Ordnance, three clerks of class one; in the office of the Commissary General, three clerks of class one, and one laborer. And the Adjutant General is authorized to employ in his office any number, not exceeding ten, of noncommissioned officers, to be selected by him from the army, in addition to his present clerical force.
 
-That all prepaid letters to soldiers in any regiment in the service of the United States, and directed to them at a point where they have been stationed, may be forwarded, whenever practicable, to any other point to which they may have been ordered, without further charge thereon.
+Additional clerks in the War Department.
 
-Approved, July 24, 1861.
+Post, pp. 362, 368.
+
+And be it further enacted, That the Secretary of the NavyIn the Navy Department. be authorized to employ four additional clerks of class one for that Department.
+
+In the Navy Department.
+
+Approved, January 27, 1862.
