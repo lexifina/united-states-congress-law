@@ -1,33 +1,21 @@
 ## An Act
 
-giving further time for registering claims to lands in the late district of Arkansaw, in the territory of Missouri, and for other purposes.
+authorizing the appointment of certain officers for the flotilla service.
 
-August 2, 1813.
+April 16, 1814.
 
-[Obsolete.]
+Officers to be appointed. That the President of the United States be, and he is hereby authorized, by and with the advice and consent of the Senate, to appoint four captains and twelve lieutenants to be employed in the flotilla service of the United States, without rank in the navy, but with the same relative rank and authority in theTheir rank. flotilla service as officers of the same grade are entitled to in the navy of the United States.
 
-Further time allowed for filing certain land claims.
+Officers to be appointed.
 
-That every person or persons claiming lands in the late district of Arkansaw, in the territory of Missouri, who are actual settlers on the land which they claim, and whose claims have not been heretofore filed with the recorder of land titles for the territory of Missouri, shall be allowed until the first day of January next, to deliver notices in writing and the written evidence of their claims Notices to be recorded.to the recorder of land titles in the territory aforesaid; and the notices and evidences so delivered within the time limited by this act, shall be recorded in the same manner, and on payment of the same fees, as if the same had been delivered before the first day of July, one thousand eight Claims to be barred on failure, if founded on any act of Congress.hundred and eight; but the right of such persons as shall neglect so doing, within the time limited by this act, shall, so far as they are derived from or founded on any act of Congress, ever after be barred and become void, and the evidences of their claims never after admitted as evidence in any claim of the United States, against any grant derived from the United States.
+Their rank.
 
-Notices to be recorded.
+And be it further enacted, That the said captains shall receivePay and emoluments. the pay and subsistence of a captain in the navy commanding a ship of twenty and under thirty-two guns, and the lieutenants the same pay and subsistence as officers of the same rank are entitled to in the navy of the United States, and shall be governed by the rules and regulations provided for the government of the navy.
 
-Claims to be barred on failure, if founded on any act of Congress.
+Pay and emoluments.
 
-And be it further enacted, That the recorder of land titles THIRTEENTH CONGRESS. Sess. I. Ch. 59. 1813. 87 for the territory of Missouri, shall have the same powers and perform theRecorder of land titles for the territory of Missouri, to have power to settle and adjust land claims, &c. &c. same duties in every respect in relation to the claims that may be filed according to the preceding section, as the board of commissioners for ascertaining and adjusting claims to lands in the district of Louisiana would have had or should have performed, if such notice had been filed and such evidence delivered before the first day of July, one thousand eight hundred and eight, except that his decisions shall be subject to the revision of Congress.
+And be it further enacted, That it shall be lawful for the PresidentMay be appointed during recess of the Senate. of the United States to appoint, in the recess of the Senate, any of the officers authorized by this act, which appointments shall be submitted to the Senate at their next session.
 
-Recorder of land titles for the territory of Missouri, to have power to settle and adjust land claims, &c. &c.
+May be appointed during recess of the Senate.
 
-And be it further enacted, That it shall be the duty of the saidRecorder to make reports to commissioner of the general land office. recorder of land titles, to make to the commissioner of the general land office a report of all claims filed with said recorder, with the substance of the evidence in support thereof; and also his opinion, and such remarks respecting the claims as he may think proper to make; which report, together with a list of the claims which in the opinion of the said recorder ought to be confirmed, shall be laid by the commissioner of the general land office before Congress for their determination.
-
-Recorder to make reports to commissioner of the general land office.
-
-And be it further enacted, That the said recorder shall beFees to recorder, which shall be in full for his services. allowed fifty cents for each claim on which a decision shall be made, whether such decision shall be in favour or against the claims, which allowance shall be in full for his services under this act.
-
-Fees to recorder, which shall be in full for his services.
-
-And be it further enacted, That in every case where noticeWhere notice shall have been filed under former laws, claimants to have further time. of the claim shall have been filed under former laws, and in which no testimony shall have been produced, the claimants shall be allowed until the first day of July, one thousand eight hundred and fourteen, to produce to said recorder testimony in support of such claims; and the said recorder shall in relation to such claims have the same powers and perform the said duties as are required of him on claims filed under this act.
-
-Where notice shall have been filed under former laws, claimants to have further time.
-
-Approved, August 2, 1813.
+Approved, April 16, 1814.
