@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Thomas Smithers.
+to confirm to the Heirs or Assigns of Bernardo Sequi, Title to Lands in East Florida.
 
-May 24, 1858.
+Feb. 23, 1859.
 
-That the Secretary of the Thomas Smithers to have pension at $8 per month.Interior be, and he is hereby, authorized to place the name of Thomas Smithers upon the invalid pension roll of the army of the United States, and that he cause to be paid to him the sum of eight dollars per month, THIRTY-FIFTH CONGRESS. Sess. I. Ch. 48, 49, 50, 51. 1858. 531commencing January first, eighteen hundred and fifty-five, and such sum of eight dollars per month to continue during his natural life.
+That the grant to Bernardo Land grant to Bernardo Sequi, &c., confirmed.Sequi, of seven thousand acres of land lying on the east side of the St. John’s River, in East Florida, between the place called Dunn’s Lake and that known as Horse Landing, including the place called “Buffalo Bluff,” made by “Estrada,” the then governor of the province of East Florida, on the twentieth day of December, eighteen hundred and fifteen, be confirmed to the said grantee and those claiming under him, and that the Commissioner of the General Land-Office be directed to cause the lands described in said grant to be surveyed to the claimant, without prejudice to any third person.
 
-Thomas Smithers to have pension at $8 per month.
+Land grant to Bernardo Sequi, &c., confirmed.
 
-Approved, May 24, 1858.
+Approved, February 23, 1859.
