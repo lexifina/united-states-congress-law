@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of the Utica Steam Woollen Company.
+for the Relief of Sidney P. Pool, of the State of Maine.
 
-July 17, 1854.
+Feb. 13, 1855.
 
-That the sum of one thousand one hundred and eighty-one dollars and sixteen cents be, and the same 784 THIRTY-THIRD CONGRESS. Sess. I. Ch. 90, 91, 92, 93. 1854.hereby is appropriated, out of any money in the treasury not otherwise Utica Steam Woollen Co. to be paid $1,181.16.appropriated, to be paid to the Utica Steam Woollen Company, of Utica, in the State of New York, in full of their account for interest on goods furnished to the Quartermaster’s Department.
+That the Secretary of the InteriorSidney P. Pool to be placed on pension, roll at $6 per month, from Jan. 1, 1854. be, and he hereby is, directed to place the name of Sidney P. Pool upon the roll of invalid pensioners; and that said Pool be paid a pension, at the rate of six dollars per month, from the first day of January, in the year one thousand eight hundred and fifty-four.
 
-Utica Steam Woollen Co. to be paid $1,181.16.
+Sidney P. Pool to be placed on pension, roll at $6 per month, from Jan. 1, 1854.
 
-Approved, July 17, 1854.
+Approved, February 13, 1855.
