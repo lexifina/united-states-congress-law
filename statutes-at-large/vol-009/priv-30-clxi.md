@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Alborne Allen.
+for the Relief of H. Carrington, Executor of Paulina Le Grand, deceased.
 
-Aug. 11, 1848.
+March 3, 1849.
 
-Alborne Allen to be paid a balance due on a contract for build a boat for the government.
+The Secretary of War to pay H. Carrington the half yearly pension due to Paulina Le Grand, deceased.
 
-That there be paid to Alborne Allen, out of any money in the treasury not otherwise appropriated, the sum of four hundred and thirty-two dollars, for the balance due on a contract for building a boat called the Æolus, on account of the government.
+That the Secretary of War be, and he is hereby, authorized and required to pay to H. Carrington, executor of the last will of Paulina Le Grand, deceased, the half yearly pension of three hundred dollars, which was due and owing to the said Paulina, in September, anno Domino eighteen hundred and forty-four; and which pension was duly demanded by the said Paulina in her lifetime, but not paid, because the necessary appropriation had not been made.
 
-Approved, August 11, 1848.
+Approved, March 3, 1849.
