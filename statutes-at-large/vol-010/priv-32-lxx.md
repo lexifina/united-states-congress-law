@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of James W. Campbell, of Pike County, Missouri.
+for the Relief of John Millar.
 
-July 21, 1852.
+Feb. 14, 1853.
 
-That James W. Campbell, James W. Campbell authorized to enter certain lands on certain conditions.of Pike county, State of Missouri, be authorized to enter, free of charge, any of the public lands, subject to private entry, at one dollar and twenty-five cents per acre, lying in the district of lands subject to sale at the land-office at Palmyra, in said State, not exceeding one hundred and twenty acres, upon making proof satisfactory to the register and receiver of said land-office, subject to the approval of the Commissioner of the General Land-Office, that he is the legal assignee of John J. Jackson, and that two certain receiver’s receipts, numbered nineteen thousand five hundred and thirteen, and nineteen thousand five hundred and fourteen, dated June twenty-six, eighteen hundred and thirty eight, purporting to be issued by A. Bird, receiver at Palmyra, in favor of said Jackson, one for fifty dollars, and one for one hundred dollars, are genuine, and upon surrendering said receipts to the United States and executing a relinquishment of all his right, title, and interest to the land therein described.
+That whereas John Millar, Certificates of registry may be issued to vessels of John Millar, built in the United States.formerly of Belfast, Ireland, but now of the city and county of New York, in the State of New York, merchant, has, according to law, declared his intentions to become a citizen of the United States, the Secretary of the Treasury be, and he is hereby authorized to issue certificates of registry to such vessels built in the United States, as may be owned in whole or in part by the said John Millar, which said certificates shall have the same force and effect during five years from the time of THIRTY-SECOND CONGRESS. Sess. II. Ch. 71, 72, 73. 1853. 755the passage of this act, and no longer, as though issued to a citizen of the United States: Provided, That before issuing said certificates, the said Provisos.John Millar shall file with the Secretary of the Treasury, a duly certified copy of his said declaration of intentions to become a citizen of the United States: And provided also, That if the said John Millar shall not, during the said five years, become such citizen, the certificate issued under this act shall be void.
 
-James W. Campbell authorized to enter certain lands on certain conditions.
+Certificates of registry may be issued to vessels of John Millar, built in the United States.
 
-Approved, July 21, 1852.
+Approved, February 14, 1853.
