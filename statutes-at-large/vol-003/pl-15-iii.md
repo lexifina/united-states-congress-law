@@ -1,23 +1,17 @@
-## An Act
+## Resolution
 
-making a partial appropriation for the military service of the United States, for the year one thousand eight hundred and nineteen, and to make good a deficit in the appropriation for holding treaties with the Indians.
+directing a survey of certain parts of the coast of North Carolina.
 
-Dec. 16, 1818.
+Jan. 19, 1819.
 
-[Obsolete.]
+Resolved by the Senate and House of Representatives of the United States of America, in Congress assembled,
 
-That the following sums Sums appropriated for the support of the army.be, and they are hereby, appropriated, to the objects herein specified, to wit:
+That the President of the The President requested to cause surveys to be made of the points of Cape Hatteras, &c.United States be, and he hereby is, requested to cause surveys to be made of the points of Cape Hatteras, Cape Lookout and Cape Fear, and of the shoals of those capes, respectively; and to cause such an examination to be made of those capes and shoals, respectively, as will ascertain the practicability of erecting lighthouses, beacons, or buoys, on or near the Latitude and longitude to be ascertained. Result to be reported to Congress.extreme points of them, or either of them; and also to cause the latitude and longitude of the said capes, extreme points, and shoals, respectively, to be ascertained with as much exactness as may be practicable; and that the results of such surveys and examinations be reported to Congress.
 
-Sums appropriated for the support of the army.
+The President requested to cause surveys to be made of the points of Cape Hatteras, &c.
 
-200,000 dolls, for subsistence.
+Latitude and longitude to be ascertained.
 
-For subsistence of the army of the United States, two hundred thousand dollars.
+Result to be reported to Congress.
 
-Deficit for holding treaties with Indians, 50,000 dolls.
-
-For holding treaties with Indian tribes, being a deficit in the appropriations for that object in the year one thousand eight hundred and eighteen, fifty thousand dollars.
-
-And be it further enacted, That the said sums be paid out of any money in the treasury not otherwise appropriated.
-
-Approved, December 16, 1818.
+Approved, January 19, 1819.
