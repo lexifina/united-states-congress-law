@@ -1,23 +1,21 @@
 ## An Act
 
-in Addition to an Act entitled “An act to amend an Act entitled ‘An Act for the Removal of Causes in certain Cases from State Courts,’ approved July twenty-seventh, eighteen hundred and sixty-six,” approved March second, eighteen hundred and sixty-seven.
+making an Appropriation for the Erection of a marine Hospital at San Francisco.
 
-March 30, 1872.
+Jan. 28, 1873.
 
-That1866, ch. 288.Vol. xiv. p. 306.1867, ch. 196.Vol. xiv. p. 558.Certain personal actions in State courts by aliens against certain civil officers of the United States may be removed to the circuit courts of the United States.1833, ch. 57.Vol. iv. p. 632. whenever a personal action has been or shall be brought in any State court by an alien against any citizen of a State who is, or at the, time the alleged action accrued was, a civil officer of the United States, being nonresident of that State wherein jurisdiction is obtained by the State court, by personal service of process, such action may be removed iTito the circuit court of the United States in and for the district in which the defendant shall have been served with process,in the same manner as now provided for the removal of an action brought in a State court by the provisions of section three of the act of March second, eighteen hundred and thirty-three, entitled “An act further to provide for the collection of duties on imports.”
+A pavilion hospital to be erected
 
-1866, ch. 288.
+That the Secretary of the Treasury be, and is hereby, authorized to erect on one of the governmentFORTY-SECOND CONGRESS. Sess. III. Ch. 82, 83. 1873.421 reservations near the city of San Francisco, California, a pavilion hospital,on a government reservation near San Francisco.Cost not to exceed, &c. in accordance with the designs and estimates prepared by the supervising architect, the cost of said hospital not to exceed the amount of the estimates, viz: Fifty-eight thousand seven hundred and eighty-nine dollars and fifty-six cents, which amount is hereby appropriated for thatAppropriation. purpose out of any moneys in the treasury not otherwise appropriated: Provided, That the Secretary of the Treasury is authorized, in his discretionMarine hospital may be sold.No reservation to be used, if, &c. to sell the marine hospital and grounds now owned by the government in that city: And provided further, That no reservation shall be used or occupied for the purpose herein indicated if the same is wanted or likely to be wanted by the military department, nor without its formal consent first obtained.
 
-Vol. xiv. p. 306.
+on a government reservation near San Francisco.
 
-1867, ch. 196.
+Cost not to exceed, &c.
 
-Vol. xiv. p. 558.
+Appropriation.
 
-Certain personal actions in State courts by aliens against certain civil officers of the United States may be removed to the circuit courts of the United States.
+Marine hospital may be sold.
 
-1833, ch. 57.
+No reservation to be used, if, &c.
 
-Vol. iv. p. 632.
-
-Approved, March 30, 1872.
+Approved, January 28, 1873.
