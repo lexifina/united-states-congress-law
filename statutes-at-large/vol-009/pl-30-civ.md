@@ -1,47 +1,73 @@
 ## An Act
 
-to amend an Act entitled “An Act supplemental to an Act entitled ‘An Act providing fur the Prosecution of the existing War between the United States and the Republic of Mexico,’” and for other Purposes.
+making Appropriations for the Service of the Post Office Department for the Year ending the thirtieth of June, one thousand eight hundred and fifty.
 
-July 19, 1848.
+March 3, 1849.
 
-1846, ch. 29.
+That the following sums of money be, and they are hereby, appropriated for the service of the Post-Office Department for the year ending the thirtieth of June, one thousand eight hundred and fifty, out of any moneys in the treasury arising from the revenues of the said department, in conformity to the act of the second of July, one thousand eight hundred and 1836, ch. 270.thirty-six, viz.:
 
-That the proviso of Repeal of provisions of the act of 18th June, 1846, ch. 29, requiring the number of major-generals in the army to be reduced to one, and the number of brigadier-generals to two, at the close of the war.the first section of an act approved the eighteenth day of June, one thousand eight hundred and forty-six, in the following words, “That when the war with Mexico shall be terminated by a definitive treaty of peace, duly concluded and ratified, the number of major-generals in the army shall be reduced to one, and the number of brigadier-generals shall be reduced to two; and the President of the United States is authorized and directed to select from the whole number which may then be in office, without regard to the date of their commissions, the number to be retained, and cause the remainder to be discharged from the service of the United States,” be, and the same is hereby, repealed: Provided, That no vacancy happening in the grade of general officer Proviso as to filling up vacancies.shall be filled up until the number is reduced to one major-general and two brigadier-generals.
+1836, ch. 270.
 
-Repeal of provisions of the act of 18th June, 1846, ch. 29, requiring the number of major-generals in the army to be reduced to one, and the number of brigadier-generals to two, at the close of the war.
+For transportation of the mails within the United States, two millions Transportation of mails, $2,540,000.five hundred and forty thousand dollars.
 
-Proviso as to filling up vacancies.
+Transportation of mails, $2,540,000.
 
-And be it further enacted, That so much of the existing So much of the existing laws as require the discharge, at the close of the war, of the additional majors, repealed. 1817, ch. 8.laws as require the discharge, at the close of the war with Mexico, of one additional major to each of the regiments of dragoons, artillery, infantry, and riflemen in the army of the United States, who were appointed or promoted under the third section of the act passed on the eleventh day of February, one thousand eight hundred and forty-seven, entitled “An Act to raise for a limited time an additional military force, and for other purposes, be, and the same is hereby, repealed.
+For transportation of the mails in four steamships, at one hundred Transportation of mails, by steam ships, $16,391.thousand dollars each per year, from New York to Bremen, by way of Southampton, under the contract made with the Ocean Steam Navigation Company, of New York, in addition to the sum of three hundred and eighty-three thousand six hundred and nine dollars of former appropriations for the same object, which it is estimated will remain unexpended on the thirtieth of June eighteen hundred and forty-nine, sixteen thousand three hundred and ninety-one dollars.
 
-So much of the existing laws as require the discharge, at the close of the war, of the additional majors, repealed.
+Transportation of mails, by steam ships, $16,391.
 
-1817, ch. 8.
+For transportation of the mails between Charleston, South Carolina, and Havana, by way of Key West, calling at Savannah, under the contract made with M. C. Mordecai, fifty thousand dollars; and for transportation $50,000.of the mail by said line, or by other steamers, to such other places on the coast of Florida as the Postmaster-General may deem $5000.practicable and expedient, five thousand dollars.
 
-And be it further enacted, That so much of said act, passed on Repeal of the provisions requiring the discharge of additional surgeons, assistant surgeons, quartermaster, assistant quartermasters, assistant adjutants-general, deputy paymasters, and musicians. 1847, ch. 8. 1847, ch. 61. 1849, ch. 83.the eleventh of February, one thousand eight hundred and forty-seven, as requires the discharge, at the close of the war with Mexico, of two additional surgeons and twelve additional assistant surgeons, as authorized by the eighth section of said act; four quartermasters and ten assistant quartermasters, as authorized by the tenth section of said act; and so much of the act of the third of March, eighteen hundred and forty-seven, as requires the discharge, at the close of the war with Mexico, of an assistant adjutant-general, with the rank, pay, &c., of a lieutenant-colonel of cavalry, and two assistant adjutants-general, with the brevet rank, pay, &c., of a captain of cavalry, as authorized by the second section of the said act of the third of March, eighteen hundred and forty-seven; and the two deputy paymasters, as authorized by the 248 THIRTIETH CONGRESS. Sess. I. Ch. 105. 1848.twelfth section of the last-mentioned act, the two principal musicians allowed to each regiment of artillery by the eighteenth section of the said last-mentioned act, be, and the same is hereby, repealed: Provided, Proviso as to vacancies. Proviso.That no vacancy happening under the provisions so repealed shall be filled up until farther authorized by law: And provided further, That the ten additional paymasters, appointed in virtue of the said foregoing act of the third of March, eighteen hundred and forty-seven, shall be retained in service until the fourth day of March, eighteen hundred and forty-nine.
+$50,000.
 
-Repeal of the provisions requiring the discharge of additional surgeons, assistant surgeons, quartermaster, assistant quartermasters, assistant adjutants-general, deputy paymasters, and musicians.
+$5000.
 
-1847, ch. 8.
+For compensation of postmasters, one million two hundred and Compensation to postmasters, $1,220,000.twenty thousand dollars.
 
-1847, ch. 61.
+Compensation to postmasters, $1,220,000.
 
-1849, ch. 83.
+For ship, steamboat, and way letters, thirty thousand dollars.
 
-Proviso as to vacancies.
+Ship, steamboat, and wayletters, $30,000.
 
-Proviso.
+For wrapping paper, twenty-two thousand dollars.
 
-Officers of the old army who received appointments in the new regiments restored to their former regiments or corps.
+Wrapping paper, $22,000.
 
-Proviso.
+For office furniture, (in the offices of postmasters,) three thousand dollars.
 
-And be it further enacted, That all the officers of the old army who received appointments in any of the additional regiments raised for the war with Mexico shall be restored to their former regiments or corps, and rank as additional officers of the respective grades to which they would have succeeded, and to which they shall now succeed, in virtue of their former commission: Provided, That such officers so restored shall be appointed by the President, by and with the advice and consent of the Senate: And provided, That the next vacancy happening in such grade of such regiment or corps to which they succeed shall not be filled.
+Office furniture, $3000.
 
-Three months’ extra pay.
+Advertising, $50,000.
 
-And be it further enacted, That the officers, non-commissioned officers, musicians, and privates engaged in the military service of the United States in the war with Mexico, and who served out the term of their engagement, or have been or may be honorably discharged—and first to the widows, second to the children, third to the parents, and fourth to the brothers and sisters of such who have been killed in battle, or who died in service, or who, having been honorably discharged, have since died, or may hereafter die, without receiving the three months’ pay herein provided for—shall be entitled to receive Proviso.three months’ extra pay: Provided, That this provision of this fifth section shall only apply to those who have been in actual service during the war.
+Mail bags, $25,000.
 
-Proviso.
+Blanks, $21,000.
 
-Approved, July 19, 1848.
+Mail locks, &c., $6000.
+
+Mail depredations and special agents, $20,000.
+
+Clerks, $260,000.
+
+Miscellaneous, $60,000.
+
+For advertising, fifty thousand dollars.
+
+For mail bags, twenty-five thousand dollars.
+
+For blanks, twenty-one thousand dollars.
+
+For mail locks, keys, and stamps, six thousand dollars.
+
+For the detection and prevention of mail depredations and for special agents, including the two agents for Oregon and California, twenty thousand dollars.
+
+For clerks for offices, (the offices of postmasters,) two hundred and sixty thousand dollars.
+
+For miscellaneous, sixty thousand dollars.
+
+That the better to enable the postal treaty with Great Britain to go into full effect with equal advantage to both countries, letters shall be Rates of letters transported under the postal treaty with Great Britain.mailed as composing one rate only where the letter does not exceed the weight of a half ounce avoirdupois; where it exceeds a half ounce, but does not exceed an ounce, as composing two rates; where it exceeds an ounce, but does not exceed two ounces, as composing four rates; where it exceeds two ounces, but [does] not exceed three ounces, as composing six rates; where it exceeds three ounces, but does not exceed four ounces, as composing eight rates; and in like progression for each additional ounce, or fraction of an ounce, and that each rate 380 THIRTIETH CONGRESS. Sess. II. Ch. 105. 1849.shall be subject to the full postage charge; that letters refused, or which cannot be delivered, may be immediately returned to the dead letter office, and that newspapers not sent from the office of publication shall be charged with the same postage as other papers, to be prepaid.
+
+Rates of letters transported under the postal treaty with Great Britain.
+
+Approved, March 3, 1849.
