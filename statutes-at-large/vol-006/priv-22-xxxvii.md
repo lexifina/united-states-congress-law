@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of the legal representatives of Samuel Wagstaff.
+for the relief of Enoch Wilhoet.
 
-March 7, 1832.
+Feb. 19, 1833.
 
-That the Third Auditor of the Treasury ascertainPayment for a house destroyed by the enemy. the value of a house destroyed by the enemy, during the late war, at Youngstown, in the state of New York, while it was in the military occupation of the United States as a hospital, belonging to Samuel Wagstaff; and that, on his reporting the value to the Secretary of the Treasury, he pay the same to the legal representatives of said Samuel Wagstaff, now deceased, out of any money not otherwise appropriated.
+That Enoch Wilhoet be, and he is hereby, authorized to relinquish to the United States, in such form as the Commissioner Relinquishment and entry of certain lands authorized. of the General Land Office shall prescribe, the west half of the south-west quarter of section number eight, in township number seven north, range number eleven west, in the district of lands offered for sale at Palestine, in the state of Illinois; and, upon such relinquishment being made as aforesaid, the said Wilhoet shall be, and he is hereby, authorized to enter any other half quarter section of land in the said district, which shall be liable to entry at private sale.
 
-Payment for a house destroyed by the enemy.
+Relinquishment and entry of certain lands authorized.
 
-Approved, March 7, 1832.
+Approved, February 19, 1833.
