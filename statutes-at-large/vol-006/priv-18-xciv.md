@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Lemuel Arms.
+for the relief of Luther Chapin, of Ohio.
 
-May 18, 1824.
+March 3, 1825.
 
-That there be paid to Lemuel Arms, the sum of Payment to him for destruction of a building, &c.one hundred and fifty dollars, out of any money in the treasury not otherwise appropriated, deducting therefrom any money which may have been received by him for rent, in full for the loss by him sustained, in the destruction of a building, in the village of Sackett’s Harbor, by the American troops, in the month of January, one thousand eight hundred and fifteen.
+That the proper accounting officers of the treasuryTo be paid for services during the late war. department be, and they are hereby, authorized and directed to pay, out of any money in the treasury not otherwise appropriated, to Luther Chapin, the sum of fifty dollars, for services performed by said Chapin during the late war, in navigating from Cleveland, in Ohio, to Malden, in Upper Canada, in the year eighteen hundred and twelve, the schooner Miami, employed in transporting a part of the Ohio volunteers across Lake Erie, after their surrender by General Hull.
 
-Payment to him for destruction of a building, &c.
+To be paid for services during the late war.
 
-Approved, May 18, 1824.
+Approved, March 3, 1825.
