@@ -1,11 +1,11 @@
 ## An Act
 
-to grant a Pension to Milton Anderson.
+granting a Pension to Harriet M. Mills, Widow of Samuel J. Mills, deceased, late a Private in Company F, of Second Regiment Connecticut Volunteers.
 
-June 25, 1868.
+March 1, 1869.
 
-That the Secretary of the InteriorPension to Milton Anderson. be, and he is hereby, authorized and directed to place the name of Milton Anderson, late a private in company K, of the one hundred and fifteenth regiment Illinois infantry volunteers, on the pension roll, at the rate of fifteen dollars per month, to commence from the first day of May, A. D. eighteen hundred and sixty-three, and to continue during his natural life.
+That the Secretary of the InteriorPension to Harriet M. Mills. be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of Harriet M. Mills, widow of Samuel J. Mills, deceased, who was a private in company F, of the second regiment of the Connecticut volunteers, and that she be paid, during her widowhood, out of the pension fund, the sum of eight dollars per month, to commence on the fifth day of September, one thousand eight hundred and sixty-one, the date of her husband’s death.
 
-Pension to Milton Anderson.
+Pension to Harriet M. Mills.
 
-Approved, June 25, 1868.
+Approved, March 1, 1869.
