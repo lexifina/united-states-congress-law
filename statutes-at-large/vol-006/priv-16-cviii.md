@@ -1,13 +1,13 @@
 ## An Act
 
-for the relief of David Kincaid.
+for the relief if Carey Clark.
 
-March 3, 1835.
+June 15, 1836.
 
-Land title confirmed.That David Kincaid be confirmed in his title to five hundred arpens of land, situate in the forks of the river Chorette, TWENTY-THIRD CONGRESS. Sess. II. Ch. 109, 110. 1835.619district of St. Charles, being that lot of land claimed by the said David Kincaid, under a special permission to settle a concession from Charles Dehault Delassus, lieutenant-governor, &,c., dated fourteenth January, eighteen hundred and three; and that a patent issue in the usual form for the same: Provided, That this act shall only operate as a relinquishment,Proviso. on the part of the United States, of all their right and claim to the above-described lot of ground, and shall not be considered as interfering with the rights of third persons.
+That the Secretary of War be, and he is hereby, directed to inscribe on the invalid pension roll the name of Carey Clark,To be placed on pension roll. late a lieutenant in the army of the United States, at the rate of eight dollars and fifty cents per month, to commence on the first day of January, in the year eighteen hundred and thirty; and that from and after the 638TWENTY-FOURTH CONGRESS. Sess. I. Ch. 109, 110, 111, 112, 113, 114. 1836.said day he be entitled to receive that rate of pension, in addition to the Act of March 18, 1818, ch. 19.pension now allowed him as a private, under the act of the eighteenth of March, one thousand eight hundred and eighteen.
 
-Land title confirmed.
+To be placed on pension roll.
 
-Proviso.
+Act of March 18, 1818, ch. 19.
 
-Approved, March 3, 1835.
+Approved, June 15, 1836.
