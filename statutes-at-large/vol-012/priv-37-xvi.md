@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of William Y. Strong.
+for the Relief of the legal Representatives of Seneca G. Simmons.
 
-January 31, 1862.
+January 31, 1863.
 
-That the Secretary of the Treasury$50 to be paid to William Y. Strong. be, and is hereby, authorized and required to pay to William Y. Strong, out of any money in the Treasury not otherwise appropriated, fifty dollars; being the amount so by him paid into the public Treasury on the twenty-seventh of January, eighteen hundred and forty-five.
+That the proper accountingRepresentatives of Seneca G. Simmons to be allowed $1500. officers of the Treasury Department, in settling the accounts of the late Seneca G. Simmons, as assistant commissary of subsistence, be, and hereby are, authorized and instructed to allow his legal representatives credit for the sum of money belonging to the United States stolen from his possession at Matamoras, Mexico, on the night of the eleventh of April, eighteen hundred and forty-seven, to wit: fifteen hundred dollars.
 
-$50 to be paid to William Y. Strong.
+Representatives of Seneca G. Simmons to be allowed $1500.
 
-Approved, January 31, 1862.
+Approved, January 31, 1863.
