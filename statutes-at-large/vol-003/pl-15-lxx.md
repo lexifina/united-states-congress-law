@@ -1,33 +1,43 @@
 ## An Act
 
-concerning navigation.(a)(a) An act supplementary to an act, entitled “An act concerning navigation.” May 15, 1820, ch. 122. Act of May 6, 1822, ch. 56.
+to provide for the due execution of the laws of the United States within the state if Illinois.(a)(a) See notes to the act of April 18, 1818, ch. 67.
 
-April 18, 1818.
+March 3, 1819.
 
-That from and after the thirtieth The ports of the United States closed, after 30th Sept. 1818, against vessels owned by British subjects, arriving from a colony which, by the ordinary laws, is closed against vessels owned by citizens of the United States.of September next, the ports of the United States shall be and remain closed against every vessel owned wholly or in part by a subject or subjects of his Britannic majesty, coming or arriving from any port or place in a colony or territory of his Britannic majesty that is or shall be, by the ordinary laws of navigation and trade, closed against vessels owned by citizens of the United States; and such vessel, that, in the course of the voyage, shall have touched at, or cleared out from, any port or place in a colony or territory of Great Britain, which shall or may be, by the ordinary laws of navigation and trade aforesaid open to vessels owned by citizens of the United States, shall, nevertheless, be deemed to have come Touching at a port, which, by the ordinary laws is open to vessels, owned by citizens of the United States, does not vary the restriction.from the port or place in the colony or territory of Great Britain, closed as aforesaid, against vessels owned by citizens of the United States, from which such vessel cleared out and sailed before touching at, and clearing out from, an intermediate and open port or place as aforesaid; and every such vessel, so excluded from the ports of the United States, that shall enter or attempt to enter, the same, in violation of this act, shall, with her tackle, apparel, and furniture, together with her cargo on board such vessel, be forfeited to the United States.
+That the laws of the United Laws of the United States not inapplicable, in force in Illinois. Illinois a district.States, which are not locally inapplicable, shall have the same force and effect, within the state of Illinois as elsewhere within the United States.
 
-The ports of the United States closed, after 30th Sept. 1818, against vessels owned by British subjects, arriving from a colony which, by the ordinary laws, is closed against vessels owned by citizens of the United States.
+Laws of the United States not inapplicable, in force in Illinois.
 
-Touching at a port, which, by the ordinary laws is open to vessels, owned by citizens of the United States, does not vary the restriction.
+Illinois a district.
 
-Vessels and cargoes entering in violation of this act forfeited to the United States.
+And be it further enacted, That the said state shall be one district, and be called the Illinois district. And a district court shall be FIFTEENTH CONGRESS. Sess. II. Ch. 71, 72. 1819.503held therein, to consist of one judge, who shall reside in the said district, District court, one judge. Two sessions of the court annually.and be called a district judge. He shall hold, at the seat of government of the said state, two sessions annually, on the first Mondays in May and December; and he shall, in all things, have and exercise the same jurisdiction and powers which were by law given to the judge of the Kentucky district, under an act, entitled “An act to establish the Act of Sept. 24, 1789, ch. 20. A clerk. Clerk’s fees.judicial courts of the United States.” He shall appoint a clerk for the said district, who shall reside and keep the records of the court, at the place of holding the same, and shall receive, for the services performed by him, the same fees to which the clerk of the Kentucky district is entitled for similar services.
 
-After the 30th Sept. 1818, the owner, consignee, &c. of British vessels taking on board productions of the United States, in the ports thereof, except sea stores, &c. to give bond not to land them in a British colony or territory from which, by the ordinary laws, vessels of the United Slates are excluded.
+District court, one judge.
 
-Vessels sailing without bond, &c. and the articles on board, forfeited to the United States.
+Two sessions of the court annually.
 
-And be it further enacted, That from and after the aforesaid thirtieth of September next, the owner, consignee, or agent, of every vessel, owned wholly or in part by a subject or subjects of his Britannic majesty which shall have been duly entered m any port of the United States and on board of which shall have been there laden for exportation any article or articles, of the growth, produce, or manufacture, of the United States, other than provisions and sea stores necessary for the voyage shall before such vessel shall have been cleared outward at the custom-house give bond, in a sum double the value of such articles, with one or more sureties, to the satisfaction of the collector, that the article or articles so laden on board such vessel for exportation, shall be landed in some port or place other than a port or place in a colony or territory of his Britannic majesty, which by the ordinary laws of navigation and trade, is closed against vessels owned by citizens of the United States, and any such vessel that shall sail, or attempt to sail, from any port of the United States, without having complied with the provision aforesaid, by giving bond as aforesaid, shall, with her tackle, apparel, and furniture, together with the article or articles aforesaid, laden on board the same as aforesaid, be forfeited to the United States: Provided always, That nothing in this act contained shall be so deemed or construed, so as to violate any provision of the convention to regulate commerce between the territories of the United States and of his Britannic majesty, signed the third day of July, one thousand eight hundred and fifteen.
+Act of Sept. 24, 1789, ch. 20.
 
-And be it further enacted, That the form of the bond aforesaid shall be prescribed by the Secretary of the Department of the Treasury; and the same shall and may be discharged, and not otherwise, by Proviso. Act of March 2, 1799, ch. 22, sec. 81.producing, within one year after the date thereof, a like certificate to that required by and under the regulations contained in the eighty-first section of the act “to regulate the collection of duties on imports,” passed the FIFTEENTH CONGRESS. Sess. I. Ch. 71, 75, 76, 79. 1818.433second day of March, seventeen hundred and ninety-nine, that the articles Form of the bond to be prescribed by the Secretary of the Treasury. The bond may be discharged by producing within a year, a certificate like that required by the 81st section of the act to regulate the collection of duties, &c.of the growth, produce, and manufacture, of the United States, laden as aforesaid, were unladen and landed conformably to the provisions of this act, or, in cases of loss by sea, by capture, or other unavoidable accident, by the production of such other proofs as the nature of the case will admit, according to the provisions of the said eighty-first section of the act afore said.
+A clerk.
 
-Proviso.
+Clerk’s fees.
 
-Act of March 2, 1799, ch. 22, sec. 81.
+And be it further enacted, That there shall be allowed to the 1000 dolls, yearly compensation to the judge. Payable quarterly. District attorney. 200 dolls, per ann. for his extra services.judge of the said district court, the annual compensation of one thousand dollars, to commence from the date of his appointment; to be paid quarter yearly, at the treasury of the United States.
 
-Form of the bond to be prescribed by the Secretary of the Treasury.
+1000 dolls, yearly compensation to the judge.
 
-The bond may be discharged by producing within a year, a certificate like that required by the 81st section of the act to regulate the collection of duties, &c.
+Payable quarterly.
 
-And be it further enacted, That all penalties and forfeitures incurred by force of this act, shall be sued for, recovered, distributed, and accounted for, and may be mitigated or remitted, in the maimer and according to the provisions of the revenue laws of the United States.
+District attorney.
 
-Approved, April 18, 1818.
+200 dolls, per ann. for his extra services.
+
+And be it further enacted, That there shall be appointed, in the said district, a person learned in the law, to act as attorney for the United States, who shall, in addition to his stated fees, be paid, by the United States, two hundred dollars, as a full compensation for all extra services.
+
+And be it further enacted, That a marshal be appointed for A marshal.the said district, who shall perform the same duties, be subject to the same regulations and penalties, and be entitled to 200 dolls, annually for his extra services.the same fees, as are prescribed to marshals in other districts; and shall, moreover, be entitled to the sum of two hundred dollars annually, as a compensation for all extra services.
+
+A marshal.
+
+200 dolls, annually for his extra services.
+
+Approved, March 3, 1819.
