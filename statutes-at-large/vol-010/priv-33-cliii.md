@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of James M. Goggin.
+for the Relief of Henry S. Sanford.
 
-July 27, 1854.
+March 2, 1855.
 
-That the Postmaster-General James M. Goggin’s claim as special mail agent, to be settled and paid.be, and he is hereby, authorized and required to settle and adjust the claims of James M. Goggin, and that in such settlement he be allowed a fair and reasonable salary as Special Mail Agent for the State of California from the first day of December eighteen hundred and fifty, until the sixth of April eighteen hundred and fifty-three, with reasonable allowance for office rent and per diem and the hire of a clerk, and that such sum as may be allowed by the Postmaster-General, be paid to said Goggin out of any moneys in the treasury not otherwise appropriated.
+That the Secretary of the Treasury be, and he is hereby, directed to pay, out of any moneys in the treasury not otherwise appropriated, to Henry S. Sanford, late actingHenry S. Sanford to be paid $6,223.82. charge d’affaires of the United States at Paris, the sum of six thousand two hundred and twenty-three dollars and eighty-two cents, it being the 860 THIRTY-THIRD CONGRESS. Sess. II. Ch. 154, 155, 156, 157. 1855. amount of the difference between the salary received by him, as secretary of legation at Paris, from the fourteenth day of May, eighteen hundred and fifty-three, to the twenty-second day of January, eighteen hundred and fifty-four, and the salary of a chargé d’affaires for the same period, together with the usual outfit of a chargé d’affaires. And for necessary clerk hire paid by him while secretary of legation at Paris, the further sum of eleven hundred and seventy dollars and sixty-three cents.
 
-James M. Goggin’s claim as special mail agent, to be settled and paid.
+Henry S. Sanford to be paid $6,223.82.
 
-Approved, July 27, 1854.
+Approved, March 2, 1855.
