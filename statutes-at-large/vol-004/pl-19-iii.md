@@ -1,13 +1,13 @@
-## An Act
+## Resolution
 
-for altering the time of holding the district court in the northern district of New York.(a)(a) See notes to the act of April 3, 1818, ch. 32, for the acts relating to the district court in the northern district of New York.
+directing a system of cavalry tactics, and a system of instruction for artillery, to be prepared for the use of the cavalry and artillery of the militia.
 
-Feb. 1, 1826.
+May 18, 1826.
 
-Act of April 3, 1818, ch. 32.
+Resolved by the Senate and House of Representatives of the United States of America, in Congress assembled,
 
-In the district court for the northern district of N. Y., said court is to hold its sessions on the third Tuesday of January.
+Secretary of War to have prepared a complete system of cavalry tactics, &c.
 
-That, from and after the next term of the district court of the United States for the northern district of New York, the term directed by law to be held at Albany on the last Tuesday in January, shall, instead thereof, be held at Albany on the third Tuesday in January in each year, thereafter.
+That the Secretary of War be authorized to have prepared a complete system of cavalry tactics, and also a system of exercise and instruction of field artillery, including manoeuvres for light or horse artillery, for the use of the militia of the United States, to be reported for consideration, or adoption by Congress at its next session.
 
-Approved, February 1, 1826.
+Approved, May 18, 1826.
