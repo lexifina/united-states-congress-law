@@ -1,13 +1,11 @@
 ## An Act
 
-to repeal a part of an act, passed the twenty-sixth day of March, one thousand eight hundred and four, entitled “An act making provisions for the disposal of the public lands in the Indiana territory, and for other purposes.”
+to increase the number of surgeons and assistant surgeons in the army of the United States.
 
-May 28, 1830.
+June 28, 1832.
 
-Act of March 26, 1804, ch. 35.
+Four surgeons and ten surgeon’s mates.
 
-Examination of land-office books discontinued.
+That the President be, and he is hereby, authorized, by and with the advice and consent of the Senate, to appoint four additional surgeons and ten additional surgeon’s mates, in the army of the United States.
 
-That so much of an act, approved the twenty-sixth day of March, in the year one thousand eight hundred and four, entitled “An act making provisions for the disposal of the public lands in the Indiana territory, and for other purposes,” as makes it the duty of the Secretary of the Treasury to cause, at least once every year, the books of the offices to be examined, and the balance of public moneys in the hands of the several receivers of public moneys of the said offices to be ascertained, be, and the same is hereby, repealed.
-
-Approved, May 28, 1830.
+Approved, June 28, 1832.
