@@ -1,11 +1,13 @@
 ## An Act
 
-for the relief of John Dougherty, an Indian agent.
+for the relief of Silas Fisher, a Choctaw Indian.
 
-March 3, 1835.
+May 28, 1836.
 
-That the proper accounting officers be, and theyAccount as Indian agent to be adjusted, &c. hereby are, directed to adjust and settle the accounts of John Dougherty, as Indian agent, and to give him credit in such settlement for annuities paid by him to the chiefs and head men of the Indians, when he had been instructed to make the payments to the heads of families, and to the Indians individually.
+That the location of the reservation secured to Silas Fisher, by the second article of supplement to the treaty of DancingLocation of reservation confirmed. Rabbit creek, concluded with the Choctaw Indians, on the twenty-eighth day of September, eighteen hundred and thirty, and recognised by the act of Congress, of the thirteenth of February, eighteen hundredAct of Feb. 13, 1835, ch. 20. and thirty-five, which has been located on the north half of section fifteen, and the south half of section ten, township twenty-four, range eight west of the north-western district of the state of Mississippi, be, and the same is hereby confirmed, and a patent may issue, as in other cases, agreeably to said treaty.
 
-Account as Indian agent to be adjusted, &c.
+Location of reservation confirmed.
 
-Approved, March 3, 1835.
+Act of Feb. 13, 1835, ch. 20.
+
+Approved, May 28, 1836.
