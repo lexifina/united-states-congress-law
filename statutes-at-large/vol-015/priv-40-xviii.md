@@ -1,11 +1,15 @@
 ## An Act
 
-for the Relief of the Heirs of the late Major-General I. B. Richardson, deceased.
+confirming Title to “Little Rock Island,” in the Mississippi River.
 
-March 2, 1868.
+Jan. 30, 1869.
 
-That there be, and is hereby,Payment to heirs of Major-General I. B. Richardson. appropriated, out of any moneys in the treasury not otherwise appropriated, the sum of four hundred dollars to Mrs. Frances S. Richardson, widow of the late Major-General I. B. Richardson, deceased, in trust for Israel P. Richardson, minor child and heir of said Richardson, deceased; the same being in full compensation for one mule and four horses stolen from deceased in the year eighteen hundred and fifty-two by the Apache Indians, while he was on duty in New Mexico as an officer of the United States army.
+Preamble.
 
-Payment to heirs of Major-General I. B. Richardson.
+That the title to the said islandTitle to “Little Rock Island” confirmed to Jonathan L. Pearce, Jr. be, and the same is hereby, ratified and confirmed to the said Jonathan L. Pearce, junior, and his grantees, fully, in like manner and effect, and in 438 FORTIETH CONGRESS. Sess. III. Ch. 18, 22, 25, 26, 27. 1869. all respects to the same intent and purpose, as if the laws of the United States respecting the survey, entry, and sale of the public land had been Proviso.fully and in every respect complied with and observed : Provided, That this act shall not be construed to deprive any other person of any right or title to said land acquired from the United States.
 
-Approved, March 2, 1868.
+Title to “Little Rock Island” confirmed to Jonathan L. Pearce, Jr.
+
+Proviso.
+
+Approved, January 30, 1869.
