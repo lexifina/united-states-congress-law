@@ -1,13 +1,13 @@
 ## An Act
 
-for the relief of John Roberts, late Major of Infantry, in the war of the Revolution.
+for the relief of John Bruce, administrator of Philip Bush, deceased.
 
-May 25, 1832.
+March 2, 1833.
 
-Act of August 4, 1790, ch. 34.
+That the proper accounting officers of the treasury Claim for certificate to be settled and paid. do settle the claim of John Bruce, administrator of Philip Bush, deceased, for a certain certificate, issued on the third day of March, one thousand seven hundred and eighty, to the said Philip Bush, in his life-time, by J. Brown, junior, for Archibald Steele, Deputy Quartermaster General, and payable on the thirty-first day of March, one thousand seven hundred and eighty, for thirty-two thousand eight hundred and forty-two dollars, and fifty-five ninetieths, in continental emission; and that the said settlement be made according to the rules of depreciation: and that the said claim be allowed and paid to the said John Bruce, as administrator of Philip Bush, deceased, under the principles of the funding system, in the same manner, and in same amount, as if the said Philip Bush had, on the thirty-first day of December, one thousand seven hundred and ninety, subscribed to the loan made 1790, ch. 34. in payment of the debt of the United States; and that the sum, so ascertained, be paid to the said John Bruce, as administrator of Philip Bush, deceased, out of any money in the treasury not otherwise appropriated.
 
-That the proper accounting officers of the treasuryFive years’ full pay as major allowed. do settle and adjust the account of Major John Roberts, of the Virginia line on continental establishment, and allow him five years’ full pay as Major of Infantry, in commutation of the half pay for life, promised by the resolutions of Congress, with such interest thereon as the party would have been entitled to if a final settlement certificate had been issued for the amount of his commutation, and the same had been subscribed to the loan created by the act of one thousand seven hundred and ninety, providing for the funding of the debt of the United States; and that the same be paid him out of any money in the treasury not otherwise appropriated by law.
+Claim for certificate to be settled and paid.
 
-Five years’ full pay as major allowed.
+1790, ch. 34.
 
-Approved, May 25, 1832.
+Approved, March 2, 1833.
