@@ -1,13 +1,11 @@
 ## An Act
 
-for the further Relief of Robert Hilligan.
+for the Relief of Nathan Weston, junior, late additional Paymaster in the United States Army.
 
-May 26, 1852.
+Jan. 27, 1853.
 
-That the Secretary of Robert Milligan to be placed on pension roll with additional pension of §4 per month. 1834, ch. 70.the Interior be, and he is hereby directed to place the name of Robert Milligan upon the invalid pension roll, at the rate of four dollars per month, in addition to the sum of four dollars per month to which he is entitled under the law of Congress, approved Jane twenty-fifth, eighteen hundred and thirty-four, to commence on the first day of January, in the year eighteen hundred and fifty-two.
+That the accounting officers of Payment to be made to Nathan Weston, junior.the government are hereby authorized and directed to pay to Nathan Weston, junior, late paymaster [in the] United States army, the full amount of three months’ extra pay, in conformity with the fifth section of an act entitled “An act to amend an act entitled ‘An act supplemental to an act entitled ‘An act providing for the prosecution of the existing war between the United States and the Republic of Mexico,’ and for other purposes,” approved July nineteenth, eighteen hundred and forty-eight.
 
-Robert Milligan to be placed on pension roll with additional pension of §4 per month.
+Payment to be made to Nathan Weston, junior.
 
-1834, ch. 70.
-
-Approved, May 26, 1852.
+Approved, January 27, 1853.
