@@ -1,11 +1,17 @@
 ## An Act
 
-to provide for the Protection of Overland Emigrants to California, Oregon, and Washington Territory.
+to amend the Act entitled “An Act to amend the Act of the third March, eighteen hundred and thirty-seven, entitled ‘An Act Supplementary to the Act entitled “An Act to amend the Judicial System of the United States.”’”
 
-January 27, 1862
+January 28, 1863.
 
-That, for the protection of emigrantsEmigrants on overland routes, appropriation to protect. on the overland routes between the Atlantic States and California, Oregon, and Washington Territory, the sum of twenty-five thousand dollars be, and the same is hereby appropriated, out of any money in the Treasury not otherwise appropriated, to be expended under the direction ?f the Secretary of War, if, in his judgment, the same may be necessary.
+1862, ch. 178.
 
-Emigrants on overland routes, appropriation to protect.
+Ante, p. 576
 
-Approved, January 27, 1862.
+That from and after the passageSeventh and eighth judicial circuits.Post, p. 648. of this act the districts of Ohio and Michigan shall constitute the seventh circuit, and the district of Illinois, the district of Indiana, and the district of Wisconsin shall constitute the eighth circuit.
+
+Seventh and eighth judicial circuits.
+
+Post, p. 648.
+
+Approved, January 28, 1863.
