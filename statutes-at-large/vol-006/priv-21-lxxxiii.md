@@ -1,11 +1,11 @@
 ## An Act
 
-refund the moiety of theforfeiture upon the schooner Volant.
+for the relief of Henry Becker.
 
-April 24, 1830.
+March 2, 1831.
 
-That there be repaid to John Burton, Dunbar Henderson, E. Hale, Charles Holmenhouser, Benjamin Burton, andA moiety of the forfeiture of schr. Volant to be refunded. Thomas Burton, the amount paid by them into the Treasury of the United States, as a moiety of the forfeiture decreed against the schooner Volant; and that the same be paid out of any money in the treasury, not otherwise appropriated.
+That the Secretary of War be authorized and To be placed on pension list.directed to place Henry Becker on the list of invalid pensioners, at the rate of eight dollars per month, to commence on the first day of January, one thousand eight hundred and twenty-six.
 
-A moiety of the forfeiture of schr. Volant to be refunded.
+To be placed on pension list.
 
-Approved, April 24, 1830.
+Approved, March 2, 1831.
