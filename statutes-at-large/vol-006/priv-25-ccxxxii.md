@@ -1,11 +1,11 @@
 ## An Act
 
-to authorize the Commissioner of Pensions tn cause the unpaid pension of Captain Robert Laird, of the stale of Georgia, to be paid to his executor.
+for the relief of Jamison and Williamson.
 
-July 7, 1838.
+March 3, 1839.
 
-That the Commissioner of Pensions be, and he is hereby,Amount due R. Laird at the time of his death to be paid. authorized to cause to he paid over to the executor of Captain Robert Laird, deceased, for the use and benefit of the legatees to whom the same was bequeathed, late of Clark county, in the state of Georgia, the amount which was due him, the said Captain Robert Laird, at the time of his death, any law to the contrary notwithstanding.
+That the Postmaster-General be, and he is hereby,Accounts to be settled, &c. authorized to settle the account of Jamison and Williamson, and pay them such sum, out of the funds of the post office department, as in equity and justice they ought to receive for the increased quantity of mail matter thrown upon their mail route in consequence of hostilities with the Creek Indians; and the sum so ascertained to be due is hereby appropriated for the object aforesaid.
 
-Amount due R. Laird at the time of his death to be paid.
+Accounts to be settled, &c.
 
-Approved, July 7, 1838.
+Approved, March 3, 1839.
