@@ -1,31 +1,17 @@
 ## An Act
 
-making appropriations for the public buildings.
+to alter the times of holding the district court of the United States for the district of Vermont.(a)(a) See act of March 22, 1816, ch. 31, Vermont.
 
-May 1, 1822.
+March 3, 1823.
 
-[Obsolete.]
+Time of holding the district court of Vermont altered.
 
-That, for continuing the work on the centre building of the Capitol, and other improvements on the674SEVENTEENTH CONGRESS. Sess. I. Ch. 46. 1822. Sums appropriated for—President’s house, the following sums of money be, and hereby are appropriated.
-
-Sums appropriated for—
-
-Work on the centre building.For continuing the work on the centre building, the sum of one hundred and twenty thousand dollars.
-
-Work on the centre building.
-
-Culvert to the President’s house, &c.For constructing a culvert to the President’s house, painting, and necessary repairs of the same, the sum of three thousand three hundred dollars.
-
-Culvert to the President’s house, &c.
-
-Grounds around the Capitol.For improving the grounds around the Capitol, twelve hundred and fifty dollars.
-
-Grounds around the Capitol.
-
-Out of moneys in the treasury.
+That the district court of the United States for the district of Vermont, shall be hereafter holden on the sixth day of October, and on the twenty-fourth day of May, in each year, instead of the tenth day of October, and twenty-seventh day of May, Proviso.as is now required by law: Provided, That if either of the days prescribed by this act for holding said court, shall be a Sunday, then the said court shall commence and be holden on the following day.
 
 Proviso.
 
-Provided, however, That no money appropriated by this act shall be paid to any person for his compensation or perquisites, who is in arrears to the United States, until such person shall have accounted for, and paid into the treasury, all sums for which he may be liable.
+Causes to be proceeded in as if no alteration had been made.
 
-Approved, May 1, 1822.
+And be it further enacted, That all proceedings of a civil or criminal nature, now pending in, or returnable to, said court, shall be proceeded in by the said court, in the same manner as if no alteration of the time for holding said court had taken place.
+
+Approved, March 3, 1823.
