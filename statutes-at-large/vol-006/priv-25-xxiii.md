@@ -1,11 +1,13 @@
 ## An Act
 
-for the relief of Frances Gardiner.
+for the relief of Dr. John Campbell While, of Baltimore, in the state of Maryland.
 
-March 7, 1838.
+Feb. 13, 1839.
 
-That the Secretary of War ascertain what property of the late Captain Gardiner was in the military occupation of theSecretary of War to ascertain what property of the late Capt. Gardiner was occupied by U.S., &c. United Slates at Fort Brook, and destroyed in consequence of such occupation, and its value; also, if not destroyed, the damage the same sustained; also, what was destroyed by order of an officer, for military purposes, and its value; also, what was detained by order of an officer, and prohibited from being removed, and was destroyed in consequence thereof, and its value; and the respective sums so found due shall be paid out of any money in the treasury not otherwise appropriated, to Frances Gardiner.
+Preamble.
 
-Secretary of War to ascertain what property of the late Capt. Gardiner was occupied by U.S., &c.
+That the district court of the United States inRecord of the naturalization of J. C. White to be corrected, &c. and for the district of Maryland, be, and it is hereby, authorized to cause the record of the naturalization of John Campbell White, made in the name of John Campbell, on the third day of April, in the year of our Lord one thousand eight hundred and four, to be amended according to the truth of the fact, notwithstanding the lapse of time; and for that purpose to receive either written or parole evidence to prove the identity of the said John Campbell White and John Campbell named 751 TWENTY-FIFTH CONGRESS. Sess. III. Ch. 29, 32, 34, 38. 1839. in the said record, and record the same; and that the said record when so amended, shall have the same force and effect as if no misprision or mistake had been made by the clerk of the said court in recording the name of the said John Campbell White.
 
-Approved, March 7, 1838.
+Record of the naturalization of J. C. White to be corrected, &c.
+
+Approved, February 13, 1839.
