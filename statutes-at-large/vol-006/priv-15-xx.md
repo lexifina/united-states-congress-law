@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Israel Smith.
+for the relief of Samuel F. Hooker.
 
-March 18, 1818.
+Feb. 15, 1819.
 
-Credit allowed to him.
+That the proper officers of the treasury department$785 to be paid to him. be, and they are hereby, authorized and required to pay to Samuel F. Hooker the sum of seven hundred and eighty-five dollars; to be paid out of any moneys in the treasury not otherwise appropriated.
 
-That the proper accounting officers of the war department be, and they are hereby, authorized and empowered to place to the credit of Israel Smith, of the State of Vermont, four hundred dollars, which sum has been paid by the said Smith to a detach- FIFTEENTH CONGRESS. Sess. I. Ch. 25, 27, 28, 31. 1818. 201 ment of the troops of the United States, and, for which payment, the vouchers have been lost, without any fault or negligence on his part.
+$785 to be paid to him.
 
-Approved, March 18, 1818.
+Approved, February 15, 1819.
