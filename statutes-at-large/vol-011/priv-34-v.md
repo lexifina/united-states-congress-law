@@ -1,11 +1,11 @@
 ## An Act
 
-to change the Name of the Brig “Hibernia” to “Victor of the Wave.”
+for the Relief of Henry L. Robinson.
 
-March 5, 1856.
+August 23, 1856.
 
-ThatName of The Hibernia changed to The Victor of the Wave. the Secretary of the Treasury be, and is hereby authorized to change the name of the American built brig “Hibernia,” owned by John Commins, of Charleston, South Carolina, to that of “ Victor of the Wave,” and to grant her a register in that name.
+That the Secretary of the H. L. Robinson to be paid $171.Treasury pay to Henry L. Robinson the sum of one hundred and seventy-one dollars for retained bounty, and for his services in the United States army, from April, eighteen hundred and fourteen, to the day of his discharge in February, eighteen hundred and fifteen.
 
-Name of The Hibernia changed to The Victor of the Wave.
+H. L. Robinson to be paid $171.
 
-Approved, March 5, 1856.
+Approved, August 23, 1856.
