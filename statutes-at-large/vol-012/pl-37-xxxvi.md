@@ -1,11 +1,11 @@
 ## An Act
 
-fixing the Number of the House of Representatives from and after the third March, eighteen hundred and sixty-three.
+to issue an American Register to the Steamship Karnak.
 
-March 4, 1862.
+Feb. 16, 1863.
 
-That from and after the thirdNumber of members of House of Representatives. day of March, eighteen hundred and sixty-three, the number of members of the House of Representatives of the Congress of the United States shall 6e two hundred and forty-one; and the eight additional members shall be assigned one each to Pennsylvania, Ohio, Kentucky, Illinois, Iowa, Minnesota, Vermont, and Rhode Island.
+That the Secretary of theRegister to steamship Karnak. Treasury is hereby directed to issue an American register to the steamship or vessel known as the Karnak, of the collection district of the port of New York, the same being a British built vessel, but now owned by American citizens.
 
-Number of members of House of Representatives.
+Register to steamship Karnak.
 
-Approved, March 4, 1862.
+Approved, February 16, 1863.
