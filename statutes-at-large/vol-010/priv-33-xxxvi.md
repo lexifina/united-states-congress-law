@@ -1,21 +1,11 @@
 ## An Act
 
-for the Relief of Aaron Stafford.
+for the Relief of William Duer.
 
-April 12, 1854.
+Jan. 12, 1855.
 
-That the Secretary of the Interior Aaron Stafford placed on pension roll at $16 per month, from March 4, 1848, during his natural life. Proviso. Sums previously received to be deducted. Proviso. 1817, ch. 64. 1819, ch. 89.be, and he is hereby, directed to place the name of Aaron Stafford on the roll of invalid pensioners, and to pay him at the rate of fifteen dollars a month, from and after the fourth day of March, eighteen hundred and forty-eight, and to continue during his natural life: Provided, That the said Secretary shall deduct such sum or sums from the same as the said Stafford has received as an invalid pensioner since said fourth day of March, eighteen hundred and forty-eight: And provided further, That all acts or parts of acts heretofore passed for the relief of said Stafford are hereby repealed.
+That the Secretary of State be, and he is hereby, directed to audit, settle, and adjust an account of theAccount of William Duer to be settled. necessary expenses incurred by William Duer, while consul of the United States at the port of Valparaiso, in Chili, during the year eighteen hundred and fifty-two, in the support and defence of William N. Stuart, an American citizen, arrested and arraigned before the courts of Chili upon a charge of murder, and for the transportation of said Stuart to the United States after his release, together with an equitable advance upon the amount thus ascertained, for the use of the money during the interval, and pay the same to said William Duer, his heirs or assigns, out of any money in the treasury not otherwise appropriated.
 
-Aaron Stafford placed on pension roll at $16 per month, from March 4, 1848, during his natural life.
+Account of William Duer to be settled.
 
-Proviso.
-
-Sums previously received to be deducted.
-
-Proviso.
-
-1817, ch. 64.
-
-1819, ch. 89.
-
-Approved, April 12, 1854.
+Approved, January 12, 1855.
