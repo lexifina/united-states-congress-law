@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of James Wormsley.
+for the Relief of Parmelia Slavin, late the Wife of John Blue, deceased.
 
-July 27, 1854.
+March 2, 1855.
 
-That the Secretary of the Interior James Wormsley to be placed on pension roll at $96 yearly, from July 4, 1848, for his life.be, and he is hereby, authorized and directed to place the name of James Wormsley on the roll of revolutionary pensioners, and pay him the sum of ninety-six dollars per annum from the fourth of July, one thousand eight hundred and forty-eight, and during his natural life.
+Parmelia Slavin to be placed on pension roll, at $4 per month for five years, from Jan. 1, 1848.
 
-James Wormsley to be placed on pension roll at $96 yearly, from July 4, 1848, for his life.
+That the Secretary of the Interior cause the name of Parmelia Slavin, the widow of William Slavin, deceased, and lately the widow of John Blue, deceased, to be placed upon the roll of pensioners of the United States, at the rate of four dollars per month, for five years, from the first day of January, Anno Domini one thousand eight hundred and forty-eight, in full satisfaction of her claim to pension as widow of the said John Blue.
 
-Approved, July 27, 1854.
+Approved, March 2, 1855.
