@@ -1,23 +1,17 @@
 ## An Act
 
-Validating homestead entry of Mike Campbell for certain public land in Alaska.
+For the relief of J. Irving Brooks.
 
-December 15, 1921.
+November 28, 1922.
 
-[H. R. 3116.]
+[H. R. 367.]
 
-[Private, No. 15.]
+[Private, No. 148.]
 
-That the entry hereinafterMike Campbell.Homestead entry at, validated. described be, and the same is hereby, validated and the Secretary of the Interior is authorized to issue patent thereon upon the submission of satisfactory proof of compliance with the provisions of the Act ofVol. 37, p. 123. June 6, 1912 (Thirty-seventh Statutes, page 123):
+That the Secretary of the J. Irving Brooks.Payment to.Treasury be, and he is hereby, authorized and directed to pay, out of any money in the Treasury of the United States not otherwise appropriated, to J. Irving Brooks, of Essex County, Virginia, the sum of $35, in full compensation for damages done to an automobile of the said J. Irving Brooks, caused by negligence on the part of the employees of the United States in the operation of a mail truck owned and operated by the United States Government on December 30, 1919.
 
-Mike Campbell.
+J. Irving Brooks.
 
-Homestead entry at, validated.
+Payment to.
 
-Vol. 37, p. 123.
-
-Homestead entry, Juneau, Alaska, numbered naught thirty-nineDescription. hundred and eighty-six, made by Mike Campbell on July 14, 1919, for the west half of the northwest quarter, the northeast quarter of the northwest quarter, and the northwest quarter of the northeast quarter, section thirty-six, township thirteen north, range four west, Seward meridian, and in lieu of that tract, the Territory of Alaska shall have the right to select equal area of public land of the character subject to selection under its school land grant.
-
-Description.
-
-Approved, December 15, 1921.
+Approved, November 28, 1922.
