@@ -1,13 +1,11 @@
 ## An Act
 
-authorizing the payment of a sum of money to John Gooding and James Williams.
+for the relief of the heirs of Johnston Blakeley.
 
-May 7, 1822.
+March 3, 1823.
 
-Bounty money for prisoners.
+That the proper accounting officers of the treasury3028 dollars 64 cents to be passed to his credit. department be, and they are hereby, authorized and directed to pass to the credit of the account of Johnston Blakeley, late a captain in the United States’ Navy, the sum of three thousand and twenty-eight dollars and sixty-four cents, being the amount of moneys advanced to the said Blakeley, before the first day of May, eighteen hundred and fourteen, for the use of the United States’ Navy.
 
-That the Secretary of the Treasury is hereby authorized and required to pay, out of any money in the treasury not otherwise appropriated, to John Gooding and James Williams, late owners of the private armed schooner Midas, or to their legal representative or representatives, the sura of two thousand two hundred dollars, which sum is paid to them as bounty money, at the rate of one hundred dollars per man, for twenty-two prisoners who were slaves, but part of the crew, and combatants, on board of the privateer Dash, taken by the said schooner Midas, in the year one thousand eight hundred and fourteen, Proviso.during the war between the United States and Great Britain: Provided, That if the said John Gooding and James Williams, or either of them, shall be indebted to the United States, the Secretary of the Treasury is hereby authorized and required to retain the amount so due out of the money herein directed to be paid, and give credit for the sum so retained, to the person so indebted to the United States.
+3028 dollars 64 cents to be passed to his credit.
 
-Proviso.
-
-Approved, May 7, 1822.
+Approved, March 3, 1823.
