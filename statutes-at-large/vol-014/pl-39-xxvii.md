@@ -1,31 +1,25 @@
 ## An Act
 
-to amend the Act entitled “An Act for the Relief of Seamen and Others on board of Vessels wrecked or lost in the naval Service,” approved July four, eighteen hundred and sixty-four, and for other Purposes.
+amendatory of “An Act to amend an Act entitled ‘An Act relating to Habeas Corpus, and regulating judicial Proceedings in certain Cases,’” approved May eleventh, eighteen hundred and sixty-six.
 
-April 6, 1866.
+Feb. 5, 1867.
 
-1864, ch. 248.
+1866, ch. 80.
 
-Vol. xiii. p. 389.
+Ante, p. 46.
 
-That in case any officer of theAllowance to officers in navy and marine corps for loss of personal effects by casualty or in action, &c. navy or marine corps on board a vessel in the employ of the United States which, by any casualty, or in action with the enemy, has been or may be sunk or otherwise destroyed, shall thereby have lost his personal effects, the proper accounting officers are hereby authorized, with the approval of the Secretary of the Navy, to allow to such officer a sum not exceedingLimit of allowance. the amount of his sea pay for one month, as compensation for said loss: Provided, That such loss has not occurred through the negligence or wantProvisos. of skill or foresight of the officer making application for such loss: Provided, That the accounting officers shall in all cases require a schedule and certificate from the officer making the claim for effects so lost: And provided further, That no allowance shall be made by virtue of this act for any loss incurred prior to the nineteenth day of April, eighteen hundred and sixty-one.
+That whenever in any suit orWhen in any suit begun in a State court and removed to the circuit court of the United States, the defendant is in actual custody under the State process, the clerk of the circuit court shall issue a habeas corpus cum causa.1863, ch. 81. Vol. xii. p. 755.Proceedings thereon.The marshal to take the body;to file duplicate copy with the clerk of the State court.Attachments, bail, &c. to continue in full force. prosecution which has been or may be commenced in any State court, and which the defendant is authorized to have removed from said court to the circuit court of the United States, under and by virtue of the provisions of “An act relating to habeas corpus, and regulating judicial proceedings in certain cases,” approved March third, eighteen hundred and sixty-three, or by virtue of an act amendatory thereof, approved May eleventh, eighteen hundred and sixty-six, and all the acts necessary for the removal of said cause to the circuit court shall have been performed, and the defendant in any suit shall be in actual custody on process issued by said State court, it shall be the duty of the clerk of the said circuit court of the United States to issue a writ of habeas corpus cum causa; and it shall be the duty of the marshal, by virtue of the said writ of habeas corpus, to take the body of the defendant into his custody to be dealt with in said circuit court according to rules of law, and the orders of the said court, or of any judge thereof in vacation; and he shall file a duplicate copy of said writ of habeas corpus with the clerk of the State court in which said suit was commenced, or deliver said duplicate to the clerk of said court; and all attachments made, and all bail and other security given in any suit or prosecution which has been or shall be removed from any State court to the circuit court of the United States, in pursuance of law, shall be and continue in like force and effect as if the same suit had proceeded to final judgment and execution in the State court.
 
-Allowance to officers in navy and marine corps for loss of personal effects by casualty or in action, &c.
+When in any suit begun in a State court and removed to the circuit court of the United States, the defendant is in actual custody under the State process, the clerk of the circuit court shall issue a habeas corpus cum causa.
 
-Limit of allowance.
+1863, ch. 81. Vol. xii. p. 755.
 
-Provisos.
+Proceedings thereon.
 
-And be it further enacted, That so much of the seventh sectionThe law requiring bounty-money of mariners, &c., enlisting into the navy from the army, to be deducted from prize-money, repealed.1863, ch. 75.Vol. xii. p. 731.1864, ch. 13, § 7.Vol. xiii. p. 7. of the act of Congress, approved February twenty-fourth, eighteen hundred and sixty-four, entitled “An act to amend an act entitled ‘An act for enrolling and calling out the national forces, and for other purposes,’ approved March third, anno Domini eighteen hundred and sixty-three,” as provides that “the bounty money which any mariner or se[a]man enlisting from the army into the navy may have received from the United States, or from the State in which he enlisted in the army, shall be deducted from the prize money to which he may become entitled during the time required to complete his military service,” be, and the same is hereby, repealed.
+The marshal to take the body;
 
-The law requiring bounty-money of mariners, &c., enlisting into the navy from the army, to be deducted from prize-money, repealed.
+to file duplicate copy with the clerk of the State court.
 
-1863, ch. 75.
+Attachments, bail, &c. to continue in full force.
 
-Vol. xii. p. 731.
-
-1864, ch. 13, § 7.
-
-Vol. xiii. p. 7.
-
-Approved, April 6, 1866.
+Approved, February 5, 1867.
