@@ -1,13 +1,13 @@
-## An Act
+## Resolution
 
-to prevent defalcations on the part of the disbursing agents of the government, and for other purposes.
+in relation to the survey and laying out a military road, in the state of Maine.
 
-Jan. 25, 1828.
+March 2, 1829.
 
-No money appropriated to be paid to persons in arrears to the United States.
+Resolved, by the Senate and House of Representatives of the United States of America, in Congress assembled,
 
-That no money hereafter appropriated shall be paid to any person, for his compensation, who is in arrears to the United States, until such person shall have accounted for, and paid into the treasury, all sums for which he may be liable: Provided,Proviso. That nothing herein contained shall be construed to extend to balances arising solely from the depreciation of treasury notes received by such person, to be expended in the public service; but in all cases where the pay or salary of any person is withheld, in pursuance of this act, it shall be the duty of the accounting officers, if demanded by the party, his agent or attorney, to report forthwith to the agent of the Treasury 246 TWENTIETH CONGRESS. Sess. I. Ch. 4, 6. 1828. 247 Department, the balance due; and it shall be the duty of the said agent, within sixty days thereafter, to order suit to be commenced against such delinquent and his sureties.
+President authorized, under certain restrictions, to cause a military road to be laid out in Maine.
 
-Proviso.
+That the President of the United States be, and he hereby is, authorized, if it shall seem to him necessary for maintaining the rights, and not inconsistent with the engagements of the United States, to cause to be surveyed and laid out, a military road, to be continued from Mars hill, or such other point on the military road already laid out in the state of Maine, as he may think proper, to the mouth of the river Madawaska, in the state of Maine.
 
-Approved, January 25, 1828.
+Approved, March 2, 1829.
