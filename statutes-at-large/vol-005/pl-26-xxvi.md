@@ -1,27 +1,23 @@
 ## An Act
 
-to extend for a longer period the several acts now in force for the relief of insolvent debtors of the United States.(a)(a) See notes to the act of March 2, 1831, chap. 62.
+to confirm land patents.
 
-May 27, 1840.
+March 3, 1841.
 
-[Expired.]
+Certain patents confirmed.
 
-Acts of the 2d March 1831, ch. 62; 14th July 1832, ch. 230; and 7th June 1834, ch. 45, revived and extended.
+That all patents for public lands, which have been issued from the General Land Office since the passing of the act, entitled “An act for the establishment of a General Land Office in the department of the Treasury,” passed on Act of April 25, 1812, ch. 68.the twenty-fifth day of April, one thousand eight hundred and twelve, in the name of the President of the United States, instead of being “in the name of the United States,” as prescribed in the eighth section of said act: and all patents for public lands, which have been issued from the said General Land Office since the passing of the act entitled “An act Act of July 4, 1836, ch. 352.to reorganize the General Land Office,” passed the fourth day of July, one thousand eight hundred and thirty-six, and which have been countersigned by the recorder of the General Land Office, or other person acting in his stead, instead of being countersigned by the Commissioner of the General Land Office, as prescribed in the act of the twenty-fifthTWENTY-SIXTH CONGRESS. Sess. II. Ch. 33. 1841.417 day of April, one thousand eight hundred and twelve; and all patents which have been issued from said General Land Office since the passing of the act entitled “An act prescribing the mode by which patents for public lands shall be signed and executed,” passed the second day ofAct of March 2, 1833, ch. 91. March, one thousand eight hundred and thirty-three, and which have been subscribed by a secretary duly appointed, pursuant to the provisions of said act, with the printed or written name of the President prefixed to the personal signature of such secretary, in the execution of such patents, notwithstanding the name of the President may not have been written personally by the secretary, shall be deemed, taken, and held, good and valid patents in law, and shall have all the force and effect to pass from the United States to the patentee or patentees named in such patents, respectively, their heirs, executors, administrators, and assigns, the lands described therein, as though, in each and all the respects before enumerated, the patents, in their form and manner of execution, had conformed to the requirements of law.
 
-1843, ch. 20.
+Act of April 25, 1812, ch. 68.
 
-That the act entitled “An act for the relief of certain insolvent debtors of the United States,” passed on the second day of March, one thousand eight hundred and thirty-one, and an act in addition thereto, passed on the fourteenth day of July, one thousand eight hundred and thirty-two, and an act to revive and amend the said acts, passed on the seventh day of June, one thousand eight hundred and thirty-four, be, and the same are hereby, revived, extended and continued in force for three years from and after the passage of this act, and until the cases then pending shall be determined for the purpose of finally disposing of such cases, but for no other purpose.
+Act of July 4, 1836, ch. 352.
 
-And be it further enacted, That the provisions of the saidCases which have occurred or may occur before the end of three years. several acts shall apply to cases of insolvency, which shall have occurred on or before the passage of this act, or shall occur during the said three years.
+Act of March 2, 1833, ch. 91.
 
-Cases which have occurred or may occur before the end of three years.
+And be it further enacted, That from and after the passingPatents, how to be counter-signed. of this act, it shall be the duty of the recorder of the General Land Office, in addition to the duties now required of him by law, to countersign all patents issued from said office, instead of the same being countersigned by the Commissioner, as required by the eighth section of the act entitled “An act for the establishment of a General Land1812, ch. 68. Office in the department of the Treasury,” passed the twenty-fifth day of April, one thousand eight hundred and twelve.
 
-And be it further enacted, That the Secretary of the TreasurySatisfaction to be entered of record upon all judgments against debtors who have been released. shall be authorized to cause satisfaction to be entered of record upon all judgments against any debtor or debtors who may have heretofore been released under the provision of any of the acts which are extended, continued and revived by this act, or who may hereafter be released by the said acts: Provided, The district judge in the district inProviso. which such judgments are on record, shall certify that it has not been made to appear to the satisfaction of the said district judge, by evidence submitted to him by the district attorney of the United States, that the debtor is possessed of or entitled to any property which was not disclosed and set forth to the commissioners of insolvency at the time of the examination of such debtor, under his, her, or their petition, to be released from his, her, or their indebtedness to the United States. Every application for such certificate shall be made to a judge at Chambers, and ten days’ previous notice shall be given to the district attorney for the district wherein the said application is made, together with copies of all the papers on which such application shall be made. And soSo much of the above rented acts as is inconsistent herewith, repealed. much of the said recited acts, or either of them, as is inconsistent herewith, or is hereby altered or supplied, be, and the same hereby is, repealed.
+Patents, how to be counter-signed.
 
-Satisfaction to be entered of record upon all judgments against debtors who have been released.
+1812, ch. 68.
 
-Proviso.
-
-So much of the above rented acts as is inconsistent herewith, repealed.
-
-Approved, May 27, 1840.
+Approved, March 3, 1841.
