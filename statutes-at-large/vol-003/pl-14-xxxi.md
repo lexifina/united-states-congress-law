@@ -1,37 +1,45 @@
 ## An Act
 
-to alter the times of holding the circuit and districts courts of the United States for the district of Vermont.(a)(a) Act relating to the Circuit and District Courts of Vermont.—An act to give effect to the laws of the United States within the state of Vermont. March 2, 1791, ch. 12, sec. 2, 3, 4. An act to alter the times and places of holding the Circuit Courts for the Eastern District, and in North Carolina, and for other purposes. March 2, 1793, ch. 23, sec. 1. An act altering the sessions of the Circuit Courts in the district of Vermont and Rhode Island, and for other purposes. May 27, 1796, ch. 34, sec. 3, 1797, ch. 27, sec. 1. An act concerning the Circuit Courts of the United States. March 3, 1797, ch. 27, sect. 1. An act to amend the judicial system of the United States. April 29, 1802, ch. 31, sec. 4. An act to alter the times of holding the Circuit and District Courts of the United States for the state of Vermont. March 22, 1816, ch. 31. An act to alter the times of holding the District Court of the United States for the district of Vermont. March 3, 1823, ch. 44.
+concerning the navigation of the United States.
 
-Act relating to the Circuit and District Courts of Vermont.—An act to give effect to the laws of the United States within the state of Vermont. March 2, 1791, ch. 12, sec. 2, 3, 4.
+March 1, 1817.
 
-An act to alter the times and places of holding the Circuit Courts for the Eastern District, and in North Carolina, and for other purposes. March 2, 1793, ch. 23, sec. 1.
+Restriction of importations to vessels of a particular character.
 
-An act altering the sessions of the Circuit Courts in the district of Vermont and Rhode Island, and for other purposes. May 27, 1796, ch. 34, sec. 3, 1797, ch. 27, sec. 1.
+That after the thirtieth day of September next no goods, wares, or merchandise, shall be imported into the United States from any foreign port or place, except in vessels of the United States, or in such foreign vessels as truly and wholly belong to the citizens or subjects of that country of which the goods are the growth, production, or manufacture; or from which such goods, wares, or merchandise, can only be, or most usually are, first shipped for transportation: Provided, nevertheless, That this regulation shall not extend Proviso: the regulation not to extend to foreign vessels of a certain description. to the vessels of any foreign nation which has not adopted, and which shall not adopt, a similar regulation.
 
-An act concerning the Circuit Courts of the United States. March 3, 1797, ch. 27, sect. 1.
+Proviso: the regulation not to extend to foreign vessels of a certain description.
 
-An act to amend the judicial system of the United States. April 29, 1802, ch. 31, sec. 4.
+And be it further enacted, That all goods, wares, or merchandise, imported into the United States contrary to the true intent and Merchandise imported contrary to this act, vessel, &c., forfeited. meaning of this act, and the ship or vessel wherein the same shall be imported, together with her cargo, tackle, apparel, and furniture, shall be forfeited to the United States; and such goods, wares, or merchandise, ship, or vessel, and cargo, shall be liable to be seized, prosecuted, and condemned, in like manner, and under the same regulations, restrictions, and provisions, as have been heretofore established for the recovery, collection, distribution, and remission, of forfeitures to the United States by the several revenue laws.
 
-An act to alter the times of holding the Circuit and District Courts of the United States for the state of Vermont. March 22, 1816, ch. 31.
+Merchandise imported contrary to this act, vessel, &c., forfeited.
 
-An act to alter the times of holding the District Court of the United States for the district of Vermont. March 3, 1823, ch. 44.
+And be it further enacted, That after the thirtieth day of Bounties on vessels employed in the fisheries restricted to such whose officers and 3–4ths of the crews are citizens, &c. September next, the bounties and allowances now granted by law to the owners of boats or vessels engaged in the fisheries, shall be paid only on boats or vessels, the officers and at least three-fourths of the crews of which shall be proved to the satisfaction of the collector of the district where such boat or vessel shall belong, to be citizens of the United States, or persons not the subjects of any foreign prince or state.
 
-March 22, 1816.
+Bounties on vessels employed in the fisheries restricted to such whose officers and 3–4ths of the crews are citizens, &c.
 
-Time altered for holding the Courts in the District of Vermont. Circuit Courts in Vermont, vol. i. pp. 74, 217, 475, 517.
+And be it further enacted, That no goods, wares, or merchandise, Regulations with respect to importation of goods from one port of the United States to another, &c. shall be imported, under penalty of forfeiture thereof, from one port of the United States to another port of the United States, in a vessel belonging wholly or in part to a subject of any foreign power; but this clause shall not be construed to prohibit the sailing of any foreign vessel from one to another port of the United States, provided no goods, wares, or merchandise, other than those imported in such vessel from some foreign port, and which shall not have been unladen, shall be carried from one port or place to another in the United States.
 
-That the circuit court of the United States within and for the district of Vermont, instead of the first day of May, shall hereafter be holden on the twenty-first day of May, and the district court of the United States, within and for the said district, instead of the seventh day of May, shall hereafter be holden on the twenty-seventh day of May, at the place now fixed by law for holding the said courts.
+Regulations with respect to importation of goods from one port of the United States to another, &c.
 
-And be it further enacted, That all indictments, informations, Proceedings in said court not to be affected by this change. suits, or actions and proceedings of every kind, whether of a civil or criminal nature, now pending in the said courts, respectively, shall have day in court and be proceeded in, heard, tried, and determined on the days herein appointed for holding the said courts respectively, in the same manner as they might, and ought to have been done, had the said courts been holden respectively on the first and seventh days of May, as heretofore directed by law.
+And be it further enacted, That after the thirtieth day of Regulations in relation to tonnage duty on vessels entering from a district in one to a district in another state. September next, there shall be paid a duty of fifty cents per ton upon every ship or vessel of the United States, which shall be entered in a district in one state from a district in another state, except it be an adjoining state on the sea coast, or on a navigable river or lake, and except also it be a coasting vessel going from Long Island, in the state of New York, to the state of Rhode Island, or from the state of Rhode Island to the said Long Island, having on board goods, wares, and merchandise, taken in one state, to be delivered in another state: Provided, That it shall Proviso: as to licensed vessels. not be paid on any ship or vessel having a license to trade between the different districts of the United States, or to carry on the bank or whale fisheries, more than once a year; And provided also, That if the owner of Proviso: as to diminution of duty where 3–4ths of the crew are citizens, &c. any such vessel, or his agent, shall prove, to the satisfaction of the collector, that three-fourths at least of the crew thereof are American citizens, or persons not the subjects of any foreign prince or state, the duty to be paid in such case shall be only at the rate of six cents per ton; but nothing in this section shall be construed to repeal or affect any exemption from tonnage duty given by the eighth section of the act, entitled “An Act of May 1, 1802, ch. 45. act to provide for the establishment of certain districts, and therein to 352FOURTEENTH CONGRESS. Sess. II. Ch. 33. 1817. amend an act, entitled An act to regulate the collection of duties on imports and tonnage, and for other purposes.”
 
-Proceedings in said court not to be affected by this change.
+Regulations in relation to tonnage duty on vessels entering from a district in one to a district in another state.
 
-And be it further enacted, That all writs, suits, actions, recognisances, Process made returnable in same way as it would have been without the change. or other proceedings which are or shall be instituted, sued, commenced, had or taken to the said circuit court to have been holden as heretofore on the first day of May next, or to the said district court to have been holden as heretofore on the seventh day of May next, shall be returnable to, entered in, heard, tried, and have day in court in each of the said courts respectively, to be holden at the times herein before directed, in the same manner as might and ought to have been done had the said courts been holden respectively on the first and seventh days of May, as heretofore directed by law.
+Proviso: as to licensed vessels.
 
-Process made returnable in same way as it would have been without the change.
+Proviso: as to diminution of duty where 3–4ths of the crew are citizens, &c.
 
-And be it further enacted, That if at any time hereafter, the day or Terms to commence next day if they should happen on a Sunday. days prescribed by this act for holding either of the said courts shall be a Sunday, such court shall commence and be holden on the following day.
+Act of May 1, 1802, ch. 45.
 
-Terms to commence next day if they should happen on a Sunday.
+And be it further enacted, That after the thirtieth day of 50 cents per ton on vessels, whose officers and 2–3ds of the crews are not citizens. September next, there shall be paid upon every ship or vessel of the United States, which shall be entered in the United States, from any foreign port or place, unless the officers, and at least two-thirds of the crew, thereof shall be proved citizens of the United States, or persons not the subjects of any foreign prince or state, to the satisfaction of the collector, fifty cents per ton; And provided also,Proviso; exception in favour of vessels on foreign voyages, &c. That this section shall not extend to ships or vessels of the United States which are now on foreign voyages, or which may depart from the United States prior to the first day of May next, until after their return to some port of the United States.
 
-Approved, March 22, 1816.
+50 cents per ton on vessels, whose officers and 2–3ds of the crews are not citizens.
+
+Proviso; exception in favour of vessels on foreign voyages, &c.
+
+And be it further enacted, That the several counties and The proportion of citizen seamen to exist during the whole voyage, unless, &c. remissions, or abatements of duty, allowed by this act, in the case of vessels having a certain proportion of seamen who are American citizens, or persons not the subjects of any foreign power, shall be allowed only in the case of vessels having such proportion of American seamen during their whole voyage, unless in case of sickness, death, or desertion, or where the whole or part of the crew shall have been taken prisoners in the voyage.
+
+The proportion of citizen seamen to exist during the whole voyage, unless, &c.
+
+Approved, March 1, 1817.
