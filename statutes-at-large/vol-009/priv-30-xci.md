@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Jonathan Fitzwater.
+for the Relief of Lizur B. Canfield.
 
-July 1, 1848.
+March 2, 1849.
 
-A pension of twenty dollars fier month allowed Jonathan Fitzwater.
+A pension of $20 per month allowed Lizur B. Canfield.
 
-That the Secretary of War be, and he is hereby, directed to place the name of Jonathan Fitzwater on the roll of invalid pensioners, and pay him at the rate of twenty dollars per month during his natural life, to commence on the eighteenth day of August, one thousand eight hundred and forty-seven.
+That the name of Lizur B. Canfield, a captain in the army of the United States during the war with Great Britain, be placed on the roll of invalid pensions, at the rate of twenty dollars a month, commencing the first day of January, eighteen hundred and forty-eight.
 
-Approved, July 1, 1848.
+Approved, March 2, 1849.
