@@ -1,13 +1,15 @@
 ## An Act
 
-for the Relief of Josiah S. Little.
+for the Relief of the Children of James Phelps, a Revolutionary Soldier.
 
-August 18, 1856.
+March 3, 1857.
 
-ThatJosiah S. Little to be paid $1,000 for land lost by the treaty with Great Britain, of Aug. 9, 1842.Vol. viii. p. 574. there be paid to Josiah S. Little, out of any money in the treasury not otherwise appropriated, the sum of one thousand dollars, in full remuneration for a piece of land to which he lost title by the operation of the fourth article of the Treaty to settle and define the boundries between the Territories of the United States and the possessions of her British Majesty,” &c., of the ninth of August, eighteen hundred and forty-two.
+That the Secretary of the Payment to children or representatives of James Phelps of arrears of pension. 1832, ch. 126. Vol. iv. p. 629.Treasury cause to be paid to the children or legal representatives of James Phelps, late of the county of Cortland, in the State of New York, the pay of a private, at eight dollars per month, under the act of Congress passed the seventh day of June, eighteen hundred and thirty-two; said pay commencing on the fourth day of March, eighteen hundred and thirty-one, and ending on the twenty-third day of November, eighteen hundred and forty-two, when the said James Phelps died.
 
-Josiah S. Little to be paid $1,000 for land lost by the treaty with Great Britain, of Aug. 9, 1842.
+Payment to children or representatives of James Phelps of arrears of pension.
 
-Vol. viii. p. 574.
+1832, ch. 126.
 
-Approved, August 18, 1856.
+Vol. iv. p. 629.
+
+Approved, March 3, 1857.
