@@ -1,17 +1,13 @@
-## An Act
+## A Resolution
 
-to amend an act, entitled “An act to provide for paying to the state of Illinois three per centum of the net proceeds arising from the sale of the public lands within the same.”
+directing the Secretary of State to subscribe for seventy copies of Peters’ Condensed Reports of decisions of the Supreme Court.
 
-Jan. 13, 1831.
+March 2, 1831.
 
-[Obsolete.]
+Resolved by the Senate and House of Representatives of the United States of America, in Congress assembled,
 
-Act of Dec. 12, 1820, ch. 2.
+Peters’ Condensed Reports.
 
-State of Illi-
+That the Secretary of the Department of State be, and he is hereby, authorized and directed to subscribe for and receive seventy copies of the Condensed Reports of cases in the Supreme Court of the United States, edited by Richard Peters, and cause to be distributed one copy thereof to the President of the United States, each of the justices of the Supreme Court, each of the judges of the district courts, the attorney general of the United States, each of the heads of departments, each of the judges of the several territories of the United States, five copies thereof for the use of each House of Congress; and the residue of the copies shall be deposited in the library of Congress; Provided, however, That the cost of each volume shall not exceed five dollars.
 
-That so much of the act, entitled “An act to provide for paying to the state of Illinois three per centum431432TWENTY-FIRST CONGRESS. Sess. II. Ch. 3, 6. 1831. nois exonerated from obligation to render an annual account of the application of the three per cent.of the net proceeds arising from the sale of the public lands within the same,” approved the twelfth of December, eighteen hundred and twenty, as requires an annual account of the application, by the said state, of the said three per centum, to be transmitted to the Secretary of the Treasury, be, and the same is hereby, repealed.
-
-nois exonerated from obligation to render an annual account of the application of the three per cent.
-
-Approved, January 13, 1831.
+Approved, March 2, 1831.
