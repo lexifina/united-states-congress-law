@@ -1,19 +1,11 @@
 ## An Act
 
-to provide for a Building for the Use of the Post-office, United States circuit and district Courts, and internal Revenue Offices, at Utica, New York.
+to amend the Law requiring consular Officers to collect three Months’ extra Pay for Seamen in certain Cases.
 
-May 31, 1872.
+March 3, 1873.
 
-Building to be erected in Utica, New York, for post-office, court-house, &c.That the Secretary of the Treasury be, and he is hereby, authorized and directed to cause to be constructed a suitable buildiug, with a tire-proof vault extending to each story, at Utica, New York, for the accommodation of the post-office, United States circuit and district courts, and internal revenue offices; and Appropriation.for this purpose there is hereby appropriated, out of any money in the treasury not otherwise appropriated, the sum of two huudred thousand dollars, to be expended under the direction of the Secretary of the Treasury, Plans and estimates.who shall cause proper plans and estimates to be made, so that no expenditure shall be made or authorized for tlie full completion of said Limit to expenditure.building and payment for the site thereof beyond the amount herein appropriatedNo money to be used until the United States has title and the right to tax is relinquished. : Provided, That no money hereby appropriated shall be used or applied for the purposes mentioned uutil a valid title to the land for the site of such building shall be vested in the United States, nor until the State shall also duly release and relinquish to the United States tlie right to tax or in any way assess said site, or the property of the United States that may be thereon, during the time that the United States shall be or remain the owner thereof.
+When a seaman is discharged in a foreign port for misconduct, consular officers may remit the three months’ extra wages, if he can be at once reshipped without expense to the United States.
 
-Building to be erected in Utica, New York, for post-office, court-house, &c.
+That the law to regulate the consular system of the United States which requires consular officers to collect three months’ extra wages upon the discharge of seamen be, and the same hereby is, so amended as to permit said officers whenever, after a full hearing of both parties, the cause of discharge is found to he the misconduct of the seaman, to remit so much of the extra wages as is now by law paid to the seaman discharged: Provided, That relief can immediately be offered to such seaman by reshipment without expense to the United States.
 
-Appropriation.
-
-Plans and estimates.
-
-Limit to expenditure.
-
-No money to be used until the United States has title and the right to tax is relinquished.
-
-Approved, May 31, 1872.
+Approved, March 3, 1873.
