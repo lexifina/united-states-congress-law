@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of John Spitfalhom.
+granting a pension to Michael McCray.
 
-June 12, 1838.
+March 3, 1839.
 
-That the proper accounting officers of the treasuryAccount to be settled, and allowance made for pay as ensign. be, and they are hereby, required to settle and adjust the account of John Spitfathom, and allow him five years’ full pay as an ensign of infantry of the revolutionary army in the Virginia line, without interest; which five years’ full pay is the commutation of his half pay for life; to be paid out of any moneys in the treasury not otherwise appropriated.
+That the Secretary of War be, and he is hereby, directed to place the name of Michael McCray, of the county of Venango,To be placed on pension roll. state of Pennsylvania, on the roll of invalid pensions, and pay to him the sum of two dollars and sixty-six cents per month, during his natural life, commencing on the first day of January, eighteen hundred and thirty-eight.
 
-Account to be settled, and allowance made for pay as ensign.
+To be placed on pension roll.
 
-Approved, June 12, 1838.
+Approved, March 3, 1839.
