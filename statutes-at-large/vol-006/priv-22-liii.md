@@ -1,13 +1,15 @@
 ## An Act
 
-for the relief of John McDonough.
+for the relief of Archibald Watt.
 
-March 22, 1832.
+Feb. 27, 1833.
 
-That the claim of John McDonough be, and is Land claim confirmed.hereby, confirmed to four tracts of land embraced in the report of the Register and Receiver of the land office at St. Helena court-house, in the district west of Pearl river, in Louisiana, of the fourth December, one thousand eight hundred and thirty, namely; one tract of four hundred arpens, claimed under a Spanish patent to David Williams, dated eighth April, one thousand seven hundred and eighty-nine; one tract of two hundred and forty arpens, claimed under a Spanish patent to Guillemo Williams, dated eighth April, one thousand seven hundred and eighty-nine; one tract of three hundred and eighty-eight arpens, claimed under a Spanish patent to William Estevan, dated eighteenth December, one thousand seven hundred and eighty-seven; and one tract of twelve hundred arpens, claimed under a Spanish patent to Domingo Assaretto, dated eighteenth February, one thousand seven hundred and Proviso.eighty-eight, and all situate in the parish of East Baton Rouge: Provided, That this act shall only extend to a relinquishment of title on the part of the United States, and shall not prejudice the rights of third persons.
+That the proper officers of the Treasury do pay to Archibald Watt, the specie value of three treasury certificates, for Specie value of certain certificates, with interest, to be paid. six hundred dollars each, issued to Andrew Bass, on the nineteenth day of February, one thousand seven hundred and seventy-nine, payable to the said Bass, or bearer, and whereof the said Watt is holder; with such interest on the said specie value, as would have become due thereon had the same been subscribed to the loan created for funding the debts of the United States, by the acts of one thousand seven hundred Act of August 4, 1790, ch. 34. Proviso. and ninety; and that the same be paid out of any money in the treasury not otherwise appropriated: Provided, He shall give a bond, to the satisfaction of the Secretary of the Treasury, in an amount to be determined by said Secretary, conditioned that the said Archibald and his securities will refund the amount of money received under the provisions of this act, if any other person shall prove a legal title to the amount contained in said certificates, together with the interest on the sum so received.
 
-Land claim confirmed.
+Specie value of certain certificates, with interest, to be paid.
+
+Act of August 4, 1790, ch. 34.
 
 Proviso.
 
-Approved, March 22, 1832.
+Approved, February 27, 1833.
