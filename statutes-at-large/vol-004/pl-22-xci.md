@@ -1,9 +1,15 @@
 ## An Act
 
-for the apportionment of representatives among the several states, according to the fifth census.
+prescribing the mode by which patents for public lands shall be signed and executed.
 
-May 22, 1832.
+March 2, 1833.
 
-That from and after the third day of March, one thousand eight hundred and thirty-three, the House of Representatives shall be composed of members, elected agreeably to a ratio of one representative for every forty-seven thousand and seven hundred persons in each state, computed according to the rule prescribed by the constitution of the United States, that is to say, within the state of Maine, eight; within the state of New Hampshire, five; within the state of Massachusetts, twelve; within the state of Rhode Island, two; within the state of Connecticut, six; within the state of Vermont, five; within the state of New York, forty; within the state of New Jersey, six; within the state of Pennsylvania, twenty-eight; within the state of Delaware, one; within the state of Maryland, eight; within the state, of Virginia, twenty-one; within the state of North Carolina, thirteen; within the state of South Carolina, nine; within the state of Georgia, nine; within the state of Kentucky, thirteen; within the state of Tennessee, thirteen; within the state of Ohio, nineteen; within the state of Indiana, seven; within the state of Mississippi, two; within the state of Illinois, three; within the state of Louisiana, three; within the state of Missouri, two; and within the state of Alabama, five.
+Secretary to be appointed.
 
-Approved, May 22, 1832.
+That it shall be lawful for the President of the United States, by and with the advice and consent of the Senate, to appoint a secretary, with a salary of one thousand five hundred dollars per annum, whose duty it shall be, under the direction of the President, to sign in his name, and for him, all patents for lands sold or granted under the authority of the United States.
+
+Limitation of the act.And be it further enacted, That this act shall continue and be in force until the fourth day of March, one thousand eight hundred and thirty-seven, and no longer.
+
+Limitation of the act.
+
+Approved, March 2, 1833.
