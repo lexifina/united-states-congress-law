@@ -1,15 +1,17 @@
 ## An Act
 
-for the relief of Young King, a chief of the Seneca tribe of Indians.
+for the relief of the widow and children of Abraham Owen.
 
-April 26, 1816.
+March 3, 1817.
 
-That the Secretary for the Department of WarAnnuity of 200 dollars. be, and he is hereby authorized and required, to cause to be paid to Young King, a chief of the Seneca tribe of Indians, quarter yearly, the sum of fifty dollars, amounting to the sum of two hundred dollars per annum, during the term of his natural life, as a compensation for the brave and meritorious services which he rendered the United States in the late war with Great Britain, and as a provision for the wound and disability which he received in the performance of those services.
+The benefits of the 2d section of the act for the relief of the officers and soldiers who served in the campaign on the Wabash, extended to them.
 
-Annuity of 200 dollars.
-
-And be it further enacted, That the said sum be paid outAppropriation. of any money in the treasury not otherwise appropriated.
+That the widow and children of Abraham Owen, late a volunteer aid-de-camp of General William H. Harrison, shall be entitled to all the benefits of the second section of an act of Congress, approved the tenth day of April, one thousand eight hundred and twelve, entitled “An act for the relief of the officers and soldiers who served in the late campaign on the Wabash;” that they be allowed the same sum of money to which they would have been entitled had the rank of major been regularly assigned to the said Abraham Owen.
 
 Appropriation.
 
-Approved, April 26, 1816.
+Act of April 10, 1812, ch. 54.
+
+And be it, further enacted, That the said allowance be paid to the said widow and children, according to the provisions of the said act, out of any money in the treasury not otherwise appropriated.
+
+Approved, March 3, 1817.
