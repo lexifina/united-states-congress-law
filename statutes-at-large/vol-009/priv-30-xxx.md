@@ -1,19 +1,11 @@
 ## An Act
 
-for the Relief of the legal Representatives of George Fisker, deceased.
+for the Relief of Captain Dan Drake Henrie.
 
-April 12, 1848.
+Jan. 26, 1849.
 
-The Second Auditor to examine and adjust their claims on principles of equity and justice, &c.
+Capt. D. D. Henne to be paid $2000, and land warrants to issue to him for two sections of land, for meritorious services in war with Mexico.
 
-That the Second Auditor of the Treasury of the United States be, and he is hereby, authorized and required to examine and adjust the claims of the legal representatives of George Fisher, deceased, on principles of equity and justice, and having due regard to the proofs, for the value of property taken or destroyed by the troops of the United States engaged in suppressing Indian hostilities in the year eighteen hundred and Amount found due to be paid them.thirteen; and that the said legal representatives be paid for the same out of any money in the Treasury not otherwise appropriated.
+That the Secretary of the Treasury be, and he is hereby, directed to pay, out of any moneys in the treasury not otherwise appropriated, to Captain Dan Drake Henrie, the sum of two thousand dollars; and the proper officer shall issue to the said Henrie land warrants for two sections of land, to be located on any land subject to private land, being for his highly gallant and meritorious services in escaping from the Mexicans, at the hazard of his life, for the express purpose of conveying to the American forces, under General Taylor, news of the approach of large bodies of Mexican forces, under the command of General Santa Anna, which information he did so convey.
 
-Amount found due to be paid them.
-
-Losses caused by United States troops and Indians, respectively to be apportioned in such manner as to afford a fair and full indemnity for losses caused by Said troops.And be it further enacted, That if it shall be found impracticable for the claimants to furnish distinct proof as to the specific quantity of property respectively taken or destroyed by the troops and by the Indians, it shall be lawful for the said accounting officer to apportion the losses caused by said troops and Indians respectively, in such manner as from the proofs he may think just and equitable, so as to afford a fair and full indemnity for all losses and injuries occasioned by said troops, and allow the claimants accordingly:THIRTIETH CONGRESS. Sess. I. Ch. 31, 33, 34, 37. 1848.713 Provided, That nothing herein contained shall authorize any paymentProviso: property destroyed by Indians not to be paid for. for property destroyed by Indians.
-
-Losses caused by United States troops and Indians, respectively to be apportioned in such manner as to afford a fair and full indemnity for losses caused by Said troops.
-
-Proviso: property destroyed by Indians not to be paid for.
-
-Approved, April 12, 1848.
+Approved, January 26, 1849.
