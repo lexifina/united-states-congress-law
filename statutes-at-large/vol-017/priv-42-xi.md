@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Robert Moir and Company.
+for the Relief of Samuel Hitchcock.
 
-April 7, 1871.
+Dec. 20, 1872.
 
-That the commissioner ofTaxes, &c. on certain distilled spirits of Robert Moir and Company to be abated. internal revenue be, and he is hereby, authorized to inquire into and determine the amount, if any, of distilled spirits contained in the bonded warehouse of Robert Moir and Company, in the fourth district of Illinois, on the thirtieth day of June, eighteen hundred and seventy, and which on said day was struck by lightning, and with its contents destroyed; and that the said commissioner be, and he is hereby, authorized to abate and remit all taxes and assessments due and unpaid upon any distilled spirits so destroyed.
+Payment to Samuel Hitchcock.
 
-Taxes, &c. on certain distilled spirits of Robert Moir and Company to be abated.
+That the Secretary of the Treasury be, and he is hereby, directed to cause to be paid to Samuel Hitchcock, of Illinois, who was commissioned and served as a second lieutenant in company B, thirty-sixth regiment of Illinois volunteers, the pay and allowances of a second lieutenant for such time as he actually served as a lieutenant, or was a prisoner in the hands of the enemy after having so served, deducting therefrom whatever pay he received as a sergeant for the same period, and the said payment shall be made from any money appropriated for the pay of the army.
 
-Approved, April 7, 1871.
+Approved, December 20, 1872.
