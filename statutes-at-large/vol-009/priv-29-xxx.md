@@ -1,11 +1,11 @@
 ## An Act
 
-to authorize the Justices of the County Court of Bates County, in the State of Missouri, to enter a certain Quarter Section of Land for a County Seal.
+granting a Pension to Joseph Morrison.
 
-June 19, 1846.
+Feb. 25, 1847.
 
-That the justicesJustices of Bates county may enter land for a county seat. of the County Court of the county of Bates, in the State of Missouri, be, and they are hereby, authorized to enter with the register and receiver of the land office at Clinton, in said State, for the use of said county, whereon the county seat thereof has been located, the northeast quarter of section seventeen, in township, numbered thirty-eight north, of range numbered thirty west; and on payment of the minimum price therefor within twelve months after the passage of this act, a patent shall issue therefor as in other cases.
+A pension of $17 per month allowed Joseph Morrison.
 
-Justices of Bates county may enter land for a county seat.
+That there be granted to Joseph Morrison, late first lieutenant in the thirty-third regiment of infantry, a pension, at the rate of seventeen dollars a month, to commence on the first day of January, one thousand eight hundred and thirty-five, and to continue during his natural life—the said Morrison having been wounded in battle while acting as lieutenant of marines on board the brig Eagle, in the action on Lake Champlain, September eleventh, one thousand eight hundred and fourteen.
 
-Approved, June 19, 1846.
+Approved, February 25, 1847.
