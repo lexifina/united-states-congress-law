@@ -1,11 +1,15 @@
 ## An Act
 
-for the relief of Thomas Sloo.
+for the relief of John Chalmers, junior.
 
-July 5, 1813.
+Nov. 21, 1814.
 
-$500 allowed to him.
+That the accounting officersAllowance for cordage. of the navy department be, and they are hereby directed to settle the account of John Chalmers, Jr., and to allow the same for actual disbursements by him made, in the manufacture of cordage for the United States’ frigate Java, upon such terms as may embrace the justice of his case.
 
-That the proper officers of the Treasury be, and they are hereby authorized and required to allow and pay unto Thomas Sloo, one of the commissioners appointed to examine and inquire into the validity of claims to land in the district of Kaskaskia, the sum of five hundred dollars, out of any moneys in the Treasury not otherwise appropriated, in full compensation for his services in taking testimony under the direction of the board, and for conveying the report of the commissioners to the seat of government.
+Allowance for cordage.
 
-Approved, July 5, 1813.
+And be it further enacted, That the amount thereof, whenAppropriation. liquidated by the proper authority, shall be paid out of any money in the treasury not otherwise appropriated.
+
+Appropriation.
+
+Approved, November 21, 1814.
