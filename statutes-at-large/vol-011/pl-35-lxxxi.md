@@ -1,43 +1,129 @@
 ## An Act
 
-to provide for the Location of certain confirmed Private Land Claims in the State of Missouri, and for other Purposes.
+making Appropriations for Light-houses, Light-boats, Buoys, &c., and providing for the Erection and Establishment of the same, and for other Purposes.
 
-June 2, 1858.
+March 3, 1859.
 
-Decisions of recorder, &c. as to certain private land claims in Missouri confirmed.
+Appropriation.
 
-1832, ch. 180.
-
-Vol. iv. p. 565.
-
-1833, ch. 84.
-
-Vol. iv. p. 661.
-
-That the decisions in favor of certain land claimants herein made by the recorder of land titles in the State of Missouri and the two commissioners associated with him, by virtue of an act entitled “An Act for the final adjustment of Private Land Claims in Missouri,” approved July nine, eighteen hundred and thirty-two, and an act supplemental thereto, approved second March, eighteen hundred and thirty-three, as entered in the transcript of decisions transmitted by the said recorder and commissioners to the Commissioner of the General Land-Office, which said claims are named and numbered as follows: Manuel de Liza, number thirty-three; John Coontz and Hempstead, number forty-four; Matthew Saucier, number fifty-seven; Charles Tayon, number sixty-seven; the sons of Joseph M. Pepin, number seventy-four; Louis Lorimier, number eighty-seven; Bartholomew Cousin, number eighty-nine; Manuel Gonzales Moro, number ninety-five; Seneca Rawlins, number one hundred and four; William L. Long, number one hundred and six; Joachim Liza, number one hundred and thirty-three; Francis Lacombo, number thirty-four; Israel Dodge, number three hundred and thirty-eight; Joseph Silvain, number two hundred and ninety-three; John P. Calanis, number two hundred and ninety-eight; William Hartley, number three hundred and one; Andrew Chevalier, number two hundred and ninety-two; William Morrison, number three hundred and seven; Solomon Bellew, number three hundred and eight; Paschal Detchemendez, number three hundred and nine; Baptiste Amure, number three hundred and ten; Alexander Maurice, number three hundred and twenty-three; John Baptiste Vallee, number three hundred and thirty-four; said decisions above named being in the first class of claims, acted upon by said board; also the claim of Regis Loisel, number six, in the second class, acted on by said board, be, and the same are hereby, confirmed to the respective claimants or their legal representatives.
-
-And be it further enacted, That the decisions in favor of landDecisions in favor of other claims confirmed. claimants made by P. Grimes, Joshua Lewis, and Thomas B. Robertson, commissioners appointed to adjust private land claims in the eastern district of the Territory of Orleans, communicated to the House of Representatives by the Secretary of the Treasury, on the ninth day of January, one thousand eight hundred and twelve, and which is [are] found in the American State Papers, Public Lands, (Duff Green’s edition,) volume two,Post, p. 442. from page two hundred and twenty-four to three hundred and sixty-seven, inclusive, be, and the same are hereby, confirmed, saving and reserving, however, to all adverse claimants the right to assert the validity of their claims in a court or courts of justice: Provided, however, That any claimProviso. so recommended for confirmation, but which may have been rejected, in whole or in part, by any subsequent board of commissioners, be, and the same is hereby, specially excepted from confirmation.
-
-Decisions in favor of other claims confirmed.
-
-Post, p. 442.
+That the following appropriations be, and the same are hereby, made, and directed to be paid out of any money in the treasury not otherwise appropriated, to enable the Secretary of the Treasury to carry the provisions of this act into effect: Provided, however, That if a good title to any land which it may be necessaryProviso. to use cannot be obtained on reasonable terms, or the exclusive rightSaving of the appropriations from falling into the surplus fund to such land cannot be acquired by cession, when the interest of the United States demands it, before the appropriation would by law fall into the surplus fund, in any and all such cases the appropriations shall be applicable to the objects for which they are made at any time within two years after the first meeting of the legislature in any State wherein such land may be situated subsequent to the passage of this act, to wit:
 
 Proviso.
 
-And be it further enacted, That the locations authorized by theLocations to be entered with register, &c. preceding section shall be entered with the register of the proper land-office, who shall, on application for that purpose, make out for such claimant, or his legal representatives, (as the case may be,) a certificate of location, which shall be transmitted to the Commissioner of the General Land-Office; and if it shall appear to the satisfaction of the said commissioner thatIf Commissioner of General Land-Office is satisfied, patents shall issue.Register’s fee. said certificate has been fairly obtained, according to the true intent and meaning of this act, then, and in that case, patents shall be issued for the land so located as in other cases; and for each and every certificate aforesaid, issued by the register of any land-office, he shall receive the sum of one dollar; that in all cases of confirmation by this act, or where any private land claim has been confirmed by Congress, and the same, in wholeWhen private land claim has not been located, the certificate may be located, &c. or in part, has not been located or satisfied, either for want of a specific location prior to such confirmation, or for any reason whatsoever, other than a discovery of fraud in such claim subsequent to such confirmation, it shall be the duty of the surveyor-general of the district in which such claim was situated, upon satisfactory proof that such claim has been so confirmed, and that the same, in whole or in part, remains unsatisfied, to issue to the claimant, or his legal representatives, a certificate of location for a quantity of land equal to that so confirmed and unsatisfied; which certificate may be located upon any of the public lands of the United States subject to sale at private entry, at a price not exceeding one dollar and twenty-five cents per acre: Provided, That such location shall conform to legal divisionsProviso. and subdivisions.
+Saving of the appropriations from falling into the surplus fund
 
-Locations to be entered with register, &c.
+New Hampshire.—For a fog-bell, to be rung by machinery, at Whale’sNew Hampshire. Back light-house, one thousand dollars.
 
-If Commissioner of General Land-Office is satisfied, patents shall issue.
+New Hampshire.
 
-Register’s fee.
+Massachusetts.—For rebuilding the two light-house towers on Thatcher’sMassachusetts. Island, Cape Ann, and for fitting them with first-order illuminating apparatus, as per detailed estimate I, page 102, (estimates of appropriations for eighteen hundred and fifty-eight and eighteen hundred and fifty-nine,) eighty-one thousand four hundred and seventeen dollars and sixty cents.
 
-When private land claim has not been located, the certificate may be located, &c.
+Massachusetts.
+
+Connecticut.—For a fog-bell, to be rung by machinery, at the New Haven (Five Mile Point) light-house, one thousand dollars.
+
+New York.—For a beacon-light on one of the Sister’s Islands, in theNew York. St. Lawrence River, below Alexandria Bay, four thousand dollars.
+
+New York.
+
+For repairing and securing the pier connected with the light-house at Oswego, New York, so as to prevent the destruction of said light-house, ten thousand dollars.
+
+Michigan.—For a light-house on the north point of the peninsula dividingMichigan. Grand Traverse Bay, six thousand dollars.
+
+Michigan.
+
+For a light-house on the east side of Middle Island harbor, West Marquette, five thousand dollars.
+
+That five thousand dollars be, and the same is hereby, appropriated to repair the light-house pier at Vermillion, Ohio.
+
+Wisconsin.—For a light-house on Green Island, or one of the adjacentWisconsin. islands, Green Bay, six thousand dollars.
+
+Wisconsin.
+
+For a light-house on Raspberry Island, one of the Apostle Islands, Lake Superior, six thousand dollars.
+
+For a light-house at the mouth of Kewanee River, Lake Michigan, six thousand dollars.
+
+Minnesota.—For a light-house at or near the mouth of Two IslandMinnesota. River, Lake Superior, five thousand dollars.
+
+Minnesota.
+
+North Carolina.—For a beacon-range light at Ocracoke, seven hundredNorth Carolina. and fifty dollars; and that a light be established at a suitable point at or near Hatteras inlet: Provided, That the light-house at Beacon Island and the Ocracoke light-vessel be discontinued after the erection and exhibition of the aforesaid beacon-light, at the discretion of the Secretary of the Treasury.
+
+North Carolina.
+
+South Carolina.—For two range beacon-lights (in place of the “OverallSouth Carolina beacon-lights”) for the beach on Sullivan’s Island channel, four thousand dollars.
+
+South Carolina
+
+Georgia.—For a light at a proper point in Saint Andrew’s Sound and for one in Saint Catharine Sound, Georgia, twenty thousand dollars.
+
+Florida.—For rebuilding the light-house at Cape Canaveral, and fittingFlorida. it up with a first-order catadioptric illuminating apparatus, (as per detailed estimate H, page 99, general estimates of appropriations for eighteen hundred and fifty-eight and eighteen hundred and fifty-nine,) sixty-eight thousand seven hundred and fifty-one dollars and ten cents.
+
+Florida.
+
+Louisiana.—For the commencement and completion of an iron screwLouisiana. pile light-house at or near the entrance to the channel of the Mississippi River, at the Southwest Pass, authorized August three, eighteen hundred and fifty-four, in addition to the former appropriation, as per estimate J,1854, ch. 194, § 5.Vol. x. pp. 343, 344. page 103, (general estimate of appropriations for eighteen hundred and fifty-eight, and eighteen hundred and fifty-nine,) sixty-nine thousand nine hundred dollars.
+
+Louisiana.
+
+1854, ch. 194, § 5.
+
+Vol. x. pp. 343, 344.
+
+Texas.—For the erection of range beacons for crossing the bar andTexas. entering Galveston Bay, in place of the present light-vessel at that place, one thousand seven hundred dollars.
+
+Texas.
+
+For a light-house at San Luis Pass, and at the mouth of Brazos River twenty thousand dollars.
+
+California.—For a light-house on Mare Island, San Francisco bay,California. nine thousand nine hundred and eighty-nine dollars: Provided, That no part of this money shall be paid until the Secretary of the Treasury is satisfied that the United States has a perfect title to this island.
+
+California.
+
+And be it further enacted, That hereafter whenever any of thePermanent structures to take place of light vessels, in certain cases. light-vessels occupying positions which are adapted to the erection of light-houses upon pile foundations require to be rebuilt, or such extensive repairs as to render the substitution of such light-houses advisable and practicable, then such permanent structures are authorized to be erected in place of any such light-vessels: Provided, That the expense arisingProviso.Expense, how defrayed. from all such changes and erections shall be defrayed from the general annual appropriations for repairs, &c. of light-vessels, unless special appropriations should be made for any such change.
+
+Permanent structures to take place of light vessels, in certain cases.
 
 Proviso.
 
-And be it further enacted, That the register of the proper land-office,Register to issue certificate, and patent to issue. upon the location of such certificate, shall issue to the person entitled thereto a certificate of entry, upon which, if it shall appear to the satisfaction of the Commissioner of the General Land-Office that such certificate has been fairly obtained, according to the true intent and meaning of this act, a patent shall issue as in other cases.
+Expense, how defrayed.
 
-Register to issue certificate, and patent to issue.
+And be it further enacted, That the Secretary of the Treasury,Secretary of Treasury may discontinue lights, &c. on the recommendation of the Light-house Board be, and he hereby is, authorized in his discretion to discontinue from time to time, such lights as may become useless by reason of the mutations of commerce and changes of channels of harbors, and other causes.
 
-Approved, June 2, 1858.
+Secretary of Treasury may discontinue lights, &c.
+
+And be it further enacted, That the sums appropriated AugustVirginia.—reappropriations, 1854, ch. 194.Vol. x. p. 339. third, eighteen hundred and fifty-four, for a light-house half-way between Cape Henry and Body’s Island, and for a light to mark the entrance to the Cone and Yocomico rivers, Virginia, be, and the same are hereby, reappropriated for those objects, respectively.
+
+Virginia.—reappropriations, 1854, ch. 194.
+
+Vol. x. p. 339.
+
+And be it further enacted, That the appropriation approvedMinnesota—change of appropriation.1856, ch. 160.Ante, p. 100. August eighteen, eighteen hundred and fifty-six, for a light-house at Grand Marais, Minnesota, is hereby authorized to be applied to the erection of a light-house at Grand Portage, mouth of Pigeon River, Minnesota.
+
+Minnesota—change of appropriation.
+
+1856, ch. 160.
+
+Ante, p. 100.
+
+And be it further enacted, That if preliminary surveys areNecessary preliminary surveys for sites for light-houses, may be made on the seaboard by the Coast survey, on N. W. lakes, by Topographical Engineers.If reports are adverse.If favorable. required to ascertain the necessity for any light-house or other aid provided for in this bill, or to determine the proper site for the same, or to ascertain more fully what the public exigency requires, the Secretary of the Treasury may cause the necessary examinations and surveys on the seaboard to be made under the direction of the Superintendent of the Coast Survey, and those on the northwestern lakes to be made under the direction of the Bureau of Topographical Engineers; and in all cases in which adverse reports are made, they shall be submitted to Congress at its next session; and in all cases in which the objects authorized are favorably reported upon, the works may be commenced immediately after valid titles and State jurisdiction shall have been obtained to the sites.
+
+Necessary preliminary surveys for sites for light-houses, may be made on the seaboard by the Coast survey, on N. W. lakes, by Topographical Engineers.
+
+If reports are adverse.
+
+If favorable.
+
+And be it further enacted, That authority is hereby givenLight, at Cleveland, Ohio. to exhibit a light from the light-house tower on the hill at Cleveland, Ohio.
+
+Light, at Cleveland, Ohio.
+
+And be it further enacted, That so much of the act approvedPart of Act 1856, ch. 104, § 8, repealed.Ante, p. 101. August eighteenth, eighteen hundred and fifty-six, as authorizes the 425THIRTY-FIFTH CONGRESS. Sess. II. Ch. 82. 1859. Secretary of the Treasury to discontinue the light at Port Clinton inPort Clinton, Ohio. Portage Bay, Ohio, be, and the same is hereby, repealed.
+
+Part of Act 1856, ch. 104, § 8, repealed.
+
+Ante, p. 101.
+
+Port Clinton, Ohio.
+
+Approved, March 3, 1859.
