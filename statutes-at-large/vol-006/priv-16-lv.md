@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Timothy Jordan.
+for the relief of David Kilbourn.
 
-March 3, 1835.
+March 3, 1837.
 
-To be placed on pension roll. That the Secretary of War be, and he is hereby, required to place the name of Timothy Jordan, of the state of Maine, on the list of revolutionary pensioners, and to pay him a pension at the rate of forty dollars per annum, from the fourth day of March, eighteen hundred and thirty-one, and to continue during his natural life.
+That the Secretary of the Treasury be and he Payment for property destroyed.hereby is, authorized and directed to pay, out of any money not otherwise appropriated to David Kilbourn, of the county of Oswego in the state of New York, the sum of two thousand five hundred dollars for loss of property he sustained in consequence of services rendered by him to the United States on the northern frontier during the late war with Great Britain.
 
-To be placed on pension roll.
+Payment for property destroyed.
 
-Approved, March 3, 1835.
+Approved, March 3, 1837.
