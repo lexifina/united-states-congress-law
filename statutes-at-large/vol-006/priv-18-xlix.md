@@ -1,11 +1,13 @@
 ## An Act
 
-for enclosing the burial ground of Christ Church, Washington Parish.
+for the relief of John S. Stiles.
 
-May 4, 1824.
+March 3, 1825.
 
-That the Secretary of the Treasury be, and he is Appropriation for a wall round burial ground.hereby, authorized to cause to be paid to the vestry of Christ Church, Washington parish, in the city of Washington, the sum of two thousand dollars, out of any money in the treasury not otherwise appropriated, for the purpose of aiding in the erection of a substantial wall around the burial ground of said parish: Provided, That the said vestry shall execute a bond to the United States, to be approved by the Secretary of the Treasury, and deposited in his department, conditioned in the penalty of four thousand dollars, for the faithful application of the money, and execution of the work, and securing to the United States the four hundred sites reserved in said burial ground, for the interment of members of Congress, and others, connected with the General Government.
+Secretary of Navy to reexamine the case of the Fabius, the Aid, and the Ann, sunk, in defence of the harbor of Baltimore.
 
-Appropriation for a wall round burial ground.
+That the Secretary of the Navy be, and he is hereby, authorized and directed to institute a re-examination of the case of three vessels, to wit: the ship Fabius, the brig Aid, and the schooner Ann, formerly owned by George Stiles, now deceased; which vessels, during the late war, were sunk for the defence of the harbor of Baltimore. And the Secretary of the Navy is hereby further authorized to allow to the legal representative of said George Stiles, such sum as, with what has already been allowed, he, the said secretary, shall deem a just and reasonable compensation for the detention of said vessels, from the seventeenth day of February, one thousand eight hundred and fifteen, to the time when they were delivered to the owner, and from thence to the termination of the period necessary to repair the injury EIGHTEENTH CONGRESS. Sess. II. Ch. 53, 54, 55, 56, 58. 1825. 327 done to them by sinking; according to the intent and meaning of the act of Congress, passed on the twenty-sixth day of April, one thousand eight hundred and twenty-two, entitled “An act for the relief of sundryAct of April 26, 1822, ch. 36. citizens of Baltimore;” the said sum to be ascertained in such manner as the Secretary of the Navy shall direct, which sum, so allowed, shall be paid out of any money in the treasury not otherwise appropriated.
 
-Approved, May 4, 1824.
+Act of April 26, 1822, ch. 36.
+
+Approved, March 3, 1825.
