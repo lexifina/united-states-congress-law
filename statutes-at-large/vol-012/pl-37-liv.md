@@ -1,95 +1,65 @@
 ## An Act
 
-for the Release of certain Persons held to Service or Labor in the District of Columbia.
+to divide the State of Michigan into two Judicial Districts, and to provide for holding the District and Circuit Courts therein.
 
-April 16, 1862.
+Feb. 24, 1863.
 
-1862, ch. 155. Post. p. 538.
+Michigan divided into two judicial districts.
 
-Slavery in the District of Columbia abolished.That all persons held to service or labor within the District of Columbia by reason of African descent are hereby discharged and freed of and from all claim to such service or labor; and from and after the passage of this act neither slavery nor involuntary servitude, except for crime, whereof the party shall be duly convicted, shall hereafter exist in said District.
+## the eastern and western districts.
 
-Slavery in the District of Columbia abolished.
+The western district shall embrace all the territory and waters withinWestern district. the following boundaries, to wit: Commencing at the southwest corner of Hillsdale county, in the State of Michigan, and running from thence north, on the west line of said county, to the south line of Calhoun county; thence east, on the south line thereof, to the southeast corner of said last-named county; thence north, on the east boundary of said county, to the south line of Eaton county; thence east, on said south line, to the southeast corner of Eaton county; thence north, on the east boundary of Eaton county, to the south line of Clinton county; thence west, on the south boundary of said county, to the southwest corner thereof; thence north, on the west boundary of Clinton and Gratiot counties, to the south boundary of Isabella county; thence west, on its south boundary, to the southwest corner of said last-named county; thence north, on the west line of Isabella and Clare counties, to the south boundary of Missaukee county; thence east, on its south boundary, to the southeast corner of Missaukee county; thence north, on the east line of Missaukee, Kalcasca, and Antrim counties, to the south boundary [of] Emmet county; thence east to the southeast corner of Emmet county; thence north, on the east boundary of Emmet county, to the Straits of Mackinac; thence north to midway across said straits; thence westerly, in a direct line, to a point on the shore of Lake Michigan where the north boundary of Delta county reaches Lake Michigan; thence west, on the north line of Delta county, to the northwest corner of said Delta county; thence south, on the west boundary of said county, to the dividing line between the States of Michigan and Wisconsin in Green Bay; thence northeasterly, on the said dividing line, into Lake Michigan; and thence southerly, through Lake Michigan, to the southwest corner of the State of Michigan, on a line that will include within said boundaries the waters of Lake Michigan within the admiralty jurisdiction of the State of Michigan; thence east, on the south boundary of the State of Michigan, to the intersection of the west line of Hillsdale county. The judicial centre of which district shall be at Grand Rapids, in the county of Kent, where the courts ofCourts, where held.661THIRTY-SEVENTH CONGRESS. Sess. III. Ch. 54. 1863. said district shall be held. The eastern district shall embrace all theEastern district. other territory of the State of Michigan and all other waters of said State not embraced within the foregoing boundaries of said western district. The judicial centre of said eastern district, shall be at Detroit, in the countyPlace of holding courts. of Wayne, where the courts of said district shall be held.
 
-Loyal persons may petition commissioners for remuneration, &c.And be it further enacted, That all persons loyal to the United States, holding claims to service or labor against persons discharged therefrom by this act, may, within ninety days from the passage thereof but not thereafter, present to the commissioners hereinafter mentioned their Petitions to set forth. &c.,respective statements or petitions in writing, verified by oath or affirmation, setting forth the names, ages, and personal description of such persons, to be under oath.Post, p. 538.the manner in which said petitioners acquired such claim, and any facts touching the value thereof, and declaring his allegiance to the Government of the United States, and that he has not borne arms against Oath not to be evidence, &c.the United States during the present rebellion, nor in any way given aid or comfort thereto: Provided, That the oath of the party to the petition shall not be evidence of the facts therein stated.
+Western district.
 
-Loyal persons may petition commissioners for remuneration, &c.
+Courts, where held.
 
-Petitions to set forth. &c.,
+Eastern district.
 
-to be under oath.
+Place of holding courts.
 
-Post, p. 538.
+And be it further enacted, That there shall be two terms of theTerms of courts. circuit and district courts begun and held in each of said districts, to wit: At the city of Detroit, for the eastern district, on the first Tuesday inAnte, p. 657. June, November, and March in each year; and at the city of Grand Rapids, for the western district, on the third Monday of May and third Monday of October in each year. And the said courts are hereby authorized to hold adjourned terms when the business before the courts shall, in the opinion of the court, require it.
 
-Oath not to be evidence, &c.
+Terms of courts.
 
-And be it further enacted, That the President of the United Three commissioners to be appointed.Their powers and duties.States, with the advice and consent of the Senate, shall appoint three commissioners, residents of the District of Columbia, any two of whom shall have power to art, who shall receive the petitions above mentioned, and who shall investigate and determine the validity and value of the claims therein presented, as aforesaid, and appraise and apportion, under the proviso hereto annexed, the value in money of the several claims by them Apportionment not to exceed what.found to be valid: Provided, however, That the entire sum so appraised and apportioned shall not exceed in the aggregate an amount equal toTHIRTY-SEVENTH CONGRESS. Sess. II. Ch. 54. 1862.377 three hundred dollars for each person shown to have been so held by lawful claim: And provided, further, That no claim shall be allowed forSlaves of certain persons not to be allowed for any slave or slaves brought into said District after the passage of this act, nor for any slave claimed by any person who has borne arms against the Government of the United States in the present rebellion, or in any way given aid or comfort thereto, or which originates in or by virtue of any transfer heretofore made, or which shall hereafter be made by any person who has in any manner aided or sustained the rebellion against the Government of the United States.
+Ante, p. 657.
 
-Three commissioners to be appointed.
+And be it further enacted, That all suits and other proceedings,Provision for pending suits and process. of whatever name or nature, now pending in the circuit or district courts of the United States for the district of Michigan, shall be tried and disposed of in the circuit and district courts, respectively, for the eastern district of Michigan, in the same manner as the same would have been in case said State had not been divided into two districts; and for that purpose the jurisdiction is reserved to said courts in the eastern district; and the clerk of the circuit and district courts for the present district of Michigan shall remove the records and files of the said circuit and district courtsRecords and files. to the city of Detroit, and do and perform all the duties appertaining to his office within the eastern district; and all process and other proceedings taken or issued, or made returnable to the circuit or district court for the present district of Michigan, shall be returnable at the next term of the said courts, respectively, in the eastern district of Michigan.
 
-Their powers and duties.
+Provision for pending suits and process.
 
-Apportionment not to exceed what.
+Records and files.
 
-Slaves of certain persons not to be allowed for
+And be it further enacted, That, upon the application of anySuits pending may be removed to western district. party to any suit now pending which would have been commenced in the western district if this act had been in force before the commencement of said suit, the proper court may, and, if all parties consent, shall, order that the same be removed for further proceedings to the proper court for the western district; and thereupon the clerk shall transmit all the papers in the cause, with a transcript of the order of the removal, to the clerk of the court to which the said suit shall be removed; and all further proceedings shall be had in said court as if the suit had been originally commenced therein.
 
-And be it further enacted, That said commissioners shall,Commissioners to report within nine months. within nine months from the passage of this act, make a full and final report of their proceedings, findings, and appraisement, and shall deliver the same to the Secretary of the Treasury, which report shall be deemed and taken to be conclusive in all respects, except as hereinafter provided; and the Secretary of the Treasury shall, with like exception, cause the amounts so apportioned to said claims to be paid from the Treasury of theSums awarded by them to be paid. United States to the parties found by said report to be entitled thereto as aforesaid, and the same shall be received in full and complete compensation: Provided, That in cases where petitions may be filed presentingProvision for conflicting claims to, or liens upon, slaves. Conflicting claims, or setting up liens, said commissioners shall so specify in said report, and payment shall not be made according to the award of said commissioners until a period of sixty days shall have elapsed, during which time any petitioner claiming an interest in the particular amount may file a bill in equity in the Circuit Court of the District of Columbia, making all other claimants defendants thereto, setting forth the proceedings in such case before said commissioners and their action therein, and praying that the party to whom payment has been awarded may be enjoined from receiving the same; and if said court shall grant such provisional order, a copy thereof may, on motion of said complainant, be served upon the Secretary of the Treasury, who shall thereupon cause the said amount of money to be paid into said court, subject to its orders and final decree, which payment shall be in full and complete compensation, as in other cases.
+Suits pending may be removed to western district.
 
-Commissioners to report within nine months.
+And be it further enacted, That the present judge of the districtPresent judge to hold courts in eastern district. of Michigan be, and he is hereby, assigned to hold said courts in the eastern district of Michigan, and shall exercise the same jurisdiction and perform the same duties within said district as he now exercises and performs within his present district.
 
-Sums awarded by them to be paid.
+Present judge to hold courts in eastern district.
 
-Provision for conflicting claims to, or liens upon, slaves.
+And be it further enacted, That final process upon any judgmentFinal process, &c., returnable to eastern district. or decree entered in the circuit or district court of the United States for the district of Michigan, and all other process for the enforcement of any order of said courts, respectively, in any cause now pending therein, except causes removed as hereinbefore provided, shall be issued from and made returnable to the proper court for the eastern district of Michigan, and may run and be executed by the marshal of said eastern district in any part of said State.
 
-And be it further enacted, That said commissioners shall holdCommissioner to hold their sessions, their sessions in the city of Washington, at such place and times as the President of the United States may direct, of which they shall give due and public notice. They shall have power to subpuena and compel theto summon, &c., witnesses. attendance of witnesses, and to receive testimony and enforce its production, as in civil cases before courts of justice, without the exclusion ofColor not to exclude. any witness on account of color; and they may summon before them the persons making claim to service or labor, and examine them under oath; and they may also, for purposes of identification and appraisement, call before them the persons so claimed. Said commissioners shall appoint aCommissioners to appoint a clerk; his powers and duties. clerk, who shall keep files and [a] complete record of all proceedings before them, who shall have power to administer oaths and affirmations in said proceedings, and who shall issue all lawful process by them ordered. The Marshal of die District of Columbia shall personally, or by deputy,Marshal to attend upon their sessions, &c. attend upon the sessions of said commissioners, and shall execute the process issued by said clerk.
+Final process, &c., returnable to eastern district.
 
-Commissioner to hold their sessions,
+And be it further enacted, That there be appointed a districtJudge to be appointed for western district. judge for the said western district of Michigan, who shall possess the same powers and do and perform all such duties in his district as are now enjoined or in any wise appertaining to the present district judge for the district of Michigan; and the district judge of each district shall be entitled to the same compensation as by law is provided for the present judgePay. for the district of Michigan.
 
-to summon, &c., witnesses.
+Judge to be appointed for western district.
 
-Color not to exclude.
+Pay.
 
-Commissioners to appoint a clerk; his powers and duties.
+And be it further enacted, That there be appointed one personDistrict attorney and marshal. as district attorney, and one person as marshal for said western district,662THIRTY-SEVENTH CONGRESS. Sess. III. Ch. 54, 55. 1863. whose terms of appointment and service, as well as duties and emoluments,Pay and duties. shall be the same with those respectively appertaining to the said offices in the district of Michigan. And said marshal shall give the same bond thatBond of marshal. other marshals are required to give, to be approved and recorded as now directed by law: Provided, That the present district attorney of the districtPresent marshal and district attorney. of Michigan shall be the district attorney of the eastern district, and retain the charge of all suits already commenced until final termination, unless the President of the United States shall otherwise direct, and the present marshal of the district of Michigan shall be the marshal of the eastern district, during their respective official terms.
 
-Marshal to attend upon their sessions, &c.
+District attorney and marshal.
 
-And be it further enacted, That said commissioners shall receivePay of commissioners, in compensation for their services the sum of two thousand dollars each, to be paid upon the filing of their report; that said clerk shall receive for his services the sum of two hundred dollars per month; thatof clerk,of marshal, said marshal shall receive such fees as are allowed by law for similar services performed by him in the Circuit Court of the District of Columbia; that the Secretary of the Treasury shall cause all other reasonableOther reasonable expenses. expenses of said commission to be audited and allowed, and that said compensation, fees, and expenses shall be paid from the Treasury of the United States.
+Pay and duties.
 
-Pay of commissioners,
+Bond of marshal.
 
-of clerk,
+Present marshal and district attorney.
 
-of marshal,
+And be it further enacted, That all suits hereafter to be broughtSuits, where to be brought hereafter. in either of said courts not of a local nature, shall be brought in the court of the district where the defendant resides; but if there be more than one defendant, and they reside in different districts, the plaintiff may sue in either, and send a duplicate writ against the defendants, directed to the marshal of the other district, on which an endorsement shall be made that the writ thus sent is a copy of a writ sued out of the court of the proper district; and the said writs, when executed and returned into the office from whence they issued, shall constitute one suit, and be proceeded in accordingly.
 
-Other reasonable expenses.
+Suits, where to be brought hereafter.
 
-Appropriation of $1,000,000.And be it further enacted, That for the purpose of carrying this act into effect there is hereby appropriated, out of any money in the Treasury not otherwise appropriated, a sum not exceeding one million of dollars.
-
-Appropriation of $1,000,000.
-
-Kidnapping, &c., how punished.And be it further enacted, That any person or persons whe shall kidnap, or in any manner transport or procure to he taken out of said District, any person or persons discharged and freed by the provisions of this act, or any free person or persons with intent to re-enslave or sell such person or persons into slavery, or shall re-enslave any of said freed persons, the person or persons so offending shall be deemed guilty of a felony, and on conviction thereof in any court of competent jurisdiction in said District, shall be imprisoned in the penitentiary not less than five nor more than twenty years.
-
-Kidnapping, &c., how punished.
-
-Owners, &c, to file statements of persons held to service by them, in twenty days.And be it further enacted, That within twenty days, or within such further time as the commissioners herein provided for shall limit, after the passage of this act, a statement in writing or schedule shall be filed with the clerk of the Circuit Court for the District of Columbia, by the several owners or claimants to the services of the persons made free or manumitted by this act, setting forth the names, ages, sex, and particular Duty of clerk.description of such persons, severally; and the said clerk shall receive and record, in a book by him to be provided and kept for that purpose, the said statements or schedules on receiving fifty cents each Penalty for neglect.therefor, and no claim shall be allowed to any claimant or owner who shall neglect this requirement.
-
-Owners, &c, to file statements of persons held to service by them, in twenty days.
-
-Duty of clerk.
-
-Penalty for neglect.
-
-Clerk of circuit court to deliver to those made free certificates thereof.And be it further enacted, That the said clerk and his successors in office shall, from time to time, on demand, and on receiving twenty-five cents therefor, prepare, sign, and deliver to each person made free or manumitted by this act, a certificate under the seal of said court, setting out the name, age, and description of such person, and stating that such person was duly manumitted and set free by this act.
-
-Clerk of circuit court to deliver to those made free certificates thereof.
-
-$100,000 appropriated to aid colonization, &c.And be it further enacted, That the sum of one hundred thousand dollars, out of any money in the Treasury not otherwise appropriated, is hereby appropriated, to be expended under the direction of the President of the United States, to aid in the colonization and settlement of such free persons of African descent now residing in said District, including those to be liberated by this act, as may desire to emigrate to the Republics of Hayti or Liberia, or such other country beyond the limits of the United States as the President may determine: Provided, Not over $100 to each emigrant.The expenditure for this purpose shall not exceed one hundred dollars for each emigrant.
-
-$100,000 appropriated to aid colonization, &c.
-
-Not over $100 to each emigrant.
-
-Repeal of inconsistent laws and ordinances.And be it further enacted, That all acts of Congress and all laws of the State of Maryland in force in said District, and all ordinances of the cities of Washington and Georgetown, inconsistent with the provisions of this act, are hereby repealed.
-
-Repeal of inconsistent laws and ordinances.
-
-Approved, April 16, 1862.
+Approved, February 24, 1863.
