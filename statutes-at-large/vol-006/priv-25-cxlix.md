@@ -1,11 +1,11 @@
 ## An Act
 
-directing the Commissioner of the. General Land Office to ascertain the quantity of land covered by grants made to Anthony Shane and to Louis Godfroy, in section sixteen, township four south, range two east, in Lima district, Ohio, and its value.
+for the relief of Benjamin Hewitt.
 
-June 28, 1838.
+March 3, 1839.
 
-That the Commissioner of the General Land OfficeQuantity and value of grants to A. Shane, and L. Godfroy, to be reported to Congress. ascertain the quantity of land contained in section sixteen, township four south, range two east in Lima district, Ohio, and the quantity covered by each grant made by the United States to Anthony Shane and to Louis Godfroy, in said section; and that he cause the land so granted to be appraised by two judicious and disinterested freeholders, under oath, without regard to the improvements made thereon; and that he make report of the proceedings here directed to Congress as soon as the same shall be had.
+That there be paid to Benjamin Hewitt, of Saint Mary’s county, in the state of Maryland, or his legal representatives, thePayment for a slave lost. sum of two hundred and eighty dollars, out of the fund (if so much there be unapplied) which was allotted by the British Government, under the first article of the treaty of Ghent, and the subsequent convention to carry the same into effect, which he was prevented from recovering before the Board of Commissioners because his proof was mislaid in the Department of State; that being the price of a slave, the property of the said Hewitt (estimated at the average value established for the pay- 772 TWENTY-FIFTH CONGRESS. Sess. III. Ch. 150, 151, 152, 153. 1839. ment of slaves by the said board which sat under the said convention,) who was conveyed from the United States on board the British fleet, in the year eighteen hundred and fourteen, and not recovered by the said Hewitt.
 
-Quantity and value of grants to A. Shane, and L. Godfroy, to be reported to Congress.
+Payment for a slave lost.
 
-Approved, June 28, 1838.
+Approved, March 3, 1839.
