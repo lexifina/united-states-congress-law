@@ -1,11 +1,13 @@
 ## An Act
 
-for the Relief of A. M. Mitchell, late Colonel of Ohio Volunteers in the Mexican War.
+for the Relief of William Cowing.
 
-May 9, 1860.
+February 18, 1861.
 
-That the Secretary of War be, and he is hereby, authorized and directed to pay, out of any money in thePayment to be made to A. M. Mitchell. treasury not otherwise appropriated, to A. M. Mitchell, colonel first regiment of Ohio volunteers in the late war with Mexico, whatever amount may be ascertained to be due him for transportation from Monterey to Cincinnati, and from Cincinnati to Monterey, in eighteen hundred and forty-six, the trip not having been performed under orders, but by leave granted in consequence of temporary disability, caused by wounds received in action on twenty-first September, eighteen hundred and forty-six.
+That the Secretary of the Treasury$126 to be paid William Cowing for services as clerk. be, and he is hereby, directed to pay to William Cowing one hundred and twenty-six dollars, out of any money in the treasury not otherwise appropriated, in full for additional allowance as clerk, under the provisions of the second section of the “Act making appropriations for the civil and885THIRTY-SIXTH CONGRESS. Sess. II. Ch. 43, 46, 47, 48, 50. 1861. diplomatic expenses of the government,” approved August thirty-one, eighteen1852, ch. 108, § 2. Vol. x. p. 97. hundred and fifty-two.
 
-Payment to be made to A. M. Mitchell.
+$126 to be paid William Cowing for services as clerk.
 
-Approved, May 9, 1860.
+1852, ch. 108, § 2. Vol. x. p. 97.
+
+Approved, February 18, 1861.
