@@ -1,27 +1,45 @@
 ## An Act
 
-to change and define the Boundaries of the Eastern and Western Judicial Districts of Virginia, and to alter the Names of said Districts, and for other Purposes.
+to incorporate the Continental Hotel Company of the City of Washington.
 
-June 11, 1864.
+March 3, 1865.
 
-Jurisdiction and name of western district of Virginia;
+Continental Hotel Company incorporated.
 
-That the jurisdiction of the western district of Virginia shall hereafter be coextensive with, and confined to the limits of the State of West Virginia, and. shall be called the district of of eastern district.West Virginia; and the jurisdiction of the eastern district of Virginia shall hereafter be coextensive with the limits and include the whole of the State of Virginia, and shall be called the district of Virginia. The judge of the said district of West Virginia shall annually hold six Sessions of district of West Virginia;sessions as follows: At Clarksburg, on the 24th days of March and August; at Wheeling, on the sixth days of April and September; and at Charleston, on the nineteenth days of April and September. The judge of Virginia.of the district of Virginia shall, in addition to the sessions heretofore held by him as judge of the eastern district of Virginia, hold sessions at the times and places within the district of Virginia when and where sessions were held prior to the passage of this act by the judge of the western district of Virginia.
+That Lewis Delmonico, of New York City, B. B. French, Henry D. Cooke, John W. Forney, of Washington City, Stephen Flanagan, William Overfield, Jr., J. Warren Brown, of Maine, Thornton Smith, George D. Kellogg, and George Plowman, of Philadelphia, and their associates, and all persons who now or hereafter may be holders of the stock hereinafter mentioned, shall be, and they are hereby, declared to be constituted a body politic or corporate by the style of the Continental Hotel Company, to have perpetual succession, to bePowers. capable in law of suing and being sued, to have a common seal, and to have, hold, receive, enjoy, and take, either by absolute conveyance in fee simple or upon ground rent, and in case of a conveyance upon ground cent with power to execute the necessary covenant for securing the payment thereof, such real estate as may be necessary or proper for the construction of a hotel in the city of Washington, with such supplementary buildings as may be adapted to and form part of the general plan and design thereof, with power to furnish and equip the same for the accommodation and use of any parties who may be desirous of renting and occupying the same, and the real estate, or any part thereof, when in the opinion of said corporation it may be proper to do so, to sell and to convey to any person or persons who may be desirous of purchasing the same the furniture and equipment thereof.
 
-of eastern district.
+Powers.
 
-Sessions of district of West Virginia;
+[And be it further enacted,] That the capital, stock of saidCapital stock. corporation shall not exceed two million dollars, divided into twenty thousand shares of one hundred dollars each, and that it shall be held as personal property, and may be transferred under such regulations as the corporators shall judge convenient.
 
-of Virginia.
+Capital stock.
 
-Records and files, where to be kept.And be it further enacted, That all the records and files of the courts of the western district of Virginia, hitherto held within the limits of the district of Virginia, as prescribed and fixed in the first section of this act, shall remain and be kept in the district of Virginia; and all records and files of the courts of the western district of Virginia, hitherto held within the limits of the district of West Virginia, as prescribed Pending process.and fixed by the first section of this act, shall remain and be kept in the district of West Virginia. And all writs, suits, pleas, recognizances, indictments, and all other process, civil or criminal, issued, sued out, commenced, or pending, of which, if this act had never been passed, the judge of the western district would have had jurisdiction within the limits of the said district of Virginia, as defined by this act, shall be returned, entered, and have day before, and be heard and determined by, the judge of the district of Virginia, in the same manner, and with the same validity and effect, as they should have been returned, entered, heard, and determined by the judge of the western district of Virginia, if this act had never been passed.
+And be it further enacted, That a general meeting of the corporatorsAnnual meeting. shall be annually held on the second Monday of January, for the election of five managers, and the transaction of other business; but ifManagers. such meeting or election shall not then take place, the corporation shall not for that cause be dissolved, but such meeting or election shall take place as soon thereafter as may be, one week’s public notice thereof being first given in at least two daily newspapers in the city of Washington.
 
-Records and files, where to be kept.
+Annual meeting.
 
-Pending process.
+Managers.
 
-Proceedings of court of western district of Virginia confirmed.And be it further enacted, That all the judicial proceedings of the court of the western district of Virginia had within the limits of the district of West Virginia, as fixed by the first section of this act, since the erection of West Virginia into a state, are hereby made and declared to be as valid and binding as if this act had been passed contemporaneously with the act establishing the State of West Virginia, and said judicial proceedings had been under and by virtue of this act.
+And be it further enacted, That the election of managers shallElection of managers. be by ballot from among the corporators, and that in the enactment of by laws for the government of the corporation and its officers, and in the decision of all questions, whether of election of officers or disfranchisement of corporators, either because of their delinquency in paying for the amount of stock by them purchased of the corporation, or for other causes, and on all questions at the meetings of the corporation, the corporatorsVotes, proxies. present, either in person or by proxy, shall severally vote once for each share of stock held by them.
 
-Proceedings of court of western district of Virginia confirmed.
+Election of managers.
 
-Approved, June 11, 1864.
+Votes, proxies.
+
+Officers.And be it further enacted, That the managers shall continue in office until their successors are elected; they shall elect a president Vacancies.from among themselves, supply vacancies in their number, whether occasioned by death, resignation, or refusal to act, and shall have the general and entire control of the affairs and interests of the company, except so far Quorum.as may be otherwise provided by the corporators. Three members shall he a quorum at these meetings.
+
+Officers.
+
+Vacancies.
+
+Quorum.
+
+Corporators to be managers until, &c.And be it further enacted, That until other officers shall be duly elected, the persons named in the first section of this act shall be held to be managers of the said corporation, and shall have power and authority as such.
+
+Corporators to be managers until, &c.
+
+Act may be amended.And be it further enacted, That congress may at any time hereafter alter, amend, or repeal this charter.
+
+Act may be amended.
+
+Approved, March 3, 1865.
