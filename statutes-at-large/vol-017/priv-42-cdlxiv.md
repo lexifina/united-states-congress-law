@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Simeon Stansifer.
+permitting Lieutenant Theodore B. M. Mason of the Navy, to accpt a Decoration from the Emperor of Brazil.
 
-June 10, 1872.
+March 3, 1873.
 
-Credit to be allowed Simeon Stansifer in settlement of account.
+That Lieutenant Theodore B. Lieutenant Theodore B. M. Mason may accept a decoration.M. Mason, of the navy of the United States, may accept a decoration of the order of the Rose, tendered to him by the Emperor of Brazil as a testimonial of the courage and humanity displayed by the said Lieutenant Mason in saving the lives of two of his shipmates in the harbor of Rio de Janerio in February, eighteen hundred and sixty-nine.
 
-That the Secretary of the Treasury be, and he is hereby, authorized and directed, in adjusting the accounts of Simeon Stansifer, late collector of internal revenue for the third district of Indiana, to allow him a credit of eight hundred dollars on account of an error committed in regard to revenue stamps alleged to have been delivered to him as such collector.
+Lieutenant Theodore B. M. Mason may accept a decoration.
 
-Approved, June 10, 1872.
+Approved, March 3, 1873.
