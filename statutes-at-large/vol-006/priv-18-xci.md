@@ -1,11 +1,13 @@
 ## An Act
 
-for the relief of David Giffin and Samuel Hoag.
+for the relief of John Crain.
 
-May 18, 1824.
+March 3, 1825.
 
-That the proper accounting officers of the treasury department settle and adjust the claims of David Giffin and SamuelPayment to David Giffin and Samuel Hoag, for damage done their fencing, &c. Hoag, of the county of St. Lawrence, in the state of New York; and pay unto them, or to their legal representatives, a sum not exceeding seventy-five dollars to each, for damage done to the fencing on their farms, in the month of November, in the year one thousand eight hundred and thirteen, by the troops under the command of General Wilkinson; and that the said sums be paid out of any money in the treasury not otherwise appropriated.
+That the accounting officers of the treasury departmentClaim on account of a certain certificate, to be settled. be, and they hereby are, authorized to audit and settle the claim of John Crain, on account of a certificate No. eight thousand three hundred and fourteen, issued in favor of James Swart, by John Pierce, and dated thirteenth of August, one thousand seven hundred and eighty-four, for one hundred dollars; which certificate has been lost, and appears to be outstanding and unpaid, and to pay to the said John Crain, or his legal representatives, the principal of the said certificate, and so much of the interest as appears to be due thereon, out of Proviso.any money in the treasury not otherwise appropriated: Provided, That the said John Crain, or his legal representatives, execute and deliver to the Comptroller of the Treasury, a bond of indemnity, in such sum and with such security as the said comptroller may approve.
 
-Payment to David Giffin and Samuel Hoag, for damage done their fencing, &c.
+Claim on account of a certain certificate, to be settled.
 
-Approved, May 18, 1824.
+Proviso.
+
+Approved, March 3, 1825.
