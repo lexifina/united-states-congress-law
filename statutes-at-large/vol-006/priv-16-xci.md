@@ -1,11 +1,21 @@
 ## An Act
 
-to authorize the sale of certain lands belonging to the University of Michigan.
+for the relief of Jesse Smith and others.
 
-March 3, 1835.
+June 14, 1836.
 
-That William Woodbridge, John Biddle, and theTrustees authorized to sell certain lands at public auction. Governor of the Territory of Michigan, trustees of the university of said Territory, be, and they are hereby, authorized to sell, at public auction, to the highest bidder, after sixty days’ previous notice of the time and place in three of the newspapers of said Territory, the following tracts of land belonging to said university, and lying near Toledo, on the Maumee river of Lake Erie, to wit: tracts number three and four, the south-west quarter of section number two, and the west half of section number three, in township number three within the “Twelve Mile Reservation,” at the foot of the rapids of the said Maumee river; and the said trustees are hereby authorized to make good and sufficient conveyance of said lands; and the product arising from the sale thereof shall be considered, and shall constitute a part of the general fund appropriated for the benefit of the university of Michigan.
+That the Secretary of the Treasury be directed Certain accounts to be investigated and settled.to apply on the judgments and notes mentioned in schedules A and B, that accompany the report of N. S. Benton, the United States attorney for the northern district of New York, dated December third, eighteen hundred and thirty-three, and addressed to the Solicitor of the Treasury, the official notes, due bills, drafts, or accountable receipts given by Thomas Tupper, late assistant deputy quartermaster-general, held and possessed by the persons against whom judgments have been recovered as mentioned in schedule A, and held and possessed by the persons mentioned in schedule A, and held and possessed by the persons mentioned in schedule B, against whom the United States hold notes given for property purchased at Sackett’s Harbor, provided said Secretary shall be satisfied that said notes, due bills, drafts, or accountable receipts, were given for work and labor done and performed in the erection of barracks at Sackett’s Harbor, or for materials furnished for that object, or for other expenditures in the Quartermaster’s Department, and re-main unpaid. And the said Secretary is authorized to investigate the consideration of said notes, due bills, drafts, or accountable receipts, so given by said Tupper, if he shall deem such investigation necessary to protect the United States against imposition and fraud, giving to the party interested reasonable notice of the time and place for taking testimony. If the sums found due to each person, respectively, be equal to, or greater than the judgment or judgments recovered against him without cost, then such judgment or judgments is to be discharged by said Secretary, in a case where said due bills were purchased after suit was commenced; and in such case the costs against the defendants shall be considered and taken, in settling said judgment, as a part there-of. And if the sum found due to any person mentioned in schedule B, on notes, due bills, drafts, or accountable receipts given by the said Tupper as aforesaid, be equal to, or greater than such indebtedness to the United States, then the said Secretary is directed to cancel the said debt to the United States, by applying thereto the sum so found due: Proviso.Provided, That no such application shall be made in any case where the applicant purchased the due bills, drafts, notes, or accountable re-TWENTY-FOURTH CONGRESS. Sess. I. Ch. 92, 93, 94. 1836.635ceipts, signed by said Tupper as aforesaid, after suit was commenced, until said applicant shall have paid the costs when suit is commenced. And in all instances where the United States have charged interest on the debt due to the United States, interest is to be computed on the claims of such person for a corresponding period.
 
-Trustees authorized to sell certain lands at public auction.
+Certain accounts to be investigated and settled.
 
-Approved, March 3, 1835.
+Proviso.
+
+And be it further enacted, That the said Secretary be directed to make the like credit upon a judgment, or note, against a surety, as he shall make on a judgment, or note, against the proper principal.
+
+And be it further enacted, That the judgments recoveredJudgments to remain uncollected for one year.Proviso. remain uncollected for one year, to enable the claimants to obtain the benefit of this act, and that the suits be continued for that period, for the like purpose: Provided, The sureties file their written consent to said indulgence with the Solicitor of the Treasury within one month after the approval of this act by the President.
+
+Judgments to remain uncollected for one year.
+
+Proviso.
+
+Approved, June 14, 1836.
