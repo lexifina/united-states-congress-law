@@ -1,15 +1,21 @@
 ## An Act
 
-to indemnify the Estate of the late Major General Nathaniel Green, for a certain bond entered into by him during the late war.
+for extending the time for receiving on loan that part of the Domestic Debt of the United States, which may not be subscribed, prior to the first day of March, one thousand seven hundred and ninety-three.
 
-April 27, 1792.
+March 2, 1793.
 
-Estate of the late General Green indemnified for amount of a certain bond,Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That the United States shall and will indemnify the estate of the late General Green, for the sum of eight thousand six hundred and eighty-eight pounds six shillings sterling money, being the amount due on the first day of May, one thousand seven hundred and eighty-six, on a certain bond executed to Messieurs Newcomen and Collet, by the said General Green, as surety for John Banks and Company, and the interest thereon; excepting therefrom a certain conditional bond given in June one thousand seven hundred and eighty-six, for about one thousand six hundred pounds sterling, (be the same more or less) being part of the aforesaid sum of eight thousand six hundred and eighty-eight pounds six shillings, which was to be on certain conditions,paid, only in case the said General Green should recover from the said Banks, or Banks and Company, a sum sufficient for his indemnity; Provided it shall appear upon due investigation, by the officers of the treasury, that the said General Green, in his lifetime, or his executors, since his decease, have not been already indemnified, or compensated for the said sum of eight thousand six hundred and eighty-eight pounds six shillings, except as aforesaid: And also provided, That the said executors shall account for a sum being about two thousand pounds sterling, (be the same more or less) recovered of John Ferrie, one of the partners of the said Banks and Company, by the said executors, to be in part of the indemnification aforesaid; and also shall make over to the Comptroller of the Treasury and his successors, for the United States, all mortgages, bonds, covenants, or other counter securities whatsoever, now due, which were obtained by the said General Green, in his lifetime, from the said Banks and Company, on account of his being surety for them as aforesaid, to be sued for in the name of the said executors duty of the officers of the Treasury herein.for the use of the United States. And the officers of the treasury are hereby authorized to liquidate and settle the sum due to the estate of the said General Green, to indemnify the same, as aforesaid, according to the true intent and meaning of this act, and to pay the same, out of the treasury of the United States, to the said executors, to be accounted for by them, as part of the said estate.
+[Obsolete.]
 
-Estate of the late General Green indemnified for amount of a certain bond,
+Domestic debt term for receiving on loan extended to June 1794.
 
-on certain conditions,
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That the term for receiving on loan that part of the domestic debt of the United States, which shall not have been subscribed, in pursuance of the act, intituled “An act supplementary to the act making provision for the 1794, ch. 36.debt of the United States,” be extended, from and after the first day of Act of May 3, 1792, ch. 38.March, one thousand seven hundred and ninety-three, until the last day of June, one thousand seven hundred and ninety-four inclusively, on the same terms and conditions, as are contained in the act, intituled “An act making provision for the debt of the United States: Provided, That the books for receiving the said subscriptions shall be opened only at the treasury of the United States.
 
-duty of the officers of the Treasury herein.
+1794, ch. 36.
 
-Approved, April 27, 1792.
+Act of May 3, 1792, ch. 38.
+
+Privilege of non-subscribing creditors.
+
+And be it further enacted, That such of the creditors of the United States, as have not subscribed, and shall not subscribe to the said loan, shall nevertheless receive, during the year one thousand seven hundred and ninety-three, a rate per centum on the amount of such of their demands, as shall have been registered, conformable to the directions contained in the said act, on or before the last day of June, one thousand seven hundred and ninety-four, equal to the interest, which would be payable to them, as subscribing creditors.
+
+Approved, March 2, 1793.
