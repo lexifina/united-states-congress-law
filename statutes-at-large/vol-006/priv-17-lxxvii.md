@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of the sureties of Joseph Pettipool.
+for the relief of Robert Purdy.
 
-May 7, 1822.
+March 3, 1823.
 
-That the proper accounting officers of the treasury department be, and they are hereby, authorized to audit and settleAccount to be settled. the accounts of Joseph Pettipool, late paymaster of the twentieth regiment of United States infantry, so far as respects the items of his account which were suspended at his last settlement, according to the principles of equity.
+816 dollars 70 cents to be paid to Robert Purdy.
 
-Account to be settled.
+That the Secretary of the Treasury be, and he is hereby, authorized to cause to be paid to Robert Purdy, late lieutenant- colonel in the army of the United States, the sum of eight hundred and sixteen dollars and seventy cents, the amount of judgment, fine, and cost, paid by said Purdy for the imprisonment of William Luty; and that the same be paid out of any money in the treasury not otherwise appropriated.
 
-Approved, May 7, 1822.
+Approved, March 3, 1823.
