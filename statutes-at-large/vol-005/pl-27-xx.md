@@ -1,19 +1,31 @@
 ## An Act
 
-to make appropriations for the Post Office Department.
+to amend the several acts establishing a district court of the United States at Jackson, in the District of West Tennessee.(a)(a) Acts relating to the District Courts in Tennessee, vol. 2, 273.
 
-Sept. 9, 1841.
+April 14, 1842.
 
-[Obsolete.]
+That the district Dist. Court at Jackson attached to the 8th judicial circuit. Its powers and jurisdiction. Associate justice of supreme court for said circuit, to hold fall term.court of the United States at Jackson, in the District of West Tennessee, shall in future be attached to, and form a part of, the eighth judicial circuit of the United States, with all the powers and jurisdiction of the circuit court held at Nashville, in the middle district of Tennessee. And it shall be the duty of the associate justice of the Supreme Court of the United States assigned to hold the court for the eighth cir-472TWENTY-SEVENTH CONGRESS. Sess. II. Ch. 21, 22. 1842.cuit to attend the fall term of said court at Jackson, and hold the same; and when he does so, then he may dispense with his attendance at the fall term of the court at Knoxville, in the district of East Tennessee; or when said judge holds the fall term at Knoxville, then he may dispense with holding the corresponding fall term at Jackson. And said circuit judge may elect which court he will hold, at discretion, in the exercise of which he shall be governed by the nature and importance Proviso. Proviso.of the business: Provided, Said circuit judge may attend at Knoxville and Jackson at any of their fall terms; And provided also, That in the absence of said circuit judge at any term of either of said courts, the district judge shall hold the same, and may exercise all the powers and jurisdiction conferred on the circuit court when held by the circuit judge.
 
-That the sum of four Appropriation to pay debts, &c.hundred and ninety-seven thousand, six hundred and fifty-seven dollars, be, and the same is hereby, appropriated out of any money in the Treasury not otherwise appropriated, to enable the Post Office Department to meet its engagements and pay its debts, and of which sum fifteen thousand dollars are hereby appropriated to enable the Auditor of said Department to purchase account-books for his office, and to bring up arrears of its business: Provided, That in virtue hereof no clerk shall Proviso.be employed for a longer period than one year; to be accounted for in the manner prescribed in the second section of the “Act to change the 1836, ch. 270.organization of the Post Office Department, and to provide more effectually for the settlement of the accounts thereof,” passed July second, eighteen hundred and thirty-six: Provided, That the money hereby appropriated Proviso.shall be accounted for by the Post Office Department here after, when the condition of its funds shall permit; to be refunded into the Treasury, or deducted from any sums which the Post Office Department may heretofore have paid into the Treasury.
+Dist. Court at Jackson attached to the 8th judicial circuit.
 
-Appropriation to pay debts, &c.
+Its powers and jurisdiction.
 
-Proviso.
-
-1836, ch. 270.
+Associate justice of supreme court for said circuit, to hold fall term.
 
 Proviso.
 
-Approved, September 9, 1841.
+Proviso.
+
+Appeals to lie from the district to the circuit court.
+
+And be it further enacted, That appeals shall lie from the district court at Jackson, to the circuit court, in the same manner that they lie from the district to the circuit court at Nashville.
+
+Times of holding fall terms at Jackson and Knoxville.
+
+District and circuit courts of Kentucky.
+
+Vol. 3, 742.
+
+And be it further enacted, That the fall terms of the district and circuit courts at Jackson, shall in future be held on the second Monday of October in each year; that the fall terms of the district and circuit courts of Kentucky be in future held on the third Monday of November in each year; and that the fall terms of the circuit and district courts at Knoxville, be held on the first Monday of November, in each year.
+
+Approved, April 14, 1842.
