@@ -1,13 +1,13 @@
-## Resolution
+## An Act
 
-authorizing the distribution of certain public documents.
+to increase the number of clerks in the Department of War.
 
-Dec. 23, 1817.
+Dec. 5, 1818.
 
-Resolved by the Senate and House of Representatives of the United States of America, in Congress assembled,
+That the Secretary of the Act of May 15, 1820, ch. 134. The Secretary of War authorized to employ additional clerks.Department of War be, and he is hereby, authorized and empowered to employ an additional number of clerks in his department, not exceeding twelve; and that the sum of twelve thousand dollars be, and the same is hereby, appropriated for their compensation; to be paid out of any money in the treasury not otherwise appropriated. This act to continue in force for one year, and no longer.
 
-That the Secretary of State Distribution of T. B. Wait and Sons edition of public documents.cause to be distributed one set of state papers and public documents, printed by T. B. Wait and Sons, in pursuance of acts of Congress heretofore passed, to the President of the United States; one set to the Vice President of the United States; one set to each of the Heads of Departments, to the Attorney General of the United States, to each of the Sena tors and Representatives, and to each Delegate of territories, of the fifteenth Congress; one set to each branch of the Legislature of each state and territory, and one to each of the Executives of the several states and territories; one set to each University and College in the United States; six sets to the secretary of the Senate, for the use of the Senate, and eighteen sets to the clerk of the House of Representatives, for the use of that House; and the residue of the sets of the state papers and documents aforesaid shall be deposited in the Library of Congress.
+Act of May 15, 1820, ch. 134.
 
-Distribution of T. B. Wait and Sons edition of public documents.
+The Secretary of War authorized to employ additional clerks.
 
-Approved, December 23, 1817.
+Approved, December 5, 1818.
