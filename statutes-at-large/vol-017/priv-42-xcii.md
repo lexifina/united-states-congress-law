@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to Frederick A. Garlick, of Cortland County New York.
+granting a Pension to Charles Lynch.
 
-April 9, 1872.
+Feb. 1, 1873.
 
-Pension to Frederick A. Garlick.
+That the Secretary of the InteriorPension to Charles Lynch. be, and he is hereby, authorized and directed to place upon the pension roll, subject to the provisions and limitations of the pension laws, the name of Charles Lynch, late a private in company F, fifty-fourth regiment Pennsylvania volunteers, from the passage of this act.
 
-That the Secretary of the Interior be, and he is hereby, directed to place the name of Frederick A. Garlick, of Cortland county, New York, upon the pension roll, at the rate of fifteen dollars per month, to commence from the passage of this act.
+Pension to Charles Lynch.
 
-Approved, April 9, 1872.
+Approved, February 1, 1873.
