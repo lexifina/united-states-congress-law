@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to Bartlet and Carrie Edwards, Children of David W. Edwards, deceased.
+to increase the Pension of William H. Johnson.
 
-June 19, 1868.
+March 1, 1869.
 
-That the Secretary of the InteriorPension to Bartlet and Carrie Edwards. is hereby authorized and directed to place upon the pension roll the names of Bartlet and Carrie Edwards, children under sixteen years of age of David W. Edwards, deceased, and to allow and pay to them or their legally appointed guardian or guardians a pension at the rate of fifteen dollars per month from the thirteenth day of October, eighteen hundred and sixty-four, until they shall respectively attain the age of sixteen years.
+Pension of William H. Johnson increased.
 
-Pension to Bartlet and Carrie Edwards.
+That the pension heretofore granted to William H. Johnson, late a private in the United States navy, be, and the same is hereby, increased from three dollars and fifty cents to eight dollars per month, and that he be paid at that rate, to commence on the first of July, anno Domini eighteen hundred and sixty-eight, and that the Secretary of the Interior is directed to have it so entered in the department, to be subject, in all respects, to the provisions and limitations of the pension laws passed in relation to soldiers of the late war to put down the rebellion, known as the war of eighteen hundred and sixty-one.
 
-Approved, June 19, 1868.
+Approved, March 1, 1869.
