@@ -1,11 +1,15 @@
 ## An Act
 
-to provide for making the Town of Whitehall, New York, a Port of Delivery.
+supplementary to the several Acts of Congress abolishing Imprisonment for Debt.
 
-July 13, 1866.
+March 2, 1867.
 
-That the town of Whitehall, inWhitehall, N. Y., made a port of delivery in collection district of Champlain. the State of New York, which by existing law is a port through which imported merchandise may be exported in bond and for drawback to the adjacent British North American provinces, be, and the same is hereby, constituted a port of delivery within the collection district of Champlain, and that a deputy collector, as now authorized by law, shall there reside, who shall receive the same compensation as is now paid to the deputy collector now stationed at that port.
+That whenever, upon mesneState laws for discharge from imprisonment, &c. for debt, to apply to process from courts of the United States.Oath, notice, &c. process or execution issuing out of any of the courts of the United States, any defendant therein is arrested or imprisoned, he shall be entitled to discharge from such arrest or imprisonment in the same manner as if he was so arrested or imprisoned on like process of the State courts in the same district. And the same oath may be taken, and the same length of notice thereof shall be required, as is provided by such State laws; and all modifications, conditions, and restrictions upon imprisonment for debt, now existing by the laws of any State, shall be applicable to process issuing out of the courts of the United States therein, and the same course of proceedings shall be adopted as now are or may be in the courts of such States. But all such proceedings shall be had before some one ofProceedings to be had before commissioners. the commissioners appointed by the United States circuit court to take bail and affidavits.
 
-Whitehall, N. Y., made a port of delivery in collection district of Champlain.
+State laws for discharge from imprisonment, &c. for debt, to apply to process from courts of the United States.
 
-Approved, July 13, 1866.
+Oath, notice, &c.
+
+Proceedings to be had before commissioners.
+
+Approved, March 2, 1867.
