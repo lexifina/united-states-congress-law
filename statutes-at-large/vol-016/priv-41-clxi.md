@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to Dolly Brown.
+granting a Pension to Zelica T. Dunlap.
 
-June 23, 1870.
+March 3, 1871.
 
-That the Secretary of the InteriorPension to Dolly Brown. be, and he is hereby, directed to place on the pension rolls of the United States the name of Dolly Brown, widow of Daniel Brown; the said Daniel Brown having served as a private soldier in the war of the Revolution, in General Stark’s brigade, in the battle of Bennington ; the said Dolly Brown to receive a pension at the rate of eight dollars per month from the passage of this act, during her natural life.
+That the Secretary of the InteriorPension to Zelica T. Dunlap. be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of Zelica T. Dunlap, widow of James E. Dunlap, late lieutenant-colonel twenty-ninth regiment Illinois volunteers, at the rate of thirty dollars per month, from and after the passage of this act.
 
-Pension to Dolly Brown.
+Pension to Zelica T. Dunlap.
 
-Approved, June 23, 1870.
+Approved, March 3, 1871.
