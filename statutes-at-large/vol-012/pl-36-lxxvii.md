@@ -1,13 +1,11 @@
 ## An Act
 
-directing the Conveyance of a Lot of Ground for the Use of the Public Schools of the City of Washington.
+authorizing the Secretary of the Treasury to issue a Register to the Schooner Perseverance, of Ogdensburgh, State of New York.
 
-June 5, 1860.
+March 2, 1861.
 
-That the Commissioner of A lot of land for schools to be conveyed to the city of Washington.Public Buildings be directed to convey to the corporation of the city of Washington, in the District of Columbia, all the right, title, and interest of the United States in and to that certain piece or parcel of land marked and designated upon the map of said city as lot numbered fourteen, in square numbered two hundred and fifty-three, for the use of the public schools thereof, and for no other purpose: Provided, That said Proviso.lot shall not be sold, assigned, or conveyed or diverted, by the said corporation, for any other purpose than the one contemplated by ibis act.
+That the Secretary of the Treasury Register to schooner Perseverance.be, and he is hereby, authorized and directed to issue a register to the owner of the schooner Perseverance, of Ogdensburgh, in the State of New York, the said schooner or vessel having been built in Canada; and said schooner or vessel shall hereafter be considered and deemed to be a schooner or vessel of the United States, and entitled to all the rights and privileges accorded by law to ships or vessels built in the United States: Provided, The Secretary shall be satisfied that the owner of said schooner is a citizen of the United States.
 
-A lot of land for schools to be conveyed to the city of Washington.
+Register to schooner Perseverance.
 
-Proviso.
-
-Approved, June 5, 1860.
+Approved, March 2, 1861.
