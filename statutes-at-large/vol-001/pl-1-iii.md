@@ -1,27 +1,45 @@
 ## An Act
 
-imposing Duties on Tonnage.(a)(a)General acts relating to tonnage duties: Act of July 20, 1789, chap. 3; act of September 16, 1789, chap. 15; act of July 20, 1790, chap. 30; act of May 1, 1802; act of March 3, 1815, chap. 76; April 27, 1816, chap. 107; April 27, 1816, chap. 110; January 14, 1817, chap. 3; act of March 1, 1817, chip. 31; act of March 3, 1817, chap. 50; act of March 3, 1819, chap. 74; act of January 7, 1824, chap. 4.
+to establish an uniform Rule of Naturalization.(a)(a)This act was repealed by an act passed January 29, 1795, chap. 20. The acts relating to naturalization subsequent to the act of March 26, 1790, have been : “An act to establish an uniform rule of naturalization, and to repeal the acts heretofore passed on that subject,” January 29, 1795, chap. 20. Repealed April 14, 1802. An act to establish an uniform rule of naturalization, and to repeal the acts heretofore passed on the subject, passed April 14, 1802, chap. 28. An act in addition to an act entituled, “An act to establish an uniform rule of naturalization, and to repeal the acts heretofore passed on the subject,” passed March 26, 1804, chap. 47. An act relative to evidence in cases of naturalization, passed March 22, 1816, chap. 32. An act in further addition to “An act to establish an uniform rule of naturalization, and to repeal the acts heretofore passed on that subject,” passed May 26, 1824, chap. 186. An act to amend the acts concerning naturalization, passed May 24, 1828, chap. 116.
 
-July 20, 1789.
+This act was repealed by an act passed January 29, 1795, chap. 20.
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That theRepealed by act of July 20, 1790, chap. 30. following duties shall be, and are hereby imposed on all ships or vessels entered in the United States, that is to say:
+The acts relating to naturalization subsequent to the act of March 26, 1790, have been : “An act to establish an uniform rule of naturalization, and to repeal the acts heretofore passed on that subject,” January 29, 1795, chap. 20. Repealed April 14, 1802.
 
-Repealed by act of July 20, 1790, chap. 30.
+An act to establish an uniform rule of naturalization, and to repeal the acts heretofore passed on the subject, passed April 14, 1802, chap. 28.
 
-On all ships or vessels built within the said States, and belongingSix cents per ton on vessels built in U.S., or belonging to citizens. On vessels hereafter built in the U.S., belonging to foreigners, 30 cts. per ton. On all others, 50 cts. per ton. wholly to a citizen or citizens thereof; or not built within the said States, but on the twenty-ninth day of May, one thousand seven hundred and eighty-nine, belonging, and during the time such ships or vessels shall continue to belong wholly to a citizen or citizens thereof, at the rate of six cents per ton. On all ships or vessels hereafter built in the United States, belonging wholly, or in part, to subjects of foreign powers, at the rate of thirty cents per ton. On all other ships or vessels, at the rate of fifty cents per ton.
+An act in addition to an act entituled, “An act to establish an uniform rule of naturalization, and to repeal the acts heretofore passed on the subject,” passed March 26, 1804, chap. 47.
 
-Six cents per ton on vessels built in U.S., or belonging to citizens. On vessels hereafter built in the U.S., belonging to foreigners, 30 cts. per ton. On all others, 50 cts. per ton.
+An act relative to evidence in cases of naturalization, passed March 22, 1816, chap. 32.
 
-Provided always, and be it enacted, That no ship or vesselVessels built in the U.S., in the coasting trade, to pay tonnage but once a year. built within the aforesaid States, and belonging to a citizen or citizens thereof, shall, whilst employed in the coasting trade, or in the fisheries, pay tonnage more than once in any year.
+An act in further addition to “An act to establish an uniform rule of naturalization, and to repeal the acts heretofore passed on that subject,” passed May 26, 1824, chap. 186.
 
-Vessels built in the U.S., in the coasting trade, to pay tonnage but once a year.
+An act to amend the acts concerning naturalization, passed May 24, 1828, chap. 116.
 
-And be it further enacted, That every ship or vessel50 cts. a ton on foreign vessels engaged in the coasting trade. employed in the transportation of any of the produce or manufactures of the United States, coastwise within the said States, except such ship orFIRST CONGRESS. Sess. I. Ch. 4. 1789.28 vessel be built within the said States, and belong to a citizen or citizens thereof, shall, on each entry, pay fifty cents per ton.
+March 26, 1790.
 
-50 cts. a ton on foreign vessels engaged in the coasting trade.
+Be it enacted by the Senate and House of RepresentativesRepealed by act of January 29, 1795, ch. 20. of the United States of America in Congress assembled, That any alien, being a free white person, who shall have resided within the limits andAlien whites may become citizens, and how. under the jurisdiction of the United States for the term of two years, may be admitted to become a citizen thereof, on application to any common law court of record, in any one of the states wherein he shall have resided for the term of one year at least, and making proof to the satisfaction of such court, that he is a person of good character, and taking the oath or affirmation prescribed by law, to support the constitution of the United States, which oath or affirmation such court shall administer; and the clerk of such court shall record such application, and the pro-FIRST CONGRESS. Sess. II. Ch. 4. 1790.104ceedings thereon; and thereupon such person shall be considered as a citizen of the United States. And the children of such persons so naturalized, dwelling within the United States, being under the age of twenty-one years at the time of such naturalization, shall also be considered Their children residing here, deemed citizens.Also, children of citizens born beyond sea, &c.Exceptions.as citizens of the United States. And the children of citizens of the United States, that may be born beyond sea, or out of the limits of the United States, shall be considered as natural born citizens: Provided, That the right of citizenship shall not descend to persons whose fathers have never been resident in the United States: Provided also, That no person heretofore proscribed by any state, shall be admitted a citizen as aforesaid, except by an act of the legislature of the state in which such person was proscribed.(a)(a)The power of naturalization is exclusively in Congress. Chirac v. Chirac, 2 Wheat. 259; 4 Cond. Rep. 111 A naturalized citizen, who in time of peace, returns to his native country for the purpose of trade, but with the intention of returning again to his adopted country, continuing in the former, a year after the war between the two countries, for the purpose of winding up his business, engaging in no new commercial transactions with the enemy, and then returning to his adopted country, has gained a domicil in his native country, and his goods are subject to condemnation. The Frances, 8 Crunch, 335; 3 Cond. Rep. 154. The various acts on the subject of naturalization submit the decision upon the right of aliens to courts of record. They are to receive testimony; to compare it with the law; and to judge on both law and fact. If their judgment is entered on record in legal form, it closes all inquiry, and like other judgments, is complete evidence of its own validity. Spratt v. Spratt, 4 Peters, 393. It need not appear by the record of naturalization, that all the requisites presented by law, for the admission of aliens to the rights of citizenship, have been complied with. Starke v. The Chesapeake Ins. Comp., 7 Crunch, 420; 2 Cond. Rep. 556. A certificate by a competent court, that an alien has taken the oath prescribed by the act respecting naturalization, raises the presumption that the court was satisfied as to the moral character of the alien, and of his attachment to the principles of the constitution of the United States. The oath when taken, confers the rights of a citizen. It is not necessary that there should be an order of court admitting him to be a citizen. The children of persons duly naturalized before the 14th of April, 1802, being under age at the time of the naturalization of their parent, were, if dwelling in the United States on the 14th of April 1802, to be considered as citizens of the United States. Campbell v. Gordon, 6 Crunch, 176; 2 Cond. Rep. 342. See also ex parte Newman, 2 Gallis' C. C. R. 11; Peters' C. C. R. 457. Approved, March 26, 1790.
 
-Act to commence August 15, 1789.
+Repealed by act of January 29, 1795, ch. 20.
 
-And be it further enacted, That this act shall commence and be in force from and after the fifteenth day of August next.
+Alien whites may become citizens, and how.
 
-Approved, July 20, 1789.
+Their children residing here, deemed citizens.
+
+Also, children of citizens born beyond sea, &c.
+
+Exceptions.
+
+The power of naturalization is exclusively in Congress. Chirac v. Chirac, 2 Wheat. 259; 4 Cond. Rep. 111
+
+A naturalized citizen, who in time of peace, returns to his native country for the purpose of trade, but with the intention of returning again to his adopted country, continuing in the former, a year after the war between the two countries, for the purpose of winding up his business, engaging in no new commercial transactions with the enemy, and then returning to his adopted country, has gained a domicil in his native country, and his goods are subject to condemnation. The Frances, 8 Crunch, 335; 3 Cond. Rep. 154.
+
+The various acts on the subject of naturalization submit the decision upon the right of aliens to courts of record. They are to receive testimony; to compare it with the law; and to judge on both law and fact. If their judgment is entered on record in legal form, it closes all inquiry, and like other judgments, is complete evidence of its own validity. Spratt v. Spratt, 4 Peters, 393.
+
+It need not appear by the record of naturalization, that all the requisites presented by law, for the admission of aliens to the rights of citizenship, have been complied with. Starke v. The Chesapeake Ins. Comp., 7 Crunch, 420; 2 Cond. Rep. 556.
+
+A certificate by a competent court, that an alien has taken the oath prescribed by the act respecting naturalization, raises the presumption that the court was satisfied as to the moral character of the alien, and of his attachment to the principles of the constitution of the United States. The oath when taken, confers the rights of a citizen. It is not necessary that there should be an order of court admitting him to be a citizen.
+
+The children of persons duly naturalized before the 14th of April, 1802, being under age at the time of the naturalization of their parent, were, if dwelling in the United States on the 14th of April 1802, to be considered as citizens of the United States. Campbell v. Gordon, 6 Crunch, 176; 2 Cond. Rep. 342. See also ex parte Newman, 2 Gallis' C. C. R. 11; Peters' C. C. R. 457.
+
+Approved, March 26, 1790.
