@@ -1,15 +1,15 @@
 ## An Act
 
-for the relief of the City Council of Charleston, South Carolina.
+for the relief of the legal representatives of Peter Celestino Walker and John Peter Walker, deceased, and of Joseph Walker, of the state of Mississippi.
 
-May 20, 1830.
+March 2, 1831.
 
-That the sum of twenty-five thousand dollars, if so much be necessary, be applied by the Secretary of the Treasury toAppropriation for the erection of a marine hospital, &c. the erection, or purchase of a United States’ Marine Hospital for the sick and disabled seamen, at Charleston, South Carolina; and also to indemnify the City Council of Charleston for the damages which they have sustained, from being obliged to provide a building or buildings for such sick and disabled seamen, as would have been entitled to relief from the Marine Hospital Fund, in consequence of the failure of the Treasury Department to furnish the amount of fifteen thousand dollars, for the erection of a Marine Hospital according to the terms of a contract entered into in the year one thousand eight hundred and four, between the then Secretary of the Treasury, and the said City Council.
+That the legal representatives of Peter Celestino Walker, deceased, be, and they are hereby, authorized to enter andRepresentatives, &c. authorized to enter certain lands. locate on any of the public lands of the United States, in the state of Mississippi, which have been offered for sale at public sale, and are now subject to entry at private sale, the quantity of five hundred acres of land, by legal subdivisions, in lieu of the quantity of five hundred acres 464 TWENTY-FIRST CONGRESS. Sess. II. Ch. 101, 102. 1831. of land granted to the said Peter Celestino Walker, by the Spanish Government by warrant, and order of survey, which has been sold by the United States. And that the legal representatives of John Peter Walker, deceased, be, and they are hereby, authorized to enter and locate on any of the public lands of the United States in the state of Mississippi which have been offered for sale, and are now subject to entry at private sale, five hundred acres of land, in legal subdivisions, in lieu of the quantity of five hundred acres, granted to the said John Peter Walker, by the Spanish Government by warrant and order of survey, which has been sold by the United States.
 
-Appropriation for the erection of a marine hospital, &c.
+Representatives, &c. authorized to enter certain lands.
 
-And be it further enacted, That the sum of twenty-five thousandAppropriation. dollars be, and the same is hereby appropriated for the foregoing purposes, out of any money in the treasury not otherwise appropriated.
+Joseph Walker authorized to locate a tract of land.
 
-Appropriation.
+And be it further enacted, That Joseph Walker be, and he hereby is, authorized to enter and locate on any of the public lands of the United States, in the state of Mississippi, which have been offered at public sale, and are now subject to entry at private sale, five hundred acres of land, by legal subdivisions, in lieu of five hundred acres granted to the said Joseph Walker by the Spanish Government, by warrant and order of survey, which has been sold by the United States.
 
-Approved, May 20, 1830.
+Approved, March 2, 1831.
