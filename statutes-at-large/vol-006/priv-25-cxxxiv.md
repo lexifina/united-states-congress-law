@@ -1,13 +1,11 @@
 ## An Act
 
-granting a pension to Thomas West, of Jilabania.
+for the relief of Zebulon Sheets.
 
-June 28, 1838.
+March 3, 1839.
 
-That the Secretary of War be required to place the To be placed on pension roll.name of Thomas West, of Limestone county, Alabama, upon the roll of revolutionary pensioners of the United States, and pay him forty dollars per annum during his natural life; to commence and take effect on the Proviso.fourth of March, eighteen hundred and thirty-one: Provided, That the said Thomas does not already receive a pension from the United States.
+That Zebidon Sheets, or his legal representatives,Upon surrendering certain land, may enter, &c. be, and are hereby, authorized, upon surrendering to the United States, free of encumbrance, forty-seven acres and two-hundredths of an acre of land, entered by the said Sheets at the land office at Crawfordsville, state of Indiana, in section six, township twenty-six, range four west, to enter the same amount anywhere in said state, upon any lands of the United States subject to private entry and unoccupied.
 
-To be placed on pension roll.
+Upon surrendering certain land, may enter, &c.
 
-Proviso.
-
-Approved, June 28, 1838.
+Approved, March 3, 1839.
