@@ -1,11 +1,9 @@
 ## An Act
 
-to repeal part of an act, intituled “An act to provide for mitigating or remitting the forfeitures, penalties and disabilities, accruing in certain cases therein mentioned, and to continue in force the residue of the same.”(a)(a) Act of March 3, 1797, chap. 13.
+making the Port of Biddeford and Pepperrelborough, and the Port of New Bedford, in Massachusetts, ports of entry for ships or vessels, arriving from the Cape of Good Hope, and from places beyond the same.
 
-Feb. 11, 1800.
+Feb. 18, 1801.
 
-Vol. i. 500.
+That the port of Biddeford and Pepperrelborough, and the port of New Bedford, in the commonwealth of Massachusetts, be, and they are hereby made, ports of entry for ships or vessels arriving from the Cape of Good Hope, and from places beyond the same.
 
-That the fourth section of an act intituled “An act to provide for mitigating or remitting the forfeitures, penalties and disabilities, accruing in certain cases therein mentioned,” passed on the third day of March, one thousand seven hundred and ninety-seven, shall be, and the same is hereby repealed, and the residue of the said act shall be, and the same is hereby continued in full force without limitation of time.
-
-Approved, February 11, 1800.
+Approved, February 18, 1801.
