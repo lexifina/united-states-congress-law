@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Mrs. Martha L. House Russell.
+for the Relie f of Benjamin H. Campbell, Marshal of the United States, for the northern d istrict of Illinois.
 
-May 27, 1872.
+March 1, 1873.
 
-Payment to Mrs. Martha L. House Russell.
+That the Attorney-General be, Credit to be allowed Beniamin H. Campbell in settlement of accounts for treasury notes, &c., burned.and he is hereby, authorized, in the settlement of the accounts of Benjamin H. Campbell, marshal of the northern district of Illinois, to allow him credit for such sum of United States treasury and national bank notes as were in his hands as marshal, belonging to the United States, not to exceed seven thousand six hundred and seventy-nine dollars and twenty-three cents, as he may be satisfied was burned in said marshal’s office in the custom-house building at Chicago, Illinois, on the ninth day of Octo ber, anno Domini eighteeen hundred and seventy-one, and the accounts of said marshal occurring prior to said tire may be settled upon such evidence as shall satisfy the proper accounting officers that credits claimed by him in respect to matters happening before said fire are just and true.
 
-That the Secretary of the Treasury is hereby directed to pay, from any moneys in the treasury of the United States not otherwise appropriated, to Mrs. Martha L. House Russell, formerly Martha L. House, the sum of eleven thousand six hundred and seventy-five dollars, in full compensation for the losses sustained by her in the latter part of December, eighteen hundred and sixty-two, and the early part of January, eighteen hundred and sixty-three, by the appropriation and use by the Union forces, for the benefit of the wounded at the battle of Stone River, and for use at the hospitals of forty-four bales of cotton, twenty thousand pounds of seed cotton, her house supplies, and beds, bedding, clothing, carpets, cotton cloth, and wine, being the sum ascertained to be due her by a board of claims organized by the War Department.
+Credit to be allowed Beniamin H. Campbell in settlement of accounts for treasury notes, &c., burned.
 
-Approved, May 27, 1872.
+Approved, March 1, 1873.
