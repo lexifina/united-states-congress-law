@@ -1,11 +1,11 @@
 ## An Act
 
-for the benefit of the widow of Noah Chittendon.
+for the relief of the legal representatives of the late Doctor James H. Cheears.
 
-July 7, 1838.
+March 3, 1839.
 
-That there be paid, out of any money in the treasuryPayment to her. not otherwise appropriated, to the widow of Noah Chittendon, the sum of ninety-six dollars.
+That the Secretary of the Treasury pay toAllowed the compensation of an assistant surgeon in the army. the legal representatives of Doctor James H. Cheears, out of any money in the treasury not otherwise appropriated, the compensation of assistant surgeon in the army of the United States, from the ninth of July, eighteen hundred and thirty-seven, to the twenty-second of October, eighteen hundred and thirty-seven, the said Doctor Cheears having discharged the duties of that office in General Armstrong’s brigade of mounted Tennessee volunteers, in their campaign in Florida.
 
-Payment to her.
+Allowed the compensation of an assistant surgeon in the army.
 
-Approved, July 7, 1838.
+Approved, March 3, 1839.
