@@ -1,17 +1,13 @@
-## An Act
+## Resolution
 
-to extend the time for locating certain donations in Arkansas.
+respecting the pay of the marine corps.
 
-Jan. 13, 1830.
+May 25, 1832.
 
-[Expired.]
+Resolved by the Senate and If mise of Representatives of the United States of America, in Congress assembled,
 
-Time limited by act of May 24, 1828, ch. 108.
+The pay of the marines to continue as previous to April 1, 1829.
 
-That so much of an act of Congress, approved twenty-fourth of May, eighteen hundred and twenty-eight, entitled “An act to aid the state of Ohio in extending the Miami canal from Dayton to Lake Erie, and to grant a quantity of land to said state to aid in the construction of canals, authorized by Jaw, and for making donations of land to certain persons in Arkansas territory;” and,And by act of Jan. 6, 1829, ch. 2, for locating certain donations, extended one year from May 24, 1830.Proviso: locations restricted to actual settlements prior to May 24, 1830. also, so much of an act approved 6th January, eighteen hundred and twenty-nine, entitled “An act restricting the location of certain land claims, in the territory of Arkansas, and for other purposes,” as limits the time of locating those donations, be, and the same is hereby continued in force, for the further term of one year, from the twenty-fourth day of May next: Provided, That no locations shall be made within the further time allowed by this act, which shall not include the actual settlement made by the claimaint prior to the twenty-fourth day of May next.
+That the pay, subsistence, emoluments, and allowances of officers, non-commissioned officers, musicians and privates of the United States marine corps, shall be the same as they were previously to the first of April, one thousand eight hundred and twenty-nine, and shall so continue until they shall be altered by law.
 
-And by act of Jan. 6, 1829, ch. 2, for locating certain donations, extended one year from May 24, 1830.
-
-Proviso: locations restricted to actual settlements prior to May 24, 1830.
-
-Approved, January 13, 1830.
+Approved, May 25, 1832.
