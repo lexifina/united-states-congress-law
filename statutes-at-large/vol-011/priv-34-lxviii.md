@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of the legal Representatives of Zadock Thompson, of Vermont.
+for the Relief of C. B. R. Kennerly.
 
-July 30, 1856.
+March 2, 1857.
 
-ThatZadock Thompson to be paid $300, in full for services as to census of Vermont. there be paid to the legal representatives of Zadock Thompson, of Vermont, the sum of three hundred dollars, out of any money in the treasury not otherwise appropriated; the same to be in full for his services in preparing a historical introduction to the returns of the seventh census for the State of Vermont.
+That the Secretary of the $536.60 to be paid to C. B. R. Kennerly.Treasury be and he is hereby authorized and directed to pay to C. B. R. Kennerly, out of any moneys in the treasury not otherwise appropriated, the sum of five hundred and thirty-six dollars and sixty-six cents, for medical services rendered the military escort of the United States boundary commission, in the years eighteen hundred and fifty-four and eighteen hundred and fifty-five.
 
-Zadock Thompson to be paid $300, in full for services as to census of Vermont.
+$536.60 to be paid to C. B. R. Kennerly.
 
-Approved, July 30, 1856.
+Approved, March 2, 1857.
