@@ -1,15 +1,11 @@
 ## An Act
 
-to continue the Act to authorize the Settlement of the Accounts of Officers of the Army and Navy.
+to authorize the Secretary of the Interior to negotiate with the Chiefs and Head-men of the Crow Tribe of Indians, for the Surrender of their Reservation or a Part thereof in the Territory of Montana.
 
-June 7, 1872.
+March 3, 1873.
 
-That the act to authorize theAct authorizing the settlement of accounts of officers, &c., extended.1870, ch, 153.Vol. xvi. p. 166. settlement of the accounts of the officers of the army and navy, approved June twenty-third, eighteen hundred and seventy, shall continue and be in force for two years from June twenty-third, eighteen hundred and seventy-two and no longer.
+ThatSecretary of the Interior may negotiate with the Crow Indians for surrender of their reservation in Montana, if, &c. the Secretary of the Interior be, and he is hereby, authorized to negotiate with the chiefs and Head-men of the Crow tribe of Indians, in the Territory of Montana, for the surrender of their reservation in said Territory, or of such part thereof as may be consistent with the welfare of the said Indians; Provided, That any such negotiation shall leave the remainder of said reservation in compact form and in good locality for farming purposes, having within it a sufficiency of good land for farming and a sufficiency for water and timber; and if there is upon such reservation a locality where fishing could be valuable to the Indians, to include the same if practicable; and the Secretary shall report his action in pursuance of this act to Congress, at the next session thereof, for its confirmation or rejection.
 
-Act authorizing the settlement of accounts of officers, &c., extended.
+Secretary of the Interior may negotiate with the Crow Indians for surrender of their reservation in Montana, if, &c.
 
-1870, ch, 153.
-
-Vol. xvi. p. 166.
-
-Approved, June 7, 1872.
+Approved, March 3, 1873.
