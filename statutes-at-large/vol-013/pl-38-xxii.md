@@ -1,19 +1,31 @@
 ## An Act
 
-to enable Guardians and Committees of Lunatics, appointed in the several States, to act within the District of Columbia.
+to amend an Act entitled “An Act to provide Ways and Means for the Support of the Government, and for other Purposes,” approved June thirtieth, eighteen hundred and sixty-four.
 
-March 8, 1864.
+Jan. 28, 1865.
 
-That it shall be lawful for any19THIRTY-EIGHTH CONGRESS. Sess. I. Ch. 22, 23, 24. 1864.person, appointed the committee of a lunatic, or the guardian of a minorGuardians, &c. of lunatics may act within the District of Columbia. or lunatic, by the proper authority in any state or territory of the United States, to institute and prosecute to final judgment any suit or action in the courts of the District of Columbia, as he might have done if his authority as such guardian or committee had been derived from the proper tribunals of said district; and such committee or guardian may in the same manner collect and receive any sum of money due to such lunatic or minor, and may by deed, duly executed, release and convey to any party entitled to the same, whether by purchase or otherwise, any lands or estates situated in the District of Columbia, the property of such lunatic or minor, or to or upon which such lunatic or minor may have a claim or mortgage, in. the same manner as he might have done if his authority had been derived from the tribunals of said district: Provided, That suchProviso. committee or guardian, before making any conveyance of real estate or release of claim, or mortgage thereon, shall file in the orphans’ court of said district the official certificate of the judge of the court from which such committee or guardian derived his appointment, that he has given a sufficient bond to account to the minor or lunatic for all sums of money received by virtue of the authority conferred by this act.
+1864, ch. 172.
 
-Guardians, &c. of lunatics may act within the District of Columbia.
+Ante, p. 218.
 
-Proviso.
+That in lieu of any bonds authorized Treasury notes may be issued in lieu of bonds.to be issued by the first section of the act entitled “An act to provide ways and means for the support of the government,” approved June thirtieth, eighteen hundred and sixty-four, that may remain unsold at the date of this act, the Secretary of the Treasury may issue, under the authority of said act, treasury notes of the description and character authorized by the second section of said act: Provided, That the whole amount of bonds authorized as aforesaid, and treasury notes issued and Bonds and notes not to exceed $400,000,000 how disposed of; exempt from taxation.to be issued in lieu thereof, shall not exceed the sum of four hundred millions of dollars; and such treasury notes may be disposed of for lawful money, or for any other treasury notes or certificates of indebtedness or certificates of deposit issued under any previous, act of congress; and such notes shall be exempt from taxation by or under state or municipal authority.
 
-And be it further enacted, That all payments heretofore madeFormer payments to stick guardians declared sufficient. within the District of Columbia to the committee or guardian of a lunatic or the guardian of a minor duly appointed at the domicil of the lunatic or minor out of the District of Columbia, in the United States, shall be good and sufficient: Provided, That said guardian or committee shall file inProviso. the orphans’ court in said district, the official certificate of the judge of the court from which such committee or guardian derived his appointment, that he has given sufficient bond to account to the minor or lunatic for all payments so made: And provided further, That in all cases the evidence of the appointment and authority of such committee or guardian shall be first recorded in the office of the orphans’ court of said district.
+Treasury notes may be issued in lieu of bonds.
 
-Former payments to stick guardians declared sufficient.
+Bonds and notes not to exceed $400,000,000
 
-Proviso.
+how disposed of;
 
-Approved, March 8, 1864.
+exempt from taxation.
+
+And be it further enacted, That any bonds known as five-twenties, Certain five-twenties may be sold. 1862, ch. 83. Vol. xii. p. 345.issued under the act of twenty-fifth February, eighteen hundred and sixty-two, remaining unsold to an amount not exceeding four millions of dollars, may be disposed of by the Secretary of the Treasury in the United States, or, if he shall find it expedient, in Europe, at any time, on such terms as he may deem most advisable: Provided, That this act No additional legal tender notes authorized hereby.shall not be so construed as to give any authority for the issue of any legal tender notes, in any form, beyond the balance unissued of the amount authorized by the second section of the act to which this is an amendment.
+
+Certain five-twenties may be sold.
+
+1862, ch. 83.
+
+Vol. xii. p. 345.
+
+No additional legal tender notes authorized hereby.
+
+Approved, January 28, 1865.
