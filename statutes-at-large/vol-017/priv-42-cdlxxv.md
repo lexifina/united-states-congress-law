@@ -1,13 +1,11 @@
 ## An Act
 
-for the Relief of George W. Sturtevant.
+granting a Pension to Mrs. Mollie L. Roberts.
 
-June 10, 1872.
+March 3, 1873.
 
-Payment to
+That the Secretary of the Interior Pension to Mrs. Mollie L. Roberts.be, and he is hereby, authorized and directed to place the name of Mrs. Mollie L. Roberts, widow of John S. Roberts, late first lieutenant in the twenty-second regiment of Indiana volunteers, on the pension roll, at the rate of fifteen dollars per month from the death of her husband, who at the tune of his death was receiving a pension as such lieutenant, and to continue during her widowhood.
 
-That the Secretary of the Treas- FORTY-SECOND CONGRESS. Sess. II. Ch. 475–479. 1872. 705 ury be, and he hereby is, authorized and directed to pay to George W.George W. Sturtevant Sturtevant, of Dodge county, Wisconsin, one hundred dollars, out of any money in the treasury not otherwise appropriated, in full settlement of all claims on his behalf growing out of money paid by said Sturtevant to the United States receiver of the Milwaukee land-office by mistake.
+Pension to Mrs. Mollie L. Roberts.
 
-George W. Sturtevant
-
-Approved, June 10, 1872.
+Approved, March 3, 1873.
