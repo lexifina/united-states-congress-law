@@ -1,15 +1,11 @@
 ## An Act
 
-authorizing the Secretary of State to issue a Patent to Thomas Oxley.
+for the relief of John Ashton.
 
-March 3, 1821.
+March 3, 1835.
 
-That the Secretary of State be, and he hereby is, authorized and required to issue letters patent to Thomas Oxley, for hisPatent for his Land Clearing Machine to be issued.Act of Feb. 21, 1793, ch. 11.Act of April 17, 1800, ch.25. invention of a machine and engine, called “The American Land Clearing Machine and Land Clearing Engine,” upon his complying with the directions of the act, entitled “An act to promote the progress of the useful arts, and to repeal the act heretofore made for that purpose,” and an act, entitled “An act to extend the privilege of obtaining patents for useful discoveries and inventions to certain persons therein mentioned, and to enlarge and define the penalties for violating the rights of patentees,” except so far as the said acts, or any part or parts of them, require a residence of two years within the United States, in like manner, in all respects, as if the said Thomas Oxley had resided two years within the United States.
+To be placed on pension list. That the Secretary of War be, and he hereby is, directed to place the name of John Ashton, of Chatauque county, and state of New York, on the roll of invalid pensioners, and pay to him four dollars per month during his natural life, commencing on the first day of January, one thousand eight hundred and thirty-four.
 
-Patent for his Land Clearing Machine to be issued.
+To be placed on pension list.
 
-Act of Feb. 21, 1793, ch. 11.
-
-Act of April 17, 1800, ch.25.
-
-Approved, March 3, 1821.
+Approved, March 3, 1835.
