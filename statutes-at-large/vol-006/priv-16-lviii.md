@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Fielding Jones.
+for the relief of John Webster.
 
-May 2, 1820.
+March 3, 1821.
 
-That there be paid to Fielding Jones, out of any Payment for a horse impressed.money in the treasury not otherwise appropriated, eighty dollars, in full compensation for a horse impressed into the public service in the late war with Great Britain.
+That the proper accounting officers of the treasury department be, and they are hereby, authorized and required to pay toTo be paid $264. John Webster, late collector of the internal revenue for the county of Somerset, in the district of Pennsylvania, the sum of two hundred and sixty-four dollars; which sum shall be paid out of any money in the treasury not otherwise appropriated.
 
-Payment for a horse impressed.
+To be paid $264.
 
-Approved, May 2, 1820.
+Approved, March 3, 1821.
