@@ -1,13 +1,11 @@
 ## An Act
 
-for the Relief of Samuel Jorden.
+for the Relief of Lewis C. Sartori.
 
-Aug. 8, 1846.
+March 3, 1847.
 
-That the Secretary Samuel Jorden to be placed on the pension roll.1832, ch. 126.of War be, and he is hereby, authorized and required to place the name of Samuel Jorden, of Northumberland county, Pennsylvania, upon the pension roll, according to the provisions of the act of eighteen hundred and thirty-two, and grant him a certificate for nine months’ service; that is to say, for thirty dollars per annum during his natural life, beginning on the first day of January, anno Domini eighteen hundred and forty-four.
+Lewis C. Sartori to be paid $806 30, with interest, for his services as professor of mathematics on board the frigate Constitution.
 
-Samuel Jorden to be placed on the pension roll.
+That there be, and is hereby, appropriated the sum of eight hundred and six dollars and thirty cents, with interest from the eighth day of December, eighteen hundred and forty-two, to be paid to Lewis C. Sartori, of Philadelphia, or his legal representative, in full payment for his services as professor of mathematics on board the United States frigate Constitution, from the tenth day of July, eighteen hundred and thirty-nine, to the twenty-fifth day of April, eighteen hundred and forty-one.
 
-1832, ch. 126.
-
-Approved, August 8, 1846.
+Approved, March 3, 1847.
