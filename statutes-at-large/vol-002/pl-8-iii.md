@@ -1,35 +1,31 @@
 ## An Act
 
-making provision for the payment of claims of citizens of the United States on the government of France, the payment of which has been assumed by the United States, by virtue of the convention of the thirtieth of April, one thousand eight hundred and three, between the United States and the French Republic.
+for the disposal of certain copies of the Laws of the United States.
 
-Nov. 10, 1803.
+Jan. 2, 1805
 
 [Obsolete.]
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That a sum, not exceedingThree millions seven hundred and fifty thousand dollars appropriated to pay citizens of the U. States.Act of February 26, 1803, ch. 8. three millions seven hundred and fifty thousand dollars, (inclusive of a sum of two millions of dollars, appropriated by the act of the twenty-sixth day of February, one thousand eight hundred and three, intituled “An act making further provision for the expenses attending the intercourse between the United States and foreign nations,”) to be paid out of any monies in the treasury not otherwise appropriated, be, and the same hereby is appropriated, for the purpose of discharging the claims of citizens of the United States against the government of France,Treaty with France for the cession of Louisiana. the payment of which has been assumed by the government of the United States, by virtue of a convention made the thirtieth day of April, one thousand eight hundred and three, between the United States of America and the French Republic, respecting the said claims.
+Certain copies of the laws and journals of Congress to be placed in the Library.
 
-Three millions seven hundred and fifty thousand dollars appropriated to pay citizens of the U. States.
+Act of March 27, 1804, ch. 60.
 
-Act of February 26, 1803, ch. 8.
+That three hundred copies of the laws of the United States, which have been procured by the Secretary of State, in obedience to the law passed for that purpose, and three hundred copies of the journals of Congress, which have been procured in pursuance of the resolution of the second of March, one thousand seven hundred and ninety-nine, shall be placed in the library of Congress.
 
-Treaty with France for the cession of Louisiana.
+And be it further enacted, That the secretary of the Senate, for the time being, be, and he is hereby authorized to receive Secretary of Senate to receive three hundred copies of the law reserved for the disposal of Congress; to be placed in the Library and assorted with others at the end of the last session of every Congress, the laws of that Congress received in the Library to be bound in one volume. By whom the laws and journals may be taken from the Library. Expense of binding how defrayed. three hundred copies of the laws of the United States, out of the thousand copies reserved by law for the disposal of Congress, as soon as the same shall be printed after each session; which he shall cause to be placed in the library, and assorted respectively with the sets of copies mentioned in the first section of this act; excepting only, that at the close of the present session, which will complete the eighth Congress, and in like manner after each particular session in future, which shall complete a Congress, he shall cause the several copies, reserved by him as aforesaid, for all the sessions of each respective Congress, to be bound in one volume, making three hundred volumes for each Congress, as aforesaid; which he shall cause to be placed in the library, assorted with the respective sets of copies mentioned in the first section of this act. And the several copies of the laws and journals of Congress, mentioned in this act, shall not be taken out of the library, except by the President and Vice President of the United States, and members of the Senate and House of Representatives for the time being. And the expense of binding shall be paid, from time to time, out of the fund appropriated to defray the contingent expenses of both houses of Congress.
 
-And be it further enacted, That the Secretary of the TreasuryClaims to be paid at the treasury of the U. States. shall cause to be paid, at the treasury of the United States, in conformity to the convention aforesaid, the amount of such claims, above-mentioned, as, under the provisions of the said convention, shall be awarded to the respective claimants; which payments shall be made on the orders of the minister plenipotentiary of the United States for the time being, to the French Republic, in conformity with the convention aforesaid, and the said minister shall be charged on the treasury books with the whole amount of such payments, until he shall have exhibited satisfactory proof to the accounting officers of the treasury, that his orders, thus paid, have been issued in conformity with the provisions of the said convention.
+Secretary of Senate to receive three hundred copies of the law reserved for the disposal of Congress; to be placed in the Library and assorted with others at the end of the last session of every Congress, the laws of that Congress received in the Library to be bound in one volume.
 
-Claims to be paid at the treasury of the U. States.
+By whom the laws and journals may be taken from the Library.
 
-And be it further enacted, That the President of the UnitedPresident of the U. States to borrow not exceeding one million seven hundred and fifty thousand dollars. States be, and he hereby is authorized to borrow, on the credit of the United States, to be applied to the purposes authorized by this act, a sum not exceeding one million seven hundred and fifty thousand dollars, at a rate of interest, not exceeding six per centum per annum ; reimbursable out of the appropriation made by virtue of the first section of this act, at the pleasure of the United States, or at such period, not exceeding five years from the time of obtaining the loan, as may be stipulated by contract; and it shall be lawful for the Bank of the United States to lend the same.
+Expense of binding how defrayed.
 
-President of the U. States to borrow not exceeding one million seven hundred and fifty thousand dollars.
+And be it further enacted, That the president of the Senate and speaker of the House of Representatives, for the time being, be, and they are hereby empowered to establish such regulations and restrictions The President of Senate and Speaker of House of Representatives to make regulations concerning laws, not repugnant to this act. in relation to the copies of the laws and journals of Congress, directed by this act to be placed in the library, as to them shall seem proper, and from time to time, to alter and amend the same: Provided, that no regulation nor restriction shall be valid, which is repugnant to the provisions contained in this act.
 
-And be it further enacted, That so much of the duties onOne million seven hundred and fifty thousand dollars at six per cent, interest chargeable on customs. merchandise and tonnage as may be necessary, be, and the same hereby248EIGHTH CONGRESS. Sess. I. Ch. 4, 5, 6. 1803. is appropriated for the purpose of paying the interest which shall accrue on the said loan.
+The President of Senate and Speaker of House of Representatives to make regulations concerning laws, not repugnant to this act.
 
-One million seven hundred and fifty thousand dollars at six per cent, interest chargeable on customs.
+And be it further enacted, That to make up the deficiency of the appropriation heretofore made, for the purchase of four hundred Deficiency of a former appropriation for the purchase of laws made up. copies of the laws of the United States, the sum of eleven hundred and forty-four dollars be, and the same is hereby appropriated, payable out of any money in the treasury, not otherwise appropriated.
 
-And be it further enacted, That for defraying the expenseExpenses of investigation of claims how provided. incident to the investigation of the claims above mentioned, there be appropriated a sum not exceeding eighteen thousand five hundred and seventy-five dollars, to be paid out of any monies in the treasury not otherwise appropriated : Provided, that the compensation to be made to any of the commissioners appointed, or to be appointed, in pursuance of the above-mentioned convention, shall not exceed the rate of fourNot to exceed four thousand four hundred and fifty dollars per annum, beside secretary and agent’s salaries. thousand four hundred and fifty dollars per annum ; that the compensation of their secretary shall not exceed the rate of two thousand two hundred and twenty-five dollars per annum; and that the compensation of the agent shall not exceed the rate of one thousand dollars per annum.
+Deficiency of a former appropriation for the purchase of laws made up.
 
-Expenses of investigation of claims how provided.
-
-Not to exceed four thousand four hundred and fifty dollars per annum, beside secretary and agent’s salaries.
-
-Approved, November 10, 1803.
+Approved, January 2, 1805.
