@@ -1,17 +1,15 @@
 ## An Act
 
-for the temporary Relief of destitute People in the District of Columbia.
+to amend an Act entitled “An Act to prohibit the Coolie Trade by American Citizens in American Vessels,” approved February nineteen, eighteen hundred and sixty-two.
 
-March 10, 1868.
+Feb. 9, 1869.
 
-That the sum of fifteen thousand Appropriation for relief of the destitute in the District of Columbia;dollars be, and the same is hereby, appropriated, out of any money in the treasury not otherwise appropriated, for the temporary relief of the destitute population in the District of Columbia, to be expended under the supervision and direction of the commissioner of refugees, freedmen, and abandoned lands: Provided, That as far as practical [practicable]how to be expended. said sum shall be expended in the employment of persons upon the public grounds and works in the District of Columbia for which appropriations 1869, ch. 31.have been heretofore made by Congress, such laborers to be under the directionPost, p. 269. of the officer acting as commissioner of public buildings and grounds.
+1862. ch. 27.
 
-Appropriation for relief of the destitute in the District of Columbia;
+Vol. xii. p. 340.
 
-how to be expended.
+That all the provisions of an act Prohibition of coolie trade extended to Japan.entitled “An act to prohibit the coolie trade by American citizens in American vessels,” approved February nineteen, eighteen hundred an d sixty-two, shall be extended so as to include and embrace the inhabitants or subjects of Japan, or of any other oriental country, known as coolies, in the same manner and to the same extent as such act and its provisions apply to the inhabitants and subjects of China.
 
-1869, ch. 31.
+Prohibition of coolie trade extended to Japan.
 
-Post, p. 269.
-
-Approved, March 10, 1868.
+Approved, February 9, 1869.
