@@ -1,25 +1,47 @@
 ## An Act
 
-for the punishment of counterfeiting the current coin of the United States; and for other purposes.
+making provision for the disposal of the public lands, situated between the United States military tract and the Connecticut reserve, and for other purposes.
 
-April 21, 1806.
+March 3, 1807.
 
-Penalties for falsely making and uttering coins of the U. States, or of foreign countries made current here.
+That for the disposal of the Land of the U. States to be disposed of.lands of the United States, situated between the United States military tract and the Connecticut reserve, a land-office shall be established, which shall be kept at such place as the President of the United States may direct: and that for the disposal of the lands of the United States, lying on the Ohio river, between the Cincinnati and Vincennes districts, a Offices established.land-office shall be established at Jeffersonville: and for each of the said offices a register and receiver of public monies shall be appointed, who shall give security in the same manner, in the same sums, and whose compensation, emoluments, duties and authority, shall, in every respect, be the same, in relation to the lands which shall be disposed of at their offices, as are or may be provided by law, in relation to the registers and receivers of public monies in the several offices established for the disposal of the lands of the United States, north of the liver Ohio, and above the mouth of Kentucky river.
 
-That if any person shall falsely make, forge or counterfeit, or cause or procure to be falsely made, forged, or counterfeited, or willingly aid or assist, in falsely making, forging or counterfeiting, any gold or silver coins, which have been or which hereafter shall be coined at the mint of the United States, or who shall falsely make, forge, or counterfeit, or cause, or procure to be falsely made, forged, or counterfeited, or willingly aid or assist in falsely making, forging, or counterfeiting any foreign gold or silver coins, which, by law now are or hereafter shall be made current, or be in actual use and circulation as money within the United States; or who shall utter, as true, any false, forged, or counterfeited coins of gold or silver, as aforesaid, for the payment of money, with intention to defraud any person or persons, knowing the same to be falsely made, forged or counter-405NINTH CONGRESS. Sess. I. Ch. 50. 1806.feited; any such person, so offending, shall be deemed and adjudged guilty of felony, and being thereof convicted according to the due course of law, shall be sentenced to imprisonment, and kept at hard labour for a period not less than three years, nor more than ten years; or shall be imprisoned not exceeding five years, and fined not exceeding five thousand dollars.
+Land of the U. States to be disposed of.
 
-And be it further enacted, That if any person shall import Penalties upon those who shall import into the United States any false or counterfeit coins to be circulated in this country. or bring from any foreign place into the United States, any false, forged, or counterfeit gold or silver coins, which are by law made current, or are in actual use and circulation, as money within the United States, with the intent to utter, or make payment with the same, knowing the same to be falsely made, forged, or counterfeited; or who shall utter, as true, any such false, forged, or counterfeited coins of gold or silver, as aforesaid, for the payment of money, with intention to defraud any person or persons, knowing the same to be falsely made, forged, or counterfeited, the person so offending shall be deemed guilty of felony, and being thereof convicted according to the due course of law, shall be sentenced Act of March 3, 1825, ch. 65, sec. 20. to imprisonment and kept at hard labour for a period not less than two years, nor more than eight years; or shall be imprisoned not exceeding two years, and fined not exceeding four thousand dollars.
+Offices established.
 
-Penalties upon those who shall import into the United States any false or counterfeit coins to be circulated in this country.
+When to be sold.
 
-Act of March 3, 1825, ch. 65, sec. 20.
+And be it further enacted, That all the lands of the United States, in the said districts, shall, with the exception of the section number sixteen, and with the exception also of thirteen sections, including Reservations, &c. Act of Feb. 29, 1808, ch. 26.the lower town of the Delaware tribe of Indians, and their improvements, which said thirteen sections shall be designated by the Secretary of the Treasury, and shall be reserved for the use of the said tribe and their descendants, so long as they continue to reside thereon, and cultivate the same, be offered for sale to the highest bidder, under the direction of the register of the land-office, and of the receiver of public monies, at the places, respectively, where the land-offices are kept, and on such day or days as shall, by proclamation of the President of the United States, be The sales to remain open for six weeks.designated for that purpose: the sales shall remain open at each place for six weeks, and no longer: the lands shall not be sold for less than two dollars an acre, and shall in every other respect, be sold in tracts of the same size, and on the same terms and conditions, as have been, or 1800, ch. 55.may be by law provided for lands sold north of the river Ohio, and above the mouth of the Kentucky river. Ail the lands of the United States, in the said districts, with the exceptions above mentioned, remaining Lands not to be sold for less than two dollars per acre.unsold at the close of the public sales, may be disposed of at private sale, by the register of the respective land-offices, in the same manner, under the same regulations, for the same price, and on the same terms and conditions, as are or may be provided by law for the sale of the lands of the United States north of the river Ohio, and above the mouth of the Kentucky river. And patents shall be obtained for all lands sold in said districts, in the same manner and on the same terms as are provided 1809, ch. 55.by law, for other public lands sold in the state of Ohio and the Indiana territory.
 
-And be it further enacted, That if any person shall fraudulently Penalties for impairing, falsifying, &c. &c. the coins of the United States, or those of foreign countries in circulation here. and for gain’s sake, by any art, way, or means whatsoever, impair, diminish, falsify, scale, or lighten the gold or silver coins, which have been, or which shall hereafter be coined at the mint of the United States; or any foreign gold or silver coins, which are by law made current, or are in actual use and circulation as money within the United States, every person so offending shall be deemed guilty of a high misdemeanor, and shall be imprisoned not exceeding two years, and fined not exceeding two thousand dollars.
+Reservations, &c.
 
-Penalties for impairing, falsifying, &c. &c. the coins of the United States, or those of foreign countries in circulation here.
+Act of Feb. 29, 1808, ch. 26.
 
-And be it further enacted, That nothing in this act contained, Jurisdiction of the individual states not to be affected by this act. shall be construed to deprive the courts of the individual states of jurisdiction, under the laws of the several states, over offences made punishable by this act.
+The sales to remain open for six weeks.
 
-Jurisdiction of the individual states not to be affected by this act.
+1800, ch. 55.
 
-Approved, April 21, 1806.
+Lands not to be sold for less than two dollars per acre.
+
+1809, ch. 55.
+
+Compensation of superintendents of sales.
+
+And be it further enacted, That the several superintendents of public sales, directed by this act, shall receive six dollars a day for each day’s attendance on the said sales.
+
+Registers and receivers may be appointed in the recess of the Senate.
+
+And be it further enacted, That the President of the United States, in the recess of Congress, shall have full power to appoint and commission the registers and receivers of public monies of the land offices established by this act, and their commissions shall continue in 449NINTH CONGRESS. Sess. II. Resolution. 1807.force until the end of the session of Congress next ensuing such appointment.
+
+And be it further enacted, That the several lead mines in the Lead mines to be reserved for the future disposal of Congress, &c.Indiana territory, together with as many sections contiguous to each as shall be deemed necessary by the President of the United States, shall be reserved for the future disposal of the United States; and any grant which may hereafter be made for a tract of land containing a lead mine, which had been discovered previous to the purchase of such tract from the United States, shall be considered fraudulent and null: and the President of the United States shall be, and is hereby authorized to lease President authorized to lease lead mines.any lead mine which has been or may hereafter be discovered in the Indiana territory, for a term not exceeding five years.
+
+Lead mines to be reserved for the future disposal of Congress, &c.
+
+President authorized to lease lead mines.
+
+And be it further enacted, That George Ash shall have the George Ash to have the right of preemption.right of preemption to six hundred and forty acres of land including his improvement on the river Ohio, below the former Indian boundary line; the boundaries of the tract shall be designated by the register of the land-office, and the said land shall be granted to him at the same price, and on payment being made in the same manner as for other public land sold at private sale, the respective instalments of the purchase money shall become due at the same time with the payments on the first public lands sold in that district.
+
+George Ash to have the right of preemption.
+
+Approved, March 3, 1807.
