@@ -1,11 +1,11 @@
 ## An Act
 
-to provide for the Payment of Arnold and Willett for Bread, and Henry North, for Wood, supplied to the United States Volunteers in Maryland.
+for the Relief of John Skirving.
 
-August 6, 1861.
+May 13, 1862.
 
-That the Secretary of War be,Accounts of G. W. Arnold, Charles S. Willett, and Henry North, to be settled. and he is hereby, authorized to cause the account of G. W. Arnold and Charles S. Willett, for bread, and the account of Henry North, for wood, furnished to the United States volunteers in the State of Maryland to be audited and adjusted on terms of equity and justice.
+That the Secretary of thePayment to John Skirving for drawings, &c. for public buildings in Washington. Treasury be, and he hereby is, directed, out of any money in the treas-904THIRTY-SEVENTH CONGRESS. Sess. II. Ch. 68, 74, 87, 88. 1862.ury not otherwise appropriated, to pay to John Skirving the sum of eleven hundred and forty-two dollars, in full for his services in making designs, drawings, working drawings, and measurements, in and about the public buildings in the city of Washington, and other expenses attending the same, under the direction of the Commissioner of Public Buildings, from the year eighteen hundred and forty-two to the year eighteen hundred and fifty-two, inclusive.
 
-Accounts of G. W. Arnold, Charles S. Willett, and Henry North, to be settled.
+Payment to John Skirving for drawings, &c. for public buildings in Washington.
 
-Approved, August 6, 1861.
+Approved, May 13, 1862.
