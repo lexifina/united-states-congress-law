@@ -1,25 +1,31 @@
 ## An Act
 
-to extend the time limited for settling the Accounts of the United States with the individual States.
+regulating foreign Coins, and for other purposes.(a)(a)Acts relating to foreign coins: An act to provide more effectually for the collection of the duties imposed by law on goods, wares, and merchandise, imported into the United States, and on the tonnage of vessels, August 4, 1790, chap. 35, sec. 40; an act relative to the rix dollar of Denmark, March 3, 1791, chap. 19; an act regulating foreign coins, and for other purposes, February 9, 1793, chap. 5; an act supplementary to an act regulating foreign coins, and for other purposes, February 1, 1798, chap. 11; an act to regulate the collection of duties on imports and tonnage, March 2, 1799, chap. 22, sec. 61; an act to suspend in part the act entitled, “An act regulating foreign coins, and for other purposes,” April 30, 1802, chap. 38; an act regulating the currency of foreign corns in the United States, April 10, 1806, chap. 22; an act regulating the currency within the United States, of the gold coins of Great Britain, France, Portugal, and Spain, and crowns of France, and five franc pieces, April 29, 1816, chap. 139; an act to continue in force an act regulating the currency within the United States, of the gold coins of Great Britain, France, Portugal, and Spain, and crowns of France, and five franc pieces, March 3, 1819, chap. 96; an act to continue in force an act entitled, “An act regulating the currency within the United States, of the gold coins of Great Britain, France, Portugal, and Spain, and crowns of France, and five franc pieces,” March 3, 1821, chap. 52; an act to continue in force an act entitled, “An act regulating the currency within the United States, of the gold coins of Great Britain, France, Portugal, and Spain, and crowns of France, and five franc pieces,” March 3, 1823, chap. 49; an act regulating the value of certain foreign silver coins within the United States, June 25, 1834, chap. 71; an act regulating the value of certain foreign gold coins within the United States, June 28, 1834, chap. 96; an act supplementary to an act entitled, “An act establishing a mint, and regulating the coins of the United States,” January 18, 1837, chap. 3, sec. 8; an act regulating the currency of foreign gold and silver coins in the United States, March 3, 1843, chap. 69; an act to fix the value of certain foreign moneys of account in computations at the custom-house, March 3, 1843, chap. 92.
 
-Jan. 23, 1792.
+Feb. 9, 1793.
 
-[Obsolete.]
+Rates of foreign coins established.
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That theBoard of commissioners for settlement of accounts continued till 1793. powers of the Board of Commissioners which, by an act passed in the second session of the first Congress, was established to settle the accounts between the United States and individual states, shall continue until the first day of July one thousand seven hundred and ninety-three, unless1793, ch. 16. the business shall be sooner accomplished.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That from and after the first day of July next, foreign gold and silver coins shall pass current as money within the United States, and be a legal tender for the payment of all debts and demands, at the several and respective rates following, and not otherwise, viz: The gold coins of Great Britain and Portugal, of their present standard, at the rate of one hundred cents for every twenty-seven grains of the actual weight thereof; the gold coins of France, Spain and the dominions of Spain, of their present standard, at the rate of one hundred cents for every twenty-seven grains and two fifths of a grain, of the actual weight thereof. Spanish milled dollars, at the rate of one hundred cents for each dollar, the actual weight whereof shall not be less than seventeen pennyweights and seven grains; and in proportion for the parts of a dollar. Crowns of France, at the rate of one hundred and ten cents for each crown, the actual weight whereof, shall not be less than eighteen pennyweights and seventeen grains, and in proportion for the parts of a crown. But no foreign coin that may have been, or shall be issued subsequent to the first day of January, one thousand seven hundred and ninety-two, shall be a tender, as aforesaid, until samples thereof shall have been found, by assay, at SECOND CONGRESS. Sess. II. Ch. 6. 1793.301the mint of the United States, to be conformable to the respective standards required, and proclamation thereof shall have been made by the President of the United States.
 
-Board of commissioners for settlement of accounts continued till 1793.
+Provided always, and be it further enacted, That at theWhen all coins except Spanish dollars shall cease to be a tender. expiration of three years next ensuing the time when the coinage of gold and silver, agreeably to the act, entitled “An act establishing a mint, and regulating the coins of the United States,” shall commence at the mint of the United States, (which time shall be announced by the proclamation of the President of the United States,) all foreign gold coins, and all foreign silver coins, except Spanish milled dollars and parts of such dollars, shall cease to be a legal tender, as aforesaid.
 
-1793, ch. 16.
+When all coins except Spanish dollars shall cease to be a tender.
 
-And be it further enacted, That the aforesaid act shall extendTo settle with Vermont. to the settlement of the accounts between the United States and the state of Vermont: and that until the first day of December next shall be1790, ch. 38. allowed for the said state to exhibit its claims.
+And be it further enacted, That all foreign gold and silverOther foreign coins to be coined anew. coins, (except Spanish milled dollars, and parts of such dollars,) which shall be received in payment for monies due to the United States, after the said time, when the coining of gold and silver coins shall begin at the mint of the United States, shall, previously to their being issued in circulation, be coined anew, in conformity to the act, entitled “An act establishing a mint and regulating the coins of the United States.”
 
-To settle with Vermont.
+Other foreign coins to be coined anew.
 
-1790, ch. 38.
+And be it further enacted, That from and after the first dayAfter 1st of July, 1793, 55th section of a certain act rating foreign coins, repealed. of July next, the fifty-fifth section of the act, entitled “An act to provide more effectually for the collection of the duties imposed by law on goods, wares and merchandise imported into the United States,” which ascertains the rates at which foreign gold and silver coins shall be received for the duties and fees to be collected in virtue of the said act, be, and1799, ch. 22, sec. 61. the same is hereby repealed.
 
-And be it further enacted, That from and after the passing ofPay of principal clerk. this act, the pay of the principal clerk of the said board shall be the same as the pay of the principal clerk in the auditor’s office.
+After 1st of July, 1793, 55th section of a certain act rating foreign coins, repealed.
 
-Pay of principal clerk.
+1799, ch. 22, sec. 61.
 
-Approved, January 23, 1792.
+And be it further enacted, That the assay, provided to beAssay ofcoins when to commence. made by the act, entitled “An act establishing a mint, and regulating the coins of the United States,” shall commence in the manner as by the said act is prescribed, on the second Monday of February, annually,1792, ch. 16, sec. 18. any thing in the said act to the contrary notwithstanding.
+
+Assay ofcoins when to commence.
+
+1792, ch. 16, sec. 18.
+
+Approved, February 9, 1793.
