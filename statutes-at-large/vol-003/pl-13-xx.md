@@ -1,23 +1,33 @@
 ## An Act
 
-giving pensions to the orphans and widows of persons slain in the public or private armed vessels of the United States.(a)(a) Act of Feb. 3, 1813, chap. 22. Act of March 3, 1817, chap. 60. Act of April 16, 1818, chap. 60. Act of March 3, 1819, chap. 123. Act of April 9, 1824, chap. 34. Act of May 26, 1824, chap. 187. Act of July 4, 1836, chap. 362. Act of March 3, 1837, chap. 40. Act of July 7, 1838, chap. 189. Act of June 19, 1840, chap. 38. Act of August 23, 1842, chap. 191. Act of March 3, 1843, chap. 102. Act of April 30, 1844, chap. 13.
+provide for leasing certain lands reserved for the support of schools in the Mississippi territory.
 
-March 4, 1814.
+Jan. 9, 1815.
 
-Regulations concerning pensions to persons on board private armed vessels.
+County courts authorized to appoint agents for leasing of the sections of land for the use of schools.
 
-That if any officer, seaman or marine serving on board of any private armed ship or vessel bearing a commission of letter of marque, shall die, or shall have died since the eighteenth day of June, in the year of our Lord one thousand eight hundred and twelve, by reason of a wound received in the line of his duty, leaving a widow, or if no widow, a child or children under sixteen years of age, such widow, or if no widow, such child or children shall be placed on the pension list by the Secretary of the Navy, who shall allow to such widow, child or children, half the monthly pension to which the rank of the deceased would have entitled him for the highest rate of disability, under “An act regulating pensions to persons on boardAct of Feb. 13, 1813, ch. 22. private armed ships which allowance shall continue for the term of five years; but in case of the death or intermarriage of such widow before the expiration of the term of five years, the half-pay for the remainder of the term shall go to the child or children of the deceased: Provided,Proviso. That the half-pay shall cease on the death of such child or children. And the several pensions hereby directed shall be paid by direction of the Secretary of the Navy out of the fund provided by the seventeenth section of an act, entitled “An act concerning letters ofAct of June 26, 1812, ch. 107.Widows and children of seamen serving in the public vessels of the U. States provided for. marque, prizes and prize goods,” and from no other.
+That the county court in each county in the Mississippi territory shall be, and is hereby authorized to appoint a number of agents, not exceeding five, who shall have power to let out on lease for the purpose of improving the same, the sections of land reserved by Congress for the support of schools, lying within the county for which the agents respectively are appointed, or to let them out at an annual rent, as they shall judge proper; and it shall be the duty of the said agents, under the direction of the county courts respectively, to apply with impartiality the proceeds arising from the rentsThe proceeds to be applied to this purpose. of each section as aforesaid, to the purpose of education, and to no other use whatsoever, within the particular township of six miles square, or fractional township wherein such section is situated, in such manner, that all the citizens residing therein may partake of the benefit thereof, according to the true intent of the reservation made by Congress.
 
-Act of Feb. 13, 1813, ch. 22.
+The proceeds to be applied to this purpose.
+
+And be it further enacted, That for the purpose of formingSections may be divided into convenient farms.Lessees to be bound not to commit waste. the aforesaid sections into convenient farms, the said agents shall have power to lay off the same into lots of not less than one hundred and six acres, nor more than three hundred and twenty acres, except in case of fractional sections; and in every case, whether of leases for the improvement of the lots, or for an annual rent, the lessee shall be bound in a suitable penalty not to commit waste on the premises by destroying of timber or removing of stone, or any other injury to the lands whatever.
+
+Sections may be divided into convenient farms.
+
+Lessees to be bound not to commit waste.
+
+And be it further enacted, That the said agents shall have fullTrespassers may be removed by agents, who are authorized to inquire into waste, &c. power within their respective counties, when and so often as they think proper, by legal process, to remove any person or persons from the possession of any of the aforesaid reserved sections, when such person or persons have not taken a lease, and refuse or neglect to take the same; and it shall, moreover, be the duty of the said agents to inspect and inquire into any waste or trespass committed on any of the reserved sections aforesaid, by cutting and carrying off timber or stone, or any 164 THIRTEENTH CONGRESS. Sess. III. Ch. 21. 1815. other damage that may be done to the same, whether by persons residing thereon or others; and the said agents are hereby authorized, when waste or trespass shall be committed, to proceed against the person or persons committing the same, according to the laws in such case made and provided; and actions in the cases aforesaid shall be sustained by the agents, and the damages recovered shall be one half to the use of such agents, and the other half to be applied to the same purpose as the proceeds of rents from the land on which the damage was sustained.
+
+Trespassers may be removed by agents, who are authorized to inquire into waste, &c.
+
+Fees to agents for leases.
+
+And be it further enacted, That for each lease executed by the agents, they shall be entitled to receive the sum of two dollars, to be paid by the lessees respectively.
+
+Limitation of leases.
+
+And be it further enacted, That every lease which may be granted in virtue of this act, shall be limited to the period of the termination of the territorial form of government, in the said territory; and shall cease to have any force or effect after the first day of January next Proviso.succeeding the establishment of a state government therein: Provided, That outstanding rents may be collected, and damages for waste or trespass may be recovered in the same manner as if the leases had continued in full force.
 
 Proviso.
 
-Act of June 26, 1812, ch. 107.
-
-Widows and children of seamen serving in the public vessels of the U. States provided for.
-
-And be it further enacted, That if any seaman or marine belonging to the navy of the United States shall die, or if any officer, seaman or marine belonging to the navy of the United States, shall have died, since the eighteenth day of June, in the year of our Lord one thousand eight hundred and twelve, by reason of a wound received in the line of his duty, leaving a widow, or if no widow, a child or children 104 THIRTEENTH CONGRESS. Sess. II. Ch. 21, 25. 1814. under sixteen years of age, such widow, or if no widow, such child or children shall be entitled to receive half the monthly pay to which the deceased was entitled at the time of his death, which allowance shall continue for the term of five years; but in case of the death or intermarriage of such widow before the expiration of the said term of five years, the half-pay for the remainder of the term shall go to the child or Proviso.children of the deceased: Provided, That such half-pay shall cease on the death of such child or children. And the money required for this purpose shall be paid out of the navy pension fund under the direction of the commissioners of that fund.
-
-Proviso.
-
-Approved, March 4, 1814.
+Approved, January 9, 1815.
