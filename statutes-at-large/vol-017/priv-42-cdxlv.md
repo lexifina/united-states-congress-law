@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Thomas Allen.
+to remove Disabilities imposed by the fourteenth Amendment of the Constitution of the United States from Robert M T. Hunter of Virginia
 
-June 10, 1872.
+March 3, 1873.
 
-That the Secretary of the TreasuryPayment to Thomas Allen. be, and he is hereby, directed, out of any money in the treasury not otherwise appropriated, to pay to Thomas Allen the sum of twenty-seven thousand seven hundred and thirty dollars and three cents, in full compensation for printing twenty thousand copies of the Compendium of the Sixth Census of the United States, and furnishing the materials therefor, by order of the Secretary of State.
+That all disabilities imposed by the third section of the Disabilities removed from Robert M. T. Hunter.fourteenth amendment of the Constitution of the United States be, and the same are hereby, removed from Robert M. T. Hunter, of Virginia.
 
-Payment to Thomas Allen.
+Disabilities removed from Robert M. T. Hunter.
 
-Approved, June 10, 1872.
+Approved, March 3, 1873.
