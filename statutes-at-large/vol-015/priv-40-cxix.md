@@ -1,13 +1,11 @@
 ## An Act
 
-for the Relief of the Widow and Children of Colonel James A. Mulligan, deceased.
+for the Relief of Edwin B. Hoag.
 
-July 3, 1868.
+March 1, 1869.
 
-Preamble.
+Payment to Edwin B. Hoag.
 
-That the Secretary of thePayment to Marian Mulligan, widow of Colonel James A. Mulligan. Treasury be, and is hereby, directed to pay to Marian Mulligan, widow of said Colonel James A. Mulligan, the sum of five thousand dollars, to be paid out of the money appropriated for the pay of the army.
+That the Postmaster-General be, and he is hereby, authorized to pay to said Edwin B. Hoag, in addition to what he is now receiving, such sum or sums as shall make the payment for carrying the mails on route number eleven thousand four hundred and ninety-four equal to the sum of three hundred and ninety-six dollars per annum for all the time he has or shall convey said mails on said route under the existing contract.
 
-Payment to Marian Mulligan, widow of Colonel James A. Mulligan.
-
-Approved, July 3, 1868.
+Approved, March 1, 1869.
