@@ -1,111 +1,1173 @@
 ## An Act
 
-to further the Administration of Justice.
+to establish certain Post-roads
 
-June 1, 1872.
+March 3, 1873.
 
-That whenever, in any suit orIn proceedings in circuit courts of the United States, when the judges differ, the opinion of the presiding justice or judge to prevail. proceeding in a circuit court of the United States, being held by a justice of the Supreme Court and the circuit judge or a district judge, or by the circuit judge and a district judge, there shall occur any difference of opinion between the judges as to any matter or thing to be decided, ruled, or ordered by the court, the opinion of the presiding justice or the presiding judge shall prevail, and be considered the opinion of the court for the time being; but when a final judgment, decree, or order in such suit or proceeding shall be entered, if said judges shall certify, as it shall be their duty toUpon certificate of difference of opinion, &c., either party may remove the case to the Supreme Court.1802, ch. 31.Vol. ii. p. 106. do if such be the fact, that they differed in opinion as to any question which, under the act of Congress of April twenty-ninth, eighteen hundred and two, might have been reviewed by the Supreme Court on certificate of difference of opinion, then either party may remove said final judgment, decree, or order to the Supreme Court, on writ of error or appeal, according to the nature of the case, and subject to the provisions of law applicable to other writs of error or appeals in regard to bail and supersedeas.
+See Ante, pp. 17, 25, 30, 100, 382, 415, 586.
 
-In proceedings in circuit courts of the United States, when the judges differ, the opinion of the presiding justice or judge to prevail.
+Post-roads established in
 
-Upon certificate of difference of opinion, &c., either party may remove the case to the Supreme Court.
+## ALABAMA,
 
-1802, ch. 31.
+Alabama.
 
-Vol. ii. p. 106.
+From East Mill via Delta to Oxford,
 
-That no judgment, decree, or order of a circuit or district courtWrits of error, &c., to Supreme Court to be sued out within two years after, &c.; of the United States, in any civil action at law or in equity, rendered after this act shall take effect, shall be reviewed by the Supreme Court of the United States, on writ of error or appeal, unless the writ of error be sued out, or the appeal be taken, within two years after the entry of such judgment, decree, or order; and no judgment, decree, or order of a district court, rendered after this act shall take effect shall be reviewed by a circuit courtto circuit court within one year, &c. of the United States upon like process or appeal, unless the process be sued out, or the appeal be taken, within one year after the entry of the judgment, decree, or order sought to be reviewed: Provided, That where a party entitledPersons under disability. to prosecute a writ of error or to take an appeal is an infant, or non compos mentis, or imprisoned, such writ of error may be prosecuted, or197FORTY-SECOND CONGRESS. Sess. II. Ch. 255. 1872. such appeal may be taken, within the periods above designated after the entry of the judgment, decree, or order, exclusive of the term of such disability. The appellate court may affirm, modify, or reverse the judgment,Power of the appellate court on writs of error, &c. decree, or order brought before it for review, or may direct such judgment, decree, or order to be rendered, or such further proceedings to be had by the inferior court as the justice of the case may require.
+From Lamar to Highshoals,
 
-Writs of error, &c., to Supreme Court to be sued out within two years after, &c.;
+From Ashville to Mumford,
 
-to circuit court within one year, &c.
+From Warren Station via Hulsey’s Stand, Pinhook, and Democrat, to Jasper.
 
-Persons under disability.
+From Pride’s Station to Woodland,
 
-Power of the appellate court on writs of error, &c.
+From Burleson to Detroit,
 
-That the Supreme Court may at any time in its discretion, andWrits of error may be amended in matters of form, if, &c. upon such terms as it may deem just, and where the defect has not injured and the amendment will not prejudice the defendant in error, allow an amendment of a writ of error, when there is a mistake in the teste of the writ, or a seal to the writ is wanting, or when the writ is made returnable on a day other than the day of the commencement of the term next ensuing the issue of the writ, or when the statement of the title of the action or parties thereto in the writ is defective, if the defect can be remedied by reference to the accompanying record, and in all other particulars of form where the defect has not prejudiced, and the amendment will not injure, the defendant in error; and the circuit and district courts of the United States shall possess the like power of amendment of all process returnable to or before them.
+From Tuscumbia to Spring Creek,
 
-Writs of error may be amended in matters of form, if, &c.
+From Waterloo to Eastport, Mississippi,
 
-That a bill of exceptions hereafter allowed in any cause shallBills of exceptions, how may be authenticated. be deemed sufficiently authenticated if signed by the judge of the court in which the cause was tried, or by the presiding judge thereof, if more than one judge sat on the trial of the cause, without any seal of court or judge being annexed thereto; and all process issued from the courts ofProcess when to bear teste. the United States shall bear teste from the day of such issue.
+From Bayou Labahe to Grand Bay,
 
-Bills of exceptions, how may be authenticated.
+From Centreville via Tionus to Brierfield,
 
-Process when to bear teste.
+From Highshoals to Roanoke
 
-That the practice, pleadings, and forms and modes of proceedingPractice, pleadings, &c., except in equity, &c., in United States courts to conform to those of State court. in other than equity and admiralty causes in the circuit and district courts of the United States shall conform, as near as may be, to the practice, pleadings, and forms and modes of proceeding existing at the time in like causes in the courts of record of the State within which such circuit or district courts are held, any rule of court to the contrary notwithstanding: Provided, however, That nothing herein contained shall alter the rules of evidenceRules of evidence not altered. under the laws of the United States, and as practiced in the courts thereof.
+From Pintlola to Letohatchee,
 
-Practice, pleadings, &c., except in equity, &c., in United States courts to conform to those of State court.
+From Saville to Nicholasville,
 
-Rules of evidence not altered.
+From Shelby Iron Works to Columbiana,
 
-That in common-law causes in the circuit and district courts ofIn common-law causes plaintiffs to have the remedies by attachment, provided by State laws in like cases. the United States the plaintiff shall be entitled to similar remedies, by attachment or other process against the property of the defendant, which are now provided for by the laws of the State in which such court is held, applicable to the courts of such State; and such circuit or district courts may, from time to time, by general rules, adopt such State laws as may be in force in the State in relation to attachments and other process; and the party recovering judgment in such cause shall be entitled to similar remedies upon the same, by execution or otherwise, to reach the property of the judgment debtor, as are now provided by the laws of the State within which said circuitSuch laws to be adopted as rules.Preliminary proofs, &c. or district courts shall be held in like causes, or which shall be adopted by rules as aforesaid: Provided, That similar preliminary affidavits or proofs, and similar security as required by such laws, shall be first furnished by the party seeking such attachment or other remedy.
+From Shoal Ford to Madison Station,
 
-In common-law causes plaintiffs to have the remedies by attachment, provided by State laws in like cases.
+From Thatcher’s Creek to Blount Springs,
 
-Such laws to be adopted as rules.
+FromPost-roads established in Union to Clinton,
 
-Preliminary proofs, &c.
+Post-roads established in
 
-That whenever notice is given of a motion for an injunction outInjunctions. of a circuit or district court of the United States, the court or judge thereof may, if there appear to be danger of irreparable injury from delay, grant an order restraining the act sought to be enjoined until the decision upon the motion. Such order may be granted with or without security, in the discretion of the court or judge: Provided, That no justice of the SupremeJustices of the Supreme Court not to grant injunctions, except, &c. Court shall hear or allow any application for an injunction or restraining order, except within the circuit to which he is allotted, and in causes pending in the circuit to which he is allotted, or in such causes at such place outside of the circuit as the parties may in writing stipulate, except in causes198 where such application cannot be heard by the circuit judge of the circuit, or the district judge of the district.
+FromAlabama; Walnut Hill via Rultown, to Nolasulga,
 
-Injunctions.
+Alabama;
 
-Justices of the Supreme Court not to grant injunctions, except, &c.
+From Gainesville via Warsaw to Pickensville,
 
-That no indictment found and presented by a grand jury in anyIndictments, &c., not to be affected by defects in matters of form only. district or circuit or other court of the United States shall be deemed insufficient, nor shall the trial, judgment, or other proceeding thereon be affected by reason of any defect or imperfection in matter of form only, which shall not tend to the prejudice of the defendant.
+## ARIZONA,
 
-Indictments, &c., not to be affected by defects in matters of form only.
+Arizona,
 
-That in all criminal causes the defendant may be found guiltyIn criminal causes defendants may be found guilty of what offences. of any offence the commission of which is necessarily included in that with which he is charged in the indictment, or may be found guilty of an attempt to commit the offence so charged: Provided, That such attempt be itself a separate offence.
+From Corbet to Saint George, in Utah,
 
-In criminal causes defendants may be found guilty of what offences.
+## ARKANSAS,
 
-That on an indictment against several, if the jury cannot agreeWhere there are several defendants the jury may agree upon a verdict as to some, &c. upon a verdict as to all, they may render a verdict as to those in regard to whom they do agree, on which a judgment shall be entered accordingly; and the cause as to the other defendants may be tried by another jury.
+Arkansas;
 
-Where there are several defendants the jury may agree upon a verdict as to some, &c.
+From Clarksville to Mount Judah,
 
-That any party or person desiring to have any judgment,Another trial for the others.Security on writs of error, &c., to be given within sixty days, or afterward by permission. decree, or order of any district or circuit court reviewed on writ of error or appeal, and to stay proceedings thereon during the pendency of such writ of error or appeal, may give the security required by law therefor within sixty days after the rendition of such judgment, decree, or order, or afterward with the permission of a justice or judge of the said appellate court.
+From Lyman via Galla Rock, to Danville
 
-Another trial for the others.
+From Dardanelle via PettitJean and Rover, to Mount Ida,
 
-Security on writs of error, &c., to be given within sixty days, or afterward by permission.
+From Hick’s Station to Pine Bluff,
 
-That in all criminal or penal causes in which judgment orIn criminal, &c., cases, judgments for fines, &c., may be enforced by execution as in civil cases.Proviso. sentence has been or shall be rendered, imposing the payment of a fine or penalty, whether alone or with any other kind of punishment, the said judgment, so far as the fine or penalty is concerned, may be enforced by execution against the property of the defendant in like manner as judgments in civil cases are enforced: Provided, That where the judgment directs that the defendant shall be imprisoned until the fine or penalty imposed is paid, the issue of execution on the judgment shall not operate to discharge the defendant from imprisonment until the amount of the judgment is collected or otherwise paid.
+From Harrisburg to Jacksonport
 
-In criminal, &c., cases, judgments for fines, &c., may be enforced by execution as in civil cases.
+From Pittsburg to Jacksonport,
 
-Proviso.
+From Carrollton to Burlington
 
-That when in any suit in equity, commenced in any court ofIn equity suits to enforce claims upon property in the district, if there is any absent defendant court may order him to appear, &c. the United States, to enforce any legal or equitable lien or claim against real or personal property within the district where such suit is brought, one or more of the defendants therein shall not be an inhabitant of or found within the said district, or shall not voluntarily appear thereto, it shall be lawful for the court to make an order directing such absent defendant to appear, plead, answer, or demur to the complainant’s bill at a certain day therein to be designated, which order shall be served on such absent defendant, if practicable, wherever found, or where such personal service is not practicable, such order shall be published in such manner as the court shall direct; and in case such absent defendant shall not appear,Orders, how served.Court to have jurisdiction if, &c. plead, answer, or demur within the time so limited, or within some further time, to be allowed by the court in its discretion, and upon proof of the service of publication of said order, and of the performance of the directions contained in the same, it shall be lawful for the court to entertain jurisdiction, and proceed to the hearing and adjudication of such suit in the same manner as if such absent defendant had been served with processProperty within the district only affected. within the said district, but said adjudication shall, as regards such absent defendant without appearance, affect his property within such district only.
+From Duvall’s Bluff via De Sauk and West Point to Kensett.
 
-In equity suits to enforce claims upon property in the district, if there is any absent defendant court may order him to appear, &c.
+## CALIFORNIA,
 
-Orders, how served.
+California;
 
-Court to have jurisdiction if, &c.
+From Sacramento City via Union House, Franklin, Richland, and Onisto, to Walnut Grove,
 
-Property within the district only affected.
+From Berendo Station via Buchanan to Fresno Flats,
 
-That when a poor convict, sentenced by any court of thePoor convicts sentenced to pay fine and costs, and imprisoned for thirty days for non-payment may be discharged. United States to be imprisoned and pay a fine, or fine and cost, or to pay a fine, or fine and cost, has been confined in prison thirty days, solely for the non-payment of such fine, or fine and cost, such convict may make application in writing to any commissioner of the United States court in the district where he is imprisoned, setting forth his inability to pay such199FORTY-SECOND CONGRESS. Sess. II. Ch. 255, 256. 1872. fine, or fine and cost, and after notice to the district attorney of the UnitedDischarge of poor convicts. States who may appear, offer evidence, and be heard, the commissioner shall proceed to hear and determine the matter; and if on examination it shall appear to him that such convict is unable to pay such fine, or fine and cost, and that he has not any property exceeding twenty dollars in value, except such as is by law exempt from being taken on execution for debt, the commissioner shall administer to him the following oath: “I doProceedings. solemnly swear that I have not any property, real or personal, to the amount of twenty dollars, except such as is by law exempt from being taken on civil precept for debt by the laws of (state where oath is administered); and that I have no property in any way conveyed or concealed, or in any way disposed of, for my future use or benefit. So help me God.” And thereupon such convict shall be discharged, the commissioner giving to the jailer or keeper of the jail a certificate setting forth the facts.
+From Jones via Happy Camp, to Oreleans Bar,
 
-Poor convicts sentenced to pay fine and costs, and imprisoned for thirty days for non-payment may be discharged.
+From Bakersfield to Tehaehape,
 
-Discharge of poor convicts.
+From Bishop Creek to Round Valley
 
-Proceedings.
+From Benton via Columbus, to Wadsworth, Nevada,
 
-That if at any time after such discharge of such convict itIf the convict swears falsely, he may be punished for perjury.1825, ch. 65, § 13.Vol. iv. p. 118. shall be made to appear that in taking the aforesaid oath he swore falsely, he may be indicted, convicted, and punished for perjury, and be liable to the penalties prescribed in section thirteen of an act entitled “An act more effectually to provide for the punishment of certain crimes against the United States, and for other purposes,” approved March third, A. D. eighteen hundred and twenty-five.
+From Lida Valley via Palmetto and Fish Lake, to Columbus, Nevada,
 
-If the convict swears falsely, he may be punished for perjury.
+From Bodie to Aurora,
 
-1825, ch. 65, § 13.
+From Colusa via Bartlett Springs and Upper Lake to Ukiah,
 
-Vol. iv. p. 118.
+From Tehama to Famington,
 
-That the fees of the commissioner for the examination andFees of commissioners. certificate provided for in this act shall be five dollars per day for every day that he shall be engaged in such examination.
+From Greenville to Plattsville
 
-Fees of commissioners.
+From Fresno to Centreville, King’s River,
 
-Approved, June 1, 1872.
+From Paso Roble’s Springs via Josephine, to Cambria,
+
+From Redwood City via Searsville and La Honda Junction, to Pescadero,
+
+From Hollister to San Juan,
+
+From Wilmington to Anaheim,
+
+From Los Angelos to Head of San Gabriel Canyon,
+
+From Gilroy to Hot Springs,
+
+From Orrville via Gridley to Princeton,
+
+## CONNECTICUT,
+
+Connecticut;
+
+From West Killingly via South Killingly, North Sterling and Foster Centre, to South Foster,
+
+From Stamford to Long Ridge
+
+From Greenwich via Stanwich to Banksville,
+
+## COLORADO,
+
+Colorado.
+
+From Fort Garland to Del Norte,
+
+From Box Elder to Running Creek,
+
+From Canyon City via Texas Creek and Pleasant Valley, to South Arkansas,
+
+From State Line via Lyon to Pueblo,
+
+## DAKOTA,
+
+Post-roads established in
+
+Dakota;
+
+From Waverly via Prairie Home, to Bennett Station,
+
+From Yankton via Banzill Mills, in Nebraska, to Frenchtown, in Nebraska,
+
+From North Niobrarah, to Mineral Springs,
+
+From Springfield to Niobrarah,
+
+From Yankton via Bohemian Settlement to Springfield,
+
+From Vermillion via Clay Creek and Turkey Creek to Milltown,
+
+From Greenwood Agency via Mill town to Flandreau,
+
+From Fort Sully via Mill town and Finlay to Beloit,
+
+From Elk Point via Spink, Prairie, Union Creek, and Walled Lake, to Medary,
+
+From Dell City via Chain Lakes, Finlay, Swan Lake, and Lincoln, to Saint James, Nebraska,
+
+From Yankton via Ziskov, Tabor and Cooley, to Springfield,
+
+From Canton via Glenwood to Liberty,
+
+## GEORGIA,
+
+Georgia;
+
+From Gainesville via Ethel and Wahoo, to Dahlonega,
+
+From Social Circle via Newborn to Monticello,
+
+## IOWA,
+
+Iowa;
+
+From Richland via Talleyrand to Keota,
+
+From Trenton, via Merrimac and German ville, to Brighton,
+
+From Quincy via Van Dyke to Cass,
+
+From Prairie City to Colfax
+
+From Greeley via Saint Petersburg to Colesburg.
+
+## INDIANA,
+
+Indiana;
+
+From Leavenworth to John W. Rendle’s Store,
+
+From Hazleton to Alendale,
+
+From Leopold to Reno,
+
+From Freedom via Newark, to Saulsbury
+
+From Greencastle via Mount Meridian and Belle Union, to Eminence
+
+From Williamsport via Free Hall, Walnut Grove Post-office, and Jordan, to Rossville, Illinois,
+
+From Troy via Tell City to Carmelton
+
+## ILLINOIS,
+
+Illinois;
+
+From Hanover via Derinda Centre to Savanna,
+
+From Weston via Wood’s Farm, Ellsworth, and Padua, to Le Roy,
+
+From Hanover to Derinda.
+
+## KANSAS,
+
+Kansas.
+
+From Cawker City via Jewell Centre, White Rock, and Great Bend, to Meridian, Nebraska,
+
+From Republican City via Fairview and Princeville, to Concordia,
+
+From Republican City to Newton Centre,
+
+From Kirwin via Philipsburgh and Granite Bluff, to Melrose in Nebraska,
+
+From Sargent to Pueblo, Colorado Territory,
+
+From Oxford via South Haven, to Caidwell,Post-mad a establisbed inKansas
+
+Post-mad a establisbed in
+
+Kansas
+
+From Logan via Norton to Republican City,
+
+From Augusta via Pollcreek and Nitiescah, to Oxford,
+
+From Ottawa via Centropolis to Topeka,
+
+From Cawker City via Kirwin and Deer Creek, to Fort Kearney,
+
+From Cawker City via Jewell City, Bellville, and Fairbury, to Beatrice
+
+From Peru to Elgin,
+
+From Centropolis to Marion
+
+From Jewell City via Smith Centre to Philipsburgh,
+
+From Wellington via South Haven, to Caldwell,
+
+From Burr Oak via White Mounds, Oakland, and Athens, to Cawker City,
+
+From Cawker City via Porter’s Ranch, Covington and Norton Centre to Mendota,
+
+From Cedron to Pittsburg,
+
+From Rossville via Maple Hill and Newburg to Alma,
+
+From Alma via Cobb and Exonville, to Council Grove
+
+From Alma via Grimm, Moss Springs, Weston and Kent, to Junction City,
+
+From Deeversville to Norton Centre,
+
+From Park’s Fort via Graham Centre and Irwin Mounds, to Norton Centre,
+
+From Hays City, via Stockton, Phillippi, and Plulipsburg, to Republican City,
+
+From Truesdall via Philipsburg and Granite Bluff, to Oxford
+
+From Augusta to Oxford,
+
+From Marion Centre to Peabody,
+
+From Russell Station via Monticello Stockton and Deeversville, to Norton Centre,
+
+From Cawker City via Ionia, Jewell Centre, and White Rock, to Hebron, in Nebraska,
+
+From Eureka via Christiana and Lapland to Matfield Green,
+
+From Deeversville to Graham,
+
+From Minneapolis via Alianthus, Milo, and Blue Hill to Pittsburg.
+
+From Winfield via Oxford, to Wellington,
+
+From Columbus via Lostine, to Checo,
+
+From Girard via Mulbury Grove, to Arcadia,
+
+From Girard via Hopefield, Iowa City, and Stevenson, to Midway,
+
+From Oswego via Ripon and Dora, to Parker,
+
+From Otter Lake, via Johnson, to Belle Garde,
+
+From Pleasanton via Mound City and Wall Street to Garnett,
+
+From Peru via Mount Vernon, to Grafton
+
+From Kirwin via Philipsburg, Almena, and Norton, to Billings ville,
+
+From Russell via West Paradise, Cedarville, Covington, and Cora, to Red Cloud,
+
+From Wichita to Clear-Water,
+
+From Oxford via Rematito, to Arkansas City,
+
+From Solomon City via Poheta to Pliny,
+
+From Salina via Black Warior, and Farland to Hutchinson
+
+From Brookville to Colmar,
+
+From Salina via Pliny, Empire, and Springvalley to Newton,
+
+From Arkansas City via Guelph, South Haven and Alton, to Caldwell,
+
+From Waterville and Peach Grove, to Lima,
+
+From Eureka via Northward, to Western Park,
+
+From Linden via Olivet, Kedron, and Martindale to Burlington,
+
+From Elk Falls via Boston, and Cloverdale to Cedarvale,
+
+From Bosland via East Wolf, Pittsburg, and Waconda, to Cawker City,
+
+From Elk City via Colfax, Farmersburg, and Fulda to Cedarvale,Post-roads established inKansas.
+
+Post-roads established in
+
+Kansas.
+
+From White Mound via Oakland and Ionca, to to Athens
+
+From Bosland via Sylvan Grove and Vesper, to Pollersburg,
+
+From Timber Hill to Parsons,
+
+From Youngstown to Florence,
+
+From Alma via Newberry and Plowboy, to Silver Lake,
+
+From Alma via Moss Springs and Rebekah to Parkersville,
+
+From Floral via New Salem, to Cabin Valley,
+
+From Cottonwood Falls via Fox Creek, Woodhull, Hymer, Diamond Springs, Far West, and Leland to Skiddy,
+
+From Holden via Clarion, Pendell, and Smithfield, to Augusta,
+
+From Clay Centre via Powellsburg and Alert to Randolph,
+
+From Abiline via Holland, Newberne, Hope, and Dillon, to Carlton,
+
+From Clay Centre via Exeter Athelstane, New Grant and Gutherie, to Abiline,
+
+From Bluffton via Mulberry to Brookville,
+
+From Rockford to Mannaton,
+
+From Oskaloosa via Woodstock, Prairie View and Chester to Lawrence,
+
+From Jarbella to Hoge,
+
+From Sumner to Wellington,
+
+From Big Bend via Elma Albion and Joy Creek to Steele City,
+
+From Shawnee Mission to Rosedale,
+
+From Lawrence, via Holling, Marion, Michigan Valley and LaMount Hill to Lyndon,
+
+From Britton to Douglas,
+
+From Mount Cenis to Chapman’s Creek,
+
+From Valley Centre via Park City, to Eldridge,
+
+From Ellsworth, via Brookdale and New Cincinnati, to Peace.
+
+From Atchison, via Mount Pleasant and Millwood to Easton.
+
+From Canola to Greenfield.
+
+From Casca to Greenfield.
+
+From Emerald to Mineral Point
+
+From Toutsville to Hillsdale.
+
+From Fort Larned to Larned.
+
+From Monticello to Olathe.
+
+From Kennekuk, via Lancaster, to Farmington.
+
+From Strawn, via Ottumwa to Lebo Creek.
+
+From Lodiana to Brookdale.
+
+From Cedron to Freewill.
+
+From Seapo, via Shirely and Meredith, to Lamar.
+
+From Burlington to Madison.
+
+From Topeka, via Auburn, to Alma.
+
+From Auburn, via Dover and Grant, to Newburg.
+
+From Great Bend to Medicine Lodge.
+
+From Raymond, via Sherman, to Caldwell.
+
+From Raymond, via Rattle Snake Valley, to Simarone Salt Mines
+
+From Hutchinson, via Crow Creek Valley, Breakdale, and Plumb Creek, to Ellsworth.
+
+From Russell, via Cornell’s Ranch, Harvey’s Ranch, Greeley City, Osborne City, Tilden, Gaylord, Cedarville, South Centre, to Lowell, Nebraska.
+
+From Gaylord, via Joy’s Store, to Osborne City.
+
+From Russell, via Landon’s Ranch and Blood Creek, to Great Bend.
+
+From Ellis, via county seats of Phillips and Norton counties.
+
+From Osage Mission, via Girard, to Carthage.
+
+From Wichita to Medicine Lodge.
+
+## KENTUCKY.
+
+Port-roads established in
+
+Kentucky;
+
+From Rucker’s Station, via Brown’s Landing to Smithland.
+
+From Carrollton to Worthville.
+
+From Walton to Beaver Lick.
+
+From Smithland Station to Smithland.
+
+From Elizaville Station to Flemingsburg.
+
+From Mayfield, via Bacchus Mills and Kirksey, to Waidsboro.
+
+From Benton, via Briensburg and Cabrest to Smithland.
+
+From Murray, via Harrisburg, to Boydsville.
+
+From Stanford to Liberty.
+
+From Paducah, via Barlow City, to Cairo, in Illinois.
+
+From Princeton, via Wallonia, to Cadiz.
+
+From Munfordville, via Wild Cat Mills and Reams Chapel, to Dickey’s Mills.
+
+From Big Clifty Station, via Hudsonville, to Constantine.
+
+From Sparta Station to Owenton
+
+From Beattyville to Jackson.
+
+From Union Star to Moolville.
+
+## LOUISIANA.
+
+Louisiana;
+
+From Bayou Goula to Port Barre.
+
+From Shreveport to Mooringsport.
+
+From Shreveport to Gravel Point.
+
+From Pleasant Hill to Manny.
+
+From Manny, via Leesville, to Lake Charles.
+
+From Raceland, via Lockport and Valjous, to Orange City.
+
+From Homer, via Sumerfield, Scottsville and Spearsville, to Hills-borough, in Arkansas.
+
+From Columbia, via Whitehead’s Bridge and McKnight’s Mill, to Alexandria
+
+From Arcadia, via Liberty Hall, to Pine Ridge.
+
+From Alexandria to Hickory Flat.
+
+From Rigolett’s Bridge to Lima.
+
+From Monroe, via Redmouth and Winnsboro, to St. Joseph.
+
+From Winnsboro, via Burnt Prairie and Stuart’s Landing to Harrisonburg.
+
+From Cloutierville to Montgomery.
+
+From Cloutierville to Kile’s Mills.
+
+From Cotile to Sullivan’s Landing.
+
+From Columbia, by way of Centreville to Funnaloova.
+
+## MISSISSIPPI.
+
+Mississippi;
+
+From Beauregard, via Westville and Raleigh, to Garlandsville.
+
+From Westville, via Hebron, to Monticello.
+
+From Morion to Polkville.
+
+From Raleigh, via Taylorsville, Knight’s Mill, Midway and Erato, to Shubuta.
+
+From Nesbitt’s, via Pleasant Hill, to Lewisburg.
+
+From Bankston to Lagrange.
+
+From Nesbitt’s via Mitchell’s Store, Eudora, Pratt’s Mills and Arkabutla to Hudson’s.
+
+## MISSOURI.
+
+Missouri.
+
+From St. Arbertson, via Bluffton and Portland, to Rhineland.
+
+From Spickardsville, via Buttsville, to Modena.
+
+From Platte City to Parkville.Post-roads established inMissouri;
+
+Post-roads established in
+
+Missouri;
+
+From Mill Grove to Modena.
+
+From Warrenton, via Hopewell, Holstein, and Pinkney, to Warrenton.
+
+From Kansas City, via Barry, Smithville and Carpenter’s Store, to Grayson.
+
+From Marshall to Glasgow.
+
+From Princeton to Newtown.
+
+From Golden City to Avilla.
+
+From Neosho, via Thurman, to Joplin.
+
+From Arno, via A va, to Hartville.
+
+From Green Ridge, via Burnett Station, to Cornelia.
+
+From Linn Creek to Richland.
+
+From Lawson to Kingston.
+
+From Osceola, via Roscoe, to Schell City.
+
+From Gencoe, via Pond and Orrville, to Bonhomme.
+
+From Canton, via Marysville, to Athens.
+
+From Gates to Elk Mills
+
+From Buffalo to Fairgrove
+
+From Golden City to Chambersville.
+
+From Richland, via Bellefonte, to St. Anna.
+
+From Mirable, via Lisbouville, to Lawson.
+
+From Wintersville, via Mierton, Half Rock, and Middlebury to Spicardsville.
+
+## MASSACHUSETTS.
+
+Massachusetts;
+
+From Reheboth to East Providence, in Rhode Island.
+
+From Chihnark to Gay Head.
+
+From Bethel Depot to Warwick.
+
+## MARYLAND.
+
+Maryland;
+
+From Sykesville to Freedom.
+
+From Burtonsville to Sligo.
+
+From Towsontown to Mount Pleasant or Fairview.
+
+From Warren to Sweet Air.
+
+## MAINE.
+
+Maine;
+
+From South China, via Weeks Mills and Togas Military Asylum, to Augusta.
+
+From Waldoborough to Jefferson.
+
+From Damariscotta to Jefferson and East Jefferson and West Jefferson.
+
+From Union to Appleton.
+
+From Danforth to Forest City.
+
+From Columbia Falls to Columbia.
+
+From North Milford to Greenfield.
+
+From Presque Isle to Washburn.
+
+From East Blue Hill to Surray.
+
+## MINNESOTA.
+
+Minnesota.
+
+From Yellow Medicine to Lac Qui Parle, (on the old Government route.)
+
+From Leech Lake to Red Lake.
+
+From Glenwood, via Blue Mound, to Hancock.
+
+From Lake Sigel to Lake Beauty.
+
+From Wasioga, via East Claremont and Rice Lake, to Owatowna.
+
+From Marshall, via Minnesota Falls to Granite Falls.Post-roads established inMinnesota;
+
+Post-roads established in
+
+Minnesota;
+
+From Crookston, via Red Lake Agency and North Branch, to Grantsrnrg.
+
+From Lac Qui Parle to Brown’s Valley.
+
+From Detroit to Richfield.
+
+From Lake Chetek to Section twenty-three, Town one hundred and line, Range forty west.
+
+From Kerkhoven, via Buffalo Lake and Rosewood, to Monteviedo.
+
+From Gilchrist, via Skunk Lake and Camp Lake, to Kirkhoven.
+
+From Little Sauk to Spruce Creek.
+
+From Winnebago City to Windom.
+
+From Lexington, via Heidelburg, to St. Huhertus.
+
+From Shakopee, via St. Mary, to St. Benedict Church.
+
+From Stavanger to Section twenty-eight, Town one hundred and foureen, Range forty-five.
+
+## MONTANA.
+
+Montana.
+
+From Boulder Valley, via Jefferson Island, to Harrison.
+
+From Mouth of Cedar to Quartz.
+
+From Blackfoot City to Hortonville.
+
+## MICHIGAN.
+
+Michigan;
+
+From Stanton to St. Louis.
+
+From Stanton to Ferris.
+
+From Sturgis to Fawn River.
+
+From Jeffersonville, via Redfield’s Mills, to Adamsville.
+
+From Calvin to East Calvin.
+
+From Manton to Sherman.
+
+From Shelby to Hesperia.
+
+From Paris to Norway Hall.
+
+## NORTH CAROLINA.
+
+North Carolina.
+
+From Kenansville to Kingston.
+
+From Farmer’s Turnout to Supply.
+
+From Winfall, via Belvidere, to Woodley.
+
+From Shoe Heel, via Montpelier, to Edinboro.
+
+From Plymouth, via RobinsviUe, to Tarboro.
+
+From Shoe Heel to Nichols Depot.
+
+From Shown’s Cross-Roads to Mouth of Elk.
+
+From Cherryville to Ashville.
+
+From Salisbury to Moouesville.
+
+## NEBRASKA.
+
+Nebraska.
+
+From Lowdl to Melrose.
+
+From Milford, via West Mills, to Dorchester.
+
+From Lowell, via Riverton, to Ellsworth.
+
+From Seward, via Westfield to York.
+
+From Juniata, to North Blue and Wells to Red Cloud.
+
+From La Porte to Wisner.
+
+From Harvard to Aurora.
+
+From Alma to Red Willow.
+
+From Alma to Norton Centre.
+
+From Lowell to Alma City.
+
+From St. James to Lincoln.Post-roads established inNebraska;
+
+Post-roads established in
+
+Nebraska;
+
+From Meridian, via Jersey City, Walnut Creek, Ohiowa, Glengary, Empire, to Fairmont.
+
+From Battle Creek, via Clarion, Barry, and Farrall, to Columbus.
+
+From Grand Island, via Donnebrog, St. Paul, and Coksfield, to Springdale.
+
+From Fairmont, via West Blue, McFadden’s, York, Farris, Pleasant Home, and Stromsburg, to Osceola.
+
+From Benton, via Slavonia, Willow Creek, and Newton, to Wantisca.
+
+From Benton to Sand Creek.
+
+From Pleasant Hill, via Tabor, Lucieville, Saxon, Empire, Eden, Bryant, and Elkton, to Red Cloud.
+
+From Fairmount, via Turkey Creek, Eden, and Belle Prairie, to Elm Grove.
+
+From Schuyler, via Morian, and Abington, to Midland.
+
+From Lone Valley, via Valparaiso, Lone Star, Ulysses, and Cottonwood, to Osceola.
+
+From Glendale to Louisville.
+
+From West Point to Brickan.
+
+From Saltillo, via Centreville, Olive Branch, and Baden, to De With
+
+From Riceville to Blue Island.
+
+From Alma City, via Richmond, to Beaver City.
+
+From De Witt, via Swan City, Swanville, Western, Fairview, Danville, and Atlanta, to Glengay.
+
+From Westfield to Orton.
+
+From Norfolk, via Battle Creek, Deer Creek, and Dry Creek, to Oak-dale.
+
+From Norfolk, via Plum Grove, Warren, Spring Valley, Ogden Oak-dale, Gillespie, and Antelope, to Frenchtown.
+
+From Edgar to Liberty Farm.
+
+From Pioneer to Elkton.
+
+From Gilson to Kingston.
+
+From Cottonwood Springs to McPherson.
+
+From Red Cloud, via Wells, North Blue, Gilson, Hastings, Martinsville, and Junctionville, to Grand Island.
+
+From Table Rock, via Pawnee City, Calla, West Branch, and Mission Creek to Otoe Agency.
+
+From Calla, via Tipps Branch, Liberty, Wild Cat, to Blue Springs.
+
+From Ashland, via Sod HiU, Rock Creek, Ceresco, Ash Bluff, Lone
+
+Valley, Wantisca, Urban, Burta Centre, and Ollie, to Summit.
+
+From Douglas, via Elk Horn City, to Lander.
+
+From Columbus, via Lost Creek, William’s Ranch, and Newman’s Grove, to Oak Dale.
+
+## NEW HAMPSHIRE.
+
+New Hampshire;
+
+From Horne’s Mills, in Wakefield, to Milton Mills, in Milton.
+
+From North Sandwich, via South Tamworth, to West Ossipee.
+
+From Centre Assipee to Freedom.
+
+From Marlborough to Unionville.
+
+From Lisbon to Grafton.
+
+From Thetford and Lyme Depot, in East Thetford, to Lyme Centre.
+
+From Ringe to East Ringe.
+
+From Sunapee to George’s Mills.
+
+From Chatham to Stowe, in Maine.
+
+## NEW JERSEY.
+
+New Jersey.
+
+From Milton to Oak Ridge Station.
+
+## NEW YORK.
+
+Post-roads established in
+
+New York;
+
+From Gloversville, via Munsonville, to Batchellersville.
+
+From Gloversville to Pine Lake.
+
+From Gloversville to Broadilbin.
+
+From Coldbrook to Gray.
+
+From Eatonville, via Middleville, to Fairfield
+
+From Glendale to Chase’s Lake.
+
+From Martinsburg, in East Martinsburg, to Watson.
+
+From South Edwards to Fine.
+
+From North East, via Findley’s Lake, to Mina Corners.
+
+From Raymondsville, via Louisville, to Louisville Landing.
+
+From Parish to West Amboy.
+
+From Beaver Brook to Narrowsburg.
+
+From Port Jervis to Greenville.
+
+From Beaver Meadow to North Pharsalia.
+
+## NEVADA.
+
+Nevada;
+
+From Wadsworth to Greenfield.
+
+From Hamilton to Troy.
+
+From Columbus to Troy.
+
+From Columbus to Alida.
+
+## OHIO.
+
+Ohio;
+
+From Logan, via Union Furnace and Starr Post-office, to New Plymouth.
+
+From Cherry Valley to Chardon.
+
+From New Plymouth, via Starr and Union Furnace, to Logan.
+
+From Waverly, via Pee Pee and Morgan, to Cynthiana.
+
+From Waverly, via Sohn’s Corners, to Beaver.
+
+From New ton ville to Brownsville.
+
+## OREGON.
+
+Oregon;
+
+From La Grande, via Summerville, to Wallowah Valley.
+
+From La Grande to Canyon City.
+
+From Nehalim to West Port.
+
+From Nehalim, via Clatskanine, to Oak Point in Washington Territory.
+
+From Portland, via Cedar Mill, West Union, and Glencoe to Greenville.
+
+From Jacksonville, via Central Point, Brownsborough, and Big Butte, to Sam’s Valley.
+
+From Canon City, to Winnennee, in Nevada.
+
+From Uniontown, via Cone, Summerville, and Indian Valley, to Wallowa.
+
+From Wallowa to Lakeville.
+
+From East Portland, via Powell’s Valley and Sandy, to Eagle Point.
+
+## PENNSYLVANIA.
+
+Pennsylvania.
+
+From Forest House to North Wharton
+
+From Eldred ville to Foot of the Plane.
+
+From New Albany, via Hibbard Hill, to New Era.
+
+From Sugar Run to Browntown.
+
+From Clearville, via Fletcher’s Store, to Chaney ville.Post-roads established inPennsylvania;
+
+Post-roads established in
+
+Pennsylvania;
+
+From Sherman and Findley’s Lake to North. East.
+
+From Brady’s Bend to Fairview
+
+From Blairs Corners to Clarion.
+
+## WISCONSIN.
+
+Wisconsin;
+
+From Lodi to Prairie du Sac.
+
+From Alma to Coral Qty
+
+From Bayfield to Ashland
+
+From Ontario, via Enonia, Mt. Tabor, and Tripville, to Union Centre
+
+From El Paso to Menomonia
+
+From River Falls, via New Centreville, to Spring Valley
+
+From Baldwin’s Mills to Ogdensburg.
+
+From Haywards to Danville
+
+From Bailey Harbor to Egg Harbor.
+
+## RHODE ISLAND.
+
+Rhode Island;
+
+From Phœnix, via River Point and Apponany, to East Greenwich.
+
+## SOUTH CAROLINA.
+
+South Carolina;
+
+From Varnville to Nixville
+
+From Bennettsville, via Adamsville and Gibson’s Store, to Laural Hill Depot, in North Carolina.
+
+From White Hall Ferry to Coffin Point, on the island of St. Helena.
+
+From Keowee to New Pickens C. H.
+
+From Beaver Pond, via Bull Swamp and Wolf’s Store, Andrew Chappell P. O., to St. Matthews, on S. C. R. R.
+
+## TENNESSEE,
+
+Tennessee;
+
+From Gorman’s Depot, via Birdsville and Richardson Cove, to Hawksville.
+
+From Centreville to Joy Mills.
+
+From Mulberry Gap, via Lone Branch, to Hunter’s Gap, in Virginia.
+
+From Mount Horeb to Hay’s Ferry.
+
+From Greenville to Castor’s Station.
+
+From Sharp’s Chapel to Wallace Cross Roads.
+
+From Morristown to Lick Creek.
+
+From Jasper to Altamount.
+
+From Shawm’s Cross Roads to Butler.
+
+## TEXAS.
+
+Texas.
+
+From Overton to Henderson.
+
+From Mount Enterprize to Greenwood, Louisiana.
+
+From Southland Springs to Floresville.
+
+From Alexandria to San Augustine.
+
+From Jasper to Trinity Station.
+
+From Carthage to Moorings Port.
+
+From La Grange to Ledbetter.
+
+From Giddings to Winchester.
+
+From Del Rio to Fort Clark.
+
+From Blanco City to Gonzales.
+
+From Valley Mills to Hamilton,
+
+From Huntsville to Jewett.
+
+From Brenham to Columbus.
+
+From Brenham to Georgetown.Post-roads established inTexas;
+
+Post-roads established in
+
+Texas;
+
+From Bremond to Fort Worth.
+
+From Crockett to Button.
+
+From Waco to Lampasas Springs.
+
+From Hudsonville to Caldwell.
+
+From Burnett to Fredericksburg
+
+## UTAH.
+
+Utah;
+
+From Stockton to Cannon.
+
+From Stockton to Jacob City.
+
+## VERMONT.
+
+Vermont;
+
+From Hartland to South Woodstock.
+
+From Orwell to North Orwell.
+
+From South Fairlee to Ely.
+
+From West Cornwall to Bridport.
+
+## VIRGINIA.
+
+Virginia;
+
+From Lynchburg, via Bigbee’s Shop and Perrows Store, to Charlemont.
+
+From Willow Springs to Nickellsville.
+
+From Aldie to Manassas.
+
+From West Point, via Shackelsford, to Saluda.
+
+From Poplar Hill, via Staffordsville, to Eggleston’s Springs.
+
+From Sulphur Springs to Alderson’s, in West Virginia.
+
+From Graham’s Ferry to Peterstown.
+
+From Peeryville to Jeffersonville.
+
+From Peeryville to Grundy.
+
+From Sunay to Carters Mill.
+
+From St. Tammany to Joyceville.
+
+From Hermitage to New Hope.
+
+From Hansonville to Nickolsville.
+
+From Rural Retreat to Clem’s Branch.
+
+From Grundy to mouth of Bradshaw, in West Virginia.
+
+From Cabbage Farm, via Taylor’s Store, to Saint Tammany.
+
+From Forks of Buffalo River to Salt Creek.
+
+From Glade Springs, via Chilhowie Springs to Goolsby’s.
+
+## WASHINGTON TERRITORY.
+
+Washington Territory;
+
+From Whatacom, via Samish, Fidalgo, Lopez, and San Juan, to Port Townsend.
+
+From Whatacom to Nooksack.
+
+From Walla Walla to Fort Colville.
+
+From Port Townsend, via San Juan Island, Lopez, Orcas, and Cypress, to Semiahmoo.
+
+## WEST VIRGINIA.
+
+West Virginia.
+
+From Wilsonburg to West Union.
+
+From Board Three to Waynesburg, in Pennsylvania.
+
+From Gravel Hill to Sweet Springs.
+
+From Spencer to Three Forks of Sandy.
+
+From Union to Mann’s Ferry.
+
+From Raleigh to Stretch’s Neck.
+
+From C. and O. R. R., at Laurel Creek, to Clear Fork, Coal River.
+
+From Huntington to Wayne Court House.Post-roads established inWest Virginia.
+
+Post-roads established in
+
+West Virginia.
+
+From Miller’s Ferry to Fayetteville.
+
+From Roneevert to Lewisburg.
+
+From Pruntytown to Meadland.
+
+Approved, March 3, 1873.
