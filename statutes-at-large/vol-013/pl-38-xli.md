@@ -1,15 +1,15 @@
 ## An Act
 
-to authorize the President to negotiate a Treaty with the Klamath, Modoc, and other Indian tribes in Southeastern Oregon.
+authorizing the President to appoint a Second Assistant Secretary of War.
 
-March 25, 1864.
+Feb. 20, 1865.
 
-That, the President be, and heTreaties with Indians in south-eastern Oregon. hereby is, authorized to conclude a treaty with the Klamath, Modoc, and Snake Indians in southeastern Oregon for the purchase of the country occupied by them.
+1864, ch. 2. Ante, p. 1.
 
-Treaties with Indians in south-eastern Oregon.
+That the President be, and he Second assistant secretary ot war authorized.is hereby, authorized to appoint, by and with the advice and consent of the Senate, for the term of one year from the passage of this act, an officer in the War Department, to be called the Second Assistant Secretary of War, whose salary shall be three thousand dollars per annum, payable in Salary and duties.the same manner as that of the Secretary of War, who shall perform all such duties in the office of the Secretary of War, belonging to that Department, as shall be prescribed by the Secretary of War, or as may be required by law.
 
-And be it further enacted, That for the purpose of carrying out the provisions of this act the sum of twenty thousand dollars be, andAppropriation. the same is hereby, appropriated from any money in the treasury not otherwise appropriated, to be expended under the direction of the Secretary of the Interior.
+Second assistant secretary ot war authorized.
 
-Appropriation.
+Salary and duties.
 
-Approved, March 25, 1864.
+Approved, February 20, 1865.
