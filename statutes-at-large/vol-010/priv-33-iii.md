@@ -1,11 +1,11 @@
 ## An Act
 
-changing the name of the American-built Steamer “Falcon” to that of “Queen City.”
+for the Relief of Isaac M. Sigler, of Putnam County, Indiana.
 
-Jan. 18, 1854.
+Dec. 14, 1854.
 
-That the Collector of the Customs Register to issue to the Falcon, and her name changed to the Queen City.of the port of Cincinnati, be, and he is hereby, authorized, under the direction of the Secretary of the Treasury, to issue a new register, license or enrolment, to the American-built steamer “Falcon,” in the name of the “Queen City;” the same being owned by J. S. Neal.
+Isaac M. Sigler to be placed on pension roll, at $8 per month, from April 1, 1854.
 
-Register to issue to the Falcon, and her name changed to the Queen City.
+That the Secretary of the Interior be, and he hereby is, directed to place the name of Isaac M. Sigler, of Putnam county, Indiana, on the list of invalid pensioners, at the rate of eight dollars per month, from the first day of April, eighteen hundred and fifty-four.
 
-Approved, January 18, 1854.
+Approved, December 14, 1854.
