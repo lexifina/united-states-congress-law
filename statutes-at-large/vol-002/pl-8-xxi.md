@@ -1,34 +1,42 @@
 ## An Act
 
-making appropriations for the support of government, for the year one thousand eight hundred and four.
+making appropriations for the support of Government, for the year one thousand eight hundred and five.
 
-March 14, 1804.
+March 1, 1805
 
 [Obsolete.]
 
-That for the expenditure ofFor what purposes appropriations made. the civil list in the present year, including the contingent expenses of the several departments and officers ; for the compensation of the several loan officers and their clerks, and for books and stationery for the same ; for the payment of annuities and grants ; for the support of the mint establishment; for the expenses of intercourse with foreign nations; for the support of lighthouses, beacons, buoys and public piers ; and for satisfying certain miscellaneous claims, the following sums be, and the same hereby are respectively appropriated ; that is to say :
+Specific appropriations.
 
-For what purposes appropriations made.
-
-For compensations granted by law to the members of the Senate and House of Representatives, their officers and attendants, estimated for a session of four months and a half continuance, one hundred and ninety-eight thousand nine hundred and sixty-five dollars.
-
-For the expense of firewood, stationery, printing, and all other contingent expenses of both houses, including the expense of printing the265 President’s message of the twenty-third of December, one thousandSpecific appropriations. eight hundred and two, with the accompanying documents, thirty-two thousand seven hundred dollars.
+That for the expenditure of 317EIGHTH CONGRESS. Sess. II. Ch. 21. 1805. the civil list in the present year, including the contingent expenses of Specific appropriations. the several departments and officers; for the compensation of the several loan officers and their clerks, and for books and stationery for the same; for the payment of annuities and grants; for the support of the mint establishment; for the expenses of intercourse with foreign nations; for the support of lighthouses, beacons, buoys and public piers; for defraying the expenses of surveying the public lands in the territories of Indiana and Mississippi; for the unexpended balances of former appropriations, defraying the expenses of the second census, and the purchase and erection of wharves and stores under the quarantine law; and for satisfying certain miscellaneous claims, the following sums be, and the same hereby are respectively appropriated; that is to say:
 
 Specific appropriations.
 
-For the purchase of books for the use of both houses of Congress, the balance of the former appropriation being carried to the credit of the surplus fund, two thousand seven hundred and three dollars and five cents.
+For compensations granted by law to the members of the Senate and House of Representatives, their officers and attendants, estimated for a session of four months and a half continuance, one hundred and ninety-eight thousand nine hundred and sixty-five dollars.
 
-For furniture for the House of Representatives, being an expense incurred in the year one thousand eight hundred and three, twelve hundred dollars.
+For the expense of firewood, stationery, printing, and all other contingent expenses of the two houses of Congress, including the sum of three thousand dollars appropriated by the act of the sixth of December, one thousand eight hundred and four, twenty-eight thousand dollars.
+
+For defraying the expenses incidental to the dismantling the late library room of Congress, and fitting it up for the accommodation of the House of Representatives, at the ensuing session, seven hundred dollars.
+
+For expenses of removal of the library, all other contingent expenses of the same, and librarian“s allowance for the year one thousand eight hundred and five, nine hundred dollars.
+
+For the expense of labelling, lettering and numbering five thousand seven hundred volumes of laws and journals of the old Congress, directed by the act of the present session for the disposal of certain copies of the laws of the United States, to be deposited in the library, five hundred and seventy dollars.
 
 For compensation to the President and Vice President of the United States, thirty thousand dollars.
 
 For compensation to the Secretary of State, clerks and persons employed in that department, eleven thousand three hundred and sixty dollars.
 
-For the incidental and contingent expenses in the said department, four thousand eight hundred dollars.
+For the incidental and contingent expenses in the said department, four thousand two hundred dollars.
 
-For printing and distributing copies of the laws of the first session of the eighth Congress, and printing the laws in newspapers, eight thousand two hundred and fifty dollars.
+For printing and distributing copies of the laws of the second session of the eighth Congress, and printing the laws in newspapers, eight thousand two hundred and fifty dollars.
 
-For compensation to the Secretary of the Treasury, clerks and persons employed in his office, including those engaged on the business belonging to the late office of the commissioner of the revenue, fourteen thousand and ninety-two dollars and eighty-seven cents.
+For printing the laws, and other contingent expenses of the government 1804, ch. 38. of the Indiana territory, in consequence of the union with it of that of the territory of Louisiana, three hundred and fifty dollars.
+
+1804, ch. 38.
+
+For special messengers charged with despatches, two thousand dollars.
+
+For compensation to the Secretary of the Treasury, clerks and persons employed in his office, including those engaged on the business belonging to the late office of the commissioner of the revenue, thirteen thousand four hundred and forty-nine dollars and eighty-one cents.
 
 For expenses of translating foreign languages, allowance to the person employed in receiving and transmitting passports and sea letters, stationery and printing, one thousand dollars.
 
@@ -36,11 +44,9 @@ For compensation to the comptroller of the treasury, clerks and persons employed
 
 For expense of stationery, printing, and incidental and contingent expenses in the comptroller’s office, eight hundred dollars.
 
-For defraying the expense of preparing new certificates of registry for1803, ch. 18. ships and vessels, in conformity with the law of the second of March, one thousand eight hundred and three, four thousand five hundred dollars.
+For compensation to the auditor of the treasury, clerks and persons 318 employed in his office, twelve thousand two hundred and twenty dollars Specific appropriations. and ninety-three cents.
 
-1803, ch. 18.
-
-For compensation to the auditor of the treasury, clerks and persons employed in his office, twelve thousand two hundred and twenty dollars and ninety-three cents.
+Specific appropriations.
 
 For expense of stationery, printing, and incidental and contingent expenses in the office of the auditor of the treasury, five hundred dollars.
 
@@ -50,27 +56,25 @@ For the expense of stationery, printing, and incidental and contingent expenses 
 
 For compensation to the register of the treasury, clerks and persons employed in his office, sixteen thousand and fifty-two dollars.
 
-For expense of stationery and printing, (including books for the public stock and for the arrangement of the marine papers) two thousand eight hundred dollars.
-
-For the expense of printing and transmitting the certificates of the six per cent, stock, created by virtue of the act of the tenth of November, one thousand eight hundred and three, one thousand five hundred dollars.
+For expense of stationery and printing in the register’s office, (including books for the public stock and for the arrangement of the marine papers,) two thousand eight hundred dollars.
 
 For compensation to the secretary of the commissioners of the sinking fund, two hundred and fifty dollars.
 
-For compensation of the clerks employed for the purpose of making drafts of the several surveys of land in the territory of the United States,266 northwest of the river Ohio, and in keeping the books of the treasury, in relation to the sales of lands at the several land-offices, two thousand dollars.Specific appropriations.
-
-Specific appropriations.
+For compensation of the clerks employed for the purpose of making drafts of the several surveys of land in the territory of the United States northwest of the river Ohio, and in keeping the books of the treasury in relation to the sales of lands at the several land-offices, two thousand six hundred dollars.
 
 For fuel and other contingent expenses of the treasury department, four thousand dollars.
 
-For defraying the expenses incident to the stating and printing the public accounts for the year one thousand eight hundred and four, one thousand two hundred dollars.
+For defraying the expenses incident to the stating and printing the public accounts for the year one thousand eight hundred and five, one thousand two hundred dollars.
 
-For purchasing books, maps, and charts, for the use of the treasury department, four hundred dollars.
+For purchasing books, maps and charts, for the use of the treasury department, four hundred dollars.
 
-For compensation to a superintendent employed to secure the buildings and records of the treasury, during the year one thousand eight hundred and four, including the expense of two watchmen, and for the repair of two fire engines, and other incidental expenses, one thousand one hundred dollars.
+For compensation to a superintendent employed to secure the buildings and records of the treasury, during the year one thousand eight hundred and five, including the expense of two watchmen, and for the repair of two fire engines, buckets, lanterns, and other incidental expenses, one thousand one hundred dollars.
 
-For compensation to the Secretary of War, clerks, and persons employed in his office, eleven thousand two hundred and fifty dollars.
+For the erection of a fireproof brick building for the preservation of the records of the treasury; the cellars in which they have hitherto been kept, being found from their dampness improper for that use, nine thousand dollars.
 
-For the expenses of fuel, stationery, printing, and other contingent expenses of the office of the Secretary of War, including certain contingent expenses incurred in the year one thousand eight hundred and one, one thousand one hundred and fifty dollars and two cents.
+For compensation to the Secretary of War, clerks and persons employed in his office, eleven thousand two hundred and fifty dollars.
+
+For the expenses of fuel, stationery, printing, and other contingent expenses of the office of the Secretary of War, one thousand dollars.
 
 For compensation to the accountant of the war department, clerks and persons employed in his office, ten thousand nine hundred and ten dollars.
 
@@ -80,43 +84,39 @@ For compensation to clerks employed in the paymaster’s office, one thousand ei
 
 For fuel in the said office, ninety dollars.
 
-For compensation to the purveyor of public supplies, clerks and persons employed in his office, including a sum of twelve hundred dollars1799, ch. 40 for compensation to his clerks, in addition to the sum allowed by the act of the second day of March, one thousand seven hundred and ninety-nine, and for expense of stationery, store rent and fuel for the said office, four thousand eight hundred dollars.
+For compensation to the purveyor of public supplies, clerks and persons 1799, ch. 40. employed in his office, including a sum of twelve hundred dollars, for compensation to his clerks in addition to the sum allowed by the act of the second day of March, one thousand seven hundred and ninety-nine, and for expense of stationery, store rent and fuel for the said office, four thousand six hundred dollars.
 
-1799, ch. 40
-
-For extra expenses incurred by the removal of the office of purveyor of public supplies from Philadelphia to Germantown, in the year one thousand eight hundred and three, two hundred and three dollars.
+1799, ch. 40.
 
 For compensation to the Secretary of the Navy, clerks and persons employed in his office, nine thousand one hundred and ten dollars.
 
 For expense of fuel, stationery, printing, and other contingent expenses in the office of the Secretary of the Navy, two thousand dollars.
 
-For compensation to the accountant of the navy, clerks and persons employed in his office, including the sum of one thousand one hundred1799, ch. 40. dollars, for compensation to his clerks, in addition to the sum allowed by the act of the second of March, one thousand seven hundred and ninety-nine, ten thousand four hundred and ten dollars.
+For compensation to the accountant of the navy, clerks and persons Specific appropriations. 1799, ch. 40. employed in his office, including the sum of one thousand one hundred dollars, for compensation to his clerks, in addition to the sum allowed by the act of the second of March, one thousand seven hundred and ninety-nine, ten thousand four hundred and ten dollars.
+
+Specific appropriations.
 
 1799, ch. 40.
 
 For contingent expenses in the office of the accountant of the navy, seven hundred and fifty dollars.
 
-For compensation to the Postmaster-General, assistant Postmaster-General, clerks and persons employed in the Postmaster-General’s office,1799, ch. 40. including a sum of four thousand five hundred and ninety-five dollars, for compensation to his clerks, in addition to the sum allowed by the act of the second of March, one thousand seven hundred and ninety-nine, thirteen thousand nine hundred and fifty-five dollars.
+For compensation to the Postmaster-General, assistant postmaster-general, 1799, ch. 40. clerks and persons employed in the Postmaster-General’s office, including a sum of four thousand five hundred and ninety-five dollars, for compensation to his clerks, in addition to the sum allowed by the act of the second of March, one thousand seven hundred and ninety-nine, thirteen thousand nine hundred and fifty-five dollars.
 
 1799, ch. 40.
 
-For expense of fuel, candles, house rent for the messenger, stationery, chests, &c., exclusive of expenses of prosecution, portmanteaus, mail locks, and other expenses incident to the department; these being paid for by the Postmaster-General out of the funds of the office, two thousand dollars.267
+For expense of fuel, candles, house rent for the messenger, stationery, chests, &c. exclusive of expenses of prosecution, portmanteaus, mail locks, and other expenses incident to the department, these being paid for by the Postmaster-General out of the funds of the office, two thousand dollars.
 
-For compensation to the several Joan officers, thirteen thousand threeSpecific appropriations. hundred and thirty-three dollars and thirteen cents.
-
-Specific appropriations.
+For compensation to the several loan officers, thirteen thousand two hundred and fifty dollars.
 
 For compensation to the clerks of the several commissioners of loans, and an allowance to certain loan officers, in lieu of clerk hire, and to defray the authorized expenses of the several loan offices, thirteen thousand dollars.
-
-For extra expenses occasioned by the removal of the loan office of Pennsylvania to Germantown, during the summer of one thousand eight hundred and three, three hundred and forty-nine dollars.
 
 For defraying the expense of clerk hire in the office of the commissioner of loans of the state of Pennsylvania, in consequence of the removal of the offices of the treasury department, in the year one thousand eight hundred, to the permanent seat of government, two thousand dollars.
 
 For compensation to the surveyor-general, and the clerks employed by him, and for expense of stationery and other contingencies of the surveyor-general’s office, three thousand two hundred dollars.
 
-For compensation to the surveyor of the lands south of the state of Tennessee, clerks employed in his office, stationery, and other contingencies, two thousand seven hundred dollars.
+For compensation to the surveyor of the lands south of the state of Tennessee, clerks employed in his office, stationery, and other contingencies, three thousand two hundred dollars.
 
-For compensation to the officers of the mint:—
+For compensation to the officers of the mint:
 
 The director, two thousand dollars.
 
@@ -136,86 +136,94 @@ And two, at five hundred dollars each.
 
 For the wages of persons employed at the different branches of melting, coining, carpenters, millwrights and smiths’ work, including the sum of eight hundred dollars per annum, allowed to an assistant coiner and die forger, who also oversees the execution of the iron work, six thousand five hundred dollars.
 
-For the repairs of furnaces, cost of rollers and screws, timber, bar iron, lead, steel, potash, and for all other contingencies of the mint, two thousand nine hundred dollars.
+For the repairs of furnaces, cost of rollers and screws, timber, bar-iron, lead, steel, potash, and for all other contingencies of the mint, two thousand nine hundred dollars.
 
-For compensation to the governor, judges and secretary of the Mississippi territory, including a sum of eighty-two dollars, for the compensation of one of the judges, which has been carried to the credit of the surplus fund, five thousand two hundred and thirty-two dollars.
+For compensation to the governor, judges, secretary, and legislative council of the territory of Orleans, nineteen thousand two hundred and forty dollars.
 
-For expenses of stationery, office rent, and other contingent expenses in the said territory, three hundred and fifty dollars.
+For incidental and contingent expenses of the legislative council, and of the secretary of the said territory, two thousand dollars.
+
+For compensation to the governor, judges, and secretary of the Mississippi territory, five thousand one hundred and fifty dollars.
+
+For expenses of stationery, office rent, and other contingent expenses Specific appropriations. in the said territory, three hundred and fifty dollars.
+
+Specific appropriations.
 
 For compensation to the governor, judges and secretary of the Indiana territory, five thousand one hundred and fifty dollars.
 
-For expenses of stationery, office rent, and other contingent expenses in the said territory, three hundred and fifty dollars.
+For the expenses of stationery, office rent, and other contingent expenses in the said territory, three hundred and fifty dollars.
 
 For the discharge of such demands against the United States, on account of the civil department, not otherwise provided for, as shall have been admitted in a due course of settlement at the treasury, and which are of a nature, according to the usage thereof, to require payment in specie, two thousand dollars.
 
-For additional compensation to the clerks of the several departments1799, ch. 40. of state, treasury, war and navy, and of the general post-office, not exceeding for each department, respectively, fifteen per centum, in addition to the sums allowed by the act, intituled "An act to regulate and fix the compensation of clerks," eleven thousand eight hundred and eighty-five dollars.
+For additional compensation to the clerks of the several departments of state, treasury, war and navy, and of the general post-office, not exceeding for each department, respectively, fifteen per centum, in addition to the sums allowed by the act, intituled “An act to regulate and 1799, ch. 40. fix the compensation of clerks,” eleven thousand eight hundred and eighty-five dollars.
 
 1799, ch. 40.
 
-For compensation granted by law to the chief justice, associate judges268 and district judges of the United States, including the chief justice andSpecific appropriations. two associate judges of the district of Columbia, and to the attorney-general, and including also one thousand dollars for the compensation of the district judge of Ohio, for the year one thousand eight hundred and three, fifty-four thousand nine hundred dollars.
+For compensation granted by law to the chief justice, associate judges, and district judges of the United States, including the chief justice, and two associate judges of the district of Columbia, and to the attorney-general, fifty-five thousand nine hundred dollars.
 
-Specific appropriations.
+For the like compensation granted to the several district attornies of the United States, three thousand four hundred dollars.
 
-For the like compensation granted to the several district attornies of the United States, two thousand eight hundred dollars.
+For compensation to the marshals of the districts of Maine, New Hampshire, Vermont, Kentucky, Ohio, east and west Tennessee, and Orleans, one thousand six hundred dollars.
 
-For compensation to the marshals of the districts of Maine, New Hampshire, Vermont, Kentucky, Ohio, east and west Tennessee, one thousand four hundred dollars.
-
-For defraying the expenses of the supreme, circuit and district courts of the United States, including the district of Columbia, and of jurors and witnesses, in aid of the funds arising from fines, forfeitures and penalties; and likewise, for defraying the expenses of prosecution for offences against the United States, and for safe keeping of prisoners, forty thousand dollars.
+For defraying the expenses of the supreme, circuit and district courts of the United States, including the district of Columbia, and of jurors and witnesses, in aid of the funds arising from fines, forfeitures and penalties, and likewise for defraying the expense of prosecution for offences against the United States, and for safe keeping of prisoners, forty thousand dollars.
 
 For the payment of sundry pensions granted by the late government, nine hundred dollars.
 
-For the payment of an annuity granted to the children of the late Colonel John Harding and Major Alexander Trueman, by an act of Congress, passed the fourteenth day of May, one thousand eight hundred, six hundred dollars.
+For the payment of an annuity granted to the children of the late Colonel John Harding and Major Alexander Trueman, by an act of Congress passed the fourteenth of May, one thousand eight hundred, six hundred dollars.
 
-For the payment of the annual allowance to the invalid pensioners of the United States, from the fifth of March, one thousand eight hundred and four, to the fourth of March, one thousand eight hundred and five, ninety-eight thousand dollars.
+For the payment of the annual allowance to the invalid pensioners of the United States, from the fifth of March, one thousand eight hundred and five, to the fourth of March, one thousand eight hundred and six, ninety-eight thousand dollars.
 
-For the maintenance and support of lighthouses, beacons, buoys and public piers, and stakeage of channels, bars and shoals, and certain contingent expenses, fifty-five thousand nine hundred and fifty-one dollars and thirty-three cents.
+For the maintenance and support of lighthouses, beacons, buoys and public piers, and stakeage of channels, bars and shoals, and certain contingent expenses, one hundred and fifteen thousand two hundred and nine dollars and thirty-six cents.
 
-For the erection of a lighthouse on New Point Comfort, five thousand dollars; being the amount of a former appropriation carried to the credit of the surplus fund.
+For fixing buoys in Long Island sound, in addition to the sums heretofore appropriated for that object, three thousand dollars.
 
-For the payment of balances due on the contracts for erecting the lighthouses on Old Point Comfort, and Smith’s Point, and for the inspection of the work, the balance of the former appropriations being carried to the credit of the surplus fund, two thousand dollars.
+For erecting beacons in the harbor of New York, in addition to the sums heretofore appropriated for that object, six thousand dollars.
 
-For erecting a lighthouse on Gull’s Island, in the sound between Long Island and the Main, in addition to the sum heretofore appropriated for that purpose, three thousand five hundred dollars.
+For erecting a beacon and placing buoys near the entrance of Savannah river, being an expense incurred under the act of the sixteenth day of July, one thousand seven hundred and ninety-eight, (the balance of a former appropriation for the same object, having been carried to the credit of the surplus fund,) two thousand four hundred and ninety-four dollars, and eighty-nine cents.
 
-For defraying the expenses incident to the purchase or erection of certain warehouses and wharves, under the act respecting quarantine and health laws, in addition to the sums heretofore appropriated for that purpose, five thousand dollars: and so much of the sums received on account of storage for merchandise deposited in the public warehouses under said act, as may be necessary, is hereby appropriated to the erection and repairs of the warehouses, and to carry the said act into effect.
+For reviving so much of unexpended balances of appropriations granted by an act passed the sixth of April, one thousand eight hundred and two, and which have been carried to the surplus fund, to wit:
 
-For defraying the expenses incident to the valuation of lands and houses, and enumeration of slaves within the United States, as directed3798, ch. 70. by the act of the ninth of July, one thousand seven hundred and ninety-eight; the balance of former appropriations having been carried to the credit of the surplus fund, three thousand dollars.
-
-3798, ch. 70.
-
-For the purpose of carrying into effect the act of the third of March, one thousand eight hundred and three, in relation to the lands south of the state of Tennessee, in addition to the sum therein appropriated, ten1803, ch. 27. thousand dollars.
-
-1803, ch. 27.
-
-For the discharge of such miscellaneous demands against the United States, not otherwise provided for, as shall have been admitted in due course of settlement at the treasury, and which are of a nature, accord-EIGHTH CONGRESS. Sess. I. Ch. 22. 1804.269ing to the usage thereof, to require payment in specie, four thousandSpecific appropriations. dollars.
+For erecting public piers in the river Delaware, five thousand eight Specific appropriations. hundred and eighty-eight dollars, and seventy-nine cents.
 
 Specific appropriations.
 
-For furniture for the President’s house, being the balance of a former appropriation, carried to the credit of the surplus fund, one hundred and forty-five dollars and seventeen cents.
+For erecting certain lighthouses, and fixing buoys in Long Island sound, nine thousand six hundred and seventy-eight dollars and thirty-eight cents.
 
-For expenses of intercourse with foreign nations, including the compensation of the consuls at the several Barbary powers, forty-six thousand five hundred and fifty dollars.
+And for building a lighthouse on Cumberland South Point, four thousand dollars.
 
-For the other expenses of the intercourse between the United States and Algiers, and other Barbary powers, one hundred thousand dollars.
+For completing the lighthouse at the mouth of the Mississippi, and the lighthouse at or near the pitch of Cape Lookout, in addition to the sum heretofore appropriated to those objects, by the act of the twenty-sixth of March, one thousand eight hundred and four, twenty thousand dollars.
 
-For carrying into effect the treaty between the United States and the king of Spain, the balance of former appropriations having been carried to the credit of the surplus fund, thirty-two thousand seven hundred and forty-seven dollars and thirty-six cents.
+Towards completing the surveys of public lands in the state of Ohio, and in the Indiana and Mississippi territories, forty thousand dollars.
 
-For the relief and protection of distressed American seamen, ten thousand dollars.
+For the discharge of such miscellaneous claims against the United States, not otherwise provided for, as shall have been admitted in due course of settlement at the treasury, and which are of a nature, according to the usage thereof, to require payment in specie, four thousand dollars.
 
-For salaries of the agents in Paris and Madrid, for prosecuting claims in relation to captures, three thousand three hundred and fifty dollars.
+For defraying certain expenses heretofore incurred in the war and navy departments, and which, in due course of settlement in those departments, have been adjusted, and cannot be discharged out of any existing appropriation, twenty thousand dollars.
 
-For satisfying a balance due to John Habersham, late agent for supplying the troops in Georgia, nine thousand and fifty-five dollars and seventeen cents.
+For the expense of taking the second census of the inhabitants of the United States, being the balance of a former appropriation carried to the surplus fund, fourteen thousand one hundred and sixty-two dollars, and seventy-seven cents.
 
-For the relief of sick or disabled American seamen at New Orleans, in addition to the appropriations heretofore made for that purpose, one thousand dollars.
+For the expense of wharves and stores for quarantine of ships and vessels, being the balance of a former appropriation carried to the credit of the surplus fund, seventeen thousand one hundred and forty-three dollars, and one cent.
 
-For discharging such sums as may, on settlement of their accounts, by the accounting officers of the treasury, be found due to persons whose properly was taken for the use of the militia employed on the expedition to suppress the former insurrection in the western counties of Pennsylvania, one thousand dollars.
+For the expense of returning the votes for President and Vice President 1792, ch. 8. of the United States for the term commencing the fourth day of March, one thousand eight hundred and five, one thousand six hundred and twenty-four dollars.
 
-And be it further enacted, That the several appropriationsOut of what fund payable. herein before made, shall be paid and discharged out of the fund of six hundred thousand dollars, reserved by the act making provision for the1790, ch. 34. debt of the United States, and out of any monies in the treasury, not otherwise appropriated.
+1792, ch. 8.
 
-Out of what fund payable.
+For defraying the contingent expenses of government, (the unexpended balance of a former appropriation for the same object, being carried to the credit of the surplus fund,) twenty thousand dollars.
+
+For expenses of intercourse with foreign nations, fifty-seven thousand and fifty dollars.
+
+For the expenses of the intercourse between the United States and the Barbary powers, including the compensation of the consuls at Algiers, Morocco, Tunis and Tripoli, sixty-three thousand five hundred dollars.
+
+For the contingent expenses of intercourse with the Barbary powers, two hundred thousand dollars.
+
+For the relief and protection of distressed American seamen, five thousand dollars.
+
+For the salaries of the agents at Paris and Madrid, for prosecuting claims in relation to captures, four thousand dollars.
+
+For payment of demands for French vessels and property captured, pursuant to the convention between the United States and the French Republic, the balance of a former appropriation for the same object, by 1802, ch. 17. the act of the third of April, one thousand eight hundred and two, having been carried to the surplus fund, twenty-one thousand dollars.
+
+1802, ch. 17.
+
+And be it further enacted, That the several appropriations herein before made, shall be paid and discharged out of the fund of six hundred thousand dollars, reserved by the act “making provision for the 1790, ch. 34. debt of the United States,” and out of any monies in the treasury, not otherwise appropriated.
 
 1790, ch. 34.
 
-And be it further enacted, That the sum which shall be foundSum found due to Thomas Johnson to be paid to him, and out of what fund. due on a settlement of the accounts of the militia who served on an expedition commanded by Major Thomas Johnson, against the Indians, in the year one thousand seven hundred and ninety-four, be paid out of any monies in the treasury, not otherwise appropriated ; the appropriation made by the act of the thirteenth of May, one thousand eight hundred, having been carried to the credit of the surplus fund.
-
-Sum found due to Thomas Johnson to be paid to him, and out of what fund.
-
-Approved, March 14, 1804.
+Approved, March 1, 1805.
