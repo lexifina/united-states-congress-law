@@ -1,19 +1,21 @@
 ## An Act
 
-to exempt Canal Boats from the Payment of Fees and Hospital Money.
+creating a Collection District in Maine, and constituting Bangor, in said District, a Port of Entry and Delivery.
 
-July 20, 1846.
+March 3, 1847.
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, Canal boats exempted from the payment of Tees and hospital money.Persons employed in them to receive no benefit from the Hospital fund. That the owner or owners, master or captain, or other persons employed in navigating canal boats without masts or steam-power, now by Jaw required to be registered, licensed, or enrolled and licensed, shall not he required to pay any marine hospital tax or money; nor shall the persons employed to navigate such boats receive any benefit or advantage from the marine hospital fund; nor shall such owner or owners, master or captain, or other persons, be required to pay fees, or make any compensation for such register, license, or enrolment and license, TWENTY-NINTH CONGRESS. Sess. I. Ch. 61, 64. 1846.39nor shall any such boat be subject to be libelled in any of the UnitedSuch boats not subject to libel for wages in the courts of the U. S. States courts for the wages of any person or persons who may be employed on board thereof, or in navigating the same.
+That the counties Collection District of Bangor created.of Penobscot and Piscataquis, and the town of Frankfort, in the county of Waldo, be, and they hereby are, created a collection district, which shall be known and called the District of Bangor; and Bangor, within said county of Penobscot, is hereby made a port of Bangor made a port of entry.entry and delivery for said district.
 
-Canal boats exempted from the payment of Tees and hospital money.
+Collection District of Bangor created.
 
-Persons employed in them to receive no benefit from the Hospital fund.
+Bangor made a port of entry.
 
-Such boats not subject to libel for wages in the courts of the U. S.
+And be it further enacted, That there shall be a collector Collector to be appointed.of customs appointed for said district, together with such other officers as are provided for by law; and the compensation of said collector shall be such fees and commissions as he by law may be entitled to.
 
-And be it further enacted, That all acts, and parts of acts, repugnantRepeal of repugnant acts. to the provisions of this act, be, and the same are hereby, repealed.
+Collector to be appointed.
 
-Repeal of repugnant acts.
+And be it further enacted, That Frankfort, in the county Frankfort to form a part of said district.of Waldo, shall form a part of said District of Bangor, in the same manner that it now forms a part of the District of Belfast; and there shall be a deputy-collector at Frankfort, as is now provided by law, who shall perform all the duties, and exercise all the powers, in the 184 TWENTY-NINTH CONGRESS. Sess. II. Ch. 61. 1847.same manner as the same were performed and exercised when Frankfort constituted a part of the District of Belfast.
 
-Approved, July 20, 1846.
+Frankfort to form a part of said district.
+
+Approved, March 3, 1847.
