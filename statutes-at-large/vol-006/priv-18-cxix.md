@@ -1,11 +1,15 @@
 ## An Act
 
-for the relief of Benjamin King.
+for the relief of Paul Chase.
 
-May 19, 1824.
+March 3, 1825.
 
-That so much of a judgment rendered by the Circuit Court of the United States for the District of Columbia, at theInterest on balance due remitted to him. October term of said court, in the year of our Lord eighteen hundred and twenty-two, in favor of the United States, against Benjamin King, as was rendered for interest on the balance due from said King, shall be, and hereby is, remitted; and any sum of money which may have been paid, by said King, into the treasury of the United States, in discharge of the said amount, included in said judgment as interest, shall be refunded to him out of any money in the treasury not otherwise appropriated.
+Discharged from the payment of certain duties.
 
-Interest on balance due remitted to him.
+That Paul Chase and Samuel Clark, his security, be, and they are hereby, discharged from the payment of the sum of three thousand two hundred dollars, due to the United States, on ac- EIGHTEENTH CONGRESS. Sess. II. Ch. 97. 1825. 337 count of duties on merchandise, imported into the United States, prior to the occupation of the town of St. Mary’s, in Georgia, by the British forces under the command of Admiral Cockburn, in eighteen hundred and fifteen, which merchandise was captured and carried out of the United States by the enemy.
 
-Approved, May 19, 1824.
+And be it further enacted, That the United States’ AttorneyThe attorney, &c. to enter credit to such effect. for the District of Georgia, be, and he is hereby, required to enter a credit for three thousand two hundred dollars, on any judgment or judgments heretofore recovered in the District Court of the United States, against the said Paul Chase and his said security, on account of duties claimed by the United States on merchandise so imported into the United States, by the said Paul Chase; and also for the costs, which may have accrued thereon.
+
+The attorney, &c. to enter credit to such effect.
+
+Approved, March 3, 1825.
