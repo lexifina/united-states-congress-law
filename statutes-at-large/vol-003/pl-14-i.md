@@ -1,13 +1,15 @@
 ## Resolution
 
-directing a copy of the documents printed by a resolve of Congress, of the 27th of December, 1813, to be transmitted to each of the judges of the Supreme Court.
+for admitting the state of Indiana into the Union.
 
-Feb. 6, 1816.
+Dec. 11, 1816.
 
-Resolved by the Senate and House of Representatives of the United Documents to be transmitted to the judges of the Supreme Court. States of America, in Congress assembled,
+Indiana admitted into the union as a state.
 
-Documents to be transmitted to the judges of the Supreme Court.
+Act of April 19, 1816, ch. 57.
 
-that of the two hundred copies of the documents ordered to be printed by a resolve of the Senate and House of Representatives of the twenty-seventh of December, one thousand eight hundred and thirteen, the Secretary of State be, and he is hereby authorized to take one copy for each of the judges of the Supreme Court of the United States, to be transmitted to said judges according to the provision of the act of Congress of the eighteenth of April, one thousand eight hundred and fourteen.
+Resolved by the Senate and House of Representatives of the United States of America, in Congress assembled,
 
-Approved, February 6, 1816.
+That the state of Indiana shall be one, and is hereby declared to be one, of the United States of 400FOURTEENTH CONGRESS. Sess. II. Res. 2, 3. 1817. America, and admitted into the union on an equal footing with the original states, in all respects whatever.
+
+Approved, December 11, 1816.
