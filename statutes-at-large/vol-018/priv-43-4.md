@@ -1,13 +1,11 @@
-## An act
+## Joint resolution
 
-to correct the enrolment of an act entitled “An act for the relief of P. W. Standefer.”
+authorizing Thomas W. Fitch, engineer of the United States Navy, to accept of a wedding present sent to his wife, Mrs. Minnie Sherman Fitch.
 
-January 3, 1874.
+Feb. 18, 1875.
 
-Name of G. W. Standefer inserted in place of P. W. Standefer in act.
+Resolved by the Senate and House of Representatives of the United States of America in Congress assembled,
 
-1873, ch. 37–1, vol. xvii, p, 773.
+That Thomas W. Fitch, engineer of the United States Navy, be and is hereby authorized to accept of a wedding present of jewelry sent to his wife, Mrs. Minnie Sherman Fitch, by the Khedive of Egypt as a token of his respect.
 
-That the act approved on the third day of March, eighteen hundred and seventy-three, entitled “An act for the relief of P. W. Standefer,” be, and the same is hereby amended by striking out of the said act where it occurs, and from the title thereto, the name of P. W. Standefer, and inserting the name of G. W. Standefer.
-
-Approved, January 3, 1874.
+Approved, February 18, 1875.
