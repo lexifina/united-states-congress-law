@@ -1,41 +1,13 @@
-## An Act
+## Resolution
 
-in addition to the “Act making appropriations for the support of the navy of the United States for the year one thousand eight hundred and nineteen.”
+to authorize the publication of part of the secret journal of Congress, under the articles of confederation.
 
-Jan. 14, 1820.
+April 21, 1820.
 
-Act of Feb. 16, 1819, ch.25.
+Resolved by the Senate and House of Representatives of the United The secret journal, papers, &c. of the old Congress, heretofore considered confidential, from the year 1783 to the year 1789, to be published, under the direction of the President, and 1000 copies printed, &c. States of America in Congress assembled,
 
-That the following sums, in addition to those appropriated by the act to which this is a supplement, be, and the same are hereby, appropriated:Appropriations.
+The secret journal, papers, &c. of the old Congress, heretofore considered confidential, from the year 1783 to the year 1789, to be published, under the direction of the President, and 1000 copies printed, &c.
 
-Appropriations.
+That the secret journal, together with all the papers and documents connected with that journal, and all other papers and documents heretofore considered confidential, of the old Congress, from the date of the ratification of the definitive treaty of peace between the United States and Great Britain, in the year one thousand seven hundred and eighty-three, to the formation of the present government, now remaining in the office of the Secretary of State, be published under the direction of the President of the United States, and that a thousand copies thereof be printed and deposited in the library, subject to the disposition of Congress.
 
-For pay and subsistence of the officers and pay of the seamen, two For pay and subsistence of officers, and pay of seamen. hundred and seventy-three thousand one hundred dollars.
-
-For pay and subsistence of officers, and pay of seamen.
-
-For provisions, forty-one thousand four hundred dollars.For provisions.
-
-For provisions.
-
-For medicines, hospital stores, and expenses on account of the sick, including those of the marine corps, eight thousand eight hundred and For medicines, hospital stores, &c. fifty dollars.
-
-For medicines, hospital stores, &c.
-
-For repairs of vessels, one hundred and one thousand two hundred For repairs of vessels. dollars.
-
-For repairs of vessels.
-
-For contingent expenses, eleven thousand dollars.For contingent expenses.
-
-For contingent expenses.
-
-For the salaries of two agents, and a surveyor, appointed under the For salaries of agents. 1817, ch. 22. authority of the act of Congress of the first March, one thousand eight hundred and seventeen, entitled “An act making reservation of certain public lands to supply timber for naval purposes,” and contingent expenses for carrying the same into effect, seven thousand five hundred dollars.
-
-For salaries of agents.
-
-1817, ch. 22.
-
-And be it further enacted, That the several appropriations hereinbefore made, shall be paid out of any money in the treasury, not otherwise appropriated.
-
-Approved, January 14, 1820.
+Approved, April 21, 1820.
