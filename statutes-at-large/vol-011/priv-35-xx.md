@@ -1,11 +1,13 @@
 ## An Act
 
-for the Relief of N. C. Weems, of Louisiana.
+authorizing the Secretary of the Treasury to grant a Register for the Schooner “William A. Hamill.”
 
-April 21, 1858.
+Feb. 2, 1859.
 
-That the entry of the section Entry of land to be confirmed to N. C. Weems.number sixty-eight (68), of township number two (2) north, of range number one (1) east, in the southwestern land district of Louisiana, by N. C. Weems, of that State, and patented on the first day of September, eighteen hundred and forty-nine, be, and is hereby, confirmed; and the Commissioner of the Land-Office shall cause to be refunded any excess of money paid into the land-office in its purchase from the government.
+That there be granted, under the Register granted.direction of the Secretary of the Treasury, a register for the schooner “William A. Hamill,” lying in the port of Baltimore, and now owned by Proviso.Robert Dorritie, a citizen of the United States: Provided, It be proved to the satisfaction of the Secretary of the Treasury that she was built at May’s Landing, in the State of New Jersey; that she was enrolled as an American vessel, and that she was owned in whole by citizens of the United States at the time she was stranded on a reef near Abaco, one of the Bahama islands, and that she is now owned by Robert Dorritie, who is now a citizen of the United States.
 
-Entry of land to be confirmed to N. C. Weems.
+Register granted.
 
-Approved, April 21, 1858.
+Proviso.
+
+Approved, February 2, 1859.
