@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Caleb Sherman.
+to provide for the Enrollment and License of the Brig Cumberland.
 
-June 1, 1858.
+March 3, 1859.
 
-That in the settlement of the Caleb Sherman to be credited, in settlement, with $975,37 public money stolen from him.accounts of Caleb Sherman, collector of customs at Paso del Norte, Texas, the proper accounting officers of the treasury allow to his credit the sum of nine hundred and seventy-five dollars and thirty-seven cents, that being the amount of government money of which he was robbed, on the night of the sixth day of November, eighteen hundred and fifty-five.
+That the Secretary of the Treasury be, and he is hereby, authorized and empowered to direct the enrollment of the said brig Cumberland at the port of Buffalo, in the State of Brig Cumberland to be enrolled and licensed.New York, in the names of Charles L. Flint and of Phares Gould, in behalf of the heirs of Edward O. Gould, and the license of the said brig for the coasting trade upon the great lakes, and the navigable waters connected therewith, upon the usual footing of American vessels.
 
-Caleb Sherman to be credited, in settlement, with $975,37 public money stolen from him.
+Brig Cumberland to be enrolled and licensed.
 
-Approved, June 1, 1858.
+Approved, March 3, 1859.
