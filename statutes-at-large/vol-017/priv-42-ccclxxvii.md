@@ -1,15 +1,11 @@
 ## An Act
 
-for the Relief of Frederick Pech.
+for the Relief of John L. Bullard.
 
-June 8, 1872.
+March 3, 1873.
 
-Preamble.
+That the proper accounting Credit to be allowed John L. Bullard in settlement of accounts.officers of the treasury, in set th ng and adjusting the accounts of John L. Bullard, late captain and commissary of subsistence of United States volunteers, be, and are hereby, authorized and directed to credit said John L. Bullard, late captain and commissary of subsistence of United States volunteers, with the sum of nine thousand six hundred and uinety dollars and fifty cents, being the amount of government flmds which was disbursed by him, without his default, on forged certificates for commutations of rations of prisoners—
 
-Vol. xiv. p. 357
+Credit to be allowed John L. Bullard in settlement of accounts.
 
-Payment to Frederick Pech.
-
-That the Secretary of the Treasury be, and is hereby, authorized and directed to pay to the said Frederick Pech, out of any money in the treasury not otherwise appropriated, the sum of one thousand dollars.
-
-Approved, June 8, 1872.
+Approved, March 3, 1873.
