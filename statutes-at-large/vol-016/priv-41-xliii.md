@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Captain Phelps Paine.
+for the Relief of John Wilson.
 
-April 1, 1870.
+Feb. 9, 1871.
 
-That the Secretary of the Treasury be, and he is hereby, authorized and directed to pay to CaptainPayment to Captain Phelps Paine. Phelps Paine the sum of two thousand and thirty dollars and thirty cents, in full payment for services rendered as sergeant-major in the months of November and December, eighteen hundred and sixty-one, and as first lieutenant and aide-de-camp from the first day of January, eighteen hundred and sixty-two, to the twenty-fifth day of March, eighteen hundred and sixty-three.
+That there shall be paid to JohnPayment to John Wilson. Wilson, out of any money in the treasury not otherwise appropriated, the sum of three thousand dollars, for his services in superintending and directing the preparation of maps of the land States, for the use of the committee on the public lands of the House of Representatives, under a resolution of May fourth, eighteen hundred and forty-eight.
 
-Payment to Captain Phelps Paine.
+Payment to John Wilson.
 
-Approved, April 1, 1870.
+Approved, February 9, 1871.
