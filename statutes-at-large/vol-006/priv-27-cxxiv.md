@@ -1,13 +1,13 @@
 ## An Act
 
-explanatory of an act entitled “ An act for the relief of Clark Woodrooff,” passed May tenth, eighteen hundred and forty-two.
+for the relief of John Drysdale.
 
-August 4, 1842.
+March 3, 1843.
 
-That the Secretary of the. Treasury be, and he isAct of May 10, 1842, ch. 27.Balance of amount paid for lands, to whom to be refunded. hereby, authorized to refund the balance of the amount paid for lands purchased from the United States, at the land office of the St. Helena district, in the state of Louisiana, on the tenth and twenty-third days of February, of the year eighteen hundred and thirty-seven, in the name of Clark Woodrooff, either to said Woodrooff, or to any other person or persons jointly interested with him in said purchase, or to his or their heirs, assigns, or legal representatives, on his or their complying with the conditions of said act.
+That the Secretary of War cause John Drysdale to be paid agreeably to his rank as assistant adjutant-general ofTo be paid for his services in Florida militia. the second brigade of Florida militia, ordered into the service of the United States by General Joseph Hernandez, in the year eighteen hundred and thirty-five, on the principles adopted by him in paying the officers and non-commissioned officers of the second regiment of said brigade, under the act for their relief approved the third of March, eighteen hundredAct of March 3, 1839, ch. 100. and thirty-nine, provided the time of service to be paid for shall not exceed five months and eleven days.
 
-Act of May 10, 1842, ch. 27.
+To be paid for his services in Florida militia.
 
-Balance of amount paid for lands, to whom to be refunded.
+Act of March 3, 1839, ch. 100.
 
-Approved, August 4, 1842.
+Approved, March 3, 1843.
