@@ -1,11 +1,13 @@
 ## An Act
 
-for the relief of Simeon Meachum, of the state of New York.
+for the relief of Melancthon Taylor Woolsey.
 
-March 3, 1835.
+May 14, 1836.
 
-That the Secretary of War reinstate the nameTo be placed on pension roll of Simeon Meachum of the state of New York, on the roll of revolutionary pensioners, as on the twelfth day of July, one thousand eight 612TWENTY-THIRD CONGRESS. Sess. II. Ch. 77, 78, 79, 80, 81. 1835.hundred and twenty, and that he, the said Simeon Meachum, be paid, as arrears of his pension, at the rate of eight dollars a month from the day aforesaid, until the ninth day of July, one thousand eight hundred and twenty-three.
+That there be retained from the pay of Melancthon Taylor Woolsey, a captain in the navy of the United States, oneOne-third of his pay to he retained, until, &c.Act of March 3, 1835, ch. 27. third part of the amount thereof, and no more, from the time of the passage of the act of March third, eighteen hundred and thirty-five, regulating the pay of the navy, until the amount of arrears due from said Woolsey to the United States shall be discharged; any act or part of an act to the contrary notwithstanding.
 
-To be placed on pension roll
+One-third of his pay to he retained, until, &c.
 
-Approved, March 3, 1835.
+Act of March 3, 1835, ch. 27.
+
+Approved, May 14, 1836.
