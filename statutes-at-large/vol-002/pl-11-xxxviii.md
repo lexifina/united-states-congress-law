@@ -1,21 +1,35 @@
 ## An Act
 
-further to alter and amend “An act providing for the third census or enumeration of the inhabitants of the Lnited States.”
+to extend the right of suffrage in the Indiana territory, and for other purposes.
 
-May 1, 1810.
+March 3, 1811.
 
-[Expired.]
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,Act of Feb. 27, 1809, ch. 19.Act of Dec. 15, 1809, ch. 2.Qualifications of voters. That each and every free while, male person, who shall have attained the age of twenty-one years, and who shall have paid a county or territorial tax, and who shall have resided one year in said territory, previous to any general election, and1814, ch. 19. be at the time of any such election a resident of said territory, shall be entitled to vote for members of the legislative council and house of representatives of the territorial legislature, and for a delegate to the Congress of the United States for said territory.
 
-Act of March 26, 1810, ch. 17.
+Act of Feb. 27, 1809, ch. 19.
 
-Oaths of the marshals, secretaries and assistants, under the census act.
+Act of Dec. 15, 1809, ch. 2.
 
-That so much of the first section of the act, passed during the present session of Congress, entituled “An act providing for the third census or enumeration of the inhabitants of the United States,” as relates to the forms of the oaths or affirmations thereby directed to be taken by the. marshals, secretaries and assistants therein mentioned respectively, shall be and hereby is repealed, and that the said oaths or affirmations shall be in the following forms, that is to say: The marshals and secretaries’ oath in the form following: “I,A.B. marshal of the district of (or secretary of the territory of as the case may be) do solemnly swear or affirm, that I will well and truly cause to be made a just and perfect enumeration and description of all persons resident within my district (or territory) and return the same to the Secretary of State, agreeably to the directions of the several acts of Congress, providing for the third census or enumeration of the inhabitants of the United States, according to the best of my ability;” and the assistants’ oath or affirmation, in the form following: “I, A. B. do solemnly swear or affirm, that I will make a just and perfect enumeration and description of all persons resident within the division assigned to me for that purpose, by the marshal of (or the secretary of the territory of as the case may be,) and make due return thereof to the said marshal (or secretary,) agreeably to the directions of the several acts of Congress providing for the1811, ch. 34. third census or enumeration of the inhabitants of the United States; according to the best of my ability.”
+Qualifications of voters.
 
-1811, ch. 34.
+1814, ch. 19.
 
-And be it further enacted, That it shall be the duty of theManufacturing establishments to be reported to the marshals and by them to the Secretary of the Treasury. several marshals, secretaries, and their assistants aforesaid, at the time for taking the census or enumeration aforesaid, to take, under the direction of the Secretary of the Treasury, and according to such instructions as he shall give, an account of the several manufacturing establishments and manufactures within their several districts, territories and divisions. The said assistants shall make return of the same to the marshals or secretaries of their respective districts or territories, and the said marshals and secretaries shall transmit the said returns, and abstracts thereof, to the Secretary of the Treasury, al the same times at which they are by this act, and the several acts to which this act is an addition, required respectively to make their return of said enumeration to the Secretary of State; for the performance of which additional services they shall respectively receive such compensation as shall hereafter be provided by law.
+And be it further enacted, That the citizens of the IndianaBiennial elections. territory, entitled to vote for representatives to the general assembly thereof, may on the third Monday of April next, and on the third Monday of April biennially thereafter (unless the general assembly of said territory shall appoint a different day) elect one delegate for said terri-660 ELEVENTH CONGRESS. Sess. III. Ch. 40, 41. 1811. tory to the Congress of the United States, who shall possess the same powers heretofore granted by law to the same.
 
-Manufacturing establishments to be reported to the marshals and by them to the Secretary of the Treasury.
+Biennial elections.
 
-Approved, May 1, 1810.
+And be it further enacted, ThatPenalty of one thousand dollars for neglect or refusal of sheriffs.1809, ch. 19. each and every sheriff, that now is, or hereafter may be appointed in said territory, who shall either neglect or refuse to perform the duties required by an act, entituled “An act extending the right of suffrage in the Indiana territory, and for other purposes,” passed in February, one thousand eight hundred and nine, shah be liable to a penalty of one thousand dollars, recoverable by action of debt, in any court of record, within the said territory, one half for the use of the informer, and the other for the use of the territory.
+
+Penalty of one thousand dollars for neglect or refusal of sheriffs.
+
+1809, ch. 19.
+
+And be it further enacted, ThatPersons holding places of profit, excluded from council, &c. any person holding, or who may hereafter hold, any office of profit from the governor of the Indiana territory (justices of the peace and militia officers excepted) shall be ineligible to, and disqualified to act as a member of the legislative council or house of representatives for said territory.
+
+Persons holding places of profit, excluded from council, &c.
+
+And be it further enacted, ThatSheriff to cause elections to be held under penalty of one thousand dollars. each and every sheriff, in each and every county, that now is or hereafter may be established in said territory, shall cause to be held the election prescribed by this act, according to the time and manner prescribed by the laws of said territory and this act, under the penalty of one thousand dollars, to be recovered in the manner and for the use pointed out by the third section of this act.
+
+Sheriff to cause elections to be held under penalty of one thousand dollars.
+
+Approved, March 3, 1811.
