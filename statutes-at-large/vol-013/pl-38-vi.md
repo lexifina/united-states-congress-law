@@ -1,13 +1,25 @@
 ## An Act
 
-relating to the Admission of Patients to the Hospital for the Insane in the District of Columbia.
+to establish the Grade of Vice-Admiral in the United States Navy.
 
-Jan. 28, 1864.
+Dec. 21, 1864.
 
-That the Secretary of the InteriorTransient insane may be admitted to hospital. be authorized, in his discretion, during the existence of the present war, to admit into the government hospital for the insane such transient insane persons as may be found in the District of Columbia without the means of self-support, to be there detained until they can be sent to their friends or proper places of residence under the direction of the said Secretary of the Interior, whose duty it shall be to provide therefor; theMode of proceeding. steps preliminary to their admission to be the same, except as to the affidavit of residence at the time they became insane, as are required in the case of indigent persons who became insane while residing in the district.
+That the President of the Grade of vice-admiral established.United States be, and he is hereby, authorized and empowered, by and with the advice and consent of the Senate, to appoint one vice-admiral, who shall be selected from the list of active rear-admirals, and who shall be the Appointment, rank &c.ranking officer in the navy of the United States, and whose relative rank with officers of the army shall be that of lieutenant-general in the army.
 
-Transient insane may be admitted to hospital.
+Grade of vice-admiral established.
 
-Mode of proceeding.
+Appointment, rank &c.
 
-Approved, January 28, 1864.
+Pay.
+
+And be it further enacted,That the pay of the vice-admiral of the navy shall be seven thousand dollars when at sea, six thousand dollars when on shore duty, and five thousand dollars when waiting orders.
+
+Provision of former act not to apply hereto.
+
+1861, ch. 1, § 1.
+
+Vol. xii, p. 329.
+
+And be it further enacted,That the first section of an act, ap proved December twenty-first, eighteen hundred and sixty-one, entitled “An act further to promote the efficiency of the navy,” shall not be so construed as to apply to any one holding a commission as vice-admiral in the navy.
+
+Approved, December 21, 1864.
