@@ -1,13 +1,15 @@
 ## An Act
 
-for the Relief of Settlers on the late Sioux Indian Reservation in the State of Minnesota.
+supplementary to an Act entitled “An Act to confirm the Titles to certain Lands in the State of Nebraska.”
 
-March 6, 1868.
+Feb. 2, 1869.
 
-That all actual settlers, who Actual settlers on the late Sioux reservation in Minnesota, who have filed statements under pre-emption laws, to have two years to make proof and pay.have duly filed their declaratory statements under the pre-emption laws with the register of the proper local land office, upon the unsold lands now included within the limits of the late Sioux Indian reservation, in the State of Minnesota, shall be allowed two years from and after the passage of this act within which to make proof and payment for their claims, in accordance with the provisions of the second and third sections of the act approved March third, eighteen hundred and sixty-three, providing for 1863, ch. 119. Vol. xii. p. 819.the disposal of said reservation.
+1868, ch. 240.
 
-Actual settlers on the late Sioux reservation in Minnesota, who have filed statements under pre-emption laws, to have two years to make proof and pay.
+Ante, p. 166.
 
-1863, ch. 119. Vol. xii. p. 819.
+That the provisions and benefits Provisions of former act concerning lands in Nebraska, extended.of an act entitled “An act to confirm the titles to certain lands in the State of Nebraska,” approved the twenty-fifth day of July, anno Domini eighteen hundred and sixty-eight, be, and the same are hereby, extended to the east half and northwest quarter of the southeast quarter of section nine, township fifteen, range thirteen east, sixth principal meridian, in Douglas county, Nebraska, and that the title to the same is hereby confirmed to the parties holding by deed from the patentee.
 
-Approved, March 6, 1868.
+Provisions of former act concerning lands in Nebraska, extended.
+
+Approved, February 2, 1869.
