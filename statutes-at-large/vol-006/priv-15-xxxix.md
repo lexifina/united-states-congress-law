@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Martin Warner.
+for the relief of Kenzie and Forsyth.
 
-April 4, 1818.
+Feb. 24, 1819.
 
-Bounty on account of fishing voyage allowed.
+That the accounting officers of the treasury department be authorized and directed to settle the accounts of KenzieAccounts to be settled, for mules, &c. and Forsyth, for three mules and ten horses, which were lost in the public service at the evacuation of Chicago during the late war; and that the sum found due to said Kenzie and Forsyth, be paid to them out of any unappropriated money in the treasury.
 
-That the collector of the district of Fairfield, in the state of Connecticut, allow and pay to Martin Warner, owner of the schooner Nancy, the regular amount of bounty or allowance, as established by law, for and on account of the fishing voyage performed by that vessel in the months of August, September, October, and November, in the year one thousand eight hundred and fifteen.
+Accounts to be settled, for mules, &c.
 
-Approved, April 4, 1818.
+Approved, February 24, 1819.
