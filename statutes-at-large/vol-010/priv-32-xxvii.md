@@ -1,13 +1,11 @@
 ## An Act
 
-for the Relief of Joseph Johnston.
+for the Relief of Thomas P. Dudley.
 
-May 4, 1852.
+Jan. 22, 1853.
 
-That the Secretary of Joseph Johnston to be placed on pension roll at $8 per month from Jan. 1, 1850. 1853, ch. 115.the Interior be, and he is hereby required to place the name of Joseph Johnston, of Addison county, Vermont, on the pension roll, at the rate of eight dollars per month; said allowance to commence on the first day of January, eighteen hundred and fifty, and continue during his natural life.
+That the Secretary of the Interior Thomas P. Dudley to placed on the pension roll at the rate of $11 25 per month, fom. Jan. 8, 1849, during his life.be, and he is hereby authorized and instructed to place the name THIRTY-SECOND CONGRESS. Sess. II. Ch. 28, 32, 33, 34. 1853. 745of Thomas P. Dudley, of the State of Kentucky, upon the roll of invalid pensioners, at the rate of eleven dollars and twenty-five cents per month, to commence on the eighth day of January, eighteen hundred and forty-nine, and to continue during his natural life.
 
-Joseph Johnston to be placed on pension roll at $8 per month from Jan. 1, 1850.
+Thomas P. Dudley to placed on the pension roll at the rate of $11 25 per month, fom. Jan. 8, 1849, during his life.
 
-1853, ch. 115.
-
-Approved, May 4, 1852.
+Approved, January 22, 1853.
