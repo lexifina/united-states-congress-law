@@ -1,25 +1,15 @@
 ## An Act
 
-to change the Times of holding the United States Courts in the Southern District of Illinois.
+to procure a Bust, in Marble, of the late Chief Justice John Rutledge.
 
-April 23, 1856.
+Jan. 21, 1857.
 
-Times and place of holding courts in S. district of Illinois.
+That the joint committee of the two Houses of Congress on the Library be and they are hereby authorizedBust of the late Chief Justice John Rutledge to be contracted for for the Supreme Court Room. and required to contract with a suitable artist for the execution, in marble, and delivery in the room of the Supreme Court of the United States, a bust of the late Chief Justice John Rutledge.
 
-1855, ch. 96.
+Bust of the late Chief Justice John Rutledge to be contracted for for the Supreme Court Room.
 
-Vol. x. p. 606.
+And be it further enacted, That for the purpose of carrying this act into effect, there be and hereby is appropriated, eight hundred dollars,$800 appropriated therefor. to be paid out of any money in the treasury not otherwise appropriated.
 
-That, instead of the times heretofore fixed by law, the circuit and district courts of the United States for the Southern District of Illinois, shall hereafter be held as follows:—
+$800 appropriated therefor.
 
-At Springfield, on first Mondays in January and first Mondays in June,—and all writs, pleas, suits, recognizances, indictments, or other proceedings, civil or criminal, issued, commenced, or pending in either of said courts, shall be returnable to, be entered and have day in court, and be heard and tried according to the times of holding said courts as herein provided.
-
-Transcript of records.
-
-And be it further enacted, That the clerk of the said district court of the southern district of Illinois, is hereby authorized, under the direction of the Judge of said district court, to make a transcript from the records of the district and circuit courts of the northern district of Illinois, of all such matters and proceedings as relate to or concern titles to real estate or causes originating in that part of the State of Illinois included within said southern district aforesaid; and that the 1856, ch. 129, § 12. Post, p. 92.Proviso.compensation of said services be [the] same as now allowed for like services under existing laws, and Provided, That such transcripts and records, when so made, shall be certified by said clerk to be true and correct, the same shall be evidence as fully and effectually as though originally entered and made in the courts of the United States for the southern district of Illinois.
-
-1856, ch. 129, § 12. Post, p. 92.
-
-Proviso.
-
-Approved, April 23, 1856.
+Approved, January 21, 1857.
