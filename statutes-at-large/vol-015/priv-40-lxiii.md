@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to Sherman H. Cowles.
+granting a Pension to William M. Simpson.
 
-June 19, 1868.
+March 1, 1869.
 
-That the Secretary of the InteriorPension to Sherman H. Cowles. is hereby authorized and directed to place the name of Sherman H. Cowles, late a private in company E, nineteenth regiment Connecticut volunteers, on the pension roll, at the rate of eight dollars per month, to commence from the eighteenth day of May, eighteen hundred and sixty-three, and to continue during his natural life.
+Pension to William M. Simpson.
 
-Pension to Sherman H. Cowles.
+That the Secretary of the Interior be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of William M. Simpson, late a private in company E, seventy-first regiment of Illinois volunteer infantry, and pay him a pension, commencing October twenty-eighth, eighteen hundred and sixty-two.
 
-Approved, June 19, 1868.
+Approved, March 1, 1869.
