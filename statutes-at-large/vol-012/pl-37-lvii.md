@@ -1,39 +1,49 @@
 ## An Act
 
-to promote the Efficiency of the Engineer and Topographical Engineer Corps, and for other Purposes.
+making additional Appropriations for the Naval Service for the Year ending June thirty, eighteen hundred and sixty-two.
 
-August 6, 1861.
+April 17, 1862.
 
-1863, ch. 787
+Additional naval appropriations.
 
-Post, p. 743.
+That the following sums be and they are hereby appropriated, to be paid out of any money in the Treasury not otherwise appropriated, for the service of the year eighteen hundred and sixty-two:
 
-That there shall be added toIncrease of field officers in corps of engineers and topographical engineers. each of the corps of engineers, and topographical engineers, by regular promotion of their present officers, two lieutenant-colonels and four majors.
+Purchase and alteration of vessels.For the purchase of vessels and necessary alterations incurred in fitting them for service, two million five hundred and thirty thousand dollars.
 
-Increase of field officers in corps of engineers and topographical engineers.
+Purchase and alteration of vessels.
 
-And be it further enacted, That there shall be added to theCompany of soldiers added to topographical engineers. corps of topographical engineers one company of soldiers, to be commanded by appropriate officers of said corps, to have the same pay and rations, clothing, and other allowances, and to be entitled to the same benefits in every respect as the company created by the act for the organ-318THIRTY-SEVENTH CONGRESS. Sess. I. Ch. 57, 58, 59. 18611866, ch. 21. Vol. ix. p. 12.ization of a company of sappers and miners, and pontoniers, approved May sixteenth, [fifteenth] eighteen hundred and forty-six. The said company shall be subject to the rules and articles of war, and shall have the same organization as the companies of engineer soldiers attached to the corps of engineers.
+For the purchase of additional vessels, two millions of dollars.
 
-Company of soldiers added to topographical engineers.
+Nautical instruments, &c.For the purchase of nautical instruments, books, maps, and charts, twenty thousand dollars.
 
-1866, ch. 21. Vol. ix. p. 12.
+Nautical instruments, &c.
 
-Vacancies in commissioned officers of volunteers, how filled.
+Observatory.For repairs at Observatory, freight, and transportation, three thousand dollars.
 
-And be it further enacted, That vacancies hereafter occurring among the commissioned officers of the volunteer regiments shall be filled by the Governors of the States respectively in the same manner as original appointments. And so much of the tenth section of the act approved 1861, ch. 9, § 10. Ante, p. 270.July twenty-second, eighteen hundred and sixty-one, as is inconsistent herewith be, and the same is hereby, repealed.
+Observatory.
 
-1861, ch. 9, § 10. Ante, p. 270.
+Ordnance foundry at Washington.For the ordnance foundery at the Washington navy yard, fifty thousand dollars.
 
-Two additional inspectors-general authorized.
+Ordnance foundry at Washington.
 
-And be it further enacted, That the President of the United States is hereby authorized to appoint two additional inspectors-genera) for the United States army; said inspectors-general to have the same rank and receive the same pay and allowances as now provided by law for inspectors-general.
+Ordnance.For ordnance, one million dollars.
 
-Superintendents of national armories to be ordnance officers.
+Ordnance.
 
-1854, ch. 267, § 1
+Stevens battery.And be it further enacted, That the sum of seven hundred and eighty-three thousand two hundred and ninety-four dollars, being the amount necessary to be provided, as estimated by a board appointed for that purpose, to pay for and finish the Stevens’ battery now partially constructed at Hoboken, New Jersey, be and the same is hereby appropriated out of any money in the Treasury not otherwise appropriated for Proviso.the immediate completion of said battery: Provided, That in the contract for the completion of said vessel it shall be stipulated that no part of the money claimed by Edwin A. Stevens to have been heretofore expended by him upon said vessel shall be refunded until the amount of said claim shall be established to the satisfaction of the Secretary of the Navy, and the payment of said sum shall be contingent upon the success of said vessel as an iron-clad, sea-going, war steamer, to be determined by the President, and such contract shall stipulate the lime within which Proviso.the vessel shall be completed: Provided nevertheless, That said money shall not be expended unless the Secretary of the Navy is of opinion that the same will secure to the public service an efficient steam battery
 
-Vol. x. p. 678.
+Stevens battery.
 
-And be it further enacted, That so much of the first section of the act approved August fifth, eighteen hundred and fifty-four, as authorizes the appointment of civilians to superintend the national armories be, and the same is hereby, repealed, and that the superintendents of these armories shall be appointed hereafter from officers of the Ordnance Department.
+Proviso.
 
-Approved, August 6, 1861.
+Proviso.
+
+And be it further enacted, That the sum of thirteen millions ofTHIRTY-SEVENTH CONGRESS. Sess. II. Ch. 57, 58. 1862.381 dollars be appropriated, out of any money in the Treasury not otherwiseIron-clad steam-vessels. appropriated, to enable the Secretary of the Navy to construct iron-clad steam-vessels of war.
+
+Iron-clad steam-vessels.
+
+And be it further enacted, That the Secretary of the NavyNavy ration of coffee and sugar may he commuted for extract of coffee, &c. be authorized to commute the navy ration of coffee and sugar for the extract of coffre combined with milk and sugar, to be procured in the same manner and under like restrictions and guarantees as are preserved meats, pickles, butter, and desiccated vegetables, if he shall believe it will be conducive to the health and comfort of the navy, and not more expensive to the Government than the present ration, and if it shall be acceptable to the men.
+
+Navy ration of coffee and sugar may he commuted for extract of coffee, &c.
+
+Approved, April 17, 1862.
