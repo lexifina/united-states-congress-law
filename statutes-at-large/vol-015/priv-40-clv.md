@@ -1,11 +1,13 @@
 ## An Act
 
-granting a Pension to Carrie E. Burdett.
+for the Relief of Mary A. Filler.
 
-July 13, 1868.
+March 3, 1869.
 
-That the Secretary of the InteriorPension to Carrie E. Burdett. be, and he is hereby, authorized and directed to place the name of Carrie E. Burdett, widow of James F. Burdett, late an acting assistant surgeon in the military service, on the pension roll at the rate of seventeen dollars per month, to commence on the sixth day of August, eighteen hundred and sixty-six, and to continue during her widowhood.
+Preamble.
 
-Pension to Carrie E. Burdett.
+Mary A. Filler may receive back pay due Henry Drenning.
 
-Approved, July 13, 1868.
+That Mary A. Filler, foster mother of said Henry Drenning, shall be entitled to receive the back pay due to the said Henry Drenning at the time of his death, and the bounty to which he would have been entitled by law.
+
+Approved, March 3, 1869.
