@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of James L. Kenner.
+for the relief of Archibald R. S. Hunter.
 
-April 20, 1838.
+March 2, 1839.
 
-That the Secretary of the Treasury pay, out of Payment for a horse.any money not otherwise appropriated, to James L. Kenner, late a private in Captain Hargrave’s company of South Carolina mounted volunteers, in the service of the United States, in Florida, the value of a horse, of which lie was owner, and had in said service; but which horse, by the order of Brigadier-General Eustis, was turned over to the quartermaster at Tampa Bay, in April, eighteen hundred and thirty-six; which value shall be ascertained when said Kenner shall produce to the accounting officers of the treasury the original appraisal, or the affidavits of the appraisers as to the value they adjudged said horse to be.
+That the Secretary of the Treasury pay to Archibald R. S. Hunter the sum of twenty-five dollars, for forage taken forPayment for forage taken for public service. the use of a troop of volunteer militia, who were in the service of the United States during the year eighteen hundred and thirty-six, while said troop were without the rations of forage allowed by law.
 
-Payment for a horse.
+Payment for forage taken for public service.
 
-Approved, April 20, 1838.
+Approved, March 2, 1839.
