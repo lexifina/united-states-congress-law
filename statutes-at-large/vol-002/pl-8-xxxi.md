@@ -1,37 +1,75 @@
 ## An Act
 
-altering the sessions of the District Courts of the United States for the districts of Virginia, Rhode Island, and fur the district of West Tennessee.
+further providing for the government of the district of Louisiana.(a)(a) By the act of June 4, 1812, chap. 95, entitled, “An act for providing for the government of the territory of Missouri,” the territory of Louisiana shall be called “Missouri.”
 
-March 23, 1804.
+March 3, 1805.
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That the sessions of the districtSessions of the district court of Virginia altered.Court at Norfolk to commence June and December 15th, 1805, at Richmond, May and November 19th.If either of the days Sunday, the court to commence on the following day.Writs and process continued over accordingly. court for the district of Virginia, directed by law to be held in the town of Norfolk, shall be hereafter held and commence on the fifteenth day of June, and on the fifteenth day of December, in every year; and that the sessions of the said court, directed by law to be held in the city of Richmond, shall be held and commence on the nineteenth day of May, and on the nineteenth day of November, in every year.(a)(a) By the act of March 24, 1819, the sessions of the court are to be held at Richmond on the 1st day of April, and the 15th day of October, and at Norfolk on the 1st day of May, and the 1st day of November.
+District of Louisiana changed into that of the territory of Louisiana, with a different government.
 
-Sessions of the district court of Virginia altered.
+1804, ch. 38.
 
-Court at Norfolk to commence June and December 15th, 1805, at Richmond, May and November 19th.
+That all that part of the country ceded by France to the United States, under the general name of Louisiana, which, by an act of the last session of Congress, was erected into a separate district, to be called the district of Louisiana, shall henceforth be known and designated by the name and title of the Territory of Louisiana, the government whereof shall be organized and administered as follows:
 
-If either of the days Sunday, the court to commence on the following day.
+The executive power shall be vested in a governor, who shall reside Executive power vested in a governor. How appointed, &c. His powers and authorities. in said territory, and hold his office during the term of three years, unless sooner removed by the President of the United States. He shall be commander in chief of the militia of the said territory, superintendent ex officio of Indian affairs, and shall appoint and commission all officers in the same, below the rank of general officers; shall have power to grant pardons for offences against the same, and reprieves for those against the United States, until the decision of the President thereon shall be known.
 
-Writs and process continued over accordingly.
+Executive power vested in a governor.
 
-And be it further enacted, That when either of the said days shall happen to be a Sunday, the sessions of the said court shall commence on the following day.
+How appointed, &c.
 
-And be it further enacted, That all writs and process which have been issued, and all recognizances returnable, and all suits and other pleadings which have been continued, to the said district court, directed by law to be holden in Norfolk, on the third Tuesday in March next, shall be returned and held continued to the fifteenth day of June next; and in like mariner, all writs and process which [have] been issued, and all recognizances returnable, and all suits and other proceedings which have been continued to the said district court, directed by law to be holden in the city of Richmond, on the third Tuesday in June next, shall be returned, and held continued to the nineteenth day of May next.
+His powers and authorities.
 
-And be it further enacted, That from and after the first daySessions of the district court of Rhode Island altered. of April next, the session of the district court for the district of Rhode Island, shall commence at Newport, on the second Tuesday in May, and third Tuesday in October ; at Providence, the first Tuesday in August, and the first Tuesday in February, annually; any Jaw to the contrary notwithstanding.
+That there shall be a secretary, whose commission shall continue Secretary to be appointed— His duties, &c. in force for four years, unless sooner revoked by the President of the United States, who shall reside in the said territory, and whose duty it shall be, under the direction of the governor, to record and preserve all the papers and proceedings of the executive, and all the acts of the governor and of the legislative body, and transmit authentic copies of the same every six months, to the President of the United States. In case of a vacancy of the office of governor, the government of the said territory shall be exercised by the secretary.
 
-Sessions of the district court of Rhode Island altered.
+Secretary to be appointed—
 
-And be it further enacted, That all suits, process, and proceedings,Writs and process continued over accordingly. of what nature or kind soever, pending in, or made returnable274EIGHTH CONGRESS. Sess. I. Ch. 32, 33. 1804. to said court, shall, after the said first day of April next, be continued over until the next court to be held in conformity to this act.
+His duties, &c.
 
-Writs and process continued over accordingly.
+That the legislative power shall (be) vested in the governor and Legislative powers, in whom and how vested. No law to be valid if inconsistent with the constitution and laws of the United States. All criminal trials shall be by jury. Laws to be published and laid before Congress, and if disapproved of by Congress to cease. in three judges, or a majority of them, who shall have power to establish inferior courts in the said territory, and prescribe their jurisdiction and duties, and to make all laws which they may deem conducive to the good government of the inhabitants thereof: Provided however, that no law shall be valid which is inconsistent with the constitution and laws of the United States, or which shall lay any person under restraint or disability on account of his religious opinions, profession, or worship, in all of which he shall be free to maintain his own and not be burthened with those of another. And provided also, that in all criminal prosecutions, the trial shall be by a jury of twelve good and lawful men of the vicinage, and in all civil cases of the value of one hundred dollars, the trial shall be by jury, if either of the parties require it. And the governor shall publish throughout the said territory, all the laws which may be made as aforesaid, and shall from time to time report the same to the President of the United States, to be laid before Congress, which, if disapproved of by Congress, shall thenceforth cease and be of no effect.
 
-And be it further enacted, That the sessions of the districtSessions of the district court of "West Tennessee altered. court for the district of West Tennessee, directed by law to be held in the town of Nashville, shall be hereafter held and commence on the Thursday next succeeding the fourth Mondays of May and November, in every year ; and that all writs and process which have been issued,Process continued over accordingly.See act of February 24, 1807, sec. 4, ch. 16. and all recognizances returnable, and all suits and other proceedings which have been continued to the said district court, directed by law to be held at Nashville, on the fourth Monday of May next, shall be returned and held continued to the Thursday next succeeding said fourth Monday.
+Legislative powers, in whom and how vested.
 
-Sessions of the district court of "West Tennessee altered.
+No law to be valid if inconsistent with the constitution and laws of the United States.
 
-Process continued over accordingly.
+All criminal trials shall be by jury.
 
-See act of February 24, 1807, sec. 4, ch. 16.
+Laws to be published and laid before Congress, and if disapproved of by Congress to cease.
 
-Approved, March 23, 1804.
+That there shall be appointed three judges, who shall hold their Judges to be appointed, to hold their offices for four years, to hold two courts in a year. At what place. Their jurisdiction. offices for the term of four years, who, or any two of them, shall hold annually two courts within the said district, at such place as will be most convenient to the inhabitants thereof in general: shall possess the same jurisdiction which is possessed by the judges of the Indiana territory, and shall continue in session until all the business depending before them shall be disposed of.
+
+Judges to be appointed, to hold their offices for four years, to hold two courts in a year.
+
+At what place.
+
+Their jurisdiction.
+
+And be it further enacted, That for the more convenient Governor to lay out the territory into districts, &c. distribution of justice, the prevention of crimes and injuries, and execution of process criminal and civil, the governor shall proceed from time 332 EIGHTH CONGRESS. Sess. II. Ch. 33. 1805. to time as circumstances may require, to lay out those parts of the territory in which the Indian title shall have been extinguished, into districts, subject to such alteration as may be found necessary; and he To appoint magistrates, See. for the same. shall appoint thereto such magistrates and other civil officers as he may deem necessary, whose several powers and authorities shall be regulated and defined by law.
+
+Governor to lay out the territory into districts, &c.
+
+To appoint magistrates, See. for the same.
+
+And be it further enacted, That the governor, secretary and Compensations of the Governor, &c. judges, to be appointed by virtue of this act, shall respectively receive the same compensations for their services as are by law established for similar offices in the Indiana territory, to be paid quarter yearly out of the treasury of the United States.
+
+Compensations of the Governor, &c.
+
+And be it further enacted, That the governor, secretary, Oaths of office of the Governor, &c. Before whom the oaths of office shall be taken. judges, justices of the peace, and all other officers civil or military, before they enter upon the duties of their respective offices, shall take an oath, or affirmation, to support the constitution of the United States, and for the faithful discharge of the duties of their office; the governor before the President of the United States, or before a judge of the supreme or district court of the United States, or before such other person as the President of the United States shall authorize to administer the same; the secretary and judges before the governor; and all other officers before such person as the governor shall direct.
+
+Oaths of office of the Governor, &c.
+
+Before whom the oaths of office shall be taken.
+
+And be it further enacted, That the governor, secretary, and Governor, &c. to be appointed by the President during the recess of the Senate; but to be nominated by him at the next succeeding session for the Senate’s concurrence. judges, to be appointed by virtue of this act, and all the additional officers authorized thereby, or by the act for erecting Louisiana into two territories, and providing for the temporary government thereof, shall be appointed by the President of the United States, in the recess of the Senate, but shall be nominated at their next meeting for their advice and consent.
+
+Governor, &c. to be appointed by the President during the recess of the Senate; but to be nominated by him at the next succeeding session for the Senate’s concurrence.
+
+And be it further enacted, That the laws and regulations, in force in the said district, at the commencement of this act, and not inconsistent with the provisions thereof, shall continue in force, until Laws in force to continue in force, unless they be inconsistent with the act. altered, modified, or repealed by the legislature.
+
+Laws in force to continue in force, unless they be inconsistent with the act.
+
+And be it further enacted, That so much of an act, intituled “An act erecting Louisiana into two territories, and providing for the temporary government thereof,” as is repugnant to this act, shall, Repeal of part of a former law. Act of March 26, 1804, ch. 38. from and after the fourth day of July next, be repealed, on which said fourth day of July, this act shall commence and have full force.
+
+Repeal of part of a former law.
+
+Act of March 26, 1804, ch. 38.
+
+Approved, March 3, 1805.
