@@ -1,11 +1,19 @@
 ## An Act
 
-concerning prisoners of the United States committed to the gaol in the County of Providence and State of Rhode Island.
+making an appropriation for the temporary support of certain destitute Kickapoo Indians, and to defray the expense of removing and subsisting the Swan Creek and Black River Indians of Michigan.
 
-June 12, 1840.
+March 3, 1841.
 
-The prisoners of the U. S. to be kept under the like restrictions as those of Rhode Island.
+[Obsolete.]
 
-That all prisoners committed to the present gaol in the County of Providence and State of Rhode Island under the authority of the United States, shall be kept until discharged by due course of the laws thereof under the like restrictions and penalties as in the case of prisoners committed to said gaol under the authority of said State of Rhode Island.
+Temporary support of destitute Kickapoo Indians.
 
-Approved, June 12, 1840.
+Payment of the Chickasaw clerks.
+
+That the sum of twenty-two thousand dollars be appropriated, out of any moneys in the Treasury not otherwise appropriated, for the temporary support of certain destitute Kickapoo Indians, and that those clerks specially charged with the business of the Chickasaws be paid as heretofore out of the Chickasaw fund such sums as the President of the United States shall authorize.
+
+And be it further enacted, That the proper accounting officersSettlement of the accounts of Clements, Bryan & Co. of the Treasury Department be, and they are hereby, directed to adjust and settle the accounts of Clements, Bryan and Company, with the United States, arising under a contract, alleged to have been made on the twelfth June, eighteen hundred and thirty-eight, for subsisting the emigrating Cherokee Indians, upon principles of equity and justice; Provided, That in settling said accounts said accounting officers shall also take into consideration the contract of said Clements, Bryan and Company, with the United States of the twenty-seventh June, eighteen hundred and thirty-eight, and deduct any profits which they may have made under said last-mentioned contract, from whatever amount may be found due to them under said contract of June twelfth, eighteen hundred and thirty-eight; and such balance so found to be due, shall be paid out of any moneys in the Treasury not otherwise appropriated.
+
+Settlement of the accounts of Clements, Bryan & Co.
+
+Approved, March 3, 1841.
