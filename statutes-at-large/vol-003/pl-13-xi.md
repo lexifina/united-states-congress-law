@@ -1,29 +1,21 @@
 ## An Act
 
-to raise three regiments of riflemen.
+supplementary to an act, laying duties on notes of banks, bankers, and certain companies, on notes, bonds, and obligations, discounted by banks, bankers, and certain companies, and on bills of exchange of certain descriptions.(a)(a) Repealed by act of Dec. 23, 1817, ch. 1.
 
-Feb. 10, 1814.
+Dec. 10, 1814.
 
-[Obsolete.]
+Act of Aug. 2, 1813, ch. 53.
 
-That there be imme- THIRTEENTH CONGRESS. Sess. II. Ch. 14. 1814. 97 diately raised such number of regiments of riflemen, not exceeding three,Certain number of regiments of riflemen authorized. as in the opinion of the President will best promote the military service, to serve for five years, or during the war, unless sooner discharged.
+Secretary of the Treasury may make a composition with private bankers in lieu of stamp duty.
 
-Certain number of regiments of riflemen authorized.
+That in respect to the stamp duties of any of the notes of private bankers which are subject by law to such duties, it shall be lawful for the Secretary of the Treasury to agree to an annual composition, in lieu thereof, with any of the said private bankers, at the rate of one and a half per centum on the amount of the annual profit made by such private bankers respectively, upon the capital employed in the business of their respective banks, to be ascertained as is hereinafter provided.
 
-And be it further enacted, That each regiment shall consistComponent parts of each regiment. of one colonel, one lieutenant colonel, two majors, one adjutant, one paymaster, one quartermaster, one surgeon, one surgeon’s mate, one serjeant-major, one quartermaster’s serjeant, two principal musicians, and ten companies.
+Statements to be made by private bankers, and after verified by oath or affirmation.
 
-Component parts of each regiment.
+And be it further enacted, That every private banker, who shall be desirous to enter into the composition aforesaid, shall, at the time of proposing the same, transmit to the Secretary of the Treasury a statement, verified by his own oath or affirmation, and that of his cashier, or principal clerk, of the amount of the capital employed, or to be employed in his bank, and the charges and expenses of conducting the business thereof, in such detail as shall be satisfactory to the Secretary of the Treasury. And every private banker, after entering into such composition, shall keep a weekly account of his discounts, issues of bank notes, and deposits, and shall, once in every month, transmit to the Secretary of the Treasury a transcript thereof, verified by oath or affirmation as aforesaid, and he shall also, half yearly, make and transmit to the Secretary of the Treasury a statement of the profits of his bank for the preceding half year, verified as aforesaid.
 
-And be it further enacted, That each company shall consistOf each company. of one captain, one first lieutenant, one second lieutenant, one third lieutenant, and one ensign, five serjeants, four corporals, two musicians, and ninety privates.
+Mode of ascertaining profits in order to a composition with the banks.
 
-Of each company.
+And be it further enacted, That for the purpose of carrying such compositions into effect, the Secretary of the Treasury may, from time to time, estimate the profits of the said private bankers respectively, either according to the amount of the capital by them respectively stated to be employed in the business of their respective banks as aforesaid, and the half-yearly profits by them respectively stated to be actually made thereon as aforesaid, or according to the amount of the capital, which, upon the general principle and practice of banking, would be requisite and proper for conducting the business of a bank, to the extent appearing upon the said monthly returns of the said private bankers respectively, and the usual profits made upon such capital. And the said private bankers, respectively, shall pay to the collector of internal duties for the district wherein their banks respectively are established, for the use of the United States, a composition in lieu of the said stamp duties, at the rate of one and a half per centum on the profits of their respective banks, estimated and ascertained in either of the modes aforesaid.
 
-And be it further enacted, That each man recruited under theBounty, pay, emoluments, &c., &c. of the officers and men. authority of this act be allowed the same bounty in land and money as is allowed by law to men enlisted for five years, or during the war, and that the officers, non-commissioned officers, musicians, and privates, shall receive the same pay, clothing, subsistence, and forage, be entitled to the same provisions for wounds or disabilities, the same benefits and allowances, and be placed in every respect on the same, footing as the other regular troops of the United States.
-
-Bounty, pay, emoluments, &c., &c. of the officers and men.
-
-And be it further enacted, That each company of the regimentNumber of privates in each company. of riflemen authorized to be raised by the act of April twelfth, one thousand eight hundred and eight, shall consist of ninety privates.
-
-Number of privates in each company.
-
-Approved, February 10, 1814.
+Approved, December 10, 1814.
