@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Captain James Mc. Mc. Intosh, of the United States Navy.
+for the Relief of Henry Hubbard.
 
-May 5, 1858.
+Feb. 9, 1859.
 
-That the Secretary of the Treasury be, and he hereby is, directed, out of any money in the treasury not otherwise appropriated, to pay to Captain James Mc. Mc Intosh, of $204.95 to be paid Capt. James Mc. Mc. Intosh.the United States navy, the sum of two hundred and four dollars and ninety-five cents, being the difference between the sum paid to him at the treasury as commander “on other duty,” and that which was due to him as such officer “attached to a vessel for sea service,” and being in full for his services as an officer of the West India squadron from the fourteenth day of August, eighteen hundred and thirty-seven, to the third day of September, eighteen hundred and thirty-eight.
+That there be allowed and paid, out of any money in the treasury not otherwise appropriated, to Henry Hubbard, the sum of six hundred and seventy-two dollar’s and seventy-five cents, for his services as United States agent charged with the safe keeping $672,75 and interest to be paid Henry Hubbard.of the public property at the harbor of Ashtabula, in the State of Ohio, as certified by the Bureau of Topographical Engineer’s, with interest, at the rate of six per centum per annum, from the eleventh of June, eighteen hundred and fifty-six, from which time payment is shown to have been delayed for want of appropriation.
 
-$204.95 to be paid Capt. James Mc. Mc. Intosh.
+$672,75 and interest to be paid Henry Hubbard.
 
-Approved, May 5, 1858.
+Approved, February 9, 1859.
