@@ -1,11 +1,11 @@
 ## An Act
 
-granting an Invalid Pension to Nathan Randall.
+for the Relief of Mrs. Mary Ann Henry.
 
-June 9, 1860.
+March 2, 1861.
 
-That the Secretary of the Interior be, and he is hereby, authorized and directed to place the name ofNathan Randall to have pension. Nathan Randall, of the State of New York, on the invalid pension roll, at the rate of eight dollars per month, and to pay him at that rate from the twelfth day of January, eighteen hundred and fifty-eight, during his natural life.
+That the Commissioner ofNaval pension to Mary Ann Henry. Pensions be, and he is hereby, authorized and required to place the name of Mrs. Mary Ann Henry, of Pennsylvania, widow of the late Captain Henry Henry, of the United States navy, on the naval pension roll, at the rate of twenty dollars per month, to commence from the first January, eighteen hundred and fifty-eight, the date of her application, and to continue during her life, unless she shall again marry, in which case the pension shall cease from the date of said marriage.
 
-Nathan Randall to have pension.
+Naval pension to Mary Ann Henry.
 
-Approved, June 9, 1860.
+Approved, March 2, 1861.
