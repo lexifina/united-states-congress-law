@@ -1,23 +1,13 @@
 ## An Act
 
-to continue the corporate existence of the Banks in the District of Columbia.(a)(a) An act to revive and extend the charters of certain banks in the District of Columbia, August 25, 1811, chap. 12. An act to extend the charters of the District banks, June 17, 1844, chap. 98.
+to define and establish the eastern boundary line of the Territory of Iowa.
 
-An act to revive and extend the charters of certain banks in the District of Columbia, August 25, 1811, chap. 12.
+March 3, 1839.
 
-An act to extend the charters of the District banks, June 17, 1844, chap. 98.
+Eastern boundary of Iowa.
 
-May 31, 1838.
-
-[Expired.]
-
-Charters of Farmers’ and Mechanics’ Bank. Bank of the Metropolis, &c. extended to 4th July, 1840, &c.
+That the middle or centre of the main channel of the river Mississippi shall be deemed, and is hereby declared, to be the eastern boundary line of the Territory of Iowa, so far or to such extent as the said Territory is bounded eastwardly by or upon said river: Provided, however, That the said TerritoryProviso. of Iowa shall have concurrent jurisdiction upon the said Mississippi river with any other conterminous State or Territory so far or to such extent as the said river shall form a common boundary between the aforesaid Territory of Iowa and any other such conterminous State or Territory.
 
 Proviso.
 
-To cease receiving or paying out all paper currency of less denomination than five dollars, on or before the day of the promulgation of this act.
-
-To redeem all their notes of the denomination of five dollars in gold or silver, from and after the first day of August, in the present year.
-
-To resume specie payments in full, on or before the first day of January, in the year one thousand eight hundred and thirty-nine, or sooner, if the principal banks of Baltimore and Richmond should sooner resume specie payments in full.
-
-Approved, May 31, 1838.
+Approved, March 3, 1839.
