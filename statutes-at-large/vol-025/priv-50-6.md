@@ -1,15 +1,17 @@
-# Chap. 6: For the relief of Joseph Cox. administrator of Charles Pasters, deceased.
+## Joint Resolution
 
-For the relief of Joseph Cox. administrator of Charles Pasters, deceased.
+making an appropriation for payment to the legal representatives of James B. Eads.
 
-February 1, 1888.
+February 14, 1889.
 
-Preamble.
+Resolved by the Senate and House of Representatives of the United States of America in Congress assembled,
 
-Joseph Cox.
+That there be, and herebyJames B. Eads. is, appropriated, out of any money in the Treasury not otherwise appropriated, the sum of five hundred thousand dollars, to enable the Secretary of War to pay to the legal representatives of JamesPayment to legal representatives. B. Eads half the sum of one million dollars retained by the United States under the act of March third, eighteen hundred and seventy-five,Vol. 18, p. 465. to be paid on the expiration of ten years’ maintenance of the channel the maximum depth and width as required by said act of March third, eighteen hundred and seventy-five and subsequent acts.
 
-That said JosephRelief of. Cox be, and he is hereby, fully acquitted and discharged from all liability to the United States on account of the collection of the check aforesaid, or the appropriation thereof, or of its proceeds, or of the sum of the four hundred and eighty-three dollars and seventy-three cents, so allowed said Charles Pasters, deceased, as aforesaid.
+James B. Eads.
 
-Relief of.
+Payment to legal representatives.
 
-Approved, February 1, 1888.
+Vol. 18, p. 465.
+
+Approved, February 14, 1889.
