@@ -1,19 +1,17 @@
 ## An Act
 
-to continue in force, for a limited time, an act intituled “An act declaring the consent of Congress to an act of the State of Maryland, passed the twenty-eighth of December, one thousand seven hundred and ninety-three, for the appointment of a Health Officer.”
+authorizing an expenditure and making an appropriation for the Prosecution of the Claims of certain Citizens of the United States, for Property captured by the belligerent Powers.
 
-May 6, 1796.
+March 3, 1797.
 
 [Obsolete.]
 
-Consent of Congress granted to the act of Maryland for collecting a duty of one cent per ton on vessels coming into Baltimore district from a foreign voyage.
+Fifty thousand dollars appropriated to prosecute claims of American citizens, in England in prize causes.
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That the consent of Congress be, and is hereby granted and declared, to the operation of an act of the General Assembly of Maryland, passed the twenty-eighth of December, one thousand seven hundred and ninety-three, intituled “An act to appoint a health officer, for the port of Baltimore, in Baltimore county,” so far as to enable the state aforesaid to collect a duty of one cent per ton, on all vessels coming into the district of Baltimore, from a foreign voyage, for the purposes in the said act intended.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled. That the President of the United States be, and he is hereby authorized to advance, on account of the several prize causes before the court of admiralty and court of appeals in England, a sum sufficient to defray the costs thereof, so far as the agents of the United States may have become sureties for the same. And that for defraying, during the year one thousand seven hundred and ninety-seven, that expense, and that which may be incurred in procuring from the admiralty courts of any of the belligerent powers, copies of papers relative to the property of American citizens, captured by any of the said powers, a sum not exceeding fifty thousand dollars, shall be, and hereby is appropriated, in addition to the sums which, from the appropriations for intercourse with foreign nations, have been expended under the direction of the President of the United States, in the prosecution of those claims; which sum shall be paid from any monies which may be in the treasury, not otherwise appropriated.
 
-Limitation of the act.
+Costs incurred by the United States to be deducted from the sums recovered.
 
-And be it further enacted, That this act shall be in force for See page 546, post.one year, and from thence to the end of the next session of Congress thereafter, and no longer.
+And be it further enacted, That from the money which has been, or which shall be received on any claim, as aforesaid, all costs in the prosecution therefor, which have been, or which shall be incurred by the United States, shall be taken and deducted, or otherwise refunded, and shall be accounted for by the agent or agents employed therein, under the direction of the President; which account, as far as may be then had, shall be submitted to Congress at their next session.
 
-See page 546, post.
-
-Approved, May 6, 1796.
+Approved, March 3, 1797.
