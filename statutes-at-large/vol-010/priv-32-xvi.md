@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of James Ferguson, surviving partner of the firm of Ferguson and Milhado.
+for the Relief of Sidney S. Alcott.
 
-March 19, 1852.
+Jan. 13, 1853.
 
-That the Secretary of Repayment to James Ferguson of duties alleged to have been paid by Ferguson & Milhado on goods burnt while in public store.the Treasury be, and he is hereby authorized and directed to pay to James Ferguson, surviving partner of the late firm of Ferguson and Milhado, of the city of Norfolk, in Virginia, out of any moneys in the treasury not otherwise appropriated, a sum not exceeding seven hundred and thirty-five dollars and sixty cents, being the amount alleged to have been paid by them in discharge of their bond given the United States, dated May twenty-second, eighteen hundred and forty-eight, for duties on one hundred and forty-two hogsheads of molasses, which were destroyed by fire, while in public store, on the fourteenth day of June, eighteen hundred and forty-eight: Provided, That satisfactory evidence shall be produced to the Secretary of the Treasury of the destruction of said merchandise by fire as aforesaid.
+That Sidney S. Alcott be, and Sidney S. Alcott allowed to enter a certain quantity of land.he is hereby authorized to enter, within twelve months after the passage of this act, with the Register of the Land Office at Ionia, in the State of Michigan, the south-east quarter of section thirty-four, township two north, of range five west; or in case the same has already been entered, then the same quantity of land belonging to the United States subject to entry in said district, which shall be in full of all claims by said Alcott against the United States for and on account of the sum of two hundred dollars paid to the receiver of said office for land, in December, eighteen hundred and thirty-six, for which he has received no equivalent.
 
-Repayment to James Ferguson of duties alleged to have been paid by Ferguson & Milhado on goods burnt while in public store.
+Sidney S. Alcott allowed to enter a certain quantity of land.
 
-Approved, March 19, 1852.
+Approved, January 13, 1853.
