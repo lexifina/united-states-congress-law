@@ -1,17 +1,23 @@
 ## An Act
 
-to repeal Section twenty-three of Chapter seventy-nine of the Acts of the Third Session of the Thirty-Seventh Congress, relating to Passports.
+for the Relief of certain drafted Men.
 
-May 30, 1866.
+Feb. 28, 1867.
 
-1863, ch. 79, § 23.
+Preamble.
 
-Vol. xii. p. 754.
+1864, ch. 13, § 5. Vol. xiii. p. 6.
 
-That section twenty-three of anRepeal. act entitled “An act making appropriations for sundry civil expenses of the government for the year ending June thirty, eighteen hundred and sixty-four, and for the year ending the thirtieth June, eighteen hundred and sixty-three, and for other purposes,” be, and the same is hereby, repealed. And hereafter passports shall be issued only to citizens of thePassports to issue only to citizens. United States.
+Drafted persons who paid commutation and were required to serve or furnish a substitute, may have $ 300 refunded.
 
-Repeal.
+Appropriation.
 
-Passports to issue only to citizens.
+That the Secretary of War is hereby authorized and directed to refund to each person drafted as aforesaid, who paid commutation and was also required to enter the service or furnish a substitute as aforesaid, the sum of three hundred dollars, being the sum of money so as aforesaid paid by him; and there is hereby appropriated, out of any money in the treasury not otherwise appropriated, a sum sufficient to make such payments.
 
-Approved, May 30, 1866.
+And be it further enacted, That the Secretary of War is authorizedAmount paid by drafted persons who furnished substitutes, &c. when not liable to personal service or draft, to be refunded. and required to refund from the commutation money the amount (not exceeding three hundred dollars in any one case) paid by any person drafted during the late war who furnished a substitute or paid commutation money, wherever it shall appear that, under the decisions and rules of the War Department governing at the time, the said person was entitled to discharge from the obligation to render personal service under the draft for which he paid money or furnished a substitute, and to refund, in like manner, in all cases wherein it shall appear that a person so having paid commutation money or furnished a substitute was not legally liable to draft: Provided, That this section shall apply only to claims receivedThis section to apply only to certain claims. at the War Department prior to its passage.
+
+Amount paid by drafted persons who furnished substitutes, &c. when not liable to personal service or draft, to be refunded.
+
+This section to apply only to certain claims.
+
+Approved, February 28, 1867.
