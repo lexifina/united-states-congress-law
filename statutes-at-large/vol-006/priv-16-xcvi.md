@@ -1,17 +1,15 @@
 ## An Act
 
-for the relief of Samuel B. Beall.
+for the relief of the children of Dominick Lynch.
 
-May 11, 1820.
+March 3, 1835.
 
-That the proper accounting officers of the treasury department be, and they are hereby, authorized and directed toTo be paid the amount of two final settlement certificates, which were lost, &c. pay to Samuel B. Beall, the amount of two final settlement certificates, issued to the said Samuel B. Beall on the first of February, one thousand seven hundred and eighty-five, for his services as a lieutenant in the army of the United States, during the revolutionary war, and numbered eighty-nine thousand four hundred and fifty-six, and eighty-nine thousand four hundred and fifty-seven, together with interest on the said certificates, at the rate of six per centum per annum, from the times they bore interest, respectively; which said certificates were lost by the said Samuel B. Beall, and remain yet outstanding and unpaid: Provided, That, before payment is made as aforesaid, the said SamuelProviso. B. Beall shall give bond to the United States, to be approved of by the Secretary of the Treasury, to refund the money, should the said certificates hereafter be presented for payment.
+Certain estate to be released and assigned to them.That the Secretary of the Treasury be, and he is hereby, authorized, on behalf of the United States, to cause to be released and assigned to the children of Dominick Lynch the interest in the estate of his father, heretofore assigned by the said Dominick Act of March 2, 1831, ch. 62.for the use of the United States, upon obtaining the benefit of the act for the relief of certain insolvent debtors of the United States, passed the Act of July 14, 1832, ch. 230.second of March, eighteen hundred and thirty-one, and the act in addition thereto, passed the fourteenth of July, eighteen hundred and thirty-two.
 
-To be paid the amount of two final settlement certificates, which were lost, &c.
+Certain estate to be released and assigned to them.
 
-Proviso.
+Act of March 2, 1831, ch. 62.
 
-And be it further enacted, That the sums to be paid, in pursuanceAppropriation. of the first section of this act, shall be paid out of any money in the treasury, not otherwise appropriated.
+Act of July 14, 1832, ch. 230.
 
-Appropriation.
-
-Approved, May 11, 1820.
+Approved, March 3, 1835.
