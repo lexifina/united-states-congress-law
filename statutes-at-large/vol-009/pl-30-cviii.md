@@ -1,25 +1,83 @@
 ## An Act
 
-amending the Act entitled “An Act granting Half Pay to Widows or Orphans, where their Husbands and Fathers have died of Wounds received in the Military Service of the United States,” in Case of deceased Officers and Soldiers of the Militia and Volunteers, passed July fourth, eighteen hundred and thirty-six.
+to establish the Home Department, and to provide for the Treasury Department an Assistant Secretary of the Treasury, and a Commissioner of the Customs.
 
-July 21, 1848.
+March 3, 1849.
 
-1836, ch. 362.
+That, from and after New executive department created, to lie called the “Department of the Interior.”the passage of this act, there shall be created a new executive department of the government of the United States, to be called the Department of the Interior; the head of which department shall be called the Secretary of the Interior, who shall be appointed by the President of the United States, by and with the advice and consent of the Senate, Secretary of the Interior—how to be appointed: his salary.and who shall hold bis office by the same tenure, and receive the same salary, as the Secretaries of the other executive departments, and who shall perform all the duties assigned to him by this act.
 
-That the provisions Provisions of the net of July 4, 1846, ch. 362, granting half pay to widows or orphans, &c., made Applicable to all widows or orphans of officers, soldiers, &c., who were in the army 1st March, 1846, and during the present war with Mexico.of the first section of the act entitled “An Act granting half pay to widows or orphans, where their husbands and fathers have died of wounds received in the military service of the United States, in certain cases, and for other purposes,” approved July fourth, eighteen hun-250 THIRTIETH CONGRESS. Sess. I. Ch. 109. 1848.dred and thirty-six, shall be applicable to all widows and orphans of officers, non-commissioned officers, musicians, and soldiers of the army of the United States, who were in the army of the United States on the first day of March, eighteen hundred and forty-six, or at any subsequent period during the present war between the United States and Mexico.
+New executive department created, to lie called the “Department of the Interior.”
 
-Provisions of the net of July 4, 1846, ch. 362, granting half pay to widows or orphans, &c., made Applicable to all widows or orphans of officers, soldiers, &c., who were in the army 1st March, 1846, and during the present war with Mexico.
+Secretary of the Interior—how to be appointed: his salary.
 
-And be it further enacted, That all widows and orphans of officers, non-commissioned officers, musicians, and privates, whether Widows and orphans herein provided for to receive the same rate of pensions as is provided for in the above act. Proviso.of the regular army or of volunteers, who have died since the first day of April, one thousand eight hundred and forty-six, or who may die during the war with Mexico, from wounds received or from disease contracted while in the line of duty, shall be entitled to the same rate of pension as is provided for in the first section of the before-mentioned act, under like limitations and restrictions: Provided, Said death has occurred, or may hereafter occur, while said officers, non commissioned officers, musicians, or privates, were in the service of the United States, and in the line of duty; or while returning to their usual place of residence in the United States, after having received a discharge upon a surgeon's certificate for disability incurred from wounds received, or disease contracted, while in the line of duty, or Proviso.while on their march to join the army in Mexico: And provided further, That this act shall not be applicable to the widows and orphans of such officers, non-commissioned officers, musicians, or privates, who have not served in Mexico, or at posts or stations on the borders of Mexico; except where such officers, non-commissioned officers, musicians, or privates, have died while on their march to join the army in Mexico.
+And be it further enacted, That the Secretary of the Interior Secretary of the Interior to have supervision of the patent office;shall exercise and perform all the acts of supervision and appeal in regard to the office of Commissioner of Patents, now exercised by the Secretary of State; and the said Secretary of the Interior shall sign all requisitions for the advance or payment of money out of the treasury on estimates or accounts, subject to the same adjustment or contro now exercised on similar estimates or accounts by the First or Fifth Auditor and First Comptroller of the Treasury.
 
-Widows and orphans herein provided for to receive the same rate of pensions as is provided for in the above act.
+Secretary of the Interior to have supervision of the patent office;
+
+And be it further enacted, That the Secretary of the Interior And of the General Land Office;shall perform all the duties in relation to the General Land Office, of supervision and appeal, now discharged by the Secretary of the Treasury; and the said Secretary of the Interior shall sign all requisitions for the advance or payment of money out of the treasury, on estimates or accounts, approved or certified by the Commissioner of the General Land Office, subject to the same control now exercised by the First Comptroller of the Treasury.
+
+And of the General Land Office;
+
+And be it further enacted, That the supervisory power now And of the accounts of marshals, clerks, and officers of Courts of the United States, &c.;exercised by the Secretary of the Treasury over the accounts of the marshals, clerks, and other officers of all the courts of the United States, shall be exercised by the Secretary of the Interior, who shall sign all requisitions for the advance or payment of money out of the treasury, on estimates or accounts, subject to the same control now exercised on like estimates or accounts by the First Auditor and First Comptroller of the Treasury.
+
+And of the accounts of marshals, clerks, and officers of Courts of the United States, &c.;
+
+And be it further enacted, That the Secretary of the Interior And of the Commissioner of Indian Affairs, &c.;shall exercise the supervisory and appellate powers now exercised by the Secretary of the War Department, in relation to all the acts of the Commissioner of Indian Affairs; and shall sign all requisitions for the advance or payment of money out of the treasury, on estimates or accounts, subject to the same adjustment or control now exercised on similar estimates or accounts by the Second Auditor and Second Comptroller of the Treasury.
+
+And of the Commissioner of Indian Affairs, &c.;
+
+And be it further enacted, That the Secretary of the Interior And of the Commissioner of Pensions, &c.;shall exercise the supervisory and appellate powers now exercised by the Secretaries of the War and Navy Departments, in relation to all the acts of the Commissioner of Pensions; and shall sign all requisitions for the advance or payment of money out of the treasury, on estimates or accounts, subject to the same adjustment or control now exercised on similar estimates or accounts by the Third or Fourth Auditors and Second Comptroller of the Treasury.
+
+And of the Commissioner of Pensions, &c.;
+
+And be it further enacted, That the Secretary of the Interior And of the taking and making returns of census, &c.;shall exercise all the supervisory and appellate powers now exercised by the Secretary of State, in relation to all acts of marshals and others in taking and returning the census of the United States; and shall sign all requisitions for the advance or payment of money out of the treasury, on estimates or accounts, subject to the same adjustment or 396control now exercised over similar estimates and accounts by the Fifth Auditor and First Comptroller of the Treasury.
+
+And of the taking and making returns of census, &c.;
+
+And of the lead and other mines of the U. States;
+
+And be it further enacted, That the supervisory and appel late powers now exercised by the Secretary of the Treasury over the lead and other mines of the United States, and over the accounts of the agents thereof, shall be exercised by the Secretary of the Interior; who shall sign all requisitions for the advance or payment of money out of the treasury, on estimates or accounts, subject to the same adjustment or control now exercised on similar estimates or accounts by the Second Auditor and Second Comptroller of the Treasury.
+
+And of the Commissioner of Public Buildings, &c.;
+
+And be it further enacted, That the supervisory and appel late powers now exercised by the President of the United States over the Commissioner of Public Buildings, shall be exercised by the Secretary of the Interior; who shall sign all requisitions for the advance or payment of money out of the treasury, on estimates or accounts, subject to the same adjustment or control now exercised on similar estimates or accounts by the First Auditor and First Comptroller of the Treasury: Proviso.Provided, That nothing in this section contained shall be construed to take from the presiding officers of the two Houses of Congress the power now possessed by them to make and enforce rules and regulations for the care, preservation, orderly keeping, and police of the Capitol, and its appurtenances.
 
 Proviso.
 
-Proviso.
+And over the penitentiary of the District of Columbia.
 
-Pensions under this act to be granted under such rules, &c., as the Secretary of War may prescribe.
+And be it further enacted, That the Secretary of the In terior shall have and exercise a supervisory power and control over the Board of Inspectors and warden of the Penitentiary of the District of Columbia; and shall sign all requisitions for the advance or payment of money out of the treasury on estimates or accounts, subject to the same adjustment or control now exercised on similar estimates or accounts by the First Auditor and First Comptroller of the Treasury.
 
-And be it further enacted, That all pensions under this act shall Ire granted under such rules, regulations, restrictions, and limitations as the Secretary of War, with the approbation of the President of the United States, may prescribe.
+Secretary to appoint a chief clerk: his salary.
 
-Approved, July 21, 1848.
+And be it further enacted, That the Secretary of the Interior is hereby authorized to appoint a chief clerk of his department, who shall receive a salary of two thousand dollars per annum; and that the President of the United States, on the recommendation of the said Secretary of the Interior, may transfer from the Treasury Department Certain clerks in the Treasury Department to be transferred to the office of Secretary of the Interior. Appointment of clerks.proper, to the Department of the Interior, such clerks in the office of the Secretary of the Treasury as perform the duties over which the supervision and control are given by this act to the Secretary of the Interior; which said clerks shall be hereafter subject to the appointing and removing power of the Secretary of the Interior, as also the clerks in the several bureaus heretofore appointed or removable by the heads of departments, which bureaus are transferred by this act to the Department of the Interior.
+
+Certain clerks in the Treasury Department to be transferred to the office of Secretary of the Interior.
+
+Appointment of clerks.
+
+Commissioner of Customs to be appointed.
+
+His salary.
+
+And be it further enacted, That an officer shall be appointed by the President of the United States, by and with the advice and consent of the Senate, in the Department of the Treasury, as one of its bureaus, to be called the Commissioner of Customs, who shall perform all the acts and exercise all the powers, now devolved by law on the First Comptroller of the Treasury, relating to the receipts from customs and the accounts of collectors and other officers of the customs, or connected therewith; who shall hold his office by the same tenure, and receive the same amount of salary, as the First Auditor of the Treasury, and payable in the same manner. And the Secretary of Clerks to be transferred from office of First Comptroller, and chief clerk to be appointed by Secretary of the Treasury.the Treasury shall transfer from the office of the First Comptroller such clerks as may be necessary to the bureau of the Commissioner of Customs, for whom the said Secretary of the Treasury shall also appoint one chief clerk, at a salary of seventeen hundred dollars per annum.
+
+Clerks to be transferred from office of First Comptroller, and chief clerk to be appointed by Secretary of the Treasury.
+
+Assistant Secretary of the Treasury to be appointed: his salary, powers, and duties.
+
+And be it further enacted, That an officer shall be appointed in the Treasury Department by the Secretary of the Treasury, to be THIRTIETH CONGRESS. Sess. II. Ch. 109. 1849. 397called the Assistant Secretary of the Treasury, whose salary shall be three thousand dollars per annum, payable in the same manner as that of the Secretary of the Treasury, who shall examine all letters, contracts, and warrants, prepared for the signature of the Secretary of the Treasury, and who shall perform all such other duties in the office of the Secretary of the Treasury, now performed by some of his clerks, as may be devolved on him by the Secretary of the Treasury; who shall also appoint a clerk at a salary of seventeen hundred dollars per annum, who shall perform such duties as a clerk in the Treasury Department, Clerk at $1700 per annum to be appointed.in aid of said Assistant Secretary, as may be assigned to him by the Secretary of the Treasury.
+
+Clerk at $1700 per annum to be appointed.
+
+And be it further enacted, That the Secretary of the Treasury Messengers and portion of the contingent fund to be transferred from First Comptroller’s office and Treasury Department to office of Commissioner of Customs and Department of Interior.shall transfer from the office of the First Comptroller one of his messengers, to perform the same duties in the office of the Commissioner of Customs, as also such portion of the contingent fund of the office of the First Comptroller as may be required in that of the Commissioner of Customs, in consequence of the transfer of clerks from one office to another, or the transfer of a messenger from that office to another. And the Secretary of the Treasury shall transfer one of his messengers to the office of the Secretary of the Interior, as also such portion of the contingent fund of the office of the Secretary of the Treasury as may be required in the office of the Secretary of the Interior, in consequence of the transfer of clerks from one department to the other.
+
+Messengers and portion of the contingent fund to be transferred from First Comptroller’s office and Treasury Department to office of Commissioner of Customs and Department of Interior.
+
+And be it further enacted, That nothing in this act contained The powers and duties devolved on the Secretary of the Treasury by the Independent Treasury act not to be impaired. 1846, ch. 90.shall be so construed as to affect or impair any of the powers conferred, or duties devolved, on the Secretary of the Treasury, in relation to the transfer, safe-keeping, or disbursement of public moneys, by the act of the sixth of August, one thousand eight hundred and forty-six, entitled “An Act to provide for the better organization of the treasury, and for the collection, safe-keeping, transfer, and disbursement of the public revenue.”
+
+The powers and duties devolved on the Secretary of the Treasury by the Independent Treasury act not to be impaired.
+
+1846, ch. 90.
+
+Approved, March 3, 1849.
