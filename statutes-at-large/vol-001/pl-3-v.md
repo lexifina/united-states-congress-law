@@ -1,13 +1,13 @@
-## An Act
+# Statutes at Large Vol. 1, Item 230
 
-for the remission of the duties arising on the tonnage if sundry French vessels which have taken refuge in the ports of the United States.
+Resolved by the Senate and House of Representatives of theMay 7, 1794.[Obsolete.] United States of America in Congress assembled,
 
-March 7, 1794.
+May 7, 1794.
 
-Remission of tonnage duty to certain French vessels.Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That the duties on the tonnage, to which any of the vessels aforesaid are, or may have been liable, within any of the ports of the United States, be, and are hereby On what proof.remitted: Provided nevertheless, That the master, owner or consignee, of every such vessel shall make proof to the proper officer of the port in which such vessel may be, that the said vessel was compelled to leave the said island of Hispaniola, and to take refuge within the said port, by reason of the calamity aforesaid.
+[Obsolete.]
 
-Remission of tonnage duty to certain French vessels.
+That the President ofClearances tor vessels bound beyond the Cape of Good Hope to be granted during the embargo. the United States be authorized to direct clearances to be granted to any ship or vessels belonging to citizens of the United States, which are now loaded, bound from any port in the United States, for any port beyond the Cape of Good Hope; any thing in the resolution for laying the embargo, to the contrary notwithstanding: Provided, That before the collector of either of the districts of the United States shall grant clearances, or any such vessel shall sail, the owners thereof shall give sufficient security to the satisfaction of such collector, that she shall not unlade her cargo, or any part thereof, at any port or place, previous to her arrival at the Cape of Good Hope.
 
-On what proof.
+Clearances tor vessels bound beyond the Cape of Good Hope to be granted during the embargo.
 
-Approved, March 7, 1794.
+Approved, May 7, 1794.
