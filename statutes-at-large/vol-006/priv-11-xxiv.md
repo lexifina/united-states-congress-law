@@ -1,11 +1,17 @@
 ## An Act
 
-authorizing the discharge of John Kerr from his imprisonment.
+providing for the sale of a tract of land lying in the state of Tennessee, and a tract in the Indiana territory.
 
-April 20, 1810.
+Feb. 25, 1811.
 
-That the marshal for the district of North Carolina, be, and he is hereby authorized and directed to discharge JohnTo be discharged from imprisonment. Kerr from his imprisonment, upon an execution issued against him in behalf of the United States: Provided, That he shall assign and convey all the estate, real and personal, which he may own or be entitled to, to some person for the benefit of the United States, under the direction of the Secretary of the Treasury: And provided also, That any estate, real or personal, which the said John Kerr may hereafter acquire, shall be liable to be taken and sold, in the same manner as if he had never been imprisoned and discharged as aforesaid: Provided, nevertheless, That if any person entitled to any part of the said judgment under the laws of the United States, shall object to the discharge of the said John Kerr, he shall be detained in prison at the cost and expense of the person so objecting, who shall pay weekly in advance, the amount of the jail fees and subsistence of the said John Kerr, and in case of failure to make any such payments in advance, the said John Kerr[shall]be immediately discharged, upon the conditions herein before expressed.
+That the commissioners appointed by an act of Site of town of Pulaski to be entered with register of land office, and sold.the legislature of the state of Tennessee, passed on the fourteenth day of November, one thousand eight hundred and nine, to fix on a site for the town of Pulaski, in the county of Giles, and state aforesaid, and their successors in office, be, and they are hereby authorized, on producing a receipt from the receiver of public moneys, for at least one-twentieth part of the purchase money, to enter with the register of the land office, established for the lands ceded to the United States by the Conditions.Cherokee and Chickasaw Indians, in the Mississippi territory, a tract of land lying in a regular square, and containing six hundred and forty acres, which has or may be fixed on as a site for the town of Pulaski, as aforesaid, at the same price and on the same terms and conditions of payment as are provided with respect to the other public lands sold at private sale at the said office; and on completing the payment of the purchase money, a patent shall be granted therefor to the said commissioners and their successors in office, in trust, for the use of the said county of Giles, for the purpose aforesaid.
 
-To be discharged from imprisonment.
+Site of town of Pulaski to be entered with register of land office, and sold.
 
-Approved, April 20, 1810.
+Conditions.
+
+Conditions upon which the land for the permanent seat of Indiana government may be obtained.
+
+And be it further enacted, That the commissioners appointed by an act of the legislature of the Indiana territory, to fix on a proper site for the permanent seat of government for the said territory, be, and they are hereby authorized, and their successors in office, so soon as the surveys under the authority of the United States shall have been made of the lands which they shall select, and on producing a receipt from the receiver of public moneys, for at least one-twentieth part of the purchase money, to enter with the register of the land office for the district in which the land lies, any four quarter sections of land adjoining to each other, which have not been reserved by any former act of Congress, and which the said commissioners may select and fix on as a site for the permanent seat of government for the said territory; and payment shall be made therefor at the same price, and on the same terms and conditions, as are provided in respect to the other public lands sold at private sale in the same district; and on completing the payment of the purchase money, a patent shall be granted therefor, to the said commissioners and their successors in office, in trust for the use of said territory, for the purpose aforesaid.
+
+Approved, February 25, 1811.
