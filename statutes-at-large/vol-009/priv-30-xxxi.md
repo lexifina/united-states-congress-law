@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Peter Engels, Senior.
+for the Relief of William Harding.
 
-April 12, 1848.
+Jan. 26, 1849.
 
-A pension for total disability granted to Peter Engels.
+$100, the am’t of a certain penalty imposed on Wm. Harding, to be refunded
 
-That the Secretary of War be, and he is hereby, directed to place the name of Peter Engels, senior, on the pension roll, and to allow and pay him a pension tor a total disability during his natural life, to commence on the fifteenth day of December, eighteen hundred and forty-five
+That the Secretary of the Treasury be, and he is hereby, authorized and directed to pay to William Harding, out of any moneys in the treasury not otherwise appropriated, the sum of one hundred dollars, to refund that portion of a penalty imposed on said Harding which was paid into the treasury.
 
-Approved, April 12, 1848.
+Approved, January 26, 1849.
