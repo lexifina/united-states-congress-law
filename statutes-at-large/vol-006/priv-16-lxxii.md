@@ -1,13 +1,11 @@
 ## An Act
 
-for the relief of Elizabeth Mays, mother of Wilson Mays, deceased, in the nasal service if the United States.
+for the relief of Philip F. Voorhees.
 
-May 14, 1836.
+March 3, 1837.
 
-That a pension of one hundred and fourteen dollars A pension granted to her.per annum, for the term of five years, from the third day of September, eighteen hundred and thirty-four, be allowed and paid, in half-yearly payments, out of the Navy Pension fund, to Elizabeth Mays, the mother of Wilson Mays, late a carpenter’s mate in the Navy of the Proviso.United States: Provided, That such pension shall be deemed to continue only during the life and widowhood of said Elizabeth Mays.
+That the Secretary of the Treasury pay to Philip F. Voorhees, out of any money in the treasury not otherwise appropriated,Payment for certain expenses. the sum of six hundred dollars, in full for expenses incurred by him while commanding the ship John Adams, in the Mediterranean, during the years eighteen hundred and thirty-one, and eighteen hundred and thirty-two, in conveying our consuls to and from their consulates, and the Tripolitan Ambassador from Malta to Tripoli, by orders from Commodores Biddle and Patterson.
 
-A pension granted to her.
+Payment for certain expenses.
 
-Proviso.
-
-Approved, May 14, 1836.
+Approved, March 3, 1837.
