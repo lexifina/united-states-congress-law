@@ -1,19 +1,19 @@
-## An Act
+## Resolution,
 
-authorizing the Secretary of State, during the continuance of the present war, to make an additional allowance to the owners and masters of vessels, for bringing back to the United States, destitute and distressed American seamen.
+expressive of the high sense entertained by Congress of the patriotism and good conduct of the people of Louisiana and of New Orleans, during the late military operations before that city.
 
-Dec. 1, 1814.
+Resolved by the Senate and House of Representatives of the United States of America, in Congress assembled,
 
-Secretary of State may give an additional allowance for bringing home destitute seamen.
+People of Louisiana and New Orleans.
 
-That during the continuance of the present war, the Secretary of State be, and he is hereby authorized, in addition to the sum of ten dollars, at present allowed by law for returning destitute American seamen to the United States, to allow such additional compensation as he may deem reasonable, to be paid out of the sum annually appropriated for the relief of destitute American seamen.
+That Congress entertain a high sense of the patriotism, fidelity, zeal and courage with which the people of the state of Louisiana promptly and unanimously stepped forth, under circumstances of imminent danger from a powerful invading army, in the defence of all the individual, social and political rights held dear by man. Congress declare and proclaim that the brave Louisianians deserve well of the whole people of the United States.
 
-Former claims to be adjusted and settled, as he may deem reasonable.
+Resolved,
 
-And be it further enacted, That the Secretary of State be, and he is hereby authorized, to adjust and settle such claims as may have been exhibited at the Department of State, for returning destitute American seamen to the United States, and to allow, in addition to the ten dollars at present allowed by law, such additional compensation as he may deem reasonable, and to pay the same out of the fund appropriated for the relief of destitute American seamen.
+That Congress entertain a high sense of the generosity, benevolence and humanity displayed by the people of New Orleans, in voluntarily affording the best accommodations in their power, and giving the kindest attentions to the wounded, not only of our own army, but also to the wounded prisoners of a vanquished foe.
 
-Continuance of this act.
+Resolved,
 
-And be it further enacted, That this act shall continue and be in force during the continuance of the present war between the United States and Great Britain, and for one year thereafter.
+That the President of the United States be requested to cause the foregoing resolutions to be communicated to his excellency, the Governor of Louisiana, accompanied with a request that he cause the greatest possible publicity to be given to them, for the information of the whole people of Louisiana.
 
-Approved, December 1, 1814.
+Approved, February 22, 1815.
