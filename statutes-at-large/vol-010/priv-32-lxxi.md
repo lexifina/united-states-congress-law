@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Isaac Cobb.
+to change the Name of the Steamboat Forest City.
 
-July 21, 1852.
+Feb. 14, 1853.
 
-That the Secretary of Isaac Cobb to be placed on the pension roll, at §24 per annum, from March 4, 1841.the Interior be, and he hereby is directed, to place the name of Isaac Cobb, of Abbott, in the State of Maine, on the pension list of the United States, at the rate of twenty-four dollars per annum, commencing on the fourth day of March, eighteen hundred and forty-one, and to continue during his natural life.
+That the owners of the steamboat Name of the Forest City changed to that of tho Bay City. New Registry. “Forest City,” be, and they arc hereby authorized to change the name of the said boat to that of “Bay City,” and to make a new registry of said boat in that name, at the port of Detroit, in the State of Michigan.
 
-Isaac Cobb to be placed on the pension roll, at §24 per annum, from March 4, 1841.
+Name of the Forest City changed to that of tho Bay City. New Registry.
 
-Approved, July 21, 1852.
+Approved, February 14, 1853.
