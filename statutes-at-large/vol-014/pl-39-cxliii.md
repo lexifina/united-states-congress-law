@@ -1,11 +1,13 @@
 ## An Act
 
-in Amendment of an Act to promote the Progress of the Useful Arts, and the Acts in Amendment of and in Addition thereto.
+to quiet Title to Land in the Towns of Santa Clara and Petaluma, in the State of California.
 
-June 27, 1866.
+March 1, 1867.
 
-That upon appealing for the first time from the decision of the primary examiner to the examiners-in-chiefFee for appeal for first time from decision of examiner in patent office, &c. in the patent office, the appellant shall pay a fee of ten dollars into the77THIRTY-NINTH CONGRESS. Sess. I. Ch. 143, 144, 155, 156. 1866. patent office, to the credit of the patent fund; and no appeal from the primary examiner to the examiners-in-chief shall hereafter be allowed until the appellant shall pay said fee.
+Right of the United States to land in the towns of Santa Clara and Petaluma, Cal. relinquished to those towns, &c.
 
-Fee for appeal for first time from decision of examiner in patent office, &c.
+That all the right and title of the United States to the land situated within the corporate limits of the towns of Santa Clara and Petaluma, in the State of California, as defined in the acts of the legislature of that State incorporating said towns, be, and the same are hereby, relinquished and granted to the corporate authorities of said towns and their successors, in trust, for and with authority to convey so much of said land as is in the bona fide occupancy of The grant not to extend to any reservation; nor prejudice adverse rights; nor preclude judicial examinations.parties upon the passage of this act, by themselves or tenants, to such parties: Provided, That this grant shall not extend to any reservation of the United States, nor prejudice any valid adverse right or claim, if such exist, to said land or any part thereof, nor preclude a judicial examination and adjustment thereof.
 
-Approved, June 27, 1866.
+The grant not to extend to any reservation; nor prejudice adverse rights; nor preclude judicial examinations.
+
+Approved, March 1, 1867.
