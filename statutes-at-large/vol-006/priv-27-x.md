@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Huldah Tucker.
+for the relief of Joshua Drew.
 
-March 19, 1842.
+January 20, 1843.
 
-That the Secretary of War be, and he is hereby,To be placed on pension roll. authorized and directed to place the name of Huldah Tucker, widow of Zephaniah Tucker, a soldier of the revolution, on the roll of pensioners of the United States, and pay to her the sum of eighty dollars per annum, to be computed from the fourth day of March, eighteen hundred and thirty-one, and to continue during her natural life.
+That the Secretary of the Treasury be, and he is hereby,Amount of a certain fine to be refunded. directed to pay to Joshua Drew, of Duxbury, in the state, of Massachusetts, out of any money in the treasury not otherwise appropriated, the sum of two hundred and forty dollars, being the amount of a fine collected from him by the collector of the port of New Orleans, for a supposed violation of the law relative to return seamen.
 
-To be placed on pension roll.
+Amount of a certain fine to be refunded.
 
-Approved, March 19, 1842.
+Approved, January 20, 1843.
