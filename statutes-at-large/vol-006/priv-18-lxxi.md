@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Nathaniel Jones.
+for the relief of Peter Burt.
 
-May 17, 1824.
+March 3, 1825.
 
-That there be paid to Nathaniel Jones, the sum of five hundred and fifty dollars, out of any money in the treasury, notPayment to him for value of a boat captured. otherwise appropriated, in full for the value of a boat captured by the enemy, in the late war, on Lake Ontario, while in the service of the United States.
+That the Secretary of State be, and he hereby is, Letters patent to issue for his improved Sounding Machine.authorized and required to issue letters patent, in the usual form, to Peter Burt, for his Improved Sounding Machine, upon his complying with all the provisions of the several acts of Congress, relative to the issuing letters patent for inventions and improvements, except so far as the said acts require, on the part of aliens, a residence of two years in the United States.
 
-Payment to him for value of a boat captured.
+Letters patent to issue for his improved Sounding Machine.
 
-Approved, May 17, 1824.
+Approved, March 3, 1825.
