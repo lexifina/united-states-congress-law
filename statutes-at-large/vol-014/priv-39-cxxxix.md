@@ -1,11 +1,11 @@
 ## An Act
 
-changing the Name of Emil Cohen.
+granting back Pension to Mary J. Dexter.
 
-June 23, 1866.
+Feb. 28, 1867.
 
-Name of Emil Cohen changed to Emil Cornely.
+Payment of pension to Mary J. Dexter.
 
-That Emil Cohen, of the city of Washington, in the District of Columbia, be, and he is hereby, authorized, from and after the passage of this act, to take and use the surname of Cornely, and that his name hereafter be Emil Comely; and all acts done and entered into by that name shall have the same effect and operation in law as if his name had originally been Emil Cornely, of Washington, in the District of Columbia.
+That the Secretary of the Interior be, and he is hereby, authorized and directed to place the name of Mary J. Dexter, widow of David H. Dexter, late a second lieutenant in the thirty-fourth regiment of Wisconsin volunteer infantry, on the pension rolls, and to pay her a pension of fifteen dollars per month, from the twenty-fifth day of March, eighteen hundred and sixty-three, to the tenth day of July, eighteen hundred and sixty-six.
 
-Approved, June 23, 1866.
+Approved, February 28, 1867.
