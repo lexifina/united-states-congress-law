@@ -1,11 +1,13 @@
 ## An Act
 
-for the Relief of Samuel W. Bell, a Native of the Cherokee Nation.
+for the Relief of William De Buys, late Postmaster at New Orleans.
 
-May 31, 1848.
+Feb. 19, 1849.
 
-The Secretary of War to pay Samuel W. Bell the amount of his expenses incurred in going to and returning from Florida in 1837.
+Accounting officers of the Treasury to make Wm. De Buys certain allowances.
 
-That the Secretary of War pay to Samuel W. Bell, a native of the Cherokee nation of Indians, out of any money in the treasury not otherwise appropriated, his expenses incurred in going to and returning from Florida, in the year eighteen hundred and thirty-seven, and such daily pay for the time he was engaged on such mission, up to the time of his return to the Cherokee nation, as was paid to Richard Fields for similar services.
+That the proper accounting officers of the Post-Office Department be authorized and directed, in settling the accounts of William De Buys, late postmaster at New Orleans, to allow the said William De Buys such sum, in addition to the regular commissions on postages collected at the post-office in New Orleans, as shall make up to him a compensation, from all sources, at the rate of five thousand dollars per year, from the first of January, one thousand eight hundred and forty-two, to the seventh of May, one thousand eight hundred and forty-three: Provided, That there is aProviso. sufficient surplus of the box rents collected at said office, and accounted for by said postmaster, to cover said allowance.
 
-Approved, May 31, 1848.
+Proviso.
+
+Approved, February 19, 1849.
