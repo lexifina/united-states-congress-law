@@ -1,15 +1,11 @@
 ## An Act
 
-confirming a certain Land Claim in Louisiana known as the Fleuriau Claim.
+for the Relief of the Children and Grandchildren of Thomas Morris.
 
-July 27, 1854.
+March 2, 1855.
 
-That the heirs, assigns, and legal representatives of Charles J. B. Fleuriau, or Floriau, be, and they The claim of the heirs, &c., of Charles J. B. Fleuriau to a certain tract of land confirmed.are hereby, confirmed in their claim to a tract of land described in a petition or request addressed by Joseph Villars Dubreuil to the Governor and Commissary of Marine of the Province of Louisiana, on the first day of June, seventeen hundred and sixty-three, as the same was surveyed by A. F. Righter, a deputy-surveyor, in the year eighteen hundred and thirty-nine, and certified by H. T. Williams, Surveyor-General of the State of Louisiana, on the fourteenth of December, eighteen hundred and thirty-nine, and for the full extent of the land embraced in said sur-THIRTY-THIRD CONGRESS. Sess. I. Ch. 155, 156, 157, 158. 1854. 801veys; and that a patent shall issue therefor: Provided, That this act shall be Patent to issue. Proviso.held and taken only as a relinquishment on the part of the United States.
+Payment to children and grandchildren of Thomas Morris.
 
-The claim of the heirs, &c., of Charles J. B. Fleuriau to a certain tract of land confirmed.
+That the proper accounting officers of the treasury be, and are hereby, required to pay to the children and grandchildren of Thomas Morris, who was a captain in the Georgia line on the continental establishment in the revolutionary war, and who died in the service of the United States during said war, the full amount of the half-pay of a captain of artillery for seven years; to be paid out of any money in the treasury of the United States not otherwise appropriated: Provided, Said heirs, before the payment thereof, exhibit to the secretary of the treasury satisfactory proof that they are the only children and grandchildren of the said Thomas Morris.
 
-Patent to issue.
-
-Proviso.
-
-Approved, July 27, 1854.
+Approved, March 2, 1855.
