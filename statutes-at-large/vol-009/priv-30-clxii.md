@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Joseph Perry, a Choctaw Indian, or his Assignees
+for the Relief of Hervey Jones.
 
-Aug. 11, 1848.
+March 3, 1849.
 
-Joseph Perry authorized to locate one section of land, in lieu of a section of which he was deprived by the Chickasaw treaty
+A pension of $8 per month allowed Hervey Jones.
 
-That in lieu of section thirty-five, of township twenty-five, range six east, to which Joseph Perry, a Choctaw Indian, was entitled, and of which he was deprived by operation of the Chickasaw treaty of eighteen hundred and thirty-four, and the action of the government of the United States, the said Joseph Perry or his assignees shall be entitled to locate one section of land, in quantities not less than one quarter section by the legal subdivisions, upon any of the public lands not otherwise appropriated, subject to private entry.
+That the name of Hervey Jones, a private in the militia of New York during the last war, be placed upon the list of invalid pensioners, at the rate of eight dollars per month, commencing the first day of January, one thousand eight hundred and forty-eight, and to continue during his natural life.
 
-Approved, August 11, 1848.
+Approved, March 3, 1849.
