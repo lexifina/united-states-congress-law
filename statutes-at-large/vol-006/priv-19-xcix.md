@@ -1,11 +1,15 @@
 ## An Act
 
-giving the right of pre-emption of a certain lot of land to Charles Noble.
+for the relief of P. B. Price, administrator of George Mansell, late a Collector of Internal Duties and Direct Tax in the state of Kentucky.
 
-May 20, 1826.
+March 3, 1827.
 
-That Charles Noble be, and he is hereby, entitled Right of preemption granted to him.to a preference, in becoming the purchasing [purchaser] at private sale, of one square acre of land, known and designated as the “Wayne Stockade,” lying and being in the southern land district of the territory of Michigan, and bounded as follows, to wit: in the front, or the south, by the public highway, on the north side of the River Raisin, leading up and down said river, and on the east, north, and west, by lands patented to Jacques and Francis Lasselle, upon the payment of forty dollars to the Receiver of Public Moneys, in the aforesaid Land District, and on the presentation of the said Receiver’s receipt for that amount to the Secretary of the Treasury, the said Charles Noble, or his legal representatives, shall be entitled to a patent from the United States.
+A credit allowed him as administrator, &c.
 
-Right of preemption granted to him.
+That the proper accounting officers of the treasury department be, and they are hereby, authorized to allow to P. B. Price, as administrator of the estate of George Mansell, deceased, late of Scott county, Kentucky, on the judgments obtained against Price, administrator of the said Mansell, by the United States, on account of the balance due for moneys received by him as Collector of Internal Duties and Direct Tax, for the first and second Collection Districts of Kentucky, a credit for commissions on the amount paid by him on said judgments, and on all sums paid by him, on which commissions have not been allowed: Proviso.Provided, That no allowance shall be made for such commissions, except for payments made for the principal sum due for said internal duties Proviso.and direct tax, but not for interests nor costs: And provided further, The allowances thus made shall not exceed the amounts due on such judgments; and the same judgments, and executions thereon, shall continue in force for any sums which may remain due after such deductions and allowances.
 
-Approved, May 20, 1826.
+Proviso.
+
+Proviso.
+
+Approved, March 3, 1827.
