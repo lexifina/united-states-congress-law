@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of the legal Representatives of George Duval, a Cherokee Indian.
+for the Relief of George Roush.
 
-June 6, 1846.
+Feb. 25, 1847.
 
-Payment to George Duval.
+A pension of $80 per annum allowed George Roush.
 
-That the Secretary of War be, and he is hereby, directed to pay to the legal representatives of George Duval, deceased, (a Cherokee,) the just value of the [cattle, horses, and hogs, (a)(a) The words in brackets were, by a clerical error, wrongly engrossed, “calash and horses.” The error is rectified by the joint resolution of June 19, 1846^ post, 32.] calash and horses of the said Duval, destroyed or taken away by citizens of the United States within the limits of the State of Arkansas.
+That the Secretary of War be, and he is hereby, authorized and required to place the name of George Roush, of Mason county, Virginia, on the roll of revolutionary pensioners of the United States, and allow him, during his natural life, the sum of eighty dollars per annum, as other pensioners.
 
-Approved, June 6, 1846.
+Approved, February 25, 1847.
