@@ -1,13 +1,15 @@
 ## An Act
 
-for the relief of Jacob Konkopot, and others, of the Nation of Stockbridge Indians, residing in the Slate of New York.
+for the relief of Peter Triplett.
 
-May 4, 1820.
+March 3, 1835.
 
-That the Secretary of War be, and he is hereby, Claim to be settled, &c.authorized and directed to ascertain and settle, upon the principles of justice and equity, the claim of Jacob Konkopot, and others, of the Nation of Stockbridge Indians; and the amount, if any, found due to the said Indians, shall be paid out of any money in the treasury not Proviso.otherwise appropriated: Provided, That satisfactory proof be offered to the Secretary of War, of the actual service of such Indians on the Canadian frontier during the last war.
+Act of March 18, 1818, ch. 19.Payment of such sum as he would have beer entitled to, &c. That the Secretary of War be authorized to pay to Peter Triplett, of the state of Virginia, who is now a pensioner under the act entitled “An act to provide for certain persons engaged in the land and naval service of the United States in the revolutionary war,” such sum of money as the said Triplett would have been entitled to receive had his name not been stricken from the roll of revolutionary Proviso.pensioners after he was first placed thereon: Provided, That the said Secretary of War shall become satisfied, from proper testimony, that the said Triplett was in such indigent circumstances as to have been unable to support himself without the assistance of his country.
 
-Claim to be settled, &c.
+Act of March 18, 1818, ch. 19.
+
+Payment of such sum as he would have beer entitled to, &c.
 
 Proviso.
 
-Approved, May 4, 1820.
+Approved, March 3, 1835.
