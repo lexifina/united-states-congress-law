@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Ruth Mathiot.
+granting a pension to Emanuel Shrofe.
 
-March 3, 1843.
+June 17, 1844.
 
-That the Secretary of War be, and he is hereby,To be placed on pension roil. directed to place the name of Ruth Mathiot, widow of George Mathiot, a soldier oi the Revolution, on the pension roll, and to pay her the sum of seventy-one dollars per annum, from the fourth of April, eighteen hundred and forty, during her natural life.
+That the Secretary of War be, and he hereby is, authorized and directed to place the name of Emanuel Shrofe, of BrownTo be placed on pension roll. county, in the state of Ohio, on the roll of invalid pensioners, at the rate of four dollars per month, to continue during his natural life, and commence from the twenty-third day of September, Anno Domini one thousand eight hundred and forty-three.
 
-To be placed on pension roil.
+To be placed on pension roll.
 
-Approved, March 3, 1843.
+Approved, June 17, 1844.
