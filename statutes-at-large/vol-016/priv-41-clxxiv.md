@@ -1,11 +1,15 @@
 ## An Act
 
-for the Relief of Commodore S. B. Bissell and Commodore John C. Carter.
+granting Relief to Martha J. Willey.
 
-June 29, 1870.
+March 3, 1871.
 
-That from the thirteenth day ofAllowance to S. B. Bissell and John C. Carter. September, eighteen hundred and fifty-five, to the fourteenth of January, eighteen hundred and fifty-eight, Commodore S. B. Bissell and Commodore John C. Carter shall be allowed the difference between the pay that they received and the pay of a commander in the United States navy.
+That the Secretary of the InteriorPension to Martha J. Willey. be, and he is hereby, authorized and directed to pay, subject to the provisions and limitations of the pension laws, Martha J. Willey, widow of George Willey, late a private in company F, seventh New Hampshire volunteers, the sum to which she would have been entitled, on account of her child under sixteen years of age, had she obtained her pension under the general law, instead of by the special act of May twenty-two,1866, ch. 94.Vol. xiv. p. 586. eighteen hundred and sixty-six.
 
-Allowance to S. B. Bissell and John C. Carter.
+Pension to Martha J. Willey.
 
-Approved, June 29, 1870.
+1866, ch. 94.
+
+Vol. xiv. p. 586.
+
+Approved, March 3, 1871.
