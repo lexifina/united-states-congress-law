@@ -1,13 +1,11 @@
 ## An Act
 
-for convening the next legislative Assembly of the Territory of Reio Mexico, and for other Purposes.
+extending the Time for the Completion oftheGreen Bay and Sturgeon Bay and Lake Michigan Ship Canal, in the State of Wisconsin.
 
-April 20, 1871.
+March 1, 1872.
 
-ThatLegislature of Territory of New Mexico may convene on, &c.Election authorized. the legislature of the Territory of New Mexico be, and it is hereby, authorized to convene on the first Monday of December, A. D. eighteen hundred and seventy-one; and that an election for the members of both branches of said legislature be authorized to be held on the day of the next general election, under the existing laws of said Territory.
+ThatTime for completing Green Bay. &c., ship canal, extended. the time for the completion of the Green Bay and Sturgeon Bay and Lake Michigan ship canal be, and the same is hereby, extended to the tenth day of April, auno Domini eighteen hundred and seventy-four.
 
-Legislature of Territory of New Mexico may convene on, &c.
+Time for completing Green Bay. &c., ship canal, extended.
 
-Election authorized.
-
-Approved, April 20, 1871.
+Approved, March 1, 1872.
