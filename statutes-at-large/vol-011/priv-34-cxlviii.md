@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Anthony Rankin, of Tennessee.
+for the Benefit of John W. Cox.
 
-August 18, 1856.
+March 3, 1857.
 
-ThatPayment to Anthony Rankin for expenses. the Secretary of the Treasury pay to Anthony Rankin the sum of thirty dollars, out of any money in the treasury not otherwise appropriated, it being the amount paid by said Rankin in eighteen hundred and fourteen, while engaged in the military service of the United States, for medical aid and attendance when confined by a severe illness.
+That the Secretary of the Interior John W. Cox to be placed on the pension roll at $8 per month, from Jan. 1, 1860, for life.be directed to place the name of John W. Cox, of the State of Kentucky, upon the roll of invalid pensioners, and pay to him from the first of January, eighteen hundred and fifty-six, eight dollars per month during his natural life, out of any money in the treasury not otherwise appropriated.
 
-Payment to Anthony Rankin for expenses.
+John W. Cox to be placed on the pension roll at $8 per month, from Jan. 1, 1860, for life.
 
-Approved, August 18, 1856.
+Approved, March 3, 1857.
