@@ -1,23 +1,15 @@
 ## An Act
 
-supplementary to “An act to raise, for a limited time, an additional military force,” passed on the twelfth day of April, one thousand eight hundred and eight.
+to raise ten additional companies of Rangers.
 
-Feb. 26, 1812.
+Feb. 25, 1813.
 
 [Obsolete.]
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, Act of April 12, 1808,ch. 43.Act of March 3, 1815, ch. 78.Officers of light artillery to receive the same, when mounted, as light dragoons. That whenever, in the opinion of the President of the United States, it is expedient to mount the light artillery, or any part thereof, horses and accoutrements shall be provided to equip the whole or such part as he may direct; and when the non-commissioned officers, musicians, artificers and privates are so equipped, the officers shall be entitled to the same forage, as is now provided for the officers of the same grade in the regiment of light dragoons: Provided,Proviso. the officers furnish their own horses and accoutrements, and actually keep in service the same number of horses to entitle them to the aforesaid allowance for forage or its equivalent in money.
+That the President of the United States be, and he is hereby authorized, to raise ten additional companies of rangers, on the same provisions, conditions, and restrictionsAct of Jan. 2, 1812, ch. 11. as those authorized to be raised by “An act authorizing the President of the United States to raise certain companies of rangers for the protection of the frontier of the United States,” which said companies shall be in lieu of one of the regiments authorized to be raised by the Act of Jan. 29, 1813, ch. 15.act in addition to the act, entitled “An act to raise an additional military force, and for other purposes,” passed the twenty-ninth day of January, one thousand eight hundred and thirteen.
 
-Act of April 12, 1808,ch. 43.
+Act of Jan. 2, 1812, ch. 11.
 
-Act of March 3, 1815, ch. 78.
+Act of Jan. 29, 1813, ch. 15.
 
-Officers of light artillery to receive the same, when mounted, as light dragoons.
-
-Proviso.
-
-Saddler and farrier to be provided for each company of artillery, when mounted.
-
-And be it further enacted, That whenever the said light artillery are ordered to be mounted, there shall be provided one saddler and one farrier to each company, who shall be entitled to the same pay and emoluments as are now provided for saddlers and farriers in the regiment of light dragoons.
-
-Approved, February 26, 1812.
+Approved, February 25, 1813.
