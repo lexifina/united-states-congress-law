@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Z. B. Caverly, late Secretary of Legation at Lima, Peru.
+for the Relief of Ignatius C. Mattingly, Postmaster at Bardstown, Kentucky.
 
-March 14, 1862.
+Feb. 19, 1863.
 
-That there be paid, out of anyPayment to Z. B. Caverly. money in the Treasury not otherwise appropriated, the sum of nineteen hundred and eighty-eight dollars to the said Z. B. Caverly, late secretary of legation at Lima, Peru, for his services and expenses as special messenger from Lima to Washington in eighteen hundred and fifty-nine, eighteen hundred and sixty, and eighteen hundred and sixty-one, that being the amount of the per diem and expenses of said messenger, after deducting therefrom his salary for the time of such service as secretary of legation.
+That the Sixth Auditor of theAllowance to Ignatius C. Mattingly, in settlement of accounts. Treasury in the settlement of the accounts of Ignatius C. Mattingly, postmaster at Bardstown, Kentucky, be directed to allow to said Mattingly the918THIRTY-SEVENTH CONGRESS. Sess. III. Ch. 48, 57, 62, 63. 1863. sum of three hundred and ninety dollars, the amount of postage stamps and money accrued from postages belonging to the Post-Office Department, forcibly taken from him by a rebel force under the command of John Morgan, upon said Mattingly exhibiting satisfactory proof that the said amount was taken from him without complicity, negligence, or deficiency of duty on his part.
 
-Payment to Z. B. Caverly.
+Allowance to Ignatius C. Mattingly, in settlement of accounts.
 
-Approved, March 14, 1862.
+Approved, February 19, 1863.
