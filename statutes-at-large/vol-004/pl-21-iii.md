@@ -1,15 +1,43 @@
-## Resolution
+## An Act
 
-authorizing the transmission of papers, by mail, relating to the fifth census.
+making appropriations for carrying into effect certain Indian treaties.
 
-April 30, 1830.
+Jan. 13, 1831.
 
-Resolved by the Senate and House of Representatives of the United States of America, in Congress assembled,
+[Obsolete.]
 
-Papers relating to 5th census.
+That the following sums be, and the same are hereby appropriated, for the service of the year one thousand eight hundred and thirty:
 
-That so much of the thirteenth section of the act of the third of March, one thousand eight hundred andAct of March 3, 1825, ch. 64. twenty-five, as restricts the weight of packages by mail, shall not apply to the transmission of papers relating to the fifth census, or enumeration of the inhabitants of the United States.
+Chippewa school.For the annual support of a school for the education of Indian youth, as stipulated for by the sixth article of the treaty of the fifth of August, one thousand eight hundred and twenty-six, with the Chippewa tribe of Indians, one thousand dollars.
 
-Act of March 3, 1825, ch. 64.
+Chippewa school.
 
-Approved, April 30, 1830.
+Pattawatamie annuity and education.For the payment of the annuity of two thousand dollars, and also the sum of two thousand dollars for education, as stipulated for by the third article of the treaty of the sixteenth October, one thousand eight hundred and twenty-six, with the Pattawatamies, the annual sum of four thousand dollars.
+
+Pattawatamie annuity and education.
+
+Blacksmith, &c.For the annual support of a blacksmith and miller, and for furnishing annually one hundred and sixty bushels of salt, under the same treaty, one thousand five hundred and twenty dollars.
+
+Blacksmith, &c.
+
+Pattawatamie annuities.For the payment of the permanent and limited annuities provided for by the second article of the treaty with the Pattawatamies, of the twentieth of September, one thousand eight hundred and twenty-eight, annually the sum of three thousand dollars.
+
+Pattawatamie annuities.
+
+Tobacco, &c.For tobacco, iron, steel, education, annuity to the principal chief, and employment of labourers, by same article, one, thousand nine hundred and sixty dollars.
+
+Tobacco, &c.
+
+Miamie annuity.For payment of permanent annuity under the fourth article of the treaty with the Miamies, of the twenty-third of October, one thousand eight hundred and twenty-six, twenty-five thousand dollars.
+
+Miamie annuity.
+
+Iron, &c.For iron, steel, tobacco, and labourers, by same article, one thousand one hundred dollars.
+
+Iron, &c.
+
+Support of poor.For support of the poor and infirm, and for education, under the sixth article of said treaty, two thousand dollars.
+
+Support of poor.
+
+Approved, January 13, 1831.
