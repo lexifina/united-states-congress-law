@@ -1,17 +1,17 @@
 ## An Act
 
-making an appropriation to finish and furnish the Senate chamber, and for other purposes.
+to prescribe the mode in which application shall be made for the purchase of land at the several land-offices; and for the relief of Joab Garret.
 
-June 28, 1809.
+Feb. 24, 1810.
 
 [Obsolete.]
 
-Specific appropriation.
+Mode prescribed for the purchase at private sale of the public lands after June 1, 1810.
 
-That to defray the expenses of finishing and furnishing the permanent Senate chamber, its committee rooms, lobbies and other apartments, the sum of fifteen thousand dollars is appropriated, to be paid out of any monies in the treasury not otherwise appropriated.
+That from and after the first day of June next, every person making application at any of the land-offices of the United States, for the purchase at private sale of a tract of land, shall produce to the register a memorandum in writing, describing the tract, which he shall enter by the proper number of the section, half section, or quarter, (as the case may be,) and of the township and range, subscribing his name thereto, which memorandum the register shall file and preserve in his office.
 
-Appropriation to defray the expense of the temporary Senate room.
+Joab Garret may withdraw his entry.
 
-And be it, further enacted, That to defray the expense incurred in fitting up the temporary Senate chamber, and repairing and providing articles of furniture, the further sum of sixteen hundred dollars be appropriated, the same to be paid out of any monies in the treasury not otherwise appropriated.
+And he it further enacted, That Joab Garret shall be permitted to withdraw his entry, made on the second day of September, one thousand eight hundred and seven, at the land-office at Vincennes, from the northwest quarter section, number two, township number seven, south range number seven west; and the money paid by him on the said entry, shall be placed to his credit, on any purchase he shall or may have made of public land in the same district.
 
-Approved, June 28, 1809.
+Approved, February 24, 1810,
