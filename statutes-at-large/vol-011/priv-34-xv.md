@@ -1,11 +1,13 @@
 ## An Act
 
-for the Relief of Jacob Dodson.
+for the Relief of the Heirs and Legal Representatives of Ignacio Delino.
 
-April 18, 1856.
+August 23, 1856.
 
-ThatPayment to Jacob Dodson. the proper accounting officers of the government be, and they are hereby, authorized and directed to allow Jacob Dodson, a colored man, who, on the seventh day of July, one thousand eight hundred and forty-six, at the American Forks, in California, volunteered as a private, for during the war, in Captain Richard Owen’s company of the California battalion, and who was discharged therefrom on the fourteenth of April, one thousand eight hundred and forty-seven, at Los Angelos, in California, all the pay and allowances to which he would be entitled, under the existing laws for such service, in the same manner as if he had been legally enlisted in, and honorably discharged from, the service of the United States, deducting therefrom the sum of two hundred and eighty-one dollars, paid to him by ColonelTHIRTY-FOURTH CONGRESS. Sess. I. Ch. 16, 17, 22, 27. 1856.447 J. C. Fremont for his services as a member of the exploring expedition, within the period named above; the amount necessary therefor to be paid out of any money in the treasury not otherwise appropriated.
+That the claim of the heirs Claim of heirs and representatives of Ignacio Delino to land in the Greensburg district, La., confirmed.and legal representatives of Ignacio Delino be and the same is hereby confirmed to a tract of land in the Greensburg district, parish of St. Tammany, Louisiana, fronting on the west bank of Pearl River, at about twelve miles from its fall into the Rigolets, containing two thousand superficial arpents, as represented on the plat of survey made by Carlos Trudeau, and annexed to the title deed granted by Don Juan Ventura Morales, intendent-general of the province of West Florida, to Ignacio This act to operate only as a relinquishment.Delino, on the eighteenth January, eighteen hundred and four: Provided, however, That this act shall only operate as a relinquishment forever on THIRTY-FOURTH CONGRESS. Sess. II. Ch. 16, 17, 18, 19. 1856. 481the part of the United States to the said lands, and shall not interfere with adverse valid rights of other persons, if such exist, to any part of the land embraced in the claim and survey aforesaid.
 
-Payment to Jacob Dodson.
+Claim of heirs and representatives of Ignacio Delino to land in the Greensburg district, La., confirmed.
 
-Approved, April 18, 1856.
+This act to operate only as a relinquishment.
+
+Approved, August 23, 1856.
