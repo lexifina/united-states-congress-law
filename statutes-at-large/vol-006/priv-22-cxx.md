@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Robert Kaine, of Buffalo, in the state of New York.
+for the relief of James Range, a soldier of the Revolution.
 
-May 31, 1832.
+March 2, 1833.
 
-That the Third Auditor of the Treasury be, andClaim for boards to be settled. he is hereby, authorized and directed to settle, upon just and equitable 494 TWENTY-SECOND CONGRESS. Sess. I. Ch. 121, 122, 125, 132, 133. 1832. terms, the account of Robert Kaine, for boards taken by the troops at Buffalo, in the years one thousand eight hundred and twelve, and one thousand eight hundred and thirteen, for the use of the United States’ army; and when the quantity and value are so ascertained, the same shall be paid by the Secretary of the Treasury, out of any money in the treasury not otherwise appropriated.
+That it shall be the duty of the Secretary of the Land scrip to issue to him. Treasury to issue to James Range, upon his surrendering to the Commissioner of the General Land Office a duplicate of a warrant for one hundred acres, number six thousand three hundred and fifty-four, (the original of which being lost,) issued to him upon [the] twenty-first of January, one thousand eight hundred and twenty, by the state of Virginia, for one hundred acres of land, due said Range, in consideration of three years’ services as a private in the continental line, land scrip at the rate of one dollar and twenty-five cents per acre, in the same form as though the original of said warrant was surrendered; which scrip shall be received in payment for any lands subject to private entry in either of the states of Ohio, Indiana, or Illinois.
 
-Claim for boards to be settled.
+Land scrip to issue to him.
 
-Approved, May 31, 1832.
+Approved, March 2, 1833.
