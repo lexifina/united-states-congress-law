@@ -1,17 +1,17 @@
 ## An Act
 
-further to extend the charter of the city of Washington.
+confirming the location of the seat of government of the state of Illinois, and for other purposes.
 
-Feb. 28, 1820.
+March 2, 1821.
 
-Act incorporating the inhabitants of Washington, &c. continued till 3d March, 1821.
+That the four sections of land, Act of March 3, 1819, ch. 95. Four sections of land, &c., selected by commissioners for the seat of government of Illinois, confirmed to the state.including the section number sixteen, in township number six north, range number one east, of the third principal meridian, heretofore selected by commissioners appointed for that purpose, for the seat of government of the state of Illinois, be, and the same are hereby declared to be, confirmed to, and vested in, the said state, for the purpose aforesaid.
 
-Act of May 3, 1802, ch. 53.
+Act of March 3, 1819, ch. 95.
 
-Act of Feb. 24, 1804, ch. 14
+Four sections of land, &c., selected by commissioners for the seat of government of Illinois, confirmed to the state.
 
-Act of May 4, 1812, ch. 75.
+The governor authorized to select a section in lieu of No. 16.
 
-That the act, entitled “An act to incorporate the inhabitants of the city of Washington, in the District of Columbia,” and the act supplementary to the same, passed on the twenty-fourth of February, in the year one thousand eight hundred and four, and the act, entitled “An act further to amend the charter of the city of Washington,” be, and the same are hereby, extended to the third day of March, one thousand eight hundred and twenty-one, unless sooner repealed.
+And be it further enacted, That the governor of said state be, and he is hereby, authorized to select any unappropriated section in said township, for the use of the inhabitants thereof, which shall be in lieu of the said sixteenth section.
 
-Approved, February 28, 1820.
+Approved, March 2, 1821.
