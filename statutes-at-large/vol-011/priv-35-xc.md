@@ -1,15 +1,11 @@
 ## An Act
 
-to continue the Pension heretofore paid to Mary C. Hamilton, Widow of Captain Fowler Hamilton, late of the United States Army.
+for the Relief of Frances Ann Mc Cauley.
 
-June 3, 1858.
+March 3, 1859.
 
-That the Secretary of the Interior be, and he is hereby, directed to continue the name of Mrs. Mary C. Pension to be continued to Mrs. Mary C. Hamilton. 1854, ch. 21. Vol. x. p. 775.Hamilton on the pension rolls, at the same rate of pension allowed her under the act passed for her benefit, and approved March first, eighteen hundred and fifty-four, payment to commence from and after the expiration of said act, and to continue for five years from the date of the passage of this act.
+That the Secretary of the Treasury be, and he is hereby, directed, out of any money in the treasury not otherwise appropriated, to pay to Frances Ann McCauley, widow of $4,200 to be paid Frances Ann McCauley.Daniel S. McCauley, deceased, late consul-general of the United States at Alexandria, in Egypt, the sum of four thousand two hundred dollars, for compensation for judicial services performed by her said husband while holding said office from the fourteenth day of August, eighteen hundred and forty-eight, to the twenty-sixth day of October, eighteen hundred and fifty-two, under the act of Congress entitled “An act to carry into effect certain provisions in the treaties between the United States and China and the Ottoman Porte, giving certain judicial powers to ministers and consuls of the United States in those countries,” approved August eleventh, eighteen hundred and forty-eight, at the rate of one thousand dollars per annum.
 
-Pension to be continued to Mrs. Mary C. Hamilton.
+$4,200 to be paid Frances Ann McCauley.
 
-1854, ch. 21.
-
-Vol. x. p. 775.
-
-Approved, June 3, 1858.
+Approved, March 3, 1859.
