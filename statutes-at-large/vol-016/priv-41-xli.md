@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of the Owners of the Brig Ocean Belle.
+for the Relief of H. Lawrence Scott, late Agent for the Sale of internal Revenue Stamps in the thirteenth District of Pennsylvania.
 
-March 31, 1870.
+Feb. 9, 1871.
 
-That the Secretary of the Treasury be, and he is hereby, authorized and directed to pay to theDamages to be paid to the owners of the brig Ocean Belle. owners of the brig Ocean Belle, out of any moneys in the treasury not otherwise appropriated, the sum of two thousand nine hundred and seventy-two dollars, in full for damage to the said brig from worming while under impressment from the twelfth of August, eighteen hundred and sixty-five, when ordered from New Orleans to Galveston, to the fifth of September following, when discharged the service.
+That the proper accountingPayment to H. Lawrence Scott. officers of the treasury be, and hereby are, required to pay to H. Lawrence Scott, late agent for the sale of internal revenue stamps in the thirteenth congressional district of Pennsylvania, the sum of one thousand two hundred and twenty-nine dollars and eighty-one cents, for that amount of stamps stolen from him, and since accounted for with the commissioner of internal revenue.
 
-Damages to be paid to the owners of the brig Ocean Belle.
+Payment to H. Lawrence Scott.
 
-Approved, March 31, 1870.
+Approved, February 9, 1871.
