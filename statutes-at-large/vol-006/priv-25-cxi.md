@@ -1,11 +1,13 @@
 ## An Act
 
-for the relief of the heirs of Major Peter Helphenstcin, deceased.
+for the relief of Parish Carter, and the heirs of Charles Williamson, deceased.
 
-June 12, 1838.
+March 3, 1839.
 
-That the Secretary of the Treasury be, and he is hereby,Seven years’ half pay of a major allowed. authorized and required to pay to the heirs of Peter Helphenstein, deceased, who was a major in the Virginia continental line of the army of the Revolution, and died in the service of the United States, the aggregate amount of seven years’ half pay of a major of infantry, to be paid out of any money in the treasury not otherwise appropriated.
+That Parish Carter be, and he is hereby, authorized and empowered to enter six quarter sections of land on any unreservedF. Carter empowered to enter land. and unappropriated land in Florida, in lieu of so many quarter sections for which he had paid the United States, and held certificates from the receiver; and that Seaton Grantland, administrator of CharlesS. Grantland empowered to enter land. Williamson, be, and he is hereby, authorized and empowered to enter one half-quarter section of land in the name and for the use of the heirs of the said Charles Williamson, on any unreserved and unappropriated land in Florida, and one other half-quarter section on any land of the United States which has been offered for sale, in lieu of that much land for which the said Williamson had paid the United States, and held certificates from the receiver; and that patents do issue free of purchase to the said Farish Carter and the heirs of the said Williamson, respectively, for the land so entered.
 
-Seven years’ half pay of a major allowed.
+F. Carter empowered to enter land.
 
-Approved, June 12, 1838.
+S. Grantland empowered to enter land.
+
+Approved, March 3, 1839.
