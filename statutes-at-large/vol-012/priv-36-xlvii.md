@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of David D. Porter.
+for the Relief of James Smith.
 
-May 9, 1860.
+February 20, 1861.
 
-That the proper accounting officers of the treasury be, and they are hereby, directed to pay to David D.$748 to be paid David D. Porter. Porter, a lieutenant in the navy of the United States, the sum of seven hundred and forty-three dollars, for certain extraordinary expenses incurred by him in the discharge of his duty, under the orders of the Navy Department, on special service to the island of St. Domingo; and that the same be paid out of any money in the treasury not otherwise appropriated.
+That the Secretary of the InteriorJames Smith to have pension of $8 a month from March 4, 1858, for life. be, and he is hereby, authorized and required to place the name of James Smith, now of the city of Washington, late a soldier in the war with Mexico, and on the frontiers of Texas, on the invalid pension roll, at the rate of eight dollars a month, to commence on the fourth day of March, eighteen hundred and fifty-eight, and to continue during his lifetime.
 
-$748 to be paid David D. Porter.
+James Smith to have pension of $8 a month from March 4, 1858, for life.
 
-Approved, May 9, 1860.
+Approved, February 20, 1861.
