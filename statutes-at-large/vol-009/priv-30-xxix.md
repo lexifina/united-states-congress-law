@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to Patrick Walker.
+for the Relief of Stephen Champlin.
 
-April 8, 1848.
+Jan. 26, 1849.
 
-A pension of $10 per month, granted to Patrick Walker in lieu of die pension he now receives.
+Arrearages of pension to be paid S. Champlin.
 
-That there be allowed and paid Patrick Walker, a soldier of the first regiment of artillery in the war with Mexico, a pension at the rate of forty dollars per month, in lieu of the pension he now receives, to commence on the twenty-eighth of October last, and to continue for one year; the said Walker having lost his right arm, and nearly the whole of his left hand, by a cannon-ball, in the action at Churubusco, on the twentieth of August, eighteen hundred and forty-seven.
+That the proper accounting officers of the treasury be authorized and directed to allow and pay to Stephen Champlin, a commander in the navy of the United States, his original rate of pension from the time it was reduced, viz., first of July, eighteen hundred and thirty-eight, till it ceased by law, on the twentieth April, eighteen hundred and forty-four, deducting the amount of pension received by him during that period of time; and that the same be payable out of any money in the treasury not otherwise appropriated.
 
-Approved, April 8, 1848.
+Approved, January 26, 1849.
