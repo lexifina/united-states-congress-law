@@ -1,17 +1,13 @@
 ## An Act
 
-making partial appropriations for the support of the navy of the United States during the year one thousand eight hundred and twenty-two.
+in addition to “An act to continue in force “An act to protect the commerce of the United States, and punish the crime of piracy and, also, to make further provision for punishing the crime of piracy.”(a)(a) See notes to the act of March 3, 1819, ch. 77.
 
-Feb. 19, 1822.
+Jan. 30, 1823.
 
-[Obsolete.]
+Act of May 15, 1820, ch. 113.
 
-Sums appropriated for pay, subsistence, provisions, repairs and contingent expenses.
+The 1st, 2d, 3d, and 4th sections of act of March 3, 1819, ch. 77, made perpetual.
 
-That the following sums be, and they are hereby, appropriated to the objects herein specified, to wit: for the pay and subsistence of the officers and pay of the seamen, one hundred thousand dollars; for provisions, twenty thousand dollars; for repairs, twenty thousand dollars; for contingent expenses, twenty thousand dollars.
+That the first, second, third, and fourth sections of an act, entitled “An act to protect the commerce of the United States, and punish the crime of piracy,” passed on the third day of March, in the year of our Lord one thousand eight hundred and nineteen, be, and the same are hereby, continued in force, in all respects, as fully as if the said sections had been enacted without limitation, in the said act, or in the act to which this is an addition, and which was passed on the fifteenth day of May, in the year of our Lord one thousand eight hundred and twenty.
 
-And be it further enacted, That the several appropriationsOut of money in the treasury. hereinbefore made, shall be paid out of any money in the treasury not otherwise appropriated.
-
-Out of money in the treasury.
-
-Approved, February 19, 1822.
+Approved, January 30, 1823.
