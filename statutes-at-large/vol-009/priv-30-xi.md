@@ -1,13 +1,11 @@
 ## An Act
 
-for the Relief of Joseph and Lindley Ward.
+for the Relief of Archibald Bull and Lemuel S. Finch.
 
-Feb. 15, 1848.
+Jan. 8, 1849.
 
-Commissioner of Indian Affairs to adjust and settle the claims of J. and L. Ward.
+A. Bull and L. S. Finch to be paid for their services as judge and sheriff in detecting a forgery on the pension fund.
 
-That the Commissioner of Indian Affairs be, and he is hereby, authorized to adjust and settle the claims of Lindley and Joseph Ward, arising upon their contract with the United States to furnish rations for the emigrating Indians of the Potawatomie tribe, in eighteen hundred and thirty-eight, according to the principles set forth in the report accompanying this Appropriation.bill; and that the same be paid out of any money in the treasury not otherwise appropriated.
+That the Secretary of the Treasury be, and he is hereby, directed to pay, out of any moneys in the treasury not otherwise appropriated, to Archibald Bull the sum of fifteen dollars and twenty-five cents, and to Lemuel S. Finch the sum of sixty-three dollars and thirty-eight cents, being for services, &c., rendered as judge and as sheriff to the United States, to detect a forgery on the pension fund.
 
-Appropriation.
-
-Approved, February 15, 1848.
+Approved, January 8, 1849.
