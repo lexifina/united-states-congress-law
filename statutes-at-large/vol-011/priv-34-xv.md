@@ -1,13 +1,11 @@
 ## An Act
 
-for the Relief of the Heirs and Legal Representatives of Ignacio Delino.
+for the Relief of Joseph White.
 
-August 23, 1856.
+Jan. 17, 1857.
 
-That the claim of the heirs Claim of heirs and representatives of Ignacio Delino to land in the Greensburg district, La., confirmed.and legal representatives of Ignacio Delino be and the same is hereby confirmed to a tract of land in the Greensburg district, parish of St. Tammany, Louisiana, fronting on the west bank of Pearl River, at about twelve miles from its fall into the Rigolets, containing two thousand superficial arpents, as represented on the plat of survey made by Carlos Trudeau, and annexed to the title deed granted by Don Juan Ventura Morales, intendent-general of the province of West Florida, to Ignacio This act to operate only as a relinquishment.Delino, on the eighteenth January, eighteen hundred and four: Provided, however, That this act shall only operate as a relinquishment forever on THIRTY-FOURTH CONGRESS. Sess. II. Ch. 16, 17, 18, 19. 1856. 481the part of the United States to the said lands, and shall not interfere with adverse valid rights of other persons, if such exist, to any part of the land embraced in the claim and survey aforesaid.
+That the Secretary of the Treasury be and he is hereby directed, out of any money in the treasury $561.02 to be paid to Joseph White.not otherwise appropriated, to pay to Joseph White the sum of five hundred and sixty-one dollars and two cents, being for the amount of money by mistake omitted to be credited to him, as Navy Agent, in settling his accounts at the treasury.
 
-Claim of heirs and representatives of Ignacio Delino to land in the Greensburg district, La., confirmed.
+$561.02 to be paid to Joseph White.
 
-This act to operate only as a relinquishment.
-
-Approved, August 23, 1856.
+Approved, January 17, 1857.
