@@ -1,13 +1,11 @@
 ## An Act
 
-for the relief of Richard Smyth.
+for the relief of George Bender.
 
-May 15, 1820.
+June 23, 1836.
 
-That the Secretary of the Treasury be, and he is hereby authorized, in the settlement of the account of Richard Smyth,To be credited with amount of moneys of which he was robbed in April 1818.Proviso. late collector of direct taxes and internal revenue, for the territory of Michigan, to credit the said Smyth with the amount of public moneys of which he was robbed in the month of April, eighteen hundred and eighteen: Provided, That the amount so credited to him shall not exceed the balance now standing against him on the books of the treasury.
+That the Secretary of War settle and adjust the claim of George Bender, late a major in the army of the United States, TWENTY-FOURTH CONGRESS. Sess. I. Ch. 139, 140, 141, 142. 1836.643and allow him the same pay and emolument that a major of engineersMay relinquish a tract of land, and enter another in lieu thereof. would have received, (if discharging the same duties,) for the time he was actually superintending the construction of the Delaware breakwater, under orders from the Quartermaster-General : and that the sum so found his due be paid out of any money in the treasury not otherwise appropriated.
 
-To be credited with amount of moneys of which he was robbed in April 1818.
+May relinquish a tract of land, and enter another in lieu thereof.
 
-Proviso.
-
-Approved, May 15, 1820.
+Approved, June 23, 1836.
