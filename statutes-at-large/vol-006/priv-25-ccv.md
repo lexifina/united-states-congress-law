@@ -1,11 +1,13 @@
 ## An Act
 
-for the relief of the representatives of Colonel Anthony Walton White.
+for the relief of Henry L. Riviere.
 
-July 7, 1838.
+March 3, 1839.
 
-That the Secretary of the Treasury cause to bePayment of specie value of continental money advanced by A. White. paid, out of any money in the treasury not otherwise appropriated by law, to the representatives of Anthony White, late a colonel of the first regiment of light dragoons, of the Virginia continental line of the army of the revolution, the sum of three thousand seven hundred and fifty dollars, being the specie value, at the rate of forty for one, of one hundred and fifty thousand dollars, continental currency, advanced by Colonel White, on the fourth day of July, seventeen hundred and eighty, for the use of his regiment.
+That Henry L. Reviere, of West Florida, be, and he is herebyAuthorized to enter certain land. authorized to enter, at a minimum price, one quarter section of land, or a fraction equal to one quarter, as near as may be, in fractional section twenty-three, in township four, range fourteen, south and west, and lot number five, in section number fourteen in same township, including the settlement of the said Reviere; to be bounded by sectional and fractional lines according to Government surveys; to which preemption the said Henry L. Reviere was entitled by inhabitation and cultivation, under the act passed June twenty-nine, [nineteen,]1834, ch. 54. eighteen hundred and thirty-four; which was reserved erroneously from entry at the time, and before the expiration of the act.
 
-Payment of specie value of continental money advanced by A. White.
+Authorized to enter certain land.
 
-Approved, July 7, 1838.
+1834, ch. 54.
+
+Approved, March 3, 1839.
