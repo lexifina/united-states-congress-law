@@ -1,15 +1,13 @@
 ## An Act
 
-concerning the Banks of the District of Columbia.
+to extend the term of Samuel Parker’s patents, for his improvement in currying and finishing leather of all kinds.
 
-May 4, 1820.
+March 3, 1821.
 
-That the charters of the several incorporated Banks in the District of Columbia, now paying specie, and during suchCharters of the banks in the district paying specie, &c. continued until 1st June 1822.Charter of the Bank of Columbia limited.Proviso. time only as such Banks respectively shall continue to pay specie, be, and the same are hereby, extended to the first day of June, one thousand eight hundred and twenty-two, any thing in the said charters to the contrary notwithstanding; and the charter of the Bank of Columbia be, and the same is hereby declared to be, limited in its duration to the said first day of June, one thousand eight hundred and twenty-two: Provided, That this act shall be of no force or effect to extend any charter aforesaid, till a majority in interest of the stockholders of the several Banks whose charters may be hereby extended, shall file their declarations, in writing, in the office of the Secretary of the Treasury, assenting to, and accepting, the benefit of this act.
+That all the rights and privileges of Samuel Parker,Patents for improvements in currying and finishing leather extended for 14 years, &c. under two several patents issued from the department of state, on the ninth day of July, one thousand eight hundred and eight, and on the twenty-sixth day of April, one thousand eight hundred and nine, respectively, for his improvements in currying and finishing leather of all kinds, be, and hereby are, extended to the said Samuel Parker, his heirs, executors, administrators, and assigns, for and during the term of fourteen years, to commence from and immediately after the expiration of fourteen years, granted by said last-mentioned patent as aforesaid,Act of Feb. 21, 1793, ch. 11. subject to all the provisions of the act, entitled “An act to promote the progress of the useful arts, and to repeal the act heretofore made for that purpose,” excepting so far as regards the extension of the term of his said patents herein authorized.
 
-Charters of the banks in the district paying specie, &c. continued until 1st June 1822.
+Patents for improvements in currying and finishing leather extended for 14 years, &c.
 
-Charter of the Bank of Columbia limited.
+Act of Feb. 21, 1793, ch. 11.
 
-Proviso.
-
-Approved, May 4, 1820.
+Approved, March 3, 1821.
