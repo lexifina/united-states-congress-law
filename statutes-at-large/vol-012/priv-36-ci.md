@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to James Lacey, of Grainger County, Tennessee.
+granting a Pension to Eliza M. Plympton.
 
-June 9, 1860.
+March 2, 1861.
 
-That the Secretary of the Interior be, and he is hereby, authorized and directed to place the name ofPension to James Lacey. James Lacey, of Grainger county, Tennessee, upon the invalid pension roll at eight dollars per month, beginning on the first day of January, eighteen hundred and sixty, and to continue during the existence of his present disability.
+That the Secretary of the InteriorPension to Eliza M. Plympton. be directed to place the name of Eliza M. Plympton, widow of the late Colonel Joseph Plympton of the United States Army on the pension891THIRTY-SIXTH CONGRESS. Sess. II. Ch. 102, 103, 104. 1861. roll, at the rate of thirty dollars a month, from the fifth day of June, one thousand eight hundred and sixty, for and during her natural life.
 
-Pension to James Lacey.
+Pension to Eliza M. Plympton.
 
-Approved, June 9, 1860.
+Approved, March 2, 1861.
