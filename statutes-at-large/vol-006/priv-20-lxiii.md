@@ -1,13 +1,11 @@
 ## An Act
 
-for the relief of the representatives of Patience Gordon, widow, deceased.
+for the relief of William R. Maddox.
 
-May 19, 1828.
+March 3, 1829.
 
-That there be paid to the legal representatives of Payment of a certificate of loan.Patience Gordon, deceased, the sum of one hundred and forty-five dollars and fifteen ninetieths, with interest at six per centum per annum, from the first day of January, one thousand seven hundred and eightyeight; it being the specie value of a certificate issued in the name of the said Patience Gordon, by the Commissioner of Loans for the state of New Jersey, bearing date April seventh, seventeen hundred and seventy-eight, numbered two thousand and twenty-seven, out of any moneys Proviso.in the treasury not otherwise appropriated: Provided, That the said legal representatives shall first execute and deliver to the First Comptroller of the Treasury, a bond in such sum, and with such security, as the said Comptroller shall direct and approve, to indemnify the United States from and against the lawful claim of any other person or persons, for, or on account of, the said certificate.
+That the proper accounting officers pay unto William R. Maddox, out of any money in the treasury not otherwisePayment for bricks. appropriated, the sum of three hundred and four dollars and fifty-three cents, being in full for the balance of the price of sixty-seven thousand eight hundred and eighty-three bricks, delivered at the Capitol for the use of the United States, in the year one thousand eight hundred and twenty.
 
-Payment of a certificate of loan.
+Payment for bricks.
 
-Proviso.
-
-Approved, May 19, 1828.
+Approved, March 3, 1829.
