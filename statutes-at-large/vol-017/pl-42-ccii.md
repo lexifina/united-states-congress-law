@@ -1,11 +1,11 @@
 ## An Act
 
-to regulate criminal Practice in the federal Courts.
+to grant an American Register to the Propeller Oliver Cromwell.
 
-May 23, 1872.
+Feb. 25, 1873.
 
-When demurrers in criminal cases in United States courts are overruled, judgment of respondent-ouster to be entered. Trial.That in every case where a demurrer is interposed to an indictment, or to any count or courts thereof, or to any information in any court of the United States, and such demurrer shall be overruled by the court, the judgment thereupon shall be respondeat-ouster; and thereupon a trial may be ordered at the same term, or a continuance may be ordered as justice may require.
+An American register to be issued to the propeller Oliver Cromwell.
 
-When demurrers in criminal cases in United States courts are overruled, judgment of respondent-ouster to be entered. Trial.
+That the Secretary of the Treasury be, and is hereby, authorized to issue an American register to the propeller “Oliver Cromwell,” an American built vessel, sold to Canadian parties in eighteen hundred and fifty-six, wrecked in the straits of Mackinac purchased and rebuilt by J. P. Clark, an American citizen, who is now her owner.
 
-Approved, May 23, 1872.
+Approved, February 25, 1873.
