@@ -1,11 +1,11 @@
 ## An Act
 
-granting a pension to Isaac Eckright.
+for the relief [of] Israel Ingalls.
 
-March 3, 1835.
+May 14, 1836.
 
-To be placed on pension roll. That the Secretary of War be directed to place the name of Isaac Eckright, of the county of Indiana and state of Pennsylvania, on the roll of invalid pensioners, and to pay to him four dollars per month during his natural life, commencing on the first day of January, one thousand eight hundred and thirty-five.
+That the Secretary of War be, and he is hereby, To be placed on pension roll.required to place the name of Israel Ingalls, of Hamilton county, Ohio, on the roll of revolutionary pensioners; and to pay him a pension, at the rate of twenty dollars per annum, to commence, and be computed, from the fourth day of March, one thousand eight hundred and thirty-one.
 
 To be placed on pension roll.
 
-Approved, March 3, 1835.
+Approved, May 14, 1836.
