@@ -1,11 +1,17 @@
 ## An Act
 
-extending relief to certain purchasers of public lands in the Mississippi territory.
+making further provision for completing the public buildings at West Point, for the accommodation of the Military Academy.
 
-April 18, 1814.
+March 3, 1815.
 
-Allowance of one year from 1st June, 1814, to purchasers of land of the United States who have been subjected to claimants under Spanish grants for payment of interest.
+Act of July 5, 1790, ch. 26.
 
-That any person or persons having purchased lands of the United States, in the Mississippi Territory, who have been subjected to prosecutions by adverse claimants, who derived their titles from a Spanish grant, warrant, or order of survey, and where such prosecutions have terminated favourably to purchasers from the United States, such purchasers shall have one year from the first day of June next, for the payment of any interest that may be due from them to the United States, on the purchases aforesaid.
+Act of Jan. 22, 1811, ch. 7.
 
-Approved, April 18, 1814.
+Act of Jan. 5, 1813, ch. 8.
+
+Act of July 5, 1838, ch. 162, sec. 28, 29, 30.
+
+That the sum of twenty thousand dollars be, and the same is hereby appropriated, to be paid out of any money in the treasury not otherwise appropriated, for completing buildings, and for providing an apparatus, a library, and all necessary implements, and for such contingent expenses as may be necessary and proper, in the judgment of the President of the United States, for the better support and accommodation of the Military Academy at West Point.
+
+Approved, March 3, 1815.
