@@ -1,13 +1,11 @@
 ## An Act
 
-for the Relief of Franck Taylor.
+for the Relief of John Ryley, an Indian, of the State of Michigan.
 
-August 18, 1856.
+March 3, 1857.
 
-ThatRepayment to Franck Taylor. the Secretary of the Treasury be, and he is hereby authorized and directed to pay out of any moneys in the treasury not otherwise appropriated, to Franck Taylor, of the city of Washington, the amounts of duties paid by or for him to the collectors of the ports of New York and Philadelphia, upon importations of quills, by or for him during the years eighteen hundred and fifty-three, eighteen hundred and fifty-four, and eighteen hundred and fifty-five:Proviso. Provided, said quills shall have been imported and delivered at the navy yard of the United States, in Washington city, in pursuance of any contract with, or orders from, the Bureau of Ordnance and Hydrography of the United States.
+That the Secretary of the Interior John Ryley to be placed on the pension roll at $8 per month, from Sept. 4, 1856, for life.is hereby directed to place the name of John Ryley, an Indian, of the State of Michigan, on the pension list, at the rate of eight dollars per month, to commence on the fourth day of September, one thousand eight hundred and fifty-six, and to continue during his life.
 
-Repayment to Franck Taylor.
+John Ryley to be placed on the pension roll at $8 per month, from Sept. 4, 1856, for life.
 
-Proviso.
-
-Approved, August 18, 1856.
+Approved, March 3, 1857.
