@@ -1,19 +1,23 @@
 ## An Act
 
-extending the time far opening the several Land-offices established in the territory of Orleans.
+increasing the pay of the non-commissioned officers, musicians, privates, and others of the Army, and for other purposes.
 
-Dec. 12, 1811.
+Dec. 12, 1812.
 
 [Obsolete.]
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, Further time allowed for opening land-offices.Act of Feb. 15, 1811, ch. 14. That so much of the sixth section of an act, entituled “An act providing for the final adjustment of claims to lands and for the sale of the public lands in the territories of Orleans and Louisiana, and to repeal the act passed for the same purpose and approved February sixteenth, one thousand eight hundred and eleven,” as directs that the several land-offices established in the territory of Orleans shall be opened on the first day of January and on the first day of February, one thousand eight hundred and twelve, be, and the same is hereby repealed.
+Act of March 3, 1815, ch. 78.
 
-Further time allowed for opening land-offices.
+That from and after the thirty-first day of December, eighteen hundred and twelve, the monthly pay of the non-commissioned officers, musicians, privates, drivers, bombardiers, matrosses, sappers, miners, artificers, saddlers, farriers, and blacksmiths, who have enlisted or shall hereafter enlist in the service of the United States, shall, during the continuance of the war between the United States of America and their territories, and the United Kingdom of Great Britain and Ireland and the dependencies thereof, be as follows,Monthly pay after Dec. 31, 1812. to wit: To each sergeant major and quartermaster sergeant, twelve dollars: to each sergeant and principal musician, eleven dollars; to each corporal, ten dollars; to each musician, nine dollars; to each private, driver, bombardier, matross, sapper, and miner, eight dollars; to each artificer, saddler, farrier, and blacksmith, not attached to the quarter-master general’s and ordnance department, thirteen dollars.
 
-Act of Feb. 15, 1811, ch. 14.
+Monthly pay after Dec. 31, 1812.
 
-Land-offices to be opened on such days as may be designated by the President.
+Non-commissioned officers, soldiers, &c. &c. free from arrest for debt.
 
-And be it further enacted, That the said land-offices shall, respectively, be opened on such day or days as the President of the United States shall, by proclamation, designate for that purpose; and the public land shall, in every other respect, be offered for sale al the said offices in the same manner as is directed by the aforesaid act.
+And be it further enacted, That during the continuance of the war with Great Britain, no non-commissioned officer, musician, private, driver, bombardier, matross, sapper, miner, artificer, saddler, farrier, or blacksmith, enlisted in the service of the United States, during his continuance in service shall be arrested, or subject to arrest, or to be taken in execution for any debt contracted before or after enlistment.
 
-Approved, December 12, 1811.
+Recruits to have an option to serve till the end of the war, or for five years.
+
+And be it further enacted, That every non-commissioned officer, musician, and private, who shall, after the promulgation of this act, be recruited in the regular army of the United States, may, at his option, to be made at the lime of enlistment, engage to serve during the present war with Great Britain, instead of the term of five years; and shall, in case he makes such option, be entitled to the same bounty in motley and land, and to all other allowances, and be subject to the same rules and regulations, as if he had enlisted for the term of five years.
+
+Approved, December 12, 1812.
