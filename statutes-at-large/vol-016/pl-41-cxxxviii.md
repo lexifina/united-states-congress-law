@@ -1,19 +1,15 @@
 ## An Act
 
-to require the Register of Wills far the District of Columbia to give Bond.
+to regulate the Grade of Maryland Avenue from the End of the Long Bridge o Twelfth Street.
 
-June 21, 1870.
+March 3, 1871.
 
-Register of wills for the District of Columbia to give bond;
+Grade of Maryland Avenue may be changed.
 
-That the register of wills for the District of Columbia shall, within thirty days after the passage of this act, give a bond, with two or more sureties, (to be approved of by the chief justice of the supreme court of said District for the time being,) to conditions.the United States in the sum of five thousand dollars, faithfully to discharge the duties of his office and seasonably to record the decrees and orders of the orphans’ court for said District, and all wills proved before him or the said court, and all other matters by existing laws, or any law hereafter passed, directed to be recorded in the said court, or in the office Bond to be entered and filed.of said register, which bond shall be entered in full upon the minutes of the said orphans’ court and the original filed with the records thereof.
+That the Baltimore and Potomac Railroad Company are hereby authorized, at the expense of said company, to change the grade of Maryland Avenue, so as to establish a descending grade of one and seventy-five one-hundredths feet per one hundred feet from the centre of Twelfth Street south to the centre of Thirteen-and-a-half Street south, and a descending grade of one and thirty-one hundredths feet per one hundred feet from the centre of Thirteen-and-a-half Street south to the top of the abutment of the Long bridge over the Potomac river, as newly constructed; the present grade at the centre of Twelfth Street south to be reduced two feet, and theDamages to property owners. level of the top of the new abutment of the Long bridge not to be more than nine feet above the height of the old abutment: Provided, That if any actual damage shall be sustained by the owners of any property on said avenue, or on the streets connecting therewith, by reason of such change of grade, said railroad shall pay such damages as shall be sustained,Change to be made under whose supervision. to be recovered in any court of competent jurisdiction in the District of Columbia: Provided further, That such change of grade shall be made under the supervision of the proper municipal authorities of the city of Washington or of the District of Columbia, and in the manner to be approved by said municipal authority.
 
-conditions.
+Damages to property owners.
 
-Bond to be entered and filed.
+Change to be made under whose supervision.
 
-Bond of any register hereafter appointed.And be it further enacted, That any register of wills for the said District hereinafter appointed according to law, before he acts as such, shall give a similar bond as prescribed in the first section of this act, with the like sureties, in the same penalty, on the same conditions, and subject to the same approval as required by said first section.
-
-Bond of any register hereafter appointed.
-
-Approved, June 21, 1870.
+Approved, March 3, 1871.
