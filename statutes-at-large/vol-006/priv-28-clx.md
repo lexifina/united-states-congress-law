@@ -1,11 +1,15 @@
 ## An Act
 
-for the relief of Robert Ramsay.
+for the relief of Benjamin Morphy.
 
-March 3, 1843.
+June 17, 1844.
 
-That the Secretary of the Navy be, and he is hereby, required to place the name of Robert Ramsay on the roll ofTo be placed on pension roll. navy pensioners, and to pay him a pension, at the rate of five dollars per month; to commence and be computed from the thirtieth day of December, one thousand eight hundred and thirty-seven.
+That under the directions of the Secretary of War,Payment for corn, &c. taken by Indians. there shall be paid to Benjamin Murphy, of Arkansas, the reasonable value of the corn, the cattle, and hogs, the property of said Benjamin, which were taken by the Cherokee Indians west of the river Mississippi, and appropriated to their own use, in the month of December, in the year one thousand eight hundred and twenty-eight: Prodded, always, That the said Benjamin shall produce satisfactory evidence that his property was taken by said Indians, and the value of such property so taken.
 
-To be placed on pension roll.
+Payment for corn, &c. taken by Indians.
 
-Approved, March 3, 1843.
+To be retained out of annuity.
+
+And he it further enacted, That said payment shall be made out of any money in the treasury not otherwise appropriated; and the amount so paid shall be retained out of the annuity of the said Cherokee tribe of Indians.
+
+Approved, June 17, 1844.
