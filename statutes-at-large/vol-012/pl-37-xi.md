@@ -1,25 +1,45 @@
 ## An Act
 
-amending the Provisions of the second Section of the Act of January twenty-fourth, eighteen hundred and fifty-seven, enforcing the Attendance of Witnesses before Committees of either House of Congress.
+making Appropriations for the Support of the Military Academy for the Year ending the thirtieth of June, eighteen hundred and sixty-four.
 
-January 24, 1862.
+January 23, 1863.
 
-1867, ch. 19, § 2.
+That the following sums be, andMilitary Academy appropriation. the same are hereby, appropriated, out of any money in the Treasury not otherwise appropriated, for the support of the Military Academy for the year ending the thirtieth of June, eighteen hundred and sixty-four:
 
-Vol. xi. p. 156.
+Military Academy appropriation.
 
-That the provisions of the secondTestimony of witness before committees, &c., not to be used against him, &c. section of the net entitled “An act more effectually to enforce the attendance of witnesses on the summons of either House of Congress, and to compel them to discover testimony,” approved January twenty-fourth, eighteen hundred and fifty-seven, be amended, altered, and repealed, So as to read as follows: That the testimony of a witness examined and testifying before either House of Congress, or any committee of either House of Congress, shall not he used as evidence in any criminal proceeding against such witness in any court of justice: Provided, however,Proviso.Official paper or record.Witness not privileged, &c. That no official paper or record, produced by such witness on such examination, shall be held or taken to be included within one privilege of said evidence so to protect such witness from any criminal proceeding as aforesaid; and no witness shall hereafter be allowed to refuse to testify to any fact, or to produce any paper touching which he shall be examined by either House of Congress, or any committee of either House, for the reason that his testimony touching such fact, or the production of such paper, may tend to disgrace him or otherwise render him infamous: Provided,Proviso.Witness may be punished for perjury. That nothing in this act shall be construed to exempt any witness from prosecution and punishment for perjury committed by him in testifying as aforesaid.
+For pay of officers, instructors, cadets, and musicians, one hundred andPay, &c. seventeen thousand one hundred and seventy-six dollars.
 
-Testimony of witness before committees, &c., not to be used against him, &c.
+Pay, &c.
 
-Proviso.
+For commutation of subsistence, five hundred and forty-seven dollars and fifty cents.
 
-Official paper or record.
+For pay in lieu of clothing to officers’ servants, three thousand six hundred and seventy-three dollars and fifty cents.
 
-Witness not privileged, &c.
+For current and ordinary expenses, as follows: repairs and improvements, fuel and apparatus, forage, postage, telegrams, stationery, transportation, printing, clerks, miscellaneous and incidental expenses, and departments of instruction, thirty-nine thousand seven hundred and five dollars.
 
-Proviso.
+For gradual increase and expense of library, one thousand dollars.
 
-Witness may be punished for perjury.
+For expenses of the board of visitors, four thousand dollars.
 
-Approved, January 24, 1862.
+For forage of artillery and cavalry horses, five thousand dollars.
+
+For supplying horses for artillery and cavalry exercise, one thousand dollars.
+
+For repairs of officers’ quarters, one thousand five hundred dollars.
+
+For targets and batteries for artillery exercise, one hundred dollars.
+
+For furniture for hospital for cadets, one hundred dollars.
+
+For annual repairs of gas-pipes and retorts, three hundred dollars.
+
+For kitchen of cadets’ mess hall, two thousand dollars.
+
+For furniture for soldiers’ hospital, two hundred and ninety-two dollars.
+
+For replacing roofs of academic buildings, four thousand dollars: Provided, That the walls of said buildings are, in the opinion of the superintendent, strong enough to bear the weight of a slate roof.
+
+For fire apparatus, three thousand dollars.
+
+Approved, January 23, 1863.
