@@ -1,55 +1,49 @@
 ## An Act
 
-making Appropriations for the Payment of Invalid and other Pensions of the United States, for the Year ending the thirtieth of June, eighteen hundred and fifty-nine.
+making Appropriations for the Support of the Military Academy for the Year ending the thirtieth of June, eighteen hundred and sixty.
 
-Feb. 10, 1858.
+Jan. 12, 1859.
 
-Appropriation.
+That the following sums be, andAppropriations. the same are hereby appropriated, out of any money in the treasury not otherwise appropriated, for the support of the Military Academy for the year ending the thirtieth of June, eighteen hundred and sixty:
 
-That the following sums be and the same are hereby appropriated, out of any money in the treasury not otherwise appropriated, for the payment of pensions for the year ending the thirtieth of June, eighteen hundred and fifty-nine.
+Appropriations.
 
-For invalid pensions, under various acts, three hundred and twenty-fiveInvalid. thousand dollars.
+For pay of officers, instructors, cadets, and musicians, one hundred and fifteen thousand seven hundred and eighty-six dollars.
 
-Invalid.
+For commutation of subsistence, four thousand one hundred and sixty-one dollars.
 
-For pensions under acts of the eighteenth March, eighteen hundred and eighteen, fifteenth May, eighteen hundred and twenty-eight, and seventh June, eighteen hundred and thirty-two, eighteen thousand dollars.
+For forage for officers’ horses, sixteen dollars.
 
-For pensions to widows of those who served in the revolutionary war,Widows of revolutionary soldiers.1836, ch. 362.1838, ch. 189.1843, ch. 102.1844, ch. 102.1848, ch. 8.1848, ch. 120.1853, ch. 41. under the third section of the act of fourth July, eighteen hundred and thirty-six, the acts of seventh July, eighteen hundred and thirty-eight, third March, eighteen hundred and forty-three, seventeenth June, eighteen hundred and forty-four, second February, and twenty-ninth July, eighteen hundred and forty-eight, and second section act of third February, eighteen hundred and fifty-three, two hundred and fifty thousand dollars.
+For pay in lieu of clothing to officers’ servants, one hundred and twenty dollars.
 
-Widows of revolutionary soldiers.
+For current and ordinary expenses, as follows: repairs and improvements, fuel, and apparatus, forage, postage, stationery, transportation, printing, clerks, miscellaneous and incidental expenses, and departments of instruction, thirty-five thousand six hundred and ten dollars.
 
-1836, ch. 362.
+For gradual increase and expense of library, one thousand dollars.
 
-1838, ch. 189.
+For expenses of the board of visitors, three thousand seven hundred and fifty dollars.
 
-1843, ch. 102.
+For forage of artillery and cavalry horses, seven thousand five hundred and forty-five dollars.
 
-1844, ch. 102.
+For supplying horses for artillery and cavalry practice, one thousand dollars.
 
-1848, ch. 8.
+For repairs of officers’ quarters, five hundred dollars.
 
-1848, ch. 120.
+For models for the department of cavalry, two hundred and fifty dollars.
 
-1853, ch. 41.
+For extension of water pipes and increase of reservoir, two thousand five hundred dollars.
 
-For pensions to widows and orphans, under act of twenty-first of July,Widows and orphans.1848, ch. 108.1853, ch. 41. eighteen hundred and forty-eight, first section act of third February, eighteen hundred and fifty-three, and under special acts, eighty-six thousand dollars.
+For targets and batteries for artillery exercise, one hundred and fifty dollars.
 
-Widows and orphans.
+For furniture for hospital for cadets, one hundred dollars.
 
-1848, ch. 108.
+For urinary conduits for cadet barrack yard, with service, five hundred and fifty dollars.
 
-1853, ch. 41.
+For addition to latrines, or privies, in cadet barrack yard, seven hundred and fifty dollars.
 
-For privateer invalids, five hundred dollars.Privateer invalids.
+For latrines or privies, at cadet camp ground, five hundred and fifty dollars.
 
-Privateer invalids.
+For sewers to river from sappers, dragoons, artillery, and band barracks, one thousand seven hundred and fifty dollars.
 
-For navy pensions to widows and orphans, under act of eleventhNavy pensions.1848, ch. 155.Vol. ix. p. 282. August, eighteen hundred and forty-eight, ninety thousand dollars.
+For iron girders to give additional strength to academic building, three thousand five hundred dollars.
 
-Navy pensions.
-
-1848, ch. 155.
-
-Vol. ix. p. 282.
-
-Approved, February 10, 1858.
+Approved, January 12, 1859.
