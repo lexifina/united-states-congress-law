@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to George W. Locker.
+granting a Pension to Marg A. Amer.
 
-June 25, 1868.
+March 1, 1869.
 
-That the Secretary of the InteriorPension to George W. Locker. be, and he is hereby, authorized and directed to place on the pension rolls, subject to the provisions and limitations of the pension laws, the name of George W. Locker, late a private in company G, fifteenth regiment Iowa volunteer infantry, commencing June seventh, eighteen hundred and sixty-two.
+Pension to Mary A. Amer.
 
-Pension to George W. Locker.
+That the Secretary of the Interior be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of Mary A. Amer, widow of John Amer, late a private in the ninety-seventh regiment of Pennsylvania volunteers, commencing October thirty-first, eighteen hundred and sixty-three.
 
-Approved, June 25, 1868.
+Approved, March 1, 1869.
