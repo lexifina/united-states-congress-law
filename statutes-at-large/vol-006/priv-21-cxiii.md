@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Lucy M. Lipscomb.
+to extend the patent of Samuel Browning for a further period of fourteen years.
 
-May 26, 1830.
+March 3, 1831.
 
-That the sum of one hundred dollars, out of any money in the treasury, not otherwise appropriated, be, and the same isPayment to her, amount erroneously deposited. hereby, appropriated, to the payment of that sum to Lucy M. Lipscomb, of Missouri, for so much money, erroneously deposited by her agent to the credit of the Treasurer of the United States; to be paid to the said Lucy, or to her order on demand.
+That there be, and hereby is, granted unto Samuel Browning, a citizen of the United States, his heirs, administratorsPatent right extended for 14 years. and assigns, for the term of fourteen years from the twenty-fourth day of November, eighteen hundred and twenty-eight, the full and exclusive right and liberty of making, constructing, using, and vending to others to be used, his improvement called a “magnetic separating machine,” a description of which is given in a schedule annexed to letters patent granted to the said Samuel Browning for the same, on the twenty-fifth day of November, eighteen hundred and fourteen.
 
-Payment to her, amount erroneously deposited.
+Patent right extended for 14 years.
 
-Approved, May 26, 1830.
+Approved, March 3, 1831.
