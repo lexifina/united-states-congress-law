@@ -1,11 +1,11 @@
 ## An Act
 
-remitting Tax erroneously assessed upon one hundred and fifty gallons of Whisk[e]y belonging to J. P. F. Camp, of Spartanburg, South Carolina.
+granting a Pension to George Menz.
 
-June 23, 1870.
+March 3, 1871.
 
-That the sum of three hundredInternal revenue tax remitted to J. P. F. Camp. dollars internal revenue tax erroneously assessed, April, eighteen hundred and sixty-seven, upon one hundred and fifty gallons of whiskey, owned by J. P. F. Camp, of Spartanburg, South Carolina, be, and the same is hereby remitted.
+That the Secretary of the Inte-Pension to George Menz.692FORTY-FIRST CONGRESS. Sess. III. Ch. 158–163. 1871.rior be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of George Menz, late a sergeant of company A, first battalion United States reserve corps, and to pay him a pension from and after the passage of this act.
 
-Internal revenue tax remitted to J. P. F. Camp.
+Pension to George Menz.
 
-Approved, June 23, 1870.
+Approved, March 3, 1871.
