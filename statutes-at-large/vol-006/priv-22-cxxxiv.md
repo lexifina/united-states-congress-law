@@ -1,13 +1,13 @@
 ## An Act
 
-for the relief of the legal representatives of John McHugh.
+for the relief of the legal representatives of John Peter Wagnon, deceased.
 
-June 15, 1832.
+March 2, 1833.
 
-That there shall be, and hereby is, confirmed unto the legal representatives of John McHugh, the tract of land settledLand claim confirmed. upon and cultivated by John McHugh, in his life-time, situate on White Bayou, within a survey once supposed to be the property of D. Amos, but which claim was rejected by Congress; the same lying and situate in the parish of east Baton Rouge, in the state of Louisiana, not to exceed, in the whole, more than six hundred and forty acres, and that a patent shall issue for the said tract of land in the usual form: Provided, however,Proviso. That the said legal representatives of the said John McHugh have not, and shall not, claim any other lands in right of settlement and cultivation, and that this act shall operate only as a relinquishment on the part of the United States of all their right and claim to the said lands, and shall not interfere with, or affect the right or claim of other persons.
+That the proper accounting officers of the treasury Five years’ full pay as lieutenant allowed, with interest. be, and they are hereby, required to settle and adjust the account of John Peter Wagnon, deceased, and to allow to his legal representatives five years’ full pay as a lieutenant in the army of the revolution, in commutation of the half-pay for life, promised by the resolves 550TWENTY-SECOND CONGRESS. Sess. II. Ch. 135, 136, 137. 1833. of Congress to the officers of the continental line in the war of the revolution, together with such interest thereon as would now be due, if a certificate for such commutation had been issued and subscribed under the principles of the funding act, and no payments made thereon: to be paid out of any money in the treasury not otherwise Act of August 4, 1790, ch. 34. appropriated.
 
-Land claim confirmed.
+Five years’ full pay as lieutenant allowed, with interest.
 
-Proviso.
+Act of August 4, 1790, ch. 34.
 
-Approved, June 15, 1832.
+Approved, March 2, 1833.
