@@ -1,15 +1,13 @@
 ## An Act
 
-to confirm the Claim of William H. Henderson, and the Heirs of Robert Henderson, to five hundred acres of land in the Bastrop Grant.
+for the Relief of George Elliott.
 
-July 17, 1854.
+Feb. 13, 1855.
 
-That William H. Henderson and the heirs of Robert Henderson, of the parish of Morehouse, State of Louisiana, be, and they are hereby, confirmed in their claim to five William H. Henderson and heirs of Robert Henderson’s claim to land confirmed. Patent for same to issue. Proviso.hundred acres of land in the prairie of Jefferson, on which the said heirs reside, as represented in the report of the Register and Receiver of the Land-Office at Monroe, in their report of the thirtieth of July, eighteen hundred and fifty-two, and that a patent issue to them after a legal survey duly returned: Provided, That this act shall be construed only as a relinquishment of title on the part of the United States, and shall not affect the claims of other persons to the same, if any.
+Pension of Geo. Elliot increased to $8 per month, from Jan. 1, 1852.
 
-William H. Henderson and heirs of Robert Henderson’s claim to land confirmed.
+That George Elliott, of Franklin county, Missouri, shall be allowed a pension of eight dollars a month, instead of the pension of six dollars a month which he is now receiving, 1836, ch. 149.under a special act of Congress, said increase of pension to commence and be calculated from the first day of January, Anno Domini eighteen hundred and fifty-two, when his proof of total disability was perfected.
 
-Patent for same to issue.
+1836, ch. 149.
 
-Proviso.
-
-Approved, July 17, 1854.
+Approved, February 13, 1855.
