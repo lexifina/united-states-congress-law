@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Caleb Eddy.
+for the relief of William W. Street.
 
-June 4, 1842.
+Feb. 18, 1843.
 
-That there be paid to Caleb Eddy, of Warren, in the state of Rhode Island, out of any money in the treasury not other-wiseTo be paid the amount of draw-back of certain duties. appropriated, the sum of two hundred and eighty-five dollars and eighty-seven cents, for the amount of drawback of duties on thirty-nine bags of coffee, shipped at the port of Boston in the vessel called the Rasselas, in the month of May in the year one thousand eight hundred and twenty-one.
+That the Secretary of the Treasury is hereby authorized to payTo be paid for use of his steamboat. to William W. Street six hundred and twenty-five dollars, out of any money in the treasury not otherwise appropriated, for five days’ use of his steamboat in the transportation of Florida militia, in October, one thousand eight hundred and thirty-seven.
 
-To be paid the amount of draw-back of certain duties.
+To be paid for use of his steamboat.
 
-Approved, June 4, 1842.
+Approved, February 18, 1843.
