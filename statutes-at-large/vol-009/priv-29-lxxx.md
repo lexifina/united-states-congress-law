@@ -1,13 +1,13 @@
 ## An Act
 
-for the Relief of John Keith, of New York.
+authorizing a Register to be issued to the Brig Leveret.
 
-Aug. 3, 1846.
+March 3, 1847.
 
-John Keith to be placed on the revolutionary pension roll.
+Register to be issued to brig Leveret.
 
-1832, ch. 126.
+That the Secretary of the Treasury be, and he is hereby, authorized, under such regulations as he shall prescribe, to cause a register to be issued to the brig Leveret, formerly a British vessel, which was wrecked on the coast of New Jersey in the month of November, eighteen hundred and forty-six, and afterwards sold at auction under the directions of Christopher Murray, agent for the underwriters, and purchased by Russel Sturges, a citizen of the United States: Provided, It shall beProviso. proved, to the satisfaction of the Secretary of the treasury, that the cost of the repairs made in the United States by the said Russel Sturges, her present owner, after the purchase aforesaid, shall be equal to three fourths of the original cost of building a vessel of the same tonnage and materials in the United States.
 
-That the Secretary of War be directed to place the name of John Keith, of Madison county, New York, on the roll of revolutionary pensioners, under the act of the seventh of June, eighteen hundred and thirty-two, and allow him a pension for six months’ service as a private, in pursuance of said act.
+Proviso.
 
-Approved, August 3, 1846.
+Approved, March 3, 1847.
