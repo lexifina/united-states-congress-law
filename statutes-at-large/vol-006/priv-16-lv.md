@@ -1,11 +1,13 @@
 ## An Act
 
-for the relief of John Steele.
+for the relief of General Robert Swartwout.
 
-May 1, 1820.
+March 3, 1821.
 
-That, for the discharge of a judgment obtained against John Steele, collector of Philadelphia, on account of his refusalDischarge of a judgment against him as collector, &c. to grant a clearance for the Spanish brig Los Dos Amigos, in which refusal the said collector acted under an instruction from the department of state, a sum, not exceeding three thousand three hundred dollars, be, 242 SIXTEENTH CONGRESS. Sess. I. Ch. 56, 57, 58, 59, 60. 1820. and the same is hereby appropriated; to be paid out of any money in the treasury not otherwise appropriated.
+That the Secretary of the Treasury be, and he is hereby, authorized to pay to General Robert Swartwout, out of anyTo be paid amount of judgment and costs against him for a boat impressed in 1813. money in the treasury, not otherwise appropriated, the amount of a judgment and costs obtained against him in the Supreme Court of the state of New York, for the loss of a boat called the Night Hawk, impressed by him into the service of the United States, in the month of November, in the year one thousand eight hundred and thirteen, by order of the commanding general, and which boat was destroyed by the enemy in the descent of the army by the river St. Lawrence: Provided, TheProviso. said sum shall not exceed two thousand eight hundred dollars.
 
-Discharge of a judgment against him as collector, &c.
+To be paid amount of judgment and costs against him for a boat impressed in 1813.
 
-Approved, May 1, 1820.
+Proviso.
+
+Approved, March 3, 1821.
