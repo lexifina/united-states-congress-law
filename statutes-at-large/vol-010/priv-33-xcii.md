@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Cornelius H. Latham.
+for the Relief of John H. Hicks, of Indiana.
 
-July 17, 1854.
+Feb. 13, 1855.
 
-That the Secretary of the Interior Cornelius H. Latham to be placed on pension roll, at $4 per month, from January 1, 1850, for his life.is hereby authorized and directed to place the name of Cornelius H. Latham, of the State of New York, on the invalid pension roll, at the rate of four dollars per month, to commence on the first day of January, one thousand eight hundred and fifty, and to continue during his natural life.
+John H. Hicks to be placed on pension roll
 
-Cornelius H. Latham to be placed on pension roll, at $4 per month, from January 1, 1850, for his life.
+That the Secretary of the Interior be, and he is hereby, instructed to place the name of John H. Hicks, of Indiana, upon the list of invalid pensioners, at the rate of eight dollars per month, from the first day of January, eighteen hundred and fifty-three, and to continue during his natural life.
 
-Approved, July 17, 1854.
+Approved, February 13, 1855.
