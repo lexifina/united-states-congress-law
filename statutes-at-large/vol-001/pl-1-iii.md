@@ -1,7 +1,15 @@
-# Statutes at Large Vol. 1, Item 74
+## An Act
 
-Resolved by the Senate and House of Representatives of the United States of America in Congress assembled,
+to continue an act intituled “An act declaring the assent of Congress to certain acts of the States of Maryland, Georgia, and Rhode Island and Providence Plantations,” so far as the same respects the States of Georgia and Mode Island and Providence Plantations.
 
-That the clerks in the office of the commissioner of army accounts are entitled to receive, for their services, a sum not exceeding five hundred dollars, to be paid in the same manner, and at the same rate, as the salary allowed to the clerks in the department of treasury : and that the auditor and comptroller be authorized to adjust the accounts of the clerks in the said office, upon the same principles as those of the treasury department, agreeably to the appropriation by law.
+Jan. 10, 1791.
 
-Approved, August 2, 1790.
+[Expired.]
+
+Be it enacted by the Senate and House of Representatives of the. United States of America in Congress assembled, That the act passed the last session of Congress, intituled “An act declaring the assent of Congress to certain acts of the states of Maryland, Georgia, and Rhode Island and Providence Plantations,” shall be continued, and is hereby1792, ch. 10. declared to be in full force, so far as the same respects the states of Georgia, and Rhode Island and Providence Plantations, for the farther1790, ch. 43. term of one year, and from thence to the end of the then next session of Congress, and no longer.
+
+1792, ch. 10.
+
+1790, ch. 43.
+
+Approved, January 10, 1791.
