@@ -1,13 +1,15 @@
 ## An Act
 
-to fix the Pay of certain Rear-admirals on the retired List of the Navy.
+to provide for the Establishment of life-saving Stations on the Coasts of Maine, Neto Hampshire, Massachusetts, Virginia, and North Carolina.
 
-June 5, 1872.
+March 3, 1873.
 
-See Post, p. 547.
+ThatTen life-saving stations to be established on the coasts of, &c. the Secretary of the Treasury be, and he hereby is, authorized and directed to provide for the establishment of ten life-saving stations on the coasts of Maine, New Hampshire, and Massachusetts, Virginia and North Carolina, at such points as he may deem necessary, for the saving of life and property on said coasts.
 
-That from and after the thirtiethPay of certain rear-admirals on the retired list of the navy. of June, eighteen hundred and seventy, rear-admirals on the retired list of the navy, who were retired as captains when the highest grade in the navy was captain, at the age of sixty-two years, or after forty-five years’ service, and who, after their retirement, were promoted to the grade of rear-admiral, and performed the duties of that grade in time of war, shall, when not on duty, be entitled to and receive the pay of rear-admirals on the retired list.
+Ten life-saving stations to be established on the coasts of, &c.
 
-Pay of certain rear-admirals on the retired list of the navy.
+ThatPoints on the sea and lake coasts for such stations to be reported to Congress. the Secretary of the Treasury he authorized and directed to report to this House, at the next session of Congress, the points on the sea and lake coasts of the United States at which the establishment of life-saving stations would best subserve the interests of commerce and humanity, with a detailed estimate of the cost of such stations
 
-Approved, June 5, 1872.
+Points on the sea and lake coasts for such stations to be reported to Congress.
+
+Approved, March 3, 1873.
