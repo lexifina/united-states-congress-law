@@ -1,19 +1,15 @@
 ## An Act
 
-to amend the act of the tenth of March, eighteen hundred and thirty-eight, entitled “An act to change the time of holding the circuit and district courts in the district of Ohio.
+to authorize the chief clerk in the office of the Secretary of State to frank public and official documents sent from that office.
 
-June 1, 1842.
+Feb. 15, 1843.
 
-Act of March 10, 1838, ch. 33.
+[Obsolete.]
 
-That the term of the circuit 1844, ch. 5. The July term now held at Columbus to be held at Cincinnati.and district courts of the United States, in the district of Ohio, now required by law to be held on the first Monday of July, annually, at Columbus, shall hereafter be held at the city of Cincinnati; and ail process and recognizances, and other proceedings taken or issued, or made returnable at Columbus, at the said July term next, shall be re-TWENTY-SEVENTH CONGRESS. Sess. II. Ch. 32, 38. 1842.489turnable at the said term at Cincinnati; and the said district court shall An adjourned term may be held at Cleveland.have power, whenever, in the opinion of the judge thereof, it may be necessary for the convenient administration of justice, to hold an adjourned term of said district court at the city of Cleveland, in said district, at such time as he may think proper; and the said district court The court may make the necessary rules.may make all necessary rules for holding such adjourned term of said court, and for the proper return of process.
+That the right and Franking privilege granted. Act of March 3, 1845, ch. 43, sec. 6.privilege of franking all public and official documents, that may be sent from the office of the Secretary of State, be, and hereby is, granted to the chief clerk in that office.
 
-1844, ch. 5.
+Franking privilege granted.
 
-The July term now held at Columbus to be held at Cincinnati.
+Act of March 3, 1845, ch. 43, sec. 6.
 
-An adjourned term may be held at Cleveland.
-
-The court may make the necessary rules.
-
-Approved, June 1, 1842.
+Approved, February 15, 1843.
