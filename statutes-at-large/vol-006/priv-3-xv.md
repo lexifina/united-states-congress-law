@@ -1,13 +1,11 @@
 ## An Act
 
-for the relief of Stephen Paranque.
+to authorize the settlement of the claim of Samuel Prioleau.
 
-April 2, 1794.
+Jan. 28, 1795.
 
-That the collector for the district of New York Collector of New York to receive certain bonds from Stephen Paranque.be, and is hereby authorized and required to take and receive from Stephen Paranque, bonds and security for all such duties, as may or shall be due and owing from the said Stephen Paranque and others concerned on account of entering and unloading the ship Port Louis of Marseilles, now lying in the port of New York; giving the said Stephen Paranque and others, a credit of six, nine, and twelve months, to be computed from the time of unloading, instead of the time of the importation of the cargo, as directed by the eighth section of an act, intituled “An act for raising a further sum of money for the protectionAct of May 2, 1792, ch. 27. of the frontiers, and for other purposes therein mentioned,” passed the second day of May, one thousand seven hundred and ninety-two.
+Claim of Samuel Prioleau to be settled at the treasury.
 
-Collector of New York to receive certain bonds from Stephen Paranque.
+That the accounting officers of the treasury department be, and they are hereby authorized to adjust and settle the claim of Samuel Prioleau for property taken from him at Charlestown for the use of the United States: Provided, That the said Prioleau 18 THIRD CONGRESS. Sess. II. Ch. 16, 22, 29, 32. 1795. 19 shall adduce proof to the satisfaction of the accounting officers aforesaid, of the contract on the part of the United States, to pay for the same, and likewise of the value of the property applied to public use.
 
-Act of May 2, 1792, ch. 27.
-
-Approved, April 2, 1794.
+Approved, January 28, 1795.
