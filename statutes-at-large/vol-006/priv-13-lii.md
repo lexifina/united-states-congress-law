@@ -1,11 +1,15 @@
 ## An Act
 
-for the relief of David Henley.
+for granting and securing to Jlnthony Shane, the right of the United States to a tract of land in the State of Ohio.
 
-Aug. 2, 1813.
+Feb. 24, 1815.
 
-That the proper accounting officers of the TreasuryAccounts of late general agent to be settled. Department be, and they are hereby authorized and directed to liquidate and settle the accounts subsisting between the United States 126 THIRTEENTH CONGRESS. Sess. I. Ch. 60. 1813. and David Henley, late general agent of the United States in Tennessee, and in the Indian country southwest of the Ohio, upon equitable principles, and make him such allowances and grant him such discharge, as may be deemed reasonable, according to the circumstances of his case, under the direction of the Secretary of the Department of War.
+That, in consideration of valuable and faithfulGrant of land to him. services, rendered to the United States, during the present war, by Anthony Shane, a half breed Indian, there be granted to him all the right of the United States to a tract of land, to contain three hundred and twenty acres, lying on the river St. Mary’s, at a place called Shane’s Crossing, within the limits of the state of Ohio, but in a part thereof to which the Indian title has not yet been extinguished; the said tract to be located in a convenient form, and so as to comprehend the said Anthony Shane’s improvements.
 
-Accounts of late general agent to be settled.
+Grant of land to him.
 
-Approved, August 2, 1813.
+And be it further enacted, That as soon as the Indian titlePatent to issue, when. to the territory comprehending the said tract, shall be extinguished, the said three hundred and twenty acres shall be surveyed under the authority of the United States, and a patent therefor shall be granted to the said Anthony Shane, or, if not then living, to his children and legal representatives, to hold the same to them and their heirs.
+
+Patent to issue, when.
+
+Approved, February 24, 1815.
