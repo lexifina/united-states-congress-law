@@ -1,51 +1,151 @@
 ## An Act
 
-to confirm the reports of the commissioners for ascertaining claims and titles to lands in West Florida, and for other purposes.(a)(a) See notes to the act of May 8, 1822, ch. 129.
+making appropriations for the military service of the United States, for the year one thousand eight hundred and twenty-seven.
 
-April 22, 1826.
+March 2, 1827.
 
-Decisions made by the commissioners appointed to ascertain claims, &c., to lands in West Florida, confirmed.
+[Obsolete.]
 
-That all the decisions made by the commissioners, appointed to ascertain claims and titles to lands in the district of West Florida, made in favour of claimants to lands and lots in said district, contained in the reports, opinions, and abstracts, of the commissioners, which have been transmitted to the Secretary of the Treasury, according to law, be, and the same are hereby, confirmed.
+Sums respectively appropriated for the military service, for 1827.
 
-Reports recognised as valid, &c.
+That the following sums be, and the same are hereby, respectively appropriated for the military service of the United States, for the year one thousand eight hundred and twenty- seven, to wit:
 
-And be it further enacted, That all the reports, abstracts, and opinions, made and forwarded by the two commissioners in said district, subsequently to the first day of January, eighteen hundred and twenty-five, the period at which that board expired by law, be, and the same are hereby, recognised as valid, and confirmed as aforesaid; and the said commissioners, and their secretary, shall be entitled to receive the same compensation as they were authorized to demand by law, prior Act of March 3, 1825, ch. 83.to that day, up to the time at which the receiver and register took possession of their records, in obedience to an act of the third day of March, eighteen hundred and twenty-five, entitled “An act to extend the time for the settlement of private land claims, in the territory of Florida,” &c.
+Pay of the army.For pay of the army and subsistence of officers, including the military academy, nine hundred and ninety-nine thousand three hundred and sixty-three dollars and seventy-five cents.
 
-Act of March 3, 1825, ch. 83.
+Pay of the army.
 
-The Spanish claims contained in special reports, act of May 8, 1822, ch. 129, confirmed.
+Subsistence.For subsistence, in addition to an unexpended balance in the treasury, on the thirty-first December, eighteen hundred and twenty-six, of thirty thousand dollars, two hundred and fifty-four thousand nine hundred dollars.
 
-And be it further enacted, That the Spanish claims contained in special reports, from one to thirty, reported in obedience to the fourth section of an act of Congress, approved May eighth, eighteen hundred and twenty-two, entitled “An act for ascertaining claims and titles to lands in the territory of Florida,” be, and the same are hereby, confirmed to the claimants in possession.
+Subsistence.
 
-Claims to lots in report, &c., with the exception, confirmed, &c.
+Forage for officers.For forage for officers, forty thousand one hundred and twenty-eight dollars.
 
-And be it further enacted, That the claims to lots in report and abstract K, recommended for confirmation as equitable titles, with the exception of the last ten, be, and the same are hereby, declared valid and confirmed, and the claim of the Catholic inhabitants to a lot on which the church stands, be, and the same is hereby, confirmed to them for that use, so long as it is occupied for that purpose.
+Forage for officers.
 
-Claims contained in the report of the register, &c., confirmed.
+For the recruiting service, twenty-six thousand six hundred dollars.Recruiting service.
 
-And be it further enacted, That the claims contained in the report of the receiver and register, made to the Secretary of the Treasury, in obedience to a law of the last session of Congress, dated the thirteenth day of July, eighteen hundred and twenty-five, be, and the same are hereby, confirmed.
+Recruiting service.
 
-Location of the claim of Francisco and Fernando Moreno.
+For the contingent expenses of the recruiting service, thirteen thousandContingent expenses of same. three hundred dollars.
 
-And be it further enacted, That the claim of Francisco and Fernando Moreno, near fort San Carlos de Barancas, shall be so located as not to interfere with the grounds reserved by the laws and ordinances of the Spanish government, for forts, nor with that which has been lately selected for a navy yard and naval depot, by the navy commissioners, and approved by the President of the United States.
+Contingent expenses of same.
 
-Claims to lands in report L. with the exception of that on the square Ferdinand seventh, confirmed, &c.
+For the purchasing department, in addition to materials on hand,Purchasing department. amounting to forty thousand dollars, two hundred and sixty-four thousand six hundred and twenty-five dollars and seventy-five cents.
 
-And be it further enacted, That the claims to lots in report L, with the exception of that on the square Ferdinand Seventh, be, and the same are hereby, approved and confirmed, so far as the United States have any title to the same, without prejudice to the rights of the corporation: and the lots reserved for market house and other public uses, in the plan of the Constitutional Cabildo, are relinquished and confirmed to the corporation of Pensacola: and the lots reserved and granted for church, parish, vicar, school, and custom-house, are respectively set apart and confirmed, for the objects set forth in the decrees of said Cabildo, so far as the United States have any title to the same, without prejudice, as Proviso.aforesaid: Provided, That no claim on the public squares of Seville, Ferdinand Seventh, and the square and garden on which the courthouse stands, as laid off in said plan of the Cabildo, shall be allowed or NINETEENTH CONGRESS. Sess. I. Ch. 30, 31. 1826. 157 recognised as valid, by this act; and Provided also, That the confirmationProviso—As to certain claims.Confirmation of all claims to amount, &c. of all the said claims provided for by this act, shall amount only to a relinquishment forever, on the part of the United States, of any claim whatever to the tract of land, so confirmed or granted.
+Purchasing department.
+
+For the purchase of woollens during the year one thousand eight hundredPurchase of woollens. and twenty-seven, in advance for the year one thousand eight hundred and twenty-eight, twenty thousand dollars.
+
+Purchase of woollens.
+
+For the medical and hospital department, twenty-five thousand fiveMedical and hospital department. hundred dollars.
+
+Medical and hospital department.
+
+For medical supplies for the posts on the Red river, the Arkansas,Medicine, &c. and the Upper Mississippi, for the year one thousand eight hundred and twenty-eight, five thousand dollars.
+
+Medicine, &c.
+
+For the quartermaster general’s department, two hundred and eighty-sevenQuartermaster general’s department. thousand one hundred and twenty-nine dollars and eighty-nine cents.
+
+Quartermaster general’s department.
+
+For arrearages in the quartermaster general’s department, thirty-fiveArrearages. thousand dollars.
+
+Arrearages.
+
+For quartermaster’s supplies, transportation and stationery for theQuartermaster’s supplies, &c. military academy at West Point, seven thousand nine hundred and fifteen dollars and forty-two cents.
+
+Quartermaster’s supplies, &c.
+
+For articles required for the mathematical, drawing, chemical, and mineralogicalMathematical instruments, &c. departments, library, new buildings, and repairs and improvement of barrack parade, twenty-four thousand two hundred and twenty-four dollars and fifty-three cents.
+
+Mathematical instruments, &c.
+
+For the contingencies of the army, ten thousand dollars.Contingencies.
+
+Contingencies.
+
+For the current expenses of the ordnance service, sixty-five thousandOrdnance service. dollars.
+
+Ordnance service.
+
+For national armories, three hundred and sixty thousand dollars.Armories.
+
+Armories.
+
+For defraying the expenses of the officers of the militia who were employedDefraying the expenses of militia officers. upon the military board which prepared the system of cavalry, artillery, and infantry exercise, one thousand six hundred and eighty dollars.
+
+Defraying the expenses of militia officers.
+
+For the settlement of the claims of the militia of Georgia, for services renderedSettlement of the claims of the Georgia militia. during the years one thousand seven hundred and ninety-two, three, and four, agreeable to the estimates of Constant Freeman, and to be paid under the direction of the Secretary of War, one hundred and twenty-nine thousand three hundred and seventy-five dollars and sixty-six cents, which shall be considered as full satisfaction for said claims.
+
+Settlement of the claims of the Georgia militia.
+
+For arsenals, forty-four thousand four hundred dollars.Arsenals.
+
+Arsenals.
+
+For arrearages prior to the first of July, one thousand eight hundredArrearages prior to July 1, 1815. and fifteen, twenty thousand dollars.
+
+Arrearages prior to July 1, 1815.
+
+For constructing the road from Canton to Zanesville, in the state ofRoad from Canton to Zanesville, &c. Ohio, and for continuing and completing the survey of the Cumberland road from Zanesville to the seat of government of Missouri, one hundred and seventy thousand dollars, which shall be replaced out of the fund reserved for laying out and making roads under the direction of Congress,Cumberland road. by the several acts, passed for the admission of the states of Ohio, Indiana, Illinois, and Missouri, into the Union, on an equal footing with the original states.
+
+Road from Canton to Zanesville, &c.
+
+Cumberland road.
+
+For paying a balance due to John McClure, as superintendent of theBalance due John McClure. repairs of the Cumberland road, five hundred and ten dollars.
+
+Balance due John McClure.
+
+For completing the works and deepening the channel of entranceCompleting works, &c., of Presque Isle. into the harbour of Presque Isle, to cover the expense of work done and to be done, which has not been contemplated by any appropriation heretofore made, two thousand dollars.
+
+Completing works, &c., of Presque Isle.
+
+For defraying the expense of an expedition fitted out, consisting ofExpedition for the suppres- the militia of Georgia, and the territory of Florida, for the suppression 216 NINETEENTH CONGRESS. Sess. II. Ch. 30. 1827. sion of Indian aggressions.1824, ch. 46.of aggressions committed by the Indians on the frontiers of Georgia and Florida, thirty-nine thousand two hundred and sixty dollars and sixty cents.
+
+Expedition for the suppres-
+
+sion of Indian aggressions.
+
+1824, ch. 46.
+
+For defraying the expenses incidental to making examinations and surveys, authorized by act of thirtieth of April, one thousand eight hundred and twenty-four, thirty thousand dollars.
+
+Examinations and surveys.
+
+Re-appropriations.
+
+And be it further enacted, That the following sums, being balances of appropriations heretofore made, and transferred to the surplus fund, be, and the same are hereby, re-appropriated to the several objects hereinafter mentioned, to wit:
+
+Road from Memphis to Little Rock.For opening a road from Memphis, in Tennessee, to Little Rock, in Arkansas territory, two thousand four hundred and seventy dollars eighteen cents.
+
+Road from Memphis to Little Rock.
+
+Navigation of the Ohio and Mississippi rivers.For improving the navigation of the Ohio and Mississippi rivers, forty-four thousand nine hundred and eleven dollars fifty-nine cents.
+
+Navigation of the Ohio and Mississippi rivers.
+
+Treaty with the Choctaws.For carrying into effect the treaty with the Choctaw nation of Indians, dated October eleventh, eighteen hundred and twenty, twenty-five thousand six hundred and sixty-six dollars sixty-nine cents.
+
+Treaty with the Choctaws.
+
+Rations to the Florida Indians.For rations to the Florida Indians, twenty-two thousand and sixty-eight dollars and thirty-seven cents.
+
+Rations to the Florida Indians.
+
+Running the line of the land assigned them.For running the line of the land assigned to the Florida Indians, three hundred and thirty dollars and fifty-six cents.
+
+Running the line of the land assigned them.
+
+Sums appropriated to be paid from the treasury.
 
 Proviso.
 
-Proviso—As to certain claims.
+And be it further enacted, That the several sums hereby appropriated shall be paid out of any money in the treasury not otherwise appropriated: Provided, however, That no money appropriated by this act shall be paid to any person for his compensation, who is in arrears to the United States, until such person shall have accounted for and paid into the Proviso.treasury all sums for which he may be liable: Provided, also, That nothing in this section shall be construed to extend to balances arising solely from the depreciation of treasury notes received by such person, to be expended in the public service; but in all cases where the salary, or pay of any person is withheld, in pursuance of this act, it shall be the duty of the accounting officer, if demanded by the party, his agent, or attorney, to report forthwith, to the agent of the Treasury Department, the balance due; it shall be the duty of the said agent, within sixty days thereafter, to order suit to be commenced against such delinquent and his sureties.
 
-Confirmation of all claims to amount, &c.
+Proviso.
 
-And be it further enacted, That the lands fronting PensacolaLands fronting Pensacola bay, &c., be reserved from sale for the use of the United States. Bay, from the mouth of the Big Bayou, to a line below Tartar Point, and thence back to the Bayou, selected by the navy commissioners, and all the lands fronting said bay, and for one mile back, as far as the Grand Lagoon, shall be reserved from sale or location, for the use of the navy yard or depot, and for other public works of the United States.
-
-Lands fronting Pensacola bay, &c., be reserved from sale for the use of the United States.
-
-And be it further enacted, That the proper accounting officersAccounts of the commissioners of East and West Florida. of the Treasury Department be, and they are hereby, authorized to receive and adjust the accounts of the commissioners appointed to ascertain claims and titles to lands in East and West Florida, for the contingent expenses of said commissioners, and to pay the same out of any money in the treasury not otherwise appropriated.
-
-Accounts of the commissioners of East and West Florida.
-
-Approved, April 22, 1826.
+Approved, March 2, 1827.
