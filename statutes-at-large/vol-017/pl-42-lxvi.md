@@ -1,17 +1,11 @@
 ## An Act
 
-extending the Time for the Completion of the Portage Lake and Lake Superior Ship Canal.
+to pay the County of Ontario, in the State of New York, the Sum of eighteen thousand Dollars.
 
-March 27, 1872.
+Jan. 24, 1873.
 
-ThatTime for completion of Portage Lake and Lake Superior ship canal extended.Vol. xiii. p. 520.Vol. xiv. p. 81.Vol. xvi. p. 599. time for the completion of the Portage Lake and Lake Superior Ship Canal be, and the same is hereby, extended to the third day of March, anno Domini eighteen hundred and seventy-three.
+Payment to the county of Ontario for use of building for court-house and post-office.
 
-Time for completion of Portage Lake and Lake Superior ship canal extended.
+That the Secretary of the Treasury is hereby authorized and required to pay to the county of Ontario, in the State of New York, in addition to the sum of twelve thousand dollars heretofore paid, the sum of eighteen thousand dollars, to the order of the treasurer of Ontario county, New York, for the perpetual use, repair and care of half of their court-house and post-office building, of which the United States now hold a lease, out of any money in the treasury not otherwise appropriated.
 
-Vol. xiii. p. 520.
-
-Vol. xiv. p. 81.
-
-Vol. xvi. p. 599.
-
-Approved, March 27, 1872.
+Approved, January 24, 1873.
