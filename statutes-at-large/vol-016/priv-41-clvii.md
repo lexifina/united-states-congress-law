@@ -1,15 +1,11 @@
 ## An Act
 
-for the Relief of James M. Trotter and William H. Dupree.
+granting a Pension to William Powell.
 
-June 23, 1870.
+March 3, 1871.
 
-That the proper accountingPayment to James M. Trotter; officers of the treasury be, and they are hereby, authorized and directed to pay to James M. Trotter, sergeant major of the fifty-fifth regiment Massachusetts volunteers, the pay and allowances of a second lieutenant of infantry, from the tenth of April, eighteen hundred and sixty-four, to the seventh of June, eighteen hundred and sixty-five, being the time during which he acted as a second lieutenant in the said regiment.
+That the Secretary of the InteriorPension to William Powell. be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of William Powell, of Shelby county, Missouri, father of Andrew Powell, late a private in company G, eleventh Missouri cavalry, and to pay him a pension from and after the passage of this act.
 
-Payment to James M. Trotter;
+Pension to William Powell.
 
-And be it further enacted, That the proper accounting officersWilliam H. Dupree. of the treasury be also authorized and directed to pay to William H. Dupree, sergeant in the said fifty-fifth regiment of Massachusetts volunteers, the pay and allowances of a second lieutenant of infantry, from the thirtieth of May, eighteen hundred and sixty-four, to the twenty-first of June, eighteen hundred and sixty-five, being the time during which he performed the duties of a second lieutenant in the said regiment.
-
-William H. Dupree.
-
-Approved, June 23, 1870.
+Approved, March 3, 1871.
