@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to Hampton Thompson.
+granting a Pension to Sarah A. Scherr.
 
-June 25, 1868.
+March 1, 1869.
 
-That the Secretary of the InteriorPension to Hampton Thompson. be, and he is hereby, authorized and directed to place on the pension rolls, subject to the provisions and limitations of the pension laws,370FORTIETH CONGRESS. Sess. II. Ch. 95, 96, 97, 98, 99, 100. 1868. the name of Hampton Thompson, late a private in company G, sixty-third regiment Pennsylvania volunteers, and to pay him a pension at the rate of twenty-five dollars per month, commencing September thirteenth, eighteen hundred and sixty-five.
+That the Secretary of the InteriorPension to Sarah A. Scherr. be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the 450 FORTIETH CONGRESS. Sess. III. Ch. 96, 97, 98, 99, 100. 1869. name of Sarah A. Scherr, widow of Captain William E. Scherr, late of the twenty-sixth regiment of Pennsylvania volunteer infantry, and pay her a pension, commencing May first, eighteen hundred and sixty-four.
 
-Pension to Hampton Thompson.
+Pension to Sarah A. Scherr.
 
-Approved, June 25, 1868.
+Approved, March 1, 1869.
