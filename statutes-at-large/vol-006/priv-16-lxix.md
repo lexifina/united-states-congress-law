@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Joseph Bruce.
+granting a pension to Isaac Eckright.
 
-May 8, 1820.
+March 3, 1835.
 
-That the proper accounting officers of the treasury department be, and they are hereby, authorized and directed to payTo be paid for a horse lost in the public service. to Joseph Bruce, the sum of sixty-five dollars, in full for his claim against the United States, on account of a horse lost in the public service during the late war; and that the same be paid out of any money in the treasury not otherwise appropriated.
+To be placed on pension roll. That the Secretary of War be directed to place the name of Isaac Eckright, of the county of Indiana and state of Pennsylvania, on the roll of invalid pensioners, and to pay to him four dollars per month during his natural life, commencing on the first day of January, one thousand eight hundred and thirty-five.
 
-To be paid for a horse lost in the public service.
+To be placed on pension roll.
 
-Approved, May 8, 1820.
+Approved, March 3, 1835.
