@@ -1,11 +1,15 @@
 ## An Act
 
-for the relief of the heirs of William Cogswell.
+for the relief of the legal representatives of Adam Smith.
 
-June 12, 1838.
+March 3, 1839.
 
-That the proper accounting officers of the treasury be, and they are hereby, required to settle the account of WilliamFive years’ full pay of a captain allowed. Coggswell, now deceased, who was a hospital surgeon of the army, during the war of the revolution, and to allow to the heirs at law of the said William Coggswell, five years’ full pay as a captain in the army of TWENTY-FIFTH CONGRESS. Sess. II. Ch. 105, 106, 107, 108, 109. 1838. 719 the revolution; which five years’ full pay is the commutation of the half pay for life, to which said William Coggswell was entitled under the resolution of the Continental Congress, of the twenty-second march, seventeen hundred and eighty-three; and that the same be paid out of any money in the treasury not otherwise appropriated.
+That the Secretary of the Treasury cause to be paid to the legal representatives of Adam Smith, surviving partner of Payment for etona prepared for the Cumberland road.Smith and Hussey, six hundred and twenty-seven dollars and twenty-five cents, out of any money in the treasury not otherwise appropriated, in full compensation for stone prepared by them (the said Smith and Hussey) for the Cumberland road west of Zanesville, in the state of Ohio.
 
-Five years’ full pay of a captain allowed.
+Payment for etona prepared for the Cumberland road.
 
-Approved, June 12, 1838.
+And be it further enacted, That the Chief Engineer be, andSaid stone to be sold for use of U.S. he is hereby, required to cause the stone so as aforesaid prepared by the said Smith and Hussey, on the twelfth mile of the said road west of Zanesville, as well as that which has been broken up and ready for use, as that which was put upon the said road to be broken, to be. taken charge of by the superintendent of the said road, or other person to be by him appointed, and sold for the use of the United States.
+
+Said stone to be sold for use of U.S.
+
+Approved, March 3, 1839.
