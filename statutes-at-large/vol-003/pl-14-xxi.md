@@ -1,11 +1,13 @@
 ## An Act
 
-rewarding the officers and crew of the sloop of war Hornet, for the capture and destruction of the British sloop of war Penguin.
+authorizing vessels departing from the town of Bayou St. John and Basin of the Canal de Carondelet, for foreign ports, to clear out at the Custom-house in the city of New Orleans.
 
-Feb. 28, 1816.
+March 1, 1817.
 
-Captain Biddle and the officers and crew of the Hornet rewarded for the destruction of the Penguin.
+[Obsolete.]
 
-That the President of the United States be, and he is hereby authorized to have distributed 255FOURTEENTH CONGRESS. Sess. I. Ch. 22, 24. 1816. as prize money, to Captain James Biddle, of the sloop of war Hornet, his officers and crew, the sum of twenty-five thousand dollars, for the capture and destruction of the British sloop of war Penguin; and that the sum of twenty-five thousand dollars, out of any money in the treasury, not otherwise appropriated, be, and the same is hereby appropriated for the purpose aforesaid.
+Vessels departing for foreign ports from Bayou St. John permitted to clear out at New Orleans, &c.
 
-Approved, February 28, 1816.
+That all ships or vessels, about to depart for foreign ports or places, from the town of Bayou St. John, or Basin of the Canal de Carondelet, shall be permitted to clear out, with their cargoes, at the Custom-house, in the city of New Orleans, and depart, under the same rules, regulations, and restrictions, and in every respect in the same manner, as vessels clearing out and departing, for foreign ports, from the said city of New Orleans, by the way of the Mississippi river.
+
+Approved, March 1, 1817.
