@@ -1,23 +1,41 @@
 ## An Act
 
-to enable the President of the United States to procure Cannon, Arms and Ammunition, and for other purposes.
+to augment the Salaries of the Officers therein mentioned.
 
-May 4, 1798.
+March 2, 1799.
 
 [Obsolete.]
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,Appropriation to purchase cannon, small arms, &c. That a sum not exceeding eight hundred thousand dollars, shall be, and hereby is appropriated, and shall and may be paid out of any monies not before appropriated, under the direction of the President of the United States, to purchase, as soon as may be, a sufficient number of cannon, also a supply of small arms, and of ammunition and military stores, to be deposited, and used, as will be most conducive to the public safety and defence, at the discretion of the President of the United States.
+1802, ch. 25.
 
-Appropriation to purchase cannon, small arms, &c.
+The Secretary of State, five thousand dollars.
 
-And be it further enacted, That the President of the UnitedPresident may establish foundries and armouries. States be, and he is hereby authorized, in case he shall find it impracticable, to procure by purchase, with certainty and dispatch proportionate to the necessities of the public service, the cannon and arms hereby required, and any considerable part thereof shall be likely to be deficient, to take, by lease, for a term of years, or by sale in fee, to the United States, one or more suitable place or places where cannon or small arms may be advantageously cast and manufactured, and shall and may there establish founderies and armouries for the manufacture of the same, respectively, and shall cause suitable artisans and laborers to be there FIFTH CONGRESS. Sess. II. Ch. 39, 41, 42. 1798.556employed for account of the United States; and shall and may appoint one or more persons to superintend the said works, under the direction Accounts to be laid before Congress respecting the same.of the department of war. And an account of the expenditures which shall be incurred in forming and employing these establishments; and of the cannon and arms which shall be cast and manufactured therein respectively, shall be laid before the Congress of the United States at their next session, and annually thereafter, so long as the same shall be continued.
+The Secretary of the Treasury, five thousand dollars.
 
-President may establish foundries and armouries.
+The Secretary of War, four thousand five hundred dollars.
 
-Accounts to be laid before Congress respecting the same.
+The Secretary of the Navy, four thousand five hundred dollars.
 
-Appropriation for the foundries and armouries.
+The Attorney General, three thousand dollars.
 
-And be it further enacted, That the sum of one hundred thousand dollars shall be and hereby is appropriated, and shall be paid out of any monies not before appropriated, for the hire, purchase and employ of the said founderies and armouries, respectively, in case such establishments shall be found necessary, as hereinbefore provided.
+The Comptroller of the Treasury, three thousand five hundred dollars.
 
-Approved, May 4, 1798.
+The Treasurer, three thousand dollars.
+
+The Auditor of the Treasury, three thousand dollars.
+
+The Commissioner of the Revenue, three thousand dollars.
+
+The Register of the Treasury, two thousand four hundred dollars.
+
+The Accountant of the War department, two thousand dollars.
+
+The Accountant of the Navy department, two thousand dollars.
+
+The Postmaster General, three thousand dollars.
+
+And the Assistant Postmaster General, one thousand seven hundred dollars. Which sums shall be respectively paid, quarterly, at the treasury of the United States.
+
+And be it further enacted, That this act shall continue in force for three years, and no longer.
+
+Approved, March 2, 1799.
