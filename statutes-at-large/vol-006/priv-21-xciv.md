@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of James Abbott.
+to rectify the mistake in the name of William Tumey, an invalid pensioner.
 
-May 10, 1830.
+March 2, 1831.
 
-That the Secretary of the Treasury pay to James Payment for fences taken by U.S. troops.Abbott, out of any money in the Treasury, not otherwise appropriated, the sum of seventy dollars for his fences necessarily taken by the soldiers of the United States, stationed at Detroit, and burnt for fuel, in the winter of eighteen hundred and thirteen.
+That the name “William Turney” in the fifthMistake in his name rectified. section of the act, approved the twentieth of May, eighteen hundred and thirty, entitled “An act for the relief of sundry revolutionary and other officers and soldiers, and for other purposes,” be changed to William Tumey, and that the said William Tumey and no other, may have and enjoy all the relief and benefit granted by the said act to “William Turney.”
 
-Payment for fences taken by U.S. troops.
+Mistake in his name rectified.
 
-Approved, May 10, 1830.
+Approved, March 2, 1831.
