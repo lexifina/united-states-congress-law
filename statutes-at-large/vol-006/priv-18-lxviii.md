@@ -1,13 +1,11 @@
 ## An Act
 
-for the relief of William N. Earle.
+for the relief of Stephen Thatcher.
 
-May 17, 1824.
+March 3, 1825.
 
-That the accounting officers of the treasury department be, and they are hereby, authorized to adjust and settle the accounts of William N. Earle, late a lieutenant in the thirty-sixth regimentAccounts to be settled. United States’ infantry, in like manner as if no judgment had been obtained against him: Provided, That the judgment, heretofore recoveredProviso. against the said William N. Earle, shall stand as a security for the balance, if any, that may be found due on such settlement; and, upon payment thereof, and the costs of the suit; or, if no balance shall be found due, on payment of the costs, the said judgment shall be considered satisfied.
+That, in settling the accounts of Stephen Thatcher, collector of the customs of the district of Passamaquoddy, in the stateTo be allowed $2802 charged against him. of Maine, the Secretary of the Treasury is authorized and required to allow to said Thatcher the sum of two thousand eight hundred and two dollars and sixty-one cents; which sum is charged said Thatcher in his accounts with the treasury department, and claimed by him as a foreign tonnage duty on certain British colonial vessels, which entered in said district in the year eighteen hundred and twenty-two, said Thatcher having admitted them to enter on the payment of the same duties as American vessels.
 
-Accounts to be settled.
+To be allowed $2802 charged against him.
 
-Proviso.
-
-Approved, May 17, 1824.
+Approved, March 3, 1825.
