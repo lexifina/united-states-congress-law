@@ -1,9 +1,11 @@
 ## An Act
 
-to amend the act, entitled, “An act for the relief of the legal representatives of Henry Willis.
+for the relief of Jane Taylor and her children, the heirs of the late James Plunkett.
 
-Dec. 29, 1820.
+Feb. 9, 1836.
 
-That the act, entitled “An act for the relief of the legal representatives of Henry Willis,” passed on the eighth day of May, one thousand eight hundred and twenty, be so construed as to except from location all town lots and lands now or hereafter reserved by the United States, or which may have been, or may be, appropriated by Congress for the use of any state, or for any other purpose, and that the location be made within two years from the passage of this act.
+That the Secretary of the Treasury be directed Payment for a horse, &c. impressed.to pay Jane Taylor, for herself and children of James Plunkett, out of any money not otherwise appropriated, one hundred and fifty dollars, the value of a horse and accoutrements impressed into the military service of the United States, during the late war, to aid in transporting ordnance on the day of the engagement with the enemy at Bladensburg, and not restored, which was the property of James Plunkett, then the husband of the said Jane.
 
-Approved, December 29, 1820.
+Payment for a horse, &c. impressed.
+
+Approved, February 9, 1836.
