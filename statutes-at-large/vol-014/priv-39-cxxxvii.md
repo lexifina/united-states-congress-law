@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of the Amoskeag Manufacturing Company.
+granting a Pension to William Gleason.
 
-June 22, 1866.
+Feb. 28, 1867.
 
-Payment to tho Amoskeag Manufacturing Company for three cook wagons.
+Pension to William Gleason.
 
-That the Secretary of the Treasury be, and he is hereby, authorized and required to pay to the Amoskeag Manufacturing Company, out of any money in the treasury not otherwise appropriated, the sum of sixteen hundred and fifty dollars, in full for three regimental cook wagons, furnished to the government in eighteen hundred and sixty-one.
+That the Secretary of the Interior be, and he is hereby, authorized and directed to place the name of William Gleason, who enlisted on the fifth day of November, eighteen632THIRTY-NINTH CONGRESS. Sess. II. Ch. 137–141. 1867. hundred and sixty, at Newport barracks, State of Kentucky, and was discharged on the fourteenth day of October, eighteen hundred and sixty-two, on the pension rolls, at the rate of twenty-five dollars per month.
 
-Approved, June 22, 1866.
+Approved, February 28, 1867.
