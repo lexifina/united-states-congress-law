@@ -1,15 +1,21 @@
 ## An Act
 
-for the relief of Antoine Dequindre, Richard Smith, and others, Michigan volunteers.
+for the relief of the heirs of Nicholas Hart, deceased, and the heirs of John Grayson, deceased, and Jacob Bosworth.
 
-Feb. 18, 1832.
+Feb. 9, 1833.
 
-That the Third Auditor of the Treasury auditProvisions of act of Feb. 6, 1812, ch. 21, extended to them. and adjust the claims of Antoine Dequindre and Richard Smith, and of the officers, non-commissioned officers, musicians and privates, in the companies under their respective commands, who enrolled themselves as a part of the quota of fifty thousand volunteers, under the act of February sixth, one thousand eight hundred and twelve; and to allow to the said Antoine Dequindre and Richard Smith, and to the officers non-commissioned officers, musicians and privates, so enrolled, and who were in the service of the United States under said enrolments, such further sum as they are entitled to, by extending to them the provisions of the act of February sixth, one thousand eight hundred and twelve, authorizing the President of the United States to accept the services of fifty thousand volunteers, so that said companies be put on a footing of equality with the Ohio volunteers.
+That the Secretary of War cause to be issued Duplicate land warrant to issue to N. Hart. a duplicate of warrant number four hundred and forty-three, issued to Nicholas Hart, a revolutionary soldier, on the twenty-seventh day of January, one thousand eight hundred and nine, for one hundred acres of land: Provided, That nothing in this act contained, shall be Proviso. so construed as to affect the interest of any bona fide assignee of said 533TWENTY-SECOND CONGRESS. Sess. II. Ch. 25, 26, 27. 1833. original warrant, if the same shall be still in existence; in which event, the duplicate hereby authorized, shall be null and void, and no grant shall issue thereon.
 
-Provisions of act of Feb. 6, 1812, ch. 21, extended to them.
+Duplicate land warrant to issue to N. Hart.
 
-And be it further enacted, That the respective sums so found due be paid out of any money in the treasury not otherwise appropriated, toAppropriation. the claimants, if living, or to their executors or administrators, if dead.
+Proviso.
 
-Appropriation.
+And be it further enacted, That the Secretary of War cause Also, to Wm. Grayson. to be issued a duplicate of warrant number one thousand one hundred and seventy-nine, for two hundred acres, issued to William Grayson, son, and the other heirs at law of John Grayson, a lieutenant in the South Carolina line, dated ninth May, one thousand eight hundred and twenty-six, under the same conditions and restrictions as are contained in the first section of this act.
 
-Approved, February 18, 1832.
+Also, to Wm. Grayson.
+
+And be it further enacted, That the Secretary of War cause Also, to Jacob Bosworth. to be issued a duplicate of warrant number one thousand six hundred and twenty-five, for one hundred acres of land, issued to Jacob Bosworth on the seventh day of June, one thousand eight hundred and thirty, in virtue of his services as a private of the Connecticut line, in the war of the Revolution, under the same conditions and restrictions as are contained in the first section of this act.
+
+Also, to Jacob Bosworth.
+
+Approved, February 9, 1833.
