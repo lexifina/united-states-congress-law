@@ -1,13 +1,11 @@
 ## An Act
 
-for the relief of Colonel William Duane.
+for the relief of Francis Wright, Son, and other heirs of Francis Wright, deceased.
 
-May 13, 1824.
+March 3, 1825.
 
-The accounting officers of the treasury department, to settle the accounts of Col. W. Duane, and allow him for copies of the Cavalry System.
+That the Secretary of War be, and he is hereby, authorized and directed to issue to Francis Wright, Son, and otherA land warrant of 100 acres to be issued to them. heirs of Francis Wright, deceased, a military land warrant for one hundred acres of land for revolutionary services of the deceased, in lieu of a warrant for the same quantity of land which had been issued to the said Francis Wright, Son, and other heirs of Francis Wright, in February, one thousand eight hundred and twenty-four, and which is proven to have been lost before the same was located.
 
-That the accounting officers of the treasury department be, and they are hereby, authorized to settle the accounts of Colonel William Duane, and that they be directed, in that settlement, to allow him the sum of three dollars seventy-five cents per volume for one thousand copies of the Cavalry System of Discipline, which he was to furnish the war department, deducting therefrom the price for which said volumes were sold by said Duane; that the said Duane be also allowed a credit of five hundred dollars, which he received from General Bloomfield, on the twenty-seventh day of March, one thousand eight hundred and thirteen, and repaid on the fifteenth of April following: Proviso.Provided, nevertheless, That, in settling the accounts aforesaid, previous to the advance of any balance that may be due said Duane, the amount of a judgment, obtained against him by the government of the United States, be deducted therefrom.
+A land warrant of 100 acres to be issued to them.
 
-Proviso.
-
-Approved, May 13, 1824.
+Approved, March 3, 1825.
