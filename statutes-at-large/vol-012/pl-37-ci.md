@@ -1,23 +1,39 @@
 ## An Act
 
-to protect the Property of Indians who have adopted the Habits of civilized Life.
+to carry into Effect the Convention between the United States and the Republic of Peru, signed at Lima on the twelfth of January, eighteen hundred and sixty-three, for the Settlement of Claims.
 
-June 14, 1862.
+March 3, 1863.
 
-Certain Indians to be protected in their allotments of land.
+ThatThe President to appoint two commissioners under the convention with Peru. the President of the United States, by and with the advice and consent of the Senate, shall appoint two commissioners, whose duty it. shall be, conjointly with the commissioners appointed by the Government of Peru, to investigate, adjust, and determine the amount of the claims of citizens of the United States against the Government of Peru, and of citizens of Peru against the Government of the United States, pursuant to the terms of a convention signed at Lima, on the twelfth of January, eighteen hundred and sixty-three.
 
-That whenever any Indian, being a member of any band or tribe with whom the Government has or shall have entered into treaty stipulations, being desirous to adopt the habits of civilized life, shall have had a portion of the lands belonging to his tribe allotted to him in severalty, in pursuance of such treaty stipulations, it shall be the duty of the agent and superintendent of such tribe to provide that such Indian shall be protected in the peaceful and quiet occupation and enjoyment of the lands so allotted to him.
+The President to appoint two commissioners under the convention with Peru.
 
-And be it further enacted, That whenever any person of IndianDamage for trespass thereon, to be assessed on the band or tribe of the trespasser if, &c. blood belonging to a band or tribe who receive, or are entitled to receive, annuities from the Government of the United States, and who has not adopted the habits and customs of civilized life, and received his lands in severalty by allotment, as mentioned in the foregoing section of this act, shall commit any trespass upon the lands or premises of any Indian who has received his lands by allotment, as aforesaid, it shall be the duty of the superintendent and agent of such band or tribe to ascertain the damages resulting from such trespass; and the sum so ascertained shall be withheld from the payment next thereafter to be made, either to theAmount to be withheld, &c., band or tribe to which the party committing such trespass shall belong, as in the discretion of the superintendent he shall deem proper, and the sum so retained shall be paid over by the said agent or superintendent to theand paid to person injured party injured, with the approval of the Secretary of the Interior.
+And be it further enacted, ThatSolicitor or agent. the President, by and with the advice and consent of the Senate, shall appoint a solicitor or agent, learned in the Spanish language and law, on the part of the United States, whose duty it shall be to prosecute, before the joint commission in the city of Lima, the claims of citizens of the United States embraced in the stipulations of said convention.
 
-Damage for trespass thereon, to be assessed on the band or tribe of the trespasser if, &c.
+Solicitor or agent.
 
-Amount to be withheld, &c.,
+And be it further enacted, ThatSecretary. the President, by and with the advice and consent of the Senate, shall appoint a secretary to the said commissioners on behalf of the United States, versed in the English and Spanish languages.
 
-and paid to person injured
+Secretary.
 
-And be it further enacted, That in case the trespasser shall be 428 THIRTY-SEVENTH CONGRESS. Sess. II Ch. 101, 102. 1862. If trespasser is a chief, he may be suspended, in addition.the chief or headman of a band or tribe, in addition to the penalties above provided for, it shall be the duty of the superintendent of Indian affairs in his district to suspend the said trespasser from his office for three mouths, and during that time to deprive him of all the benefits and emoluments connected therewith: Provided, That the said chief or headman may be sooner restored to his former standing if the superintendent shall so direct.
+And be it further enacted, ThatPay of commissioners, the compensation of the respective officers for whose appointment provision is made in this act shall be as follows: To the commissioners, in full for their services, four thousand five hundred dollars each; to the solicitor or agent, four thousandsolicitor, five hundred dollars, in full for his services. And the said commissioners and agent shall also be allowed, in commutation of travelling and all other personal expenses, ten dollars a day, for the time actually and necessarily occupied in going from the places of their residence to Lima and returning home, under the provisions of the convention. To the secretary of thesecretary. commissioners on the part of the United States, there shall be paid two thousand dollars in full for his services, and the same amount in commutation of all travelling and other personal expenses, as is provided in the case of the commissioners and solicitor. And the sums necessary to payAppropriation. the foregoing salaries and expenses, as well as the share of the contingent expenses of the commission on the part of the United States, and of the compensation of the umpire chosen under the convention, arc hereby appropriated out of any money in the treasury not otherwise appropriated.
 
-If trespasser is a chief, he may be suspended, in addition.
+Pay of commissioners,
 
-Approved, June 14, 1862.
+solicitor,
+
+secretary.
+
+Appropriation.
+
+And be it further enacted, ThatRules and regulations for conducting the business of the said commission. the said commissioners on the part of the United States, in conjunction with the commissioners on the part of Peru, shall be, and they are hereby, authorized to make all needful rules and regulations for conducting the business of the said commission; such rules and regulations not contravening the Constitution of the United States, the provisions of this act, or the stipulations of the said convention.
+
+Rules and regulations for conducting the business of the said commission.
+
+And be it further enacted, That the Secretary of State is796THIRTY-SEVENTH CONGRESS. Sess. III. Ch. 102, 103. 1863. herebyPapers and records to be transmitted to the commission.Records and documents to be returned. authorized and required to transmit to the said commissioners such papers or records relating to the said-commission as he may deem proper, or as may be called for by the said commissioners, and at the dose of the commission, and of the duties of the umpire, all the records, documents, and all other papers which have been presented on behalf of the claimants, citizens of the United States, shall be returned to the Department of State, or be deposited in the Legation of the United States at Lima, as the President may direct.
+
+Papers and records to be transmitted to the commission.
+
+Records and documents to be returned.
+
+Approved, March 3, 1863.
