@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of the. legal representatives of John B. Ashe, deceased.
+for the relief of Stephen Marsters.
 
-July 7, 1838.
+March 3, 1839.
 
-That the proper accounting officers of the Treasury Department be, and they are hereby, directed to allow and pay toAllowed commutation of half pay for life. the legal representative or representatives of the late John Baptiste Ashe, the commutation of half pay for life of said Ashe, as lieutenant-colonel in the line of the continental army during the war of the revolution; and that the same be paid out of any money in the treasury not otherwise appropriated.
+That the Secretary of the Treasury be, and he is hereby,Amount paid for certain find to be refunded. directed to refund to Stephen Marsters, of the state of Indiana, the amount paid to the receiver of public money at the Laporte land office, in the state of Indiana, on the ninth day of September, one thousand eight hundred and thirty-five, for the south-east quarter of section thirty-one, in township thirty-one north, of range two east; which sum is hereby directed to be refunded to said Stephen Marsters Upon his surrendering to the Secretary of the Treasury the duplicate certificate issued to him for said quarter section by the receiver aforesaid.
 
-Allowed commutation of half pay for life.
+Amount paid for certain find to be refunded.
 
-Approved, July 7, 1838.
+Approved, March 3, 1839.
