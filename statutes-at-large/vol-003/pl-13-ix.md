@@ -1,11 +1,17 @@
 ## An Act
 
-freeing from postage all letters and packets to and from the superintendent general of military supplies.
+authorizing the President of the United States to cause certain regiments therein mentioned to be enlisted for five years, or during the war.
 
-July 13, 1813.
+Jan. 28, 1814.
 
-Privilege of franking to superintendent general of military supplies.
+[Obsolete.]
 
-That all letters and packets to and from the superintendent general of military supplies, which relate to his official duties, shall be free from postage.
+Fourteen regiments of infantry enlisted for one year may be enlisted for the term of five years or the war.
 
-Approved, July 13, 1813.
+Bounty, pay, and emoluments, in money and land.
+
+That the President of the United States be, and he hereby is authorized and empowered to cause to be enlisted for the term of five years, or during the war, the fourteen regiments of infantry which are now by law authorized to be enlisted for the term of one year, or such number of them, or of the troops composing the same, as in his opinion will best promote the public service.
+
+And be it further enacted, That each man enlisted under the authority of this act, shall be allowed the same bounty in money and land as is now by law allowed to men enlisted for five years or during the war, and that the officers, non-commissioned officers, musicians, and privates, shall receive the same pay, clothing, subsistence, and forage, be entitled to the same benefits, be subject to the same rules and regulations, and be placed in every respect on the same footing as the other regular troops of the United States.
+
+Approved, January 28, 1814.
