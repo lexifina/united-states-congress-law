@@ -1,37 +1,21 @@
-## An Act
+## Resolution
 
-allowing compensation to the members of the Senate, members of the House of Representatives of the United States, and to the delegates of the territories, and repealing all other laws on that subject.(a)(a) Acts of Congress relative to the compensation of members of the Senate and House of Representatives: An act for allowing compensation to the members of the Senate and House of Representatives of the United States, and to the officers of both houses. (Obsolete.) September 22, 1789, ch. 17. An act for allowing full mileage to the members of the Senate and House of Representatives. July 6, 1797, ch. 13. An act to change the mode of compensation to the members of the Senate and House of Representatives, and the delegates from the territories. March 19, 1816, ch. 30. An act to repeal, after the close of the present session of Congress, the act, entitled “An act to change the mode of compensation to the members of the Senate and House of Representatives of the United States and the delegates from the territories.” Feb. 6, 1817, ch. 9. An act allowing compensation to the members of the Senate and House of Representatives of the United States, and to the delegates of territories, and to repeal all other laws on that subject. Jan. 22, 1818, ch. 5.
+relative to the distribution of the late edition of the land laws.
 
-Jan. 22, 1818.
+March 9, 1818.
 
-That at every session of Eight dollars a day and eight dollars for every twenty miles’ travel, to each senator, &c.Congress, and every meeting of the Senate in the recess of Congress, after the third day of March, in the year one thousand eight hundred and seventeen, each senator shall be entitled to receive eight dollars for every day he has attended, or shall attend, the Senate, and shall also be allowed eight dollars for every twenty miles of estimated distance, by the most usual road from his place of residence to the seat of Congress, at the commencement and end of every such session and meeting; and that all sums for travel already performed, to be due and payable at the time of In case of sickness.passing this act. And in case any member of the Senate has been, is, or shall be detained by sickness on his journey to or from such session or meeting, or, after his arrival, has been, is, or shall be, unable to attend Eight dollars a day additional for the President of the Senate pro tempore.the Senate, he shall be entitled to the same daily allowance. And the president of the Senate pro tempore, when the Vice President has been, or shall be, absent, or when his office shall be vacant, shall, during the period of his services, receive, in addition to his compensation as a member of the Senate, eight dollars for every day he has attended or shall Proviso; limitation of per diem. Proviso; as to the pay of senators for past travelling.attend the Senate: Provided always, That no senator shall be allowed a sum exceeding the rate of eight dollars a day, from the end of one such session or meeting to the time of his taking his seat in another: Provided also, That no senator shall receive more for going to, and returning from, the meeting of the Senate on the fourth day of March last, than if this act had not been passed.
+Resolved by the Senate and House of Representatives of the United States of America, in Congress assembled,
 
-Eight dollars a day and eight dollars for every twenty miles’ travel, to each senator, &c.
+That the copies of the laws pre-474FIFTEENTH CONGRESS. Sess. I. Res. 6, 7. 1818.pared and printed under the authority of the act entitled “An act to Jan. 20, 1817. ch. 4. Distribution of land laws.authorize a new edition of the collection of laws respecting the public lands,” shall be distributed in the manner following; that is to say: one copy shall be delivered to the President of the United States, the Vice President, and to each member of the Senate, House of Representatives, and delegate from territories; fifteen copies shall be delivered to the secretary of the Senate, and thirty copies to the clerk of the House of Representatives, for the use of said houses, respectively; one copy shall be delivered to each of the judges of the supreme court and clerk thereof, to each of the judges of the district courts, and to each of the clerks, marshals, and attorneys, of each district; one copy shall be delivered to the Secretary of State, to the Secretary of the Treasury, to the Secretary of War, to the Secretary of the Navy, to the Attorney General, to the director of the mint, to the first and second comptrollers of the treasury; to the first, second, third, fourth, and fifth auditors, and register of the Treasury; to the Treasurer; to the Postmaster General, and the two assistant postmasters general, and to the commissioner of the general land office; two copies shall be delivered to the legislatures of the several states and territories, respectively; and one copy shall be delivered to each of the governors of the several states and territories; and one copy shall be delivered to each of the judges of the courts of the several territories; one copy shall be delivered to the surveyor general of the United States, the surveyor of the lands of the United States south of Tennessee, to the surveyor of the public lands in the northern part of the late Mississippi territory, and the surveyor of the public lands in the territories of Illinois and Missouri; to each of the principal deputy surveyors one copy; there shall be delivered one copy to each of the registers and receivers of public moneys in the land offices established, or that may hereafter be Fifty copies in the hands of the Secretary of the Treasury, for distribution. 250 copies in the library, &c. Remainder in the library for members of Congress, as elected.established, in the several states and territories; and fifty copies shall be placed in the hands of the Secretary of the Treasury, to be distributed among the officers and clerks in his department, as he may think proper; two hundred and fifty copies shall be placed in the library, and remain there under the same regulations as the other laws of the United States; and the remainder shall be placed in the library, and each member of Congress hereafter elected shall, so long as any remain, exclusive of the two hundred and fifty copies before mentioned, be entitled to one copy at the commencement of that session of Congress next succeeding his election.
 
-In case of sickness.
+Jan. 20, 1817. ch. 4.
 
-Eight dollars a day additional for the President of the Senate pro tempore.
+Distribution of land laws.
 
-Proviso; limitation of per diem.
+Fifty copies in the hands of the Secretary of the Treasury, for distribution.
 
-Proviso; as to the pay of senators for past travelling.
+250 copies in the library, &c.
 
-Eight dollars a day, and eight dollars for every twenty miles’ travel, to each representative and delegate.
+Remainder in the library for members of Congress, as elected.
 
-And be it further enacted, That at every session of Congress after the said third day of March, one thousand eight hundred and seventeen, each representative and delegate shall be entitled to receive eight dollars for every day he has attended, or shall attend, the House of Representatives, and shall also be allowed eight dollars for every twenty miles of the estimated distance by the most usual road, from his place of residence to the seat of Congress, at the commencement and end of every such session and meeting; and that all sums for travel already performed, In case of sickness.to be due and payable at the time of passing this act. And in case any representative or delegate has been, is, or shall be, detained by sickness, on his journey to or from the session of Congress, or, after his arrival, has been, is, or shall be, unable to attend the House of Representatives, Speaker entitled to eight dollars a day additional. Proviso; limitation of per diem.he shall be entitled to the same daily allowance. And the Speaker of the House of Representatives shall be entitled to receive, in addition to his compensation as a representative, eight dollars for every day he has attended, or shall attend the house: Provided always, That no representative or delegate shall be allowed a sum exceeding the rate of eight dollars a day, from the end of one session to the time of his taking his scat in another.
-
-In case of sickness.
-
-Speaker entitled to eight dollars a day additional.
-
-Proviso; limitation of per diem.
-
-And be it further enacted, That the said compensation, which FIFTEENTH CONGRESS. Sess. I. Chs. 8, 9, 10. 1818.405shall be due to the members of the Senate, shall be certified by the President Compensation to be certified by the President of the Senate and Speaker of the House.thereof, and that which shall be due to the representatives and delegates, shall be certified by the Speaker; and the same shall be passed as public accounts, and paid out of the public treasury.
-
-Compensation to be certified by the President of the Senate and Speaker of the House.
-
-And be it further enacted, That all acts and parts of acts, on the subject of compensation to members of the Senate and of the House All acts and parts of acts repealed.of Representatives, and delegates of the territories, be, and the same are hereby, repealed from and after the third day of March last.
-
-All acts and parts of acts repealed.
-
-Approved, January 22, 1818.
+Approved, March 9, 1818.
