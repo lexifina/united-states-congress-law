@@ -1,23 +1,13 @@
 ## An Act
 
-to repeal a part of the sixth section of the act, entitled “An act to provide for the support of the Military Academy of the United States for the year eighteen hundred and thirty-eight, and for other purposes,” passed July seventh, eighteen hundred and thirty-eight.
+relative to the act entitled, “An act granting lands to certain exiles from Poland,” approved, thirtieth June, eighteen hundred and thirty-four.
 
-Sept. 11, 1841.
+April 14, 1842.
 
-That so much of the Act of July 7, 1838, ch. 169. That part thereof relative to the investment of the interest on the Smithsonian bequest, repealed. Said interest to be invested in United States stock.sixth section of an act entitled, “An act to provide for the support of the Military Academy of the United States for the year eighteen hundred and thirty-eight, and for other purposes,” as requires the Secretary of the Treasury to invest the annual interest accruing on the investment of the money arising from the bequest of the late James Smithson, of London, in the stocks of States, be, and the same is hereby, repealed. And the Secretary of the Treasury shall, until Congress shall appropriate said accruing interest to the purposes prescribed by the testator for the increase and diffusion of knowledge among men, invest said accruing interest in any stock of the United States bearing a rate of interest not less than five per centum per annum.
+Act of June 30, 1834, ch. 247.
 
-Act of July 7, 1838, ch. 169.
+That the acts now Acts now in force for the sale of the public lands, &c. extended to certain lands selected under the act granting lands to Polish exiles.in force for the sale of the public lands, and granting preemption rights to actual settlers, be, and the same are hereby, declared to extend to, and include, the lands selected in townships forty-four, forty-five, and forty-six, north of the base line, range one east, of the third principal meridian, lying in the State of Illinois, by Lewis Clopicki, under color of the act entitled, “An act granting lands to certain exiles from Poland.” The said selections not having been made in pursuance of the provisions of said act, which act is hereby declared to be in full force, for the benefit of said Polish exiles.
 
-That part thereof relative to the investment of the interest on the Smithsonian bequest, repealed.
+Acts now in force for the sale of the public lands, &c. extended to certain lands selected under the act granting lands to Polish exiles.
 
-Said interest to be invested in United States stock.
-
-And be it further enacted, That all other funds held in trust Funds held in trust by U. S. &c. to be invested in U. S. stock.by the United States, and the annual interest accruing thereon, when not otherwise required by treaty, shall in like manner be invested in stocks of the United States, bearing a like rate of interest.
-
-Funds held in trust by U. S. &c. to be invested in U. S. stock.
-
-And be it further enacted, That the three clerks, authorized Clerks authorized by act of 23d June 1836, ch. 115, to be retained.by the act of June twenty-third, eighteen hundred and thirty-six, “to regulate the deposits of the public money,” be, and hereby are, directed to be retained and employed in the Treasury Department, as provided in said act, until the state of the public business becomes such that their services can conveniently be dispensed with.
-
-Clerks authorized by act of 23d June 1836, ch. 115, to be retained.
-
-Approved, September 11, 1841.
+Approved, April 14, 1842.
