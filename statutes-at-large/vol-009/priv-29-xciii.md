@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of the Heirs of Robert Fulton.
+for the Relief of John Speakman.
 
-Aug. 7, 1846.
+March 3, 1847.
 
-$76,300 to be paid in full of the claims of Robert Fulton.
+John Speakman to be paid $741 60, in full for all losses under a certain contract with the government.
 
-That the Secretary of the Treasury pay to the heirs of Robert Fulton seventy-six thousand three hundred dollars, out of any money in the treasury not otherwise appropriated, in full of the claims of the said Robert Fulton against the United States, due at the time of the death of the said Fulton, for inventing floating steam batteries, and superintending the construction of the steam frigate Fulton, for the detention of, and damages to, his steamboat Vesuvius, and for the great benefits conferred on the country by his improvements in the application of steam to navigation.
+That the Secretary of the Treasury be, and he is hereby, directed to pay to John Speakman, out of any moneys in the treasury not otherwise appropriated, the sum of seven hundred and forty-one dollars and sixty cents, in full compensation for ail losses he may have sustained by reason of any action of the government affecting his contract to line gunpowder barrels with India rubber cloth, for the use of the United States.
 
-Approved, August 7, 1846.
+Approved, March 3, 1847.
