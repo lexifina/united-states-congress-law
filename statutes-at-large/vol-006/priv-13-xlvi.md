@@ -1,11 +1,15 @@
 ## An Act
 
-for the relief of William H. Savage.
+for the relief of Joseph Perkins.
 
-April 9, 1814.
+Feb. 17, 1815.
 
-That the proper accounting officers of the treasuryAllowance for office rent. department be, and they are hereby authorized and required to settle and adjust the claim of William H. Savage, late agent of American seamen and commerce at Jamaica, and to allow him such compensation for office rent as may appear reasonable, for the period he may have acted as the agent of the United States.
+To be compensated for destruction of the ship Liverpool Trader.
 
-Allowance for office rent.
+That the proper accounting officers of the navy department be, and they are hereby, authorized to audit and settle the claim of Joseph Perkins, on account of the destruction of the ship Liverpool Trader, by ascertaining or causing to be ascertained the value thereof, at the time of such destruction, in such manner, and upon such terms, as may embrace the merits of the claim.
 
-Approved, April 9, 1814.
+Appropriation.
+
+And be it further enacted, That the amount of such valuation, when ascertained as aforesaid, shall be paid to the said Joseph Perkins, out of any money in the treasury not otherwise appropriated.
+
+Approved, February 17, 1815.
