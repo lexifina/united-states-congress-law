@@ -1,15 +1,19 @@
 ## An Act
 
-Granting a pension to Mary E. Davis.
+To grant an honorable discharge from the military service to Charles H. Hawley.
 
-February 5, 1902.
+December 19, 1902.
 
 [Private, No. 2.]
 
-That the Secretary of theMary E. Davis.Pension. Interior be, and lie is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of Mary E. Davis, widow of Charles M. Davis, late of Company B, One hundred and twenty-seventh Regiment United States Colored Volunteer Infantry, and pay her a pension at the. rate of eight dollars per month.
+That the Secretary of WarCharles H. Hawley.Granted honorable discharge. be, and he is hereby, authorized to review and to revoke the order dismissing Charles H. Hawley from the service as a second lieutenant of the Sixteenth Regiment of Connecticut Volunteer Infantry, and to issue a certificate of honorable discharge for him, to date from the twenty-fifth day of January, eighteen hundred and sixty-three, and that said Hawley shall thereafter be held and considered to have been honorably discharged from the military service of the United States on said date: Provided, That no pay, bounty, or other emoluments shall become due Proviso.No pay, etc.or payable by virtue of the passage of this Act.
 
-Mary E. Davis.
+Charles H. Hawley.
 
-Pension.
+Granted honorable discharge.
 
-Approved, February 5, 1902.
+Proviso.
+
+No pay, etc.
+
+Approved, December 19, 1902.
