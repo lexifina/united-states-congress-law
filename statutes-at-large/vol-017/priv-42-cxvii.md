@@ -1,13 +1,11 @@
 ## An Act
 
-to remove the Charge of Desertion against Daniel Omer, late Private in Company H, ninety-first Regiment Pennsylvania Volunteers.
+granting a Pension to Robert G. Wilson.
 
-April 23, 1872.
+Feb. 5, 1873.
 
-Preamble.
+Pension to Robert G. Wilson.
 
-That the adjutant general isCharge of desertion against Daniel Orner to he removed. hereby authorized and directed to remove the charge of desertion against Daniel Orner, late private in company H, ninety-first regiment of Pennsylvania volunteers.
+That the Secretary of the Interior be, and he is hereby, authorized and directed to place upon the pension roll, subject to the provisions and limitations of the pension laws, the name of Robert G. Wilson, late a private in company A, seventy-ninth regiment New York volunteers, at the. rate of twenty-five dollars per month, in lieu of the pension now held and enjoyed by him.
 
-Charge of desertion against Daniel Orner to he removed.
-
-Approved, April 23, 1872.
+Approved, February 5, 1873.
