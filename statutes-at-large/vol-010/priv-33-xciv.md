@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Samuel W. Brady.
+to provide a Pension for Edmund Mitchell, of Carroll County, in the State of Kentucky.
 
-July 17, 1854.
+Feb. 13, 1855.
 
-That the Secretary of the Interior Samuel W. Brady to be placed on the pension roll at $4 per month, from January 1, 1850, for his life.is hereby authorized and directed to place the name of Samuel W. Brady, of Virginia, on the roll of invalid pensions, and to pay to him the sum of four dollars per month during his natural life, to commence on the first day of January, one thousand eight hundred and fifty.
+Edmund Mitchell to be placed on pension roll, at $8 per month, from March 1, 1854.
 
-Samuel W. Brady to be placed on the pension roll at $4 per month, from January 1, 1850, for his life.
+That the name of Edmund Mitchell, of Carroll county, in the State of Kentucky, be placed upon the pension roll, at the rate of eight dollars per month, to commence on the first day of March, eighteen hundred and fifty-four.
 
-Approved, July 17, 1854.
+Approved, February 13, 1855.
