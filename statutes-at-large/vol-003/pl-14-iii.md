@@ -1,17 +1,13 @@
-## An Act
+## Resolution
 
-to enlarge the time for ascertaining the annual transfers and changes of property subject to the direct tax, and for other purposes.
+requesting the President to present medals to Captain Stewart and the officers of the frigate Constitution.
 
-Jan. 17, 1816.
+Feb. 16, 1816.
 
-Further time allowed to principal assessors for ascertaining transfers and changes of property.
+Resolved by the Senate and House of Representatives of the United Medals to Captain Stewart and the officers of the Constitution. States of America, in Congress assembled,
 
-That instead of the month of January, heretofore prescribed by law to the principal assessors, for inquiring and ascertaining annually, what transfers and changes of property have been made and effected in their respective districts, subsequent to the next preceding valuation, assessment, and apportionment of the direct tax, the month of April, annually, shall be, and the same is hereby substituted and prescribed for that purpose. And instead Further time also allowed for notifying collectors to proceed to the collection, &c. of the month of May, heretofore prescribed by law, for annually notifying the collectors of the several collection districts, to proceed to the collection of the direct tax, the Secretary of the Treasury may substitute the month of June, annually, if such enlargement of the time be, in his opinion, proper and necessary.
+Medals to Captain Stewart and the officers of the Constitution.
 
-Further time also allowed for notifying collectors to proceed to the collection, &c.
+That the President of the United States be, and he is hereby requested to present to Captain Charles Stewart, of the frigate Constitution, a gold medal, with suitable emblems and devices, and a silver medal, with suitable emblems and devices, to each commissioned officer of the said frigate, in testimony of the high sense entertained by Congress of the gallantry, good conduct and services of Captain Stewart, his officers and crew, in the capture of the British vessels of war, the Cyanne and the Levant, after a brave and skilful combat.
 
-And be it further enacted, That the change of times, by Change of times to be applicable to furniture tax, &c. this act prescribed and authorized in relation to the direct tax, shall also be allowed and applied in relation to the duties on household furniture, and gold and silver watches.
-
-Change of times to be applicable to furniture tax, &c.
-
-Approved, January 17, 1816.
+Approved, February 22, 1816.
