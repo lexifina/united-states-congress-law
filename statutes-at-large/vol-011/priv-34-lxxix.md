@@ -1,13 +1,17 @@
 ## An Act
 
-to confirm Joseph Wandestrand in his Title to certain Lands.
+for the Relief of George P. Baltzell, Assignee of James P. Roan.
 
-August 6, 1856.
+March 2, 1857.
 
-ThatTilte of Joseph Wanderstrand to certain land in Louisiana confirmed. Joseph Wandestrand be, and he is hereby, confirmed in his title to a certain tract of land in the State of Louisiana, and described as follows, to wit: Sections numbered fifty-five, fifty-six, and fifty-seven, in township numbered twelve south, of range numbered ten east, (east of the Mississippi River,) in the south-eastern district of Louisiana:Confirmation to act only us a relinquishment of title. Provided, That this act shall only be construed to be a relinquishment on the part of the United States; and shall not prejudice, or in any way affect, the rights of any third person.
+That George F. Baltzell, of George F. Baltzell permitted to enter a section of land in Florida.the State of Florida, assignee of James P. Roan, be permitted to enter, at any land-office in the State of Florida, a full section of land, or less quantity in lieu thereof, by divisional lines, without making payment therefor: Provided, That the same shall be deemed and taken as a full The same to be in satisfaction of the claims of said Baltzell and Jas. P. Roan under act of 1824, ch. 164. Vol. iv. p. 47. No tract Jess than 160 acres to be selected.satisfaction of any and all claims of the said James P. Roan, and the said George F. Baltzell, his assignee, under an act of Congress entitled “An act granting donations of land to certain actual settlers in the Territory of Florida,” approved May twenty-sixth, eighteen hundred and twenty-four: And provided further, That in his location as aforesaid, the said George F. Baltzell shall in no case select any tract of land containing a less number than one hundred and sixty acres.
 
-Tilte of Joseph Wanderstrand to certain land in Louisiana confirmed.
+George F. Baltzell permitted to enter a section of land in Florida.
 
-Confirmation to act only us a relinquishment of title.
+The same to be in satisfaction of the claims of said Baltzell and Jas. P. Roan under act of 1824, ch. 164.
 
-Approved, August 6, 1856.
+Vol. iv. p. 47.
+
+No tract Jess than 160 acres to be selected.
+
+Approved, March 2, 1857.
