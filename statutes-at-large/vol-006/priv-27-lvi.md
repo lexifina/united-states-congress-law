@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of the legal representatives of Colonel William Piatt.
+for the relief of Mary Crawford.
 
-July 9, 1842.
+March 1, 1843.
 
-That the Secretary of the Treasury be, and he is hereby, directed to pay to the legal representatives of Colonel WilliamPayment to him in full for services as quartermaster-general. Piatt, late quartermaster-general of the United States army, the sum of fifteen hundred and fifteen dollars and twenty-eight and a half cents, out of any money in the treasury not otherwise appropriated, in full of the balance due him for his services as quartermaster-general, from the first day of May to the twentieth day of December, eighteen hundred and fifteen, and the amount paid by him for the hire of a clerk for the same period.
+That Mary Crawford, widow of David Ross To be placed on pension roll.Crawford, late of the United States navy, be placed on the roll of pensioners, and that there be paid to her such sum, as an annual pension, as she would have been entitled to receive had her late husband been a lieutenant in the service at the time of his death.
 
-Payment to him in full for services as quartermaster-general.
+To be placed on pension roll.
 
-Approved, July 9, 1842.
+Approved, March 1, 1843.
