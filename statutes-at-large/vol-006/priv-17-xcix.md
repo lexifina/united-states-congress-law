@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of William Gwynn.
+for the relief of the heirs of Joseph Wilcox.
 
-May 7, 1822.
+March 3, 1823.
 
-Allowance for loss of property by burning of the public storehouse.
+400 dollars to be paid to his heirs.
 
-That the proper accounting officers of the treasury department be, and they are hereby, authorized and directed to pay to William Gwynn, of the state of Alabama, forty-seven dollars and fifty cents, for a horse killed in battle on the twenty-second day of January, one thousand eight hundred and fourteen, at Oak Fusky; and that the same be paid out of any money in the treasury not otherwise appropriated.
+That the Secretary of the Treasury be, and he is hereby authorized to pay, out of any moneys in the treasury not otherwise appropriated, the sum of four hundred dollars to the legal heirs of the late Joseph Wilcox, deceased; it being for the passage of George A. Hughes, bearer of the Louisiana treaty from Havre, in France, to the city of New York, in the year one thousand eight hundred and three, in the brig Enterprize, owned by the said Wilcox.
 
-Approved, May 7, 1822.
+Approved, March 3, 1823.
