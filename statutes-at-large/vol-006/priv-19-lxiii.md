@@ -1,11 +1,11 @@
 ## An Act
 
-for the reliefof Joseph Shomo, late a Captain in the United States’ Army.
+for the relief of Joseph Dunbar, receiver of public moneys for the land office west of Pearl river, in the state of Mississippi.
 
-May 16, 1826.
+March 2, 1827.
 
-That the proper accounting officer be, and he isAccounts to be settled. hereby, authorized and directed to settle and adjust the accounts of Joseph Shomo, late a captain in the United States’ army, upon principles of equity and justice, so far as relates to the enlistment of ten soldiers.
+That the Secretary of the Treasury be, and he Allowance for extra services.is hereby, authorized to allow to Joseph Dunbar, receiver of public moneys in the district west of Pearl river, in the state of Mississippi, in the settlement of his accounts, a reasonable sum, not exceeding five hundred dollars, for extra services rendered by him in bringing up the arrearages in said office at the time of his appointment.
 
-Accounts to be settled.
+Allowance for extra services.
 
-Approved, May 16, 1826.
+Approved, March 2, 1827.
