@@ -1,161 +1,67 @@
 ## An Act
 
-to establish Post-Routes.
+to authorize the Construction of a Bridge across the Missouri Stiver at or near St. Joseph, Missouri.
 
-April 20, 1871.
+March 5, 1872.
 
-Post-routes established in
+That[Amended 1872, ch. 130. Post, p. 58.]Bridge across the Missouri River at or near St. Joseph;railway tracks;ways for foot-passengers, wagons, &c.;all trains of all railroads may use the bridge.Tolls. it shall be lawfid for “The St. Joseph Bridge Building Company,” a corporation organized for that purpose under the general corporation laws of the State of Missouri, to construct a bridge across the Missouri river at or near Saint Joseph, Missouri, and to lay on and over said bridge railway tracks for the more perfect connection of any and all railways that are now, or which may hereafter be, constructed to the Missouri river at or near Saint Joseph, or to the river on the opposite side of the same, near Saint Joseph; and build, erect, and lay on and over said bridge ways for wagons, vehicles of all kinds, and for the transit of animals, and to provide ways for foot-passengers, and to keep up, maintain, and operate said bridge for the purposes aforesaid; and that when said bridge is constructed, all trains of all railroads terminating at said river, and on the opposite side thereof, at or near Saint Joseph, Missouri, shall be allowed to cross said bridge for reasonable compensation, to be made to the owners of the same, under the limitations and conditions hereafter named. The owners of said bridge may also charge and receive reasonable compensation or tolls, for the transit, over the said bridge of all wagons, carriages, vehicles, animals, and foot-passengers.
 
-## ARKANSAS.
+[Amended 1872, ch. 130. Post, p. 58.]
 
-Arkansas;
+Bridge across the Missouri River at or near St. Joseph;
 
-From Lamartine, in Columbia county, to Centerville, in Hempstead county.
+railway tracks;
 
-From Mt. Ida, via Iron Sulphur Springs and Shipman Reeds’, to Bluffton.
+ways for foot-passengers, wagons, &c.;
 
-## ILLINOIS.
+all trains of all railroads may use the bridge.
 
-Illinois;
+Tolls.
 
-From Saint Elmo, Fayette county, via Hickory Creek and Lester, to Patoka.
+ThatBridges may be built as a draw-bridge or with unbroken spans;height of bridge and length of spans. any bridge built under the provisions of this act may, at the option of the person or persons, or corporation building the same, be built as a draw-bridge, with a pivot or other form of draw, or with unbroken or continuous spans: Provided, That if the same shall be made of unbroken continuous spans, it shall not be of less elevation in any case than fifty feet above extreme high-water mark, as understood at the point of34FORTY-SECOND CONGRESS. Sess. II. Ch. 28. 1872. location,Piers;main span.Pivot draw-bridge;spans; to the bottom chord of the bridge, nor shall the spans of said bridge be less than three hundred and fifty feet in length, and the piers of said bridge shall he parallel with the current of the river, and the main span shall be over the main channel of the river and not less than three hundred feet in length: And provided also, That if a bridge shall be built under this act as a draw-bridge, the same shall be constructed as a pivot draw-bridge, with a draw over the main channel of the river at an accessible and navigable point, and with spans of not less than one hundred and sixty feet in length in the clear on each side of the central or pivot pier of the draw, and the next adjoining spans to the draw shall not be less than two hundred and fifty feet; and said spans shall not be less than thirty feet above low-water mark, and not less than ten feet above extreme high-water mark, measuring to the bottom chord of the bridge, and the piers of said bridge shall be parallel with the current of the river: And provided also,to be opened promptly, except, &c. That said draw shall be opened promptly, upon reasonable signal, for the passage of boats whose construction shall not be such as to admit of their passage under the permanent spans of said bridge, except when trains are passing over the same, but in no case shall unnecessary delay occur in opening the said draw during or after the passage of trains: And provided further,Permanent, channel may be made and maintained. That the corporation building said bridge may, if not unauthorized by the provisions of its charter of incorporation, enter upon the banks of said river, either above or below the point of the location of said bridge, for a distance of seven miles, and erect and maintain breakwaters or use such other means as may be necessary to make a channel for said river, and confine the flow of the water to a permanent channel, and to do whateverNavigation not to be impeded.Plans to be approved by the Secretary of War. may be necessary to accomplish said object, but shall not impede or obstruct the navigation of the said river; and all plans for such works or erections upon the banks of the river shall first be submitted to the Secretary of War for his approval.
 
-From Olney, via Onion Hill, Swanstown, Horton Hill, South Muddy, and Elliotstown, to Effingham.
+Bridges may be built as a draw-bridge or with unbroken spans;
 
-From Omaha, via Southampton, Young’s Station, and Reetorville, to Griswold.
+height of bridge and length of spans.
 
-## INDIANA.
+Piers;
 
-Indiana;
+main span.
 
-From Bono, via Saltilloville and Claysville, to Livonia.
+Pivot draw-bridge;
 
-## IOWA.
+spans;
 
-Iowa;
+to be opened promptly, except, &c.
 
-From Sidney to Riverton.
+Permanent, channel may be made and maintained.
 
-## KANSAS.
+Navigation not to be impeded.
 
-Kansas;
+Plans to be approved by the Secretary of War.
 
-From New Chicago to Fredonia.
+ThatBridge to be a lawful structure and post-route.Charges. any bridge built under this act, and according to its limitations, shall be a lawful structure, and shall he recognized and known as a post-route, upon which, also, no higher charge shall be made for the transmission over the same of the mails, the troops, and the munitions of war of the United States than the rate per mile paid for their transportation over the railroads or public highways leading to the said bridge.
 
-## MICHIGAN.
+Bridge to be a lawful structure and post-route.
 
-Michigan;
+Charges.
 
-From Amadore to Goodland.
+ThatLitigation, if any, on account ofthe obstruction to navigation, to be had in what courts.This act may be altered, &c.Plan of bridge to be approved by Secretary of War. in ease of any litigation arising from any obstruction, or alleged obstruction, to the free navigation of the Missouri river, at or near the crossing of said bridge, and caused or alleged to be caused thereby, the cause shall be commenced and tried in the district courts of either judicial districts of Missouri or Kansas in which the said bridge or any portion of such obstruction touches; and the right to alter or amend this act so as to prevent or remove all material obstructions to the navigation of said river by the construction of said bridge is hereby expressly reserved. and all such alterations, when required by law, shall be made at the expense of said bridge company: and the plan on which such bridge is intended to be built and shall be built shall be first submitted to and approved by the Secretary of War.
 
-From Northville to Milford.
+Litigation, if any, on account ofthe obstruction to navigation, to be had in what courts.
 
-From Lapeer to North Branch.
+This act may be altered, &c.
 
-From Lapeer to Hadley.
+Plan of bridge to be approved by Secretary of War.
 
-From North Branch to Doyle’s Mill.
+ThatSaint Joseph bridge building company not to assign its charter;1870, ch. 260.Vol. xvi. p. 275. the Saint Joseph Bridge Building Company, after the passage of this act, shall not have the right to assign the charter which said company now holds by assignment from the Saint Joseph and Denver City Railroad Company, and which was granted to said last-named company by virtue of an act of Congress, approved July fourteenth, eighteen hundred and seventy, to any other company, person, or peinons; nor shall said bridge building company be permitted, under the said charter so obtained as aforesaid, from the Saint Joseph and Denver City Railroad Company,nor construct any other bridge. to construct any other bridge, than the one now beiug constructed at Saint Joseph, Missouri.
 
-From North Branch to Newbury, via Clifford.
+Saint Joseph bridge building company not to assign its charter;
 
-From Millord to Holly.
+1870, ch. 260.
 
-## MINNESOTA.
+Vol. xvi. p. 275.
 
-Minnesota,
+nor construct any other bridge.
 
-From Rush City, via Stanchfield, to Princeton.
-
-From Benson to Lacqtii-pttrie.
-
-From Forest City, via Silvan Hill, Forest Prairie, to Cold Spring.
-
-From Carver to Henderson.
-
-From Rusli City, via Anderson Post-Office, to Grantsburg, Wisconsin;
-
-From Cambridge to Stark.
-
-From Medulla to Golden Gate.
-
-From St, Cloud, via Saint Wendall and Young’s Comers, to Holding’s Ford.
-
-## MONTANA.
-
-Montana.
-
-From Virginia City to Summit City.
-
-## MISSOURI.
-
-Post-routes established in
-
-Missouri;
-
-From Brookfield, via North Salem, Owasco, Kedsville, to Unionville.
-
-From Osceola, via Humansville, to Bolivar.
-
-Stoutland, via Hazel Green, Nebo, Pine Creek, and Competition, to Hartville.
-
-Forsyth, Missouri, via Long Creek, to Berryville, Arkansas.
-
-Marshfield, via Arno and Gainesville, to Batesville, Arkansas.
-
-Plymouth to Dunkle’s Store.
-
-Richey to Washburne.
-
-Richey, via Newtonia, to Huntsville.
-
-Marshfield, via Miteomah, Elma, Ming’s Springs, and Elk Creek, to Aurora.
-
-Marionville, via Berryville, to Clarksville, Arkansas.
-
-Marionville, via Flat Creek and Hazel Barrens, to Huntsville, Arkansas.
-
-Ozark, via Goff Creek, to Galena.
-
-## NEBRASKA.
-
-Nebraska;
-
-From Wisner, via Fairfield and Santee City, to Niobrara.
-
-From Hooper, via valleys of Logan and Omaha Creeks, to Covington.
-
-## NEVADA.
-
-Nevada;
-
-From Winnemucca to Camp Winfield Scott.
-
-## NEW MEXICO.
-
-New Mexico;
-
-From Mesilla to La Union.
-
-From Cliffton to Dry Cimarron.
-
-## OHIO.
-
-Ohio;
-
-From Wilmington, via Cuba, to Blanchester.
-
-## PENNSYLVANIA.
-
-Pennsylvania;
-
-From Wampum, Lawrence county, to North Sewickly, Beaver county, and thence, via Wirtemburg and Chenango, to Wampum.
-
-## WEST VIRGINIA.
-
-West Virginia.
-
-From Princeton, via Jordan’s Chapel, to county seat of Summer county.
-
-From Red Sulphur Springs, via Salt Wells, to Princeton.
-
-Approved, April 20, 1871.
+Approved, March 5, 1872.
