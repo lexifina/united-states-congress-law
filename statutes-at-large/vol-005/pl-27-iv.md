@@ -1,13 +1,29 @@
 ## An Act
 
-making appropriation for the pay, subsistence, &c., of a home squadron.
+making appropriations for pensions in the year one thousand eight hundred and forty-two.
 
-Aug. 1, 1841.
+Feb. 12, 1842.
 
 [Obsolete.]
 
-That for the pay and Appropriation. TWENTY-SEVENTH CONGRESS. Sess. I. Ch. 5, 7. 1841.439subsistence, increase and repairs, medicines and contingent expenses, of two frigates, two sloops, two small vessels, and two armed steamers, to be employed as a home squadron, the sum of seven hundred and eighty-nine thousand three hundred and ten dollars is hereby appropriated, to be paid out of any money in the Treasury not otherwise appropriated.
+That the following sums be, and the same are hereby, appropriated, out of any money in the Treasury not otherwise appropriated, to wit:
 
-Appropriation.
+Revolutionary pensions.
 
-Approved, August 1, 1841.
+For revolutionary pensions, under the act of the eighteenth of March, eighteen hundred and eighteen, in addition to a probable balance at the end of the year eighteen hundred and forty-one, of one hundred and eighty-eight thousand seven hundred and ninety-nine dollars, eighty-eight thousand two hundred and sixty-one dollars.
+
+Invalid pensions.
+
+For invalid pensions, under various acts, two hundred thousand two hundred and seventy-five dollars.
+
+Pensions to widows and orphans.
+
+1836, ch. 362.
+
+For pensions to widows and orphans, per act of the fourth of July, eighteen hundred and thirty-six, in addition to a probable balance at the end of the year eighteen hundred and forty-one, of thirty-thousand dollars, two hundred forty-two thousand two hundred and forty dollars.
+
+1838, ch. 189.
+
+For five years pensions to widows, per act of seventh July, eighteen hundred and thirty-eight, two hundred thousand dollars.
+
+Approved, February 12, 1842.
