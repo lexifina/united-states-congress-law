@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Francis Huttmann.
+for the Relief of F. M. Beauchamp and Betsy D. Townsend.
 
-April 13, 1860.
+February 5, 1861.
 
-That the Secretary of the Treasury be, and he is hereby, authorized and directed to adjust the claim of FrancisClaim of Francis Huttmann to be adjusted and not over $900 paid him. Huttmann for return of tonnage and light duties illegally exacted and paid by him on Peruvian, Danish, and German vessels at the port of San Francisco, California, and to pay him the amount due, with interest, at the rate of six per centum per annum, from the date of the exaction of said duties: Provided, That the amount so paid shall not exceed nine hundred dollars.
+That F. M. Beauchamp andBond of F. M. Beauchamp and Betsy D. Townsend not to be paid. Betsy D. Townsend be, and they are hereby, released from the payment of the sum of four thousand dollars, and all interest thereon, being the principal of a replevin bond executed by said Beauchamp, as principal, and said Townsend, his security, on the twenty-first day of November, eighteen hundred and sixty, payable to the United States of America; and the same is not to be collected by any officer of the United States.
 
-Claim of Francis Huttmann to be adjusted and not over $900 paid him.
+Bond of F. M. Beauchamp and Betsy D. Townsend not to be paid.
 
-Approved, April 13, 1860.
+Approved, February 5, 1861.
