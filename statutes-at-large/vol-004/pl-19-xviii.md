@@ -1,15 +1,25 @@
 ## An Act
 
-to confirm the supplementary report of the commissioners of the western district of Louisiana.
+to provide for reports of the decisions of the Supreme Court.(b)(b) See notes to the act of March 3, 1817, ch. 63.
 
-March 31, 1826.
+Feb. 22, 1827.
 
-[Obsolete.]
+[Expired.]
 
-Certain claims described in the supplementary report of the commissioners of the western district of Louisiana, confirmed.
+Act of March 3, 1817, ch. 63.
 
-1816, ch. 159.
+Act of March 3, 1823, ch. 34. Act of Aug. 29, 1842, ch. 264.
 
-That the claims marked B, described in the supplementary report of the commissioners of the western district of the state of Louisiana, dated the 11th of May, one thousand eight hundred and fifteen, and recommended by them for confirmation., be, and the same are hereby, confirmed in the same manner, and under the same restrictions, as the report, to which this was supplementary, was confirmed, by the act of the twenty-ninth of April, one thousand eight hundred and sixteen.
+A reporter of the decisions to be appointed by the Supreme Court with an annual compensation of 1000 dollars.
 
-Approved, March 31, 1826.
+Proviso.
+
+That a reporter shall, from time to time, be appointed by the Supreme Court of the United States, to report its decisions, who shall be entitled to receive from the treasury of the United States, as an annual compensation for his services, the sum of one thousand dollars: Provided, nevertheless, That the said compensation shall not be paid, unless the said reporter shall print and publish, or cause to be printed and published, the decisions of the said court, made during the time he shall act as such reporter, within six months after such decisions shall be made; and shall deliver eighty copies of the decisions, so printed and published, to the Secretary of State, without any expense to the United States; which copies shall be distributed as follows, to wit: to the President of the United States, the judges of the Supreme Court, the judges of the district courts, the Attorney General of the United States, the Secretaries of State, Treasury, War, and Navy, the comptrollers of the treasury, and the judges of the several territories of the United States, one copy each; five copies for the use of each House of Congress; and the residue of the copies shall be deposited in the library of Congress; And provided, also, That theProviso. said decisions shall be sold, to the public at large at a price not exceeding five dollars a volume.
+
+Proviso.
+
+And be it further enacted, That in case of the death, resignation, or dismission from office, of either of the officers before mentioned, the said copies of [the] decisions delivered to them, as aforesaid, shall belong, and be delivered over, to their successors in said offices.
+
+And be it further enacted, That this act shall be and continue in force for three years, and no longer.
+
+Approved, February 22, 1827.
