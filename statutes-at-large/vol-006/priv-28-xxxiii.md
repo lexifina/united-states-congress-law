@@ -1,13 +1,11 @@
 ## An Act
 
-for the relief of the legal representatives of Brands Cazcau, late merchant at Montreal.
+for the relief of Samuel Neely.
 
-June 15, 1844.
+March 1, 1845.
 
-That the sum of twenty-seven thousand three hundred and fifty-two dollars and thirty-two cents, be paid out of anyPayment to them. money in the treasury, not otherwise appropriated, to the legal representatives of Francis Cazeau, late merchant at Montreal, or to their legal attorney, or other person lawfully entitled to receive the same; it being one-fourth of the sum appropriated under an act of Congress approvedAct of March 3, 1817, ch. 70. on the third of March, one thousand eight hundred and seventeen, with interest from May, one thousand eight hundred and eighteen.
+That the Secretary of War be, and he is hereby,To be placed on pension roll. directed to place the name of Samuel Neely, of the state of Pennsylvania, on the pension roll, and to pay him at the rate of six dollars per month, from and after the fourth day of September last.
 
-Payment to them.
+To be placed on pension roll.
 
-Act of March 3, 1817, ch. 70.
-
-Approved, June 15, 1844.
+Approved, March 1, 1845.
