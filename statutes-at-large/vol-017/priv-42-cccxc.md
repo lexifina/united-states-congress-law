@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to John B. Rose, of Indiana.
+granting a Pension to James P. Rader.
 
-June 8, 1872.
+March 3, 1873.
 
-That the Secretary of the InteriorPension to John B. Rose be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of John B. Rose, of Indiana, a lieutenant in the fifteenth regiment of United States infantry, in the war of eighteen hundred and twelve with Great Britain.
+That the Secretary of the Interior Pension to James P. Rader.be, and he is hereby, authorized and directed to place upon the pension roll, subject to the provisions and limitations of the pension laws, the name of James P. Rader, late a private in company C, forty-ninth regiment Ohio infantry volunteers, from the passage of this act.
 
-Pension to John B. Rose
+Pension to James P. Rader.
 
-Approved, June 8, 1872.
+Approved, March 3, 1873.
