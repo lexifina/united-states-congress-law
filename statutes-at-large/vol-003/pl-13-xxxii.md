@@ -1,15 +1,15 @@
 ## An Act
 
-to amend the act, entitled “An act laying duties on sales at auction of merchandise and of ships and vessels.”
+supplementary to the act, entitled “An act to amend the act laying duties on licenses to retailers of wines, spirituous liquors, and foreign merchandise, and for other purposes.”
 
-March 24, 1814.
+Feb. 4, 1815.
 
-[Obsolete.]
+Act of Aug. 22, 1813, ch. 39.
 
-That the condition of the bondAct of July 24, 1813, ch. 26.Condition of bonds given by auctioneers. required to be given by every auctioneer by the third section of the act, entitled “An act laying duties on sales at auction of merchandise and of ships and vessels,” passed the twenty-fourth day of July, one thousand eight hundred and thirteen, shall be, that the said auctioneer shall render the quarterly account, in writing, required of him by said act, within twenty days after the first day of April, July, October and January, in each year, and that in the said quarterly return shall be stated the aggregate amount of goods, wares, merchandise and effects, liable to duty, sold by him on each day during the quarter, with the date of each sale, any thing in the said act contained to the contrary notwithstanding.
+Act of April 18, 1814, ch. 91.
 
-Act of July 24, 1813, ch. 26.
+That the fourth section of the act, entitled “An act to amend the act laying duties on licenses to retailers of wines, spirituous liquors, and foreign merchandise, and for other purposes,” shall be construed to extend to and include any still, or boiler, or other vessel, used in distillation, burnt, or otherwise destroyed,Repealed by fourth section of Aug. 22, 1813, ch. 39. whether the burning or destruction shall have taken place before or since the passage of the above recited act.
 
-Condition of bonds given by auctioneers.
+Repealed by fourth section of Aug. 22, 1813, ch. 39.
 
-Approved, March 24, 1814.
+Approved, February 4, 1815.
