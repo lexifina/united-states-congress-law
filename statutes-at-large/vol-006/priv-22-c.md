@@ -1,13 +1,11 @@
 ## An Act
 
-for the relief of the heirs and residuary legatees of William Carter, late of the state of Virginia, deceased.
+for the relief of James Taylor, of Kentucky.
 
-May 25, 1832.
+March 2, 1833.
 
-That the proper accounting officers of the treasuryFive years’ full pay as surgeon allowed. be, and they are hereby, required to settle and adjust the account of William Carter (now deceased,) and to allow to his heirs or residuary legatees, five years’ full pay for his services as surgeon in the revolutionary war, which five years’ full pay is the commutation of his half pay for life, together with such interest as would have accrued on the TWENTY-SECOND CONGRESS. Sess. I. Ch. 101, 102, 103. 1832. 491 said five years’ full pay, if a certificate for that amount had been issued by the United States and funded under “the Act making provision forAct of August 4, 1790, ch. 34. the debt of the United States,” passed the fourth day of August, one thousand seven hundred and ninety; to be paid out of any money in the treasury not otherwise appropriated.
+That the proper accounting officers of the treasury Accounts of District Paymaster to be settled. department be, and they are hereby, authorized to adjust and settle the accounts and claims of James Taylor, of Kentucky, late District Paymaster and Quartermaster-General, in the service of the United 541TWENTY-SECOND CONGRESS. Sess. II. Ch. 101, 102, 103, 104. 1833. States in the late war with Great Britain, on principles of equity and justice; and that in settling said accounts, the said James Taylor be allowed such credits as he may prove himself to be entitled to by the best evidence which the nature of the case will admit of, and which it may be in his power to produce.
 
-Five years’ full pay as surgeon allowed.
+Accounts of District Paymaster to be settled.
 
-Act of August 4, 1790, ch. 34.
-
-Approved, May 25, 1832.
+Approved, March 2, 1833.
