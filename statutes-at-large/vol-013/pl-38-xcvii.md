@@ -1,21 +1,35 @@
 ## An Act
 
-making Appropriations for the Payment of the Awards made by the Commissioners appointed under and by virtue of an Act of Congress entitled “An Act for the Belief of Persons for Damages sustained by Reason of the Depredations and Injuries by certain Bands of Sioux Indians.” Approved, February sixteenth, eighteen hundred and sixty three.
+relating to the Clerkships in the Post-Office Department.
 
-May 28, 1864.
+March 3, 1865.
 
-1863, ch. S7.
+That the third section of an act Chief clerk in office of assistant postmasters-general. 1853, ch. 97, § 3. Vol. x. p. 209. Salary. of congress entitled “An act making appropriations for the civil and dip-lomatic expenses of the government for the year ending thirtieth of June, eighteen hundred and fifty-four,” approved the third of March, eighteen hundred and fifty-three, be, and the same is hereby, amended so as to authorize the appointment of a chief clerk in the offices of each of the three assistants postmaster-general, at a salary of two thousand dollars per annum each.
 
-Vol. xii. p. 652.
+Chief clerk in office of assistant postmasters-general.
 
-That the sum of nine hundred THIRTY-EIGHTH CONGRESS. Sess. I. Ch. 97, 98. 1864.93Appropriations to pay awards of damages done by the Sioux Indians.and twenty-eight thousand four hundred and eleven dollars, or so much thereof as may be necessary, be, and the same is hereby, appropriated, out of any money in the treasury not otherwise appropriated, for the payment of the several amounts awarded by the commission appointed under and by virtue of an act of congress entitled “An act for the relief of persons for damages sustained by reason of the depredations and injuries by certain bands of Sioux Indians,” approved February sixteen, eighteen hundred and sixty-three, to the several persons, firms, estates, and corporations, respectively, to whom such amounts were awarded by said commissioners, except the following persons, estates, and firms to whom awards were made as aforesaid, to wit: Antoine Roberts, J. C. Toberer, Gilbault and Company, W. L. Sumner, G. L. Mendelsohn, D. C. Marvin, Joseph Popp, B. Heinbach, W. W. Pendergast, Louis Theobald, J. and C. M. Dailey, B. H. Randall, Louis Robert, W. H. Forbes, estate of S. B. Garvie, deceased, A. Vajen and Brother, T. I. Pierce, estate of Francis Labathe, deceased, S. A. Hooper, estate of James C. Dickenson, deceased, Henry Apple, Theodore Crone, Charles Jacobs, F. Immel, H. C. Cooper, H. D. Cunningham, Joseph Descoteau, and Henry Behnke, which last claim is numbered 366 on the books of said commissioners.
+1853, ch. 97, § 3.
 
-Appropriations to pay awards of damages done by the Sioux Indians.
+Vol. x. p. 209.
 
-And be it further enacted, Appropriation to pay awards to persons, &c., specialty names.That for the payment of so much of said awards made by said commissioners to the persons, firms, and estates specifically named in the first section of this aet, as the Secretary of the Interior shall upon examination find to be due to them respectively, under said act approved February sixteen, anno Domini, eighteen hundred and sixty-three, the further sum of two hundred and forty-one thousand nine hundred and sixty-three dollars, or so much thereof as may be necessary, be, and the same is hereby, appropriated outSecretary of Interior to pay claimants or their attorneys. of any money in the treasury not otherwise appropriated. And the Secretary of the Interior is hereby authorized and directed to pay to the said several claimants, or to their attorneys heretofore or hereafter duly authorized, other than those claimants specifically mimed in the first section of this act, the several amounts as awarded by said commissioners, and also to pay the several sums he may find due, not exceeding the amounts respectively awarded by said commissioners to the said persons, firms, and estates so specifically named.
+Salary.
 
-Appropriation to pay awards to persons, &c., specialty names.
+And be it further enacted, That, in lieu of temporary clerks Additional permanent clerks in lieu of temporary clerks.now employed in the Post-Office Department and paid out of the appropriation for postage-stamps and stamped envelopes and the proceeds of sales of waste paper, the Postmaster-General be, and he is hereby, authorized to appoint two clerks of class three, two clerks of class two, and five clerks of class one.
 
-Secretary of Interior to pay claimants or their attorneys.
+Additional permanent clerks in lieu of temporary clerks.
 
-Approved, May 28, 1864.
+And be it further enacted, That the sum of eighteen thousand Appropriation.dollars be, and the same is hereby, appropriated, out of any money in the 516 THIRTY-EIGHTH CONGRESS. Sess. II. Ch. 98, 99. 1865.treasury not otherwise appropriated, to pay the clerks provided for in the two preceding sections of this act.
+
+Appropriation.
+
+Appropriation for temporary clerks.
+
+And it further enacted, That the sum of six thousand dollars be, and the same is hereby, appropriated, out of any money in the treasury not otherwise appropriated, for the payment of such temporary clerks as the Postmaster-General may, from time to time, deem necessary.
+
+Unclaimed money in dead letters, and from sales of waste paper, to be deposited.
+
+And be it further enacted, That unclaimed money in dead let-ters for which no owner can be found, and also all money derived from sales of waste paper or other public property in post-offices or the Post-Office Department, be deposited in the treasury of the United States, under the direction of the Postmaster-General, for the service of the Post-Office Department; and any postmaster or clerk in a post-office, or any other clerk, officer, or agent of the Post-Office Department, having temporary Wilful neglect to deposit, how punished.custody of such money, and wilfully neglecting to deposit the same as herein provided, shall be deemed to be guilty of felony, and be subject to a fine not exceeding double the sum so retained by such clerk or other agents as aforesaid, or imprisonment not exceeding three years, or both, at the discretion of the court.
+
+Wilful neglect to deposit, how punished.
+
+Approved, March 3, 1865.
