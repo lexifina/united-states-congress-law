@@ -1,11 +1,13 @@
 ## An Act
 
-for the relief of Henry Williams.
+for the relief of James Thomas, late quartermaster General in the army of the United States.
 
-May 28, 1830.
+March 3, 1831.
 
-That the Secretary of the Treasury pay to Henry Payment for horses lost.Williams, out of any money not otherwise appropriated, the sum of one hundred and twenty dollars, the value of two horses which died in the service of the United States, in the year eighteen hundred and thirteen, for the want of forage, in the campaign against the Creek Indians, the property of said Williams.
+Account to be settled, and allowance made.
 
-Payment for horses lost.
+That the proper accounting officers of the treasury department be, and they are hereby authorized and directed to adjust and settle the accounts and claims of Col. James Thomas, late Quartermaster General of the army of the United States, and allow him a credit for all vouchers which he shall satisfactorily prove to have been lost for the expenditure of money duly authorized and not heretofore placed to his credit, and that they allow him such compensation for all extra official duties performed, and services rendered by him as he is entitled to if any, according to former regulations and precedents of the treasury Proviso.department: Provided, however, That no allowance shall be made in the settlement aforesaid greater than the amount for which the said Thomas is now held liable to the United States.
 
-Approved, May 28, 1830.
+Proviso.
+
+Approved, March 3, 1831.
