@@ -1,13 +1,23 @@
-## A Resolution
+## An Act
 
-directing a distribution of certain laws among the members and delegates of territories of the fifteenth Congress.
+making a partial appropriation for the military service of the United States, for the year one thousand eight hundred and nineteen, and to make good a deficit in the appropriation for holding treaties with the Indians.
 
-Dec. 23, 1817.
+Dec. 16, 1818.
 
-Resolved by the Senate and House of Representatives of the United States of America, in Congress assembled,
+[Obsolete.]
 
-That the Secretary of State Distribution of Bioren & Co. laws.be directed to distribute copies of the laws of the United States, published by Bioren & Co. among the members and delegates of territories, of the present Congress, who may not have received the same in pursuance of any former act or resolution of Congress.
+That the following sums Sums appropriated for the support of the army.be, and they are hereby, appropriated, to the objects herein specified, to wit:
 
-Distribution of Bioren & Co. laws.
+Sums appropriated for the support of the army.
 
-Approved, December 23, 1817.
+200,000 dolls, for subsistence.
+
+For subsistence of the army of the United States, two hundred thousand dollars.
+
+Deficit for holding treaties with Indians, 50,000 dolls.
+
+For holding treaties with Indian tribes, being a deficit in the appropriations for that object in the year one thousand eight hundred and eighteen, fifty thousand dollars.
+
+And be it further enacted, That the said sums be paid out of any money in the treasury not otherwise appropriated.
+
+Approved, December 16, 1818.
