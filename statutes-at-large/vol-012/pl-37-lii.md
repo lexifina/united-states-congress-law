@@ -1,13 +1,17 @@
 ## An Act
 
-making Appropriation to pay the Expenses of the Investigating Committees of the House of Representatives and Senate appointed the first Session of the Thirty-seventh Congress, and of the Commission authorized to examine and report as to the Compensation of all Officers of the Government.
+to provide for the equitable Settlement of the Accounts of the Officers and Crews of the Frigate Congress and other Vessels.
 
-August 5, 1861.
+April 2, 1862.
 
-Appropriation for expenses of investigating committees.
+That the proper accounting officers376THIRTY SEVENTH CONGRESS. Sess. II. Ch. 52, 53, 54. 1862 Accounts of officers, &c., of the Congress and other vessels to be settled equitably.of the Treasury be, and they hereby are, authorized and directed to settle, upon the principles of justice and equity, the accounts of the officers, sailors, marines, and crews of the United States frigate Congress, the sloop Cumberland, and of any other vessel or vessels-of-war, the books of which were lost or destroyed in consequence of the naval engagements at Post, p. 818.Hampton Roads on the eighth and ninth of March, anno Domini one thousand eight hundred and sixty-two.
 
-That there be, and hereby is, appropriated, out of any money in the Treasury not otherwise appropriated, the sum of ten thousand dollars, to pay the expenses of the investigating committees of the Senate and House of Representatives appointed at the first session of the Thirty-seventh Congress, and also the expenses of the commission authorized to examine and report as to the How drawn and disbursed.compensation of all officers of the Government; said sum of money to be drawn from the Treasury as part of the contingent expenses of the House of Representatives, and to be disbursed in the mode provided by law for such expenses.
+Accounts of officers, &c., of the Congress and other vessels to be settled equitably.
 
-How drawn and disbursed.
+Post, p. 818.
 
-Approved, August 5, 1861.
+Certain sailors, &c., to receive not over $60 each for loss of clothing, &c.And be it further enacted, That the Secretary of the Navy be, and he is hereby, authorized to furnish to the sailors, marines, and crews of any of the vessels engaged in the naval actions in the foregoing section mentioned, whose bedding, clothing, or other property was lost or destroyed therein, with an amount sufficient to cover their losses, and not exceeding sixty dollars to each man, Io be paid in kind or in money, at the discretion of the flag officer of the North Atlantic Squadron.
+
+Certain sailors, &c., to receive not over $60 each for loss of clothing, &c.
+
+Approved, April 2, 1862.
