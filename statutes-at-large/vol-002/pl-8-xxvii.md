@@ -1,19 +1,27 @@
 ## An Act
 
-providing for the expenses of the Civil Government of Louisiana.
+to authorize the Secretary of War to issue military land warrants, and for other purposes.
 
-March 19, 1804.
+March 2, 1805.
 
-[Obsolete.]
+Act of May 18, 1796, ch. 29.
 
-Be it enacted by the Senate, and House of Representatives of the United States of America in Congress assembled, That all the monies whichMonies received for duties or taxes in Louisiana to be accounted for and paid into the treasury, as other monies. have been, or which shall be received by any officer of the United States, on account of duties or taxes within the territories ceded by the French Republic to the United States, by the treaty of the thirtieth of April, eighteen hundred and three, shall be paid into the treasury, and accounted for in the same manner as other public monies.
+That the Secretary of War be, and he hereby is authorized from and after the passing of this act, to Act of April 15, 1806, ch. 24. Secretary of war authorized to issue warrants for military bounty land to certain persons referred to, and to others producing satisfactory evidence of their claims before the 1st April, &c. issue warrants for military bounty lands to the sixty-three persons who have exhibited their claims, and produced satisfactory evidence to substantiate the same, to the Secretary of War; and also, to such persons as shall, before the first day of April next, produce to him satisfactory evidence of the validity of their claims, in pursuance of the act of the twenty-sixth of April, eighteen hundred and two, intituled “An act in addition to an act, intituled An act in addition to an act, regulating the grants of land appropriated for military services, and for the society of the United Brethren for propagating the gospel among the heathen.”
 
-Monies received for duties or taxes in Louisiana to be accounted for and paid into the treasury, as other monies.
+Act of April 15, 1806, ch. 24.
 
-And be it further enacted, That for the purpose of makingAppropriations for defraying the expenses incurred in raking possession of, and holding Louisiana till a new government thereof shall be established.To be expended under the direction of the President of the United States. a reasonable compensation to the person or persons, in whom the powers of civil government, heretofore exercised by the officers of the said territories under the Spanish and French governments, have been vested by the President of the United States, and also for defraying the other civil expenses of the said territories, from the time when possession of the same was obtained by the United States, to the time when a form of government shall, under the authority of Congress, be established therein, a sum not exceeding twenty thousand dollars, to be expended under the direction of the President of the United States, and to be accounted for as other public monies, shall be, and the same hereby is appropriated, to be paid out of any monies in the treasury, not otherwise appropriated.
+Secretary of war authorized to issue warrants for military bounty land to certain persons referred to, and to others producing satisfactory evidence of their claims before the 1st April, &c.
 
-Appropriations for defraying the expenses incurred in raking possession of, and holding Louisiana till a new government thereof shall be established.
+And be it further enacted, That the holders or proprietors of the land warrants issued by virtue of the preceding section, shall and may locate their respective warrants only on any unlocated parts of the Where the foregoing warrants may be located. 1802, ch. 30. fifty quarter townships, and the fractional quarter townships, which had been reserved for original holders, by virtue of the fifth section of an act, intituled “An act in addition to an act, entituled An act regulating the grants of land appropriated for military services, and for the society of the United Brethren for propagating the gospel among the heathen.”
 
-To be expended under the direction of the President of the United States.
+Where the foregoing warrants may be located.
 
-Approved, March 19, 1804.
+1802, ch. 30.
+
+And be it further enacted, That the act, intituled “An act in Former act continued in force until the 1st March. addition to an act, intituled An act in addition to an act, regulating the 330EIGHTH CONGRESS. Sess. II. Ch. 28, 29, 30. 1805. grants of land appropriated for military services, and for the society of the United Brethren for propagating the gospel among the heathen,” passed the twenty-sixth day of April, one thousand eight hundred and two, shall be, and the same is hereby continued in force until the first day of March, 1802, ch. 30. one thousand eight hundred and six.
+
+Former act continued in force until the 1st March.
+
+1802, ch. 30.
+
+Approved, March 2, 1805.
