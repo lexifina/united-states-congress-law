@@ -1,11 +1,17 @@
 ## An Act
 
-to prohibit the Retention of Soldiers’ Discharges by Claim-agents and Attorneys.
+for the Construction of a Court-house, Post-office, and other Government Offices at Grand Rapids, Michigan.
 
-May 21, 1872.
+Feb. 21, 1873.
 
-That any claim-agent, attorney,Penalty upon claim-agents, &c., for retaining without consent, or refusing to deliver discharge papers, or land warrants of any soldier, &c. or other person engaged in the collection of claims for pay, bounty, pension, or other allowances for any soldier, sailor, or marine, or for any commissioned officer of the military or naval forces, or who may have been a soldier, sailor, marine, or officer of the regular or volunteer forces of the United States, and honorably discharged, who shall retain, without the consent of the owner or owners thereof, or shall refuse to deliver or account for the same upon demand duly made by the owner or owners thereof, or by their agent or attorney, the discharge-papers or land-warrant of any such soldier, sailor, or marine, or commissioned officer, which may have been placed in his hands for the purpose of collecting said claims, shall be deemed guilty of a misdemeanor, and shall, upon conviction, be punished by fine not exceeding five hundred dollars, or by imprisonment not exceeding six months, or both, at the discretion of theFORTY-SECOND CONGRESS. Sess. II. Ch. 179-181. 1872.138court, and shall thereafter be debarred from prosecuting any such claim in any executive department of the government.
+Site to be purchased and building erected at Grand Rapids, Michigan, for court-house, &c.
 
-Penalty upon claim-agents, &c., for retaining without consent, or refusing to deliver discharge papers, or land warrants of any soldier, &c.
+That the Secretary of the Treasury be, and he hereby is, authorized arid directed to purchase, at private sale or by condemnation, in pursuance of the statute of the State of Michigan, a suitable lot of ground in the city of Grand Rapids, State of Michigan, and to cause to be erected thereon a building of brick suitable for the accommodation of the court-house, post-office, and other government offices in that city; the lot of land and the building thereon, when completed, upon plans to be previously made and approved by the Secretary Cost not to exceed, &c.Extent of lot.of the Treasury, shall not exceed the cost of two hundred thousand dollars, and the lot of land shall be of such an extent as to leave the building independent and unexposed to fire from any and all adjoining buildings: Money not to be used until jurisdiction is ceded and the right to tax released.Provided, That no money to be appropriated for this purpose shall be available until a valid title to the land shall be vested in the United States, and until the State of Michigan shall cede its jurisdiction over the same and relinquish the right to tax or assess the same while the United States shall be the possessor thereof.
 
-Approved, May 21, 1872.
+Cost not to exceed, &c.
+
+Extent of lot.
+
+Money not to be used until jurisdiction is ceded and the right to tax released.
+
+Approved, February 21, 1873.
