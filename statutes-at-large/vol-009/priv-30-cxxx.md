@@ -1,17 +1,13 @@
 ## An Act
 
-for the Relief of Amzy Judd.
+for the Relief of James Hotchkiss.
 
-Aug. 5, 1848.
+March 3, 1849.
 
-Amzy Judd to be paid $24, being the amount still due him on his bounty for enlistment in the army.
+James Hotchkiss authorized to enter a quarter section of land.
 
-That the Secretary of the Treasury pay, out of any unappropriated money, to Amzy Judd, of the county of Onondaga, New York, the sum of twenty-four dollars, that being the amount still due him as encouragement for his enlistment into the army of the United States under the provisions of the730THIRTIETH CONGRESS. Sess. I. Ch. 131, 132, 133. 1848. 1813, ch. 12.act of Congress approved January twentieth, eighteen hundred and thirteen.
+That James Hotchkiss be, and he is hereby, authorized to enter at the Chicago Land Office, in the State of Illinois, at the minimum price, the north-east quarter of section thirty-one, in township thirty-nine north, and range eight east, of the third principal meridian: Provided, That said Hotchkiss,Proviso. at the time of said entry and purchase, shall satisfy the register and receiver of said land district that there are no adverse or other claimants to said tract of land, or to any part thereof.
 
-1813, ch. 12.
+Proviso.
 
-A warrant to issue to him for 160 acres of land.And be it further enacted, That the Commissioner of the General Land Office shall be, and is hereby, authorized and required to issue a warrant in favor of Amzy Judd, for one hundred and sixty acres of land, to be located upon any unlocated land belonging to the United States, and now subject to entry.
-
-A warrant to issue to him for 160 acres of land.
-
-Approved, August 5, 1848.
+Approved, March 3, 1849.
