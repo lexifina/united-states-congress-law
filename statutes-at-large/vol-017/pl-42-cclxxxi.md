@@ -1,15 +1,19 @@
 ## An Act
 
-further regulating the Construction of Bridges across the Mississippi River.
+to extend the Time for filing Claims for additional Bounty under the Act of July twenty-eighth, eighteen hundred and sixty-six.
 
-June 4, 1872.
+March 3, 1873.
 
-That all bridges hereafter constructedAll bridges constructed across the Mississippi river, under any act of Congress, to be subject to1872, ch. 73, § 5.Ante, pp. 45, 46. over and across the Mississippi river under authority of any act of Congress shall be subject to all the terms, restrictions, and requirements contained in the fifth section of an act entitled “An act to authorize the construction of a bridge across the Mississippi river, at or near the town of Clinton, in the State of Iowa, and other bridges across said river, and to establish them as post-roads,” approved April first, eighteen hundred and seventy-two; and in locating any such bridge the Secretary of War shall have due regard to the security and convenience of navigation, to convenience of access, and to the wants of all railways and highways crossing said river.
+That1866, ch. 296, §§ 12, 13.Vol. xiv. p. 322.Time for filing claims for additional bounty extended.1872, ch. 112.Ante, p. 54. the time for filing claims for additional bounty, under the act of July twenty-eighth, eighteen hundred and sixty-six, and which expired by limitation January thirtieth, eighteen hundred and seventy-three, be, and the same is hereby, revived and extended until the thirtieth day of January, eighteen hundred and seventy-four; and that all claims for such bounties filed in the proper department after the thirtieth day of January, eighteen hundred and seventy-three, and before the passage of this act, shall be deemed to have been filed in due time, and shall be considered and decided without filing.
 
-All bridges constructed across the Mississippi river, under any act of Congress, to be subject to
+1866, ch. 296, §§ 12, 13.
 
-1872, ch. 73, § 5.
+Vol. xiv. p. 322.
 
-Ante, pp. 45, 46.
+Time for filing claims for additional bounty extended.
 
-Approved, June 4, 1872.
+1872, ch. 112.
+
+Ante, p. 54.
+
+Approved, March 3, 1873.
