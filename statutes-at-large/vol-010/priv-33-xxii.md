@@ -1,11 +1,19 @@
 ## An Act
 
-for the Relief of John O Means.
+authorizing the Washington Gas-light Company to increase the Capital Stock of said Company.
 
-March 1, 1854.
+Jan. 3, 1855.
 
-That the proper accounting John O. Means’ accounts to be settled and adjusted.officer of the Treasury Department be, and he is hereby, authorized to settle and adjust the account of John O. Means, as acting purser of the United States brig Dolphin, under the appointment of the commander of the squadron then on the coast of Africa, and to allow him the pay of a purser while in the discharge of the duties of that appointment
+Increase of car pital stock authorized.
 
-John O. Means’ accounts to be settled and adjusted.
+That the “Washington Gas-light Company” be, and the same hereby is, authorized to increase the capital stock thereof one hundred and fifty thousand dollars.
 
-Approved, March 1, 1854.
+And be it further enacted, That the said stock shall be subscribedSubscription how made. on the books of said company in shares of twenty dollars, and the holders of the said increased certificates of stock shall be held subject to the same liability as is provided in the eleventh section of the original actLiability of stockholders.1848, ch. 96 of incorporation, approved July eight, eighteen hundred and forty-eight.
+
+Subscription how made.
+
+Liability of stockholders.
+
+1848, ch. 96
+
+Approved, January 3, 1855.
