@@ -1,13 +1,11 @@
 ## An Act
 
-for the relief of General Moses Porter.
+for the relief of Phebe Stuart.
 
-April 13, 1818.
+March 3, 1819.
 
-That the Secretary of War be, and he is hereby authorized to grant to Moses Porter, a warrant for the quantity of twoWarrant for 200 acres of land granted to him. hundred acres of land, for his services as a lieutenant in Crane’s, or the Massachusetts regiment, in the revolutionary war, which warrant is in lieu of one heretofore granted for said services, and which has been lost or destroyed; which warrant may be located on any lands appropriatedMay be located, where. for satisfying the warrants granted for military services performed in the revolutionary war.
+That the Secretary of War be, and he is hereby, directed to place on the pension list, Phebe Stuart, widow of JamesTo be placed on the pension list. Stuart, deceased, under the provisions of an act, passed the sixteenth day of April, one thousand eight hundred and sixteen, making provision for the widows and orphans of the militia who had died in the service of the United States.
 
-Warrant for 200 acres of land granted to him.
+To be placed on the pension list.
 
-May be located, where.
-
-Approved, April 13, 1818.
+Approved, March 3, 1819.
