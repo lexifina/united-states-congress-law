@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of William Humphreys, jr., Owner of Fishing Schooner “Good Exchange,” lost at Sea.
+for the Relief of Charles L. Denman.
 
-August 23, 1856.
+Jan. 17, 1857.
 
-That the collector of customs Payment of fishing bounty of the “Good Exchange” to Wm. Humphreys, jr.for the district of Marblehead, in the Commonwealth of Massachusetts, be and is hereby authorized and directed to pay to William Humphreys, jr., the owner of the schooner “Good Exchange,” of ninety-four tons and thirty-nine ninety-fifths of a ton burden, upon his showing sufficient authority from the heirs, or the legal representatives of each person interested, such a sum of money as said vessel would have been entitled to if she had been engaged in the cod fisheries for the “fishing term” of four months or more, to be distributed as the law provides; such vessel having been lost while engaged in that business during the fishing season of eighteen hundred and forty-five: Provided, It shall be shown by sufficient proof that the master and three-fourths of the crew of the said schooner “Good Exchange,” were citizens of the United States.
+That the Secretary of the Treasury be and he is hereby authorized to pay to Charles L. Denman the sum of two hundred dollars, the same to be in full consideration of a $200 to be paid to Charles L. Denman.like sum by him advanced to the Pacific Mail Company for the passage of two American citizens from Acapulco, in Mexico, to San Francisco, California, and to be paid out of any money in the treasury not otherwise appropriated.
 
-Payment of fishing bounty of the “Good Exchange” to Wm. Humphreys, jr.
+$200 to be paid to Charles L. Denman.
 
-Approved, August 23, 1856.
+Approved, January 17, 1857.
