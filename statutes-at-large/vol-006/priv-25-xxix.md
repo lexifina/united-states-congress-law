@@ -1,11 +1,13 @@
 ## An Act
 
-for the relief of Sarah Murphy.
+for the relief of the securities of Elias T. Langham, late surveyor of public lands for the states of Missouri and Illinois.
 
-March 7, 1838.
+Feb. 16, 1839.
 
-That the Secretary of the Treasury pay to SarahPayment for cleansing Arch street prison. Murphy, out of any money in the treasury not otherwise appropriated, eighty dollars, for services performed in whitewashing and cleansing the Arch street prison, in Philadelphia, in the year eighteen hundred and fifteen, after the same had been used and occupied by the United States TWENTY-FIFTH CONGRESS. Sess. II. Ch. 30, 35, 36, 37, 38. 1838. 707 as a hospital and as a depot for the British prisoners, and as barracks for a company under the command of Captain Patterson.
+That it shall and may be lawfull for Richard Graham ÿnd John O’Fallon and others, securities of Elias T. Langham, lateLawfill for securities of E.T. Langham to settle his accounts, &c. surveyor of public lands for the states of Missouri and Illinois, to settle the accounts of the said Elias T. Langham before the proper accounting officers of the treasury department; and the said officers shall be, and they hereby are, authorized to adjust with the securities of said Langham the amount to be paid on the surety bond according to equity and justice, and upon such evidence as they may be able to produce which will satisfy such officers as to the credits which ought to be allowed; and that in the mean time, without releasing said securities, the suit against them be suspended: Provided, They immediately commenceProviso. the settlement of said accounts, and continue the settlement thereof, until the same may be completed, without any unnecessary or unreasonable delay.
 
-Payment for cleansing Arch street prison.
+Lawfill for securities of E.T. Langham to settle his accounts, &c.
 
-Approved, March 7, 1838.
+Proviso.
+
+Approved, February 16, 1839.
