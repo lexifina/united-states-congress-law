@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to John Kelley.
+granting a Pension to John M. Flynn.
 
-June 25, 1868.
+March 1, 1869.
 
-That the Secretary of the InteriorPension to John Kelley. be, and he is hereby, authorized and directed to place on the pension rolls, the name of John Kelley, late a private in company H, sixty-seventh regiment Pennsylvania volunteers, to date from the sixteenth day of January, eighteen hundred and sixty-five, subject to the provisions and limitations of the pension laws.
+That the Secretary of the InteriorPension to John M. Flynn. be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of John M. Flynn, late of company I, thirty-second regiment of Massachusetts volunteer infantry, and pay him a pension, commencing from the passage of this act.
 
-Pension to John Kelley.
+Pension to John M. Flynn.
 
-Approved, June 25, 1868.
+Approved, March 1, 1869.
