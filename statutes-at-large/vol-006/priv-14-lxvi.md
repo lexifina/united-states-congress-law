@@ -1,15 +1,11 @@
 ## An Act
 
-for the relief of William Flood.
+for the relief of Joseph Summers and John Allen.
 
-April 24, 1816.
+March 3, 1817.
 
-That the proper accounting officers of the warCompensation for property destroyed. department be, and they are hereby, authorized and directed to audit and settle the claim of William Flood, on account of the destruction of his property by the British forces, on the eighth of January, one thousand eight hundred and fifteen, by ascertaining, or causing to be ascertained, the value thereof, in such manner and upon such terms as may be equitable and just.
+That Joseph Summers and John Allen be, and they are hereby, authorized to withdraw their respective erroneousEntries for land may be withdrawn, and payments transferred. entries made in the district of Vincennes; and the moneys paid by them on their said entries shall be placed to their credit on any purchase of public land they may have made or shall make.
 
-Compensation for property destroyed.
+Entries for land may be withdrawn, and payments transferred.
 
-And be it further enacted, That the amount of such valuation,To be paid. when so ascertained, shall be paid to the said William Flood out of any money in the treasury not otherwise appropriated.
-
-To be paid.
-
-Approved, April 24, 1816.
+Approved, March 3, 1817.
