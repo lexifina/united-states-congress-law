@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Jonas P. Keller.
+for the Relief of John Pickell, late a Lieutenant in the United States Army.
 
-June 1, 1858.
+March 2, 1859.
 
-That the sum of seven hundred $750 to be paid Jonas P. Keller as watchman.and fifty dollars be allowed and paid, out of any money in the treasury not otherwise appropriated, to Jonas P. Keller, in full for his services as a watchman or overseer of the executive building, at the corner of P and Seventeenth streets, from the first of April, eighteen hundred and forty-nine, to the thirtieth of September, eighteen hundred and fifty.
+That the Secretary of the Interior John Pickell to have pension from Nov. 1, 1857.be directed to place the name of John Pickell, late a lieutenant in the army, upon the roll of invalid pensioners, and to pay or cause to be paid to him such full pension per month as is allowed to officers of his rank, under existing invalid pension laws; such pension to commence from the first day of November, one thousand eight hundred and fifty-seven.
 
-$750 to be paid Jonas P. Keller as watchman.
+John Pickell to have pension from Nov. 1, 1857.
 
-Approved, June 1, 1858.
+Approved, March 2, 1859.
