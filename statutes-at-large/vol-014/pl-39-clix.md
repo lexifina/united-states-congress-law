@@ -1,33 +1,27 @@
 ## An Act
 
-to amend an Act entitled “An Act to amend an Act entitled ‘An Act to aid in the Construction of a Railroad and Telegraph Line from the Missouri River to the Pacific Ocean, and to secure to the Government the Use of the same for Postal, Military, and other Purposes,’ approved July 1, 1862,” approved July 2, 1864.
+declaring and fixing the Rights of Volunteers as a Part of the Army.
 
-July 3, 1866.
+March 2, 1867.
 
-1862, ch. 120.
+In computing the service of any army officer, the time of all actual service is to be taken into account.
 
-Vol. xii. p. 489.
+That in computing the length of service of any officer of the army, in order to determine what allowance and payment of additional or longevity rations he is entitled to, and also in fixing the relative rank to be given to an officer as between himself and others having the same grade and date of appointment and commission, there shall be taken into account and credited to such officer whatever time he may have actually served, whether continuously or at different periods, as a commissioned officer of the United States, either in the regular army, or, since the nineteenth day of April, eighteen hundred and sixty-one, in the volunteer service, either under appointment or commission from the governor of a State, or from the President of the United This provision to apply to all appointments under act 1866, ch. 299.Ante, p. 332.States; and the provision herein contained as to relative rank shall apply to all appointments that have already been made under the “Act to fix the military peace establishment of the United States,” approved July twenty-eight, eighteen hundred and sixty-six.
 
-1864, ch. 216.
+This provision to apply to all appointments under act 1866, ch. 299.
 
-Vol. xiii. p. 356.
+Ante, p. 332.
 
-That the Union Pacific RailwayUnion Pacific Railway Company to designate general route of road, &c., before Dec. 1, 1866.Lands on line of road to be then reserved from sale.Amount of bonds to be the same as if, &c. Company, eastern division, is hereby authorized to designate the general route of their said road and to file a map thereof, as now required by law, at any time before the first day of December, eighteen hundred and sixty-six; and upon the filing of the said map, showing the general route of said road, the lands along the entire line thereof, so far as the same may be designated, shall be reserved from sale by order of the Secretary of the Interior: Provided, That said company shall be entitled to only the same amount of the bonds of the United States to aid in the construction of their line of railroad and telegraph as they would have80THIRTY-NINTH CONGRESS. Sess. I. Ch. 159, 160. 1866. been entitled to if they had connected their said line with the Union Pacific railroad on the one hundredth degree of longitude as now required by law: And provided further, That said company shall connect theirPoint of connection with Union Pacific Railroad. line of railroad and telegraph with the Union Pacific railroad, but not at a point more than fifty miles westwardly from the meridian of Denver in Colorado.
+And be it further enacted, That in all matters relating to pay,All rules as to pay, rank, duties, &c. to apply alike to officers and soldiers of the regular army and of the volunteer service. allowances, rank, duties, privileges, and rights of officers and soldiers of the army of the United States, the same rules and regulations shall apply without distinction for such time as they may be or have been in the service, alike to those who belong permanently to that service and to those who, as volunteers, may be or have been commissioned or mustered into the military service under the laws of the United States for a limited period. But nothing in this act shall be construed as affecting or in anyState militia not affected hereby. way relating to the militia of the several States when called into the service of the United States.
 
-Union Pacific Railway Company to designate general route of road, &c., before Dec. 1, 1866.
+All rules as to pay, rank, duties, &c. to apply alike to officers and soldiers of the regular army and of the volunteer service.
 
-Lands on line of road to be then reserved from sale.
+State militia not affected hereby.
 
-Amount of bonds to be the same as if, &c.
+And be it further enacted, That the act entitled “An act to increaseEmoluments of commissioned officers of army not increased by act 1864, ch. 145. Vol. xiii. p. 144. the pay of soldiers in the United States army and for other purposes,” approved June twentieth, eighteen hundred and sixty-four, shall not be so construed as to increase the emoluments of the commissioned officers of the army at the date of its passage, and the first section of the act entitled “An act to amend the several acts heretofore passed to provide for the enrolling and calling out the national forces and for otherThe first section of act 1865, ch. 79, vol. xiii. p. 487, not retroactive. purposes,” approved March third, eighteen hundred and sixty-five, was not intended to be retrospective or retroactive in its operation, and shall not be so construed.
 
-Point of connection with Union Pacific Railroad.
+Emoluments of commissioned officers of army not increased by act 1864, ch. 145. Vol. xiii. p. 144.
 
-And be it further enacted, That the Union Pacific Railroad Company, with the consent and approval of the Secretary of the Interior, are hereby authorized to locate, construct, and continue their road fromLocation of Union Pacific Railroad Company from Omaha westward; Omaha, in Nebraska Territory, westward, according to the best and most practicable route, and without reference to the initial point on the one hundredth meridian of west longitude, as now provided by law, in a continuous completed line, until they shall meet and connect with the Central Pacific Railroad Company of California; and the Central Pacific Railroadof Central Pacific Railroad Company eastward. Company of California, with the consent and approval of the Secretary of the Interior, are hereby authorized to locate, construct, and continue their road eastward, in a continuous completed line, until they shall meet and connect with the Union Pacific Railroad: Provided, That each of the above-named companies shall have the right, when the nature of the work to be done, by reason of deep cuts and tunnels, shall for the expeditiousWork may be done on not over 300 miles in advance of continuous completed lines. construction of the Pacific railroad require it, to work for an extent of not to exceed three hundred miles in advance of their continuous completed lines.
+The first section of act 1865, ch. 79, vol. xiii. p. 487, not retroactive.
 
-Location of Union Pacific Railroad Company from Omaha westward;
-
-of Central Pacific Railroad Company eastward.
-
-Work may be done on not over 300 miles in advance of continuous completed lines.
-
-Approved, July 3, 1866.
+Approved, March 2, 1867.
