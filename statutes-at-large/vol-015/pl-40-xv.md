@@ -1,25 +1,21 @@
 ## An Act
 
-to grant to the American Atlantic Cable Telegraph Company, of New York, the Right of Way and Privilege to lay, land, and operate a Submarine Telegraph Cable on the Atlantic Coast of the United States, and establish Telegraph Communication between the United States and Europe, via the Bermudas and Azores islands.
+to establish and declare the Railroad and Bridges of the New Orleans, Mobile, and Chattanooga Railroad Company, as hereafter constructed, a Post-Road, and for other Purposes.
 
-March 29, 1867.
+March 2, 1868.
 
-American Atlantic Cable Telegraph Company may lay and operate cables on the Atlantic coast, except, &c.; That the American Atlantic Cable Telegraph Company, of New York, be, and are hereby, vested with the right, power, and privilege, having acquired the necessary land therefor, to lay, land, and operate their cable or cables on the Atlantic coast, except the coast of Florida, within the jurisdiction of the United States, and the right, power, and privilege so to lay, land, and operate their cable or cables shall be vested in the said American Atlantic Cable Telegraph Company for the period of twenty years from the approval of to commence operations in two years; this act: Provided, That the said company shall commence active operations within the space of two years from the approval of this act.
+That the New Orleans, Mobile, The New Orleans, Mobile, & Chattanooga R. R. Co. may construct bridges across certain navigable waters.and Chattanooga Railroad Company is hereby authorized and empowered to construct, build, and maintain bridges over and across the navigable waters of the United States on the route of said railroad between New Orleans and Mobile, for the use of said company and the passage of its engines, cars, and trains of cars, passengers, mails, and merchandise Roads and bridges declared lawful structures, &c. a post road.thereon; and said railroad and its bridges aforesaid, when constructed, completed, and in use, in accordance with this act and the laws of the several States through whose territory the same shall pass, shall be deemed, recognized, and known as lawful structures and a post road, and Drawbridges to be maintained in channels;are hereby declared as such: Provided, however, That the said company, in the construction of its bridges over and across the waters known as the East Pascagoula river, and the Bay of Biloxi, [and] the Bay of St. Louis, shall construct and maintain draw-bridges in the channels thereof, which, when open, shall give a clear space for the passage of vessels of not less than eighty feet in the channels of the East Pascagoula, and of the Bay of Biloxi, and of the Bay of St Louis, and of not less than one hundred feet in the channel of the Great Rigolet; and said company shall at all when to be opened.times open the said draw-bridges, and shall provide reasonable and necessary facilities for the passage of all vessels requiring the same, except during and for ten minutes prior to and after the time of the passage of the mail and passenger trains of said company.
 
-American Atlantic Cable Telegraph Company may lay and operate cables on the Atlantic coast, except, &c.;
+The New Orleans, Mobile, & Chattanooga R. R. Co. may construct bridges across certain navigable waters.
 
-to commence operations in two years;
+Roads and bridges declared lawful structures, &c. a post road.
 
-And be it further enacted,may lay and operate cables in any harbor, &c. on the Atlantic coast, except, &c. That the American Atlantic Cable Telegraph Company, having acquired the necessary land therefor, shall have the right, power, and privilege to lay, land, and operate their cable or cables within any of the harbors, waters, inlets, towns, and cities on the Atlantic coast, except the coast of Florida, offering the most practical and convenient landing, and to construct or erect all the necessary fixtures to accomplish the object of this act.
+Drawbridges to be maintained in channels;
 
-may lay and operate cables in any harbor, &c. on the Atlantic coast, except, &c.
+when to be opened.
 
-And be it further enacted,The government to have the preference in the use of the cables. That the government of the United States shall at all times have the preference in its use, upon terms that may be agreed upon between the Postmaster-General and the said company.
+And be it further enacted,Right to amend act expressly reserved. That the right to alter or amend this act, so as to prevent or remove all material obstructions to the navigation of said rivers, growing out of the construction of said bridges, is hereby expressly reserved.
 
-The government to have the preference in the use of the cables.
+Right to amend act expressly reserved.
 
-And be it further enacted,This act may be altered, &c. That Congress shall have power to alter, amend, or repeal this act.
-
-This act may be altered, &c.
-
-Approved, March 29, 1867.
+Approved, March 2, 1868.
