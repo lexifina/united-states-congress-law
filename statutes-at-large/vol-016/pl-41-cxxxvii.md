@@ -1,33 +1,21 @@
 ## An Act
 
-to authorise the Paving and Sewerage of M Street, Washington, District of Columbia.
+supplementary to “An Act to authorise the Extension, Construction, and Use of a lateral Branch of the Baltimore and Potomac R. R. Co., in, to, and within the District of Columbia,” approved February fifth, eighteen hundred and sixty-seven.
 
-June 21, 1870.
+March 3, 1871.
 
-Vol xvii. p. 10.
+1867, ch. 29.
 
-Commissioners to pave, &c. M Street north;
+Vol. xiv. p. 887.
 
-That the mayor of Washington, the commissioner of public buildings, and William Stickney, Wilson E. Brown, and S. H. Kaufman, of the city of Washington, be, and they are hereby, appointed commissioners for the purpose of paving and seweringto serve without compensation.Vacancies. M Street north, between New York and Vermont avenues, who shall serve without compensation ; and all vacancies occasioned by death, or resignation, or otherwise, shall be filled by the supreme court of the District of Columbia.
+Baltimore and Potomac Railroad Company may erect a pas senger depot building.
 
-to serve without compensation.
+Location.
 
-Vacancies.
+That the Baltimore and Potomac Railroad Company be, and they are hereby, authorized to erect over their tracks on Virginia Avenue, between west Sixth Street and west Seventh Street, in the city of Washington, a passenger depot building, covering the following described area, to wit: commencing at the intersection of the building line of south side of south C Street produced and the building line of east side of west Seventh Street produced, thence along last-mentioned line southward to a point, thence by line parallel with and forty feet distant northward from building line of southerly side of Virginia Avenue to a point in building line of west side of west Sixth Street produced, thence by last-mentioned line northward to a point, thence by line parallel with and forty feet distant southward from building line of northerly side of Virginia Avenue to a point, thence northward by line parallel with and eighty feet distant eastward from the building line of east side of west Seventh Street produced to a point in building line of south side of south C Street produced, thence by last-mentioned line westward to the place of beginning ; which shall be ofStyle. the same style of architecture as the depot of the Pennsylvania Railroad Company, at the city of Lancaster, in the State of Pennsylvania:Assent of municipal authorities to be first obtained. Provided, That the assent of the municipal authorities of the city of Washington or of the District of Columbia be first obtained to the erection of said depot.
 
-And be it further enacted, That to enable the said commissionersCommissioners may levy a sufficient tax upon property fronting on the street;how to be collected.Gas and water pipes. to carry out the purpose of this act, they shall have the same power now conferred upon the corporation of the city of Washington, to levy a tax upon the property fronting on said street sufficient to pay for said paving and sewerage, which shall be collected in the manner now prescribed by law, and when so collected, the amount thereof shall be paid over to the commissioners aforesaid. The said commissioners shall have the power of directing the manner of putting in the gas and water pipes on said street, within the points before mentioned.
+Style.
 
-Commissioners may levy a sufficient tax upon property fronting on the street;
+Assent of municipal authorities to be first obtained.
 
-how to be collected.
-
-Gas and water pipes.
-
-And be it further enacted, That the corporation of WashingtonCross streets and alleys. shall pay for paving and sewerage of the space occasioned by the cross streets and alleys; and such alleys and streets as may abut against the said M street without crossing it shall pay the same rate as if the same was private property.
-
-Cross streets and alleys.
-
-And be it further enacted, That this act be in force from andAct when to take effect, &c. after its passage, and all laws conflicting with its provisions are hereby repealed.
-
-Act when to take effect, &c.
-
-Approved, June 21, 1870.
+Approved, March 3, 1871.
