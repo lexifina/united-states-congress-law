@@ -1,11 +1,13 @@
 ## An Act
 
-to suspend in part, an act, intituled “An act to augment the Army of the United States; and for other purposes.”
+freeing from postage all letters and packets to John Adams.
 
-Feb. 20, 1800.
+Feb. 25, 1801.
 
-[Obsolete.]
+Letters to John Adams to be free of postage.
 
-That all further enlistments under the second section of an act, intituled “An act to augment the army of the United States, and for other purposes,” shall be suspended until the further order of Congress, unless in the recess of Congress, and during the continuance of the existing differences between the United States and the French Republic, war shall break out between the United States and the French Republic, or imminent danger of invasion of their territory by the said Republic, shall, in the opinion of the President of the United States, be discovered to exist.
+Act of March 3, 1801, ch. 35, sec. 3.
 
-Approved, February 20, 1800.
+That all letters and packets to John Adams, now President of the United States, after the expiration of his term of office and during his life, shall be carried by the mail, free of postage.
+
+Approved, February 25, 1801.
