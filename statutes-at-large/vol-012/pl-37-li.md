@@ -1,41 +1,13 @@
 ## An Act
 
-making further Appropriation for the Support of the Naval Service for the Year ending June thirtieth, eighteen hundred and sixty-two, and for other Purposes.
+in Addition to an Act to refund and remit the Duties on Arms imported by States, approved July ten, eighteen hundred and sixty-one.
 
-August 5, 1861.
+April 2, 1862.
 
-Naval appropriations.
+Duties on arms, &c., extension of time for remitting.
 
-That the sum of thirty thousand dollars be, and the same is, hereby appropriated, out of any money in the Treasury not otherwise appropriated, for the completion of the coal depotCoal depot at Key West. at Key West, Florida, and repairs of the wharf belonging to the same.
+That the authority given to the Secretary of the Treasury to refund and remit, the duties and imposts on all arms imported into the United States by or for the account of any State as provided in the act to which this is an addition, shall extend to arms for which orders or contracts were made prior to the first day of January, eighteen hundred and sixty-two: Provided, That said SecretaryProviso. shall have satisfactory proofs exhibited to him that the said arms were actually purchased in a foreign country for account of a State, and that the price paid for the same by the State was only the first cost, and the usual and customary charges attending the purchase and importation of the same, exclusive of duty.
 
-Coal depot at Key West.
+Proviso.
 
-For the completion of the marine barracks at Charlestown, Massachusetts,Marine barracks at Charlestown. twelve thousand dollars.
-
-Marine barracks at Charlestown.
-
-For the purchase of the right to manufacture and use Coston’s night signals,Coston’s night signals. twenty thousand dollars: Provided, That the full right to manu-316THIRTY-SEVENTH CONGRESS. Sess. I. Ch. 52, 53, 54. 1861.facture and use the same can be purchased at a price not exceeding that sum.
-
-Coston’s night signals.
-
-Ordnance.For the purchase of ordnance for the use of the navy, three hundred thousand dollars.
-
-Ordnance.
-
-Fort Abercrombie.For repairing the quarters and outbuildings at Fort Abercrombie, seven thousand dollars.
-
-Fort Abercrombie.
-
-Volunteers.For collecting, drilling, and organizing volunteers, under the acts authorizing the President to accept the services of five hundred thousand men, twenty millions of dollars.
-
-Volunteers.
-
-Secretary of Navy may change the names of purchased vessels.
-
-And be it further enacted, That the Secretary of the Navy be, and he is hereby, authorized to change the names of any vessels purchased for the use of the Navy Department by authority of law, and they shall be thereafter known by the names so given them by virtue of this act.
-
-Gunboats for Western rivers.
-
-And be it further enacted, That there be, and hereby is, appropriated, in like manner, the sum of one hundred thousand dollars, for the construction and equipment of gunboats for service bu the Western rivers.
-
-Approved, August 5, 1861.
+Approved, April 2, 1862.
