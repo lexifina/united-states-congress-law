@@ -1,11 +1,17 @@
 ## An Act
 
-to authorize the Settlement of the Accounts of Luther Jewett, late Collector of the District of Portland and Falmouth, in the State of Maine.
+for the Relief of Manroe D. Downs.
 
-May 18, 1858.
+Feb. 18, 1859.
 
-That the proper accounting officers Luther Jewett to be credited with $1000 lost in transit.of the Treasury Department be, and they are hereby, authorized and directed to credit the account of Luther Jewett, late collector of the district of Portland and Falmouth, with the sum of one thousand dollars, being for that sum lost in transitu from said collector to be deposited with the assistant treasurer at Boston.
+That Monroe D. Downs be, and Monroe D. Downs authorized to enter certain land.he is hereby, authorized to enter at the land-office in Omaha city, in the Territory of Nebraska, by preemption, the east half of the southwest quarter, and the east half of the northwest quarter of section numbered thirty-six, of town fifteen north, of range twelve east, in said Territory, at the minimum price of one dollar and twenty-five cents per acre: Provided, Proviso.The said Downs shall, within three months after the passage of this act, establish his right of preemption to said lands under existing laws, in every respect, except the filing of a declaration or notice of his preemption claim.
 
-Luther Jewett to be credited with $1000 lost in transit.
+Monroe D. Downs authorized to enter certain land.
 
-Approved, May 18, 1858.
+Proviso.
+
+And be it further enacted, That the superintendent of public Land in lieu thereof to be selected for the use of schools.instruction of Douglas county, Nebraska Territory, is hereby authorized to select any unclaimed and unoccupied quarter section of land in said county in lieu of the lands mentioned in section one of this act; and it shall be his duty so to do as soon after the passage of this act as shall be practicable, and to file notice of such selection with the register of said land-office; and after such selection and notice, said lands so selected shall be reserved from sale or preemption, and shall be held for the benefit of schools, in lieu of the lands hereby authorized to be preempted by said Downs.
+
+Land in lieu thereof to be selected for the use of schools.
+
+Approved, February 18, 1859.
