@@ -1,15 +1,15 @@
 ## An Act
 
-authorizing the executors of John B. Mebane to collect certain arrears of tax.
+for the relief of Joseph Decrits.
 
-April 22, 1824.
+March 3, 1825.
 
-That Joseph I. Alston and John Mebane, or the survivor of them, executors and legal representatives of John B. Mebane,The executors to collect taxes for his estate. deceased, late collector of internal duties and direct tax in the 294 EIGHTEENTH CONGRESS. Sess. I. Ch. 42, 48, 49. 1824. county of Chatham, in the state of North Carolina, be, and they are A ct of May 19, 1824, ch. 127.hereby, authorized to demand and collect, for the use of the estate of the said John B. Mebane, such arrearages of said district tax as remain uncollected, and which the said John B. Mebane had paid over to the Proviso.United States, in the same manner as heretofore directed by law: Provided, That nothing in this act shall be construed to authorize the said Joseph I. Alston and John Mebane to recover any arrears of such tax from the representatives of any deceased person, or from any person who shall make oath that the said tax, due from such person, had been paid to the said John B. Mebane, in his life-time.
+That the accounting officers of the treasury be, and they are hereby, directed to settle and adjust the accounts of JosephHis accounts to be settled. Decrits, who served as a volunteer artillerist in the army of the United States, during the fall of the year one thousand eight hundred and thirteen; and that they allow him the pay of a sergeant for the time he may prove he was in the service.
 
-The executors to collect taxes for his estate.
+His accounts to be settled.
 
-A ct of May 19, 1824, ch. 127.
+And be it further enacted, That the amount so found due beAppropriation. paid out of any money in the treasury not otherwise appropriated.
 
-Proviso.
+Appropriation.
 
-Approved, April 22, 1824.
+Approved, March 3, 1825.
