@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to David Howe.
+increasing the Pension of William J. Patton.
 
-June 25, 1868.
+March 1, 1869.
 
-That the Secretary of the InteriorPension to David Howe. be, and be is hereby, authorized and directed to place on the pension rolls, subject to the provisions and limitations of the pension laws, the name of David Howe, late a special agent in the provost marshal’s office for the fourth Massachusetts district, commencing April twenty-first, eighteen hundred and sixty-five.
+Pension to William J. Patton.
 
-Pension to David Howe.
+That the Secretary of the Interior be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of William J. Patton, late of the fourth regiment of Arkansas cavalry, and pay him a pension as first lieutenant in lieu of the pension he is now and has been receiving, commencing from his discharge from the service of the United States.
 
-Approved, June 25, 1868.
+Approved, March 1, 1869.
