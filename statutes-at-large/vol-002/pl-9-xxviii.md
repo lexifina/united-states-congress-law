@@ -1,15 +1,33 @@
 ## An Act
 
-to suspend the sale of certain lands in the state of Ohio, and the Indiana territory.(a)(a) See note to act of May 18, 1796, chap. 30, vol. i. 464.
+making appropriations for finishing the south wing of the Capitol, and for other purposes.
 
-April 15, 1806.
+March 3, 1807.
 
-Operation of the sixth condition of the 5th section in a former act suspended.
+[Obsolete.]
 
-That the operation of the 379NINTH CONGRESS. Sess. I. Ch. 29. 1806. sixth condition of the fifth section of the act, intituled “An act to amend the act, intituled An act providing for the sale of the lands of the United States northwest of the Ohio, and above the mouth of Kentucky river,” be, and the same is hereby suspended until the first day of 1800, ch. 55. In favour of actual settlers. October next, in favour of such purchasers of lands under the said act, who shall exhibit satisfactory proof to the register and receiver of public monies in the respective districts where they reside, that they were actual settlers on the land so purchased, at the time of passing this act.
+That in addition to appropriations already made, the following sums of money shall be, and the same are hereby appropriated, to be applied under the direction of the President of the United States, to the purposes herein after mentioned,Appropriation to finish south wing of the capitol:that is to say:
 
-1800, ch. 55.
+Appropriation to finish south wing of the capitol:
 
-In favour of actual settlers.
+For finishing the south wing of the capitol, twenty-five thousand dollars.
 
-Approved, April 15, 1806.
+to furnish it:
+
+For furnishing the same for the accommodation of the House of Representatives, seventeen thousand dollars.
+
+to make a new roof and other repairs to the north wing:
+
+to open and repair avenues and roads:
+
+to repair and improve President’s house, and the lot of ground on which it stands.
+
+For making a new roof and other repairs to the north wing of the capitol, twenty-five thousand dollars.
+
+For opening and repairing avenues and roads within the territory of Columbia, three thousand dollars.
+
+For repairs and improvements on the President’s house, and the lot of ground on which the same stands, fifteen thousand dollars.
+
+And be it further enacted, That the several sums of money hereby appropriated, shall be paid out of any money in the treasury, not otherwise appropriated.
+
+Approved, March 3, 1807.
