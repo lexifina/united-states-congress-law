@@ -1,31 +1,31 @@
 ## An Act
 
-making appropriations, in part, for the support of Government for the year eighteen hundred and forty.
+making appropriations, in part, for the support of Government for the year one thousand eight hundred and forty-one.
 
-Jan. 8, 1840.
+Dec. 18, 1840.
 
 [Obsolete.]
 
 That the following sums be, and the same are hereby, appropriated, to be paid out of any unappropriated money in the Treasury, viz:
 
-For pay and mileage of members of Congress and delegates, fourMembers of Congress. hundred thousand dollars.
+Members of Congress.For pay and mileage of members of Congress and delegates, two hundred and fifty thousand dollars.
 
 Members of Congress.
 
-For pay of the officers and clerks of the Senate and House of Representatives,Officers of the Senate and H. of Reps.Expenses of Senate. twenty-five thousand dollars.
+Officers of the Senate and H. of Reps.For pay of the officers and clerks of the Senate and House of Representatives, twenty-five thousand dollars.
 
 Officers of the Senate and H. of Reps.
 
+Expenses of Senate.For stationery, fuel, printing, and all other incidental and contingent expenses of the Senate, twenty-five thousand dollars.
+
 Expenses of Senate.
 
-For stationery, fuel, printing, and all other incidental and contingent expenses of the Senate, twenty-five thousand dollars.
-
-For stationery, fuel, printing, and all other incidental and contingentExpenses of H. of Reps. expenses of the House of Representatives, one hundred thousand dollars.
+Expenses of H. of Reps.For stationery, fuel, printing, and all other incidental and contingent expenses of the House of Representatives, one hundred thousand dollars.
 
 Expenses of H. of Reps.
 
-For arrears of printing, lithographing, and engraving, ordered by theArrears for printing, &c. House of Representatives during the third session of the twenty-fifth Congress, and for the payment of which that Congress did not make the necessary appropriations, a sum not to exceed fifty thousand dollars.
+Pay to messengers for bringing the electoral votes.And be it further enacted, That a sum not exceeding twelve thousand dollars, be, and the same is hereby, appropriated, out of any money in the Treasury, not otherwise appropriated, for the payment of the sums due by law to the several messengers of the respective States, as compensation for conveying to the seat of Government the vote of the electors of the said States for President and Vice President of the United States.
 
-Arrears for printing, &c.
+Pay to messengers for bringing the electoral votes.
 
-Approved, January 8, 1840.
+Approved, December 18, 1840.
