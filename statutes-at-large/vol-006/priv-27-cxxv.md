@@ -1,11 +1,17 @@
 ## An Act
 
-for the relief of David M. Hughes, Charles Shipman, and John Henderson.
+for the relief of Richard Sneed.
 
-August 9, 1842.
+March 3, 1843.
 
-That the Secretary of the Treasury be, and heAmount of damages committed by Indians to be ascertained and paid. hereby is, authorized and directed to make an inquiry into, and cause an estimate to be made of, the damage incurred by David N. Hughes, Charles Shipman, and John Henderson, by reason of injuries committed by a party of emigrating Creek Indians, under the command of an officer of the United States, on lands owned by them at Pass Christien, in the county of Hancock, and state of Mississippi, known as the Livingston claim, in the summer of eighteen hundred and thirty-seven; and pay the amount thereof, when ascertained, to the said David M. Hughes, Charles Shipman, and John Henderson, or their legal representatives, out of any money in the treasury not otherwise appropriated; and said Secretary shall cause said estimate to be made only for all trees taken 107 850 TWENTY-SEVENTH CONGRESS. Sess. II. Ch. 131, 132, 133, 134. 1842. by said Indians for their necessary use, at the intrinsic value of the same on the spot and at the time they were so taken, and by said Indians.
+That the Solicitor of the Treasury be, and he is hereby, authorized and required to suspend, for a reasonable time,Collection of a judgment recovered against him to be suspended. the collection of a judgment against Richard Sneed, in the circuit court of the United States for the district of North Carolina, in favor of the United States, rendered at May term, one thousand eight hundred and forty-two: Provided, That the said Richard Sneed shall execute andProviso. deliver to the Solicitor of the Treasury a bond for one thousand two hundred and thirty-nine dollars and forty-four cents, with such security as the said Solicitor shall approve: And provided, further, That theProviso. said Richard Sneed shall use all proper despatch, under the directions of the Solicitor of the Treasury, to enforce the collection of certain refunding bonds taken by the said Richard Sneed and other executors of Stephen Sneed, deceased; as also of a certain decree had in the United States circuit court for the district of North Carolina, in favor of the United States, against Nathaniel M. Sneed and Albert Sneed, to be applied, when collected, to the credit of the judgment aforesaid: Provided, That there shall be no suspension of proceedings upon said judgment, or any delay or indulgence given upon it, which would work the discharge, release, or forfeiture of any right of the United States; it being the only object of this act to give a reasonable time to the said Richard Sneed to subject to the payment of the saidProviso. judgment all the estate of his testator, Stephen Sneed, deceased, which the original judgment against him bound, for the convenience and benefit of the said Richard Sneed, without prejudice to the United States.
 
-Amount of damages committed by Indians to be ascertained and paid.
+Collection of a judgment recovered against him to be suspended.
 
-Approved, August 9, 1842.
+Proviso.
+
+Proviso.
+
+Proviso.
+
+Approved, March 3, 1843.
