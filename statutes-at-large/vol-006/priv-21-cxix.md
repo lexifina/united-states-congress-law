@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of James Barnett.
+for the relief of Christopher Bechtler.
 
-May 28, 1830.
+March 3, 1831.
 
-That the proper accounting officers of the treasuryFive years’ pay as a lieutenant allowed. be, and they are hereby, required to settle the account of James Barnett, a lieutenant of infantry in the Continental line in the revolutionary war, and to allow to him five years’ full pay for his services in said war as a lieutenant as aforesaid, it being the commutation for his half pay for life; and that it be paid out of any money in the treasury not otherwise appropriated.
+That the Secretary of State be, and he is hereby, Letters patent to issue for two machines for washing gold ores.authorized and required to issue letters patent, in the usual form, to Christopher Bechtler, for each of his two machines for the purpose of washing gold ores, upon his compliance with all the provisions of the several acts of Congress relative to the issuing of letters patent for inventions and improvements, except so far as the said acts require, on the part of aliens, a residence of two years in the United States.
 
-Five years’ pay as a lieutenant allowed.
+Letters patent to issue for two machines for washing gold ores.
 
-Approved, May 28, 1830.
+Approved, March 3, 1831.
