@@ -1,17 +1,29 @@
 ## An Act
 
-making appropriations for the purchase of books, and defraying certain expenses for the use of the Library of Congress.
+making appropriations for the payment of the revolutionary and other pensioners of the United States.
 
-March 3, 1826.
+Jan. 29, 1827.
 
 [Obsolete.]
 
-5000 dollars appropriated for the purchase of books for the library of Congress.
+Sums respectively appropriated towards the payment of revolutionary pensioners.
 
-That the sum of five thousand dollars be, and the same is hereby, appropriated out of any money in the treasury not otherwise appropriated, for the purchase of books, under the direction of the joint library committee, for the use of the library of Congress.
+That the following sums be, and they are hereby, respectively appropriated towards the military service of the year one thousand eight hundred and twenty-seven, and for the objects following; that is to say:
 
-And be it further enacted, That the sum of two hundred andPurchasing of two stoves, &c. ninety-five dollars and twenty-five cents be, and the same is hereby, appropriated out of any unappropriated money in the treasury, for defraying the expense for two stoves, and nine tons of coal, for the use of the library of Congress.
+For the pensions to the revolutionary pensioners of the United States,Revolutionary pensioners. one million two hundred and sixty thousand one hundred and eighty-five dollars;
 
-Purchasing of two stoves, &c.
+Revolutionary pensioners.
 
-Approved, March 3, 1826.
+For the invalid and half pay pensioners, three hundred and one thousandInvalid pensioners. and fifty-five dollars;
+
+Invalid pensioners.
+
+For pensions to the widows and orphans, twelve thousand dollars.Widows and orphans.
+
+Widows and orphans.
+
+And be it further enacted, That the said sums, respectively, shall be paid out of any money in the treasury not otherwise appropriated.Sums appropriated to be paid from the treasury.
+
+Sums appropriated to be paid from the treasury.
+
+Approved, January 29, 1827.
