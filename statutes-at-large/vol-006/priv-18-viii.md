@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Loudon Case.
+authorizing the issuing of letters patent to Adolphus G. Trott.
 
-Jan. 7, 1824.
+Feb. 5, 1825.
 
-That there be paid to Loudon Case, or his legal representative, out of any money in the treasury, not otherwise appropriated,Payment to him or his legal representative for oxen impressed. the sum of ninety-two dollars, the value of a yoke of oxen, impressed into the service of the United States, in the fall of the year one thousand eight hundred and thirteen.
+Letters patent to be issued to him for invention of a new dye.
 
-Payment to him or his legal representative for oxen impressed.
+That the Secretary of State be, and he is hereby, authorized and required to issue letters patent, in the usual form, to Adolphus G. Trott, for his invention of a new and useful dye for the coloring of cloths, upon his complying with all the provisions of the several acts of Congress relative to the issuing of letters patent for inventions and improvements, except so far as the said acts require, on the part of aliens, a residence of two years.
 
-Approved, January 7, 1824.
+Approved, February 5, 1825.
