@@ -1,11 +1,11 @@
 ## An Act
 
-to authorize William Delesdernier to draw the arrearages of pension due the late Lewis F. Delesdernier at the time of his death.
+for the relief of the legal representatives of Dunscomb Bradford, deceased.
 
-July 7, 1838.
+March 3, 1839.
 
-That the Commissioner of Pensions be, and he is hereby,Authorized to draw arrears of pension due L. F. Delesdernier. authorized to cause to be paid over to William Delesdernier, of Calais, in the county of Washington, in the state of Maine, as the late guardian of Lewis F. Delesdernier, late of said Calais, deceased, the amount which was due him, the said Lewis F. Delesdernier, at the time of his death, any law to the contrary notwithstanding.
+That the proper officers of the treasury be, andAllowed the salary of a consul and agent of claims, &c. they are hereby, required to allow and pay to the legal representatives of said Bradford, out of any money in the treasury not otherwise appropriated, the salary of consul and agent of claims of the United States at Paris, from the ninth of August, eighteen hundred and thirty-three, to the twenty-third of September, eighteen hundred and thirty-three, at the rate per annum established by law.
 
-Authorized to draw arrears of pension due L. F. Delesdernier.
+Allowed the salary of a consul and agent of claims, &c.
 
-Approved, July 7, 1838.
+Approved, March 3, 1839.
