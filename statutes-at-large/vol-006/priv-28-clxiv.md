@@ -1,15 +1,19 @@
 ## An Act
 
-authorizing the Secretary of the Treasury to refund to David Walkinson and Company a part of the duties imposed on à certain quantity of tin and iron imported by them into the port of Sew York.
+for the relief of Mary M. Telfair.
 
-March 3, 1843.
+June 17, 1844.
 
-That the Secretary of the Treasury be, and hePart of the duties on certain tin and iron to be refunded. hereby is, authorized and required to refund to David Watkinson and Company, merchants, who imported into the port of New York, between the eighteenth day of July, one thousand eight hundred and thirty-one, and the twentieth day of November, one thousand eight hundred and thirty-two, a certain quantity of tin in plates, and a certain quantity of iron in bars and bolts, and iron in sheets, hoops, and brasiers’ rods, which tin and iron were shipped by the same importers to the city of Hartford, in their original packages, where the importers reside, and where it was intended to use the said goods, the sum of nine hundred and six dollars and fifty cents, out of any money in the treasury not otherwise appropriated, being the difference between the duties on said importations under the act of fourteenth July, eighteen hundred and1832. ch. 227.Proviso. thirty-two, and the existing duties prior to the passage of said act: Provided, That due proof be given, to the satisfaction of the Secretary of the Treasury, of the compliance, in good faith, on the part of the importers, with all the requisites of the law, as they would have applied if the goods had been placed under the custody of the proper officer of the customs at New York.
+That warrants for the bounty lands due to Tobias Briggs and Isaac Curtis, privates in the Rhode Island line, for revolutionaryCertain bounty land warrants to be given to her. services, shall be made out by the proper officers, and delivered to Mrs. Mary M. Telfair, the only heir and legal representative of Israel Pearce, deceased, who appears to have purchased the right to said bounty lands of the said Briggs and Curtis: Provided, That before saidProviso. warrants shall be delivered to said Mrs. Telfair, she shall execute her own bond to the United States, with good and sufficient security, in such sum as the Secretary of War shall require, to indemnify the said United States against the claim of any other person or persons to said lands.
 
-Part of the duties on certain tin and iron to be refunded.
-
-1832. ch. 227.
+Certain bounty land warrants to be given to her.
 
 Proviso.
 
-Approved, March 3, 1843.
+And be it further enacted, That the Secretary of the TreasuryScrip to be paid to her. shall cause to be paid to said Mrs. Telfair any moneys which may be due to Scipio Brown, a private in the Rhode Island line of the revolutionary army, upon the certificate issued to him for his revolutionary services, which certificate is alleged to have been purchased by, and assigned to said Israel Pearce, the father of said Mrs. Telfair: Provided,Proviso. That before such payment shall be made, the said Mrs. Telfair shall execute her bond, with good and sufficient security, to be approved by said Secretary of the Treasury in double the amount of the sum to be so paid to her, to indemnify the United States against the claim of said Scipio Brown, his executors, administrators or assigns, to the money due on said certificate.
+
+Scrip to be paid to her.
+
+Proviso.
+
+Approved, June 17, 1844.
