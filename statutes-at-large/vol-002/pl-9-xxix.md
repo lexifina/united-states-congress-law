@@ -1,65 +1,197 @@
 ## An Act
 
-to prohibit the importation of certain goods, wares and merchandise.
+making appropriations for the support of Government during the year one thousand eight hundred and seven.
 
-April 18, 1806.
+March 3, 1807.
 
-Act of March 1, 1809, ch. 24.
+[Obsolete.]
 
-Act of June 28, 1809, ch. 9.
+That for the expenditure Objects of appropriation.of the civil list, in the present year, including the contingent expenses of the several departments and officers; for the compensation of the several loan officers and their clerks, and for books and stationery for the same; for the payment of annuities and grants; for the support of the mint establishment; for the expenses of intercourse with foreign nations; for the support of lighthouses, beacons, buoys, and public piers; for the defraying the expenses of surveying the public lands, and for satisfying certain miscellaneous claims; the following sums be, and the same hereby are respectively appropriated, that is to say:
 
-Importation of certain articles from G. Britain and its dependencies interdicted.
+Objects of appropriation.
 
-That from and after the fifteenth day of November next, it shall not be lawful to import into the United States, or the territories thereof, from any port or place situated in Great Britain or Ireland, or in any of the colonies or dependencies of Great Britain, any goods, wares or merchandise, of the following description, that is to say:
+Specific appropriations.
 
-All articles of which leather is the material of chief value.Articles prohibited.
+For compensation granted by law to the members of the Senate and House of Representatives, their officers and attendants, estimated for a session of four months and a half continuance, two hundred and one thousand four hundred and twenty-five dollars.
 
-Articles prohibited.
+For the expense of firewood, stationery, printing, and all other contingent expenses of the two houses of Congress, twenty-four thousand two hundred dollars.
 
-All articles of which silk is the material of chief value.
+For all contingent expenses of the library, and librarian’s allowance for the year one thousand eight hundred and seven, eight hundred dollars.
 
-All articles of which hemp or flax is the material of chief value.
+For compensation to the President and Vice President of the United States, thirty thousand dollars.
 
-All articles of which tin or brass is the material of chief value, tin in sheets excepted; woollen cloths whose invoice prices shall exceed five shillings sterling per square yard; woollen hosiery of all kinds; window glass, and all other manufactures of glass; silver and plated wares; paper of every description; nails and spikes; hats; clothing ready made; millinery of all kinds; playing cards; beer, ale and porter; and pictures and prints.
+For compensation to the Secretary of State, clerks and persons employed in that department, thirteen thousand dollars.
 
-Nor shall it be lawful to import into the United States, or the territories Being of the produce or manufacture of G. Britain, &c. Proviso as to goods imported from beyond the Cape of Good Hope. thereof, from any foreign port or place whatever, any of the above-mentioned goods, wares or merchandise, being of the growth, produce or manufacture of Great Britain or Ireland, or any of the colonies or dependencies of Great Britain: Provided however, that no articles which shall within fifteen months after the passing of this act, be imported from any place beyond the Cape of Good Hope, on board any vessel cleared out before the passing of this act, from any port within the United States or the territories thereof, for the said Cape of Good Hope, or any place beyond the same, shall be subject to the prohibition aforesaid.
+For the incidental and contingent expenses of the said department, four thousand two hundred dollars.
 
-Being of the produce or manufacture of G. Britain, &c.
+For printing and distributing copies of the laws of the second session of the ninth Congress, and printing the laws in newspapers, eight thou sand two hundred and fifty dollars.
 
-Proviso as to goods imported from beyond the Cape of Good Hope.
+For special messengers charged with despatches, two thousand dollars.433NINTH CONGRESS. Sess. II. Ch. 29. 1807.
 
-And be it further enacted, That whenever any article or Prohibited articles if imported into the U. States contrary to this act, to be forfeited, together with all other goods imported in the vessel, and belonging to the same owner. articles, the importation of which is prohibited by this act, shall, after the said fifteenth day of November next, be imported into the United States, or the territories thereof, contrary to the true intent and meaning of this act, or shall, after the said fifteenth day of November next, be put on board any ship or vessel, boat, raft or carriage, with intention of importing the same into the United States, or the territories thereof, all such articles, as well as all other articles on board the same ship or vessel, boat, raft or carriage, belonging to the owner of such prohibited articles, shall be forfeited, and the owner thereof shall moreover forfeit and pay treble the value of such articles.
+For compensation to the Secretary of the Treasury, clerks and persons Specific appropriations.employed in his office, sixteen thousand seven hundred dollars.
 
-Prohibited articles if imported into the U. States contrary to this act, to be forfeited, together with all other goods imported in the vessel, and belonging to the same owner.
+Specific appropriations.
 
-And be it further enacted, That if any article or articles, The ship or vessel in which such prohibited articles shall be imported or shipped with the knowledge of the owner, to be also forfeited; and treble the value of the goods to be likewise recovered. the importation of which is prohibited by this act, shall, after the said fifteenth day of November next, be put on board any ship or vessel, boat, raft or carriage, with intention to import the same into the United States, or the territories thereof, contrary to the true intent and meaning of this act, and with the knowledge of the owner or master of such ship or vessel, boat, raft or carriage, such ship or vessel, boat, raft or carriage, 380 shall be forfeited, and the owner and master thereof shall moreover each forfeit and pay treble the value of such articles.
+For the expense of translating foreign languages, allowance to the person employed in receiving and transmitting passports and sea letters, stationery and printing, one thousand dollars.
 
-The ship or vessel in which such prohibited articles shall be imported or shipped with the knowledge of the owner, to be also forfeited; and treble the value of the goods to be likewise recovered.
+For compensation to the comptroller of the treasury, clerks and per sons employed in his office, twelve thousand nine hundred and seventy-seven dollars.
 
-And be it further enacted, That if any article or articles, the importation of which is prohibited by this act, and which shall nevertheless The like penalties as are usual to be incurred in case of the omission of the interdicted goods in the permits or manifests of vessels arriving in the U. States. be on board any ship or vessel, boat, raft or carriage, arriving after the said fifteenth day of November next, in the United States, or the territories thereof, shall be omitted in the manifest, report or entry of the master, or the person having the charge or command of such ship or vessel, boat, raft or carriage, or shall be omitted in the entry of the goods owned by the owner, or consigned to the consignee of such articles, or shall be imported, or landed, or attempted to be imported or landed, without a permit, the same penalties, fines and forfeitures shall be incurred, and may be recovered, as in the case of similar omission or omissions, landing, importation, or attempt to land or import, in relation to articles liable to duties on their importation into the United States.
+For expense of stationery, printing, and incidental and contingent expenses of the comptroller’s office, eight hundred dollars.
 
-The like penalties as are usual to be incurred in case of the omission of the interdicted goods in the permits or manifests of vessels arriving in the U. States.
+For compensation to the auditor of the treasury, the clerks and per sons in his office, twelve thousand two hundred dollars.
 
-And be it further enacted, That every collector, naval officer, Powers of search now confided to the custom-house officers in other cases extended to them in those under this act. surveyor, or other officer of the customs, shall have the like power and authority to seize goods, wares and merchandise imported contrary to the intent and meaning of this act, to keep the same in custody until it shall have been ascertained whether the same have been forfeited, or not, and to enter any ship or vessel, dwelling-house, store, building or other place, for the purpose of searching for and seizing any such goods, wares and merchandise, which he or they now have by law, in relation to goods, wares and merchandise subject to duty; and if any person or Penalties upon persons buying goods prohibited by this act. persons shall conceal or buy any goods, wares or merchandise, knowing them to be liable to seizure by this act, such person or persons shall, on conviction thereof, forfeit and pay a sum double the amount or value of the goods, wares and merchandise so concealed or purchased.
+For expense of stationery, printing, and incidental and contingent expenses in the office of the auditor of the treasury, five hundred dollars.
 
-Powers of search now confided to the custom-house officers in other cases extended to them in those under this act.
+For compensation to the treasurer, clerks and persons employed in his office, six thousand two hundred and twenty-seven dollars and forty-five cents.
 
-Penalties upon persons buying goods prohibited by this act.
+For expense of stationery, printing, and incidental and contingent expenses in the treasurer’s office, three hundred dollars.
 
-And be it further enacted, That the following additions shall Addition to custom-house oath of the captains or masters of vessels. be inserted to the oath or affirmation taken by the masters or persons having the charge or command of any ship or vessel arriving at any port of the United States, or the territories thereof, after the said fifteenth day of November next, viz: “I further swear (or affirm) that there are not to the best of my knowledge and belief on board (insert the denomination and name of the vessel) any goods, wares or merchandise, the importation of which into the United States, or the territories thereof, is prohibited by law. And I do further swear (or affirm) that if I shall hereafter discover or know of any such goods, wares or merchandise on board the said vessel, or which shall have been imported in the same, I will immediately, and without delay, make due report thereof to the collector of the port of this district.”
+For compensation to the register of the treasury, clerks and persons employed in his office, sixteen thousand and fifty-two dollars and two cents.
 
-Addition to custom-house oath of the captains or masters of vessels.
+For expense of stationery and printing in the register's office, (including books for the public stock and for the arrangement of the marine papers,) two thousand eight hundred dollars.
 
-And be it further enacted, That the following addition be Addition to the oath of importers, &c. inserted after the said fifteenth day of November next, to the oath or affirmation taken by importers, consignees or agents, at the time of entering goods imported into the United States, or the territories thereof, viz. “I also swear (or affirm) that there are not to the best of my knowledge and belief amongst the said goods, wares and merchandise imported or consigned as aforesaid, any goods, wares or merchandise, the importation of which into the United States, or the territories thereof, is prohibited by law. And I do further swear (or affirm) that if I shall hereafter discover any such goods, wares or merchandise, amongst the said goods, wares and merchandise, imported or consigned as aforesaid, I will immediately, and without delay, report the same to the collector of this district.”
+For purchasing books, maps and charts, for the use of the treasury department, four hundred dollars.
 
-Addition to the oath of importers, &c.
+For compensation to the secretary of the commissioners of the sinking fund, two hundred and fifty dollars.
 
-And be it further enacted, That all penalties and forfeitures Penalties and forfeitures how to be sued for and recovered. 1799, ch. 22. arising under this act may be sued for and recovered, and shall be distributed and accounted for in the manner prescribed by the act, intituled “An act to regulate the collection of duties on imports and tonnage,” 381NINTH CONGRESS. Sess. I. Ch. 30, 31. 1806. and such penalties and forfeitures may be examined, mitigated or remitted in like manner, and under the like conditions, regulations and restrictions as are prescribed, authorized and directed by the act, intituled “An act to provide for mitigating or remitting the forfeitures, 1797, ch. 13. penalties and disabilities accruing in certain cases therein mentioned.”
+For fuel and other contingent expenses of the treasury department, four thousand dollars.
 
-Penalties and forfeitures how to be sued for and recovered.
+For defraying the expenses incident to the stating and printing of the public accounts for the year one thousand eight hundred and seven, one thousand two hundred dollars.
 
-1799, ch. 22.
+For compensation to a superintendent employed to secure the buildings and records of the treasury, during the year one thousand eight hundred and seven, including the expense of two watchmen, and for the repair of two fire engines, buckets, lanterns, and other incidental expenses, one thousand one hundred dollars.
 
-1797, ch. 13.
+For compensation to the Secretary of War, clerks and persons employed in his office, eleven thousand two hundred and fifty dollars.
 
-Approved, April 18, 1806.
+For the expense of fuel, stationery, printing, and other contingent expenses of the office of the Secretary of War, one thousand dollars.
+
+For compensation to the accountant of the war department, clerks and persons employed in his office, ten thousand nine hundred and ten dollars.
+
+For contingent expenses in the office of the accountant of the war department, one thousand dollars.
+
+For compensation to clerks employed in the paymaster’s office, one thousand eight hundred dollars.
+
+For fuel in the said office, ninety dollars.
+
+For compensation to the purveyor of public supplies, clerks and per sons employed in his office, and for expense of stationery, store rent, and fuel for the said office, four thousand six hundred dollars.
+
+For compensation to the Secretary of the Navy, clerks and persons employed in his office, nine thousand eight hundred and ten dollars.
+
+For expense of fuel, stationery, printing, and other contingent expenses in the office of the Secretary of the Navy, two thousand dollars.434 NINTH CONGRESS. Sess. II. Ch. 29. 1807. Specific appropriations.
+
+Specific appropriations.
+
+For compensation to the accountant of the navy, clerks and persons employed in his office, ten thousand four hundred and ten dollars.
+
+For contingent expenses in the office of the accountant of the navy, five hundred dollars.
+
+For compensation to the Postmaster-General, to the assistant Postmaster-General, and clerks and persons employed in the Postmaster-General’s office, fourteen thousand four hundred and fifty dollars.
+
+For expense of fuel, candles, house rent for the messenger, stationery, chests, &c. exclusive of expenses for prosecution, portmanteaus, mail locks, and other expenses incident to the department, these being paid for by the Postmaster-General, out of the funds of the office, two thou- sand five hundred dollars.
+
+For compensation to the several loan officers, thirteen thousand two hundred and fifty dollars.
+
+For compensation to the clerks of the several commissioners of loans, and for an allowance to certain loan officers, in lieu of clerk hire, and to defray the authorized expenses of the several loan offices, fifteen thousand dollars.
+
+For compensation to the surveyor-general, and for that of the clerks employed by him, three thousand two hundred dollars.
+
+For compensation to the surveyor of the lands south of the state of Tennessee, clerks employed in his office, stationery and other contingencies, three thousand two hundred dollars.
+
+For compensation to the officers of the mint:
+
+The director, two thousand dollars.
+
+The treasurer, one thousand two hundred dollars.
+
+The assayer, one thousand five hundred dollars.
+
+The chief coiner, one thousand five hundred dollars.
+
+The melter and refiner, one thousand five hundred dollars.
+
+The engraver, one thousand two hundred dollars.
+
+One clerk at seven hundred dollars.
+
+And two clerks at five hundred dollars.
+
+For the wages of persons employed in the different branches of melting, coining, carpenter’s, millwright’s, and smith’s work, including the sum of one thousand dollars per annum, allowed to an assistant coiner and die forger, who also oversees the execution of the iron work, seven thousand two, hundred and seventy-eight dollars.
+
+For the repairs of furnaces, costs of rollers and screws, timber, bar iron, lead, steel, potash, and for all other contingencies of the mint, two thousand six hundred and fifty dollars.
+
+For compensation to the governor, judges, and secretary of the territory of Orleans, thirteen thousand dollars.
+
+For incidental and contingent expenses of the executive officers of the said territory, and for express hire, and compensation of an Indian interpreter, two thousand eight hundred and fifty dollars.
+
+For compensation to the governor, judges, and secretary of the Mississippi territory, five thousand nine hundred and fifty dollars.
+
+For expense of stationery, office rent, and other contingent expenses in said territory, three hundred and fifty dollars.
+
+For compensation to the governor, judges, and secretary of the Indiana territory, five thousand one hundred and fifty dollars.
+
+For expenses of stationery, office rent, and other contingent expenses of the said territory, three hundred and fifty dollars.
+
+For compensation to the governor, judges, and secretary of the Michigan territory, five thousand one hundred and fifty dollars.
+
+For expense of stationery, office rent, and other contingent expenses of the said territory, three hundred and fifty dollars.
+
+For compensation to the governor, judges, and secretary of the Louisiana territory, five thousand one hundred and fifty dollars.435
+
+For expense of stationery, office rent, and other contingent expenses Specific appropriations.of the said territory, three hundred and fifty dollars.
+
+Specific appropriations.
+
+For the discharge of such demands against the United States, on account of the civil department, not otherwise provided for, as shall have been admitted in a due course of settlement at the treasury, two thousand dollars.
+
+For additional compensation to the clerks of the several departments of state, treasury, war, and navy, and of the general post-office, not exceeding, for each department respectively, fifteen per centum, in addition to the sums allowed by the act, intituled “An act to regulate and fix the 1806, ch. 41.compensation of clerks, and to authorize the laying out certain public roads; and for other purposes,” thirteen thousand two hundred and sixty-nine dollars.
+
+1806, ch. 41.
+
+For compensation granted bylaw to the chief justice, associate judges, and district judges of the United States, including the chief justice, and two associate judges of the district of Columbia; to the attorney-general, and to the judge of the district of Orleans, fifty-nine thousand four hundred dollars.
+
+For the like compensation granted to the several district attorneys of the United States, three thousand four hundred dollars.
+
+For compensation to the marshals of the districts of Maine, New Hampshire, Vermont, Kentucky, Ohio, East and West Tennessee, and Orleans, one thousand six hundred dollars.
+
+For defraying the expenses of the supreme, circuit, and district courts of the United States, including the district of Columbia, and of jurors and witnesses, in aid of the funds arising from fines, forfeitures, and penalties, and likewise for defraying the expenses of prosecution for of fences against the United States, and for safe keeping of prisoners, forty thousand dollars.
+
+For the payment of sundry pensions granted by the late government, eight hundred and sixty dollars.
+
+For the payment of the annual allowance to the invalid pensioners of the United States, from the fifth of March, one thousand eight hundred and seven, to the fourth of March one thousand eight hundred and eight, ninety-eight thousand dollars.
+
+For the maintenance and support of lighthouses, beacons, buoys, and public piers, and stakeage of channels, bars, and shoals, and certain contingent expenses, eighty-three thousand nine hundred and sixty-one dollars and eight cents.
+
+For erecting a lighthouse on St. Simon’s island, in Georgia, the former appropriation of seven thousand dollars for that object having been carried to the surplus fund, nineteen thousand dollars.
+
+For erecting lighthouses at the mouth of the Mississippi river, and at or near the pitch of Cape Look-out, in North Carolina, in addition to the sums heretofore appropriated by law for those objects, the balance of a former appropriation for those objects, of twenty-four thousand six hundred and twenty-five dollars and ninety-six cents, having been carried to the surplus fund, fifty-five thousand dollars.
+
+For erecting a lighthouse on Whitehead, at the entrance of Penobscot bay, the former appropriation for that object having been carried to the surplus fund, two thousand two hundred and five dollars and eighty cents.
+
+For the erection of beacons in the harbor of New York, in addition to the sums heretofore appropriated, one thousand two hundred dollars.
+
+For defraying the expenses incurred in surveying the coast of North Carolina, between Cape Hatteras and Cape Fear, in addition to the sum heretofore appropriated for that object, one thousand three hundred dollars.
+
+For compensating the commissioners in the aforesaid service for the loss of their effects incident to the service, on board the revenue cutters 436 NINTH CONGRESS. Sess. II. Ch. 30. 1807.Specific appropriations.wrecked at Ocracock; the amount of which loss the accounting officers of the treasury are hereby authorized to liquidate and allow upon satisfactory proof being exhibited to them of such loss, one thousand six hundred dollars.
+
+Specific appropriations.
+
+For carrying on the surveys of public lands in the state of Ohio, and in the several territories, seventy-three thousand one hundred and eighty dollars.
+
+For expenses of intercourse with foreign nations, thirty-three thousand and fifty dollars.
+
+For contingent expenses of intercourse with foreign nations, twenty thousand dollars.
+
+For expenses of intercourse with the Barbary powers, fifty thousand dollars.
+
+For contingent expenses of intercourse with the Barbary powers, fifty thousand dollars.
+
+For the relief and protection of distressed American seamen, five thousand dollars.
+
+For the salaries of the agents at London, Paris, and Madrid, for prosecuting claims in relation to captures, six thousand dollars.
+
+For the discharge of such miscellaneous claims against the United States, not otherwise provided for, as shall have been admitted in due course of settlement at the treasury, and which are of a nature, according to the usage thereof, to require payment in specie, four thousand dollars.
+
+And be it further enacted, That the several appropriations heretofore made, shall be paid and discharged out of the fund of six hundred thousand dollars, reserved by an act making provision for the 1790, ch. 34.debt of the United States, and out of any monies in the treasury, not otherwise appropriated.
+
+1790, ch. 34.
+
+Approved, March 3, 1807.
