@@ -1,13 +1,11 @@
 ## An Act
 
-for the Relief of John Potts, chief Cleric of the War Department.
+to restore Absalom Kirby as second assistant Engineer in the Navy.
 
-June 1, 1872.
+March 3, 1873.
 
-That the sum of two thousand Payment to John Potts for services as disbursing clerk.dollars be paid to John Potts, chief clerk of the War Department, for services as disbursing clerk, at the rate of two hundred dollars per annum, from the fifteenth of February, eighteen hundred and sixty-one, out of any money in the treasury not otherwise appropriated : Provided, That it shall be lawful hereafter to pay for such services, at such rate, whetherSuch services to be paid for hereafter, whether, &c. such clerk shall have been appointed from class four, or from a higher grade, atty existing law to the contrary notwithstanding.
+Absalom Kirby may be replaced as second assistant engineer.
 
-Payment to John Potts for services as disbursing clerk.
+That the President of the United States be, and he is hereby, authorized, by and with the advice and consent of the Senate, to restore Absalom Kirby to his original position on the active list as a second assistant engineer in the navy of the United States.
 
-Such services to be paid for hereafter, whether, &c.
-
-Approved, May 31, 1872.
+Approved, March 3, 1873.
