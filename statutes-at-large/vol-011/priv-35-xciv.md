@@ -1,11 +1,15 @@
 ## An Act
 
-for the Relief of Thomas Phenix, Jr.
+for the Relief of Edward Ingersoll.
 
-June 5, 1858.
+March 3, 1859.
 
-That the Secretary of War be, and he is hereby, authorized to pay to Thomas Phenix, jr., during the Thomas Phenix, jr. to be paid $3 a day for services.time he was acting as paymaster’s clerk in the employment of D. Randall, deputy paymaster-general, the sum of three dollars a day; but from this compensation is to be deducted the salary of five hundred dollars per annum, already received by him.
+That the Secretary of War $335.75 to be paid Edward Ingersoll.be, and he is hereby, authorized and directed to pay to Edward Ingersoll, military storekeeper at Springfield, Massachusetts, the sum of three hundred and thirty-five dollars and seventy-five cents, being the amount of a judgment with cost against him for the hire of carriages used by the board 1853, ch. 98. Vol. x. p. 217.of commissioners (appointed under the act of third March, eighteen hundred and fifty-three) while in the discharge of their duties at said Springfield armory.
 
-Thomas Phenix, jr. to be paid $3 a day for services.
+$335.75 to be paid Edward Ingersoll.
 
-Approved, June 5, 1858.
+1853, ch. 98.
+
+Vol. x. p. 217.
+
+Approved, March 3, 1859.
