@@ -1,13 +1,11 @@
 ## An Act
 
-for the Relief of Charles L. Dell.
+for the Relief of James Glynn and others.
 
-June 13, 1848.
+Feb. 22, 1849.
 
-The claim of Charles L. Dell, for military services in the Seminole war, to be settled.
+Lieut. James Glynn to be allowed and paid for making certain surveys, and preparing charts of the same, the same allowance which has been paid to other officers for similar services.
 
-That the proper accounting officers of the treasury, under the direction of the Secretary of War, settle the claim of Charles L. Dell, of Florida, for military services performed during the Seminole war, between the twenty-third of May and the twenty-ninth of November, eighteen hundred and forty, making to him such compensation for pay and allowances as shall Amount found due to be paid him.appear to be just; and that the amount which shall be so ascertained to be due, to be paid to him, notwithstanding the want of a muster roll bearing his name, and that the same shall be paid out of any money in the treasury not otherwise appropriated.
+That the Secretary of the Treasury be authorized and required to pay, out of any money in the treasury not otherwise appropriated, to Lieutenant James Glynn, of the United States navy, and other officers acting under his command in the surveys and preparing charts of Beaufort and Wilmington, or Cape Fear River, in North Carolina, and also Sapelo harbor and river, and Doboy, in Georgia, and preparing charts of the same, the same allowance which has been paid to other officers while engaged in surveying the coast of the United States.
 
-Amount found due to be paid him.
-
-Approved, June 13, 1848.
+Approved, February 22, 1849.
