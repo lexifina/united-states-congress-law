@@ -1,61 +1,25 @@
 ## An Act
 
-giving effect to the laws of the United States within the state of Vermont.
+providing compensations for the officers of the Judicial Courts of the United States, and for Jurors and Witnesses, and for other purposes.
 
-March 2, 1791.
+March 3, 1791.
 
-Be it enacted by the Senate and House of RepresentativesLaws of the U. States extended to Vermont. of the United States of America in Congress assembled, That from and after the third day of March next, all the laws of the United States, which are not locally inapplicable, ought to have, and shall have, the same force and effect within the state of Vermont, as elsewhere within the United States.
+Compensations to officers of the judicial court,
 
-Laws of the U. States extended to Vermont.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That there be allowed to the several officers following in addition to the fees (except Repealed 1792, ch. 36, sec. 8.mileage to the marshals) to which they are otherwise by law intitled, and also to jurors and witnesses, in the courts of the United States, the following respective compensations, that is to say: To the attorney of the United States for the district, for his expenses and time in travelling from the place of his abode to any court of the United States, on which FIRST CONGRESS. Sess. III. Ch. 22. 1791.217his attendance shall be requisite, at the rate of ten cents per mile going, and the same allowance for returning; to the clerk of the district court, for attending in the district or circuit court, five dollars per day, and the like compensation for travelling, as is above allowed to the attorney for the district; to the clerk of the supreme court for attending in court, eight dollars per day; to the marshal of the district, for attending the supreme, circuit or district courts, five dollars per day; for summoning a grand jury, three dollars, and for summoning a petit jury, two dollars, and for serving and returning a writ, five cents per mile for his necessary travel; to the grand and petit jurors, each fifty cents per day for attending in court, and for travelling, at the rate of fifty cents for every ten miles from their respective places of abode, to the place where the court is held, and the like allowance for returning; to witnesses summoned on the part of the United States, or in behalf of any prisoner to be tried for any capital offence in any of the courts thereof, the same compensation as is above allowed to grand and petit jurors. That the several officers above specified shall be deemed to have been entitled to the above respective compensations, from the time of their respective appointments; and that the grand and petit jurors and witnesses, who have heretofore attended, shall also be deemed entitled to the above compensation, in like manner as those who shall hereafter attend. That there shall also be paid to the marshal, the amount of the expense for fuel, candles, and other reasonable contingencies for holding a court, as hath accrued or shall accrue; and the compensations to the grand and petit jurors and witnesses shall be included in the account of, and paid to the marshal, to the use of, and be by him accordingly paid over to the several persons entitled to the same; and the accounts of the severalto he paid at the treasury on certificate of judge, and sum arising from fines, &c. appropriated for payment of them. officers for the compensations aforesaid (except mileage to the marshal, for the service of writs in civil causes) having been previously examined and certified by the judge of the district, shall be passed in the usual manner at, and the amount thereof paid out of the treasury of the United States. And a sum arising from the fines and forfeitures to the United States, and equal to the amount thereof, is hereby appropriated for the payment of the above accounts.
 
-And to the end that the act, intituled “An act to establish the judicial1789, ch. 20. courts of the United States,” may be duly administered within the said state of Vermont,
+Repealed 1792, ch. 36, sec. 8.
 
-1789, ch. 20.
+to he paid at the treasury on certificate of judge, and sum arising from fines, &c. appropriated for payment of them.
 
-Be it further enacted, That the said state shall be oneVermont to be a district and have a district court and judge. district, to be denominated Vermont District; and there shall be a district court therein, to consist of one judge, who shall reside within the said district, and be called a district judge, and shall hold annually fourNumber and time of sessions, Repealed 1802. ch. 31. and where held. sessions; the first to commence on the first Monday in May next, and the three other sessions progressively on the like Monday of every third calendar month afterwards. The said district court shall be held alternately at the towns of Rutland and Windsor, beginning at the first.1799, ch. 21.
+And be it further enacted, That instead of the provisions inAltering the session of circuit courts in eastern circuit. that respect heretofore made, the first session of the circuit courts in the eastern circuit, after the passing of this act, shall commence at the times following, that is to say: In New York district, on the fifth, and in Connecticut district, on the twenty-fifth days of April next; in Massachusetts district, on the twelfth, and in New Hampshire district on the twenty-fourth days of May next; and in Rhode Island district, on the seventh day of June next; and the subsequent sessions in the respective districts, on the like days of every sixth calendar month thereafter, except when any of those days shall happen on a Sunday, and then the sessions shall commence on the next day following. And the sessions of the said circuit court shall be held in New Hampshire district, at Portsmouth and Exeter, alternately, beginning at the first: In Massachusetts district, at Boston; in Rhode Island district, at Newport and Providence, alternately, beginning at the first; in Connecticut district, at Hartford and New Haven, alternately, beginning at the last; and in New York district, at the city of New York only.
 
-Vermont to be a district and have a district court and judge.
+Altering the session of circuit courts in eastern circuit.
 
-Number and time of sessions, Repealed 1802. ch. 31. and where held.
+And be it further enacted, That from and after the passingAltering sessions of circuit court in Virginia. of this act, instead of the provisions in the act for that purpose, the sessions of the circuit court for the district of Virginia, shall be holden in the city of Richmond only.
 
-1799, ch. 21.
+Altering sessions of circuit court in Virginia.
 
-And be it further enacted, That the said district shall be,Annexed to the eastern circuit, and have a circuit court; and the same hereby is annexed to the eastern circuit. And there shall be held annually in the said district one circuit court; the first session shall commence on the seventeenth day of June next, and the subsequent sessions on the like day of June afterwards, except when any of the said days shall happen on a Sunday, and then the session shall commence on the day following; and the said sessions of the said circuit1796, ch. 34. where held. courts shall be held at the town of Bennington.
+And be it further enacted, That this act shall continue in force until the end of the next session of Congress, and no longer.
 
-Annexed to the eastern circuit, and have a circuit court;
-
-1796, ch. 34. where held.
-
-And be it further enacted, That there shall be allowed to theCompensation to the judge. judge of the said district court the yearly compensation of eight hundred dollars, to commence from the time of his appointment, and to be paid quarter yearly at the treasury of the United States.
-
-Compensation to the judge.
-
-And be it further enacted, That all the regulations, provisions,An enumeration of the inhabitants to be made. directions, authorities, penalties, and other matters whatsoever, (except as herein afterwards is expressly provided) contained and expressed in and by the act, intituled “An act providing for the enumeration of the1790, ch. 2. inhabitants of the United States,” shall have the same force and effect within the said state of Vermont, as if the same were, in relation thereto, repeated and re-enacted in and by this present act.
-
-An enumeration of the inhabitants to be made.
-
-1790, ch. 2.
-
-Enumeration of inhabitants, when to commence.
-
-And be it further enacted, That the enumeration of the inhabitants of the said state shall commence on the first Monday of April next, and shall close within five calendar months thereafter.
-
-Compensation to the marshal therefor.
-
-And be it further enacted, That the marshal of the district of Vermont shall receive in full compensation for all the duties and services confided to, and enjoined upon him in and by this act in taking the enumeration aforesaid, two hundred dollars.
-
-Duties on articles imported within said state how to be collected.And that the act intituled “An act to provide more effectually for the collection of the duties imposed by law on goods, wares and merchandise imported into the United States, and on the tonnage of ships and vessels,” may be carried into effect in the said state of Vermont:
-
-Duties on articles imported within said state how to be collected.
-
-1790, ch. 35.
-
-Be it further enacted, That for the due collection of the said duties, there shall be in the said state of Vermont one district; Port of entry and delivery.and a collector shall be appointed, to reside at Allburgh on Lake Champlain, which shall be the only port of entry or delivery within the said district, of any goods, wares or merchandise, not the growth or manufacture of the United States.
-
-Port of entry and delivery.
-
-1790, ch. 35, sec. 70.Provided nevertheless, That the exception contained in the sixty-ninth section of the act last above mentioned, relative to the district of Louisville, shall be and is hereby extended to the said port of Allburgh.
-
-1790, ch. 35, sec. 70.
-
-Approved, March 2, 1791.
+Approved, March 3, 1791.
