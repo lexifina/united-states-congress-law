@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of William B. Edwards.
+to Repeal an Act for the Relief of the Legal Representatives of Samuel Prioleau, deceased.
 
-April 20, 1854.
+Jan. 31, 1855.
 
-That the Secretary of the Interior William B. Edwards placed on pension roll at $8 per month, from January 1, 1860, during his life.be, and he is hereby, required to place the name of William B. Edwards on the pension roll, at the rate of eight dollars per month, to commence on the first of January, eighteen hundred and fifty, and continue during his natural life.
+That the act entitled “AnAct of 1854, ch. 123, for relief of representatives of S. Prioleau, repealed. act for the relief of the legal representatives of Samuel Prioleau, deceased,” approved July twenty-seventh, eighteen hundred and fifty-four, be, and the same is hereby repealed.
 
-William B. Edwards placed on pension roll at $8 per month, from January 1, 1860, during his life.
+Act of 1854, ch. 123, for relief of representatives of S. Prioleau, repealed.
 
-Approved, April 20, 1854.
+Approved, January 31, 1855.
