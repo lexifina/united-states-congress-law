@@ -1,11 +1,15 @@
-## Resolution,
+## An Act
 
-expressive of the sense of Congress relative to the victory of the Peacock over the Epervier.
+further extending the time for locating Virginia military land warrants, and for returning the surveys thereon to the general land office.(b)(b) See notes of acts relating to the sale of public lands north-west of the river Ohio, vol. i. 464
 
-Resolved by the Senate and House of Representatives of the United States of America, in Congress assembled,
+Nov. 3, 1814.
 
-A gold medal to Captain Warrington, &c.
+Act of March 16, 1810, ch. 31.
 
-That the President of the United States be requested to present to Captain Lewis Warrington, of the sloop of war Peacock, a gold medal, with suitable emblems and devices, and a silver medal, with like emblems and devices, to each of the commissioned officers, and a sword to each of the midshipmen, and to the sailing master of the said vessel, in testimony of the high sense entertained by Congress of the gallantry and good conduct of the officers and crew, in the action with the British brig Epervier, on the twenty-ninth day of April, in the year one thousand eight hundred and fourteen, in which action the decisive effect and great superiority of the American gunnery were so signally displayed.
+Officers and soldiers in Virginia line, on continental establishment, allowed a further time.
 
-Approved, October 21, 1814.
+That the officers and soldiers of the Virginia line, on continental establishment, their heirs or assigns, entitled to bounty lands within the tract reserved by Virginia, between the Little Miami and Sciota rivers, for satisfying the legal bounties to her officers and soldiers upon continental establishment, shall be allowed a further term of three years, from and after the passage of this act, to ob- 143 144 THIRTEENTH CONGRESS. Sess. III. Ch. 3, 4. 1814. tain warrants and complete their locations, and a further term of five years, from and after the passage of this act as aforesaid, to return their surveys and warrants, or certified copies of warrants, to the general land Proviso.office, any thing in any former act to the contrary notwithstanding: Provided, that no locations, as aforesaid within the above-mentioned tract, shall, after the passing of this act, be made on tracts of land for which patents had previously been issued, or which had been previously surveyed; and any patent which may, nevertheless, be obtained for land located contrary to the provisions of this act, shall be considered as null and void.
+
+Proviso.
+
+Approved, November 3, 1814.
