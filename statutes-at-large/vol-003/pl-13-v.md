@@ -1,15 +1,13 @@
-## An Act
+## Resolution
 
-authorizing the President of the United States to grant certain permissions to the inhabitants of the island of Nantucket.
+directing a sword to be presented to the nearest male relation of midshipman John Clark.
 
-January 25, 1814.
+Feb. 19, 1814.
 
-[Obsolete.]
+Resolved, by the Senate and House of Representatives of the United States of America, in Congress assembled,
 
-Permission given to the inhabitants of Nantucket island to hold an intercourse with the main on certain conditions.
+A sword to be presented to the nearest male relation of midshipman John Clark.
 
-That during the continuance of the act laying an embargo on all ships and vessels in the ports and harbours of the United States, it shall be lawful for the President of the United States, and he is hereby authorized and empowered, when in his opinion the public interest shall not forbid it, to grant permission, on application made therefor, to any inhabitant or inhabitants of the island of Nantucket, to employ any ship, vessel, or boat, for the purpose of conveying from the main land to said island, fuel, provisions and other necessaries for the subsistence of the inhabitants thereof, and of carrying from Nantucket to the main land, in the ship, vessel, or boat, oil, spermaceti candles and fish, under such regulations and restrictions, and with such security as are required by the fourth section of the act Act of December 17, 1813, ch. 1.“laying an embargo on all ships and vessels in the ports and harbours of the United States.”
+That the President of the United States be requested to present a sword to the nearest male relation of midshipman John Clark, who was slain, gallantly combatting the enemy in the glorious battle gained on Lake Erie, under the command of Captain Perry, and to communicate to him the deep regret which Congress feels for the loss of that brave officer.
 
-Act of December 17, 1813, ch. 1.
-
-Approved, January 25, 1814.
+Approved, February 19, 1814.
