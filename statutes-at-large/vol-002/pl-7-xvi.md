@@ -1,13 +1,17 @@
 ## An Act
 
-making appropriation for defraying the expense of a negotiation with the British government, to ascertain the boundary line between the United States and Upper Canada.
+supplementary to the act intituled “An act providing passports for the ships and vessels of the United States.”
 
-April 3, 1802.
+March 2, 1803.
 
-[Obsolete.]
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That every unregistered shipAct of June 1, 1796, ch. 45Unregistered vessels soiling with sea letters to be furnished with passports on paying ten dollars. or vessel owned by a citizen or citizens of the United States, and sailing with a sea-letter, going to any foreign country, shall, before she departs from the United States, at the request of the master, be furnished by the collector of the district where such vessel may be, with a passport of the form prescribed and established by the act to which this is a supplement, for which the master shall pay to the collector ten dollars, and be subject to the rules and conditions prescribed in the said act, for ships and vessels of the United States.
 
-Specific appropriation for the expenses of establishing the boundary line between the U. States and Upper Canada.
+Act of June 1, 1796, ch. 45
 
-That a sum not exceeding ten thousand dollars be, and the same is hereby appropriated, payable out of any money in the treasury not otherwise appropriated, to defray the expense which shall be incurred in negotiating with the government of Great Britain, for ascertaining and establishing the boundary line between the United States and the British province of Upper Canada; when the President of the United States shall deem it expedient to commence such negotiation.
+Unregistered vessels soiling with sea letters to be furnished with passports on paying ten dollars.
 
-Approved, April 3, 1802.
+And be it further enacted, That there shall be paid on everyUnregistered vessels sailing to foreign countries to pay the name on clearing as vessels of the U. States. such unregistered ship or vessel, sailing or trading to any foreign country, other than some port or place in America, for each and every voyage, the same sum at the time of clearing outwards, to be received and accounted for in the same manner as is by said act required in cases of ships and vessels of the United States.
+
+Unregistered vessels sailing to foreign countries to pay the name on clearing as vessels of the U. States.
+
+Approved, March 2, 1803.
