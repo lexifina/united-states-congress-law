@@ -1,11 +1,11 @@
-## An Act,
+## An Act
 
-to amend “An act to continue a copyright of John Rowlett.”
+for the relief of the legal representatives of Edward Moore, deceased.
 
-Feb. 11, 1830.
+Jan. 27, 1831.
 
-That notwithstanding any thing contained in the last proviso of the “Act to continue a copyright to John Rowlett,”Stipulation in act of May 24, 1828, ch. 145, continuing copy right to John Rowlett, restricted to such books as were in his possession, &c. approved the twenty-fourth day of May, one thousand eight hundred and twenty-eight, only such of the printed books, entitled Rowlett’s Tables of Discount or Interest, as were in the possession of the said John Rowlett, at the time of the passage of the said act, are, or shall be, required to contain on the back of the title-page of each, a copy of the record of the title of the book in the office of the clerk of the District Court for the Eastern District of Pennsylvania.
+That the Secretary of the Navy pay to the legal Payment of prize money.representatives of Edward Moore, deceased, the sum of one hundred and twenty dollars and forty-two cents, reported on the books of the Fourth Auditor of the Treasury to the said Edward Moore, for his share of the prize money for the British vessels captured on Lake Erie, during the late war; to be paid out of any money hot otherwise appropriated.
 
-Stipulation in act of May 24, 1828, ch. 145, continuing copy right to John Rowlett, restricted to such books as were in his possession, &c.
+Payment of prize money.
 
-Approved, February 11, 1830.
+Approved, January 27, 1831.
