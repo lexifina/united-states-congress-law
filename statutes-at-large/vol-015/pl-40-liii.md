@@ -1,21 +1,27 @@
 ## An Act
 
-to amend an Act entitled “An Act for the Relief of the Inhabitants of Cities and Towns upon the public Lands,” approved March two, eighteen hundred and sixty-seven.
+authorizing certain Banks named therein to change their Names.
 
-June 8, 1868
+March 1, 1869.
 
-1867, ch. 177.
+That the name of the “City Name of City National Bank of New Orleans shall be changed to, &c. when, &c.National Bank of New Orleans” shall be changed to the “Germania National Bank of New Orleans” whenever the board of directors of said bank shall accept the new name by resolution of the board, and cause a copy of such resolution, duly authenticated, to be filed with the comptroller of the currency: Provided, That such acceptance be made within Proviso.six months after the passage of this act.
 
-Vol. xiv. p. 541.
+Name of City National Bank of New Orleans shall be changed to, &c. when, &c.
 
-That the inhabitants of any Inhabitants of towns, &c. may enter public lands occupied as town sites at minimum price, &c. if authorities so elect to do.town located on the public land of the United States may avail themselves, if the town authorities elect so to do, of the provisions of the act of March two, eighteen hundred and sixty-seven, entitled “ An act for the relief of the inhabitants of cities and towns upon the public lands:” Provided, This act shall not prevent the issuance of patents to persons who have made, or may make, entries and elect to proceed under existing laws:Patents to issue to those making entries under existing laws. And provided further, That no title under said act of March two, eighteen hundred and sixty-seven, shall be acquired to any valid mining claim or possession held under the existing laws of Congress: Provided also, That in addition to the minimum price of the lands included in any town siteNo title given to valid milling claim. entered under the provisions of this act and “An act for the relief of the inhabitants of cities and towns upon the public lands,” approved MarchCosts of survey, &c. to be paid. two, eighteen hundred and sixty-seven, there shall be paid by the parties availing themselves of the provisions of said acts all costs of surveying and platting any such town site, and expenses incident thereto, incurred by the United States, before any patent shall issue therefor.
+Proviso.
 
-Inhabitants of towns, &c. may enter public lands occupied as town sites at minimum price, &c. if authorities so elect to do.
+And be it further enacted, That all the debts, demands, liabilities, Rights, liabilities, &c. to belong to the association under the now name.rights, privileges, and powers of the “City National Bank of New Orleans” shall devolve upon and enure to the “Germania National Bank of New Orleans” whenever such change of name is effected.
 
-Patents to issue to those making entries under existing laws.
+Rights, liabilities, &c. to belong to the association under the now name.
 
-No title given to valid milling claim.
+And be it further enacted, That the name of the “Second Name of Second National Bank of Plattsburgh shall be changed to, &c. wheu,&c.National Bank of Plattsburgh” shall be changed to the “Vilas National Bank of Plattsburgh” whenever the board of directors of said bank shall accept the new name by resolution of the board, and cause a copy of such 282 FORTIETH CONGRESS. Sess. III. Ch. 53, 54, 55, 56, 57. 1869.resolution, duty authenticated, to be filed with the comptroller of the currency: Proviso.Provided,That such acceptance be made within six months after the passage of this act.
 
-Costs of survey, &c. to be paid.
+Name of Second National Bank of Plattsburgh shall be changed to, &c. wheu,&c.
 
-Approved, June 8, 1868.
+Proviso.
+
+Rights, liabilities, &c. to belong to the association under the new name.
+
+And be it further enacted, That all the debts, demands, liabilities, rights, privileges, and powers of the “Second National Bank of Plattsburgh” shall devolve upon and enure to the “Vilas National Bank of Plattsburgh” whenever such change of name is effected.
+
+Approved, March 1, 1869.
