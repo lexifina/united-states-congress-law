@@ -1,15 +1,13 @@
-## An Act
+## Resolution
 
-to amend the act, entitled “An act to alter the times of the session of the circuit and district courts in the District of Columbia.”
+authorizing the President of the United States to cause astronomical observations to be made, to ascertain the longitude of the Capitol, in the city of Washington, from some known meridian in Europe.
 
-Dec. 29, 1820.
+March 3, 1821.
 
-That the act, passed on the Act of May 11, 1820, ch. 93. The act of 11th May, 1820, to have full effect from the date of this act. Writs and process to be returned and continued accordingly.eleventh day of May last, to alter the times of the session of the circuit and district courts in the District of Columbia, instead of being limited to take effect on the first day of January next, shall have full operation and effect from and after the passing hereof; and that all the writs and process of the circuit court of the District of Columbia, for the county of Washington, shall be returned and continued in like manner as if the said act had taken effect from and after the thirtieth day of July last.
+Resolved by the Senate and House of Representatives of the United States of America, in Congress assembled,
 
-Act of May 11, 1820, ch. 93.
+That the President of the The President authorized to cause astronomical observations to be made to insure a determination of the longitude of the Capitol.United States be authorized to cause such number of astronomical observations to be made, by methods which may, in his judgment, be best adapted to insure a correct determination of the longitude of the Capitol, in the city of Washington, from Greenwich, or some other known meridian in Europe; and that the data, with accurate calculations or statements founded thereon, be laid before Congress at their next session.
 
-The act of 11th May, 1820, to have full effect from the date of this act.
+The President authorized to cause astronomical observations to be made to insure a determination of the longitude of the Capitol.
 
-Writs and process to be returned and continued accordingly.
-
-Approved, December 29, 1820.
+Approved, March 3, 1821.
