@@ -1,15 +1,13 @@
-## Joint resolution
+## An act
 
-authorizing the payment of a portion of the Virginius indemnity fund to the mother of General W. A. C. Ryan.
+for the relief of Daniel T. Wells.
 
-Dec. 16, 1882.
+Dec. 18, 1882.
 
-Resolved by the Senate and House of Representatives of the United States of America in Congress assembled,
+Daniel T. Wells.
 
-Eliza Dunne.
+Relief of.
 
-Payment to.
+That all payments made by the paymasters of the Army to Daniel T. Wells as second lieutenant in the First Michigan Volunteer Cavalry for service as second lieutenant in said regiment from the sixteenth day of December, eighteen hundred and sixty-one, and as first lieutenant in the same regiment after the fifth day of July, eighteen hundred and sixty-two, are hereby legalized, and shall be in all respects as valid as if said Wells had been duly commissioned and mustered in said grades at the times mentioned; but no payment in excess of the proper pay and allowances of said grades shall be legalized by this act.
 
-That the Secretary of State be, and he is hereby, authorized and directed to pay to Mrs. Eliza Dunne, the mother of General W. A. C. Ryan, the pro rata of the indemnity fund paid by the Government of Spain on account of the murder of the officers and crew of the steamer Virginius, at Santiago de Cuba, November fourth, eighteen hundred and seventy-three.
-
-Approved, December 16, 1882.
+Approved, December 18, 1882.
