@@ -1,11 +1,11 @@
 ## An Act
 
-to grant a Pension to Margaret Huston.
+for the Relief of Isaac Watts.
 
-June 25, 1868.
+March 1, 1869.
 
-That the Secretary of the InteriorPension to Margaret Huston. be authorized and directed to place the name of Margaret Huston on the roll of pensions as a widow, at the rate of seventeen dollars per month, from the date of January first, eighteen hundred and sixty-five, subject to the limitations and provisions of the pension laws.
+Payment to Isaac Watts.
 
-Pension to Margaret Huston.
+That the proper accounting officers of the treasury and pay department be, and they are hereby, authorized and directed to pay to Isaac Watts all arrears of pay, bounty, or other allowances due from the United States, to his adopted son, Samuel Watts, late a private of company H, eighty-first regiment infantry, Ohio volunteers, the same in all respects as if the said Samuel Watts had been the son of the said Isaac Watts.
 
-Approved, June 25, 1868.
+Approved, March 1, 1869.
