@@ -1,19 +1,11 @@
-## An Act
+# Statutes at Large Vol. 2, Item 66
 
-supplementary to the act, intituled “An act to provide for the valuation of Lands and Dwelling-houses, and the enumeration of Slaves, within the United States.”(a)(a) Act of July 9, 1798, chap. 70.
+Resolved by the Senate and House of Representatives of the United States of America in Congress assembled,
 
-Jan. 2, 1800.
+Feb. 3, 1800.
 
-[Obsolete.]
+Laws for North Carolina.
 
-Act of July 9, 1798.
+That the Secretary of State be, and he is hereby authorized and directed to procure and transmit to the governor of the state of North Carolina, a number of the copies of the laws of the United States, equal to the number which the Secretary was heretofore authorized to transmit to the governor of the said state by an act, intituled “An act for the more general promulgation of the laws of the United States,” to be deposited and distributed agreeably to the provisions of the said act, for the use and information of the citizens of the United States within the said state.
 
-Commissioners may vary the valuations in subdivisions of assessment districts.
-
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That the commissioners appointed under the act to which this is a supplement, shall have power, on consideration and examination of the lists, returns, valuations and abstracts rendered by the assessors, to revise, adjust and vary the valuations of lands and dwelling-houses in each and every subdivision of the several assessment districts, by adding thereto, or deducting therefrom, such a rate per centum as shall appear to be just and reasonable: Provided, that the relative valuations of the different lots or tracts of land, or dwelling-houses in the same subdivision, shall not be changed or affected.
-
-They may direct the variations to be made out by their clerk, &c.
-
-And be it further enacted, That the said commissioners may direct the additions or deductions as aforesaid, to be made out and completed by the several principal assessors, or if they shall deem it more advisable, by their clerk and such assistants as they shall find necessary, and appoint for that purpose; Provided, that the compensation to be made to the said assistants shall not exceed the pay allowed to the assistant assessors, by the act to which this is a supplement.
-
-Approved, January 2, 1800.
+Approved, February 3, 1800.
