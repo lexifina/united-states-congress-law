@@ -1,33 +1,35 @@
 ## An Act
 
-for the relief of the officers and soldiers who served in the late campaign on the Wabash.
+supplementary to the act for increasing the Navy.
 
-April 10, 1812.
+March 3, 1813.
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, Officers and soldiers to receive compensation as allowed to militia called into actual service. That the officers, according to the rank assigned them by Governor Harrison, and which they held on the seventh day of November, one thousand eight hundred and eleven, the non-commissioned officers and soldiers of the volunteers and militia, and the legal representatives of those who were killed or died of their wounds, composing the army that served in the late campaign on the Wabash against the hostile Indians, shall receive the same compensation which is allowed by Jaw to the militia of the United States when called into the actual service of the United States.
+Act of Feb. 27, 1815, ch. 62.
 
-Officers and soldiers to receive compensation as allowed to militia called into actual service.
+Sloops of war to be built, manned, and equipped for service, &c.
 
-Pensions to wounded officers and soldiers and to the families of such as were killed.
+Vessels to be prepared for the lakes.
 
-And be it further enacted, That the officers, according to the rank which they held as aforesaid, the non-commissioned officers and soldiers, of the volunteers or militia, who served in the said campaign, and who were killed or died of wounds received in said service, leaving a widow, or if no widow, shall have left a child or children, under the age of sixteen years, such widow, or if no widow, such child In case of death or marriage of widow, half pension to go to children under sixteen years.or children, shall be entitled to, and receive the half of the monthly pay to which the deceased was entitled at the time of his death, or receiving the wound of which he died, for and during the term of five years; and in case of the death or intermarriage of such widow, before the expiration of the term of five years, the half pay, for the remainder of the term, shall go to the child or children of such deceased officer or soldier, whilst under the age of sixteen years: and in like manner the allowance to the child or children of such deceased, where there is no widow, shall be paid no longer than while there is a child or children under the 705TWELFTH CONGRESS. Sess. I. Ch. 65. 1812.age aforesaid: Provided, that no greater sum shall be allowed in anyLimitation of amount. case to the widow or to the child or children of any officer than the half pay of a lieutenant colonel.
+Officers to be appointed, &c. &c.
 
-In case of death or marriage of widow, half pension to go to children under sixteen years.
+That the President be, and he is hereby authorized to have built six sloops of war, and to have the same manned, equipped, and commissioned for service; and that the President be authorized to have built, or procured, such a number of sloops of war, or other armed vessels, to be manned, equipped, and commissioned, as the public service may require, on the lakes.
 
-Limitation of amount.
+And be it further enacted, That the President be, and he is hereby authorized to appoint such officers and to employ the number of seamen which may be necessary for such vessels as are authorized by law to be put in commission, any law to the contrary notwithstanding.
 
-And be it further enacted, That every officer, according toPensions to be in proportion to the wounds, &c. the rank which he held as aforesaid, non-commissioned officer and private, of the volunteers and militia, who served in the said campaign, and who have been disabled by known wounds received in said service, shall be placed on the list of invalids of the United States, at such rate of pension as shall be directed by the President of the United States, upon satisfactory proof of such wound and disability being produced to the Secretary of War, agreeably to such rules as he may prescribe: Provided, that the rate of compensation for such wounds and disabilitiesCompensation for disabilities not to exceed half monthly pay. shall never, for the highest disability, exceed half the monthly pay of such officer, at the time of being so wounded or disabled, and that the rate of compensation to a non-commissioned officer and private, shall never exceed live dollars per month; and all inferior disabilities shall entitle the person so disabled, to receive a sum in proportion to the highest disability; but no pension of a commissioned officer shall be calculated at a higher rate than the half pay of a lieutenant colonel.
+And be it further enacted, That for the building or procuringSpecific appropriation for the purposes of this act. said vessels, and for the payment of two hundred thousand dollars, for vessels already procured on the lakes, by direction of the President, that the sum of nine hundred thousand dollars, out of any money in the treasury not otherwise appropriated be, and the same is hereby appropriated.
 
-Pensions to be in proportion to the wounds, &c.
+Specific appropriation for the purposes of this act.
 
-Compensation for disabilities not to exceed half monthly pay.
+And be it further enacted, That the sum of one hundredAppropriation for a dock yard. thousand dollars be appropriated for the purpose of establishing a dock yard, for repairing the vessels of war, in such central and convenient place on the seaboard as the President of the United States shall designate.
 
-And be it further enacted, That any person or persons belongingHorses killed in the battle of the Wabash to be paid for. to the said army, who may have had a horse or horses killed or lost during the late battle on the Wabash, shall be entitled to, and receive the value thereof: Provided, that the proof of the value of such horse or horses shall be by affidavit of the quartermaster of the corps to which the owner may have, belonged, or of two other credible witnesses.
+Appropriation for a dock yard.
 
-Horses killed in the battle of the Wabash to be paid for.
+And be it further enacted, That the President be, and he isPresident may contract for building any of the forty-four gun ships. hereby authorized to contract for the building any of the six forty-four gun ships authorized by law: Provided, that the building be under inspection of an agent appointed by the Secretary of the Navy.
 
-And be it further enacted, That to the heirs or legal representativesFurther time given to such as were wounded, or to the representatives of those killed to make payment for public lands. of every person who was killed, and to every person who was wounded in the said campaign, who were purchasers of public lands of the United States, and whose lands had not, before the seventh of November, one thousand eight hundred and eleven, been actually sold or reverted to the United States, for the non-payment of part of the purchase money, a further time of three years shall be allowed, in addition to the time allowed by former laws, to complete their payments; which further time of three years shall commence from the respective times when their payments should have been completed according to former laws.
+President may contract for building any of the forty-four gun ships.
 
-Further time given to such as were wounded, or to the representatives of those killed to make payment for public lands.
+And be it further enacted, That the President of the United States be authorized to sell or dispose of such and so many of the gunSale of gun boats authorized. boats belonging to the United States as may have become unfit for service, or as in his judgment may no longer be necessary to be retained by the government.
 
-Approved, April 10, 1812.
+Sale of gun boats authorized.
+
+Approved, March 3, 1813.
