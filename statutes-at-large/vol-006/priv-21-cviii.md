@@ -1,13 +1,11 @@
 ## An Act
 
-for the relief of Jonathan Chapman.
+for the relief of Duval and Carnes.
 
-May 26, 1830.
+March 3, 1831.
 
-That the Collector of the Customs for the District Certificates of debenture to be issued.of Boston and Charlestown, be authorized to issue certificates of debenture to Jonathan Chapman, for the amount of drawback of duties on fifty hogsheads of domestic spirits, containing five thousand five hundred and thirty-one gallons, which were shipped on board the brig Prudent, Benjamin Barney, master, at Boston, on the eighth day of August, one thousand eight hundred and eighteen, for Gibraltar and a market; which shipment was entered at the custom-house conformably to law, except that the necessary oath was not taken, nor the bond given within Proviso.the time prescribed: Provided, That the said Jonathan Chapman shall, in all other respects, comply with the law, to entitle him to the said debenture.
+That the sum of three thousand eight hundred and twenty-eight dollars and forty-nine cents, be paid to Duval and Payment for losses by an illegal seizure of their property.Carnes, merchants in company, out of any money in the treasury not otherwise appropriated, in full of all claims for losses and damages sustained by them in consequence of an unlawful seizure of their goods, in the Territory of Arkansas, by Colonel Arbuckle, on the fifth day of May, one thousand eight hundred and twenty-nine.
 
-Certificates of debenture to be issued.
+Payment for losses by an illegal seizure of their property.
 
-Proviso.
-
-Approved, May 26, 1830.
+Approved, March 3, 1831.
