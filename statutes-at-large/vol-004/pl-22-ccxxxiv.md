@@ -1,17 +1,11 @@
 ## An Act
 
-to authorize the payment of the claim of the state of Massachusetts, for certain services of her militia during the late war.
+further to provide for the relief of distressed American seamen in foreign countries.
 
-May 31, 1830.
+July 14, 1832.
 
-Claims to be settled.
+Appropriation for distribution among the owners, officers, and crew of the Spanish brig Leon.
 
-That the proper accounting officers of the treasury, under the superintendence of the Secretary of War, be, and they are hereby, authorized and directed to audit and settle the claims of the state of Massachusetts against the United States for the services of her militia during the late war, in the following cases: First, where the militia of the said state were called out to repel actual Proviso.invasion, or under a well-founded apprehension of invasion : Provided, their numbers were not in undue proportion to the exigency: Second, where they were called out by the authority of the state, and afterwards recognised by the federal government; and Thirdly, where they were called out by, and served under, the requisition of the President of the United States, or of any officer thereof.
+That the sum of three thousand dollars be, and the same is hereby, appropriated, out of any money in the treasury not otherwise appropriated, to the fund for the relief of distressed American seamen; and that the said amount be distributed among the owners, officers, and crew of the Spanish brig Leon, in such proportion as shall be directed by the President of the United States, for services rendered and losses incurred, in saving and transporting to the island of Cuba the officers and crew of the American ship Minerva, wrecked and burnt on the Bahama bank.
 
-Proviso.
-
-Appropriation.
-
-And be it further enacted, That the sum of four hundred and thirty thousand seven hundred and forty-eight dollars and twenty-six cents, if so much be necessary, be applied to the foregoing purposes, out of any moneys in the treasury not otherwise appropriated.
-
-Approved, May 31, 1830.
+Approved, July 14, 1832.
