@@ -1,13 +1,13 @@
 ## An Act
 
-to authorize the issuing of a Register to the Barque “Cornwallis.”
+for the Relief of Dunning R. McNair.
 
-May 23, 1850.
+Feb. 27, 1851.
 
-Register authorized to be given to the barque Cornwallis.
+$425 to be refunded to D. R. McNair.
 
-That there be issued, under direction of the Secretary of the Treasury, a register for the barque Cornwallis, formerly a British vessel, called the “Cornwallis, of Cornwallis, of Nova Scotia,” of the burthen of about three hundred and twelve tons; which vessel was stranded on the eastern part of the Island of Nantucket, when on a voyage from Halifax, Nova Scotia, to New York city, in October, eighteen hundred and forty-nine. That said vessel, after much labor, was got off and carried into the harbor of Nantucket, where she was thoroughly repaired, and placed in a condition to be sea-worthy in all respects, and after such repairs, was carried to New York, where she now lies. She is owned by Thomas S. Winslow, an American citizen, resident of said city of New York: Proviso.Provided, That it shall be proved to the satisfaction of the Secretary of the Treasury, that the cost of the repairs of said vessel made in the United States, subsequently to her shipwreck aforesaid, exceeds three fourths of her value after having been so repaired.
+That the Postmaster-General be, and he is hereby, required to pay to Dunning R. McNair, out of any money in the treasury appropriated to the post-office department, the sum of four hundred and twenty-five dollars, the amount of fines improperly imposed on said McNair, while he was mail contractor on route one thousand one hundred and fifteen, from Bedford Proviso.to Washington, in the State of Pennsylvania: Provided, however, That if the said McNair shall accept the said sum of four hundred and twenty-five dollars, under the provisions of this act, he shall be forever barred from claiming any other or further sum from this government on account of said service under said contract.
 
 Proviso.
 
-Approved, May 23, 1850.
+Approved, February 27, 1851.
