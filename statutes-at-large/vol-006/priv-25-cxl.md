@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of James McFarland.
+for the relief of Daniel Ward and George Ficklin.
 
-June 28, 1838.
+March 3, 1839.
 
-That the Secretary of War be, and he hereby is, authorized and directed to pay to James McFarland, out of any money in the treasury not otherwise appropriated, an arrearage of pension atPayment of arrears of pension. the rate now received by him; to commence the first of January, eighteen hundred and twenty-three, and to terminate at the time he was placed on the pension roll.
+That the United States district attorney for the Certain proceedings against them to be relinquished.eastern district of Virginia, or other officer whose duty it may be to superintend the collection of a certain judgment recovered by the United States against John Morrison, and other sureties of George Wheeler and Caleb Morrison, be authorized and required finally to relinquish all proceedings for enforcing the supposed lien created by the said judgment against the lands and tenements of the said John Morrison, purchased by Daniel Ward and Joseph Ficklin.
 
-Payment of arrears of pension.
+Certain proceedings against them to be relinquished.
 
-Approved, June 28, 1838.
+Approved, March 3, 1839.
