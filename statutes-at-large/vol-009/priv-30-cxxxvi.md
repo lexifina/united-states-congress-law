@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of William Culver.
+for the Relief of P. Chouteau, Junior, and Company.
 
-Aug. 5, 1848.
+March 3, 1849.
 
-William Culver to be paid $ 1317 21 in full compensation for work, &c., for the United States custom-house at New London, Conn.
+P. Chouteau, Jr. & Co., to be paid $9600 out of the fund created for the benefit of the Shawnee Indians.
 
-That the Secretary of the Treasury be, and he is hereby, directed to pay thirteen hundred and seventeen dollars and twenty-one cents, out of any moneys in the treasury not otherwise appropriated, to William Culver, in full compensation for work on, and for materials furnished for, the United States custom-house at the city of New London, in the State of Connecticut.
+That the Secretary of War be authorized to pay P. Chouteau, Junior, and Company, the sum of nine thousand six hundred dollars, out of any moneys in the treasury not otherwise appropriated; and that the amount, when paid, be charged to the fund, under the control of government, created for the benefit of the Shawnee Indians, by the seventh article of the treaty of the eighth of August, eighteen hundred and thirty-one.
 
-Approved, August 5, 1848.
+Approved, March 3, 1849.
