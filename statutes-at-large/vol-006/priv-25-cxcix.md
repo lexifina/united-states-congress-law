@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Moses Eldred.
+for the relief of Griffith Coombe and John P. Ingle, trustees of the house in the city of Washington commonly called “the brick capitol.”
 
-July 7, 1838.
+March 3, 1839.
 
-That the Secretary of War be, and he is hereby,Pension to be increased. directed to pay to Moses Eldred, an invalid pensioner, the sum of two dollars and sixty-six cents per month, (in addition to what he now receives,) to commence on the first of January, eighteen hundred and thirty-eight, and to continue during his life, out of any money in the treasury not otherwise appropriated.
+That there be paid to Griffith Coombe and John P. Payment for rent of apartments in “the brick capitol.”Ingle, trustees of the house in the city of Washington called “the brick capitol,” the sum of one thousand and nineteen dollars and forty-three cents, out of any money in the treasury not otherwise appropriated, in full satisfaction for the rent of certain apartments in said house, contracted for by the Secretary of State for the use of the commissioners under the treaty with Naples.
 
-Pension to be increased.
+Payment for rent of apartments in “the brick capitol.”
 
-Approved, July 7, 1838.
+Approved, March 3, 1839.
