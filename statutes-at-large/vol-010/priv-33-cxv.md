@@ -1,13 +1,11 @@
 ## An Act
 
-for the Relief of William Senna Factor.
+for the Relief of William Hagerty.
 
-July 27, 1854.
+Feb. 17, 1855.
 
-That the sum of two thousand William S. Factor to be paid $2,000 as indemnity for property destroyed.dollars be paid to William Senna Factor, out of any money in the treasury not otherwise appropriated, as indemnity in full for property of Rose Factor, destroyed by order of the American officers of the United States army, in the Seminole war of eighteen hundred and thirty-six, and for property taken by such officers for public use in said war: Provided, Proviso.That the Secretary of the Interior shall first be satisfied that said William Senna Factor is the legal representative of Rose Factor, deceased: Provided, That the said sum shall be received in full, of all claim on account of the property herein mentioned.
+Wm. Hagerty to be paid $964.80, in full for claim.
 
-William S. Factor to be paid $2,000 as indemnity for property destroyed.
+That the Secretary of the Treasury pay to William Hagerty, out of any money in the treasury not otherwise appropriated, the sum of nine hundred and sixty-four dollars and eighty cents, in full payment of his claim for grading the street around the Capitol in closure.
 
-Proviso.
-
-Approved, July 27, 1854.
+Approved, February 17, 1855.
