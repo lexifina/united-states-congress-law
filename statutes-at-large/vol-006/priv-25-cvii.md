@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Captain Samuel Warren.
+for the relief of Menzies Gilespie, late a soldier of the United States army.
 
-June 12, 1838.
+March 3, 1839.
 
-That the proper accounting officers of the Treasury Department be, and they hereby are, directed to settle the accountFive years’ full pay of a captain allowed. of Samuel Warren, of South Carolina, and to allow him five years’ full pay, as a captain in the army of the Revolution; which five years’ full pay is the commutation of his half pay for life; and that such sum as may be found due, be paid to him out of any money in the treasury not otherwise appropriated.
+That Menzies Gilespie, by his attorney, RobertAuthorized to relinquish all right to U. S. in a certain warrant, &c. Clark, is authorized to relinquish to the United States, in such form as the Commissioner of the General Land Office may prescribe, all the right, interest, and title of the said Menzies Gilespie to warrant number two thousand four hundred and eighty-three, issued thirteenth February, eighteen hundred and fifteen, for bounty land, in consideration of services rendered in the late war; and when so surrendered, the Commissioner of the General Land Office shall issue a duplicate warrant in lieu of the said warrant heretofore issued; which warrant shall be receivable in payment of lands at any land office of the United States.
 
-Five years’ full pay of a captain allowed.
+Authorized to relinquish all right to U. S. in a certain warrant, &c.
 
-Approved, June 12, 1838.
+Approved, March 3, 1839.
