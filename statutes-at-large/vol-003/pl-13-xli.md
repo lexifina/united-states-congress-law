@@ -1,13 +1,11 @@
 ## An Act
 
-explanatory of an act, entitled “An Act to raise ten additional companies of Rangers.”
+making appropriations for repairing or rebuilding the public buildings within the city of Washington.
 
-August 2, 1813.
+Feb. 13, 1815.
 
-[Obsolete.]
+Buildings in the city of Washington to be rebuilt.
 
-Act of February 25, 1813, ch. 31, explained.
+That the President of the United States cause to be repaired or rebuilt forthwith, the President’s House, Capitol and public offices, on their present sites in the city of Washington, and that he be authorized to borrow, at an interest not exceeding six per centum per annum, from any bank or banks within the District of Columbia, or from any individual or individuals, a sum not exceeding five hundred thousand dollars, to be applied exclusively to that object.
 
-That each of the ten companies authorized by the act, entitled “An act to raise ten additional companies of rangers,” shall consist of one captain, one first, one second, one third lieutenant, one ,ensign, five sergeants, six corporals, and ninety privates.
-
-Approved, August 2, 1813.
+Approved, February 13, 1815.
