@@ -1,15 +1,13 @@
-## An Act
+## Resolution
 
-making appropriation for compensation to the members and officers, and for the contingent expenses, of the two Houses of Congress.
+directing a survey of certain routes between Baltimore and Philadelphia, for a post-road.
 
-Dec. 23, 1825.
+May 4, 1826.
 
-[Obsolete.]
+Resolved by the Senate and House of Representatives of the United States of America, in Congress assembled,
 
-Compensation to the Senators and members of the House of Representatives, &c., for fuel, &c.
+Postmaster General authorized, &c., to cause to be made an examination of the various routes between Baltimore, and Philadelphia, and report to Congress, &c.
 
-That the sum of four hundred and fifty-five thousand dollars be, and the same is hereby, appropriated, for compensation to the Senators and members of the House of Representatives, and delegates of territories, their officers and attendants; and the further sum of eighty thousand dollars, for fuel, stationery, and all other contingent expenses of the two Houses1826, ch. 13. of Congress, and that the said sums be paid out of any money in the treasury not otherwise appropriated.
+That the Postmaster General be authorized and required to cause an examination and survey of the various routes between Baltimore and Philadelphia, crossing the Susquehanna at Havre de Grace Ferry, Port Deposit, and Conewingo Bridges, and report to Congress the route which may be best adapted for a permanent post-road, with an estimate of the expense of making each of said routes safe and convenient for the transportation of the mail.
 
-1826, ch. 13.
-
-Approved, December 23, 1825.
+Approved, May 4, 1826.
