@@ -1,23 +1,31 @@
 ## An Act
 
-to extend to certain Persons the Privilege of Admission, in certain Cases, to the United States Government Asylum for the Insane.
+to create the Office of Surveyor-General in the Territory of Montana, and establish a Land Office in the Territories of Montana and Arizona.
 
-July 13, 1866.
+March 2, 1867.
 
-That civilians employed in theCivilians in quartermaster’s and subsistence departments may be admitted to Insane Asylum, if, &c. service of the United States, in the quartermaster’s department and the subsistence department of the army, who may be, or may hereafter become, insane while in such employment, shall be admitted on the order of the Secretary of War, the same as persons belonging to the army and94THIRTY-NINTH CONGRESS. Sess. I. Ch. 179, 180, 181, 182. 1866. navy, to the benefits of the asylum for the insane in the District of Columbia, as now provided by law in reference to soldiers and sailors in the army and navy.
+Surveyor-general for Montana.
 
-Civilians in quartermaster’s and subsistence departments may be admitted to Insane Asylum, if, &c.
+That the President, by the advice and consent of the Senate, shall be, and he is hereby, authorized to Salary and duties.appoint a surveyor-general for Montana, whose annual salary shall be three thousand dollars, and whose power, authority, and duties shall be the same as those provided by law for the surveyor-general of Oregon. Clerk hire, office rent, and fuel.He shall have proper allowances for clerk hire, office rent and fuel, what is now allowed by law to the surveyor-general of Oregon.
 
-What classes of persons and under what circumstances may be admitted to the asylum.
+Salary and duties.
 
-Men who, while in the service of the United States, in the armyMen formerly admitted, &c. or navy, have been admitted to said asylum, and have been thereafter discharged therefrom on the supposition that they had recovered their reason, and have, within three years after such discharge, become again insane from causes existing at the time of such discharge, and have no adequate means of support.
+Clerk hire, office rent, and fuel.
 
-Men formerly admitted, &c.
+Montana and Arizona land districts established.
 
-Indigent insane persons, who have been in the same serviceIndigent insane, &c. and been discharged therefrom on account of disability arising from such insanity.
+And be it further enacted, That the public lands within the Territories of Montana and Arizona, to which the Indian title is or shall be extinguished, shall each respectively constitute a new land district to THIRTY-NINTH CONGRESS. Sess. II. Ch. 179–182. 1867. 543 be called the Montana district and the Arizona district respectively, and the President is hereby authorized to appoint, by and with the advice and consent of the Senate, a register and receiver of public moneys forRegisters and receivers; each of said districts respectively, who shall be required to reside at the places at which said offices shall be located, and they shall have the sametheir duties and compensation. powers, perform the same duties, and be entitled to the same compensation as are or may be prescribed by law in relation to land offices of the United States in other Territories.
 
-Indigent insane, &c.
+Registers and receivers;
 
-Indigent insane persons, who have become insane within three years after discharge from such service from causes which arose during and were produced by said service.
+their duties and compensation.
 
-Approved, July 13, 1866.
+And be it further enacted, That the Secretary of the InteriorLocation of offices. is hereby authorized to locate said offices of surveyor-general and registers and receivers of public moneys.
+
+Location of offices.
+
+And be it further enacted, That the Territory of Arizona isArizona attached to surveying district of California. hereby attached to the surveying district of California.
+
+Arizona attached to surveying district of California.
+
+Approved, March 2, 1867.
