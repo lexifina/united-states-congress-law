@@ -1,11 +1,13 @@
 ## An Act
 
-to change the Name of the American-built Brig “Hallowell” to that of “James Rose,” and to grant her a new Register.
+for the Relief of William Case.
 
-July 17, 1854.
+Feb. 13, 1855.
 
-That the Collector of the Register to issue to the Hallowell under name and title of James Rose.Customs of the port of Charleston, in the State of South Carolina, be, and he is hereby, authorized under the direction of the Secretary of the Treasury, to admit to register under the name and title of the “James Rose,” the American-built brig now owned by Hall and Company of said Charleston, and known as the “Hallowell.”
+Wm. Case and Harrison Gould released from a judgment.
 
-Register to issue to the Hallowell under name and title of James Rose.
+That William Case and his surety, Harrison Gould, be, and hereby are, released from a judgment for the sum of three hundred and twenty dollars rendered against them in favor of the United States, at the March term of the circuit court of the United States, held at Clarksburg, in the State of Virginia, in the year eighteen hundred and fifty-three: Provided, That, before satisfactionThey to pay costs. of the same shall be entered, the said defendant shall pay all the costs accrued upon the said judgment.
 
-Approved, July 17, 1854.
+They to pay costs.
+
+Approved, February 13, 1855.
