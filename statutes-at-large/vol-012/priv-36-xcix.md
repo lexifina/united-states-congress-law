@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Shade Calloway.
+for the Relief of Eliza B. Mills, Widow of Robert Mills.
 
-June 9, 1860.
+March 2, 1861.
 
-That the proper accounting officers allow and pay out of the treasury to Shade Calloway the sum of onePayment to be made to Shade Calloway. thousand three hundred and fifty dollars, for work done by him on the Tennessee River, under his contract with Brevet Lieutenant-Colonel J. McClelland, dated the sixteenth of September, eighteen hundred and fifty-three, according to the account approved and certified by the agent placed in charge of said work at the death of the said officer.
+That there be paid, out of anyPayment to Eliza B. Mills for services of her husband, since deceased. money in the treasury not otherwise appropriated, to Eliza B. Mills, widow of Robert Mills, the sum of five hundred dollars, in payment for services of the said Robert Mills as architect in preparing and furnishing plans and estimates for a marine hospital at New Orleans, and a public printing office in the city of Washington.
 
-Payment to be made to Shade Calloway.
+Payment to Eliza B. Mills for services of her husband, since deceased.
 
-Approved, June 9, 1860.
+Approved, March 2, 1861.
