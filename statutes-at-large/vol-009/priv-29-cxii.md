@@ -1,13 +1,11 @@
 ## An Act
 
-for the Relief of Patrick Masterson.
+for the Relief of James H. Conley.
 
-Aug. 8, 1846.
+March 3, 1847.
 
-Patrick Masterson to be placed on the pension roll.
+That there be, andJames H. Conley to be paid $1058, 96 in full, for services as carpenter on board the United States steamship Princeton. is hereby, appropriated, out of any money in the treasury not otherwise appropriated, the sum of one thousand and fifty-eight dollars and ninety-six cents, to be paid to James H. Conley, or his legal representative, in full payment for his services, as acting carpenter on board the United States steamship Princeton, from the eighth day of September, eighteen hundred and forty-three, to the seventh day of January, eighteen [hundred] and forty-six.
 
-1832, ch. 126.
+James H. Conley to be paid $1058, 96 in full, for services as carpenter on board the United States steamship Princeton.
 
-That the Secretary of War be, and he is hereby, authorized and required to place the name of Patrick Masterson, of Lawrence county, Kentucky, upon the revolutionary pension roll, under the -act of eighteen hundred and thirty-two, and grant him a pension of twenty dollars per annum, for six months’ service, according to the provisions of said act
-
-Approved, August 8, 1846.
+Approved, March 3, 1847.
