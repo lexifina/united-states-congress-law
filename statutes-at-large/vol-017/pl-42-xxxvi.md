@@ -1,17 +1,15 @@
 ## An Act
 
-to provide for the Survey of the Harbor and River at Washington, D. C.
+to prevent certain Officers of the United States and Territories from practising as Attorneys or Solicitors in Courts of the United States in certain Cases.
 
-March 5, 1872.
+Jan. 16, 1873.
 
-ThatBoard of survey constituted for the harbor and river at Washington, D. C.;to serve without pay; the chief of engineers of the United States Army, the superintendent of the coast survey, the engineer in charge of public buildings and grounds, the governor of the District of Columbia. Alexander R. Shepherd, and Carlisle P. Patterson, who shall serve without compensation, are hereby created a board of survey, and are empowered and instructed to examine into the condition of the harbors and landings for vessels from the Anacostia bridge, on the eastern branch, along the entire waterfront of the city of Washington and Georgetown,their duties. to the head of tide-water. And the said board are directed to report to Congress, at as early a day as practicable, a full and comprehensive plan for opening, improving, and developing the water-channel so as to secure the best possible harbor facilities along said waterfront. AndFORTY-SECOND CONGRESS. Sess. II. Ch. 36–40. 1872.37 the said board are also directed to take into consideration the sanitary effect upon the city of Washington, and the feasibility of reclaiming, in any improvements suggested, the swamp and marsh lands along said waterfront: Provided,Expenses. That any expense attending said report shall not exceed one thousand dollars, and shall be paid by the District of Columbia.
+Clerks and marshals of United States courts and their assistants, &c., not to practise as attorneys, &c., in, &c.
 
-Board of survey constituted for the harbor and river at Washington, D. C.;
+That no clerk, assistant or deputy clerk, of any Territorial, district, or circuit court, or of the Court of Claims, or the Supreme Court of the United States, or marshal or deputy marshal of the United States within the district for which he is appointed, shall act as a solicitor, proctor, attorney or counsel in any cause depending in either of said courts, or in any district for which he is acting as such officer.
 
-to serve without pay;
+That whosoever shall violate any provision of this act shall bePenalty for violating this act. stricken from the roll of attorneys by the court upon complaint, upon which the respondent shall have due notice, and be heard in his defence, and in the case of a marshal or deputy marshal so acting, he shall be recommended by the court for dismissal from office.
 
-their duties.
+Penalty for violating this act.
 
-Expenses.
-
-Approved, March 5, 1872.
+Approved, January 16, 1873.
