@@ -1,13 +1,11 @@
 ## An Act
 
-for the relief of the legal representatives of Tench Francis, deceased.
+for the relief of James Caulfield.
 
-May 15, 1820.
+June 23, 1836.
 
-That the proper accounting officers of the treasuryAccounts to be settled. department be, and they are hereby, authorized to audit and settle the accounts of Tench Francis, deceased, late purveyor of public supplies, in such manner and upon such terms, as may appear just and reasonableProviso.: Provided, That the sum to be credited to said Francis, after charging him with all payments made to any person or persons for his use, shall not exceed the sum standing to his debit in the books of the treasury.
+That James Caulfield be authorized to enter with Authorized to enter land in Alabama.the proper land office in Alabama, at one dollar and twenty-five cents per acre, so much land as is known to constitute the reservation of Peggy Bailey, a half breed Creek Indian woman, under the treaty of Fort Jackson; being that portion of section seven, in township five, range five, on the east of the Alabama river, and so much of the fraction seven of said township and range, on the west side of the Alabama river, as will make, in the whole, three hundred and twenty acres of land.
 
-Accounts to be settled.
+Authorized to enter land in Alabama.
 
-Proviso.
-
-Approved, May 15, 1820.
+Approved, June 23, 1836.
