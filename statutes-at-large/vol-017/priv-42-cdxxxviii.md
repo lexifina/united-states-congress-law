@@ -1,13 +1,11 @@
 ## An Act
 
-for the Relief of Jane A. Green.
+granting a Pension to Sarah Pond
 
-June 10, 1872.
+March 3, 1873.
 
-That the Secretary of the TreasuryDuplicate ten-forty coupon bond to be issued to Jane A. Green. be, and he is hereby, authorized and directed to issue to Jane A. Green, or her representative, a duplicate ten-forty coupon bond, number five thousand three hundred and fifty-nine, for one thousand dollars, in lieu of the original destroyed by fire, and he is directed to pay the interest due thereon: Provided, That the owner of said destroyed bond shall file, inProviso. the treasury, a bond in the penal sum equal to the amount of said destroyed bond, and the interest which would accrue thereon from September first, eighteen hundred and sixty-four, until the principal thereof is due and payable with two good and sufficient sureties, residents of the United States, subject to the approval of the Secretary of the Treasury, with condition to indemnify and save harmless the United States from any claim because of the said destroyed bond.
+That the Secretary of the Interior Pension to Sarah Pond.be directed to place on the pension roll of the United States the name of Sarah Pond, widow of Adam Fond, who served as a private soldier in the war of the Revolution, the said Sarah Pond to receive a pension at the rate of eight dollars per month from the passage of th is act during her natural life
 
-Duplicate ten-forty coupon bond to be issued to Jane A. Green.
+Pension to Sarah Pond.
 
-Proviso.
-
-Approved, June 10, 1872.
+Approved, March 3, 1873.
