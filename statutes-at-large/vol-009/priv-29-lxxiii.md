@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Harriet L. Catching.
+for the Relief of Harrison Whitson.
 
-July 29, 1846.
+March 3, 1847.
 
-Release from a judgment obtained against H. L. Catching by the United States.
+H. Whitson to be paid $200 for services rendered and supplies furnished.
 
-That Harriet L. Catching he, and she is hereby, released from the payment of a judgment obtained against her by the United States in the Circuit Court of the United States for the Southern District of Mississippi, on the sixteenth day of November, eighteen hundred and thirty-nine: Provided, She pay all costs of said suit.
+That there be paid, out of any money in the treasury not otherwise appropriated, to Harrison Whitson, of Clinton county, and State of Missouri, the sum of two hundred dollars, in full satisfaction of his claim against the United States for services rendered and supplies furnished, while on the march to be mustered into the United States service, the company of Captain Cornelius Gilliam, of the Missouri volunteers, that served in Florida.
 
-Approved, July 29, 1846.
+Approved, March 3, 1847.
