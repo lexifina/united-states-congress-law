@@ -1,13 +1,13 @@
 ## An Act
 
-for the Relief of Albra Tripp.
+for the Relief of the Heirs of William McFarland, deceased.
 
-May 4, 1852.
+Jan. 22, 1853.
 
-That the name of Albra Tripp to be placed on pension roll at $4 per month from Dec. 1, 1854. 1854, ch. 225, § 2.Albra Tripp, a soldier in the service of the United States in the late war with Great Britain, be placed on the roll of invalid pensions, at the rate of four dollars per month, commencing the first day of December, eighteen hundred and fifty-one, to continue during his natural life.
+That any interest which the United States may have in and to a certain tract of land situate in township Certain land released to the heirs of William McFarland.five, south of range one west, in section three, in the Greensburg land district, in the State of Louisiana, and which tract is laid down in the transcript plat in the General Land-Office, in the names of McFarland and Maillard, as though confirmed, is hereby released to the lawful heirs of William McFarland, of the Parish of East Baton Rouge in said State of Louisiana: Provided, however, That nothing in this act Proviso.shall take away, impair, impede or affect in any way any right, title, interest, claim or recovery of any person or persons whatsoever claiming, or to claim said land.
 
-Albra Tripp to be placed on pension roll at $4 per month from Dec. 1, 1854.
+Certain land released to the heirs of William McFarland.
 
-1854, ch. 225, § 2.
+Proviso.
 
-Approved, May 4, 1852.
+Approved, January 22, 1853.
