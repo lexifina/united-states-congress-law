@@ -1,11 +1,13 @@
 ## An Act
 
-for the relief of Joseph Wood, of Ohio.
+for the relief of Walter Story Chandler.
 
-May 4, 1824.
+March 3, 1825.
 
-Allowance in the settlement of his accounts as Register of Land Office at Marietta.
+That the proper officers of the treasury be hereby Amount of principal, &c. due on certain final settlement certificates, destroyed by fire, to be paid to him.authorized and directed to pay to Walter Story Chandler, or to his legal representatives, the amount of principal and interest due on the five following final settlement certificates, which are alleged to have been destroyed while in the possession of said Walter Story Chandler, viz: number eighty-four thousand six hundred and seventy-six, dated November first, one thousand seven hundred and eighty-four, issued to Christopher Henson, amount, forty-seven dollars sixty cents, interest from first January, one thousand seven hundred and eighty-eight; number eighty-four thousand six hundred and fifty-one, dated first November, one thousand seven hundred and eighty-four, issued to John Gray, amount, forty-three dollars thirty cents, interest, from first January, one thousand seven hundred and eighty-eight; number eighty-four thousand four hundred and eighty-nine, dated first of March, one thousand seven hundred and eighty-five, issued to Solomon Barret, amount, forty-three dollars thirty cents, interest the same as the foregoing; number eighty-eight thousand and three hundred and twenty-nine, dated first of January, one thousand seven hundred and eighty-five, issued to William Lewis, amount, forty-eight dollars forty-one cents, interest, the same as the foregoing; number seventy-nine thousand nine hundred and eighty-one, issued the eleventh of August, one thousand seven hundred and eighty-four, to Thomas Auboney, for one hundred and twenty-three dollars and thirty cents, interest, the same as on the foregoing. The same to be paid out Proviso.of any money in the treasury not otherwise appropriated: Provided, That the said Walter Story Chandler, or his legal representatives, execute a satisfactory security to the Secretary of the Treasury, to indemnify the United States against all claims for the future payment of the said certificates to any person whatever.
 
-That the accounting officers of the treasury department allow to Joseph Wood, of the state of Ohio, the sum of two hundred and thirty-seven dollars and twenty-eight cents, in the settlement of his accounts as Register of the Land Office at Marietta, in that state; the said sum being hereby allowed to the said Joseph Wood, for performing the duties of a receiver in that office, from November, one thousand eight hundred and seventeen, to the latter end of March, one thousand eight hundred and eighteen.
+Amount of principal, &c. due on certain final settlement certificates, destroyed by fire, to be paid to him.
 
-Approved, May 4, 1824.
+Proviso.
+
+Approved, March 3, 1825.
