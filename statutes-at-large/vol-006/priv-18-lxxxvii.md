@@ -1,13 +1,13 @@
 ## An Act
 
-to provide for repaying to Bazaleel Wells, a certain sum of money by him erroneously paid into the treasury.
+for the relief of James Porter and Tunstall Quarles.
 
-May 18, 1824.
+March 3, 1825.
 
-That the Secretary of the Treasury be, and he is 300 dollars to be paid to him on account of lands, &c.hereby, authorized and required to pay, out of any moneys not otherwise appropriated, to Bazaleel Wells, of the state of Ohio, the sum of three hundred dollars, being the amount paid by him into the treasury, on the twelfth day of October, in the year eighteen hundred and twenty-two, by mistake, on account of three several tracts of land, in the district of Vincennes, in the state of Indiana, which had been before that Act of March 2, 1821, ch. 12.time relinquished by him to the United States, under the “Act for the relief of purchasers of public lands, prior to the first day of July, eighteen hundred and twenty.”
+That James Porter and Tunstall Quarles, of theReleased from a judgment obtained against them by P. O. Department.Proviso. state of Kentucky, be, and they are hereby, released from a judgment obtained against them by the post office department, as the sureties of William J. Salee: Provided, That said sureties shall pay the legal costs which have accrued in the prosecution of said demand.
 
-300 dollars to be paid to him on account of lands, &c.
+Released from a judgment obtained against them by P. O. Department.
 
-Act of March 2, 1821, ch. 12.
+Proviso.
 
-Approved, May 18, 1824.
+Approved, March 3, 1825.
