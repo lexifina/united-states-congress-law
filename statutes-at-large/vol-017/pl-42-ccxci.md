@@ -1,63 +1,45 @@
 ## An Act
 
-authorizing the Construction of a Bridge across the Missouri River opposite to or within the corporate Limits of Nebraska City, Nebraska.
+granting the Right of Way through the public Lands to the Utah Northern Railroad Company.
 
-June 4, 1872.
+March 3, 1873.
 
-That it shall be lawful for theNebraska City Bridge Co. may build a railroad, &c., bridge across the Missouri river, near Nebraska city. Nebraska City Bridge Company, a corporation having authority from the State of Nebraska and from the State of Iowa, to build a railroad, transit, and wagon bridge across the Missouri river, opposite to or in the immediate vicinity of Nebraska city, in the county of Otoe, and State of Nebraska; and that when constructed, all trains of all railroads terminating at theBridge to be for use of all, &c.; Missouri river at or near the location of said bridge shall be allowed to cross said bridge, for a reasonable compensation, to be paid to the owners thereof; and that all other property, goods, passengers, teams, and other modes of transit shall be allowed to cross said bridge; and that said bridgenot to interfere with navigation; shall not interfere with the free navigation of said river beyond what is necessary in order to carry into effect the rights and privileges hereby granted; and in case of any litigation arising from any obstruction, orin case of litigation, cause to be tried, where. alleged obstruction, to the free navigation of said river, the cause may be tried before the district or circuit court of the United States of any State in or opposite to which any portion of said obstruction or bridge may be.
+ThatRight of way granted to the Utah Northern R. R. Co., through public lands in Utah, Idaho, and Montana.Extent of grant.Land for buildings, side-tracks, &c.materials for construction.Private property not to be taken except, &c.1862, ch. 120.Vol. xii. p. 489.1864, ch 216, § 3.Vol, xiii. p. 357. for the purpose of enabling the Utah and Northern Railroad Company, a corporation organized under the laws of the Territory of Utah, to build and extend its line by way of Bear River Valley, Soda Springs, Snake River Valley, and through Montana Territory, to a connection with the Northern Pacific Railroad, bv the most advantageous and practicable line, to be selected by said company, the right of way through the public lands in the Territory of Utah, Idaho, and Montana is hereby granted to said company. Said right of way hereby granted to said company is to be the extent of one hundred feet in width on each side of the central line of said road where it may pass over the public lands. There is also hereby granted to said company ail necessary ground, not to exceed twenty acres for each ten miles in length of the main line of said railroad, for station-buildings, workshops, depots, machine-shops, switches, side-tracks, turntables, and water-stations. And whenever it may be necessary to use material from the public lands for the construction of said road, it may be done; but no private property shall be taken for the use of said company, except in the manner now provided by section three of an act entitled “An act to amend an act entitled ‘An act to aid in the construction of a railroad and telegraph line from the Missouri river to the Pacific, ocean, and to secure to the government the use of the same for postal, military, and other purposes,’ approved July first, eighteen hundred and sixty-two,” approved July second, eighteen hundred and sixty-seven.
 
-Nebraska City Bridge Co. may build a railroad, &c., bridge across the Missouri river, near Nebraska city.
+Right of way granted to the Utah Northern R. R. Co., through public lands in Utah, Idaho, and Montana.
 
-Bridge to be for use of all, &c.;
+Extent of grant.
 
-not to interfere with navigation;
+Land for buildings, side-tracks, &c.
 
-in case of litigation, cause to be tried, where.
+materials for construction.
 
-That the corporators named in the above incorporation shallDuty of the corporation named in the charter of said bridge company. hold the said charter here granted in trust for the sole and exclusive use and benefit of any person or persons, company or companies, corporation or corporations, who shall build, erect, and complete such bridge herein provided in accordance with the provisions of this act; and said original incorporators shall transfer and assign, without any remunerative compensation, all their rights to any party or parties, company or companies, corporation or corporations, who shall erect said bridge; and if said corporators, or any of them, shall refuse or fail to make such transfer, upon the payment of the reasonable expenses thereof, they may be compelled to do so by any court having jurisdiction: Provided, That the saidProviso. Nebraska City Bridge Company, and their associates, shall fail to commence in good faith the erection of said bridge within one year from the passage of this act, and complete the said bridge without unnecessary and unreasonable delay in accordance with the provisions of this charter.
+Private property not to be taken except, &c.
 
-Duty of the corporation named in the charter of said bridge company.
+1862, ch. 120.
 
-Proviso.
+Vol. xii. p. 489.
 
-That any bridge built under the provisions of this act may, atBridge may be built with a draw or with unbroken spans; the option of person or persons, or corporation building the same, be built as a drawbridge, with a pivot-draw, or with unbroken or continuous spans: Provided, That if the same shall be made of unbroken continuous spans, it shall not be of less elevation, in any case, than fifty feet above extreme high-water mark, as understood at the point of location, to the bottom chord of the bridge, nor shall the spans of said bridge be less than two hundred and fifty feet in length; and the piers of said bridge shall be parallel withif with unbroken spans; the current of the river, and the main span shall be over the main channel of the river, and not less than three hundred feet in length: And provided also, That if a bridge shall be built under this act as a drawbridge, the sameif as a drawbridge. shall be constructed as a pivot drawbridge, with a draw over the main channel of the river at an accessible and navigable point, and with spans of not less than one hundred and sixty feet in length in the clear on each side of the central or pivot pier of the draw, and the next adjoining spans to the draw shall not be less than two hundred and fifty feet; and said spans shall not be less than thirty feet above low-water mark, and not less than ten feet above extreme high-water mark, measuring to the bottom chord of the bridge, and the piers of said bridge shall be parallel with the current of the river:Spans and piers.Draw to be opened promptly. And provided also, That said draw shall be opened promptly, upon reasonable signal, for the passage of boats whose construction shall not be such as to admit of their passage under the permanent spans of said bridge, except when trains are passing over the same, but in no case shall unnecessary delay occur in opening the said draw during or after the passage of trains: Corporation, if, &c., may make a channel for the river, &c.And provided further, That the corporation building said bridge may, if not223FORTY-SECOND CONGRESS. Sess. II. Ch. 291, 292. 1872. unauthorized by the provisions of its charter of incorporation, enter upon the banks of said river, either above or below the point of the location of said bridge, for a distance of seven miles, and erect and maintain breakwaters, or use such other means as may be necessary to make a channel for said river, and confine the flow of the water to a permanent channel, and to do whatever may be necessary to accomplish said object, but shallPlans to be approved by the Secretary of War. not impede or obstruct the navigation of the said river; and all plans for such works or erections upon the banks of the river shall first be submitted to the Secretary of War for his approval.
+1864, ch 216, § 3.
 
-Bridge may be built with a draw or with unbroken spans;
+Vol, xiii. p. 357.
 
-if with unbroken spans;
+ThatMortgage and mortgage bonds. said company shall be authorized and empowered to mortgage, in the usual manner, their franchise, roadbed, and all property belonging to said company, to an amount not to exceed fifteen thousand dollars per mile for the entire length of said road, upon such terms as may seem to them best; and upon said mortgage may issue mortgage bonds, not to exceed the same amount per mile;United States not liable. but in no case shall the United States be liable in any way whatever for anything done by said company.
 
-if as a drawbridge.
+Mortgage and mortgage bonds.
 
-Spans and piers.
+United States not liable.
 
-Draw to be opened promptly.
+ThatOther roads may be constructed, &c. the rights herein granted shall not preclude the construction of other roads through any canyon, defile, or pass on the route of said road.
 
-Corporation, if, &c., may make a channel for the river, &c.
+Other roads may be constructed, &c.
 
-Plans to be approved by the Secretary of War.
+ThatRoad when to be located and completed. the said railroad company shall locate the route of said railroad and file a map of such location within one year in the office of the Secretary of the interior, and shall complete its railroad within ten years after the passage of this act; and nolhing herein contained shall be construed as recognizing or denying the authority of the legislature of Utah Territory to create railroad corporations.
 
-That any bridge constructed under this act, and according to itsBridge to be a lawful structure, and a post-route. limitations, shall be a lawful structure, and shall be known and recognized as a post-route, upon which, also, no higher charge shall be made for the transmission over the same of the mails, the troops, and the munitions of war of the United States than the rate per mile paid for their transportationCharges. over the railroads or public highways leading to the said bridge.
+Road when to be located and completed.
 
-Bridge to be a lawful structure, and a post-route.
+TheAct may be amended. Congress reserves to itself the right to alter, amend, or repeal this act whenever in its judgment the interests of the people may require it.
 
-Charges.
+Act may be amended.
 
-That all railway companies desiring to use the said bridge shallAll railway companies to have equal rights to use the bridge.Terms, &c., of use. have and be entitled to equal rights and privileges in the passage of the same, and in the use of the machinery and fixtures thereof, and of all the approaches thereto, under and upon such terms and conditions as shall be prescribed by the Secretary of War, upon hearing the allegations and proofs of the parties in case they shall not agree.
-
-All railway companies to have equal rights to use the bridge.
-
-Terms, &c., of use.
-
-That the plan and specifications, with the necessary drawings ofPlans, &c., to be approved by the Secretary of War.Bridge not to be built, until, &c.Changes. said bridge, shall be submitted to the Secretary of War, for his approval, and until he approve the plan and location of said bridge it shall not be built or commenced; and should any change be made in the plan of said bridge, during the progress of the work thereon, such change shall be subject to the approval of the Secretary of War; and all changes in the construction of said bridge that may be directed by Congress shall be made at the cost and expense of the owners thereof.
-
-Plans, &c., to be approved by the Secretary of War.
-
-Bridge not to be built, until, &c.
-
-Changes.
-
-That the right to alter or amend this act, so as to prevent orAct may be altered, &c. remove all material obstructions to the navigation of said river by the construction of bridges, is hereby expressly reserved.
-
-Act may be altered, &c.
-
-Approved, June 4, 1872.
+Approved, March 3, 1873.
