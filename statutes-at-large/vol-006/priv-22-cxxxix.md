@@ -1,13 +1,11 @@
 ## An Act
 
-for the relief of Hopkins Rice.
+for the relief of Lieutenant Harvey Brown.
 
-June 15, 1832.
+March 2, 1833.
 
-That Hopkins Rice be hereby authorized to enter Authorized to enter certain land.and locate a half quarter section of land of the public land in the state of Alabama, which may be subject to entry at private sale, in lieu of the west half of north-east quarter of section numbered two, township numbered twenty-two, range numbered one west, containing seventy-six and twenty-eight hundredths acres of land, entered by him by mistake, on the twenty-seventh day of December, one thousand eight hundred and twenty-eight, for which half quarter section when entered, a Proviso.patent shall issue as in other cases: Provided, The said Hopkins Rice file in the proper land office a relinquishment to the United States of the said half quarter section of land entered by mistake as aforesaid.
+That the sum of two hundred and fifty-one dollars Payment as a compensation for quarters not furnished. and twelve cents be paid to Lieutenant Harvey Brown, of the United States’ army, out of any money in the treasury not otherwise appropriated, as a compensation for quarters not furnished to him in St. Augustine, in east Florida, for sixteen months and twenty-three days.
 
-Authorized to enter certain land.
+Payment as a compensation for quarters not furnished.
 
-Proviso.
-
-Approved, June 15, 1832.
+Approved, March 2, 1833.
