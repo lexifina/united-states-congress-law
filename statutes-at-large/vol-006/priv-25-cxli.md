@@ -1,11 +1,11 @@
 ## An Act
 
-granting a pension to Robert Casey.
+for the relief of Richard Hendley.
 
-June 28, 1838.
+March 3, 1839.
 
-That the Secretary of War be, and he is hereby, authorized and directed to place the name of Robert Casey, of St. LawrenceTo be placed on pension roll. county, in the state of New York, on the roll of invalid pensioners of the United States; and that he pay him, out of any money in the treasury not otherwise appropriated, at the rate of eight dollars per month, during his natural life, to commence from and after the twenty-first day of April, eighteen hundred and thirty-seven.
+That the Secretary of the Treasury be authorized Payment for accommodations to post-office guard.and directed to pay to Richard Hendley, out of any money in the treasury not otherwise appropriated, ninety-three dollars, as compensation for furnishing a room, fire, and candles to the guards round the old post office thirty-one days.
 
-To be placed on pension roll.
+Payment for accommodations to post-office guard.
 
-Approved, June 28, 1838.
+Approved, March 3, 1839.
