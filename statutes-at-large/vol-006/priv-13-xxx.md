@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Isaac Clason.
+for the relief of James Brahany.
 
-March 24, 1814.
+Feb. 2, 1815.
 
-That there be paid to Isaac Clason, of the cityCertain duties refunded. of New York, out of any unappropriated money in the treasury of the United States, the sum of eighteen thousand nine hundred sixty-three dollars sixty-eight cents, in full of the sum of money which has been paid into the treasury by the said Isaac Clason, for duties on a cargo of sugar imported by him into New York, in August, one thousand eight hundred and five, from Havanna; which sugar he exported to Amsterdam in the ship Ambition, in the month of September then next following: Provided, That prior to the payment of the above mentioned sum of money to the said Isaac Clason, satisfactory proof be exhibited to the comptroller of the treasury, that the said cargo of sugar was landed in some foreign port or place.
+That James Brahany, of the city of Baltimore,Discharge from imprisonment. now and for a long time past, confined in jail, at the suit of the United States, for the penalty incurred for selling spirituous liquor without license, which he is wholly unable to pay, be henceforth discharged, and remain free from imprisonment and arrest, for and on account of the said penalty, and the judgment, suit, costs and charges, touching the same: Provided always, That all property which the said James Brahany may now have, or hereafter may have or acquire, shall be and remain liable for the payment of the said penalty, the judgment, charges and costs of suit thereon, in the same manner as if this act had never been passed.
 
-Certain duties refunded.
+Discharge from imprisonment.
 
-Approved, March 24, 1814.
+Approved, February 2, 1815.
