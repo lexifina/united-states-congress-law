@@ -1,15 +1,17 @@
 ## An Act
 
-to suspend for a limited time, the sale or forfeiture of lands for failure in completing the payment thereon.
+in addition to “An act concerning tonnage and discriminating duties in certain cases.”
 
-April 18, 1818.
+March 3, 1819.
 
-[Obsolete.]
+That the act passed on the Act of April 20, 1818, ch. 112. The act of 20th April, 1818, extended to the vessels of Prussia, Hamburg and Bremen.twentieth of April, one thousand eight hundred and eighteen, entitled “An act concerning tonnage and discriminating duties in certain cases,” be, and the same hereby is, extended, in all its provisions and limitations, to the vessels of Prussia, of the city of Hamburg, and of the city of Bremen.
 
-That the operation of the Act of May 10, 1800, ch. 55. Act of March 3, 1819, ch. 74.sixth condition of the fifth section of the act, entitled “An act to amend the act, entitled ‘An act providing for the sale of the lands of the United States north-west of the Ohio and above the mouth of Kentucky river,’” be, and the same is hereby, suspended until the thirty-first day of March next, in favour of the purchasers of public lands at any of the land offices of the United States: Provided, That the benefit of this act shall not be extended to any one purchaser for a greater quantity than six hundred and forty acres of land.
+Act of April 20, 1818, ch. 112.
 
-Act of May 10, 1800, ch. 55.
+The act of 20th April, 1818, extended to the vessels of Prussia, Hamburg and Bremen.
 
-Act of March 3, 1819, ch. 74.
+And be it further enacted, That the act passed on the third of The act of 3d March, 1815, ch. 76, the act April 20, 1818, ch. 112, and this act to cease on 1st Jan., 1824.March, eighteen hundred and fifteen, entitled “An act to repeal so much of the several acts imposing duties on the tonnage on [of] ships and vessels, and on goods, wares, and merchandise, imported into the United States, as imposes a discriminating duty on tonnage, between foreign vessels and vessels of the United States, and between goods imported into the United States in foreign vessels and vessels of the United States,” and also the act to which this is an addition, together with this act, shall cease and expire on the first day of January, eighteen hundred and twenty-four.
 
-Approved, April 18, 1818.
+The act of 3d March, 1815, ch. 76, the act April 20, 1818, ch. 112, and this act to cease on 1st Jan., 1824.
+
+Approved, March 3, 1819.
