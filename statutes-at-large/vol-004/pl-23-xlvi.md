@@ -1,33 +1,25 @@
 ## An Act
 
-to equalize representation in the territory of Florida, and for other purposes.(a)(a) Notes of the acts relating to the territorv of Florida, vol. iii. p. 654.
+to continue the office of commissioner of pensions.
 
-June 18, 1834.
+March 3, 1835.
 
-Certain counties to elect two, and others one member of the council.
+That the office of commissioner Office continued for two years.of pensions shall be, and the same is hereby, continued for the term of two years, from and alter the fourth day of March next, and no longer.
 
-That the counties of Escambia, Jackson, Gadsden, Leon, Jefferson and St. John’s, in the territory of Florida, shall each be authorized to elect two members of the legislative council of said territory, as now directed by law; all other counties in said territory shall, respectively, be authorized to elect one member each, in the manner now directed, or which shall hereafter be prescribed by law; and such counties as have not at this time a member of said council, shall be authorized to elect one before the next session thereof, on the first Monday of September next.
+Office continued for two years.
 
-And be it further enacted, That it shall not be lawful for the Employment of clerks and printing of laws restricted. legislative council to employ more than three clerks, nor to direct the printing the laws of said territory in more than three newspapers, at the public expense.
+And be it further enacted, That a commissioner of pensions Commissioner to be appointed.shall be appointed by the President of the United States, by and with the advice and consent of the Senate, and that he shall execute, under the direction of the Secretary of War, such duties in relation to the various pension laws, as may be prescribed by the President.
 
-Employment of clerks and printing of laws restricted.
+Commissioner to be appointed.
 
-And be it further enacted, That so much of an act entitled, Part of former act annulled. “An act to provide for the compensation of the officers of the council, and for other purposes,” as provides, in paragraph number seven, for the superintending the printing the acts, revising the proof sheets, and the allowance therefor; so much of the said act in paragraph number eight, as provides for stitching said acts, and the allowance therefor; and so much of the act as provides in the sixteenth paragraph for a clerk in the executive office, be and the same is, hereby annulled.
+And be it further enacted, That the said commissioner shall Salary, and the franking privilege.receive an annual salary of twenty-five hundred dollars, and he shall also have the privilege of franking.
 
-Part of former act annulled.
+Salary, and the franking privilege.
 
-And be it further enacted, That it shall be the duty of the secretary Secretary of the territory to superintend the printing and revision of laws, &c. of the territory to superintend the printing and revision of the laws, and it shall be his duty to send a printed, and not a manuscript copy to the Department of State, and another printed copy to the secretary of the Senate, and clerk of the House of Representatives of the United States, to be laid before Congress; and the amount appropriated by the said legislative Appropriation not to exceed $7000 annually. council shall not exceed, annually, the sum of seven thousand dollars, including their pay, mileage, printing and incidental expenses.
+And be it further enacted, That the duties heretofore required Duties transferred from the Secretary of the Treasury to the Secretary of War. 1828, ch. 53.of, and performed by the Secretary of the Treasury, under the provisions of the act approved on the fifteenth of May, one thousand eight hundred and twenty-eight, granting allowances to the officers and soldiers of the revolutionary army, and in relation to Virginia claims for revolutionary services and deficiency of commutation, be and the same are hereby transferred to, and made the duties of the Secretary of War, from and after the first day of June next.
 
-Secretary of the territory to superintend the printing and revision of laws, &c.
+Duties transferred from the Secretary of the Treasury to the Secretary of War.
 
-Appropriation not to exceed $7000 annually.
+1828, ch. 53.
 
-And be it further enacted, That an act entitled “An act to Act relating to superior court approved. alter and fix permanently the sessions of the superior court of the district of East Florida,” be, and the same is hereby, approved.
-
-Act relating to superior court approved.
-
-And be it further enacted, That the twenty-first section of an Twenty-first section of act of Feb. 15, 1834, [act of Florida,] annulled. act entitled “An act in addition to the several acts now in force, regulating judicial proceedings,” passed February fifteen, one thousand eight hundred and thirty-four, be, and the same is hereby, annulled.
-
-Twenty-first section of act of Feb. 15, 1834, [act of Florida,] annulled.
-
-Approved, June 18, 1834.
+Approved, March 3, 1835.
