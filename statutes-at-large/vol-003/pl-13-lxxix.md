@@ -1,17 +1,55 @@
 ## An Act
 
-to lessen the compensation for marshals, clerks and attorneys in the cases therein mentioned.
+fixing the military peace establishment of the United States.
 
-April 18, 1814.
+March 3, 1815.
 
-[Repealed.]
+Military peace establishment fixed.
 
-That from and after the firstAct of Feb. 28, 1799, ch. 19.Act of March 8, 1824, ch. 26.Certain marshals, attorneys and clerks no longer to have a daily allowance for attending courts. day of June next, there shall not be allowed or paid to either the Marshal or Attorney of the Districts of Massachusetts, Rhode Island, Connecticut, the southern district of New York, or Pennsylvania, nor to the Clerk of the District and Circuit Court of the United States, in either of said districts, any daily compensation for attending on the said courts, and that the Clerks of the District and Circuit Courts of the United States shall be entitled to one half of one per centum and no more on money deposited in court, any law to the contrary notwithstanding.
+Act of April 12, 1808, ch. 43.
 
-Act of Feb. 28, 1799, ch. 19.
+Act of March 30, 1814, ch. 37.
 
-Act of March 8, 1824, ch. 26.
+Act of April 24, 1816, ch. 69.
 
-Certain marshals, attorneys and clerks no longer to have a daily allowance for attending courts.
+Act of March 3, 1817, ch. 35.
 
-Approved, April 18, 1814.
+That the military peace establishment of the United States shall consist of such propotions of artillery, infantry, and riflemen, not exceeding, in the whole, ten thousand men, as the President of the United States shall judge proper, and that the corps of engineers, as at present established, be retained.
+
+And be it further enacted, That the corps of artillery shall have the same organization as is prescribed by the act passed the thirtieth of March, one thousand eight hundred and fourteen; and the regiment Organization.of light artillery the same organization as is prescribed by the act passed the twelfth day of April,one thousand eight hundred and eight; and that Regiments.each regiment of infantry and riflemen, shall consist of one colonel, one lieutenant-colonel, one major, one adjutant, one quartermaster, one paymaster, one surgeon, and two surgeon’s mates, one serjeant-major, one THIRTEENTH CONGRESS. Sess. III. Ch. 81. 1815. 225 quartermaster serjeant, two principal musicians, and ten companies; each company to consist of one captain, one first lieutenant, and one second lieutenant, four serjeants, four corporals, two musicians, and sixty-eight privates.
+
+Organization.
+
+Regiments.
+
+And be it further enacted, That there shall be two majorNumber and grade of officers. generals, and four brigadier generals; the major generals to be entitled to two aids-de-camp, and the brigadier generals to one aid-de-camp each, to be taken from the subalterns of the line, four brigade inspectors, and four brigade quartermasters, and such number of hospital surgeons and surgeon’s mates, as the service may require, not exceeding five surgeons and fifteen mates, with one steward and one wardmaster to each hospital. The brigade inspectors, appointed under this act, shall be taken from the line; and the brigade quartermasters, the adjutants, regimental quartermasters, and paymasters, from the subalterns of the line.
+
+Number and grade of officers.
+
+And be it further enacted, That the compensation, subsistence,Compensation of officers, &c. and clothing of the officers, cadets, non-commissioned officers, musicians, artificers, and privates, composing the military peace establishment, shall be the same as are prescribed by the act, entitled “An act fixing theAct of March 16, 1802, ch. 9. military peace establishment of the United States,” passed sixteenth March, one thousand eight hundred and two, and the act, entitled “AnAct of April 12, 1808, ch. 43. act to raise for a limited time, an additional military force,” passed twelfth April, one thousand eight hundred and eight; and that the major generals shall be entitled to the same compensation as is provided by an act,Act of Jan. 11, 1812, ch. 14. entitled “An act to raise an additional military force,” passed eleventh January, one thousand eight hundred and twelve.
+
+Compensation of officers, &c.
+
+Act of March 16, 1802, ch. 9.
+
+Act of April 12, 1808, ch. 43.
+
+Act of Jan. 11, 1812, ch. 14.
+
+And be it further enacted, That the President of the UnitedHow the corps are to be arranged and completed. States cause to be arranged, the officers, non-commissioned officers, musicians, and privates, of the several corps of troops now in the service of the United States, in such a manner as to form and complete out of the same the corps authorized by this act, and cause the supernumerary officers, non-commissioned officers, musicians, and privates, to be discharged from the service of the United States, from and after the first day of May next, or as soon as circumstances may permit.
+
+How the corps are to be arranged and completed.
+
+And be it further enacted, That to each commissioned officer,Three months’ pay allowed to commissioned officers who shall be deranged. who shall be deranged by virtue of this act, there shall be allowed and paid, in addition to the pay and emoluments to which they will be entitled by law at the time of his discharge, three months’ pay.
+
+Three months’ pay allowed to commissioned officers who shall be deranged.
+
+And be it further enacted, That the several corps authorizedRules and regulations. by this act, shall be subject to the rules and articles of war, be recruited in the same manner, and with the same limitations; and that officers, non-commissioned, musicians, and privates, shall be entitled to the same provision for wounds and disabilities, the same provisions for widows and children, and the same benefits and allowances in every respect, not inconsistent with the provisions of this act, as are authorized by the act of sixteenth March, one thousand eight hundred and two, entitled “An actAct of March 16, 1802, ch. 9. fixing the military peace establishment of the United States,” and the act of the twelfth April, one thousand eight hundred and eight, entitled “An act to raise for a limited time, an additional military force;” andAct of April 12, 1808, ch. 43. that the bounty to the recruit, and compensation to the recruiting officer, shall be the same as are allowed by the aforesaid act of the twelfth of April, one thousand eight hundred and eight.
+
+Rules and regulations.
+
+Act of March 16, 1802, ch. 9.
+
+Act of April 12, 1808, ch. 43.
+
+Approved, March 3, 1815.
