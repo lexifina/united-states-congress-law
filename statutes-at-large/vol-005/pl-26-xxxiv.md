@@ -1,55 +1,131 @@
 ## An Act
 
-to carry into effect a convention between the United States and the Mexican Republic.
+making appropriations for the naval service for the year one thousand eight hundred and forty-one.
 
-June 12, 1840.
+March 3, 1841.
 
 [Obsolete.]
 
-That the President of theBoard of Commissioners to decide in claims under Convention with Mexico. United States, by and with the advice and consent of the Senate, shall appoint two commissioners, who, together with two commissioners to be appointed by the President of the Mexicali Republic, shall form a board, whose duty it shall be to receive and examine all claims, which are provided for by the convention between the United States and the Mexican Republic, concluded at Washington on the eleventh day of April, one thousand eight hundred and thirty-nine, and which may be presented to said commissioners under the same, and to decide thereon according to the provisions of said convention, and the principles of justice, equity, and the law of nations.
+Appropriations.
 
-Board of Commissioners to decide in claims under Convention with Mexico.
+That the following sums be appropriated, in addition to the unexpended balances of former appropriations, out of any unappropriated money in the Treasury, for the naval service, for the year one thousand eight hundred and forty-one, viz:
 
-And be it further enacted, That the President of the UnitedSecretary to be appointed. States, by and with the advice and consent of the Senate, shall appoint a Secretary to said commissioners, in behalf of the United States, versed in the English and Spanish languages.
+For pay of commission, warrant, and petty officers, and seamen, twoPay of officers and seamen. million three hundred and thirty-five thousand dollars;
 
-Secretary to be appointed.
+Pay of officers and seamen.
 
-And be it further enacted, That said commissioners on theCommissioners authorized to make rules. part of the United States, in conjunction with the commissioners on the part of the Mexican Republic, shall be, and they are hereby, authorized to make all needful rules and regulations for conducting the business of their said commission, such rules and regulations not contravening the Constitution of the United States, the provisions of this act, or the provisions of said convention.
+For pay of superintendents, naval constructors, and all the civil establishmentsPay of sup’dis &c. at yards. at the several yards, forty thousand dollars;
 
-Commissioners authorized to make rules.
+Pay of sup’dis &c. at yards.
 
-And be it further enacted, That the compensation of theCompensation. respective officers, for whose appointment provision is made by this act, shall not exceed the following sums, namely: To said commissioners, at the rate of three thousand dollars per annum for each; to the Secretary, at the rate of two thousand dollars per annum. And the PresidentContingent expenses. of the United States shall be, and he is hereby, authorized to make such provision for the contingent expenses of the said commission on the part of the United States, as shall to him appear to be reasonable and proper; and the said salaries and expenses, and likewise all thatSalary and expenses of the arbiter. part of the salary and expenses of the arbiter under said convention which is required thereby to be defrayed by the United States, shall be paid out of any money in the Treasury not otherwise appropriated.
+For provisions, five hundred thousand dollars;Provisions.
 
-Compensation.
+Provisions.
+
+For increase, repair, armament, and equipment of the navy, and wearIncrease, repairs, &c.War steamers. and tear of vessels in commission, two millions of dollars; four hundred thousand dollars of which sum shall be expended in building and equiping war steamers of medium size;
+
+Increase, repairs, &c.
+
+War steamers.
+
+For medicines and surgical instruments, hospital stores, and other expensesMedicines, &c. on account of the sick, thirty thousand dollars;
+
+Medicines, &c.
+
+For improvement and necessary repairs of the navy yard at Portsmouth,Navy yards at Portsmouth. New Hampshire, twenty-five thousand dollars;
+
+Navy yards at Portsmouth.
+
+For improvement and necessary repairs of the navy yard at Charlestown,Charlestown. Massachusetts, forty-two thousand two hundred dollars;
+
+Charlestown.
+
+For improvement and necessary repairs of the navy yard at Brooklyn,Brooklyn. New York, seventy-eight thousand eight hundred dollars;
+
+Brooklyn.
+
+For improvement and necessary repairs of the navy yard at Philadelphia,Philadelphia. Pennsylvania, nine thousand dollars;
+
+Philadelphia.
+
+For improvement and necessary repairs of the navy yard at Washington,Washington. District of Columbia, eleven thousand dollars;
+
+Washington.
+
+For improvement and necessary repairs of the navy yard at Gosport,Gosport. Virginia, forty-nine thousand dollars;
+
+Gosport.
+
+For improvement and necessary repairs of the navy yard near Pensacola,Pensacola. Florida, twenty thousand dollars;
+
+Pensacola.
+
+For defraying the expenses that may accrue for the following purposes,Miscellaneous expenses. viz: For freight and transportation of materials and stores of every description; for wharfage and dockage; storage and rent; travelling expenses of officers, and transportation of seamen; house rent to pursers, when duly authorized; for funeral expenses; for commissions, clerk hire, office rent, stationery, and fuel to navy agents; for premiums420 and incidental expenses of recruiting; for apprehending deserters; for compensation to judges advocate; for per diem allowance to persons attending courts-martial and courts of inquiry, or other services authorized by law; for printing and stationery of every description, and for working the lithographic press; for books, maps, charts, mathematical and nautical instruments, chronometers, models, and drawings; for the purchase and repair of fire engines and machinery; for the repair of steam engines in navy yards; for the purchase and maintenance of oxen and horses, and for carts, timber wheels, and workmen’s tools of every description; for postage of letters on public service; tor pilotage and towing ships of war; for taxes and assessments on public property; for assistance rendered to vessels in distress; for incidental labor at navy yards, not applicable to any other appropriation; for coal and other fuel, and for candles and oil, for the use of navy yards and shore stations, and for no other object or purpose whatever, four hundred and fifty thousand dollars;
+
+Miscellaneous expenses.
+
+Contingent expenses.For contingent expenses for objects not hereinbefore enumerated, three thousand dollars;
 
 Contingent expenses.
 
-Salary and expenses of the arbiter.
+Hospital at Charlestown.For necessary repairs of the hospital building at Charlestown, Massachusetts, one thousand five hundred dollars;
 
-And be it further enacted, That all communications to andCommunications to and from Secretary to be free of postage. from the Secretary of said commissioners appointed under this act, on the business of the commission, shall pass by mail free of postage.
+Hospital at Charlestown.
 
-Communications to and from Secretary to be free of postage.
+Brooklyn.For necessary repairs of the hospital building at Brooklyn, New York, three thousand dollars;
 
-And be it further enacted, That so soon as said commissionThe awards of Commissioners to be reported to Sec. of State. shall be executed and completed according to the provisions of said convention, the commissioners aforesaid shall report to the Secretary of State a list of all the several awards made by them; and the records, documents, and all other papers, in the possession of the commission or its officers, or certified copies or duplicates thereof, shall be deposited in the office of the Secretary of State.
+Brooklyn.
 
-The awards of Commissioners to be reported to Sec. of State.
+Norfolk.For necessary repairs of the hospital building at Norfolk, Virginia, two thousand dollars;
 
-And be it further enacted, That the Secretary of State shallSec. of State to transmit to Sec. of Treas. a certified copy of report of commissioners. transmit to the Secretary of the Treasury a certified copy of the report of said commissioners, or of the award of the arbiter or umpire, as provided by said convention to be made in case of the disagreement of said commissioners; and the Secretary of the Treasury shall cause certificates to be issued, in such form as he may prescribe, showing the amount or proportion of compensation to which each person, in whose favor award shall have been made by said commissioners or umpire, may be entitled as against the Mexican Government on account of the claims provided for by said convention.
+Norfolk.
 
-Sec. of State to transmit to Sec. of Treas. a certified copy of report of commissioners.
+Pensacola.For necessary repairs of tire hospital building at Pensacola, Florida, one thousand five hundred dollars;
 
-And be it further enacted, That it shall be lawful for the384TWENTY-SIXTH CONGRESS. Sess. I. Ch. 35, 36. 1840. Remittance of the money from Mexico.Secretary of the Treasury, and he is hereby authorized and required, to cause any moneys which may be paid by the Mexican Government in satisfaction of said awards, to be remitted on the most advantageous terms to the United States, and all moneys received under said convention, or by virtue of this act, shall be deposited in the Treasury of the United States, and the same are hereby appropriated to be distributed and paid to those entitled thereto according to the provisions of this act; The appropriation thereof.and the Secretary of the Treasury shall distribute the same, in ratable proportions, among the persons aforesaid, according to the proportions which their respective awards shall bear to the whole amount received, and at such time or times as the same shall be received into the Treasury.
+Pensacola.
 
-Remittance of the money from Mexico.
+Pay of marine corps, &c.For pay of officers, non-commissioned officers, musicians, privates, and servants serving on shore, and subsistence of officers of the marine corps, one hundred and seventy-six thousand nine hundred and twenty-seven dollars;
 
-The appropriation thereof.
+Pay of marine corps, &c.
 
-If Mexico, instead of paying the amount of the awards, issue Treasury notes therefor, Sec. of Treas. shall receive said notes.And be it further enacted, That if the Mexican Government, in place of at once paying the amount of said awards, shall see fit to issue Treasury notes therefor as provided by said convention, then it shall be lawful for the Secretary of the Treasury, and he is hereby authorized and required, to receive the said Treasury notes, and to deliver the same to the persons who shall be respectively entitled thereto, in virtue of the awards made under said convention, and of the certificates issued as hereinbefore provided.
+Provisions.For provisions for the non-commissioned officers, musicians, privates, and servants and washerwomen serving on shore, forty-five thousand and fifty-four dollars;
 
-If Mexico, instead of paying the amount of the awards, issue Treasury notes therefor, Sec. of Treas. shall receive said notes.
+Provisions.
 
-Sec. of Trans., in the payment, to retain any money due to the U. S.And be it further enacted, That in the payment of money or the issue of certificates in virtue of this act, the Secretary of the Treasury shall first deduct and retain, or make reservation of, such sums of money, if any, as may be due the United States from persons in whose favor awards shall have been made under said convention.
+Clothing.For clothing, forty-three thousand six hundred and sixty-two dollars.
 
-Sec. of Trans., in the payment, to retain any money due to the U. S.
+Clothing.
 
-Approved, June 12, 1840.
+Fuel.For fuel, sixteen thousand two hundred and seventy-four dollars;
+
+Fuel.
+
+Barracks.For keeping barracks in repair, and for rent of temporary barracks, at New York, six thousand dollars;
+
+Barracks.
+
+Transportation.For transportation of officers, non-commissioned officers, musicians, and privates, and expenses of recruiting, eight thousand dollars;
+
+Transportation.
+
+Medicines, &c.For medicines, hospital supplies, surgical instruments, pay of matron and hospital stewards, four thousand one hundred and forty dollars;
+
+Medicines, &c.
+
+Military stores, &c.For military stores, pay of armorers, keeping arms in repair, accoutrements, ordnance stores, flags, drums, fifes, and other instruments, two thousand three hundred dollars;
+
+Military stores, &c.
+
+Contingent expenses.For contingent expenses of said corps, viz: for freight, ferriage, toll, wharfage, and cartage; for per diem allowance for attending courts-martial and courts of inquiry, compensation to judges-advocate, house rent where there are no public quarters assigned, per diem allowance to enlisted men on constant labor, expenses of burying deceased marines, printing, stationery, forage, postage on public letters, expenses in pursuit of deserters, candles and oil, straw, barrack-furniture, bed-sacks, spades, axes, shovels, picks, carpenters’ tools, and for keeping a horse for the messenger, seventeen thousand nine hundred and eighty dollars;
+
+Contingent expenses.
+
+Lt. Hunter’s invention.For the purpose of making a satisfactory experiment of Lieutenant Hunter’s invention to propel war steamers by horizontal wheels that will be safe from the balls of an enemy, one thousand dollars;
+
+Lt. Hunter’s invention.
+
+Collections of exploring expedition.For defraying the expense of transporting to the city of Washington and arranging and preserving the collections made by the exploring expedition, five thousand dollars.
+
+Collections of exploring expedition.
+
+Approved, March 3, 1841.
