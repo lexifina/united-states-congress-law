@@ -1,19 +1,11 @@
 ## An Act
 
-making Appropriations for the Payment of Navy Pensions for the Year ending the thirtieth of June, one thousand eight hundred and fifty-one.
+to amend the Act to change the Time of holding the Circuit and District Courts of the United States for the District of Ohio.(c)(c) See vol. ii. pp. 201, 420, 568; vol. iii. p. 544; vol. iv. pp. 18, 187, 399 ; vol. v. pp. 215, 488, 652, and Stat. 1846, ch. 26, and ch. 76.
 
-August 17, 1850.
+March 3, 1851.
 
-That the following Appropriations for the pay of navy pensions. sums be, and the same are hereby, appropriated, out of any money in the treasury not otherwise appropriated, for the pay of navy pensions for the year ending the thirtieth of June, one thousand eight hundred and fifty-one:
+That the term of the Terms of courts in Ohio. Circuit and District Courts of the United States for the district of Ohio now required by law to commence on the third Tuesday of May in 631THIRTY-FIRST CONGRESS. Sess. II. Ch. 40, 41. 1851. each year shall hereafter commence on the third Tuesday of April in each year, and all provisions of law now applicable to the holding of said May term shall apply to the said April term.
 
-Appropriations for the pay of navy pensions.
+Terms of courts in Ohio.
 
-For pay of invalid pensions, forty thousand dollars.For pay of invalid pensions.
-
-For pay of invalid pensions.
-
-To pay the pensions of invalids who were wounded on board of private Invalids who were wounded on board of private armed vessels, etc. armed vessels during the last war with Great Britain, three thousand dollars.
-
-Invalids who were wounded on board of private armed vessels, etc.
-
-Approved, August 17, 1850.
+Approved, March 3, 1851.
