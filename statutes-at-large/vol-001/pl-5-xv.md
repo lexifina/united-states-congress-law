@@ -1,33 +1,13 @@
 ## An Act
 
-laying an additional Duty on Salt imported into the United States, and for other purposes.
+to provide for the Widows and Orphans of certain deceased Officers.
 
-July 8, 1797.
+March 14, 1798.
 
-[Repealed.]
+[Obsolete.]Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That the provisions for widows and orphans of commissioned officers of troops of the United States, Ante, p. 390.contained in the first section of the law passed on the seventh day of June, one thousand seven hundred and ninety-four, intituled “An act in addition to the act making further and more effectual provision for the protection of the frontiers of the United States,” be and the same are hereby extended to the widows and orphan children of commissioned officers of the troops of the United States, and of the militia, who have died by reason of wounds received since the fourth day of March, one thousand seven hundred and eighty-nine, in the actual service of the United States: Provided, application shall be made within two years after the end of the present session of Congress.
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,Eight cents additional duty on salt imported in vessels of the U. States. That from and after the thirtieth day of September next, there shall be levied, collected and paid upon all salt imported into the United States, in ships or vessels of the United States, in addition to the duty of twelve cents now payable by law, eight cents per bushel, and on all salt which, after the saidEight cents and ten per cent, thereon, laid upon other vessels. thirtieth day of September, shall be imported into the United States, in ships or vessels not of the United States, the like additional duty of eight cents, and ten per centum thereon.
+[Obsolete.]
 
-Eight cents additional duty on salt imported in vessels of the U. States.
+Ante, p. 390.
 
-Eight cents and ten per cent, thereon, laid upon other vessels.
-
-And be it further enacted, That all drawbacks and allowancesDrawbacks and allowances to apply to the additional duty. now authorized by law, in relation to the existing duty on salt imported into the United States, shall apply to the additional duty laid by this act, and that in addition thereto, there shall be allowed and paid upon provisions salted within the United States, except upon dried fish, upon the exportation thereof to any foreign port or place as follows, viz: on pickled fish at the rate of twelve cents per barrel, and on other provisionsAdditional drawbacks and allowances. at the rate of ten cents per barrel; and from and after the first day of January next there shall be an addition of thirty-three and a third per centum to the allowances now respectively granted to ships or vessels employed in the bank or other cod fisheries, and in the terms provided FIFTH CONGRESS. Sess. I. Ch. 16, 17. 1797.534by an act entitled “An act concerning certain fisheries of the United States and for the regulation and government of the fishermen employed therein,” and during the continuance of the said act.
-
-Drawbacks and allowances to apply to the additional duty.
-
-Additional drawbacks and allowances.
-
-Mode of executing this act.
-
-And be it further enacted, That the act entitled “An act to provide more effectually for the collection of the duties imposed by law Ante, p. 145.on goods, wares and merchandise imported into the United States, and on the tonnage of ships or vessels,” shall extend to and be in full force for the collection of the additional duty laid by this act, and generally for the execution thereof, as fully and effectually, as if every regulation, restriction, penalty, provision, clause, matter and thing therein contained had been herein inserted and re-enacted.
-
-Ante, p. 145.
-
-Limitation.
-
-And be it further enacted, That this act shall continue in Repealed March 3, 1807.force for two years, and from thence unto the end of the next session of Congress, and no longer.
-
-Repealed March 3, 1807.
-
-Approved, July 8, 1797.
+Approved, March 14, 1798.
