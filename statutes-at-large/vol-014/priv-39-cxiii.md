@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to Anna E. Ward.
+for the Relief of the Orphan Children of John Faris.
 
-June 8, 1866.
+Feb. 28, 1867.
 
-Pension to Anna E. Word.
+Pension to children of John Faris.
 
-That the Secretary of the Interior be, and is hereby, authorized and directed to place the name of Anna E. Ward, of the city of Washington, D. C., widow of the late Joseph D. Ward, second Kentucky volunteers, on the list of pensioners, and pay or cause to be paid to her the sum of eight dollars per month during her widowhood; and in the event of the marriage or death of said Anna E. Ward, then to the minor children of Joseph D. Ward, subject to the limitations and restrictions of the pension laws; this act to take effect from and after its passage.
+That the Secretary of the Interior be, and he is hereby, authorized and directed to pay, or cause to be paid, to the legally appointed guardian of the orphan children of John Faris, deceased, formerly of Paris, Henry county, Tennessee, until they severally attain the age of sixteen years, the pension awarded to the orphan children of soldiers killed in the line of duty, the same to be paid under the restrictions and limitations of the general pension laws.
 
-Approved, June 8, 1866.
+Approved, February 28, 1867.
