@@ -1,13 +1,13 @@
 ## An Act
 
-to continue in force an act entitled “An act relating to settlers on lands of the United States.”
+to authorize the Secretary of War to convey a lot or parcel of land, belonging to the United States, lying in Jefferson county, in the stale of Virginia.
 
-April 20, 1818.
+March 3, 1819.
 
-That an act, entitled, “An Act of March 25, 1816, ch. 35. The act continued until 3d March, 1819.act relating to settlers on the lands of the United States,” passed the twenty-fifth of March, one thousand eight hundred and sixteen, be, and the same is hereby, continued in force for one year from and after the third day of March last.
+That the Secretary of War The Secretary of War authorized to convey Keep-Tryst Furnace, &c. upon terms conducive to the interest of the United States. The money to be deposited in the Treasury.be, and he is hereby, authorized to convey, by deed, in fee simple, to a certain John Peacher, a lot, or parcel of land, with the appurtenances belonging to the same, lying in Jefferson county, in the state of Virginia, called the Keep-Tryst Furnace, and containing two hundred and twenty-one acres, belonging to the United States, upon such terms as he may think most conducive to the interest of the United States; and the money arising from the sale thereof to deposit in the treasury of the United States.
 
-Act of March 25, 1816, ch. 35.
+The Secretary of War authorized to convey Keep-Tryst Furnace, &c. upon terms conducive to the interest of the United States.
 
-The act continued until 3d March, 1819.
+The money to be deposited in the Treasury.
 
-Approved, April 20, 1818.
+Approved, March 3, 1819.
