@@ -1,25 +1,11 @@
-## An Act
+## Resolution
 
-extending the privilege of franking letters to the Delegate from the Territory of the United States, northwest of the river Ohio; and making provision for his compensation.
+respecting certain property of the United States, in the possession of Thomas Claxton, James Mathers and Thomas Dunn, doorkeepers to Congress.
 
-Dec. 15, 1800.
+March 2, 1801.
 
-[Obsolete.]
+Resolved by the Senate and House of Representatives of the United States of America in Congress assembled,
 
-Privilege of franking letters to the delegate from the territory northwest of the river Ohio.
+That Thomas Claxton, James Mathers and Thomas Dunn, be permitted to occupy, free of rent, until otherwise directed by Congress, the houses now in their respective possession, the property of the United States, in the public square in the city of Washington on which the Capitol stands, together with a small piece of ground contiguous to each, for a garden, to be inclosed in such a manner as not to interfere with any of the public streets or avenues passing through the said square.
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That the present delegate to Congress from the territory of the United States, north-west of the river Ohio, and every future delegate from the said territory, shall be entitled to the privilege of sending and receiving letters, free of postage, on the same terms, and under the same restrictions, as are provided for the members of the Senate and of the House of RepresentativesVol. i. 733. of the United States, by the act intituled “An act to establish the post-office of the United States.”
-
-Vol. i. 733.
-
-Delegate to receive letters free of postage.
-
-And be it further enacted, That the present delegate from the aforesaid territory be authorized to receive, free of postage, under the said restrictions, any letters directed to him, and which shall have arrived at the seat of government, prior to the passage of this act.
-
-Compensation to delegate from the territory.
-
-And be it further enacted, That the said delegate, and every future delegate from the territory of the United States, northwest of the river Ohio, shall receive for his travelling expenses and attendance in Congress, the same compensation as is, or may be allowed, by law, to 1796, ch. 3.the members of the House of Representatives of the United States; to be certified and paid in the same manner.
-
-1796, ch. 3.
-
-Approved, December 15, 1800.
+Approved, March 2, 1801.
