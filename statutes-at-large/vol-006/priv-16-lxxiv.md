@@ -1,11 +1,11 @@
 ## An Act
 
-granting a pension to Samuel Shelmerdine.
+for the relief of Peter Doxtator and Jacob Weaver.
 
-March 3, 1835.
+May 14, 1836.
 
-That the Secretary of War be, and he is herebyName to be placed on pension roll, &c. required to place the name of Samuel Shelmerdine, of the city and county of St. Louis, in the state of Missouri, upon the roll of invalid pensioners, and to pay him at the rate of eight dollars per month during his natural life, commencing on the first day of January, one thousand eight hundred and thirty-four.
+That the Secretary of War be authorized and required to place the names of Peter Doxtator and Jacob Weaver, onTo be placed on pension list. the list of revolutionary pensioners, and pay to each of them the sum of eighty dollars, per annum, commencing on the fourth day of March, eighteen hundred and thirty-one, and to continue during their natural lives.
 
-Name to be placed on pension roll, &c.
+To be placed on pension list.
 
-Approved, March 3, 1835.
+Approved, May 14, 1836.
