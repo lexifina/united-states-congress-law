@@ -1,11 +1,15 @@
 ## An Act
 
-for the relief of Mam L. Mills.
+for the relief of Benjamin S. Roberts.
 
-May 31, 1844.
+March 1, 1845.
 
-That the Postmaster-General be authorized, and is hereby required, to cause to be audited and paid to Adam L. MillsPayment for carrying the mail. the additional amount which may be found due him under a contract for carrying the mail from Vandalia, Illinois, to St. Louis, Missouri, dated the seventeenth day of October, in the year eighteen hundred and thirty-seven, at the rate of pay for the highest grade of service mentioned in said contract, from the eighteenth day of July, eighteen hundred and thirty-eight, to the full period for which said Mills carried the mail, under said contract, in four-horse post-coaches: and that the same be paid out of any moneys in the treasury appropriated for the use of the Post Office Department.
+That the Secretary of the Treasury be, and heConditionally discharged from further liability on a judgment, &.c. is hereby, authorized and directed to release and discharge Benjamin S. Roberts from all liability to the United States for or on account of any judgment or judgments, decree or decrees, bonds, or obligations, in favor of the United States against him; he, the said Roberts, releasing and conveying to the United States all his right, title, and interest in and to all the lands mentioned and described in a certain mortgage deed made, executed, and delivered to the United States, on the thirteenth day of April, anno Domini eighteen hundred and thirty-nine, by the said Benjamin S. Roberts.
 
-Payment for carrying the mail.
+Conditionally discharged from further liability on a judgment, &.c.
 
-Approved, May 31, 1844.
+His accounts as a lieutenant to be settled.
+
+And be it further enacted, That the Secretary of the Treasury be, and he is hereby, authorized and directed to adjust and settle the account for services, pay, and rations of the said Benjamin S. Roberts, prior to his resignation of the office of lieutenant in the line of the army of the United States.
+
+Approved, March 1, 1845.
