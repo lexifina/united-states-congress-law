@@ -1,15 +1,11 @@
 ## An Act
 
-relating to Inventories and Accounts of the Property of the United States in Public Buildings and Grounds.
+authorizing the Secretary of the Treasury to change the Name of Steamer “New England,” to “City of Portland.”
 
-June 4, 1872.
+March 3, 1873.
 
-That to carry out more effectuallyAnnual statement to be made of public property in public buildings and grounds.1870, ch. 300.Vol. xvi. p. 364. the second section of an act entitled “An act to provide inventories and accounts of the property of the United States in the public buildings and grounds belonging to the United States in the District of Columbia,” approved July fifteenth, eighteen hundred and seventy, that it shall be the duty of the officer or officers, having in charge the property of the United States in and about the Capitol, the President’s house, and the botanical garden to furnish an annual statement to the Architect of the Capitol extension, by the first day of December in each year, setting forth the public property in all the buildings, rooms, and grounds, under their charge, purchased during each year, and an account of the disposition of such property during the same period, whether by sale or otherwise.
+ThatName of steamer “New England” changed to “City of Portland.” the Secretary of the Treasury be, and he is hereby, authorized to change the name of the steamer “New England,” of Eastport, Maine, to that of “City of Portland,” and grant a new register to said steamer.
 
-Annual statement to be made of public property in public buildings and grounds.
+Name of steamer “New England” changed to “City of Portland.”
 
-1870, ch. 300.
-
-Vol. xvi. p. 364.
-
-Approved, June 4, 1872.
+Approved, March 3, 1873.
