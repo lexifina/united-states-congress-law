@@ -1,35 +1,29 @@
 ## An Act
 
-to extend the time for locating Virginia military land warrants, and for returning the surveys thereon to the Secretary of the department of War.
+to establish the Districts of Mumphreymagog, of Oswegatchie, and of the White Mountains.
 
-March 16, 1810.
+March 2, 1811.
 
-Act of June 9, 1794, ch. 62.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,Mumphreymagog district established. That from and after the first day of April next, all that part of the state of Vermont, lying east of lake Mumphreymagog, and including also all such shores and waters of the said lake, as lie within the said state, shall constitute a district, to be called the district of Mumphreymagog; of which Derby shall be the sole port of entry; and a collector for the said district shall be appointed to reside at the said port of entry.
 
-Act of May 10, 1800, ch. 55.
+Mumphreymagog district established.
 
-Act of March 3, 1803, ch. 30.
+And be it further enacted, That from and after the first day656 ELEVENTH CONGRESS. Sess. III. Ch. 32. 1811. ofOswegatchie district established. April next, all the shores and waters of the river St. Lawrence, which lie in the state of New York, east of the western boundary of the county of St. Lawrence, and west of the western boundary of the collection district of Champlain, shall constitute a district to be called the district of Oswegatchie, of which Ogdenburgh shall be the sole port of entry, and a collector for the said district shall be appointed to reside at Ogdenburgh. And the President of the United States is authorized to establish another place in the said district to be a port of delivery only; and a surveyor shall be appointed to reside at such port of delivery.
 
-Act of March 19, 1804, ch. 33.
+Oswegatchie district established.
 
-Act of 1807.
+And be it further enacted, ThatWhite mountain a district established. all that part of the state of New Hampshire which lies adjacent to the northern boundary of the United States, and north of forty-four degrees thirty minutes north latitude, shall from and after the first day of April next, constitute a district to be called the district of “White Mountains;” the President of the United States is authorized to establish a place in the said district to be the port of entry; and a collector shall be appointed to reside at the said place.
 
-Act of March 21, 1808, ch. 37.
+White mountain a district established.
 
-Act of 1810.
+And be it further enacted, ThatPort of entry for district of Vermont may be altered. the President of the United States be, and he is hereby authorized to alter the place which had heretofore been designated to be the port of entry for the district of Vermont, and to establish another place to be such port of entry.
 
-Act of July 5, 1813, ch. 7.
+Port of entry for district of Vermont may be altered.
 
-Act of 1814.
+And be it further enacted, ThatCompensations of the collectors. from and after the first day of April next, the collectors of the districts established by this act, and the collectors of the districts of Vermont, Champlain and Sackett’s Harbour and Oswego, shall each receive, in addition to the fees and commissions1799, ch. 22. allowed by law, an annual salary of five hundred dollars a year; and the annual salary heretofore allowed to the collectors of the three last mentioned districts shall, from and after the said first day of April, be discontinued; and the surveyor to be appointed for the district of Oswegatchie shall receive, in addition to the fees allowed by law, a salary of one hundred and fifty dollars a year.
 
-Act of 1818.
+Compensations of the collectors.
 
-Act of 1821.
+1799, ch. 22.
 
-Act of 1823.
-
-Five years allowed to obtain warrants and complete locations, and seven years to return the surveys.
-
-That the officers and soldiers of the Virginia line on continental establishment, their heirs or assigns, entitled to bounty lands within the tract reserved by Virginia, between the Little Miami and Sciota rivers, for satisfying the legal bounties to her officers and soldiers upon continental establishment, shall be allowed a further term of five years, from and after the passage of this act, to obtain warrants and complete their locations, and a further term of seven years, from and after the passage of this act as aforesaid, to return their surveys and warrants, or certified copies of warrants to the office of the secretary of the war department, any thing in any former act to the contrary notwithstanding: Provided, that no locations as aforesaid, within the above mentioned tract, shall, after the passing of this act, be made on tracts of land for which patents had previously been issued, or which had been previously surveyed; and any patent which may nevertheless be obtained for land located contrary to the provisions of this section, shall be considered as null and void.
-
-Approved, March 16, 1810.
+Approved, March 2, 1811.
