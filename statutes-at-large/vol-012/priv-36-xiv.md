@@ -1,13 +1,11 @@
 ## An Act
 
-for the Relief of Elisabeth M. Cocke, Widow of Major James H. Cocke, late Marshal of the District of Texas.
+for the Relief of O. F. D. Fairbanks, Frederick Dodge, and the Pacific Mail Steamship Company.
 
-April 6, 1860.
+January 23, 1861.
 
-Preamble.
+That there be paid, out of anyPayments to be made to O. F. D. Fairbanks, Frederick Dodge, and Pacific Mail Steamship Company. money in the treasury not otherwise appropriated, to O. F. D. Fairbanks the sum of two hundred and fifty dollars; to Frederick Dodge, Indian agent at Carson’s Valley, six hundred and fourteen dollars and thirty-eight cents; and to the Pacific Mail Steamship Company, four hundred and twelve dollars and fifty cents for transportation, clothing, and board of the survivors of the Sublette Cut-off massacre, in Utah Territory, on the twenty-seventh of July, Anno Domini eighteen hundred and fifty-nine.
 
-That the Secretary of the Treasury be, and hereby is, authorized to stay the issuance of execution on saidIssuing of execution on the judgment against Elizabeth M. Cocke, to be stayed, if the sureties of James H. Cocke consent. judgment for such time as in his opinion will enable said administratrix to prosecute to final judgment a suit against Henry B. Martin, deputy marshal of said James H. Cocke, who received and embezzled the money for which said judgment in favor of the United States versus said Elizabeth M. Cocke, administratrix as aforesaid, was rendered: Provided, however, That before such stay of execution shall be granted, the securities of said James H. Cocke shall enter their consent thereto on the records of the court in which said judgment was rendered.
+Payments to be made to O. F. D. Fairbanks, Frederick Dodge, and Pacific Mail Steamship Company.
 
-Issuing of execution on the judgment against Elizabeth M. Cocke, to be stayed, if the sureties of James H. Cocke consent.
-
-Approved, April 6, 1860.
+Approved, January 23, 1861.
