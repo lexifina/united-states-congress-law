@@ -1,13 +1,11 @@
 ## An Act
 
-confirming Anthony Cavalier and Peter Petit in their claim to a tract of land.
+for the relief of Samuel S. Lord and the owners and crew of the fishing schooner Mary and Sally of York, in the state of Maine.
 
-Feb. 28, 1820.
+Jan. 27, 1835.
 
-That Anthony Cavalier, and Peter Petit, of the Claim to a tract of land confirmed.state of Louisiana, shall be, and they are hereby, confirmed in their claim to a tract of land, containing two thousand and sixty-five acres, being an island in the Mississippi river, known by the name of Apple island; for which tract of land the said Anthony Cavalier and Peter Proviso.Petit shall be entitled to a patent: Provided, That nothing in this act shall affect the claim or claims of any person or persons to the same land, or any part thereof, derived from the United States, if any such there be, or the claim or claims of any other person or persons whatsoever.
+That the Collector of the Customs for the port of Allowance to a fishing schooner lost at sea.York, in the state of Maine, is hereby authorized to pay to Samuel S. Lord, master, and the owners and crew of the fishing schooner Mary and Sally, to be distributed according to law, the same said vessel would have been entitled to receive as a bounty or drawback, if she had been actually at sea during the whole time required by law to be entitled to said bounty, she having been lost before she had accomplished her full term required by law.
 
-Claim to a tract of land confirmed.
+Allowance to a fishing schooner lost at sea.
 
-Proviso.
-
-Approved, February 28, 1820.
+Approved, January 27, 1835.
