@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Charles Humphrey.
+for the relief of Thomas Taylor, junior.
 
-May 17, 1824.
+March 3, 1825.
 
-That there be paid to Charles Humphrey, late a captain in the army of the United States, out of any money in thePayment to him for premium for enlisting recruits. treasury not otherwise appropriated, the sum of fifty-two dollars; it being the premium to which he is entitled for enlisting certain recruits for the army; a sum which has been withheld at the treasury, upon the supposition that he was indebted to the United States.
+That the Secretary of the Treasury be, and is hereby, authorized and directed to pay Thomas Taylor, junior, out ofPayment to him for filling up, &c., on the north side of the President’s house, &c. any moneys in the treasury not otherwise appropriated, one thousand and eighty-one dollars and sixty cents, being in full for filling up and gravelling the carriage way on the north side of the President’s house, and for work done on New York avenue, between Seventeenth street west, and the President’s wall.
 
-Payment to him for premium for enlisting recruits.
+Payment to him for filling up, &c., on the north side of the President’s house, &c.
 
-Approved, May 17, 1824.
+Approved, March 3, 1825.
