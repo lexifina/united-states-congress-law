@@ -1,13 +1,11 @@
 ## An Act
 
-for the relief of Elizabeth Mays.
+for the relief of Thomas Porter, of Indiana.
 
-March 25, 1830.
+March 2, 1831.
 
-That a pension of one hundred and fourteen dollarsA pension granted. per annum, for the term of five years from the third day of September, one thousand eight hundred and twenty-nine, be allowed and paid, in half-yearly payments, out of the Navy Pension Fund, to Elizabeth Mays, the mother of Wilson Mays, late a Carpenter’s Mate in the Navy Proviso.of the United States: Provided, however, That such pension shall be deemed to continue only during the life and widowhood of the said Elizabeth Mays.
+That the Secretary of War be, and he is hereby, authorized and required to place the name of Thomas Porter on theTo be placed on invalid pension list. list of invalid pensioners, and to pay him at the rate of eight dollars per month, to commence on the first day of January, eighteen hundred and thirty-one.
 
-A pension granted.
+To be placed on invalid pension list.
 
-Proviso.
-
-Approved, March 25, 1830.
+Approved, March 2, 1831.
