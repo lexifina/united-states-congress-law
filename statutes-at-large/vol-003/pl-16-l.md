@@ -1,17 +1,11 @@
 ## An Act
 
-to authorize the Secretary of State to cause the laws of the Michigan territory to be printed and distributed, and for other purposes.
+to authorize the clerk of the district court of the United States for the district of Louisiana, to appoint a deputy to aid him in the discharge of the duties of his office.
 
-April 24, 1820.
+March 3, 1821.
 
-The laws of Michigan in force, to be printed under the direction of the Secretary of State, &c.
+That the clerk of the district The clerk of the district court of Louisiana authorized to appoint a deputy, &c.court of the United States for the district of Louisiana, shall be authorized to appoint a deputy to aid him in the discharge of the duties of his office; and that the said clerk shall be, in all respects, liable for the acts of his said deputy.
 
-Proviso.
+The clerk of the district court of Louisiana authorized to appoint a deputy, &c.
 
-That the laws of the Michigan territory in force, shall be printed, under the direction of the Secretary of State; and that a competent number of copies thereof shall be distributed among the people of said territory, as the governor and judges thereof shall direct: Provided, That the expense of such printing shall not exceed twelve hundred and fifty dollars.
-
-And be it further enacted, That fifteen sets of the laws of the Fifteen sets of the laws of the United States to be transmitted to Michigan, &c. United States, which were compiled by order of Congress, and published by Bioren and Duane, in one thousand eight hundred and fifteen, shall be transmitted by the Secretary of State, to said territory to be distributed therein, as the local government thereof may direct.
-
-Fifteen sets of the laws of the United States to be transmitted to Michigan, &c.
-
-Approved, April 24, 1820.
+Approved, March 3, 1821.
