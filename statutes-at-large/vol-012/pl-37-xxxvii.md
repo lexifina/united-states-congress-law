@@ -1,25 +1,29 @@
 ## An Act
 
-concerning the Attorney-General and the Attorneys and marshals of the several Districts.
+to provide for the Appointment of additional Clerks in the Office of the Assistant Treasurer at New York, and for other Purposes.
 
-August 2, 1861.
+March 6, 1862.
 
-1861, ch. 65.
+That the Assistant TreasurerAssistant Treasurer at New York may appoint additional clerks, &c. of the United States at New York be, and he hereby is, authorized to appoint, from time to time, by and with the consent and approbation of the Secretary of the Treasury, such other clerks, messengers, and watchmen, in addition to those already employed by him, as the exigencies of the public business may require, at rates of compensationCompensation. to be fixed by the Secretary of the Treasury: Provided, That such rates shall in no case exceed those now allowed by law for the several persons similarly employed in the office of the said Assistant Treasurer. The compensation for such additional clerks, messengers, and watchmen, for the current and next fiscal year, shall be paid out of any moneys in the Treasury not otherwise appropriated. EstimatesEstimates. for compensation for such additional clerks, messengers, and watchmen, alter the next fiscal year, shall be submitted by the Secretary of the Treasury with his annual estimates.
 
-Post, p. 327.
+Assistant Treasurer at New York may appoint additional clerks, &c.
 
-That the Attorney-General of the United States be, and he is hereby, charged with the general superintendenceAttorney-General to have superintendence of district-attorneys and marshals. and direction of the attorneys and marshals of all the districts in the United States and the Territories as to the manner of discharging their respective duties; and the said district-attorneys and marshals are hereby required to report to the Attorney-General an account of their official proceedings, and the state and condition of their respective offices, in such time and manner as the Attorney-General may direct.
+Compensation.
 
-Attorney-General to have superintendence of district-attorneys and marshals.
+Estimates.
 
-And be it further enacted, That the Attorney-General be andAttorney-General may employ counsel to aid district-attorneys. he is hereby, empowered, whenever in his opinion the public interest may require it, to employ and retain (in the name of the United States) such attorneys and counsellors-at-law as he may think necessary to assist the district-attorneys in the discharge of their duties, and shall stipulate withCompensation such assistant counsel the amount of compensation.
+And be it further enacted, That the said Assistant TreasurerDeputy Assistant Treasurer at New York.Appointment. of the United States at New York be, and he hereby is, further authorized to appoint, with the approbation of the Secretary of the Treasury, a competent person from among his clerks who shall be called the Deputy Assistant Treasurer of the United States. The said Deputy Assistant Treasurer, in addition to the duties performed by him and anyDuties. others which he may be required to perform by the said Assistant Treasurer, is hereby authorized to witness the execution of any and all transfers of Government stock and powers of attorney, and sign all receipts for patent fees and bullion receipts, with like effect as if the same were witnessed and signed, respectively, by the said Assistant Treasurer in person. The said Deputy Assistant Treasurer shall receive an additional compensation of one thousand dollars per annum, to beCompensation. paid out of any money in the Treasury not otherwise appropriated: Provided, That the total compensation received by him shall not exceed three thousand dollars per annum.
 
-Attorney-General may employ counsel to aid district-attorneys.
+Deputy Assistant Treasurer at New York.
 
-Compensation
+Appointment.
 
-Additional clerks.
+Duties.
 
-And be it further enacted, That the Attorney-General shall have power to increase the clerical force of his office to discharge the increased duties of the same, occasioned by this act, by appointing additional clerks, not exceeding two, and may fix their compensation at an annual salary not exceeding fourteen hundred dollars each per annum.
+Compensation.
 
-Approved, August 2, 1861.
+And be it further enacted, That the sum of two thousand fiveAppropriation for blank checks for Sub-treasury. hundred dollars be, and the same is hereby appropriated, out of any money in the Treasury not otherwise appropriated, for the purchase of blank checks for the use of the Sub-treasury.
+
+Appropriation for blank checks for Sub-treasury.
+
+Approved, March 6, 1862.
