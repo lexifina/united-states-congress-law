@@ -1,11 +1,19 @@
 ## An Act
 
-to authorize Officers of the executive Departments to administer Oaths in certain Cases.
+to amend an Act entitled “An Act to authorize the Refunding of the national Debt.”
 
-March 7, 1870.
+Jan. 20, 1871.
 
-That any officer or clerk of anyCertain officers and clerks of departments may administer certain oaths. of the executive departments of the government, who shall be lawfully detailed to investigate frauds or attempts to defraud on the government, or any irregularity or misconduct of any officer or agent of the United States, shall have power to administer oaths to affidavits taken in the course of any such investigation.
+1870, ch. 256.
 
-Certain officers and clerks of departments may administer certain oaths.
+Ante, p. 272.
 
-Approved, March 7, 1870.
+Amount of five per cent bonds may be increased to $500,000,000, and interest made payable quarterly.
+
+That the amount of bonds authorized by the act approved July fourteen, eighteen hundred and seventy, entitled “An act to authorize the refunding of the national debt,” to be issued bearing five per centum interest per annum, be, and the same is, increased to five hundred millions of dollars, and the interest of any portion of the bonds issued under said act, or this act, may, at the discretion of the Secretary of the Treasury, be made payable quarter-yearly: Provided,Proviso.Total amount not to exceed, &c. however, That this act shall not be construed to authorize any increase of the total amount of bonds provided for by the act to which this act is an amendment.
+
+Proviso.
+
+Total amount not to exceed, &c.
+
+Approved, January 20, 1871.
