@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Nicholas Hibner, late a Private in the Sixth Regiment Missouri State Militia.
+for the Relief of John Morean, of Machias, N. Y.
 
-April 17, 1866.
+Feb. 18, 1867.
 
-That the Secretary of the Interior be, and he is hereby, authorized and directed to place the name of Pension to Nicholas Hibner.Nicholas Hibner, of Caldwell county, Missouri, and late a private in the sixth regiment (cavalry) Missouri State militia, commanded by Col. Catherwood, upon the list of pensioners, at the rate of eight dollars per month, to commence on the passage of this act, and to continue during his natural life.
+Pension to John Morean.
 
-Pension to Nicholas Hibner.
+That the Secretary of the Interior be, and he is hereby, authorized and directed to place the name of John Morean, of Machias, N. Y., a soldier of the war of eighteen hundred and twelve, upon the pension rolls, at the rate of eight dollars per month, and to continue during his natural life.
 
-Approved, April 17, 1866.
+Approved, February 18, 1867.
