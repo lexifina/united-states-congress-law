@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to Thomas Clair.
+granting a Pension to Matilda Sullivan.
 
-May 6, 1870.
+Feb. 27, 1871.
 
-That the Secretary of the InteriorPension to Thomas Clair. be, and he is hereby, authorized and directed to place on the pension638FORTY-FIRST CONGRESS. Sess. II. Ch. 96, 97, 99, 100, 101. 1870. roll, subject to the provisions and limitations of the pension laws, the name of Thomas Clair, father of Robert Clair, late a private in company D, twenty-seventh regiment United States infantry, at the rate of eight dollars per month, from and after the passage of this act.
+That the Secretary of thePension to Matilda Sullivan. Interior be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of Matilda Sullivan, widow of John S. Sullivan, late first mate of the steamer “John Raine,” United States navy, and to pay her a pension from and after the passage of this act, during her widowhood.
 
-Pension to Thomas Clair.
+Pension to Matilda Sullivan.
 
-Approved, May 6, 1870.
+Approved, February 27, 1871.
