@@ -1,15 +1,21 @@
 ## An Act
 
-to strengthen the public Credit.
+to enlarge the Jurisdiction of the probate Courts in Idaho Territory.
 
-March 18, 1869.
+Dec. 13, 1870.
 
-The faith of the United States pledged to the payment in coin, or its equivalent, of all obligations of the United States, &c. except, &c.
+Probate courts in Idaho to have jurisdiction in certain civil and criminal cases;
 
-That in order to remove any doubt as to the purpose of the government to discharge all just obligations to the public creditors, and to settle conflicting questions and interpretations of the laws by virtue of which such obligations have been contracted, it is hereby provided and declared that the faith of the United States is solemnly pledged to the payment in coin or its equivalent of all the obligations of the United States not bearing interest, known as United States notes, and of all the interest-bearing obligations of the United States, except in cases where the law authorizing the issue of any such obligation has expressly provided that the same may be paid in lawful money or other currency than gold and silver. But none of saidInterest-bearing obligations not already due, not to be paid before maturity, unless, &c. interest-bearing obligations not already due shall be redeemed or paid before maturity unless at such time United States notes shall be convertible into coin at the option of the holder, or unless at such time bonds of the United States bearing a lower rate of interest than the bonds to be redeemed can be sold at par in coin. And the United States alsoRedemption of the United States notes in coin. solemnly pledges its faith to make provision at the earliest practicable period for the redemption of the United States notes in coin.
+That the probate courts of the Territory of Idaho, in their respective counties, in addition to their probate jurisdiction, be, and they are hereby, authorized to hear and determine all civil causes wherein the damage or debt claimed does not exceed the sum of five hundred dollars, exclusive of interest, and such criminal cases arising under the laws of the Territory as do not require the intervention of a grand jury: Provided, That they shall not havebut not in land, chancery, or divorce cases. jurisdiction in any matter in controversy, when the title, boundary, or right to the peaceable possession of land may be in dispute, or in chancery or divorce cases : And provided further, That in all cases an appealAppeals. may be taken from any order, judgment, or decree of said probate courts to the district court.
 
-Interest-bearing obligations not already due, not to be paid before maturity, unless, &c.
+but not in land, chancery, or divorce cases.
 
-Redemption of the United States notes in coin.
+Appeals.
 
-Approved, March 18, 1869.
+And be it further enacted, That all acts and parts of acts inconsistentRepealing clause. with this act are hereby repealed: Provided, That this act shall not affect any suit pending in the district courts of said Territory atPending suits. the time of its passage.
+
+Repealing clause.
+
+Pending suits.
+
+Approved, December 13, 1870.
