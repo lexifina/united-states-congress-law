@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of the legal representatives of Henry Morfit, deceased.
+for the relief of Nicholas Phelan, heir at law of John Phelan, deceased.
 
-June 12, 1838.
+March 3, 1839.
 
-That the proper accounting officers of the Treasury Department be, and they are hereby, directed to settle the accountFive years’ full pay of a lieutenant allowed. of Henry Morfit, deceased, and allow to his legal representatives five years’ full pay as a lieutenant in the Pennsylvania line on continental establishment, without interest; which five years’ full pay is the commutation of his half pay for life; to be paid to the said legal representatives of Henry Morfit, deceased, out of any money in the treasury not otherwise appropriated.
+That the Secretary of War cause to be issued toLand warrant to be issued. Nicholas Phelan, heir at law of John Phelan, deceased, late of the city of Baltimore, a warrant for two hundred acres of land, for the service of said John Phelan, as a lieutenant or captain in the war of the Revolution.
 
-Five years’ full pay of a lieutenant allowed.
+Land warrant to be issued.
 
-Approved, June 12, 1838.
+Approved, March 3, 1839.
