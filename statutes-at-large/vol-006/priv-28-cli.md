@@ -1,15 +1,11 @@
 ## An Act
 
-for the relief of Nancy Wilson.
+for the relief of William R. Davis.
 
-March 3, 1843.
+June 17, 1844.
 
-That the Secretary of War is authorized, and hereby required, to place Nancy Wilson, widow of the late CaptainTo be placed on pension roll. William Wilson, on the pension roll, and pay to her five years’ full pay of a captain, in the manner provided by the act of the seventh of July,Act of July 7, 1838, ch. 189. one thousand eight hundred and thirty-eight, allowing pensions to certain widows: Provided, That all moneys heretofore received by theProviso. said Nancy Wilson, on account of the revolutionary services of her said husband, be deducted from the above pension.
+That the Secretary of the Treasury be directed to pay, out of any moneys in the treasury not otherwise appropriated, toPayment for repairing arms &.c. William R. Davis, of Indiana, the sum of seventy-five dollars, for repairing and cleaning arms and accoutrements used in the regiment commanded by Colonel George W. Ewing, at the Pottawatomie Indian payment, in September, one thousand eight hundred and thirty-six, and for furnishing powder, lead, paper, twine, casting balls, and making one thousand cartridges for said expedition.
 
-To be placed on pension roll.
+Payment for repairing arms &.c.
 
-Act of July 7, 1838, ch. 189.
-
-Proviso.
-
-Approved, March 3, 1843.
+Approved, June 17, 1844.
