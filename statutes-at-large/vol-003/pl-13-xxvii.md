@@ -1,37 +1,23 @@
 ## An Act
 
-to authorize the raising a corps of sea fencibles.
+addition to an act, entitled “An Act allowing a bounty to the owners, officers and crews of the private armed vessels of the United States.”
 
-July 26, 1813.
+March 19, 1814.
 
-Repealed by act of February 27, 1815, ch. 64.
+[Obsolete.]
 
-President may raise a certain number of sea fencibles.
+Aug. 2, 1813, ch. 55.
 
-That the President of the United States be, and he is hereby authorized to raise for such term as he may think proper, not exceeding one year, as many companies of sea fencibles as he may deem necessary, not exceeding ten, who may be employed as well on land as on water, for the defence of the ports and harbours of the United States.
+The sum of 100 dollars to be paid out of
 
-And be it further enacted, That each of the said companiesOf whom to consist. of sea fencibles shall consist of one captain, one first, one second, and one third lieutenant, one boatswain, six gunners, six quarter gunners, and ninety men.
+That in lieu of the bounty now allowed by law, the sum of one hundred dollars be paid to the owners, officers and crews of the private armed vessels of the United States, 106 the treasury to privateers-men for each prisoner taken by them.commissioned as letters of marque, for each and every prisoner by them captured and delivered to an agent authorized to receive him in any port of the United States, or of a power at war with Great Britain, or delivered at any station within the dominions of the king of Great Britain established for the exchange of prisoners of war, whereby such prisoner shall be actually placed and allowed by the government of the kingdom of Great Britain and Ireland, in the account of prisoners to the credit of the Bounty to be paid by the Secretary of the Treasury.United States. And the Secretary of the Treasury is hereby authorized and required to pay, or cause to be paid, to such owners, officers and crews of private armed vessels commissioned as aforesaid, or their agents, the aforesaid sum for each prisoner captured and delivered as aforesaid.
 
-Of whom to consist.
+the treasury to privateers-men for each prisoner taken by them.
 
-And be it further enacted, That the commissioned officers shallCompensations. receive the same pay and rations as officers of the same grade in the army of the United States; that the boatswains, gunners, quarter gunners, and men shall receive the same pay and rations as warrant officers of the same grade and able seamen receive in the service of the United States.
+Bounty to be paid by the Secretary of the Treasury.
 
-Compensations.
+Specific appropriation of $200,000.
 
-And be it further enacted, That the officers, warrant officers,Compensations in case of disability. boatswains, and men raised pursuant to this act, shall be entitled to the like compensation in case of disability incurred by wounds or otherwise in the service of the United States, as officers, warrant officers, and seamen in the present naval establishment, and shall be subject to the rules and articles which have been or may hereafter be established by law, for the government of the army of the United States.
+And be it further enacted, That, for the purposes aforesaid, the sum of two hundred thousand dollars, out of any money in the treasury not otherwise appropriated, be, and the same is hereby appropriated.
 
-Compensations in case of disability.
-
-Continuance of this act during the war.
-
-And be it further enacted, That this act shall be and continue in force during the present war between the United States of America and their territories, and the United Kingdom of Great Britain and Ireland, and the dependencies thereof.
-
-President may appoint officers in recess of the Senate.
-
-And be it further enacted, That in the recess of the Senate, the President of the United States is hereby authorized to appoint all the officers proper to be appointed under this act, which appointments shall be submitted to the Senate at their next session for their advice and consent.
-
-Appropriation.
-
-And be it further enacted, That the sum of two hundred thousand dollars be, and the same is hereby appropriated to carry this act into effect, to be paid out of any money in the Treasury not otherwise appropriated.
-
-Approved, July 26, 1813.
+Approved, March 19, 1814.
