@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Moses Merrill, and the fishermen of the schooner fortune.
+for the relief of the legal representatives of Major Tarlton Woodson.
 
-June 12, 1838.
+March 3, 1839.
 
-That the collector of customs for the district of Newburyport, in the Commonwealth of Massachusetts, be, and herebyAllowance to a fishing schooner lost at sea. is, authorized and directed to pay to Moses Merrill, the agent of the schooner Fortune, of ninety-one tons and thirty-two ninety-fifths of a ton burden, upon his showing sufficient authority from each person 720 TWENTY-FIFTH CONGRESS. Sess. II. Ch. 111, 112, 113, 120. 1838. interested, such a sum of money as said vessel would have been entitled to if she had been engaged in the cod-fisheries for the term of four months or more; to be distributed, five-eighths to the fishermen, and three-eighths to the owners, as the law provides; said schooner having been accidentally lost while engaged in that business during the fishing season of eighteen hundred and thirty-five.
+That the proper accounting officers of the treasuryAccount to be settled and paid. Ire, and they are hereby, authorized and required to settle and adjust the account of the legal representatives of Major Tarlton Woodson, and to pay the balance of the account of said Woodson which was found due on the tenth of February, one thousand seven hundred and ninety-one, and that the same be paid out of any money in the treasury not otherwise appropriated.
 
-Allowance to a fishing schooner lost at sea.
+Account to be settled and paid.
 
-Approved, June 12, 1838.
+Approved, March 3, 1839.
