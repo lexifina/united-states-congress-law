@@ -1,13 +1,15 @@
-## Resolution
+## An Act
 
-in relation to the compensation of officers of the marine corps.(a)(a) See notes of acts passed by Congress in relation to the marine corps, vol. i. 594.
+to amend an act, entitled “An act to provide for paying to the states of Missouri, Mississippi, and Alabama, three per centum of the net proceeds arising from the sale of the public lands within the same.”
 
-May 29, 1830.
+Jan. 19, 1831.
 
-Resolved by the Senate and House of Representatives of the United States of America, in Congress assembled,
+[Obsolete.]
 
-Compensation of the officers of marine corps.
+Act of May 3, 1822, c. 46.
 
-That the pay, subsistence, emoluments and allowances received by the officers of the marine corps, previous to the first of April, eighteen hundred and twenty-nine, be, and the same is hereby directed to be continued to them from that date up to the twenty-eighth of February, one thousand eight hundred and thirty-one.
+States of Missouri, Mississippi and Alabama exonerated from obligation to render annual account of, &c.
 
-Approved, May 29, 1830.
+That so much of an act, entitled “An act to provide for paying to the states of Missouri, Mississippi, and Alabama, three per centum of the net proceeds arising from the sale of the public lands within the same,” approved the third of May, eighteen hundred and twenty-two, as requires an annual account of the application of the said three per centum, to be transmitted to the Secretary of the Treasury, be, and the same is hereby repealed.
+
+Approved, January 19, 1831.
