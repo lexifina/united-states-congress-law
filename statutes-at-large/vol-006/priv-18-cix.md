@@ -1,13 +1,15 @@
 ## An Act
 
-for the relief of Benjamin Desobry.
+for the relief of Rachael McClure.
 
-May 19, 1824.
+March 3, 1825.
 
-That the Collector of the Customs for the District of New York, be authorized to issue certificates of debenture to BenjaminTo issue certificates of debenture to him. Desobry, or his attorney, legally constituted and appointed, for the amount of drawback of duties on forty bags of coffee, shipped on board the ship Caroline, to Hamburg, from the port of New York, in the year eighteen hundred and twenty-two, which shipment was entered at the custom-house for exportation, but the oath required by law was not taken, nor the bond given within the time prescribed by law, by reason of sickness: Provided, That the said Benjamin Desobry, or hisProviso. attorney, legally constituted and appointed, shall in all other respects comply with the law, to entitle him to debenture.
+That the proper accounting officers of the treasury department settle the account of William McClure, deceased, lateAccounts of W. McClure to be settled, &c. a soldier in the United States’ army, for balance of bounty and monthly pay due him at the time of his discharge; and that the same be paid to Rachael McClure, widow of said William, and administratrix of his estate, out of any money in the treasury not otherwise appropriated.
 
-To issue certificates of debenture to him.
+Accounts of W. McClure to be settled, &c.
 
-Proviso.
+And be it further enacted, That the Secretary of War issueSecretary of War to issue a warrant to his heirs. a warrant to the heirs of said William McClure, for the bounty land to which their father was entitled by his enlistment and service in the army of the United States.
 
-Approved, May 19, 1824.
+Secretary of War to issue a warrant to his heirs.
+
+Approved, March 3, 1825.
