@@ -1,13 +1,13 @@
 ## An Act
 
-for the relief of Samuel Tucker, late a Captain in the Navy of the United States.
+for the relief of Laurentius M. Eiler.
 
-March 2, 1821.
+Feb. 17, 1836.
 
-That the Secretary of the Navy be, and hereby To be placed on the list of invalid pensioners.is, directed to place upon the navy list of invalid pensioners of the United States, Samuel Tucker, late a captain in the navy of the United States, who is unable, by reason of age, to support himself by labor; and who, having, by his bravery and long and faithful services, merited the gratitude of his country, shall be entitled to receive a pension of twenty dollars a month, to commence from the first day of January, one thousand eight hundred and eighteen, agreeably to the provisions containedAct of April 23, 1800, ch. 33. in the act, entitled “An act for the better government of the navy of the United States.”
+That the Secretary of the Treasury be, and he is Claim for surveying to be adjusted and paid.hereby authorized to adjust and settle the claim of Laurentius M. Eiler, for surveys made in the Territory of Arkansas, under a written contract made with him by William McRee, surveyor of the land of the United States, in the States of Illinois and Missouri and said Territory, on the thirtieth day of December, in the year of our Lord, one thousand eight hundred and twenty-nine, and to pay said Eiler, the balance found due him under the terms of said contract, out of any money in the treasury Proviso.not otherwise appropriated: Prodded, The Secretary of the Treasury shall be satisfied that said Eiler, on his part, has performed his covenants in said contract.
 
-To be placed on the list of invalid pensioners.
+Claim for surveying to be adjusted and paid.
 
-Act of April 23, 1800, ch. 33.
+Proviso.
 
-Approved, March 2, 1821.
+Approved, February 17, 1836.
