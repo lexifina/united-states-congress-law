@@ -1,13 +1,11 @@
 ## An Act
 
-for the relief of William M’ Donald, administrator of James M’ Donald, deceased, late captain in the army of the United States.
+for the relief of Charles Gordon and the crew of the schooner two Sons.
 
-Feb. 28, 1820.
+Jan. 27, 1835.
 
-That the proper accounting officer of the treasury department be, and he is hereby, authorized and directed, in theFurther allowance for bounties and premiums, &c. adjustment and settlement of the accounts of the late Captain James M’Donald, with his brother and administrator, William M’Donald, to make such further allowance for bounties and premiums paid, and for money due him, as an officer for recruiting, and for contingencies, as may appear equitable and just: Provided, however, That the sum so toProviso. be allowed shall not exceed the amount charged to the account of the 238 SIXTEENTH CONGRESS. Sess. I. Ch. 16, 18, 29, 30. 1820. late James M’Donald aforesaid on the books in the office of the third auditor of the treasury department.
+That the Collector of the Customs for the district Allowance to a fishing schooner lost at sea.of Belfast, in the state of Maine, is hereby authorized to pay to Charles Gordon, owner of the fishing schooner Two Sons, of seventy-five tons burthen, and to the persons composing her late crew, such allowance, to be distributed according to law, as they would have been entitled to receive had she completed her fishing term: the said schooner having been driven on shore in a gale, by which she was prevented from accomplishing the full term required by law to entitle her. to the bounty.
 
-Further allowance for bounties and premiums, &c.
+Allowance to a fishing schooner lost at sea.
 
-Proviso.
-
-Approved, February 28, 1820.
+Approved, January 27, 1835.
