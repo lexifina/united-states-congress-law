@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Henry Awkward.
+for the relief of William Woodward and William Mitchell.
 
-March 3, 1835.
+June 14, 1836.
 
-Payment to him.That the proper accounting officers of the treasury be, and they are hereby, authorized and directed to pay to Henry Awkward, of the city of Washington, the sum of four hundred dollars, out of any money in the treasury not otherwise appropriated.
+That the Secretary of the Treasury pay, out of Patent fees to be refunded.any money not otherwise appropriated, thirty dollars to William Wood-ward and William Mitchell, being money paid for a patent which they do not wish should issue.
 
-Payment to him.
+Patent fees to be refunded.
 
-Approved, March 3, 1835.
+Approved, June 14, 1836.
