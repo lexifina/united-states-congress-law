@@ -1,15 +1,11 @@
 ## An Act
 
-for the Relief of John S. Wilson.
+authorizing the issue of a Register to the Russian-built Ship “Aina.”
 
-July 27, 1854.
+Feb. 21, 1855.
 
-That the Secretary of the John S. Wilson to be paid $800 and interest from May 17, 1823.Treasury be, and he is hereby, authorized to pay to John S. Wilson, the sum of eight hundred dollars, with interest thereon, at the rate of six per centum per annum, from the seventeenth day of May, eighteen hundred and twenty-two, in full compensation to the said John S. Wilson, for the damages sustained by being evicted of his title, derived by patent from the United States, to the east half of section twenty-two and west half of 792 THIRTY-THIRD CONGRESS. Sess. I. Ch. 117, 118, 119, 120. 1854.section twenty-three, in township fifty-two north, of range one east, of the fifth principal meridian in the State of Missouri, by the decree of the Supreme Court of the United States, in favor of the devisees of Auguste Choteau, at the January term, in the year eighteen hundred and thirty-five.
+Register to issue to The Aina, under the name of St. Andrew.
 
-John S. Wilson to be paid $800 and interest from May 17, 1823.
+That the Secretary of the Treasury be, and is hereby, authorized and directed to admit to register the Russian-built ship “Aina,” under the name of “ St. Andrew,” said ship having been libelled and sold by the United States Marshal to Christian F. Funch and Andrew F. Meinche, of the State and city of New York, her present owners.
 
-Appropriation.
-
-And be it further enacted, That the money herein granted, be paid out of any moneys in the treasury not otherwise appropriated.
-
-Approved, July 27, 1854.
+Approved, February 21, 1855.
