@@ -1,71 +1,25 @@
 ## An Act
 
-for improving certain harbours, and the navigation of certain rivers and creeks, and for authorizing surveys to be made of certain bays, sounds, and rivers, therein mentioned.
+supplementary to the several acts providing for the adjustment of land claims in the state of Alabama.(b)(b) A concession of lands made by the Spanish authorities at Mobile in the year 18G6, cannot be given in evidence in support of an ejectment in the courts of the United States, the same not having been recorded or passed upon by the board of commissioners or register of the land office established by the acts of Congress relating to land titles in that country. De La Croix v. Chamberlain, 12 Wheat. 599, 6 Cond. Rep. 659. It is the settled doctrine of the judicial department of the government, that the treaty of 1819, with Spain, ceded to the United States no territory west of the Perdido. It had already been acquired by the Louisiana treaty. Pollard et al. v. Files, 2 Howard, 591. In the interval between the Louisiana treaty and the time when the United States took possession of the country west of the Perdido, the Spanish government had the right to grant permits to settle and improve by cultivation or to authorize the erection of establishments for mercantile purposes. Ibid. These incipient concessions are not disregarded by Congress, but are recognised in the acts of 1804 1812, 1819, and as claims are within the act of 1824. Ibid. The act of 1824 gives a title to the owners of old water lots in Mobile, only where an improvement was made east of Water street, and made by the proprietor of the lot on the west side of that street such person could not claim as riparian proprietor, or where his lot had a definite limit on the east. Ibid. See the case of Foster and Elam v. Neilson, 2 Peters, 253. See notes to the act of May 26, 1824, ch. 185, “An act granting certain lots of ground to the corporation of the city of Mobile, and to certain individuals of said city.”
 
-May 20, 1826.
+March 3, 1827.
 
-[Obsolete.]
+Course to be pursued by claimants of lands, &c. within a certain part of the former land district of Jackson Courthouse.
 
-Specific appropriations.
+That the claimants of lands, town lots, or out-lots, within that part of the limits of the former land district, of Jackson Courthouse, which is embraced in the state of Alabama, whose claims have been presented to the commissioners appointed to receive and examine claims and titles to lands, in said district of Jackson Courthouse, or to the register and receiver of the land office at Jackson Courthouse, acting as commissioners under the provisions of the act 240 NINETEENTH CONGRESS. Sess. II. Ch . 79. 1827. of the third of March, one thousand eight hundred and nineteen, entitled Act of March 3, 1819, ch. 99.“An act for adjusting the claims to lands, and establishing land offices, in the district east of the Island of New Orleans,” and which have not been reported to Congress, or whose claims have not heretofore been presented to the said commissioners, or to the register and receiver, acting as commissioners, or whose claims have been acted upon, but additional evidence adduced, be allowed until the first day of September, eighteen hundred and twenty-seven, to present their titles and claims, and the evidence in support of the same to the register and receiver of the land office at St. Stephen’s, in the state of Alabama, whose powers and duties, in relation to the same, shall, in all respects, be governed by the provisions of the acts before recited, and of the act of the eighth of May, Act of May 8, 1822, ch. 128.eighteen hundred and twenty-two, entitled “An act supplementary to the several acts for adjusting the claims to land, and establishing land offices, in the district east of the Island of New Orleans.”
 
-That the following sums of money be, and the same are hereby, appropriated, to be applied under the direction of the President of the United States, to accomplish the purposes hereinafter mentioned, to wit:
+Act of March 3, 1819, ch. 99.
 
-In the state of Maine, one thousand two hundred dollars, for buildingMaine. a pier, on Steels’ Ledge, near the harbour of Belfast.
+Act of May 8, 1822, ch. 128.
 
-Maine.
+Power given to the register and receiver.
 
-In the state of Massachusetts, three thousand five hundred dollars, forMassachusetts. the preservation of the point of land forming Provincetown harbour.
+And be it further enacted, That the said register and receiver shall have power to receive and examine such titles and claims, and, for that purpose, shall hold their sessions at the city of Mobile; they shall give suitable notice of the time and place of their sessions, but may adjourn from time to time, and meet at such other places as may be necessary, or may best suit the convenience of the claimants, on giving proper notice of the time of their adjournments. And the said register and receiver shall have power to appoint a clerk, who shall be a person capable of translating the French and Spanish languages, and who shall perform the duty of translator, and such other duty as may be required by the said register and receiver, and the said register and receiver shall each be allowed, as a compensation for their services, in relation to said claims, and for the services to be performed under the provisions of the several acts to which this is a supplement, at the rate of one thousand dollars per annum; and the clerk at the rate of one thousand dollars per annum; which several sums of money shall be paid out of any moneys Proviso.in the treasury not otherwise appropriated: Provided, That no more than one year’s compensation shall be thus allowed to either the register or receiver, or clerk; and the payment of the whole of the aforesaid compensation shall be withheld by the Secretary of the Treasury, until a report, to be approved by him, shall have been made to him, of the performance of the services for which the same is allowed.
 
-Massachusetts.
+Proviso.
 
-In the state of New York, fifteen thousand dollars, for building aNew York. pier, and repairing the old one, at the mouth of Buffaloe Creek; and three thousand dollars for clearing out and deepening the harbour of Sackett’s Harbour.
+Duty of the register and receiver of the land office at Augusta, in Mississippi.
 
-New York.
+And be it further enacted, That the register and receiver of the land office at Augusta, in the state of Mississippi, be, and they are hereby, required to separate, so far as practicable, from the titles to lands in Mississippi, all such papers or claims, or evidence of claims, for any tract of land or town lot, lying in the state of Alabama, and certify the same generally to the register of the land office at St. Stephen’s, in the state of Alabama; and, on proper application, to deliver them over to the said register, whose duty it shall be to receive the same, and preserve them among the records of his office.
 
-Delaware.In the state of Delaware, twenty-two thousand dollars for building piers, at proper sites, in the river Delaware, at New Castle, and three thousand dollars for repairing the old piers at the same place, and deepening the water around them.
-
-Delaware.
-
-Ohio.In the state of Ohio, five thousand six hundred and twenty dollars, to remove obstructions at the mouth of Grand River; twelve thousand dollars for the same purpose, at the mouth of Ashtabula Creek; two thousand dollars for the same purpose, at the mouth of Cunningham Creek; and five thousand dollars for the same purpose, in Huron River; and four hundred dollars for making a survey of Sandusky Bay, to ascertain the expediency and expense of constructing piers, to improve the navigation thereof, and of placing buoys therein.
-
-Ohio.
-
-Maine.In the state of Maine, two hundred dollars for making a survey to ascertain the practicability and utility of removing obstructions to navigation in Pisquataqua river, and the expense of effecting the same.
-
-Maine.
-
-Massachusetts.In the state of Massachusetts, five hundred dollars for making surveys of the following places, to wit: the flat on the north-west side of the harbour of Edgartown, to ascertain the practicability of building a light-house thereon, and the utility of the same to navigation, and of preventing the said harbour from being filled up with sand.
-
-Massachusetts.
-
-The bar at the mouth of Merrimack river, and the practicability of deepening the channel over the same, and the harbour of Hyannis, in the Vineyard Sound, to ascertain what improvements can be made in the same for the safe anchorage of vessels, and the expense of effecting, severally, these objects.
-
-Connecticut.In the state of Connecticut, four hundred dollars for making a survey of Saugatuck river and harbour, and to ascertain the expediency and expense of removing the obstructions to the navigation thereof, and of facilitating the commercial intercourse between the port of Saugatuck and the city of New York.
-
-Connecticut.
-
-New York.In the state of New York, two hundred dollars for making a survey of Oswego bay and harbour, for ascertaining the expediency and expense of constructing piers, to improve the navigation thereof.
-
-New York.
-
-Pennsylvania.In the state of Pennsylvania, one hundred dollars, to defray the expense of a survey of the public piers at Chester, in the river Delaware, in order to determine the expediency of accepting the cession thereof made by the state of Pennsylvania, and the expense of repairing the same.
-
-Pennsylvania.
-
-North Carolina.In the state of North Carolina, one thousand dollars for making a survey of the Swash, in Pamtico Sound, near Ocracock Inlet, for the purpose of ascertaining whether the channel through the same can be deepened; and also one of Cape Fear River, below the town of Walmington, [Wilmington,] for the same purpose, and also for a survey of Roanoke Inlet and sound, with the view of ascertaining the practicability of making a permanent ship channel between Albemarle Sound and the Atlantic Ocean, at Roanoke Inlet, or elsewhere, and a statement of the costs of effecting, severally, these objects.
-
-North Carolina.
-
-Alabama.In the state of Alabama, a sum not exceeding ten thousand dollars, for the purpose of removing the obstructions and deepening the harbour of Mobile.
-
-Alabama.
-
-Michigan.In the territory of Michigan, two hundred dollars for making a survey of La Plaisance bay, to ascertain the expediency of improving the navigation thereof, and the expense of effecting the same.
-
-Michigan.
-
-Sums herein appropriated to be paid from the treasury.
-
-And be it further enacted, That the several sums herein appropriated be, and the same are hereby, directed to be paid out of any money in the treasury not otherwise appropriated.
-
-Approved, May 20, 1826.
+Approved, March 3, 1827.
