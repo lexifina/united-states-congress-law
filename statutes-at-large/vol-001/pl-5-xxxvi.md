@@ -1,15 +1,21 @@
 ## An Act
 
-to authorize certain Officers and other persons to administer oaths.(a)(a) An act to extend the provision of the act to authorize certain officers and other persons, to administer oaths, May 3, 1798; also act of February 8, 1817, chap. 10.
+in addition to “An act for the relief of sick and disabled Seamen.”(a)(a) An act for the relief of sick and disabled seamen. July 16, 1798, chap. 77.
 
-May 3, 1798.
+March 2, 1799.
 
-President of the Senate, Speaker, &c. authorized to administer oaths, &c. to witnesses.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,Manner of expending monies collected. That the President of the United States shall be, and he hereby is authorized to direct the expenditure of any monies which have been or shall be collected by virtue of an act, entitled “An act for the relief of sick and1802, ch. 51. disabled seamen,” to be made within the state wherein the same shall have been collected, or within the state next adjoining thereto, excepting what may be collected in the states of New Hampshire, Massachusetts, Rhode Island and Connecticut; any thing in the said act contained to the contrary thereof, notwithstanding
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That the President of the Senate, the Speaker of the House of Representatives, a chairman of a committee of the whole, or a chairman of a select committee of either house, shall be empowered to administer oaths or affirmations to witnesses, in any case under their examination.
+Manner of expending monies collected.
 
-Penalty on swearing falsely.
+1802, ch. 51.
 
-And be it further enacted, That if any person shall wilfully, absolutely and falsely swear or affirm, touching any matter or thing material to the point in question, whereto he or she shall be thus examined, every person so offending, and being thereof duly convicted, shall be subjected, to the pains, penalties and disabilities, which by law are prescribed for the punishment of the crime of wilful and corrupt perjury.
+And be it further enacted, That the Secretary of the NavySecretary of the Navy to deduct a certain sum from the pay of the navy. shall be, and he hereby is authorized and directed to deduct, after the first day of September next, from the pay thereafter to become due, of the officers, seamen and marines of the navy of the United States, at the rate of twenty cents per month, for every such officer, seaman and marine, and to pay the same quarter annually to the Secretary of the Treasury, to be applied to the same purposes, as the money collected by virtue of the above mentioned act is appropriated.
 
-Approved, May 3, 1798.
+Secretary of the Navy to deduct a certain sum from the pay of the navy.
+
+And be it further enacted, That the officers, seamen andOfficers, seamen, &c. of the navy entitled to the benefits of the act. marines of the navy of the United States, shall be entitled to receive the same benefits and advantages, as by the act above mentioned are provided for the relief of the sick and disabled seamen of the merchant vessels of the United States.
+
+Officers, seamen, &c. of the navy entitled to the benefits of the act.
+
+Approved, March 2, 1799.
