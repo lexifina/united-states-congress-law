@@ -1,11 +1,15 @@
 ## An Act
 
-granting a Pension to Edward Hamel, minor Child of Edward Hamel, deceased.
+for the Relief of Wright Duryea.
 
-July 13, 1868.
+March 3, 1869.
 
-That the Secretary of the InteriorPension to Edward Hamel. is hereby authorized and directed to place upon the pension roll the name of Edward Hamel, only surviving child of Edward Hamel, late a private in company C, eighth regiment Kansas volunteers, who died in the service of the United States and in the line of duty, and to pay to him or his legally appointed guardian or guardians a pension of eight dollars per month, from the eleventh day of October, eighteen hundred and sixty-one, the date of the death of his father, until he attains the age of sixteen years.
+Preamble.
 
-Pension to Edward Hamel.
+That the commissioner ofWright Duryea may apply for renewal of patent. patents is hereby authorized and empowered to receive the application for the renewal of said patent, in the same manner and with the same effect as though the time had not passed which is specified by law within which applications for the extensions of patents are required to be made : Provided, That no person who may make or use said “card exhibitor,”Proviso. after the expiration of said patent and before an extension thereof shall be granted by said commissioner, shall be liable to any action or damages therefor.
 
-Approved, July 13, 1868.
+Wright Duryea may apply for renewal of patent.
+
+Proviso.
+
+Approved, March 3, 1869.
