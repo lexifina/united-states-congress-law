@@ -1,21 +1,17 @@
 ## An Act
 
-limiting the Time for presenting Claims for destroyed Certificates of certain Descriptions.
+to amend the act intituled “An act making alterations in the Treasury and War departments.”(a)(a)See note to act of May 8, 1792, chap. 37.
 
-April 21, 1794.
+Feb. 13, 1795.
+
+Be it enacted by the Senate and House of Representatives of theAct of May 8, 1792, ch. 37. United States of America in Congress assembled, That in case of[Obsolete.] vacancy in the office of Secretary of State, Secretary of the Treasury,In case of vacancy in the departments, President to fill them. or of the Secretary of the department of War, or of any officer of either of the said departments, whose appointment is not in the head thereof, whereby they cannot perform the duties of their said respective offices; it shall be lawful for the President of the United States, in case he shall think it necessary, to authorize any person or persons, at his discretion, to perform the duties of the said respective offices, until a successor be appointed, or such vacancy be filled : Provided, That no one vacancyProviso. shall be supplied, in manner aforesaid, for a longer term than six months.
+
+Act of May 8, 1792, ch. 37.
 
 [Obsolete.]
 
-Be it enacted by the Senate and House ofLimitation of claims for renewal of certain certificates. Representatives of the United States of America in Congress assembled, That all claims for the renewal of certificates of the unsubscribed debt of the THIRD CONGRESS. Sess. I. Ch. 23. 1794.354United States, of the descriptions commonly called “Loan Office Certificates,” or “Final Settlements,” which may have been accidentally destroyed, shall be forever barred and precluded from settlement or allowance, unless the same shall be presented at the treasury, on or before the first day of June, in the year one thousand seven hundred and ninety-five.
+In case of vacancy in the departments, President to fill them.
 
-Limitation of claims for renewal of certain certificates.
+Proviso.
 
-Proceedings to be had for establishing claims.
-
-And be it further enacted, That no claim shall be allowed for the renewal of loan office certificates destroyed before the fourth day of March, one thousand seven hundred and eighty-nine, unless the destruction of the same was advertised, according to the resolution of Congress, of the tenth day of May, one thousand seven hundred and eighty; or before that time, was notified to the office from which the same was issued, nor shall claims be allowed for the renewal of loan office certificates destroyed on or after the said fourth day of March, one thousand seven hundred and eighty-nine, nor of final settlement certificates destroyed at any time, unless the destruction of the same was so far made public, as to be known to at least two credible witnesses, soon after it happened, and shall have been before the presentation of the claim, as hereinafter provided, advertised for at least six weeks successively, in some one of the newspapers of the state in which the destruction happened; and also, in some one of the newspapers of the state in which the certificate issued, if that was another state; the advertisement or advertisements, in such case, expressing with as much precision as possible, the number, date and amount of the certificate alleged to have been destroyed, and the name of the person to whom the same was issued, together with the time when, the place where, and the means by which the same was destroyed.
-
-By whom and how long to be received.
-
-And be it further enacted, That all claims for the renewal of destroyed certificates, of either of the descriptions aforesaid, not precluded by this act, shall be receivable, with the evidence in support of the same, by the Auditor of the Treasury, until the said first day of June, one thousand seven hundred and ninety-five, and shall, by the accounting officers of the treasury, be duly examined; and if satisfactorily supported, the claimants shall be entitled to receive certificates of registered debt, equal to the specie value of the loan office or final settlement certificates so proved to have been destroyed.
-
-Approved, April 21, 1794.
+Approved, February 13, 1795.
