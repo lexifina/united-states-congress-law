@@ -1,19 +1,13 @@
-## An Act
+# Statutes at Large Vol. 1, Item 108
 
-declaring the consent of Congress, that a new State be formed within the jurisdiction if the Commonwealth of Virginia, and admitted into this Union, by the name of the State of Kentucky.
+Resolved by the Senate and House of Representatives of theMarch 3, 1791. United States of America in Congress assembled,
 
-Feb. 4, 1791.
+March 3, 1791.
 
-Recital.
+That the President ofAn estimate of the lands not claimed by the Indians, or by citizens of the U. States, in North Carolina and in the north west territory, to be made.Act of April 12, 1792. the United States be, and he hereby is requested, to cause an estimate to be laid before Congress at their next session, of the quantity and situation of the lands not claimed by the Indians, nor granted to, nor claimed by any of the citizens of the United States, within the territory ceded to the United States, by the State of North Carolina, and within the territory of the United States, northwest of the river Ohio.
 
-Reference to the act of the legislature of Virginia.
+An estimate of the lands not claimed by the Indians, or by citizens of the U. States, in North Carolina and in the north west territory, to be made.
 
-Be it enacted by the Senate and House ofConsent of Congress that a part of Virginia within certain boundaries, shall become a new state. June 1, 1792. Representatives of the United States of America in Congress assembled, and it is hereby enacted and declared, That the Congress doth consent, that the said district of Kentucky, within the jurisdiction of the commonwealth of Virginia, and according to its actual boundaries, on the eighteenth day of December, one thousand seven hundred and eighty-nine, shall, upon the first day of June, one thousand seven hundred and ninety-two, be formed into a new State, separate from and independent of, the said commonwealth of Virginia.
+Act of April 12, 1792.
 
-Consent of Congress that a part of Virginia within certain boundaries, shall become a new state. June 1, 1792.
-
-And be it further enacted and declared, That upon theWhen and by what name admitted into the Union. aforesaid first day of June, one thousand seven hundred and ninety-two, the said new State, by the name and style of the State of Kentucky, shall be received and admitted into this Union, as a new and entire member of the United States of America.
-
-When and by what name admitted into the Union.
-
-Approved, February 4, 1791.
+Approved, March 3, 1791.
