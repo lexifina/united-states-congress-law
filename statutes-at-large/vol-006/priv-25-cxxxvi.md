@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Daniel Rardon.
+for the relief of James Cooper.
 
-June 28, 1838.
+March 3, 1839.
 
-That the Secretary of War be, and he is hereby, Pension to be increased.authorized and required to pay to Daniel Rardon, pensioner, an increase of pension, at the rate of two dollars per month, commencing on the first day of January, one thousand eight hundred and thirty-seven, out of any money in the treasury not otherwise appropriated.
+That the Secretary of War be, and he is hereby, authorized to issue a duplicate warrant to James Cooper, for one hundredDuplicate military bounty land warrant to be issued. acres of military bounty land, in lieu of land warrant number twelve thousand nine hundred and sixty-six, issued prior to the year one thousand eight hundred, to the said James Cooper, a private of “Lee’s legion,” and of the New Jersey quota of continental troops in the revolutionary army, and which said land warrant is alleged to have been lost.
 
-Pension to be increased.
+Duplicate military bounty land warrant to be issued.
 
-Approved, June 28, 1838.
+Approved, March 3, 1839.
