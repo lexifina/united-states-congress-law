@@ -1,11 +1,15 @@
 ## An Act
 
-authorizing an Increase of the clerical Force in the Post Office Department.
+to fix the Times for the regular Meetings of Congress.
 
-Feb. 16, 1866.
+Jan. 22, 1867.
 
-That, in addition to the clericalClerical force in the Post Office Department may be increased, and how paid. force now authorized by law in the Post Office Department, the Postmaster General be, and he is hereby, authorized to appoint and employ four clerks of class one, seven of class two, fourteen of class three, and four of class four: and said clerks shall be paid until the thirtieth of June, eighteen hundred and sixty-six, out of any money in the treasury not otherwise appropriated.
+Additional meeting of Congress provided for.
 
-Clerical force in the Post Office Department may be increased, and how paid.
+That in addition to the present regular times of meeting of Congress, there shall be a meeting of the Fortieth Congress of the United States, and of each succeeding Congress thereafter, at twelve o’clock meridian, on the fourth day of March, the day on which the term begins for which the Congress is elected, except that when the fourth of March occurs on Sunday, then the meeting shah take place at the same hour on the next succeeding day.
 
-Approved, February 16, 1866.
+Mileage.
+
+And be it further enacted, That no person who was a member of the previous Congress shall receive any compensation as mileage for going to or returning from the additional session provided for by the foregoing section.
+
+Approved, January 22, 1867.
