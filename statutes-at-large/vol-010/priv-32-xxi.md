@@ -1,13 +1,11 @@
 ## An Act
 
-to authorise the issuing of a Register to the Brig America.
+for the Relief of Elizabeth Armistead.
 
-April 2, 1852.
+Jan. 20, 1853.
 
-That there be issued, Register to issue for the brig America, lately called the Primrose.under the direction of the Secretary of the Treasury, a register to the brig America, a British vessel, lately called the Primrose, which vessel was stranded on the coast of the United States, and purchased by Nathaniel Noyes, a citizen of the United States, and by him repaired: Proviso.Provided, It shall be proved to the satisfaction of the Secretary of the Treasury that the cost of the repairs made in the United States, after the purchase of the said vessel by the present owner, exceeds three fourths of the original cost of building a vessel of the same tonnage in the United States.
+That the Secretary of the Interior Elizabeth Armistead to be placed on the pension roll.be directed to place the name of Elizabeth Armistead, widow of the late General Walker K. Armistead, upon the list of pensioners, and to pay to her a pension at the rate of one-half the pay per month to which her said husband was entitled at the time of his death; said pension to commence on the first day of November, one thousand eight hundred and forty-five, and continue during her natural life or widowhood.
 
-Register to issue for the brig America, lately called the Primrose.
+Elizabeth Armistead to be placed on the pension roll.
 
-Proviso.
-
-Approved, April 2, 1852.
+Approved, January 20, 1853.
