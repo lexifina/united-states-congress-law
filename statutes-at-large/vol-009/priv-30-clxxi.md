@@ -1,15 +1,11 @@
 ## An Act
 
-for the Relief of Charily Herrington.
+for the Relief of Andrew Flanegan.
 
-Aug. 12, 1848.
+March 3, 1849.
 
-Charity Herrington authorized to enter a certain fractional quarter section of land.
+A pension of $17 per month allowed Andrew Flancgan.
 
-Patent to issue.
+That the Secretary of War be, and he is hereby, required to place on the roll of invalid pensioners the name of Andrew Flanegan, of Fayette, Pennsylvania, a lieutenant in the war of eighteen hundred and twelve, and that he pay him a pension of seventeen dollars per month, to commence on the first day of January, eighteen hundred and forty-seven, and continue during his natural life.
 
-Proviso.
-
-That Charity Herrington be authorized and permitted to enter at the minimum price, at the Chicago land office, the north-east fractional quarter of section ten, in township thirty-nine north, of range eight east, of the third principal meridian, and a patent shall issue therefor as in other cases: Provided, That this act, and the patent hereby authorized to be granted, shall not have the effect, or be construed, to impair any legal or equitable claim of any person or persons whatsoever to said tract or parcel of land.
-
-Approved, August 12, 1848.
+Approved, March 3, 1849.
