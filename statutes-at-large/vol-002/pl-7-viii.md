@@ -1,33 +1,23 @@
 ## An Act
 
-to repeal certain acts respecting the organization of the Courts of the United States; and for other purposes.(a)(a) See act of April 29, 1802, chap. 31, “An act to amend the judicial system of the United States.”
+making further provision for the expenses attending the intercourse between the United States and foreign nations.
 
-March 8, 1802.
+Feb. 26, 1803.
 
 [Obsolete.]
 
-Repeal of the acts of last session, relative to the judiciary.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That a sum of twoFurther appropriation for foreign intercourse. millions of dollars, in addition to the provision heretofore made, be, and the same is hereby appropriated for the purpose of defraying any extraordinary expenses which may be incurred in the intercourse between the United States and foreign nations, to be paid out of any money in the treasury, not otherwise appropriated, and to be applied under the direction of the President of the United States, who shall cause an account of the expenditure thereof to be laid before Congress, as soon as may be.
 
-Act of Feb. 13, 1801, ch. 4, repealed.
+Further appropriation for foreign intercourse.
 
-That the act of Congress passed on the thirteenth day of February one thousand eight hundred and one, intituled “An act to provide for the more convenient organization of the courts of the United States,” from and after the first day of July next, shall be, and is hereby repealed.
+And be it further enacted, That the President of the UnitedPresident authorized to borrow the money.The terms and time of reimbursement. States may, if he shall deem it necessary, and he hereby is authorized to borrow the whole, or any part of the said sum, at an interest not exceeding six per centum per annum, reimbursable before the year one thousand eight hundred and eleven: and it shall be lawful for the Bank of the United States to lend the whole, or any part of the same.
 
-Act of March 3, 1801, ch. 32, repealed.
+President authorized to borrow the money.
 
-And be it further enacted, That the act passed on the third day of March, one thousand eight hundred and one, intituled “An act for altering the times and places of holding certain courts therein mentioned and for other purposes,” from and after the said first day of July next, shall be, and is hereby repealed.
+The terms and time of reimbursement.
 
-Revival of former acts.
+And be it further enacted, That so much as may be necessarySurplus of duties on imports and tonnage pledged for the payment of interest and reimbursement of principal. of the surplus of the duties on imports and tonnage, beyond the permanent appropriation heretofore charged upon them by law, shall be, and hereby is pledged and appropriated for the payment of the interest, and reimbursement of the principal of all such monies as may be borrowed in pursuance of this act, according to the terms and conditions on which the loan or loans may be effected.
 
-Act of March 23, 1804, ch. 31.(b)(b) An act altering the sessions of the district courts of the United States for the district of Virginia, Rhode Island, and for the district of West Tennessee, March 23, 1804, chap. 31.
+Surplus of duties on imports and tonnage pledged for the payment of interest and reimbursement of principal.
 
-And be it further enacted, That all the acts, and parts of acts, which were in force before the passage of the aforesaid two acts, and which by the same were either amended, explained, altered, or repealed, shall be, and hereby are, after the said first day of July next, revived, and in as full and complete force and operation, as if the said two acts had never been made.
-
-Continuance of suits to the circuit and district courts reestablished by this act.
-
-And be it further enacted, That all actions, suits, process, pleadings, and other proceedings, of what nature or kind soever, depending or existing in any of the circuit courts of the United States, or in any of the district courts of the United States, acting as circuit courts, or in any of the additional district courts, which were established by the aforesaid act of Congress, passed on the thirteenth day of February, one thousand eight hundred and one, shall be, and hereby are, from and after the said first day of July next, continued over to the circuit courts, and to the district courts, and to the district courts acting as circuit courts respectively, which shall be first thereafter holden in and for the respective circuits and districts, which are revived and established by this act, and to be proceeded in, in the same manner as they would have been, had they originated prior to the passage of the said act, passed on the thirteenth day of February, one thousand eight hundred and one.
-
-Writs and process issued under the acts repealed, to be returned to the next circuit or district court reestablished by this act.
-
-And be it further enacted, That all writs and process, which have issued, or may issue before the said first day of July next, returnable to the circuit courts, or to any district court acting as a circuit court, or any additional district court established by the aforesaid act passed the thirteenth day of February, one thousand eight hundred and one, shall be returned to the next circuit court, or district court, or district court acting as a circuit court, re-established by this act: and shall be proceeded on therein, in the same manner as they could, had they been originally returnable to the circuit courts, and district courts acting as circuit courts, hereby revived and established.
-
-Approved, March 8, 1802.
+Approved, February 26, 1803.
