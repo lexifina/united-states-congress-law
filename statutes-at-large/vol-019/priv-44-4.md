@@ -1,11 +1,13 @@
-## An Act
+## Joint Resolution
 
-For the relief of Sarah F. Albertson, of Booneville Missouri
+Authorizing Captain Temple and Lieutenant-Commander Whiting, of the Navy, to accept a decoration from the King of the Hawaiian Islands.
 
-Dec. 19, 1876.
+January 29, 1877.
 
-Payment to Sarah F. Albertson.
+Resolved by the Senate and House of Representatives of the United States of America in Congress assembled,
 
-That the Secretary of the Treasury be, and he is hereby, authorized and directed, out of any money in the Treasury not otherwise appropriated, to pay to Sarah F. Albertson, of Booneville, Missouri, the widow of the said Nathaniel Albertson, deceased, the said sum of one hundred and sixty dollars; which sum, when paid, shall be in full compensation of said claim.
+Presents to William G. Temple and William H. Whiting.
 
-Approved, December 19, 1876.
+That Captain William G. Temple and Lieutenant-Commander William H. Whiting, of the United States Navy, be, and they are hereby, authorized to accept the cross of officers of the Order of Kamehameha First, conferred upon them by the King of the Hawaiian Islands as evidence of His Majestys appreciation of those officers in connection with his visit to Washington, District of Columbia.
+
+Approved, January 29, 1877.
