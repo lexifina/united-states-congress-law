@@ -1,21 +1,21 @@
 ## An Act
 
-to create an additional Land District in the State of Oregon.
+to amend an Act entitled “An Act to incorporate the National Theological Institute,” and to define and extend the Powers of the Same.
 
-July 3, 1866.
+March 2, 1867.
 
-That the President of the UnitedAdditional land district in Oregon established. States be, and he is hereby, authorized to establish an additional land district in the State of Oregon, and to fix from time to time the boundaries thereof, which district shall be named after the place at which the office83THIRTY-NINTH CONGRESS. Sess. I. Ch. 164, 165. 1866. shall first be established; and the President shall be authorized hereafter,Boundaries and location of districts and offices may be changed. from time to time, as circumstances may require, to adjust the boundaries of any and all of the land districts in said State, and change the location of the land office from time to time when the same shall be expedient.
+The National Theological Institute and University.
 
-Additional land district in Oregon established.
+Amount of real estate.
 
-Boundaries and location of districts and offices may be changed.
+That the act entitled “An act to incorporate the National Theological Institute,” approved May tenth, one thousand eight hundred and sixty-six, be and the same is hereby amended as follows :
 
-And be it further enacted, That the President is hereby authorized to appoint, by and with the advice and consent of the Senate, orRegister and receiver.Residence.Pay and fees. during the recess thereof, and until the end of the next ensuing session, a register and receiver for said land district, who shall be required to reside at the site of the office, shall be subject to the same laws and responsibilities, and whose compensation and fees shall be respectively the same per annum, as are now allowed by law to other land officers in said State.
+That the name of the aforesaid corporation shall be and hereby is changed to that of “The National Theological Institute and University.”
 
-Register and receiver.
+That the said corporation may hold property in real estate in value not exceeding two hundred and fifty thousand dollars at any one time.
 
-Residence.
+Authority of corporation.
 
-Pay and fees.
+That the said corporation shall be authorized to extend its privileges and facilities of instruction to others than those connected with the Christian ministry, confer degrees and do all other acts and things which usually pertain to universities in the United States, the terms of admission to such privileges being the same as those usual in said universities.
 
-Approved, July 3, 1866.
+Approved, March 2, 1867.
