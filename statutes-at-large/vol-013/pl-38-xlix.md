@@ -1,87 +1,47 @@
 ## An Act
 
-incorporate the Union Gaslight Company of the District of Columbia.
+to incorporate the Sisters of Mercy in the District of Columbia.
 
-April 8, 1864.
+Feb. 23, 1865.
 
-That Sayles J. Bowen, WilliamUnion Gas-light Company incorporated. Elmer, William Bates, Robert W. Milbank, Andrew M. Kinney, William H. Baldwin, Z. D. Gilman, D. C. Forney, S. P. Brown, John Green, and Gamaliel Gay, and their associates and assigns, be, and theyName; authority. are hereby, created a body corporate, under the name of “The Union Gas-light Company of the District of Columbia,” with authority to manufacture and sell gas, to be made of coal, zinc, oil, tar, pitch, peat, turpentine, or other material, and to be used in lighting the city of Washington and the streets thereof, and any buildings, manufactories, or houses therein situated, and to lay mains and pipes for the purpose of conducting gas in any of the avenues, streets, lanes, or alleys of the said city: Provided, however, That the said company shall so conduct the manufacture, andNot to create a nuisance. lay said mains and pipes, as not to create a nuisance or injure either private or public property: And provided, further, That the said mainsTo be under direction of city authorities. and pipes shall be laid subject to such conditions and in compliance with such regulations as may be prescribed by the municipal authorities of the city of Washington; and the right to erect and establish any buildings, apparatus, or machinery for the manufacture of gas, shall be subject to such regulations and restrictions as may be from time to time prescribed by the said municipal authorities of Washington.
+That Isabel Atkinson, Elizabeth “Sisters of Mercy” in the District of Columbia incorporated.Medcalf, Teresa Byrne, Ellen Matthews, Mary Duffy, Teresa Moran, and Ellen Wynne, and their successors, hereafter to become Sisters of Mercy, and to be appointed according to the rules and regulations that have been or may hereafter be established by their association, be, and they are hereby, made, declared, and constituted a corporation or body politic, in law and in fact, to have continuance forever, by the name, style, and title of the “Sisters of Mercy in the District of Columbia.”
 
-Union Gas-light Company incorporated.
+“Sisters of Mercy” in the District of Columbia incorporated.
 
-Name; authority.
+And be it further enacted, That all and singular the lands, Property heretofore given to become vested in the corporationhouses, tenements, rents, legacies, annuities, rights, property, privileges, goods, and chattels, heretofore given, granted, devised or bequeathed to the said Sisters of Mercy, in the District of Columbia, or to any individual of the said corporation, or to any person or persons for the use of said corporation, or that hare been purchased for or on account of the same be, and they are hereby, vested in, and confirmed to, the said cor poration; and that the said corporation may purchase, take, receive, hold, Corporation may hold, &c., property.and apply to the uses and purposes of the same, according to the rules, regulations, and by-laws that they may establish from time to time, for the management of the concerns of the said society or corporation, any lands, tenements, rents, legacies, annuities, rights, property, and privileges, or any goods, chattels, or other effects of what kind or nature soever, which shall or may have been or may hereafter be given, granted, sold, bequeathed or devised unto the said association or corporation by any person or persons, bodies politic or corporate, capable of making such grants, sale, or bequest, and that the said association or corporation of the Sisters of Mercy, in the District of Columbia, may dispose of and convey the same as they may deem proper: Provided, That the said association or corporation Limit to land and property.shall not, at any one time, hold, use, possess, and enjoy, within the District of Columbia, either by legal seizure, or trust, for its use and benefit, more than three hundred and twenty acres of land, nor shall the said association or corporation hold, in its own right, or by any other per son in trust, or for its benefit, real estate the annual net income of which, after discharging all its expenses, debts, and liabilities, shall exceed the sum of fifty thousand dollars.
 
-Not to create a nuisance.
+Property heretofore given to become vested in the corporation
 
-To be under direction of city authorities.
+Corporation may hold, &c., property.
 
-And be it further enacted, That the capital stock of the saidCapital stock.Number of shares. company shall not be less than five hundred thousand, nor more than one million dollars, and that the said stock shall be divided into shares of one hundred dollars each, and shall be deemed personal property and 42How transferable.be transferable in such manner as the by-laws of said company may direct.
+Limit to land and property.
 
-Capital stock.
+And be it further enacted, That the said corporation, by the Suits.name of the Sisters of Mercy, in the District of Columbia, be, and shall be hereafter, capable in law and in equity to sue and be sued, within the 436 THIRTY-EIGHTH CONGRESS. Sess. II. Ch. 49, 50. 1865. Suits.District of Columbia and elsewhere, in as effectual a manner as other persons or corporations can sue or be sued, and that the said corporation, or a majority of the persons composing the same, shall adopt and use a Seal. By-laws.common seal, and the same to use, alter, or change at pleasure, and from time to time make such by-laws, not inconsistent with the Constitution of the United States or any law of congress, as they may deem expedient Objects of association.and proper for carrying into effect the objects of the said association or corporation, including the care, control, and education of children; the care, protection, instruction, and employment of destitute females; the care, nursing, and alleviation of the sufferings of sick or wounded persons, and such other objects of literature and charity as may be determined upon by their by-laws, as aforesaid, and which their means and net income may enable them to effect and support.
 
-Number of shares.
+Suits.
 
-How transferable.
+Suits.
 
-Subscription books to be opened.
-
-And be it further enacted, That within six days after this act is approved by the President of the United States, the corporators named in the first section, or a majority of them, or, if any refuse or neglect to act, then a majority of the others, shall cause books of subscription to the capital stock of said company to be opened and kept open in some convenient place in the city of Washington, from nine o’clock to the forenoon till three o’clock in the afternoon, for a period of not less than three days, and as much longer as the said corporators shall prescribe, and the said corporators shall give public notice of the time and place of opening said books of subscription, by advertisement thereof in the daily papers published in the city of Washington, and subscribers to the capital stock of said company shall be held to be stockholders: Provided, That every Payment at time of subscription.subscriber shall pay at the time of subscribing twenty-five per centum of the amount subscribed by him to the treasurer, who shall be appointed by the said corporators to receive the same, or his subscription shall be null and void.
-
-Payment at time of subscription.
-
-And be it further enacted, That when the minimum amount First meeting.of the capital stock of said company, as prescribed in the second section, shall have been subscribed, and twenty-five per centum thereof paid as aforesaid, the said corporators, or a majority of them, and in case any refuse to act, then a majority of the others, shall, within fifteen days thereafter, call the first meeting of the stockholders of said company, to be held at some convenient place in the city of Washington, for the election Notice.of directors, of the time and place whereof notice shall be given for at least five days in at least two daily newspapers published in the city of Washington, or by written notice thereof, signed by one or more of said corporators, and personally served on each stockholder; and in all meetings Voting.of the stockholders each share shall entitle the holder to one vote, to be given either in person or by proxy.
-
-First meeting.
-
-Notice.
-
-Voting.
-
-President and directors.
-
-And be it further enacted, That the government and direction of the affairs of the company shall be vested in the board of directors, composed of seven members, who shall be stockholders, and who shall hold their office for the term of One year, and until others are duly elected and qualified to take their places as directors; and the said directors shall elect one of their number to be president of the board, who shall also be president of the company, and a majority of the board shall constitute a Quorum.Treasurer.quorum to do business; and they shall choose a treasurer, who shall give bond with sufficient surety to said company, in such sum as the said directors may require, for the faithful discharge of his trust. In case of Vacancies.a vacancy in the board of directors by death, resignation, removal, refusal to act, or otherwise, the vacancy occasioned thereby shall be filled by the other directors.
-
-Quorum.
-
-Treasurer.
-
-Vacancies.
-
-Annual meeting.
-
-And be it further enacted, That there shall be an annual meeting of the stockholders, for the election of directors, to be held at such time and place, and under such rules and regulations as the said company in their by-laws shall prescribe, and the directors shall make an annual report in writing of their proceedings to the stockholders.
-
-And be it further enacted, That the directors shall have full By-laws.power to make all such by-laws as they shall deem necessary for the regulation, management, and disposition of the Stock, effects, and property of the said company, and for the proper execution of the business of the company, so as the same shall not he contrary to this charter, to the laws of the United States, or to the ordinances of the city of Washington.
+Seal.
 
 By-laws.
 
-Notes, &c., not to be issued as currency.
+Objects of association.
 
-And be it further enacted, That nothing in this act shall be so construed as to authorize the said company to issue any note, token, device, scrip, or other evidence of debt to be used as a currency.
+Persons named herein as corporators, and others. when to have no control, &c.
 
-And be it further enacted, That if any person or persons shall THIRTY-EIGHTH CONGRESS. Sess. I. Ch. 50. 1864.43wilfully destroy, or in anywise injure the mains, pipes, apparatus, orWilful destruction or injury to pipes, &c., how punished. other works, property, or appurtenances belonging to and used by said company in manufacturing gas or in furnishing the same to consumers thereof, the person or persons so offending shall, for every such offence, forfeit and pay to the said company the sum of five dollars, and shall, in addition to said penalty, remain liable to said company for any loss or damage occasioned by the offence.
+And be it further enacted, That if, at any time hereafter, any of the persons hereinbefore named, or any of their successors, as Sisters of Mercy, in the District of Columbia, shall cease to belong to the said association or corporation, according to the said by-laws, such persons shall thereafter have no part or control in the proceedings of the said associa tion or corporation under or in pursuance of the provisions of this act.
 
-Wilful destruction or injury to pipes, &c., how punished.
+Officers, agents, &c.
 
-And be it further enacted, That the said company is hereby incorporated upon the express conditions that it shall furnish gas to allQuality and price of gas. the consumers thereof containing fifty per centum more illuminating power than that which is now furnished by the “Washington Gas-light Company,” and at. a cost not exceeding two dollars and fifty cents per thousand cubic feet; and a failure to comply with these conditions shallForfeiture. operate as a forfeiture of this charter.
+And be it further enacted, That the said association or corporation shall have power to appoint such officers, agents, and persons as may be necessary, and to construct or purchase such buildings or to create such establishments as may be required to effect and carry out the humane and charitable objects of its institution, in accordance with its by-laws and regulations, as aforesaid, under this act.
 
-Quality and price of gas.
+And be it further enacted, That the schools and all other in stitutions of instruction, education, or employment, established by the Sisters of Mercy in the District of Columbia, shall at all times be subject Visitation and inspection.to the visitation and inspection of the justices of the supreme court of the District of Columbia, or any one of them, or the committees on the District of Columbia in either house of congress, or any other committee of congress that either house may appoint, and the books, records, and proceed ings of said-Sisters of Mercy shall at all times be subject to the exami nation and inspection of said justices or any such committee.
 
-Forfeiture.
+Visitation and inspection.
 
-And be it further enacted, That the said company shall notCompany not to sell gas until, &c. be authorized to sell gas until it shall have produced to the mayor of the city of Washington and to the Secretary of the Interior satisfactory evidence that it has laid down, in a proper and workmanlike manner, in the avenues and streets of the said city, gas mains of an average diameter of at least six inches and a total length of not less than twenty-five miles; nor shall the said company connect its gas mains with the pipes supplying the capital and other public buildings belonging to the United States, or sell gas, until it shall have produced to the Secretary of the Interior satisfactory evidence that it has erected and in operation good and substantial works and holders capable of manufacturing and storing a quantity of gas, of the quality aforesaid, sufficient to supply the Consumption at all times required in the Capitol and public buildings aforesaid. And unlessPipes to be laid and works completed in two years.Proviso. the said company shall have compiled with the requirements and conditions in this section prescribed within two years from the passage of this act, the said act shall be mill and void: Provided, however, That said company shall have the privilege, at any time within the said two years, of lighting with the gas manufactured by it some one street a distance not exceeding one mile.
+Act may be amended, &c.
 
-Company not to sell gas until, &c.
+And be it further enacted, That this act may, at any time hereafter, be amended, altered, or repealed, in whole or in part, according to the pleasure of congress.
 
-Pipes to be laid and works completed in two years.
-
-Proviso.
-
-And be it further enacted, That each of the stockholders inStockholders individually liable. the “Union Gas-light Company” of the District of Columbia shall be held liable in his or her individual capacity for all the debts and liabilities of the said company, however contracted or incurred, to be recovered by suit as other debts or liabilities, before the court or tribunal having jurisdiction of the case.
-
-Stockholders individually liable.
-
-And be it further enacted, That this act may at any time beAct may be altered or repealed. altered, amended, or repealed by the Congress of the United States.
-
-Act may be altered or repealed.
-
-Approved, April 8, 1864.
+Approved, February 23, 1865.
