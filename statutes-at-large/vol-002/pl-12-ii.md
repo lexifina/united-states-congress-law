@@ -1,15 +1,13 @@
-## An Act
+## Resolution
 
-further to prolong the continuance of the Mint at Philadelphia.
+requesting the President of the United States to cause to be prepared and laid before Congress a system if Military Discipline.
 
-Dec. 2, 1812.
+March 3, 1813.
 
-[Obsolete.]
+Resolved by the Senate and House of Representatives of the United States of America in Congress assembled,
 
-The mint continued in Philadelphia until March 4, 1813.
+A system of discipline for the army and militia to be passed.
 
-Act of March 3, 1801, ch. 21, revived.
+That the President of the United States be, and he is hereby requested lo cause to lie prepared and laid before Congress, as soon as practicable, a military system of discipline for the infantry of the army and militia of the United States.
 
-That the act, entitled “An act concerning the mint,” approved March the third, one thousand eight hundred and one, is hereby revived and continued in force and operation, for the further term of five years, after the fourth day of March, one thousand eight hundred and thirteen.
-
-Approved, December 2, 1812.
+Approved, March 3, 1813.
