@@ -1,13 +1,13 @@
 ## An Act
 
-for the relief of Samuel Wharton.
+for the relief of Jacob A. Blackwell.
 
-Feb. 4, 1824.
+March 3, 1825.
 
-That the proper accounting officers of the treasuryTo receive compensation for taking census in 1810. department be, and they are hereby, authorized and directed, to settle the claim of Samuel Wharton, one of the Assistant Marshals appointed to take the census and an account of the manufacturing establishments and manufactures in the District of South Carolina, in the year one thousand eight hundred and ten, and to allow him such compensation as he may be entitled to by law for taking an account of the manufacturing establishments and manufactures in the Laurens division of said state.
+$433.75 to be paid him, being the amount paid
 
-To receive compensation for taking census in 1810.
+That there be paid to Jacob A. Blackwell, out of any money in the treasury not otherwise appropriated, the sum of four hundred and thirty-three dollars and seventy-five cents, being the 320 EIGHTEENTH CONGRESS. Sess. II. Ch. 21, 22, 23, 24, 26, 27. 1825. 321 amount by him paid to the Collector of Washington, in the state ofby him as extra tonnage duty, &c. on the brig Prospect. North Carolina, as extra tonnage duty and light money on the brig Prospect, in the year eighteen hundred and sixteen; the said brig being taken to be a foreign vessel, when, in point of fact, she was bona fide an American vessel.
 
-And be it further enacted, That the amount of the claim, when ascertained, shall be paid out of any money in the treasury not otherwise appropriated.
+by him as extra tonnage duty, &c. on the brig Prospect.
 
-Approved, February 4, 1824.
+Approved, March 3, 1825.
