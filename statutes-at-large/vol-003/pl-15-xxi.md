@@ -1,33 +1,27 @@
 ## An Act
 
-making appropriations for the support of the navy of the United States, for the year one thousand eight hundred and eighteen.
+to authorize the President and Managers of the Rockville and Washington turnpike road company, of the state of Maryland, to extend and make their turnpike road to or from the boundary of the city of Washington, in the District of Columbia, through the said district, to the line thereof.
 
-March 18, 1818.
+Feb. 15, 1819.
 
-That for defraying the expenses Sums appropriated for the expenses of the navy, for 1818.of the navy, for the year one thousand eight hundred and eighteen, the following suras be, and they are hereby, respectively, appropriated, viz: For pay and subsistence of the officers, and pay of the seamen, one million For pay and subsistence. For provisions. For medicine, &c. For repairs of vessels. For contingent expenses. For repairs of navy yards, &c. For pay, &c. of marine corps. For clothing marine corps. For military storesone hundred and thirty-five thousand five hundred and ninety-five dollars. For provisions, five hundred and eleven thousand dollars. For medicine, hospital stores, and all expenses on account of the sick, including the marine corps, twenty-five thousand dollars. For repairs of vessels, three hundred thousand dollars. For contingent expenses, three hundred thousand dollars. For repairs of navy yards, docks, and wharves, one hundred thousand dollars. For pay and subsistence of marine corps, seventy-three thousand dollars. For clothing for the same, thirty-two thousand dollars. For military stores for the same, eleven hundred dollars. For contingent expenses for the same, sixteen thousand dollars. For the purchase of medals and swords, directed by different resolutions of Congress, fifteen thousand dollars.
+That so much of the law of That part of the law of Maryland applicable to the Rockville and Washington Turnpike Road Company, in full force in the district of Columbia.the state of Maryland, entitled, “An act to incorporate companies to make certain turnpike roads through the counties of Montgomery, Frederick, and Washington, and for other purposes,” passed at December session, one thousand eight hundred and seventeen, as relates to the Rockville and Washington turnpike road company, be, and it hereby is, declared to be in full force within the District of Columbia.
 
-Sums appropriated for the expenses of the navy, for 1818.
+That part of the law of Maryland applicable to the Rockville and Washington Turnpike Road Company, in full force in the district of Columbia.
 
-For pay and subsistence.
+The road may be made from the boundary of the district to the boundary of the city.
 
-For provisions.
+And be it further enacted, That the president and managers of the said turnpike road company, be, and they are hereby, authorized to to make said road from the boundary of the District of Columbia to the boundary of the city of Washington.
 
-For medicine, &c.
+The powers and obligations of the Company of the Turnpike Roads, transferred to the Rockville and Washington Turnpike Road Company.
 
-For repairs of vessels.
+Act of April 25, 1810, ch. 21.
 
-For contingent expenses.
+Proviso.
 
-For repairs of navy yards, &c.
+And be it further enacted, That, in relation to the process of constructing said road, and to toll gates, and the rates of toll thereon, the said company shall be, and hereby is, invested with all the rights, privileges, and immunities, and shall be subject to all the obligations, which, by the act of Congress, “to incorporate a company for making certain turnpike roads in the District of Columbia,” passed April twenty-fifth, one thousand eight hundred and ten, are given, granted, imposed on, and vested in, the company of the Columbia turnpike roads, had that company proceeded to make the said road according to the terms of the act of Congress aforesaid: Provided, That the formal written release, by the company last mentioned, of their right to make said road, according to their act of incorporation, be filed, within ten days after the passing of this act, in the office of the clerk of the circuit court of the United States for Washington county, in the District of Columbia.
 
-For pay, &c. of marine corps.
+The corporation of Washington may purchase out the road, on paying the capital expended, and 6 per cent, thereon.
 
-For clothing marine corps.
+And be it further enacted, That the corporation of Washington are hereby authorized and empowered, at any time, to purchase out the said road herein authorized to be made, with all the rights and profits thereto belonging, on paying to the said company a sum which shall be equal to the total amount expended on said road, with six per cent, interest thereon from the date of its expenditure.
 
-For military stores
-
-And be it further enacted, That the several appropriations hereinbefore made, shall be paid out of any moneys in the treasury not For medals and swords.otherwise appropriated.
-
-For medals and swords.
-
-Approved, March 18, 1818.
+Approved, February 15, 1819.
