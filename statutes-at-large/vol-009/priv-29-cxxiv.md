@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Lewis Laing.
+for the Relief of Thankful Reynolds.
 
-Aug. 8, 1846.
+March 3, 1847.
 
-Pension oF $8 per month allowed to Lewis Laing.
+Pension of $80 per annum allowed to Thankful Reynolds.
 
-That the Secretary of War be authorized and directed to place the name of Lewis Laing on the roll of invalid pensioners, and that he be paid at the rate of eight dollars per month, during his life, to commence on the first day of January, eighteen hundred and forty-six.
+That the Secretary of War be, and he is hereby, authorized and required to place the name of Thankful Reynolds on the revolutionary pension roll, at the rate of eighty dollars per annum, to commence the first January, eighteen hundred and forty-five, and to be continued five years.
 
-Approved, August 8, 1846.
+Approved, March 3, 1847.
