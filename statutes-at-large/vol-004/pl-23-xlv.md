@@ -1,27 +1,31 @@
 ## An Act
 
-to revive and amend “An act for the relief of certain insolvent debtors of the United States,” passed on the second day of March, eighteen hundred and thirty-one, and an act in addition thereto, passed on the fourteenth of July, eighteen hundred and thirty-two.
+to authorize the construction of a railroad upon the public lands, from Tallahassee to St. Marks, in Florida.
 
-June 7, 1834.
+March 3, 1835.
 
-Act of March 2, 1831, ch. 62, and of July 14, 1832, ch. 230, revived.
+That the president, directors, Authority to construct road.and stockholders organized in virtue of an act of incorporation from the governor and legislative council of the territory of Florida, be, and they are hereby, authorized to construct said road upon the public lands of the United States, so far as the line of said road has been or shall be made to pass through the same.
 
-That an act, entitled “An act for the relief of certain insolvent debtors of the United States,” passed on the second day of March, eighteen hundred and thirty-one, and an act in addition thereto, passed on the fourteenth day of July, eighteen hundred and thirty-two, which said acts expired on the second day of March, eighteen hundred and thirty-four, be, and the same are hereby, revived, and shall continue in force for three years from and after the passage of this act.
+Authority to construct road.
 
-And be it further enacted, That if any surety, or co-surety, of Consent of legal representative of deceased surety or co-surety to entitle applicant to relief, &c. any debtor who is, or shall become, an applicant for relief under the provisions of the acts recited in the preceding section of this act, shall be dead, the consent of the legal representative or representatives of such deceased surety, or co-surety, shall be received, and entitle the applicant to relief, in like manner as the consent of a living surety, or co-surety, would do by the provisions of the third section of the act of the fourteenth of July, eighteen 1832, ch. 230. hundred and thirty-two; and if the surety, or co-surety, of any such debtor shall be absent in parts unknown, or if the consent of the legal representative or representatives of any deceased surety, or co-surety, cannot be obtained, and the property or estate of any such deceased or absent surety, or co-surety, shall not be sufficient to pay the debt due to the United States, and the Secretary of the Treasury shall be satisfied by proof of these facts, he shall be authorized, in all such cases, to grant such relief or discharge as the debtor applying for the same may be entitled to, according to the provisions of the acts which this act is intended to revive and amend, upon the condition that such debtor shall not be discharged thereby from his or her legal liability to such absent surety, or co-surety, or to the estate of such deceased debtor, for any part of the debt due to the United States, which may thereafter be paid by or out of the estate of any such absent or deceased surety, or co-surety.
+Land and limber granted to the company.
 
-Consent of legal representative of deceased surety or co-surety to entitle applicant to relief, &c.
+And be it further enacted, That there be granted to the said railroad company, the land over which the said road shall pass, and thirty feet on each side of the same; and the said company shall have the privilege of using the timber on the public lands, for one hundred yards on each side of said railroad, in the construction and repair of said road.
 
-1832, ch. 230.
+Ten acres of land granted, at terminus of the road.
 
-And be it further enacted, That all discharges which have heretofore All discharges heretofore granted declared valid. been granted by the Secretary of the Treasury to any principal debtor, with the consent of the legal representative or representatives of any deceased surety, or co-surety, shall be as valid as though such surety or co-surety had been alive, and his or her consent obtained, according to the letter of the third section of the act of the fourteenth of July, eighteen hundred and thirty-two.
-
-All discharges heretofore granted declared valid.
-
-And be it further enacted, That the Secretary of the Treasury Secretary of Treasury may cause satisfaction to be entered, &c. shall be authorized to cause satisfaction to be entered upon all judgments against such insolvents as have heretofore been, or may hereafter be, relieved under the provisions of the acts which this act is intended to revive and amend; or under any other and former act of Congress for the relief of persons imprisoned for debts due to the United States: Provided, The Proviso. district judge of the district in which such judgments are on record, shall certify that he is satisfied that the debtor is possessed or entitled to no property liable to be applied to the satisfaction of said judgments, and that the interest of the government does not require that such judgments should remain unsatisfied. In every case of application for such certificate to a judge at his chambers, ten days’ notice shall be given to the district attorney for the district, when the application is made.
-
-Secretary of Treasury may cause satisfaction to be entered, &c.
+And be it further enacted, That there shall be, and is hereby, granted to the said railroad company, ten acres of land, at the junction of the St. Marks and Waculla rivers, (the point where the road terminates,) exclusive of such portions as shall be actually improved by individuals, and now in their occupancy, and also exclusive of such portions as, in the opinion of the President, it may be expedient to preserve for Proviso.the national defence, or other public use: Provided, nevertheless, That the several grants contained in this act, shall revert to the government of the United States, unless the said railroad be begun in five years from the passage of this act, and completed within ten years thereafter.
 
 Proviso.
 
-Approved, June 7, 1834.
+Provisions to extend to two companies authorized by acts of Alabama and Florida.
+
+That the foregoing provisions shall extend to two companies organized under the authority of acts of the legislature of Alabama, and of the governor and legislative council of the territory of Florida, for a railroad from Pensacola to the Chatahoochee river near Columbus in Georgia, and to such other point designated in the act of the legislature of Alabama, in said state.
+
+And also, another railroad authorized by acts of the legislature of the Provisions to extend to two companies authorized by acts of Alabama and Florida.state of Georgia, and the territory of Florida, from the Saint John’s river in East Florida, to the Suwanee river in said territory, or to Vacasom bay, at the month of said river.
+
+Provisions to extend to two companies authorized by acts of Alabama and Florida.
+
+And all the rights, privileges and authority conferred in the first and second sections of this act shall extend to the said companies mentioned in this section; and subject to the proviso of the third section, as to the time within which the railroads shall be commenced and completed.
+
+Approved, March 3, 1835.
