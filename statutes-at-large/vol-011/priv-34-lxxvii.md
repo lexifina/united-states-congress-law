@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Mrs. M. E. McKnight, Widow of Francis M. McKnight.
+for the Relief of William Kendall.
 
-August 6, 1856.
+March 2, 1857.
 
-ThatMrs. M. E. McKnight to be placed on pension roll. the Secretary of the Interior be, and he is hereby authorized and directed to place upon the pension list the name of Mrs. M. E. McKnight, widow of Francis M. McKnight, who was, while in the discharge of his duty as an artificer of ordnance, accidentally killed on the twenty-second June, eighteen hundred and fifty-five, in the same manner as if he had been killed in battle—her pension to commence upon the day of the death of her late husband.
+That the accounting officers of the treasury be and they are hereby directed to settle the account of Account of Wm. Kendall to be settled and paid.William Kendall, sutler at Fort Columbus, for all articles furnished by him to soldiers there recruited or stationed during the late Mexican war; and in all cases where the several amounts claimed were regularly entered on the original muster or descriptive rolls which accompanied the detachments from said fort, and were thus charged against the respective soldiers, but were not transferred to the company rolls, nor retained out of the soldiers’ pay and allowed to the said Kendall, the said amounts shall be allowed and paid to him out of any moneys in the treasury not other wise appropriated.
 
-Mrs. M. E. McKnight to be placed on pension roll.
+Account of Wm. Kendall to be settled and paid.
 
-Approved, August 6, 1856.
+Approved, March 2, 1857.
