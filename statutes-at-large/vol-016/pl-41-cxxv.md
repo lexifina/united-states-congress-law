@@ -1,25 +1,17 @@
 ## An Act
 
-to establish certain Post-Roads in the Slate of Alabama, and for other Purposes.
+in Relation to fraudulent Trade-marks upon foreign Watches.
 
-June 8, 1870.
+March 3, 1871.
 
-Drawbridge may be erected over the Alabama river, near Selma;
+No watches, &c. of foreign manufacturers, simulating the name, &c. of domestic manufacturers, to be entered at custom-houses unless, &c.
 
-That the consent of Congress be, and the same is hereby, given to the erection of a drawbridge over the Alabama river, near the city of Selma, by the Western Railroad Company of the Slate of Alabama, in accordance with an act of the legislature of said State incorporating said company.
+That from and after the first day of April, eighteen hundred and seventy-one, no watches, watch cases, watch movements, or parts of watch movements, of foreign manufacture, which shall copy or simulate the name or trade-mark of any domestic manufacturer, shall be admitted to entry at the custom-houses of the United States, unless such domestic manufacturer is the importer of the same.
 
-And be it further enacted, That the consent of Congress be,and above the city of Montgomery. and the same is hereby, given to the erection of a drawbridge over the said river, above the city of Montgomery, by the South and North Alabama Railroad Company, in accordance with the act of the legislature incorporating said company: Provided, That said drawbridges shall beProviso. respectively constructed so as to cross the streams at right angles with the current, and the approaches to such draws shall be protected by piers or other means that boats may enter the draws with safety in such manner otherwise as not materially or substantially to obstruct the free navigation of said river.
+Trade-marks of domestic manufacturers of watches to be recorded, &c. That domestic manufacturers of watches, who have adopted trade-marks, may cause to be recorded in the treasury of the United States, in a book to be kept for that purpose, and under such rules and regulations as may be prescribed by the Secretary of the Treasury, theirFORTY-FIRST CONGRESS. Sess. III. Ch. 125–127. 1871.581 names, residences, and descriptions of trade-marks, and furnish to the Secretary fac-similes of such trade-marks; and it shall be the duty of theCopies of trade-marks to be sent to collectors. Secretary to transmit one or more copies of the same to each collector or other proper officer of the customs of the United States, to be used, by such officers in the execution of the first section of this act.
 
-and above the city of Montgomery.
+Trade-marks of domestic manufacturers of watches to be recorded, &c.
 
-Proviso.
+Copies of trade-marks to be sent to collectors.
 
-And be it further enacted, That Congress reserves the right toAssent of Congress may be withdrawn, if, &c. withdraw the assent hereby given, as to either or both of said companies, in case the free navigation of the said river shall be at any time materially or substantially obstructed by either or both of said bridges.
-
-Assent of Congress may be withdrawn, if, &c.
-
-And be it further enacted, That said bridges, when completedBridges to be post-roads. in the manner specified in said acts of incorporation, shall be deemed and taken to be legal structures, and shall, with the railroads of which they are parts, be post-roads for the transmission of the mails of the United States.
-
-Bridges to be post-roads.
-
-Approved, June 8, 1870.
+Approved, March 3, 1871.
