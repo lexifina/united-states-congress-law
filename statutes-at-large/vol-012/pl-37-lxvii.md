@@ -1,13 +1,13 @@
 ## An Act
 
-authorising the Secretary of War to pay the Volunteers, who, under the Command of Charles W. White, and by Order of Brigadier-General T. A. Morris, enlisted to protect the Railroad Bridges and other Property, in the Vicinity of Oakland, Alleghany County, Maryland.
+to establish “Port of Entry in the Collection District of Beaufort, South Carolina.
 
-August 6, 1861.
+May 13, 1862.
 
-That the Secretary of War be,Certain volunteers in Alleghany county, Maryland, to be paid. and he is hereby, authorized and directed to pay, out of any money in the Treasury not otherwise appropriated, the commissioned officers, non-commissioned officers, musicians, and privates who served as a Home Guard for the protection of the railroad bridge and other property, near Oakland, Alleghany County, Maryland, under command of Captain Charles W. White, and were called into service by order of Brigadier-General T. A. Morris, and to make to them just and reasonable compensation for the failure of the officer of the Government of the United States to furnish to them rations, clothing, and other supplies during their service: Provided, Proviso.the amount to be paid shall not exceed the amount to which, for similar service, and like rations, clothing, and supplies, volunteers, regularly mustered into service under the President’s proclamation of May third, one thousand eight hundred and sixty-one, would be equitable entitled.
+That a port of entry and deliveryPort Royal, South Carolina, made a port of entry. shall be and is hereby established in the collection district of Beaufort, in the State of South Carolina, at or near Hilton Head, to be called the port of Port Royal, which shall be subject to the same regulations and restrictions as other ports of entry and delivery in the United States; and there shall be appointed a collector of the customs, to resideOfficers, pay, &c. at said port, who shall receive a salary of fifteen hundred dollars per annum. And the Secretary of the Treasury shall have power to appoint, on the nomination of the collector, such inspectors, weighers, gaugers, measurers, and other officers as may be necessary for the collection of the revenue at said port, whose compensation shall not exceed the rates allowed to similar officers at other ports of entry and delivery in the United States.
 
-Certain volunteers in Alleghany county, Maryland, to be paid.
+Port Royal, South Carolina, made a port of entry.
 
-Proviso.
+Officers, pay, &c.
 
-Approved, August 6, 1861.
+Approved, May 13, 1862.
