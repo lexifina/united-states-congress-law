@@ -1,23 +1,17 @@
 ## An Act
 
-vesting in the state of Pennsylvania the right of the United States to all fines assessed for the non-performance of militia duly during the late war with Great Britain.
+making the gold coins of Great Britain, France, Portugal, and Spain, receivable in payments on account of public lands.
 
-May 4, 1822.
+March 3, 1823.
 
-All the right of the United States to fines assessed on citizens of Pennsylvania for non-performance of militia duty, &c., vested in that state.
+Act of March 3, 1823, ch. 50.
 
-Moneys in the hands of marshals, &c., to be paid to treasurer of the state.
+Gold coins of Great Britain, Portugal, France, and Spain, to be received in payment on account of lands.
 
-Fines to be recovered as the state legislature may prescribe.
+That, from and after the passage of this act, the following gold coins shall be received in all payments on account of public lands, at the several and respective rates following, and not otherwise, viz; the gold coins of Great Britain and Portugal, of their present standard, at the rate of one hundred cents for every twenty-seven grains, or eighty-eight cents and eight-ninths per pennyweight: the gold coins of France, of their present standard, at the rate of one hundred cents for every twenty-seven and a half grains, or eighty-seven and a quarter cents per pennyweight: and the gold coins of Spain of their present standard, at the rate of one hundred cents for every twenty-eight and a half grains, or eighty-four cents per pennyweight.
 
-If Pennsylvania accepts of the provisions of this act, that state is to account, &c.
+And be it further enacted, That it shall be the duty of the SecretarySecretary of the Treasury to cause assays to be made annually at the mint. of the Treasury to cause assays of the foregoing coins to be made at the mint of the United States, at least once in every year; and to make report of the result thereof to Congress.
 
-That all right which the United States have to the fines assessed upon the citizens of the state of Pennsylvania, for the non-performance of militia duty during the late war with Great Britain, shall be, and the same hereby is, vested in the said state.
+Secretary of the Treasury to cause assays to be made annually at the mint.
 
-And be it further enacted, That all moneys in the hands of those who now are, or heretofore have been, marshals or deputy marshals, which may have been collected from the fines aforesaid, after deducting the expense of assessing and collecting, shall be paid by them, respectively, to the treasurer of the said state.
-
-And be it further enacted, That the said fines shall be recovered by the said state under such regulations, provisions, and restrictions, as shall be prescribed by the legislature thereof.
-
-And be it further enacted, That the said state, provided it shall accept of the provisions of this act, shall account to the United States for the sum of three thousand two hundred and thirty-eight dollars and forty-six cents, if that amount of the said fines shall be collected, it being the expenses of three courts martial, held in the said state, for the trial of said delinquents, of which Colonel Thomas C. Miller, Colonel James Wood, and Colonel Thomas Moore, were, respectively, presidents.
-
-Approved, May 4, 1822.
+Approved, March 3, 1823.
