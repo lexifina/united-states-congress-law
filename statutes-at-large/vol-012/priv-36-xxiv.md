@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Charner T. Scaife, Administrator of Gilbert Stalker.
+for the Relief of Sampson Stanfill.
 
-April 11, 1860.
+January 31, 1861.
 
-That the Secretary of the Treasury be, and he hereby is, directed, out of any money in the treasury not$5,645.16 to be paid Charner T. Scaife, for use of steamboat “James Adams.” otherwise appropriated, to pay to Charner T. Scaife, administrator of Gilbert Stalker, deceased, five thousand six hundred and forty-five dollars and sixteen cents in full, for the use and service of the steamboat “James Adams,” belonging to said Stalker, from the first day of August, eighteen hundred and forty-one, to the ninth day of July, eighteen hundred and forty-two.
+That Sampson Stanfill shall be,882THIRTY-SIXTH CONGRESS. Sess. II. Ch. 25, 26, 27. 1861. and hereby is, released and discharged from all claim and demand of theJudgment against Sampson Stanfill discharged. United States to the balance of money now remaining due upon a certain judgment recovered against the said Sampson Stanfill in favor of the United States before the circuit court of the United States of Tennessee, holden at Knoxville, which said judgment was recovered on a recognizance entered into by the said Sampson Stanfill as a surety for one Lewis G. Stanfill.
 
-$5,645.16 to be paid Charner T. Scaife, for use of steamboat “James Adams.”
+Judgment against Sampson Stanfill discharged.
 
-Approved, April 11, 1860.
+Approved, January 31, 1861.
