@@ -1,9 +1,15 @@
 ## An Act
 
-to authorize the legislature of the State of Ohio to sell a certain part of a tract of land, reserved for the use of that state.
+for the relief of Peter Caslard.
 
-April 16, 1816.
+March 3, 1817.
 
-That the legislature of the State of Ohio shall be, and are hereby authorized and empowered to cause to be selected and sold, in such manner, and on such terms and conditions as they may by law direct, any one section not exceeding the quantity of six hundred and forty acres, of the tract of land of six miles square, reserved for the benefit of that state, at the Scioto salt springs: Provided, That the section so selected shall not include the said salt springs, and that the money arising from the sale of the aforesaid section shall be applied to the erection of a court-house, or other public buildings, thereon, for the use of the county of Jackson, in said state; and whenever the selection and sale of the said section of land shall 162 FOURTEENTH CONGRESS. Sess. I. Ch. 59, 60, 61, 62. 1816. have been made, and the same shall be duly certified to the commissioner of the general land office, a patent shall be granted by the President of the United States, for the said section, in trust to such person or persons as the legislature of the state shall have appointed and authorized, to sell and execute titles to the purchasers of the land aforesaid.
+That the additional accountant of the war departmentClaim on account of the destruction of his saw-mill, to be settled. be, and he is hereby, authorized and directed, to audit and settle the claim of Peter Caslard, on account of the destruction of his sawmill and property, by order of General David B. Morgan, and that he allow him, in the settlement thereof, the value of such injury, as he may satisfactorily show he has sustained in consequence of such destruction.
 
-Approved, April 16, 1816.
+Claim on account of the destruction of his saw-mill, to be settled.
+
+Appropriation.
+
+And be it further enacted, That the amount thereof, when ascertained as aforesaid, shall be paid to the said Caslard, or his representatives, out of any money in the treasury not otherwise appropriated.
+
+Approved, March 3, 1817.
