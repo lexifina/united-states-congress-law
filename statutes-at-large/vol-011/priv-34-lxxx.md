@@ -1,19 +1,17 @@
 ## An Act
 
-for the Relief of Richard Albritton.
+for the Relief of Benjamin R. Gantt.
 
-August 6, 1856.
+March 2, 1857.
 
-ThatRichard Albritton authorized to locate, free of cost, 640 acres of land. Richard Albritton be, and he is hereby authorized to locate, free of cost, six hundred and fortyTHIRTY-FOURTH CONGRESS. Sess. I. Ch. 80, 88. 1856.457 acres of land, upon any of the public lands belonging to the United States, and subject to private entry, at the minimum price.
+That the claim of Benjamin Part of land claim of Benj. R. Gantt, assignee of George Rowe, confirmed.R. Gantt, as the assignee or representative of George Rowe, to a tract of land on the east or left side of the Bayou Teche, in the parish of St. Mary, State of Louisiana, in virtue of a location made by H. Williams, surveyor-general, on the twenty-first day of February, eighteen hundred 506 THIRTY-FOURTH CONGRESS. Sess. III. Ch. 81, 82, 83, 84. 1857.and forty, under the act of Congress for the relief of the said George 1839, ch. 177.Rowe, approved on the third day of March, eighteen hundred and thirty-nine, containing not more than four hundred superficial arpents, be and Vol. vi. p. 778.the same is hereby confirmed to so much of said land so located, as may be found undisposed of by the United States; the same to be patented and adjusted according to the approved plat of survey of the township in which it is situated, under instructions from the commissioner of the General Land-Office, so as to give him, the said Gantt, as near as may be, the lands sought to be located by him, being a part of sections one and two, and perhaps a fraction of eleven and twelve, in township number fifteen south, of range number ten east, in the southwestern district of Louisiana: Provided, That this act shall only operate as a relinquishment This act to be only a relinquishment of title.forever on the part of the United States to the said lands, and shall not interfere with adverse valid rights of third persons, if such exist, to any part thereof.
 
-Richard Albritton authorized to locate, free of cost, 640 acres of land.
+Part of land claim of Benj. R. Gantt, assignee of George Rowe, confirmed.
 
-And be it further enacted, ThatSaid location to be in full for claim confirmed bv act of 1619, ch. 100. the location so made shall be in full compensation to the said Richard Albritton for a certain private land claim for six hundred and forty acres, reported for confirmation by James O. Crosby, commissioner, under date of June seven, eighteen hundred and thirteen, and confirmed by the act of Congress approved March three, eighteen hundred and nineteen.
+1839, ch. 177.
 
-Said location to be in full for claim confirmed bv act of 1619, ch. 100.
+Vol. vi. p. 778.
 
-And be it further enacted, ThatPatent to issue. the Commissioner of the General Land-Office, upon the receipt of the certificate from the proper land-office, shall issue a patent to the said Richard Albritton for the lands authorized to be located by this act.
+This act to be only a relinquishment of title.
 
-Patent to issue.
-
-Approved, August 6, 1856.
+Approved, March 2, 1857.
