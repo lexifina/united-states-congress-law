@@ -1,13 +1,17 @@
 ## An Act
 
-explanatory of an Act for the relief of sundry citizens of Baltimore.
+for the relief of Abraham Snyder.
 
-May 7, 1822.
+March 3, 1823.
 
-That the act, entitled “An act for the relief of sundry citizens of Baltimore,” shall be so construed as to refer to aReferred to a copy of estimates, &c.Act of April 26, 1822, ch. 36. copy of estimates verified at Baltimore by Thorndike Chase and John Snyder, on the twenty-eighth day of February, one thousand eight hundred and twenty, instead of the twentieth day of February aforesaid.
+That Abraham Snyder, of Ulster county, in the state of New York, who is imprisoned within the limits of the jail ofEnabled to take the benefit of the act. the said county, on execution issued out of the District Court of the Southern District of New York, at the suit of the United States, shall be entitled to the relief and benefit of the act, entitled “An act for the relief of persons imprisoned for debt,” passed January sixth, oneAct of Jan. 6, 1800, ch. 4. thousand eight hundred, in the same manner, and to the same effect, as if he were imprisoned at the suit of an individual creditor: Provided,Proviso. That the notice required by the said act to be given to the creditor, his agent or attorney, shall be given to the District Attorney of the United States for the Southern District of New York: And provided, further,Proviso. That such discharge of the said Abraham Snyder shall not be deemed to affect the right or remedy of the United States against his sureties, or either of them.
 
-Referred to a copy of estimates, &c.
+Enabled to take the benefit of the act.
 
-Act of April 26, 1822, ch. 36.
+Act of Jan. 6, 1800, ch. 4.
 
-Approved, May 7, 1822.
+Proviso.
+
+Proviso.
+
+Approved, March 3, 1823.
