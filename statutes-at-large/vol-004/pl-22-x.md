@@ -1,27 +1,11 @@
 ## An Act
 
-making appropriations for the payment of revolutionary and invalid pensioners.
+to direct the manner of issuing patents on confirmed land claims in the territory of Florida.
 
-Feb. 3, 1830.
+Jan. 23, 1832.
 
-[Obsolete.]
+Patents may be issued to the present owner.
 
-Appropriations for revolu-
+That all patents that are, or496TWENTY-SECOND CONGRESS. Sess. I. Ch. 15, 25, 26, 27. 1832.497 may be, by law, directed to be issued on private land claims confirmed by the commissioners of private land claims, and by the several acts of Congress approving their reports and confirming the titles to lands in the territory of Florida, shall be, and they are hereby, required to be issued to the confirmees, or to the assignee, or present owner, where the land has been sold or transferred since the confirmation of the title; and it shall be the duty of the commissioner of the general land office, upon the production of satisfactory proof of the death of the confirmee, or upon the production of a regular chain of title from the confirmee, to cause the patent to be issued to the heirs, and legal representatives, or to the assignees of the confirmee, as the case may be.
 
-That the following sums be, 372 TWENTY-FIRST CONGRESS. Sess. I. Ch. 11, 12, 14. 1830. tionary and invalid pensioners.and the same are hereby, appropriated, to be paid out of any money in the treasury not otherwise appropriated, for paying the revolutionary and invalid pensioners, viz:
-
-tionary and invalid pensioners.
-
-Arrearages.For arrearages due to revolutionary pensioners, for the year one thousand eight hundred and twenty-nine, one hundred and one thousand seven hundred dollars.
-
-Arrearages.
-
-Revolutionary pensioners.For paying the revolutionary pensioners, for the year one thousand eight hundred and thirty, nine hundred and sixty-six thousand four hundred and eighty dollars.
-
-Revolutionary pensioners.
-
-Invalid pensioners.For paying the invalid pensioners, for the year one thousand eight hundred and thirty, one hundred and ninety-one thousand four hundred and eighty-one dollars, in addition to a balance in the treasury, of one hundred and seven thousand eight hundred and forty-nine dollars and ninety-six cents.
-
-Invalid pensioners.
-
-Approved, February 3, 1830.
+Approved, January 23, 1832.
