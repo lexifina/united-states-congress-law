@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of John J. Smith.
+for the Relief of Joseph Lanman
 
-June 10, 1872.
+March 3, 1873.
 
-Payment to John J. Smith.
+That there be paid to Joseph Payment to Joseph Lanman.Lanman, rear-admiral in the United States navy, the difference between the pay of a commodore and that of a rear-admiral of the United States navy, from December seventh, eighteen hundred and sixty-seven, to April fourteenth, eighteen hundred and sixty-eight.
 
-That the Secretary of the Treasury be, and he is hereby, authorized and directed to pay, out of any moneys in the treasury not otherwise appropriated, to John J. Smith, of Vicksburg, Mississippi, the sum of nine hundred and six dollars and ninety-seven cents, which shall be in full discharge of all claims against the United States government on account of seven bales of cotton turned over to a government purchasing agent, on the fourteenth day of June, one thousand eight hundred and sixty-five, in consideration of a license from the government to transport twenty-one bales of cotton to the loyal States, under the treasury regulations prescribed under the eighth section of the act of Congress approved July the second, one thousand eight hundred and sixty-four.
+Payment to Joseph Lanman.
 
-Approved, June 10, 1872.
+Approved, March 3, 1873.
