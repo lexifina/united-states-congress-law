@@ -1,17 +1,17 @@
 ## An Act
 
-for the Protection in certain Cases of Persons making Disclosures as Parties, or testifying as Witnesses.
+amendatory of an Act entitled “An Act relating to Habeas Corpus and regulating judicial Proceedings in certain Cases.”
 
-Feb. 25, 1868.
+Jan. 22, 1869.
 
-That no answer or other pleading The testimony of a witness, or the disclosure of a party in judicial proceedings, not to be used against him in criminal cases in United States courts, &c.of any party, and no discovery, or evidence obtained by means of any judicial proceeding from any party or witness in this or any foreign country, shall be given in evidence, or in any manner used against such party or witness, or his property or estate, in any court of the United States, or in any proceeding by or before any officer of the United States, in respect to any crime, or for the enforcement of any penalty or forfeiture by reason of any act or omission of such party or witness: Provided, That nothing Proviso.in this act shall be construed to exempt any party or witness from prosecution and punishment for perjury committed by him in discovering or testifying as aforesaid.
+1863, ch. 81.
 
-The testimony of a witness, or the disclosure of a party in judicial proceedings, not to be used against him in criminal cases in United States courts, &c.
+Vol. xii. p. 755.
 
-Proviso.
+That the provisions of an act Provisions respecting the removal of causes from State to federal courts, extended.entitled “An act relating to habeas corpus and regulating judicial proceedings in certain cases,” approved March third, eighteen hundred and sixty-three, so far as the same relate to the removal of causes from the State to the federal courts, be, and the same [are] is hereby, declared to extend to any suit or action at law, or prosecution, civil or criminal, which has been or shall be commenced in any State court against the owner or owners of any ship or vessel, or of any railway, or of any line of transportation, firm, or corporation engaged in business as common carriers of goods, wares, or merchandise, for any loss or damage which may have happened to any goods, wares, or merchandise whatever, which shall have been delivered to any such owner or owners of any ship or vessel, or any railway, or of any line of transportation, firm, or corporation, engaged in business as common carriers, where such loss or damage shall have been occasioned by the acts of those engaged in hostility to the government of the United States during the late rebellion, or where such loss or damage shall have been occasioned by any of the forces of the United States, or by any officer in command of such forces: Provided, That this act shall not be construed to affect any contract of insurance Contracts of insurance for war risks not affected.for war risks which may have been made with reference to any goods, wares, or merchandise, which shall have been so destroyed.
 
-And be it further enacted, That this act shall take effect from Act to apply to pending proceedings, &c.its passage, and shall apply to all pending proceedings, as well as to those hereafter instituted.
+Provisions respecting the removal of causes from State to federal courts, extended.
 
-Act to apply to pending proceedings, &c.
+Contracts of insurance for war risks not affected.
 
-Approved, February 25, 1868.
+Approved, January 22, 1869.
