@@ -1,11 +1,19 @@
 ## An Act
 
-granting a Pension to Lucinda R. Johnson.
+for the Relief of Henry Barricklow.
 
-July 13, 1868.
+March 3, 1869.
 
-That the Secretary of thePension to Lucinda R. Johnson. Interior is hereby authorized and directed to place upon the pension rolls, subject to the provisions and limitations of the pension laws, the name of Lucinda R. Johnson, widow of Doctor Bluford Johnson, of Illinois, late a contract surgeon in the military service of the United States, and allow and pay her a pension at the rate of seventeen dollars per month, to commence March seventh, eighteen hundred and sixty-five, and to continue during her widowhood.
+Preamble.
 
-Pension to Lucinda R. Johnson.
+1847, ch. 8, § 9. Vol. ix. p. 125.
 
-Approved, July 13, 1868.
+1852, ch. 19, § 1. Vol. x. p. 3.
+
+1855, ch. 207. Vol. x. p. 701.
+
+Henry Barricklow may locate, &c. certain duplicate land warrants,
+
+That said Henry Barricklow is hereby authorized to locate, or sell and assign, said duplicate land war- FORTIETH CONGRESS. Sess. III. Ch. 157, 158, 159. 1869. 457 rants in the same manner as if the same had been issued in his name, and patents shall be issued by the commissioner of the general land office, on the location of said duplicate warrants, as in case of other land warrants.
+
+Approved, March 3, 1869.
