@@ -1,15 +1,13 @@
 ## An Act
 
-for the relief of Henry Hitchcock.
+for the relief of John Boardman.
 
-May 18, 1826.
+March 2, 1827.
 
-A credit allowed him for four horses for the use of the militia.
+That John Boardman, of Madison county, and May enter a tract of land in Alabama.state of Alabama, be, and he is hereby, authorized to locate and enter with the Register and Receiver of the Land Office in the Huntsville District, in the state of Alabama, the north-west quarter of section twenty-four, and the south-west quarter of section thirteen, in township four, of range two, west of the basis Meridian, on paying for the samp, Proviso.at the rate of five dollars per acre: Provided, That such location and entry shall be made prior to the first day of January, one thousand eight hundred and twenty-eight; and that patents do issue from the General Land Office, to Alfred Flournoy, of Giles county, state of Tennessee, for eight quarter sections of lands, which he hath located and entered in the Register’s Office, at Huntsville, in the state of Alabama, in lieu, and in full satisfaction of, eight quarter sections of land, specified and described in an act entitled “An act for the relief of Alfred Flournoy,” approved February twenty-second, one thousand eight hundred and twenty-seven.
 
-That the proper accounting officers of the treasury department are hereby authorized and required to enter to the credit of Henry Hitchcock, a sum not exceeding two hundred and seventy dollars, it being the sum stated to have been paid by said Hitchcock, for four horses, to individuals belonging to the company of Captain Thomas H. Boyles, of the militia, in the late territory of Mississippi: Provided, however,Proviso. That credit, as aforesaid, shall not be given, unless, within a reasonable time, the said Hitchcock produces to said accounting officers such evidence as would have authorized the payment for said horses, under the provisions of the act of the ninth of April, one thousand Act of April 9, 1816, ch. 40.eight hundred and sixteen, entitled “An act to authorize the payment for property lost, captured, or destroyed, by the enemy, while in the military service of the United States, and for other purposes.”
+May enter a tract of land in Alabama.
 
 Proviso.
 
-Act of April 9, 1816, ch. 40.
-
-Approved, May 18, 1826.
+Approved, March 2, 1827.
