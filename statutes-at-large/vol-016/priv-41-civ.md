@@ -1,15 +1,11 @@
 ## An Act
 
-for the Relief of the minor Children of Sylvester Dreyer.
+for the Relief of Joseph Anderson, a Citizen of Davidson County, State of Tennessee.
 
-May 17, 1870.
+March 2, 1871.
 
-That the Secretary of the InteriorPension to minor children of Sylvester Dreyer. be, and is hereby, authorized and directed to transfer the pension granted to Catherine Dreyer, widow of Sylvester Dreyer, late a private of company H, tenth regiment of Minnesota volunteers, by an act approved March first, eighteen hundred and sixty-nine, to the minor1869, ch. 70.Vol. xv. p. 444. children of the same, subject to the provisions of the pension laws.
+That the Secretary of thePayment to Joseph Anderson. Treasury be, and he is hereby, directed to cause to be audited and paid to Joseph Anderson, a citizen of Davidson county, State of Tennessee, the sum of fifteen thousand dollars, in full for lumber taken by General St. Clair Morton and used in the erection of Fort Negley, near the city of Nashville, Tennessee.
 
-Pension to minor children of Sylvester Dreyer.
+Payment to Joseph Anderson.
 
-1869, ch. 70.
-
-Vol. xv. p. 444.
-
-Approved, May 17, 1870.
+Approved, March 2, 1871.
