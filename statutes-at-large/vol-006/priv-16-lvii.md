@@ -1,11 +1,15 @@
 ## An Act
 
-for the relief of John B. Regnier.
+authorizing the Secretary of State to issue a Patent to Thomas Oxley.
 
-May 2, 1820.
+March 3, 1821.
 
-That John B. Regnier, of Ohio, be, and he hereby Authorized to enter a quarter section of land, &c.is, authorized to locate, in the Marietta district, any unappropriated quarter section of land which has been offered for sale by the United States; and, whenever the said Regnier shall have entered such quarter section with the register of the land office of the said district, it shall be the duty of the said register to give to him a certificate, describing the quarter section so entered; on the presentation of which to the Commissioner of the General Land Office, a patent shall issue to the said Regnier, for the aforesaid quarter section of land.
+That the Secretary of State be, and he hereby is, authorized and required to issue letters patent to Thomas Oxley, for hisPatent for his Land Clearing Machine to be issued.Act of Feb. 21, 1793, ch. 11.Act of April 17, 1800, ch.25. invention of a machine and engine, called “The American Land Clearing Machine and Land Clearing Engine,” upon his complying with the directions of the act, entitled “An act to promote the progress of the useful arts, and to repeal the act heretofore made for that purpose,” and an act, entitled “An act to extend the privilege of obtaining patents for useful discoveries and inventions to certain persons therein mentioned, and to enlarge and define the penalties for violating the rights of patentees,” except so far as the said acts, or any part or parts of them, require a residence of two years within the United States, in like manner, in all respects, as if the said Thomas Oxley had resided two years within the United States.
 
-Authorized to enter a quarter section of land, &c.
+Patent for his Land Clearing Machine to be issued.
 
-Approved, May 2, 1820.
+Act of Feb. 21, 1793, ch. 11.
+
+Act of April 17, 1800, ch.25.
+
+Approved, March 3, 1821.
