@@ -1,15 +1,19 @@
 ## An Act
 
-to extend the Time for completing the military Road authorized by an Act entitled “An Act granting Lands to the States of Michigan and Wisconsin to aid in the Construction of a military Road from Fort Wilkins, Copper Harbor, Keweenaw County, in the State of Michigan, to Fort Howard, Green Bay, in the State of Wisconsin.”
+for the Repeal of Tonnage Duties on Spanish Vessels.
 
-June 8, 1868.
+March 1, 1869.
 
-1868, ch. 104.
+That the act entitled “An act Certain tonnage duties on Spanish vessels, repealed. 1834, ch. 170. Vol. iv. p. 741. 1832, ch. 207, §§ 1, 2. 4. Vol. iv. p. 578. Tonnage duties on Spanish vessels.concerning tonnage duty on Spanish vessels,” approved June thirtieth, eighteen hundred and thirty-four, and the first, second, and fourth sections of the act entitled “An act concerning tonnage duty on Spanish vessels,” approved July thirteenth, eighteen hundred and thirty-two, be, and they are hereby, repealed; and that of Spanish vessels coming from any port or place in Spain or her colonies, where no discriminating or countervailing duties, on tonnage are levied upon vessels of the United States, or from any other port or place to and with which vessels of the United States are ordinarily permitted to go and trade, there shall be exacted in the ports of the United States no other or greater duty on tonnage than is or shall be exacted of vessels of the United States.
 
-Vol. xii. p. 797.
+Certain tonnage duties on Spanish vessels, repealed.
 
-That the time for completingTime of completing military road, &c. extended. the military road, and for the sales of lands, authorized by an act entitled “An act granting lands to the States of Michigan and Wisconsin to aid in the construction of a military road from Fort Wilkins, Copper Harbor, Keweenaw county, in the State of Michigan, to Fort Howard, Green Bay, in the State of Wisconsin,” approved March third, eighteen hundred and sixty-three, be, and the same is hereby, extended to March first, eighteen hundred and seventy.
+1834, ch. 170. Vol. iv. p. 741.
 
-Time of completing military road, &c. extended.
+1832, ch. 207, §§ 1, 2. 4.
 
-Approved, June 8, 1868.
+Vol. iv. p. 578.
+
+Tonnage duties on Spanish vessels.
+
+Approved, March 1, 1869.
