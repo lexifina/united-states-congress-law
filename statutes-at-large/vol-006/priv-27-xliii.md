@@ -1,15 +1,13 @@
 ## An Act
 
-for the relief of George Nix.
+to amend an act entitled “An act for the relief of George Mayfield” approved July twenty-seven, one thousand eight hundred and forty-two.
 
-June 22, 1842.
+Feb. 24, 1843.
 
-That upon the surrender to the Secretary of theUpon the surrender of his patent for a certain tract of land, to receive another, &.c. Treasury to be cancelled, by George Nix, or his legal representatives, of his patent for the south-west quarter of section number nineteen, township number twenty-two, range number eleven, in the district of lands subject to sale at Cahawba, in the state of Alabama, a patent shall issue to the said George Nix, or his legal representatives, for the south-west quarter of section number twenty-two, township number nineteen, range numberProviso. eleven, in the district and state aforesaid: Provided, That said last mentioned tract of land shall not, previous to such surrender,Proviso. have been sold by the United States: And provided, also, That said tract of land, so authorized to be surrendered, shall not have been sold by the said George Nix, or his legal representatives, previous to such surrender.
+That the time within which George Mayfield is required to select and enter six hundred and forty acres of land, grantedAllowed further time to enter land. to him by the provisions of an act of the twenty-seventh of July, one thousand eight hundred and forty-two, be, and the same is hereby, extendedAct of July 27, 1842, ch. 78. one year; and the said Mayfield shall be permitted to enter said land in one entire section, or in quarter sections, subject to private entry and not in the occupancy of any actual settler, as he in his discretion may determine.
 
-Upon the surrender of his patent for a certain tract of land, to receive another, &.c.
+Allowed further time to enter land.
 
-Proviso.
+Act of July 27, 1842, ch. 78.
 
-Proviso.
-
-Approved, June 22, 1842.
+Approved, February 24, 1843.
