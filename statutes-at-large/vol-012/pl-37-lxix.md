@@ -1,19 +1,15 @@
 ## An Act
 
-to provide for the Deficiency in the Appropriation for the Pay of the two and three Years Volunteers, and the Officers and Men actually employed in the Western Department.
+to fix the Terms of the Circuit and District Courts in the Districts of Wisconsin and Iowa.
 
-May 14, 1862.
+March 2, 1863.
 
-That there be and hereby isDeficiency appropriation for volunteers. appropriated, out of any money in the Treasury not otherwise appropriated, the sum of thirty millions of dollars, or so much thereof as may be necessary, to enable the Government to pay the two and three years volunteers called into the service of the United States, being an additional amount required for the fiscal year ending June thirtieth, eighteen hundred and sixty-two.
+That, instead of the times heretoforeCourts in Wisconsin, fixed by law, the Circuit Court of the United States for the district of Wisconsin (after the January term, eighteen hundred and sixty-three) shall be held as follows: At Milwaukee on the third Monday in April and first Monday in July, and at Madison on the second Monday in November, and all writs, suits, pleas, recognizances, indictments, or other proceedings, civil or criminal, issued, commenced, or pending in said court, shall be returnable to, be entered, and have day in court, and be heard and tried according to the provisions of this act.
 
-Deficiency appropriation for volunteers.
+Courts in Wisconsin,
 
-And be it further enacted, That there be and hereby is appropriated,Appropriation for officers and men in the Western Department. out of any money in the Treasury not otherwise appropriated, the sum of one hundred thousand dollars, or so much thereof as may be necessary, to carry into effect the act approved March twenty-fifth, eighteen hundred and sixty-two, to secure pay, bounty, and pensions to1862, ch. 49.Ante, p. 374. officers and men actually employed in the Western Department, or Department of Missouri.
+And be it further enacted, That, instead of the times heretoforein Iowa provided by law, the terms of the circuit and district courts for the district of Iowa, to be held at Des Moines, shall be held on the second Tuesday of May and third Tuesday in October in each year, and the fall term700THIRTY-SEVENTH CONGRESS. Sess. III. Ch. 70. 1863. of the district court for said district, to be held at Dubuque, shall be held on the third Tuesday in November.
 
-Appropriation for officers and men in the Western Department.
+in Iowa
 
-1862, ch. 49.
-
-Ante, p. 374.
-
-Approved, May 14, 1862.
+Approved, March 2, 1863.
