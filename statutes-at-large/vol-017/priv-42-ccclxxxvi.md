@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Rufus M. Pickel.
+granting a Pension to William B. Lilly.
 
-June 8, 1872.
+March 3, 1873.
 
-Credit to be allowed Rufus M. Pickel.
+That the Secretary of the Interior Pension to William B. Lilly.be, and he is hereby, authorized and directed to place upon the pension roll, subject to the provisions and limitations of the pension laws, the name of William B. Lilly, late captain of company B, first South Carolina vol unteers, in the Mexican war, to take effect from and alter the passage of this act.
 
-That the proper accounting officers of the Treasury Department be, and they are hereby, authorized and directed to credit Rufus M. Pickel, late internal revenue stamp agent at Mount Pleasant, Iowa, with five hundred and seventy-two dollars and fifty cents in his account, being the value of revenue stamps mailed to him in the ordinary course of business and never received by said Pickel, on being satisfied that said stamps were irrecoverably lost without fault on his part.
+Pension to William B. Lilly.
 
-Approved, June 8, 1872.
+Approved, March 3, 1873.
