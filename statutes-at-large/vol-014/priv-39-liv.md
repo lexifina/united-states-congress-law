@@ -1,11 +1,13 @@
 ## An Act
 
-for the Relief of Charles Youly.
+for the Relief of Mrs. Elizabeth Fletcher.
 
-April 17, 1866.
+Feb. 18, 1867.
 
-That the Secretary of the Interior be, and is hereby, directed to pay, out of any funds which may have Payment to Charles Youly.been appropriated for the payment of pensions, to Charles Youly, of Dunkirk, Cha[u]tauqua county, New York, late a private of company “D,” seventy-second regiment, New York Volunteers, the sum of one hundred and thirty-five dollars and thirty-three and one-third cents, it being at the rate of five dollars per month, from the twenty-fifth day of November, eighteen hundred and sixty-two, to the twenty-seventh day of February, eighteen hundred and sixty-five.
+Pension to Mrs. Elizabeth Fletcher.
 
-Payment to Charles Youly.
+That the Secretary of the Interior be, and he is hereby, authorized and directed to place the name of Elizabeth Fletcher, widow of Captain L. W. Fletcher, late of company A, thirteenth regiment Tennessee cavalry, on the list of invalid pensioners, and pay or cause to be paid to her during widowhood, the stun of twenty dollars per month from the date of the death of her late husband; If she dies or remarries, pension to be paid to the guardian of the children of Capt. L. W. Fletcher, until, &c.and in the event of the death or remarriage of Elizabeth Fletcher, the Secretary of the Interior is then authorized and directed to pay to the legally appointed guardian of the orphan children of Captain L. W. Fletcher, the pension awarded to Elizabeth Fletcher, until they shall respectively attain the age of sixteen years.
 
-Approved, April 17, 1866.
+If she dies or remarries, pension to be paid to the guardian of the children of Capt. L. W. Fletcher, until, &c.
+
+Approved, February 18, 1867.
