@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to Mrs. Charlotte E. Reed.
+for the Relief of Oliver Lumphrey.
 
-July 18, 1866.
+March 2, 1867.
 
-Pension to Mrs. Charlotte E. Reed.
+Payment to Oliver Lumphrey.
 
-That the Secretary of the Interior is hereby authorized to issue to Mrs. Charlotte E. Reed, widow of John D. Reed, late of Falls Church, Fairfax county, Virginia, a pension certificate, and place her name on the roll of pensioners, with the pay and under the conditions and limitations of a widow’ of a private of infantry.
+That the paymaster-general of the United States army be, and he is hereby, required to cause to be paid out of any money appropriated, or which may hereafter be appropriated, for the payment of the army of the United States, to Oliver Lumphrey, late first lieutenant first New York cavalry, a stun that shall be equal to the pay of a first lieutenant of cavalry of the United States army, in active service, from the thirtieth day of March, anno Domini eighteen hundred and sixty-five, to the thirteenth day of June, anno Domini eighteen hundred and sixty-five, deducting therefrom any amount that he may have received as pay of a non-commissioned officer or private for the same period of time.
 
-Approved, July 18, 1866.
+Approved, March 2, 1867.
