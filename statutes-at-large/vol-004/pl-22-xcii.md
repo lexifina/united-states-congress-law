@@ -1,13 +1,13 @@
-## An act
+## An Act
 
-to alter the time of holding the district court of the United States for the western district of Louisiana.(a)(a) See notes to the acts relating to the district court in Louisiana, vol. iii. p, 774.
+to revive the act entitled “An act supplementary to the several laws for the sale of [the] public lands.”
 
-May 22, 1832.
+March 2, 1833.
 
-Court to be held 2d Monday in June.
+Settlers prior to May 1, 1832, permitted to enter, &c.
 
-That the district court of the United States for the western district of Louisiana, shall be hereafter holden on the second Monday of June, in each year, instead of the third Munday of August, as is now required by law.
+That in all cases in which persons were settlers or occupants of the public lands prior to the first664TWENTY-SECOND CONGRESS. Sess. II. Ch. 93. 1833. day of May, one thousand eight hundred and thirty-two, and were authorized Act of April 5, 1832, ch. 60.to enter under the provisions of the act, entitled “An act supplementary to the several laws for the sale of [the] public lands,” approved April fifth, one thousand eight hundred and thirty-two, and were prevented from making their entries, in consequence of the public surveys not having been made and returned, or where the laud was not attached to any land district, or where the same has been reserved from sale in consequence of a disputed boundary between two states, or between a state and territory, the said occupants shall be permitted to enter the said lands on the same conditions, in every respect, as were prescribed in said act, within one year after the surveys are made, or the land attached to a land district, or the boundary line established; and if the land shall be proclaimed for sale before the expiration of one year as aforesaid, then the said settlers or occupants shall be permitted to enter before the sale thereof.
 
-And be it further enacted, That all proceedings of a civil or criminal nature now pending in, or returnable to, said court, shall be proceeded in by the said court, in the same manner as if no alteration of the time for holding said court had taken place.
+Act of April 5, 1832, ch. 60.
 
-Approved, May 22, 1832.
+Approved, March 2, 1833.
