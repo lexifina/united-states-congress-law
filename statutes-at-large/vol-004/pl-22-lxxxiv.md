@@ -1,87 +1,21 @@
 ## An Act
 
-for the re-appropriation of certain unexpended balances of former appropriations.
+supplemental to the act entitled “An act for the final adjustment of land claims in Missouri.”(a)(a) See notes of the acts passed relative to lands in Missouri, vol. ii, p. 812. Notes of decisions of the Supreme Court on Missouri land titles, vol. ii. pp. 748 and 812.
 
-April 30, 1830.
+See notes of the acts passed relative to lands in Missouri, vol. ii, p. 812.
 
-[Obsolete.]
+Notes of decisions of the Supreme Court on Missouri land titles, vol. ii. pp. 748 and 812.
 
-Certain balances of 1829, re-appropriated.
+March 2, 1833.
 
-That the following sums, being unexpended balances of former appropriations for sundry objects of the service of the War Department, and in relation to Indian affairs, which remained in the treasury on the last day of the year one thousand eight hundred and twenty-nine, and are now subject to the provisions of the law directing such balances to be carried to the account of the surplus fund, be, and the same are hereby re-appropriated to the several objects, respectively, of their original appropriation.
+1822, ch. 180.
 
-For the materials for a fort on the right bank of the Mississippi, oneFort on Mississippi. hundred and ninety-two dollars.
+Provisions of act extended.
 
-Fort on Mississippi.
+That the provisions of the act662TWENTY-SECOND CONGRESS. Sess. II. Ch. 85, 87. 1833. to which this is a supplement, shall be extended to and embrace in its operations, every claim to a donation of land in the state of Missouri, held in virtue of settlement and cultivation; and the commissioners appointed under the above-recited act, shall proceed to consider, decide, and report upon the aforesaid claims, under the provisions of the several acts of Congress heretofore passed in relation to said claims, and under such provisions and restrictions of the act to which this is a supplement, as may be applicable thereto.
 
-For the Georgia militia claims for one thousand seven hundred andGeorgia militia claims, for 1792, &c. ninety-two, one thousand seven hundred and ninety-three, and one thousand seven hundred and ninety-four, appropriated by act of March second, one thousand eight hundred and twenty-seven, forty-one thousand1827, ch. 29. and five dollars and forty-four cents.
+Testimony to be taken.And be it further enacted, That it shall and may be lawful for the recorder and commissioners aforesaid, to continue to take the testimony of all such claims as heretofore described, for and during the term of two years, from the date of the act to which this is a supplement, any law to the contrary notwithstanding.
 
-Georgia militia claims, for 1792, &c.
+Testimony to be taken.
 
-1827, ch. 29.
-
-For the expenses of the militia of Georgia and Florida, for the suppressionGeorgia and Florida militia expenses.1827, ch. 29. of Indian aggressions on their frontiers, by act of March second, one thousand eight hundred and twenty-seven, five thousand dollars.
-
-Georgia and Florida militia expenses.
-
-1827, ch. 29.
-
-For the remaining purchase money of a house and lot at Eastport, inHouse, &c. at Eastport. Maine, five dollars and thirty-two cents.
-
-House, &c. at Eastport.
-
-For the removing obstructions in the Saugatuck river, twenty-eightSaugatuck river. dollars.
-
-Saugatuck river.
-
-For the building of piers at the entrance of La Plaisance bay, eighty-nineLa Plaisance bay. dollars and eleven cents.
-
-La Plaisance bay.
-
-For the road from fort Towson to fort Smith, three hundred andRoad from fort Towson. ninety dollars and eighty-five cents.
-
-Road from fort Towson.
-
-Road from Pensacola, &c.For the road from Pensacola to St. Augustine, five thousand three hundred and sixty-nine dollars and seventy-two cents.
-
-Road from Pensacola, &c.
-
-Road in Florida.For the road, called the King’s road, in Florida, two thousand dollars.
-
-Road in Florida.
-
-The Choctaw treaty, Oct. 11, 1820.For carrying into effect a treaty with the Choctaw Indians, dated eleventh of October, one thousand eight hundred and twenty, the balance of the sum appropriated by the act of March third, one thousand eight 1821, ch. 35.hundred and twenty-one, re-appropriated by the act of May twenty-sixth, 1824, ch. 155.one thousand eight hundred and twenty-four, and again by an act of 1827, ch. 29.March the second, one thousand eight hundred and twenty-seven, being twenty-one thousand seven hundred and thirty-seven dollars.
-
-The Choctaw treaty, Oct. 11, 1820.
-
-1821, ch. 35.
-
-1824, ch. 155.
-
-1827, ch. 29.
-
-Cherokee treaty.For carrying into effect the treaty with the Cherokee Indians, and extinguishing their claim to lands within the state of North Carolina, two thousand four hundred and fifty-nine dollars nineteen cents.
-
-Cherokee treaty.
-
-Choctaw and Chickasaw treaty.For defraying the expenses of treating with the Choctaw and Chickasaw Indians, for extinguishing their title to lands within the limits of the state of Mississippi, one thousand two hundred and fifty-three dollars seventy-nine cents.
-
-Choctaw and Chickasaw treaty.
-
-Purchase land in Georgia.For purchasing certain tracts of land within the state of Georgia, reserved by treaties in fee to the Creeks, and to the Cherokee Indians, the balance of the appropriation of fifty thousand dollars, made for those 1823, ch. 27.objects by an act of March the third, one thousand eight hundred and twenty-three, being nine thousand one hundred and eighty-three dollars.
-
-Purchase land in Georgia.
-
-1823, ch. 27.
-
-Gratuity to disbanded officers.For gratuitous pay for disbanded officers and soldiers, including travelling allowances for the same, five hundred and forty dollars and ten cents, being the unexpended balance of appropriations for those objects carried to the surplus fund on the last day of the year one thousand eight hundred and twenty-six.
-
-Gratuity to disbanded officers.
-
-Custom and warehouse, Mobile.For the purpose hereinafter stated, to wit: the sum of eight thousand dollars, appropriated for the erection of a custom and warehouse at 1828, ch. 89.Mobile, by act of May twenty-fourth, one thousand eight hundred and twenty-eight, be, and the same is hereby, re-appropriated, and an additional appropriation of eight thousand dollars to complete the same on an enlarged plan, be, and the same is hereby, made, to be paid out of any unappropriated money in the treasury.
-
-Custom and warehouse, Mobile.
-
-1828, ch. 89.
-
-Approved, April 30, 1830.
+Approved, March 2, 1833.
