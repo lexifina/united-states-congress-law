@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Job Stafford, of the State of New York.
+for the Relief of William M. Harrison.
 
-June 5, 1858.
+March 3, 1859.
 
-That the Commissioner of Pensions Job Stafford to have bounty land warrant for 160 acres.be, and he is hereby, instructed to issue to Job Stafford, of the State of New York, a bounty land warrant for one hundred and sixty acres of land, the same to be held, located, or assigned, as if it had issued in the ordinary way, on application under existing laws.
+That the Secretary of the Treasury be, and he is hereby, directed in the settlement of the accounts of William M. Harrison, collector of customs for the port of Richmond, Virginia, to allow the said Harrison the sum of ($3,503.00) three thousand $4,835.68 to be paid Wm. M. Harrison.five hundred and three dollars, the balance missing of the money stolen from the custom-house on the night of twelfth October, eighteen hundred and fifty-seven; and the further sum of ($1,332.68) thirteen hundred and thirty-two dollars sixty-eight cents, it being the amount of reward paid by the said Harrison for the recovery of the stolen money and the conviction of the thieves.
 
-Job Stafford to have bounty land warrant for 160 acres.
+$4,835.68 to be paid Wm. M. Harrison.
 
-Approved, June 5, 1858.
+Approved, March 3, 1859.
