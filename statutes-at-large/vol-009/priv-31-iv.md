@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Conrad W. Faber, Leopold Bierwirth, and Theodore Victor.
+for the Relief of Charlotte Lynch.
 
-March 6, 1850.
+Feb. 5, 1851.
 
-C. W. Faber and others released from bonds executed by them to the United States.
+Payment to be made to Charlotte Lynch.
 
-That Conrad W. Faber, Leopold Bierworth, and Theodore Victor, of the city of New York, be, and they are hereby, released and discharged from the obligations of two bonds executed by them to the United States, on the twenty-fourth day of May, eighteen hundred and forty-nine, the one as principals, and the other as sureties, and that both of said bonds be discharged, and that the Secretary of the Treasury cause the same to be cancelled and delivered up to the obligors in said bonds.
+That out of any moneys in the treasury not otherwise appropriated, there shall be allowed and paid to Charlotte Lynch, only surviving child of Lieutenant Colonel Ebenezer Gray, of the sixth regiment of the Connecticut line, who served in the army of the revolution from the beginning of the war to its close, as an equivalent for the loss sustained by him by the substitution of the commutation certificates, issued in seventeen hundred and eighty-three, for the half pay for life, to which he was entitled under the resolution of Congress of seventeen hundred and eighty, five years’ full pay, without interest, any law to the contrary notwithstanding.
 
-Approved, March 6, 1850.
+Approved, February 5, 1851.
