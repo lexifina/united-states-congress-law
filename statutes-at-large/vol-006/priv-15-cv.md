@@ -1,15 +1,11 @@
 ## An Act
 
-for the relief of Madame Poidevin.
+for the relief of James Orr.
 
-April 20, 1818.
+March 3, 1819.
 
-That the Secretary of the Treasury be, and he is Allowance in settlement of her claim.hereby, authorized and empowered to pay to Madame Poidevin, the sum of one thousand nine hundred and thirty-four dollars and seventy-nine cents, the same being the amount of her claim against the consulate at l’Orient.
+That the Secretary of War be, and he is hereby, directed, to pay to James Orr, out of any money in the treasury notTo be paid for schooner Telegraph, taken and sunk for the defence of Baltimore. otherwise appropriated, two hundred and fifty dollars, the value of a certain schooner called the “Telegraph,” taken and sunk for the defence of the harbour of Baltimore, in the year eighteen hundred and fourteen.
 
-Allowance in settlement of her claim.
+To be paid for schooner Telegraph, taken and sunk for the defence of Baltimore.
 
-Appropriation.
-
-And be it further enacted, That the aforesaid sum shall be paid out of any money in the treasury not otherwise appropriated.
-
-Approved, April 20, 1818.
+Approved, March 3, 1819.
