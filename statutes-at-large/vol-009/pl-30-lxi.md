@@ -1,11 +1,25 @@
 ## An Act
 
-in Explanation of an Act entitled “An Act to appropriate the Proceeds of the Public Lands, and to grant Preemption Rights.”
+for authenticating certain Records.
 
-June 13, 1848.
+Feb. 22, 1849.
 
-That the fifth section Manner in which the 5th section of the act of 4th September, 1841, ch. 16, “to appropriate the proceeds of die sales of the public lands,” &c., shall be construed.of the act entitled “An Act to appropriate the proceeds of the sales of the public lands, and to grant preemption rights,” approved on the fourth day of September, one thousand eight hundred and forty-one, shall be so construed as to suspend only such portions of said act as precede said fifth section, (relative to the distribution of the proceeds of the sales of the public lands,) that being hereby declared to be the true intent and meaning of said fifth section of the act aforesaid.
+1849, ch. 82.
 
-Manner in which the 5th section of the act of 4th September, 1841, ch. 16, “to appropriate the proceeds of die sales of the public lands,” &c., shall be construed.
+That it may and Manner in which certain records, &c., may be authenticated and read in evidence.shall be lawful for the keepers or persons having the custody of laws, judgments, orders, decrees, journals, correspondence, or other public documents, of any foreign government or its agents, relating to the title to lands claimed by or under the United States, on the application of the head of any one of the departments, the Solicitor of the Treasury, or the Commissioner of the General Land Office, to authenticate [This section is explained by act of 1849, ch. 82, post, p. 350.]the same under his hand and seal, and certify the same to be correct and true copies of such laws, judgments, orders, decrees, journals, correspondence, or other public documents; and when the same shall be certified by such minister, consul, or judge, mentioned in the first THIRTIETH CONGRESS. Sess. II. Ch. 62, 70. 1849. 347section of this act, under his hand and seal of office, to be true copies of the originals, the same shall be sealed up by him and returned to the Solicitor of the Treasury, who shall file the same in his office, and cause it to be recorded in a book to be kept for that purpose. A copy of said laws, judgments, orders, decrees, journals, correspondence, or other public documents, so filed, or of the same so recorded in said book, may be read in evidence in all courts where the title to land claimed by or under the United States may come into question, equally with the originals thereof.
 
-Approved, June 13, 1848.
+Manner in which certain records, &c., may be authenticated and read in evidence.
+
+[This section is explained by act of 1849, ch. 82, post, p. 350.]
+
+And be it further enacted, That the Solicitor of the Treasury Solicitor of the Treasury to cause a seal to be made for his office.shall cause a seal to be made and provided for his office, with such device as the President of the United States shall approve, and copies of any public documents, records, books, or papers, belonging to or on the files of the said office, under the signature of the said Solicitor, or, when the office shall be vacant, under the signature of such officer as may be officiating for the time being, accompanied by an impress of the said seal, shall be competent evidence in all cases equally with the original records, documents, books, or papers.
+
+Solicitor of the Treasury to cause a seal to be made for his office.
+
+And be it further enacted, That all books, papers, documents, Books, papers, &c., in the War, Navy, Treasury, Post-Office, and AttorneyGenl’s Dep’ts, may be copied and certified in the same manner as in the State Dep’t. Attorney-Gen’l to have a seal.and records in the War, Navy, Treasury, and Post-Office Departments, and the Attorney-General’s office, may be copied and certified under seal in the same manner as those in the State Department may now by law be, and with the same force and effect, and the said Attorney-General shall cause a seal to be made and provided for his office, with such device as the President of the United States shall approve.
+
+Books, papers, &c., in the War, Navy, Treasury, Post-Office, and AttorneyGenl’s Dep’ts, may be copied and certified in the same manner as in the State Dep’t.
+
+Attorney-Gen’l to have a seal.
+
+Approved, February 22, 1849.
