@@ -1,19 +1,19 @@
 ## An Act
 
-to extend the time allowed for the redemption of land sold for direct taxes, in certain cases.
+to authorize the legislature of the state of Alabama to sell the lands heretofore appropriated for the use of schools in that state.
 
-May 16, 1826.
+March 2, 1827.
 
-Time allowed for the redemption of lands sold for nonpayment of taxes, under several acts extended.
+Authorized to sell, &c., in fee simple, all, or any part of the lands heretofore reserved by Congress for the use of schools, within said state.
 
-Act of Aug. 2, 1813, ch. 37.
+That the legislature of the state of Alabama shall be, and is hereby, authorized to sell, and convey, in fee simple, all or any part of the lands heretofore reserved and appropriated by Congress for the use of schools within said state, and to invest the money arising from the sale thereof, in some productive fund, the proceeds of which shall be forever applied, under the direction of said legislature, for the use and support of schools within the several townships and districts of country for which they were originally reserved and set apart, and for no other use or purpose, whatsoever; Provided, SaidProviso. land, or any part thereof, shall in no case be sold without the consent of the inhabitants of such township or district, to be obtained in such manner as the legislature of said state shall by law direct: and Provided also,Proviso. that, in the apportionment of the proceeds of said fund, each township and district aforesaid shall be entitled to such part thereof, and no more, as shall have accrued from the sum or sums of money arising from the sale of the school lands belonging to such township or district.
 
-Act of Jan. 9, 1815, ch. 21.
+Proviso.
 
-Act of March 5, 1816, ch. 24.
+Proviso.
 
-Interest to be paid, &c.
+And be it further enacted, That, if the proceeds accruing toWhere the proceeds accruing to any one township or district, is insufficient for the use of schools therein. any township or district from said fund shall be insufficient for the support of schools therein, it shall be lawful for said legislature to invest the same as is herein before directed, until the whole proceeds of the fund belonging to such township or district shall be adequate to the permanent maintenance and support of schools within the same.
 
-That the time allowed for the redemption of lands which have been, or may be, sold for the non-payment of taxes, under the several acts passed on the second of August, one thousand eight hundred and thirteen; the ninth day of January, one thousand eight hundred and fifteen, and the fifth day of March, one thousand eight hundred and sixteen, for laying and collecting a direct tax within the United States, so far as the same have been purchased for, or on behalf of the United States, be revived and be extended for the further term of two years, from and after the expiration of the present session of Congress: Provided, also, That, on such redemption, interest shall be paid at the rate of twenty per centum on the taxes aforesaid, and on the additions of twenty per centum chargeable thereon; and the right of redemption shall enure, as well to the heirs and assignees of the land so purchased on behalf of the United States, as to the original owners thereof.
+Where the proceeds accruing to any one township or district, is insufficient for the use of schools therein.
 
-Approved, May 16, 1826.
+Approved, March 2, 1827.
