@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to John W. Salyers, a Soldier of the War of 1812.
+granting a Pension to Abel S. Chase.
 
-June 30, 1870.
+March 3, 1871.
 
-That the Secretary of the InteriorPension to John W. Salyers. is hereby authorized and directed to place the name of John W. Salyers, of Indiana, a soldier of the war of eighteen hundred and twelve, on the pension roll, at the rate of eight dollars per month, to commence on February ten, eighteen hundred and sixty-eight, and to continue during his natural life.
+That the Secretary of the InteriorPension to Abel S. Chase. be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of Abel S. Chase, late a private in the twenty-fourth battery, Indiana artillery, and to pay him a pension from and after the passage of this act.
 
-Pension to John W. Salyers.
+Pension to Abel S. Chase.
 
-Approved, June 30, 1870.
+Approved, March 3, 1871.
