@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to Mrs. Ann Corcoran.
+for the Relief of Foster and Tower.
 
-June 25, 1868.
+March 1, 1869.
 
-That the Secretary of the InteriorPension to Mrs. Ann Corcoran. be, and he is hereby, authorized and directed to place the name of Ann Corcoran, widow of James Corcoran, late a private in company G, fifth regiment New York volunteer infantry, on the pension roll, at the rate of eight dollars per month, from the sixth day of February, eighteen hundred and sixty-five, subject to the provisions and limitations of the pension laws.
+Allowance to Foster & Tower.
 
-Pension to Mrs. Ann Corcoran.
+That the Secretary of the Navy be, and he is hereby, authorized to allow to Messrs. Foster and Tower, of New York, out of the appropriation for yards and docks, the sum of twenty-two hundred and fifty-one dollars, for difference in cost of crucibles furnished by them to the navy yard at New York under contract, in which the price of said crucibles was erroneously stated at five cents each.
 
-Approved, June 25, 1868.
+Approved, March 1, 1869.
