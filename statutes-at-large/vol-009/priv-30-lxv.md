@@ -1,13 +1,11 @@
 ## An Act
 
-for the Relief of Joseph Wilson.
+for the Relief of Nancy Tompkins.
 
-June 13, 1848.
+Feb. 22, 1849.
 
-Joseph Wilson to be allowed, in the settlement of his accounts, for deficiencies caused by making his deposits in the Phœnix Bank, of Charlestown, Massachusetts.
+A pension of $100 per annum allowed Nancy Tompkins.
 
-That the accounting officers of the Treasury Department be, and they are hereby, authorized to allow to Joseph Wilson, a purser in the United States navy, in the settlement of his accounts, for such deficiency as he shall show to exist by reason of his making his deposits of the public money in the Phœnix Bank, at Charlestown, Massachusetts, subsequent to the twenty-fifth of February, eighteen hundred and forty-two, after a final liquidation and distribution of the effects of said bank shall have been made; and shall also allow to said Wilson such reasonable and proper expensesCertain expenses to be allowed. as he has actually incurred and paid, or may incur and pay, in a suit now pending in the Supreme Judicial Court of Massachusetts, and prosecuting the same to final judgment, brought to enforce the supposed priority of the claims of the United States over other creditors upon the assets of said bank in the hands of trustees; the proper evidence thereof being furnished by said Wilson to the accounting officers aforesaid.
+That a pension of one hundred dollars per annum be allowed and paid, out of any money in the treasury not otherwise appropriated, in half yearly payments, to Nancy Tompkins, the mother of John Place, late a seaman in the navy of the United States, for and during the period of her natural life, commencing from the sixth day of December, eighteen hundred and forty-seven.
 
-Certain expenses to be allowed.
-
-Approved, June 13, 1848.
+Approved, February 22, 1849.
