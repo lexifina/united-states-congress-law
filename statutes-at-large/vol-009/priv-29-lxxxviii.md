@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Ebenezer Ballard.
+for the Relief of Henry La Reintree.
 
-Aug. 6, 1846.
+March 3, 1847.
 
-Pension of $8.00 per month allowed to Ebenezer Ballard.
+Henry La Reintree to be paid $300 for services as interpreter.
 
-That the Secretary of the Navy be, and he is hereby, directed to place the name of Ebenezer Ballard on the pension roll of invalid pensioners, at the rate of eight dollars per month, commencing on the first day of January, eighteen hundred and forty-six.
+That the Secretary of the Treasury be directed to pay Henry La Reintree the sum of three hundred dollars, for his services as interpreter.
 
-Approved, August 6, 1846.
+Approved, March 3, 1847.
