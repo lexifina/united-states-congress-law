@@ -1,23 +1,21 @@
 ## An Act
 
-to authorize the Appointment of Medical Store-keepers and Chaplains of Hospitals.
+for increasing the Revenue by Reservation and Sale of Town Sites on Public Lands.
 
-May 20, 1862.
+March 3, 1863.
 
-That the Secretary of War404THIRTY-SEVENTH CONGRESS. Sess. II. Ch. 80, 81. 1862. Medical store-keepers authorized.Pay, bond, &c.be authorized to add to the medical department of the army medical storekeepers not exceeding six in number, who shall have the pay and emoluments of military storekeepers in the quartermaster’s department, who shall be skilled apothecaries or druggists, who shall give the bond and security required by existing laws for military storekeepers in the quartermaster’s department, and who shall be stationed at such points as the necessities of the army may require: Provided, That the Act, how long to continue.provisions of this act shall remain in force only during the continuance of the present rebellion.
+That it shall be the duty ofTown sites to be reserved. the President of the United States to reserve from the public lands, whether surveyed or unsurveyed, town sites on the shores of harbors, at the junction of rivers, important portages, or any natural or prospective centres of population.
 
-Medical store-keepers authorized.
+Town sites to be reserved.
 
-Pay, bond, &c.
+And be it further enacted, That when, in the opinion of theReservations to be surveyed into lots. President, the public interests require it, it shall be the duty of the Secretary of the Interior to cause any of said reservations, or part thereof, to be surveyed into urban or suburban lots of suitable size, and to fix by appraisement of disinterested persons their cash value, and to offer theValue to be appraised. same for sale at public outcry to the highest bidder, and thence afterward755 THIRTY-SEVENTH CONGRESS. Sess. III. Ch. 80, 81. 1863. to be held subject to sale at private entry according to such regulations asLots to be sold at public sale or private entry.Proviso. the Secretary of the Interior may prescribe: Provided, That no lot shall be disposed of at public sale or private entry for less than the appraised value thereof; And provided, further, That said sales shall be conducted by the register and receiver of the land-office in the district in which said reservations may be situated, in accordance with the laws and rules and instructions of the department regulating the sales of public lands.
 
-Act, how long to continue.
+Reservations to be surveyed into lots.
 
-Chaplain for permanent hospitals.And be it further enacted, That the President of the United States is hereby authorized to appoint, if he shall deem it necessary, a chaplain for each permanent hospital, whose pay, with that of chaplains Pay, &c.of hospitals heretofore appointed by him, shall be the same as that of Post, p. 595.regimental chaplains in the volunteer force; and who shall be subject to such rules in relation to leave of absence from duty as are prescribed for commissioned officers of the army.
+Value to be appraised.
 
-Chaplain for permanent hospitals.
+Lots to be sold at public sale or private entry.
 
-Pay, &c.
+Proviso.
 
-Post, p. 595.
-
-Approved, May 20, 1862.
+Approved, March 3, 1863.
