@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Eli Eastman.
+for the relief of Abel A. Pasko and others.
 
-June 28, 1838.
+March 3, 1839.
 
-That the Secretary of War be directed to pay to Eli Eastman, of Vermont, the sum of sixty-seven dollars per annum,A pension granted to him. during his natural life, as a pension for his services as a revolutionary soldier; the said payment to commence on the fourth day of September, anno Domini eighteen hundred and thirty-four, at which time the pension previously granted to said Eastman, as a revolutionary soldier, was suspended.
+That so much of the judgment taken in the Released from part of a certain judgment.northern district court of New York, in favor of the Post Office Department, against Orson Crane, Abel A. Pasko, and Wickham, as includes the penalty and the damages, and interest thereon, be, and the same is hereby, remitted and released.
 
-A pension granted to him.
+Released from part of a certain judgment.
 
-Approved, June 28, 1838.
+Approved, March 3, 1839.
