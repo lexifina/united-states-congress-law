@@ -1,17 +1,11 @@
 ## An Act
 
-to comet a clerical Error committed in the Enrolment of an Act approved March seven, eighteen hundred and seventy, entitled “An Act to relieve certain Persons therein named from the legal and political Disabilities imposed by the fourteenth Amendment of the Constitution of the United States, and for other Purposes.”
+for the Relief of Thomas C. Martin, Emilia E. Martin, Jane G. Martin, and Leonor Martin, Children of J. E. Martin, deceased.
 
-Jan. 30, 1872.
+Dec. 19, 1872.
 
-Legal, &c., disabilities removed from T. J. Jobe, of Catoosa Co., Georgia.
+Payment to children of J. E. Martin.
 
-That the name S. J. Jobe, of Catoosa county, in the State of Georgia, which appears in the act approved March seven, eighteen hundred and seventy, entitled “An Act to relieve certain persons therein named from the legal and political disabilities imposed by the fourteenth amendment of the Constitution of the United States, and for other purposes,” and which, in the bill that was passed by the said Senate and House of Representatives, was written T. J. Jobe, but which was in the enrolled bill erroneously written S. J. Jobe, be and the same is herebyCorrection of former act. corrected and changed to T. J. Jobe.
+That the Secretary of the Treasury be, and he hereby is, directed, out of any money in the treasury not otherwise appropriated, to pay to Thomas C. Martin, Emilia E. Martin, Jane G. Martin, and Leonor Martin, children of J. E. Martin, deceased, or their legal representatives, the sum of two thousand two hundred and sixty-seven dollars and thirty-five cents, in full for services performed by J. E. Martin, as acting charge d’affaires of the United States at Lisbon, from July nineteenth, eighteen hundred and fifty, to June fifteenth, eighteen hundred and fifty-one. But said money shall not be paid to any person holding a power of attorney or assignment executed prior to the passage of this act.
 
-Correction of former act.
-
-This act shall be in force from and after its passage.When act takes effect.
-
-When act takes effect.
-
-Approved, January 30, 1872.
+Approved, December 19, 1872.
