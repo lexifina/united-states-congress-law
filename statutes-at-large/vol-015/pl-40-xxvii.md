@@ -1,11 +1,11 @@
 ## An Act
 
-supplementary to an Act entitled “An Act making Appropriations for sundry Civil Expenses of the Government for the Year ending June thirty, eighteen hundred and sixty-eight, and for other Purposes,” passed March second, eighteen hundred and sixty-seven.
+providing for holding a circuit Court at the City of Erie, Pennsylvania.
 
-July 19, 1867.
+March 12, 1868.
 
-That the concluding proviso Printing in the Treasury Department and its bureaus, how may be done. of section ten of the act described in the title hereof shall not be held to prevent the necessary printing, as heretofore done, in the Treasury Department and the bureaus thereof, by their own employees; but the number of persons employed in this service shall not be increased.
+A term of the circuit court of the United States to be held at Erie. That the circuit court of the United States for the western district of Pennsylvania, in addition to the terms now held, shall be held at the city of Erie, in said western district, at the same times now fixed by law for holding terms of the district court for said western district of Pennsylvania, at the city of Erie.
 
-Printing in the Treasury Department and its bureaus, how may be done.
+A term of the circuit court of the United States to be held at Erie.
 
-Approved, July 19, 1867.
+Approved, March 12, 1868.
