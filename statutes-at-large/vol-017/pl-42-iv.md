@@ -1,15 +1,17 @@
 ## An Act
 
-to authorize the Commissioners to revise the Statutes to print their Reports.
+making Appropriations for Expenses that may be incurred under Articles one to nine, inclusive, of the Treaty between the United States and Great Britain, concluded at Washington, May eighth, eighteen hundred and seventy-one.
 
-March 24, 1871.
+Dec. 21, 1871.
 
-ThatEach commissioner to revise the statutes may have his work printed on his written order.1871, ch. 115.Vol. xvi. p. 517. the proviso in the act of March three, eighteen hundred and seventy-one, directing “that no printing shall hereafter be executed except on written order under, the direction of heads of departments, or by the two houses of Congress, as authorized by law,” shall not be construed to affect the printing required by the commissioners to revise the statutes, in the execution of their duties; but their reports, indexes, and other papers immediately incidental to their work, may be printed upon the written order of the commissioner by whom the same may have been prepared.
+ThatAppropriation for tribunal of arbitration at Geneva; the sum of two hundred and fifty thousand dollars is hereby appropriated, out of any money in the treasury not otherwise appropriated, to enable the President to fulfil the stipulations contained in the first, second, third, fourth, fifth, sixth, seventh, eighth,Post, pp. 863–866. and ninth articles of the treaty between the United States and Great Britain, signed on the eighth day of May, eighteen hundred and seventy-one, in relation to the tribunal of arbitration at Geneva.
 
-Each commissioner to revise the statutes may have his work printed on his written order.
+Appropriation for tribunal of arbitration at Geneva;
 
-1871, ch. 115.
+Post, pp. 863–866.
 
-Vol. xvi. p. 517.
+Thathow to be expended. the sum hereby appropriated, or so much thereof as may be necessary, shall be expended under the direction of the Secretary of State, with the approval of the President of the United States.
 
-Approved, March 24, 1871.
+how to be expended.
+
+Approved, December 21, 1871.
