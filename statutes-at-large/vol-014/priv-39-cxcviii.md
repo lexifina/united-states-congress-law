@@ -1,11 +1,11 @@
 ## An Act
 
-granting an Increase of Pension to Mrs. Mercie E. Scattergood.
+for the Relief of Richard Chenery.
 
-July 13, 1866.
+March 2, 1867.
 
-Pension to Mrs. Mercie E. Scattergood, in lieu of present one.
+Claim of Richard Chenery to be examined, &c.
 
-That the Secretary of the Interior be, and he is hereby, authorized and directed to cause the name of Mrs. Mercie E. Scattergood, widow of Edward Scattergood, to be placed on the roll of naval pensioners, at the rate of fifteen dollars per month, to continue during her widowhood, and to be continued to the children of said Edward Sealtergood, who are under sixteen years of age, in the event of the death or marriage of the said Mercie E. Scattergood; the pension herein granted to be in lieu of that now received by her.
+That the Secretary of the Interior is hereby authorized to examine the claim of Richard Chenery, of California, for eight thousand dollars, alleged to be due him for beef furnished to George P. Armstrong, temporary Indian agent for the tribes of Indians on Russian river, and at Clear lake, and for which said Armstrong executed receipts, dated March twenty-three and May twenty-three, eighteen hundred and fifty-two, and if he shall believe, from such examination, that the property was furnished in good faith, and that the government is justly indebted to the claimant as alleged, he shall cause the amount so found to be due to be paid to the said Chenery or his legal representatives: Provided, That in no event shall any greater sum than eight thousand dollars be paid: And provided further, That the sura paid shall be accepted in full and lasting discharge of this claim.
 
-Approved, July 13, 1866.
+Approved, March 2, 1867.
