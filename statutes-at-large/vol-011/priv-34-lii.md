@@ -1,13 +1,15 @@
 ## An Act
 
-authorizing a Settlement of the Accounts of Charles P. Babcock, late Indian Agent at Detroit, in the State of Michigan.
+for the Relief of Dr. James Morrow.
 
-July 3, 1856.
+Feb. 18, 1857.
 
-ThatAccounts of Charles P. Babcock, adjustment of. the Secretary of the Treasury be and he is hereby authorized and required to adjust and pay the accounts of Charles P. Babcock, late Indian Agent at Detroit, in the State of Michigan; and that in making such adjustment, certain vouchers, heretofore presented by him, and now on file, for expenses incurred for premiums in exchanging gold for silver coin, and also for one quarter’s salary for his own services, shall be allowed and paid: Provided,Proviso. That any balance thus found due said Babcock, shall first be applied in liquidation of his indebtedness to the United States, if any there shall be, and the remainder only shall be paid to him: And provided further, That the sum allowed to him shall not exceed the sum of four hundred and fifty-seven dollars and twenty-two cents.
+That the Secretary of State Payment to Dr. James Morrow for services as agriculturalist to the Japan Expedition. 1857, ch. 108.be authorized, and he is hereby required, to pay to Dr. James Morrow, for his services as agriculturist to the Japan Expedition under Commodore Perry, compensation at the rate of fifteen hundred dollars per annum, during the time he was actually employed in such service, the same being additional to his compensation of twenty-five dollars per month as master’s Ante, p. 227.mate; the same being in full for his services of every nature on behalf of the Government during his connexion with said expedition.
 
-Accounts of Charles P. Babcock, adjustment of.
+Payment to Dr. James Morrow for services as agriculturalist to the Japan Expedition.
 
-Proviso.
+1857, ch. 108.
 
-Approved, July 3, 1856.
+Ante, p. 227.
+
+Approved, February 18, 1857.
