@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Edward Lee.
+for the relief of John D. Sloat.
 
-March 7, 1832.
+Feb. 19, 1833.
 
-That the Secretary of the Treasury pay to Payment for bread taken by U. S. troops.Edward Lee, out of any money in the treasury not otherwise appropriated, three hundred and fifty dollars, the value of five thousand pounds of hard bread, taken from him by the soldiers in the service of the United States, at Sackett’s Harbor, in the year one thousand eight hundred and thirteen, the same being necessary for their subsistence.
+That the proper accounting officer of the treasury department be, and he is hereby, authorized and directed to settle the account Credited with discounts on treasury notes. of John D. Sloat, a master commandant of the navy, by allowing him a credit for the sum of four hundred and seventy-eight dollars and seventy-nine cents; being the amount of certain discounts on treasury notes, which has heretofore been suspended in consequence of the vouchers, once furnished by the said John D. Sloat, being now mislaid or lost.
 
-Payment for bread taken by U. S. troops.
+Credited with discounts on treasury notes.
 
-Approved, March 7, 1832.
+Approved, February 19, 1833.
