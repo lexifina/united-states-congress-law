@@ -1,15 +1,13 @@
-## Resolution
+## An Act
 
-directing the classification and printing of the accounts of the several manufacturing establishments and their manufactures, collected in obedience to the tenth section of the act to provide for taking the fourth census.
+making a partial appropriation for the support of government for the year one thousand eight hundred and twenty-three.
 
-March 30, 1822.
+Jan. 14, 1823.
 
-Resolved by the Senate and House of Representatives of the United States of America, in Congress assembled,
+[Obsolete.]
 
-The Secretary of State to cause to be classified and re-duced to form, &c., the accounts of manufacturing establishments and their manufactures, &c.
+Appropriation for the compensation of the Senate and House of Representatives.
 
-Act of March 14, 1820, ch. 24.
+That the sum of two hundred and sixty-five thousand one hundred and forty dollars be, and the same hereby is, appropriated, for the compensation granted by law to the Senate and House of Representatives: and that the same be paid out of any money in the treasury not otherwise appropriated.
 
-That the Secretary of State be directed to cause to be classified and reduced to such form as he may deem most conducive to the diffusion of information, the accounts of the several manufacturing establishments, and their manufactures, taken in pursuance of the tenth section of the act, entitled “An act to provide for taking the fourth census or enumeration of the inhabitants of the United States, and for other purposes,” approved the fourteenth of March, one thousand eight hundred and twenty, and that he cause fifteen hundred copies of the digest, so to be made, to be printed, subject to the disposition of Congress.
-
-Approved, March 30, 1822.
+Approved, January 14, 1823.
