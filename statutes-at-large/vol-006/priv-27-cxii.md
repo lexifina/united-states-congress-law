@@ -1,13 +1,13 @@
 ## An Act
 
-to confirm the sale of a certain school section in the state of Illinois, and for other purposes.
+for the relief of S. and M. Riche.
 
-August 1, 1842.
+March 3, 1843.
 
-That the sale heretofore made of section number sixteen, in township number thirty-nine, north of range fourteen, eastLand sale confirmed. of the third principal meridian, in the state of Illinois, by and under the authority of said state, with the assent of the inhabitants of the congressional township, in which said section is situate, be, and the same is hereby confirmed: Provided, That this act shall be construed as onlyProviso. giving the assent of the United States to said sale, and to the patents issued by the state of Illinois to the purchasers of the same, so far as the United States are concerned in the matter.
+That so much of a judgment which was obtained by the United States,Released from the penalty attached to a judgment against them. in the district court of the United States for the district of Kentucky, for the sum of one hundred and eight dollars and fifty-three cents, besides. damages and costs, against John F. Moore, late postmaster at Gaines’s Cross Roads, in the state of Kentucky, and the said S. and M. Riche, his securities, as is in the nature of penalty TWENTY-SEVENTH CONGRESS. Sess. III. Ch. 113, 114, 115, 116, 117. 1843. 891 be, and the same is hereby, released, as against said S. and M. Riche: Provided, That the balance of said judgment, if not already paid, shallProviso. be paid within sixty days from the passage of this act.
 
-Land sale confirmed.
+Released from the penalty attached to a judgment against them.
 
 Proviso.
 
-Approved, August 1, 1842.
+Approved, March 3, 1843.
