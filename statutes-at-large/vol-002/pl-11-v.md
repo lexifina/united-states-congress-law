@@ -1,13 +1,21 @@
 ## An Act
 
-to continue in force “An act declaring the assent of Congress to a certain act of the state of South Carolina, passed the twenty-first of December, one thousand eight hundred and four.”
+to revive and continue in force for a further time, the first section of the act entituled “An act further to protect the commerce and seamen of the United States, against the Barbary powers.”
 
-June 15, 1809.
+Jan. 12, 1810.
 
-[Expired.]
+Act of March 26, 1804, ch. 46.
 
-Act of March 28, 1806, ch. 17, continued in force for five years.
+That so much of the act passed on the twenty-fifth day of March,** There is a misrecital of the act of 1804. It was passed on the 26th March, 1804.Revival and continuance in force of the first section of the act creating the Mediterranean fund.Act of April 21, 1806,ch. 38.Act of Jan. 31, 1812, ch. 18.Proviso. one thousand eight hundred and four, eutituled “An act further to protect the commerce and seamen of the United States, against the Barbary powers,” as is contained in the first section of the said act, (and which was revived and continued in force, for the time therein mentioned, by an act, entituled “An act to revive and continue in force, for a further time, the first section of the act, entituled An act further to protect the commerce and seamen of the United States, against the Barbary powers,” passed the tenth day of January, one thousand eight hundred and nine,) be, and the same hereby is revived and continued in force, until the fourth day of March, one thousand eight hundred and eleven: Provided however, that the additional duty laid by the said section, shall be collected on all such goods, wares and merchandise, liable to pay the same, as shall have been imported previous to that day.
 
-That the act of the twenty-eighth of March, one thousand eight hundred and six, entituled “An act declaring the consent of Congress to an act of the state of South Carolina, passed on the twenty-first day of December, one thousand eight hundred and four, so far as the same relates to authorizing the city council of Charleston to impose and collect a duty on the tonnage of vessels from foreign ports,” be and the same is hereby continued in force from the passage of this act for five years, and thence to the end of the next session of Congress thereafter, and no longer.
+* There is a misrecital of the act of 1804. It was passed on the 26th March, 1804.
 
-Approved, June 15, 1809.
+Revival and continuance in force of the first section of the act creating the Mediterranean fund.
+
+Act of April 21, 1806,ch. 38.
+
+Act of Jan. 31, 1812, ch. 18.
+
+Proviso.
+
+Approved, January 12, 1810.
