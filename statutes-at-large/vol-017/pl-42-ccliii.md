@@ -1,13 +1,21 @@
 ## An Act
 
-to prescribe the Time for holding the Election for Electors of President and Vice-President in the State of Louisiana.
+to make San Diego, in the State of California, a Port of Entry.
 
-June 1, 1872.
+March 3, 1873.
 
-That in the State of Louisiana Time for holding Presidential election in Louisiana in 1872;the election of representatives to the forty-third Congress, and the appointment of electors of President and Vice-President for said State, shall be on the first Monday of November, in the year eighteen hundred and seventy-two; not thereafter such elections and appointment shall be on and afterwards.the day designated by law for the other States.
+ThatCollection district of San Diego established. the counties of Santa Barbara, Los Angeles, San Bernardo, and San Diego, in the State of California, are hereby detached from the collection district of San Francisco; and all the territory, ports, harbors, rivers, and waters of said counties shall constitute a collection district by the name of the San Diego district;San Diego made a port of entry. and the city of San Diego, on the bay of San Diego, is hereby established as the sole port of entry for said district; and the President of the United States, by and with the advice and consent of the Senate,586FORTY-SECOND CONGRESS. Sess. III. Ch. 254, 255. 1873. shallCollector, residence and pay. appoint a collector, to reside at said port, whose compensation shall be three thousand dollars per annum.
 
-Time for holding Presidential election in Louisiana in 1872;
+Collection district of San Diego established.
 
-and afterwards.
+San Diego made a port of entry.
 
-Approved, June 1, 1872.
+Collector, residence and pay.
+
+ThatInspectors, weighers, gaugers, &c.; the Secretary of the Treasury shall have power to appoint such inspectors, weighers, gaugers, measurers, and other officers as may be necessary for the collection of the revenue at said port; and the collector of said port may, with the approbation of said Secretary,Inspectors for San Pedro and Santa Barbara. appoint inspectors, whose compensation shall be one thousand dollars each per annum, for each of the ports of San Pedro and Santa Barbara, which shall continue to be ports of delivery.
+
+Inspectors, weighers, gaugers, &c.;
+
+Inspectors for San Pedro and Santa Barbara.
+
+Approved, March 3, 1873.
