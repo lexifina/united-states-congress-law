@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Doctor John H. McQuown, of Illinois.
+for the Relief of Grace B. Peck.
 
-June 10, 1872.
+March 3, 1873.
 
-Payment to Dr. John H. McQuown.
+That from the fourteenth day Allowance to Grace B. Peck.of September, eighteen hundred and fifty-five to the nineteenth day of February, eighteen hundred and sixty-three, Grace B. Peck, widow of Captain Elisha Peck, shall be allowed the difference between the pay her late husband received as commander and the pay of a captain on the retired list of the United States navy, at that time.
 
-That the Paymaster-General cause to be allowed and paid, out of any money subject to his order for the pay of the army, to Doctor John H. McQuown, of Illinois, the sum of one thousand and twenty dollars, in full satisfaction for all military and medical services rendered the United States by said John II. McQuown as acting assistant surgeon of the sixty-second regiment of Illinois volunteer infantry.
+Allowance to Grace B. Peck.
 
-Approved, June 10, 1872.
+Approved, March 3, 1873.
