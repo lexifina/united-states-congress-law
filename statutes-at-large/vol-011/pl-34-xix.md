@@ -1,53 +1,25 @@
 ## An Act
 
-making Appropriations for the Support of the Military Academy for the Year ending the thirtieth of June, eighteen hundred and fifty-seven.
+more effectually to enforce the Attendance of Witnesses on the Summons of either House of Congress, and to compel them to discover Testimony.
 
-April 23, 1856.
+Jan. 24, 1857.
 
-That the following sums be, and the same are hereby, appropriated, out of any money in the treasury not otherwise appropriated, for the support of the Military Academy, for the year ending the thirtieth of June, one thousand eight hundred and fifty-seven:—
+That any person summoned asPenalty on Witnesses summoned by either House of Congress for default or refusal to answer. a witness by the authority of either House of Congress to give testimony or to produce papers upon any matter before either House, or any committee of either House of Congress, who shall wilfully make default, or who, appearing, shall refuse to answer any question pertinent to the matter of inquiry in consideration before the House or committee by which he shall be examined, shall in addition to the pains and penalties now existing, be liable to indictment as and for a misdemeanor, in any court of the United States having jurisdiction thereof, and on conviction, shall pay156THIRTY-FOURTH CONGRESS. Sess. III. Ch. 24, 25. 1857 a fine not exceeding one thousand dollars and not less than one hundred dollars, and suffer imprisonment in the common jail not less than one month nor more than twelve months.
 
-For pay of officers, instructors, cadets, and musicians, ninety-one thousandAppropriations. one hundred and six dollars.
+Penalty on Witnesses summoned by either House of Congress for default or refusal to answer.
 
-Appropriations.
+No person to be held criminally for any matter respecting which he has been required to testify before either House of Congress or any committee.Nothing disclosed by such witness to he evidence against him.No such witness excused from answering on the ground that he will criminate himself.Proviso for punishing perjury in such witness.Witnesses failing to testify, how brought to trial.And be it further enacted, Than no person examined and testifying before either House of Congress, or any committee of either House, shall be held to answer criminally in any court of justice, or subject to any penalty or forfeiture for any fact or act touching which he shall be required to testify before either House of Congress or any committee of either House as to which he shall have testified whether before or after the date of this act, and that no statement made, or paper produced by any witness before either House of Congress or before any committee of either House, shall be competent testimony in any criminal proceeding against such witness in any court, of justice; and no witness shall hereafter be allowed to refuse to testify to any fact or to produce any paper touching which he shall be examined by either House of Congress, or any committee of either House, for the reason that his testimony touching such fact or the production of such paper may tend to disgrace him or otherwise render him infamous: Provided, That nothing in this act shall be construed to exempt any witness from prosecution and punishment for perjury committed by him in testifying as aforesaid.
 
-For commutation of subsistence, two thousand and forty-four dollars.
+No person to be held criminally for any matter respecting which he has been required to testify before either House of Congress or any committee.
 
-For forage for officers’ horses, eight hundred and sixty-four dollars.
+Nothing disclosed by such witness to he evidence against him.
 
-For current and ordinary expenses, as follows: repairs and improvements, fuel, and apparatus, forage, postage, stationery, transportation, printing, clerks, miscellaneous and incidental expenses, and departments of instruction, thirty-four thousand seven hundred and ninety dollars.
+No such witness excused from answering on the ground that he will criminate himself.
 
-For gradual increase and expense of library, one thousand dollars.
+Proviso for punishing perjury in such witness.
 
-For expenses of the board of visitors, three thousand dollars.
+Witnesses failing to testify, how brought to trial.
 
-For forage for artillery and cavalry horses, eight thousand six hundred and forty dollars.
+And be it further enacted, That when a witness shall fail to testify, as provided in the previous sections of this act, and the facts shall be reported to the House, it shall be the duty of the Speaker of the House or the President of the Senate to certify the fact under the seal of the House or Senate to the district attorney for the District of Columbia, whose duty it shall be to bring the matter before the grand jury for their action.
 
-For replacing dead and worn out cavalry and artillery horses, one thousand dollars.
-
-For repairs and additions to professors’ quarters, five thousand dollars.
-
-For furniture for hospital for cadets, one hundred and fifty dollars.
-
-For a gun pendulum, six hundred dollars.
-
-For a public clock, seven hundred dollars.
-
-For additional stables for dragoons’ and artillery horses, ten thousand dollars.
-
-And be it further enacted, That the amounts disbursed, or thatPay of librarian, assistant librarian, and certain enlisted men.1854, ch. 54.Vol. x. p. 276.1855, ch. 208.Vol. x. p. 703. may be disbursed, out of moneys appropriated for the support of the Military Academy by the acts of May tenth, eighteen hundred and fifty-four, and March third, eighteen hundred and fifty-five, in payment of additional compensation to the librarian, assistant librarian, and certain enlisted men at that post, be passed to the credit of the disbursing officer: Provided, That the additional pay to said librarian, and assistant librarian, shall not exceed the sum of one hundred and twenty dollars each per annum, and to the non-commissioned officer in charge of mechanics and’ other labor at the post, the soldier acting as clerk in the Adjutant’s office, and the four enlisted men in the philosophical and chemical departments, and lithographic office, not exceeding the sum of fifty dollars each per annum: and that a like measure of compensation be hereby authorized to be allowed hereafter for said services respectively.
-
-Pay of librarian, assistant librarian, and certain enlisted men.
-
-1854, ch. 54.
-
-Vol. x. p. 276.
-
-1855, ch. 208.
-
-Vol. x. p. 703.
-
-And be it further enacted, That the Secretary of the SenateSenate documents to be sent to the library. furnish annually the library of the Military Academy at West Point with a copy of all documents published by the Senate.
-
-Senate documents to be sent to the library.
-
-Approved, April 23, 1856.
+Approved, January 24, 1857.
