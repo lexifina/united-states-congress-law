@@ -1,21 +1,25 @@
 ## An Act
 
-to continue in force for a further time, the first section of the act, entituled “An act further to protect the commerce and seamen of the United States against the Barbary powers.
+supplementary to an act entitled “An act to provide for calling forth the militia to execute the laws, suppress insurrections, and repel invasions,” and to repeal the act now in force for those purposes, and to increase the pay of volunteer and militia corps.
 
-Jan. 31, 1812.
+Feb. 2, 1813.
 
-[Expired.]
+Act of Feb. 28, 1795, ch. 36.
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, Act of April 21, 1806, ch. 38.Act of Feb. 27, 1813, ch. 40.The act continued in force.1804, ch. 46. That so much of the act passed on the twenty-fifth day of March, one thousand eight hundred and four, entituled “An act further to protect the commerce and seamen of the United States against the Barbary powers,” as is contained in the first section of the said act, arid which was revived and continued in force for the time therein mentioned, by an act, entituled “An act to1810, ch. 5. revive and continue in force for a further time, the first section of the act, entituled An act further to protect the commerce and seamen of the United States against the Barbary powers,” passed on the twelfth day of January, one thousand eight hundred and ten, be, and the same is hereby 676TWELFTH CONGRESS. Sess. I. Ch. 20, 21. 1812.continued in force until the fourth day of March, one thousand eight Proviso.hundred and thirteen: Provided however, that the additional duty laid by the said section, shall be collected on all such goods, wares and merchandise liable to pay the same as shall have been imported previous to that day.
+Fines imposed by courts martial to be certified to the comptroller of the treasury.
 
-Act of April 21, 1806, ch. 38.
+Act of April 18, 1806, ch. 32.
 
-Act of Feb. 27, 1813, ch. 40.
+Act of April 10, 1812, ch. 55.
 
-The act continued in force.
+That in every case in which a court martial shall have adjudged and determined a hue against any officer, non-commissioned officer, musician, or private, of the militia, for any of the causes specified in the act to which this act is a supplement, or in the fourth section of an act, entitled “An act to authorize a detachment from the militia of the United States;” all such fines so assessed, shall be certified to the comptroller of the treasury of the United States, in the same manner as the act to which this act is a supplement directed the same to be certified to the supervisor of the revenue.
 
-1804, ch. 46.
+And be it further enacted, That the marshals shall pay allMarshals to pay fines within two months after collection into the treasury, deducting five per cent. fines which have been levied and collected by them or their respective deputies, under the authority of the acts herein referred to, into the treasury of the United States, within two months after they shah have received the same, deducting five per centum for their own trouble; and in case of failure, it shall he the duty of the comptroller of the treasury to give notice to the district attorney of the United States, who shall proceed against the said marshal in the district court by attachment for the recovery of the same.
 
-1810, ch. 5.
+Marshals to pay fines within two months after collection into the treasury, deducting five per cent.
 
-Approved, January 31, 1812.
+And be it further enacted, That the non-commissionedNon-commissioned officers, musicians, and privates of volunteer and militia corps entitled to the same monthly pay, rations, and forage, &c. as those of the army of the United States. officers, musicians, and privates of volunteer and militia corps, who, subsequent to the thirty-first day of December, one thousand eight hundred and twelve, shall have been or may hereafter be called out, while in the service of the United States, shall, during the continuance of the present war between the United Kingdom of Great Britain and Ireland, and the dependencies thereof, and the United States of America, and their territories, be entitled to and receive the same monthly pay, rations, and forage, and furnished with the same camp equipage as are or may be provided by law for the non-commissioned officers, musicians, and privates of the army of the United States.
+
+Non-commissioned officers, musicians, and privates of volunteer and militia corps entitled to the same monthly pay, rations, and forage, &c. as those of the army of the United States.
+
+Approved, February 2, 1813.
