@@ -1,11 +1,11 @@
 ## An Act
 
-authorizing the Secretary of the Treasury to pay John Charles Fremont for beef furnished the California Indians.
+for the Relief of George W. Torrence.
 
-July 29, 1854.
+March 2, 1855.
 
-That the Secretary of the John C. Fremont to be paid $183,825 with interest at 10 per cent, from June 1, 1851.Treasury shall pay, out of any money in the treasury not otherwise appropriated, the sum of one hundred and eighty-three thousand eight hundred and twenty-five dollars, with interest thereon from the first day of June, eighteen hundred and fifty-one, at the rate of ten per centum per annum, to John Charles Fremont, in full of his account for beef delivered to Commissioner Barbour for the use of the Indians in California in eighteen hundred and fifty one and eighteen hundred and fifty-two.
+That the Secretary of War be, Geo. W. Torrence to be paid $1,574 in full.and he is hereby, authorized and directed to pay to George W. Torrence, out of any money in the treasury not otherwise appropriated, the sum of one thousand five hundred and seventy-four dollars, in full compensation for his gallant military services at the National Bridge, Mexico, on the ninth of September, eighteen hundred and forty-seven, and for extraordinary expenses incurred by him in consequence of wounds received by him in the United States service.
 
-John C. Fremont to be paid $183,825 with interest at 10 per cent, from June 1, 1851.
+Geo. W. Torrence to be paid $1,574 in full.
 
-Approved, July 29, 1854.
+Approved, March 2, 1855.
