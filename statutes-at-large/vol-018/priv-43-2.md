@@ -1,11 +1,13 @@
-## An act
+## Joint resolution
 
-to remove the disabilities of Thomas S. Bocock, E. J. Harvie, and Daniel Trigg, of Virginia; and John H. Reagan, of Texas.
+giving the consent of Congress to the acceptance by Edward Young, of a present from the Emperor of Russia.
 
-Dec. 27, 1873.
+Jan. 10, 1874.
 
-Political disabilities of Thomas S. Bocock, E. J. Harvie, Daniel Trigg, John Reagan.
+Acceptance of ring by Edward Young allowed.
 
-That all political disabilities imposed upon Thomas S. Bocock, E. J. Harvie, and Daniel Trigg, of Virginia; and John H. Reagan, of Texas, by the fourteenth amendment to the Constitution of the United States, by reason of their participation in the rebellion, are hereby removed.
+Resolved by the Senate and House of Representatives of the United States of America in Congress assembled,
 
-Approved, December 27, 1873.
+That the consent of Congress be, and is hereby, granted to the said Edward Young to accept from the Emperor of Russia the present above mentioned.
+
+Approved, January 10, 1874.
