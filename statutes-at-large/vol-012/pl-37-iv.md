@@ -1,47 +1,25 @@
 ## An Act
 
-to provide for the Appointment of Assistant Paymasters in the Navy.
+to provide for Allotment Certificates among the Volunteer Forces.
 
-July 17, 1861.
+Dec. 24, 1861.
 
-Grade of assistant paymaster in the navy established.
+The President to appoint commissioners from each State to procure certified allotments of volunteers from such State.
 
-That the grade of assistant paymaster in the navy of the United States he, and hereby is, established, and that from and after the passage of this act the President of the United States, by and with the advice and consent of the Senate, may appoint assistant paymasters from time to time, as they shall be needed for active Number.service in the navy, not exceeding thirty-six in number.
+That the President of the United States shall appoint, for each State having volunteers in the United States service, not exceeding three persons, who shall be authorized by the President’s commission to visit the several departments of the army in which volunteers from their respective States may be, and there procure from said volunteers from time to time their respective allotments of their pay to their families or friends, duly certified in writing, and by them, or by some commissioned officer of such department, attested in pursuance of such orders as may be made for that purpose by the Secretary of War, and upon which certified allotment the several paymasters shall, at each regular payment to troops, give drafts payable in the city of New York,Allotments, how paid. to the order of such persons to whom said allotments were or may be made.
 
-Number.
+Allotments, how paid.
 
-Qualifications.
+And be it further enacted, That the persons appointed as commissionersCommissioners to receive no pay, &c. to carry into effect the preceding section of this act shall receive no pay or emoluments whatever from the Treasury of the United States.
 
-And be it further enacted, That every person who shall be appointed assistant paymaster shall at the time of his appointment, be not less than twenty-one years of age, nor more than twenty-six years; and that, previous to his appointment, his physical, mental, and moral qualifications shall be inquired into and favorably reported upon by a board of paymasters appointed for that purpose by the Secretary of the Navy, and under such regulations as be may prescribe.
+Commissioners to receive no pay, &c.
 
-Pay.
+And be it further enacted, That the fifth section of the act ofSutler’s lien on soldier’s pay repealed twelfth June, eighteen hundred and fifty-eight, giving sutlers a lien upon the soldier’s pay, be and the same is hereby repealed; and all regulations giving sutlers rights and privileges beyond the rules and articles of war1858, ch. 156, § 5, vol. xi. p. 336.Post, p. 371. be, and the same are hereby, abrogated.
 
-That the annual pay of assistant paymaster shall be as follows, viz.:
+Sutler’s lien on soldier’s pay repealed
 
-On duty at sea, for the first five years after date of commission, one thousand three hundred dollars; after five years from date of commission, one thousand five hundred dollars.
+1858, ch. 156, § 5, vol. xi. p. 336.
 
-On other duty, for the first five years after date of commission, one thousand dollars; after five years from dale of commission, one thousand two hundred dollars.
+Post, p. 371.
 
-On leave of absence or wailing orders, for the first five years after date of commission, eight hundred dollars; after five years from date of commission, one thousand dollars; and when attached to vessels for sea service, each assistant paymaster shall be entitled to one ration per day.
-
-Commanding officers of vessels not required to act as paymasters, &c.
-
-And be it further enacted, That from and after the passage of this act no commanding officer of any vessel in the navy shall be required to perform the duties of paymaster or assistant paymaster; and when such office shall become vacant, by death or otherwise, in ships at sea or on foreign stations, or on the Pacific coast of the United States, the senior Vacancies in office of paymaster, how filled.officer present may make an acting appointment of any fit person to perform the duties until another paymaster or assistant paymaster shall report for duty. Any person performing the duties of paymaster or assistant Pay of acting paymaster, &c.paymaster in accordance with this section (but not otherwise,) shall be entitled to receive the pay of such grade whilst so acting.
-
-Vacancies in office of paymaster, how filled.
-
-Pay of acting paymaster, &c.
-
-Bond of assistant paymasters.
-
-And be it further enacted, That each assistant paymaster shall, upon his appointment, enter into bonds in the amount of ten thousand dollars, with at least two good and sufficient securities, for the faithful performance Rank.Paymasters to be appointed from assistants.of his duties, and that assistant paymasters shall have rank and precedence with assistant surgeons not passed, and that all appointments to fill vacancies in the corps of paymasters shall be made by regular promotion from the list of assistant paymasters.
-
-Rank.
-
-Paymasters to be appointed from assistants.
-
-And be it further enacted, That within six months after the Future reduction of corps of paymasters. &cexpiration of the present insurrection, the corps of paymasters and as-THIRTY-SEVENTH CONGRESS. Sess. I. Ch. 5. 1861.259sistant paymasters shall be reduced to the number of seventy-five in the whole.
-
-Future reduction of corps of paymasters. &c
-
-Approved, July 17, 1861.
+Approved, December 24, 1861.
