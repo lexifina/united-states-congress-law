@@ -1,15 +1,11 @@
 ## An Act
 
-for the relief of Andrew Knox.
+for the relief of John B. Perkins.
 
-Feb. 3, 1837.
+Feb. 22, 1838.
 
-That Andrew Knox, of Washington county, in the state of Mississippi, be, and he is hereby, authorized and permittedMay purchase a section of land in Choctaw district. to purchase, upon the payment of the minimum price to the receiver of the proper land district, section sixteen, in township fourteen, range nine west, in the Choctaw district, in said state, the purchase of which section heretofore was prevented by the illegal numbering of the sections in said township.
+That the Secretary of the Treasury pay to John B. Perkins ninety-five dollars compensation for a horse lost for want ofPayment for a horse lost. forage, on the fourth of May, eighteen hundred and eighteen, while engaged in the service of the United States, in the Seminole campaign, out of any money in the treasury not otherwise appropriated.
 
-May purchase a section of land in Choctaw district.
+Payment for a horse lost.
 
-And be it further enacted, That it shall be the duty of theA section to be reserved for public schools. Secretary of the Treasury to cause to be selected and reserved for the use of schools within the said township, numbered fourteen, in lieu of the aforesaid section, a section [of ]land in equal extent in said Choctaw land district.
-
-A section to be reserved for public schools.
-
-Approved, February 3, 1837.
+Approved, February 22, 1838.
