@@ -1,13 +1,11 @@
 ## An Act
 
-granting a pension to Colonel Gideon Morgan, of the State of Tennessee.
+for the relief of George Frazar, and others.
 
-May 14, 1836.
+March 3, 1837.
 
-That the Secretary of War be, and he is hereby, To be placed on pension roll.Act of July 2, 1836, ch. 267, sec. 3.directed to place the name of Colonel Gideon Morgan, of the State of Tennessee, on the roll of invalid pensioners, at the rate of thirty dollars per month, to commence on the first day of January, in the year eighteen hundred and thirty-four, and to continue during his natural life.
+That the collector of the customs for the district of Plymouth, in Massachusetts, is hereby authorized to pay to GeorgeAllowance to a fishing schooner lost at sea. Frazar and others, late owners, and to the surviving heirs of the late crew, of the schooner Quero, of Duxbury, of sixty-one and thirty-six ninety-fifths tons burthen, which was lost on a fishing voyage in eighteen hundred and thirty-three, together with her late crew, such allowance, to be distributed according to law, as they would have been entitled to receive, had the said schooner completed her fishing term and returned into port.
 
-To be placed on pension roll.
+Allowance to a fishing schooner lost at sea.
 
-Act of July 2, 1836, ch. 267, sec. 3.
-
-Approved, May 14, 1836.
+Approved, March 3, 1837.
