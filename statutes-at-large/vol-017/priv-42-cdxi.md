@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of John Milone, Postmaster at Uhrichsville, Ohio.
+granting an Increase of Pension to Jedediah Gray.
 
-June 8, 1872.
+March 3, 1873.
 
-Credit to be allowed John Milone in settlement of his accounts.
+That the Secretary of the Interior Increase of pension to Jedediah Gray.be, and hereby is, directed to place the name of Jedediah Gray on the pension roll for an increase of pension of two dollars per month, to be paid from the passage of this act, making a full pension of eight dollars per month.
 
-That the proper accounting officers of the treasury be, and they are hereby, authorized and directed, in settling the accounts of John Milone, postmaster at Uhrichsville, Ohio, to allow and credit to him the sum of two hundred and ten dollars, an amount of postage-stamps stolen from his office by burglars on the night of Octo her six, eighteen hundred and sixty-eight, without fault or neglect on his part.
+Increase of pension to Jedediah Gray.
 
-Approved, June 8, 1872.
+Approved, March 3, 1873.
