@@ -1,11 +1,13 @@
 ## An Act
 
-granting a Pension to Thomas Stewart.
+granting a Pension to Mary A. Davis, Widow of William P. Davis, a Private of the Eighteenth Regiment of Indiana Volunteers, in the War of eighteen hundred and sixty-one.
 
-July 13, 1868.
+March 3, 1869.
 
-That the Secretary of the InteriorPension to Thomas Stewart. is hereby authorized and directed to place the name of Thomas Stewart on the pension roll, at the rate of eight dollars per month, to commence from the passage of this act, and to continue during his natural life.
+That the Secretary of the InteriorPension to Mary A. Davis; be, and is hereby, authorized and directed to place on the pension rolls the name of Mary A. Davis, widow of William P. Davis, deceased, a private in the eighteenth regiment of the Indiana volunteers of the war of eighteen hundred and sixty-one, and that she be paid a pension allowed a private during her widowhood, subject to the provisions and limitations of the pension laws, to commence on the ninth day of September, eighteen hundred and sixty-four, and in case of her death or marriage, then theto be paid to minor children of William P. Davis, in case of her death or marriage. pension to be paid to the minor children of the said William P. Davis, deceased, under sixteen years of age, subject to the provisions and limitations of the general pension laws.
 
-Pension to Thomas Stewart.
+Pension to Mary A. Davis;
 
-Approved, July 13, 1868.
+to be paid to minor children of William P. Davis, in case of her death or marriage.
+
+Approved, March 3, 1869.
