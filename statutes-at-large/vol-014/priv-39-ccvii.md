@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of the minor Children of Salvador Accadi, deceased.
+for the Relief of Reverend Samuel M. Beatty, of Ohio.
 
-July 18, 1866.
+March 2, 1867.
 
-Pension to the minor children of Salvador Accadi.
+Payment to Samuel M. Beatty.
 
-That the Secretary of the Interior be, and he is hereby, authorized and directed to place the names of Adrian J. P. Accadi and Lavinia M. E. Accadi, minor children of the late Salvador Accadi, a musician in the United States navy, on the pension rolls, and pay, out of the naval pension fund, a pension of eight dollars per month to their legally appointed giiardjan, until the youngest of said children shall attain the age of sixteen years. This act to take effect from the first day of January, eighteen hundred and sixty-four.
+That there be paid to Samuel M. Beatty, of Ohio, out of any money in the treasury not otherwise appropriated, the sum of four hundred and thirteen dollars and sixty cents, the pay and allowance due to him as chaplain from January twelfth, eighteen hundred and sixty-three, to April twenty-fifth, eighteen hundred and sixty-three, at the United States hospital at Cleveland, Ohio.
 
-Approved, July 18, 1866.
+Approved, March 2, 1867.
