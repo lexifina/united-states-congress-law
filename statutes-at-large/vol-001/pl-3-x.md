@@ -1,19 +1,19 @@
 ## An Act
 
-making appropriations for the support of the Military establishment of the United States, for the year one thousand seven hundred and ninety-four.
+authorizing the transfer of the Stock standing to the credit of certain States.
 
-March 21, 1794.
+Jan. 2, 1795.
 
 [Obsolete.]
 
-Specific appropriations for military establishment for 1794.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That at any timeCertain stock standing to the credit of a state to be transferred to its creditors. within two years from the passing of this act, transfers shall and may be authorized, of so much of the stock standing to the credit of any state, pursuant to the report of the commissioners for settling accounts between the United States and individual states, and the act passed thereon, intituled “An act making provision for the payment of1794, ch. 37. the interest on the balances due to certain states, upon a final settlement1797, ch. 14. of the accounts between the United States and the individual states,” to creditors of such state, who were such, prior to the first day of July, one thousand seven hundred and ninety-three, as may be necessary to satisfy their respective demands : Provided, That no such transfer shallProviso. be made but with the consent of the said state and its creditors.
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That for the support of the military establishment of the United States, for the year one thousand seven hundred and ninety-four; for repairs and articles directed to be made and purchased by the President of the United States; for invalid pensioners; for fortifying certain ports and harbors; and for the purchase of cannon, implements and shot, there be appropriated a sum of money, not exceeding one million, six hundred and twenty-nine thousand, nine hundred and thirty-six dollars, and one cent; that is to say: For the pay of the legion of the United States, three hundred and three thousand, six hundred and eighty-four dollars: For subsistence, three hundred and twelve thousand, five hundred and sixty-seven dollars, and seventy-five cents : For forage, thirty-one thousand six hundred and thirty-two dollars : For clothing, one hundred and twelve thousand dollars: For equipments for the cavalry, seven thousand three hundred and fourteen dollars, and five cents: For horses for the cavalry, sixteen thousand dollars: For bounty to the soldiers, five thousand dollars : For the hospital department, twenty thousand dollars: For the ordnance department, six thousand seven hundred and fifteen dollars, and thirty-two cents: For defensive protection of the frontiers, one hundred and thirty thousand dollars: For the Indian department, fifty thousand dollars: For the quartermaster’s department, one hundred and fifty thousand dollars: For contingencies of the war department, thirty thousand dollars: For repairs and articles directed to be made and purchased by the President of the United States, two hundred and two thousand seven hundred and eighty-three dollars, and thirty-four cents: THIRD CONGRESS. Sess. I. Ch. 11. 1794. 347 For invalid pensioners, eighty thousand two hundred and thirty-nine dollars, and fifty-five cents: For fortifying certain ports and harbors of the United States, and purchasing the lands necessary for the erection of the same, seventy-six thousand dollars: For the purchase of cannon, implements and shot, ninety-six thousand dollars.
+Certain stock standing to the credit of a state to be transferred to its creditors.
 
-And be it further enacted, That the several appropriationsOut of what funds payable. herein before made, shall be paid and discharged out of the funds following, to wit: First, the surplus of the sum of six hundred thousand dollars, reserved by the act “making provision for the debt of the United1790, ch. 34. States,” and which will accrue during the year one thousand seven hundred and ninety-four: Secondly, the surplus of revenue and income, beyond the appropriations heretofore charged thereupon, to the end of the year one thousand seven hundred and ninety-four: And thirdly, the surplus which may remain unexpended, of the monies appropriated for the use of the war department, in the year one thousand seven hundred and ninety-three.
+1794, ch. 37.
 
-Out of what funds payable.
+1797, ch. 14.
 
-1790, ch. 34.
+Proviso.
 
-Approved, March 21, 1794.
+Approved, January 2, 1795.
