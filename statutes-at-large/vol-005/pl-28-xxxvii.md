@@ -1,13 +1,27 @@
 ## An Act
 
-directing a disposition of the maps and charts of the Survey of the Coast.
+making appropriations for the payment of navy pensions for the year ending thirtieth June, eighteen hundred and forty-six.
 
-June 3, 1844.
+March 1, 1845.
 
-Maps and charts may be disposed of, &c.
+That the following sums be, and the same are hereby appropriated, out of any money in the Treasury not otherwise appropriated, for the payment of navy pensions for the year ending the thirtieth June, eighteen hundred and forty-six.
 
-That the Secretary of the Treasury be, and he is hereby, authorized to dispose of the maps and charts of the survey of the coast of the United States at such prices and under such regulations as may from time to time be fixed by the said Secretary; and that a number of copies of each sheet, not to exceed Copies to be presented to foreign governments, &c. three hundred, be presented to such foreign governments, and departments of our own government, and literary and scientific associations as the Secretary of the Treasury may direct.
+Invalid pensions.To pay invalid pensions, forty thousand dollars;
 
-Copies to be presented to foreign governments, &c.
+Invalid pensions.
 
-Approved, June 3, 1844.
+Privateer pensions.To pay the privateer pensions, three thousand dollars;
+
+Privateer pensions.
+
+Widows’ pensions.To pay widows’ pensions, twelve thousand dollars;
+
+Widows’ pensions.
+
+Deficiency in widows’ pensions.To supply a deficiency in the appropriation for paying widows’ pensions under the act of Act of June 30, 1834, ch. 134.June thirtieth, eighteen hundred and thirty-four, for the year ending thirtieth June, eighteen hundred and forty-five, six thousand dollars.
+
+Deficiency in widows’ pensions.
+
+Act of June 30, 1834, ch. 134.
+
+Approved, March 1, 1845.
