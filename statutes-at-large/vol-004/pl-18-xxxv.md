@@ -1,11 +1,15 @@
 ## An Act
 
-confirming certain acts of James Miller, as governor of the territory of Arkansas, and for other purposes.
+to provide an additional appropriation to complete the public road from Pensacola to St. Augustine, in the territory of Florida.
 
-April 9, 1824.
+March 3, 1825.
 
-That,Official acts of James Miller as governor of Arkansas, from March 3, 1822, to Jan. 3, 1823, declared valid. the official acts and proceedings of James Miller, as governor of the territory of Arkansas, from the third day of March, A. D. one thousand eight hundred and twenty-two, to the third day of January, A. D. one thousand eight hundred and twenty-three, be, and the same are hereby, declared to have the same validity, force and effect, as if the said James Miller had been duly appointed and commissioned for and during the said term, by the President of the United States, as governor of the territory of Arkansas; and he is hereby authorized to have and receive the same salary, pay and emoluments, as he would by law have been entitled, during the same period, to receive, if he had been so appointed and commissioned as aforesaid.
+[Obsolete.]
 
-Official acts of James Miller as governor of Arkansas, from March 3, 1822, to Jan. 3, 1823, declared valid.
+8000 dollars appropriated
 
-Approved, April 9, 1824.
+That, for the completion EIGHTEENTH CONGRESS. Sess. II. Ch. 45, 46. 1825. 95 of the public road, directed to be opened from Pensacola to St. Augustine,for the completion of the public road to be opened from Pensacola to St. Augustine. in the territory of Florida, the sum of eight thousand dollars be, and the same is hereby, appropriated, to be paid out of any money in the treasury not otherwise appropriated.
+
+for the completion of the public road to be opened from Pensacola to St. Augustine.
+
+Approved, March 3, 1825.
