@@ -1,17 +1,11 @@
 ## An Act
 
-for the Relief of John R. Temple, of Louisiana.
+for the Relief of William Yearwood, Sr.
 
-May 18, 1858.
+Feb. 18, 1859.
 
-That John R. Temple be, and Title of John B. Temple confirmed to a tract of the “Baron de Bastrop Grant.”he is hereby, confirmed in his title to a tract of land containing six hundred and seventy arpens, lying and being within what is known as the “Baron de Bastrop grant,” on the east side of Bayou Bartholomew, and more particularly described in a plat and survey executed on the nineteenth and twentieth days of January, eighteen hundred and fifty-five, by Henry Curtis, parish surveyor for the parish of Morehouse, and State of Louisiana; and being all that part of two certain tracts of land, not heretofore confirmed to any other claimant, as follows, to wit: A tract of land sold and conveyed by the heirs of Morehouse to George Hook, by deed dated the tenth day of December, eighteen hundred and fourteen; and a certain other tract conveyed by Abraham Morehouse to Jacob Stroop, son of George Stroop, by deed dated the tenth day of December, eighteen hundred and twelve.
+That the Secretary of the Interior issue a land warrant for one hundred and sixty acres of land to be Land warrant to issue to William Yearwood, senior.located pursuant to the provisions of an act of Congress, approved February eleventh, eighteen hundred and forty-seven, granting bounty-land to certain officers and soldiers in the military service of the United States, to William Yearwood, sr., father of William Yearwood, jr., first lieutenant in Captain Lowry’s company, second regiment Tennessee volunteers in the Mexican war, who was wounded at the battle of Cerro Gordo, and died of his wounds on the twenty-fourth day of April, eighteen hundred and forty-seven, leaving neither wife nor child.
 
-Title of John B. Temple confirmed to a tract of the “Baron de Bastrop Grant.”
+Land warrant to issue to William Yearwood, senior.
 
-And be it further enacted, That the Commissioner of the General Land-Office, upon the receipt of a plat and survey of the land hereby Patent to issue. Proviso.confirmed, executed by the proper officer, shall cause a patent to be issued therefor to the said John [R.] Temple: Provided, however, That such patent shall only operate as a relinquishment of title on the part of the United States, and shall not effect the rights of any third person.
-
-Patent to issue.
-
-Proviso.
-
-Approved, May 18, 1858.
+Approved, February 18, 1859.
