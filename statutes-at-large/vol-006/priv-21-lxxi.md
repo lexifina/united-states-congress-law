@@ -1,15 +1,15 @@
 ## An Act
 
-for the relief of Peter and John S. Crary and Company, of New York, and of Allen Reynolds.
+for the relief of Mrs. Clarissa B. Harrison.
 
-April 15, 1830.
+March 2, 1831.
 
-That the Secretary of the Treasury is hereby authorized to extend the provisions of an act, entitled “An act authorizingProvisions of act of March 3, 1825, ch. 45. extended to Crary and Co. the Secretary of the Treasury to direct the completion of entries for the benefit of drawback after the period of twenty days,” to the entries made by Manuel Velez, of Colombia, in the months of September and October, one thousand eight hundred and twenty-eight, of five bales of merchandise, exported on board the brig Athenian, Sullivan, master, for Carthagena, and to direct the Collector of the port of New York, to permit Peter Crary, John S. Crary, Henry Todd and Oliver E. Cobb, trading under the firm of Peter and John S. Crary and Company, to complete the said entries, as the lawful attorneys of the said Manuel Velez.
+That the proper accounting officers of the treasuryCertain credits to be allowed, &c. be authorized and directed to allow the representatives of J. C. S. Harrison, late Receiver of Public Money at Vincennes, the following credits, to take date from the respective times the money was paid or the services rendered by said Receiver, viz: one thousand five hundred dollars for bringing up the books of Nathaniel Ewing, his predecessor; two thousand and fifteen dollars and four cents, paid out under a deed of trust from the Bank of Vincennes, with commissions on the same, amounting to thirty-five dollars and fifty-one cents; and the said accounting officers are hereby authorized to settle and adjust any other claims of the late Receiver, arising from the discharge of his official duty, upon the principles of justice and equity, and to credit the amount thereof.
 
-Provisions of act of March 3, 1825, ch. 45. extended to Crary and Co.
+Certain credits to be allowed, &c.
 
-And be it further enacted, That in like manner the CollectorAttorneys of A. Reynolds permitted to complete his entries. of the port of New Orleans, be directed to permit the firm of Currell, Kilshaw, and Company, as the lawful attorneys of Allen Reynolds of Matamoros, to complete the entries made by the said Allen Reynolds, in the month of June, one thousand eight hundred and twenty-nine, for the benefit of drawback, on two cases of calicoes exported on board the sloop Washington, Sawyer, master, for Rio Grande, and that in like manner, the benefit of drawback shall be extended to the said entries.
+Time for payment of balance.
 
-Attorneys of A. Reynolds permitted to complete his entries.
+And be it further enacted, That after the final adjustment of said accounts, the Secretary of the Treasury is hereby authorized to allow to the legal representatives and heirs of said Receiver the period of eighteen years to pay the amount which shall be found due from said Receiver, without interest, upon such terras and conditions as to the Secretary of the Treasury shall be deemed reasonable and equitable, by taking a lien on the estate of the said Receiver, or such other security as, in his opinion, will secure the debt.
 
-Approved, April 15, 1830.
+Approved, March 2, 1831.
