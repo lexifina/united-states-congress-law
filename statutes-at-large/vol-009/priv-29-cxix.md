@@ -1,21 +1,11 @@
 ## An Act
 
-for the Relief of Wiley B. Parnell, of Blount county, Alabama, and James A. Whiteside, of Illinois.
+for the Relief of Captain James Pennoyer.
 
-Aug. 8, 1846.
+March 3, 1847.
 
-Wiley B. Parnell authorized to surrender the certificate for lands entered under a mistake, and to enter other lands in lieu thereof.
+Value of the United States brig Porpoise, her tackle, &c., to be estimated, and one half part of gross amount to be paid Captain Pennoyer, as compensation for saving her, her officers, and crew.
 
-That Wiley B. Parnell of Blount county, Alabama, be, and he is hereby, authorized to surrender the certificate that issued to him from the Huntsville land office, in said State, for the north-east quarter of the south-west quarter of section number thirty-two, township number twelve, range number two west, in said land district, entered by the said Parnell on the fourth day of December, eighteen hundred and forty-four, under a mistake; and, upon the surrender of said certificate, or the patent for said tract of land, if it has issued, under such rules and regulations as the Commissioner of the General Land Office may prescribe, the said Wiley B. Parnell is hereby authorized to enter, in lieu thereof, the south-west quarter of the north-east quarter of said section, township, Application to be made within six months.and range, it being the tract the said Wiley B. Parnell intended to enter: Provided, That application is made by the said Wiley B. Parnell, under the provisions of this act, within six months after the passage His entry not to interfere with rights of others.of the same: And provided further, That the entry shall not be made to the prejudice of the rights of any other person or persons.
+That the proper accounting officers of the treasury be, and they are hereby, authorized and directed to make, or cause to be made, a full and accurate estimate of the value of the United States brig Porpoise, her tackle, apparel, and furniture, together with that of all the property of every description on board of her at and before the twelfth day of November, eighteen hundred and thirty-six; and, the same being ascertained, to pay over the one equal half part of such gross amount to the said Captain James Pennoyer, as a full and complete compensation for his services in saving the said brig Porpoise, her officers, and crew; and that the said sum be paid out [of] any money in the treasury not otherwise appropriated.
 
-Application to be made within six months.
-
-His entry not to interfere with rights of others.
-
-James A. Whiteside authorized to surrender a certain patent for lands.And be it further enacted, That James A. Whiteside, of the county of Hardin, in the State of Illinois, be, and he is hereby, authorized to surrender the patent issued to him from the Shawneetown land district, in said State, for the south-west quarter of the north-east quarter of section eight, in township eleven south, of range eight east, in said land district, entered and patented by the said Whiteside, on the twenty-eighth of July, eighteen hundred and thirtyeight; and upon the surrender of said patent for the said tract ofTWENTY-NINTH CONGRESS. Sess. I. Ch. 120, 121, 122, 123. 1846.663 land, under such rules and regulations as the Commissioner of the General Land Office may prescribe, the said James A. Wiiiteside is hereby authorized to locate and enter, in lieu thereof, an equal quantity of land to that so surrendered, any where in the said land districtAuthorized to enter lands in lieu thereof. unsold, and to which no preemption right attaches: Provided, That said entry shall be made within six months after the passage of this act.
-
-James A. Whiteside authorized to surrender a certain patent for lands.
-
-Authorized to enter lands in lieu thereof.
-
-Approved, August 8, 1846.
+Approved, March 3, 1847.
