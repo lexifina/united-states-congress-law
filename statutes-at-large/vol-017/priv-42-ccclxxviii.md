@@ -1,11 +1,11 @@
 ## An Act
 
-to relieve Charles J. Faulkner, of West Virginia, from the legal and political Disabilities imposed by the fourteenth Amendment of the Constitution of the United States.
+for the Relief of William Bayne, Trustee, &c.
 
-June 8, 1872.
+March 3, 1873.
 
-Legal, &c., disabilities removed from Charles J. Faulkner
+That the Secretary of the Treasury Payment to William Bayne in full for, &c.be, and he hereby is, directed to pay to William Bayne, trustee for the children of George Bayne, deceased, out of any moneys in the treasury not otherwise appropriated, the sum of two thousand five hundred and fifty dollars; which sum when accepted shall be in full satisfaction for the rent and damage to the store-house of claimant trustee as aforesaid.
 
-That the disabilities imposed by the fourteenth amendment of the Constitution of the United States, by reason of participation in the late rebellion, be, and they hereby are, removed from Charles J. Faulkner, of West Virginia.
+Payment to William Bayne in full for, &c.
 
-Approved, June 8, 1872.
+Approved, March 3, 1873.
