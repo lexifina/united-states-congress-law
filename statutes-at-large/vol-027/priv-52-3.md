@@ -1,13 +1,21 @@
-## An Act
+## Joint Resolution
 
-granting increase of pension to Mary North, a widow of a soldier of war of eighteen hundred and twelve, and who is one hundred years old.
+authorizing the Secretary of War to receive for instruction at the Military Academy at West Point Francisco Alcantara, of Venezuela.
 
-December 16, 1892
+December 22, 1892.
 
-Mary North.
+Resolved by the Senate and House of Representatives of the United States of America in Congress assembled,
 
-Pension increased.
+Francisco Alcantara, of Venezuela, admitted to West Point.
 
-That the Secretary of the Interior be, and he is hereby, directed to pay a pension of twenty-five dollars per month to Mary North, of Coweta County, Georgia, who is one hundred years old; said pension to be in lieu of the pension she now receives as widow of a soldier of war of eighteen hundred and twelve.
+Provisos.
 
-Approved, December 16, 1892.
+No expense.
+
+Oath and service.
+
+R. S., secs. 1320, 1321, p. 227.
+
+That the Secretary of War be and he hereby is authorized to permit Francisco Alcantara of Venezuela, to receive instructions at the Military Academy at West Point; Provided, That no expense shall be caused to the United States thereby: And provided further, That in the case of the said Alcantara the provisions of sections thirteen hundred and twenty and thirteen hundred and twenty-one of the Revised Statutes shall be suspended.
+
+Approved, December 22, 1892.
