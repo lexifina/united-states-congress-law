@@ -1,17 +1,13 @@
 ## An Act
 
-to provide for the Examination and Payment of the Claim of Albert Grant.
+for the Relief of John L. Pendery, surviving Partner of Pendery and Gamble, Attorneys
 
-June 10, 1872.
+March 3, 1873.
 
-That the Secretary of War be,Claim of Albert Grant to be examined, &c. and he hereby is, authorized and directed to examine the claim of Albert Grant, assignee to A. Grant and Company, for damages sustained by said A. Grant and Company in the erection of a fire-proof store-house at Schuylkill arsenal, in the city of Philadelphia, in the years eighteen hundred and sixty-seven and eighteen hundred and sixty-eight, under a contract by them entered into with the United States, the alleged amount being forty-seven thousand dollars; and if on examination the Secretary shall be of opinion that said claim, or any part thereof, is just and equitable, he shall cause the same to to be paid to this claimant or his legal representatives: Provided, That the amount so allowed shall not exceedProviso. the sum of forty-seven thousand dollars, and that it shall be in full discharge of this claim.
+That the sum of five hundred Payment to John L. Pendery.dollars be, and the same is hereby, appropriated, out of any money in the treasury not otherwise appropriated, to pay to John L. Pendery, surviving partner of Pendery and Gamble, for legal services rendered in proceedings in the United States circuit court against trespassers on the Delaware Indian lands in Kansas: Provided, That this amount shall be Proviso.in full satisfaction for said indebtedness.
 
-Claim of Albert Grant to be examined, &c.
+Payment to John L. Pendery.
 
 Proviso.
 
-That a sufficient sum to pay the amount adjudged by theAppropriation. Secretary of War to this claimant, by virtue of this act, is hereby appropriated.
-
-Appropriation.
-
-Approved, June 10, 1872.
+Approved, March 3, 1873.
