@@ -1,11 +1,13 @@
-## An Act
+## Resolution
 
-to allow a salary to the marshal of the district of Connecticut.
+to suspend proceedings against the corporation of the house of refuge in New York.
 
-Jan. 6, 1829.
+May 29, 1830.
 
-Salary of two hundred dollars allowed to the marshal of Connecticut.
+Resolved by the Senate and House of Representatives of the United States of America, in Congress assembled,
 
-That the sum of two hundred dollars be, and the same hereby is, allowed annually, as a salary to the marshal of the district of Connecticut.
+Proceedings to be suspended, &c.
 
-Approved, January 6, 1829.
+That the Secretary of the Treasury be, and is hereby, directed to suspend all proceedings for the collection of a debt due to the United States from the society or corporation of the house of refuge in the state of New York, until the end of the next session of Congress.
+
+Approved, May 29, 1830.
