@@ -1,11 +1,13 @@
 ## An Act
 
-for the relief of James Barrett.
+for the relief of William Grozer.
 
-June 28, 1838.
+March 3, 1839.
 
-That James Barrett be, and he is hereby, entitledRight of preemption granted to him. to a preference in becoming the purchaser, at private sale, of the east half of the south-west quarter of section seven, the east half of the south-east quarter of section six, and the east half of the north-west quarter of section eighteen, all in township eleven north, in range eleven east, within the limits of the Batesville district, in Arkansas, on the same terms and conditions as are provided by law for the other public lands in the said district at private sale; and on the presentation of the receiver of public moneys in said district for the purchase money thereof, to the Secretary of the Treasury, the said James Barrett shall be entitled to patents from the United States.
+That the Secretary of the Treasury be, and he is hereby, authorized and empowered to pay to William Grozer, latePayment to him of such portion of proceeds of schr. Warwick, &c. master of the schooner Warwick, such portion of the proceeds of the cargo of said schooner as he may show himself entitled to as owner thereof, not exceeding five-eighths of the same, which was seized and forfeited to the United States for a supposed violation of the revenue laws, in the year eighteen hundred and thirty-five: Provided, That suchProviso. payment do not exceed the amount actually paid into the treasury as the property of said Grozer; to be paid out of any money in the treasury not otherwise appropriated.
 
-Right of preemption granted to him.
+Payment to him of such portion of proceeds of schr. Warwick, &c.
 
-Approved, June 28, 1838.
+Proviso.
+
+Approved, March 3, 1839.
