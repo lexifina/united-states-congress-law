@@ -1,13 +1,17 @@
-# Statutes at Large Vol. 1, Item 227
+## An Act
 
-March 26, 1794.[Obsolete.]Resolved by the Senate and House of Representatives of the An embargo laid on all ships and vessels for thirty days.United States of America in Congress assembled,
+extending the privilege of franking to James White, the delegate from the Territory of the United States, south of the river Ohio; and making provision for his compensation.
 
-March 26, 1794.
+Dec. 3, 1794.
 
-[Obsolete.]
+Be it enacted by the Senate and House of RepresentativesPrivilege of franking extended to James White, of the United States of America in Congress assembled, That James White, the delegate to Congress from the territory of the United States, south of the river Ohio, be entitled to the privilege of sending and receiving letters free of postage, on the same terms, and under the same restrictions as are provided for the members of the Senate and of the House of Representatives of the United States, by the act, intituled “An1792, ch. 7. act to establish the post-office and post-roads within the United States.”
 
-An embargo laid on all ships and vessels for thirty days.
+Privilege of franking extended to James White,
 
-That an embargo be laid on all ships and vessels in the ports of the United States, whether already cleared out, or not, bound to any foreign port or place, for the term of thirty days; and that no clearances be furnished, during that time, to any ship or vessel bound to such foreign port or place, except ships or vessels, under the immediate directions of the President of the United States: And that the President of the United States be authorized to give such instructions to the revenue officers of the United States, as shall appear best adapted for carrying the said resolution into full effect.
+1792, ch. 7.
 
-Approved, March 26, 1794.
+And be it further enacted, That the said James White shallhis compensation. receive for his travelling expenses and attendance in Congress, the same 403THIRD CONGRESS. Sess. II. Ch. 3, 4, 6. 1794.404compensation, as is or may be allowed by law, to the members of the House of Representatives of the United States, to be certified and paid in like manner.
+
+his compensation.
+
+Approved, December 3, 1794.
