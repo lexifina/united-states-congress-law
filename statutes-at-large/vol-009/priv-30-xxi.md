@@ -1,11 +1,13 @@
 ## An Act
 
-providing for the Payment of the Claim of Walter R. Johnson against the United States.
+for the Relief of Mrs. Anne W. Angus.
 
-March 14, 1848.
+Jan. 19, 1849.
 
-That there be paid to$611 31 cents to be paid him in full for his services, &c. Walter R. Johnson, from any money in the treasury not otherwise appropriated, the sum of six hundred and eleven dollars and thirty-one cents, which will be in full for his services, and payments made by him in researches and experiments on American coal, under the direction of the Secretary of the Navy.
+A pension of $50 per month allowed Anne W. Angus for 5 years.
 
-$611 31 cents to be paid him in full for his services, &c.
+That a pension of fifty dollars per month, for the term of five years, to commence on the fourth of March next, be paid to Anne W. Angus, widow of Samuel Angus, late a post captain in the navy, out of any moneys in the treasury Proviso.not otherwise appropriated: Provided, That, in case of the death of said Anne W. Angus during the said terra, said grant shall enure to the benefit of her children for the remainder thereof; and in case of her ceasing to be a widow, said grant shall cease altogether.
 
-Approved, March 14, 1848.
+Proviso.
+
+Approved, January 19, 1849.
