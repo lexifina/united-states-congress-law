@@ -1,11 +1,11 @@
 ## An Act
 
-granting a pension to Johan Jost Dietz, of New York.
+for the relief of William Marcus, of Arkansas.
 
-July 7, 1838.
+March 3, 1839.
 
-That the Secretary of War be directed to placeTo be placed on pension roll. the name of Johan Jost Dietz, of Albany county, New York, on the pension roll, and pay him forty dollars per annum, for and during his natural life-time, the same to commence and take effect at and from the time his name was dropped from the pension roll.
+That William Marcus be, and he is hereby, authorizedAuthorized to enter a tract of land. to enter one quarter section of land, by legal subdivisions, of any of the vacant unappropriated and unoccupied public lands in the state of Arkansas, at the price of one dollar and twenty-five cents per acre, in the proper land office.
 
-To be placed on pension roll.
+Authorized to enter a tract of land.
 
-Approved, July 7, 1838.
+Approved, March 3, 1839.
