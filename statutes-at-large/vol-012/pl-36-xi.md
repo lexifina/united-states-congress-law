@@ -1,21 +1,15 @@
 ## An Act
 
-authorizing Publishers to print on their Papers the Date when Subscriptions expire, and in Relation to the Postage on drop Letters.
+to continue in Force an Act therein mentioned, relating to the Port of Baltimore.
 
-April 3, 1860.
+January 19, 1861.
 
-Act of 1852, ch. 98, § 3 (vol. x. p. 39), modified in part.
+That the act passed the seventeenth Act of 1800, ch. 15. Vol. ii, p. 19. revived in part and extended to March 3, 1871. See acts 1808, ch. 47; 1814, ch. 60; 1822, ch. 29; 1828, ch. 15; 1838, ch. 34; 1843, ch. 45; 1850, ch. 17. Proviso.day of March, one thousand eight hundred, entitled “An act declaring the assent of Congress to certain acts of the States of Maryland and Georgia,” and which by subsequent acts have been continued in force until the third day of March, one thousand eight hundred and sixty-one, be and the same, so far as it relates to the act of the State of Maryland, is hereby revived and continued in force until the third day of March, one thousand eight hundred and seventy-one: Provided, That the duty shall not be levied on any vessel more than once in any month.
 
-There shall be no word or communication printed on the Date of expiration of subscriptions may be printed on papers. Post, pp. 705, 707.same after its publication, or upon the cover or wrapper thereof, nor any writing nor mark upon it, nor upon the cover or wrapper thereof, except the name, the date when the subscription expires, and the address of the person to whom it is to be sent.
+Act of 1800, ch. 15. Vol. ii, p. 19. revived in part and extended to March 3, 1871.
 
-Date of expiration of subscriptions may be printed on papers.
+See acts 1808, ch. 47; 1814, ch. 60; 1822, ch. 29; 1828, ch. 15; 1838, ch. 34; 1843, ch. 45; 1850, ch. 17.
 
-Post, pp. 705, 707.
+Proviso.
 
-And be it further enacted, That on all drop letters delivered within the limits of any city or town by carriers, under the authority of Postage on drop letters delivered by carriers. Post, p. 705.the Post Office Department, one cent each shall be charged for the receipt and delivery of said letters, and no more.
-
-Postage on drop letters delivered by carriers.
-
-Post, p. 705.
-
-Approved, April 3, 1860.
+Approved, January 19, 1861.
