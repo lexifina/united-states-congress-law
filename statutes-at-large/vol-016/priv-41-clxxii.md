@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to Amanda M. Ritchey.
+for the Relief of James J. Hiles, late a Private in the third Missouri Cavalry.
 
-June 29, 1870.
+March 3, 1871.
 
-That the Secretary of the InteriorPension to Amanda M. Ritchey. be, and he is hereby, authorized and directed to place the name of Amanda M. Ritchey, widow of Powers Ritchey, late a contract surgeon in the United States army, upon the pension rolls, and to pay her a pension at the rate of seventeen dollars per month from and after the passage of this act.
+That, from any money appropriatedPayment of extra bounty to James J. Hiles. for the payment of bounties, there shall be paid to James J. Hiles the sum of one hundred dollars, being extra bounty due him as provided by the act of July twenty-eighth, eighteen hundred and sixty-six, he having served the term of three years and four days as a private in the third Missouri cavalry, and been honorably discharged therefrom.
 
-Pension to Amanda M. Ritchey.
+Payment of extra bounty to James J. Hiles.
 
-Approved, June 29, 1870.
+Approved, March 3, 1871.
