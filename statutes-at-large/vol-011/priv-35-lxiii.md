@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Anna M. E. Ring, Louisa M. Ring, Cordelia E. Ring, and Sarah J. De Lannoy.
+for the Relief of William F. Wagner.
 
-June 1, 1858.
+Feb. 26, 1859.
 
-That the assignment by David David A. Ring’s assignment to his four daughters, of and warrant 3172, to vest in them his interest therein.A. Ring, to his four daughters, to wit: Anna M. E. Ring, Cordelia E. Ring, Louisa M. Ring, and Sarah J. De Lannoy, of land warrant number three thousand one hundred and seventy-two, for one hundred and sixty acres of land, issued on the eighteenth July, eighteen hundred and fifty-five, to the said David A. Ring, be, and the same is hereby, held to vest in said assignees all the right, title, and interest of said David A. Ring in and to said warrant.
+That the Secretary of the Treasury pay to William F. Wagner, late marshal of the United States for the $1199.85 to be paid Wm. F. Wagner for costs.district of Louisiana, five hundred and thirty-three dollars and thirty-five cents, in full payment of his costs in the case of “The United States vs. Schooner Renaissance and cargo;” and also six hundred and sixty-six dollars, in full payment of his costs in the case of “The United States vs. A Lot of Timber.”
 
-David A. Ring’s assignment to his four daughters, of and warrant 3172, to vest in them his interest therein.
+$1199.85 to be paid Wm. F. Wagner for costs.
 
-Approved, June 1, 1858.
+Approved, February 26, 1859.
