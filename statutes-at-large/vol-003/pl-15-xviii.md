@@ -1,51 +1,121 @@
 ## An Act
 
-providing for the sale of certain lands in the district of Marietta, and for the location of claims and sale of certain lands in the district of Vincennes.
+making appropriations for the military service of the United States for the year eighteen hundred and nineteen.
 
-March 18, 1818.
+Feb. 15, 1819.
 
-That for the purpose of The surveyor general to require Rufus Putman, &c., to make a report of lands conveyed, &c.ascertaining the quantity, and providing for the sale of the lands belonging to the United States, within the limits of a tract of one hundred thousand acres granted to Rufus Putman, Manassah Cutler, Robert Oliver and Griffin Green, in trust for the persons composing the Ohio Company of Associates, in pursuance of the third section of an act, entitled “An act authorizing the grant and conveyance of certain lands to the Ohio Company of Associates,” passed on the twenty-first of April, Act of April 21, 1792, ch. 25.seventeen hundred and ninety-two, it shall be the duty of the surveyor general, and he is hereby authorized, to require of the said Rufus Putman and other surviving patentees, in trust as aforesaid, to make a report to him of the quantity and situation of the lands by them conveyed, as bounties, to actual settlers, according to the conditions of the said third section and grant aforesaid; and also, a duly attested copy of the field notes and Copy of field notes, and plat of surveys. Surveyor general to cause the residue of the lands to be surveyed, &c. Return of surveys to the general land office, &c.plat of the surveys of the lands by them conveyed to actual settlers as aforesaid. And the surveyor general, on receiving a satisfactory report of the quantity and situation of the lands so conveyed, shall cause the residue of the lands within the said tract to be surveyed in the same manner as the other public lands; or, if he shall deem it more convenient, into tracts of one hundred acres, conforming, as far as practicable, to the plan on which lots granted to actual settlers were laid off; and he shall make return of the surveys to the general land office and the register of the land office at Marietta.
+[Obsolete.]
 
-The surveyor general to require Rufus Putman, &c., to make a report of lands conveyed, &c.
+That the following sums be, Sums appropriated for thePay of the army. Subsistence.and the same are hereby, respectively, appropriated:
 
-Act of April 21, 1792, ch. 25.
+Sums appropriated for the
 
-Copy of field notes, and plat of surveys.
+Pay of the army.
 
-Surveyor general to cause the residue of the lands to be surveyed, &c.
+Subsistence.
 
-Return of surveys to the general land office, &c.
+For the pay of the army of the United States, one million of dollars.
 
-And be it further enacted, That every person, or their legal Confirmed claims to land in the district of Vincennes, may be located on the tract set apart, &c.representatives, whose claims were confirmed by any of the several acts for confirming claims to land in the district of Vincennes and which claims have not been located, shall be authorized to enter their locations with the register of the land office at Vincennes, on any part of the tract set apart for that purpose in the said district, by virtue of an act, entitled “An act respecting claims to land in the Indiana Territory and state of Act of April 21, 1806, ch. 40.Ohio,” and in conformity to the provision of that act, and shall be entitled to receive certificates and patents in the same manner as provided by former laws respecting locations in the same tract: Provided, That the Proviso; locations to be made before 1st Sept. 1818. Act of April 16, 1816, ch. 52. Residue of tract to be surveyed.locations authorized by this act, and those authorized by an act, entitled “An act for the relief of certain claimants to land in the district of Vincennes,” passed on the sixteenth of April, one thousand eight hundred and sixteen, shall be made before the first day of September next; and, after the said locations shall have been made and the surveys thereon completed, the surveyor general shall cause the residue of the said tract to be surveyed, conforming, as far as practicable, to the plan for surveying the other public lands, and he shall make a return of Return of surveys, &c.the surveys, to the general land office, and to the register of the land office at Vincennes.
+For subsistence, in addition to two hundred thousand dollars already appropriated, seven hundred and eighty-nine thousand two hundred and thirteen dollars.
 
-Confirmed claims to land in the district of Vincennes, may be located on the tract set apart, &c.
+Forage.
 
-Act of April 21, 1806, ch. 40.
+For forage for officers, twenty-six thousand four hundred and ninety-six dollars.
 
-Proviso; locations to be made before 1st Sept. 1818.
+Clothing.
 
-Act of April 16, 1816, ch. 52.
+For clothing, four hundred thousand dollars.
 
-Residue of tract to be surveyed.
+Bounties, &c.
 
-Return of surveys, &c.
+For bounties and premiums, sixty-two thousand five hundred dollars.
 
-And be it further enacted, That such part of the tract, described Part of one tract to be sold at Marietta; and part of the other at Vincennes—by the first section of this act, as shall appear to belong to the United States, shall be offered for sale at Marietta, and such part of the tract described by the second section of this act, as shall not have been located under confirmed claims, shall be offered for sale at Vincennes. The said 410FIFTEENTH CONGRESS. Sess. I. Ch. 19. 1818.lands, in the said respective tracts, with the exception of the usual proportion for the support of schools, shall be offered for sale to the highest to the highest bidder, &c. Days of sale.bidder, under the direction of the register of the land office and the receiver of public moneys for the said districts, on such days, respectively, as shall, by proclamation of the President, be designated for that purpose; Sales open six days. Price.the sales at each place shall remain open six days, and no longer; the lands shall not be sold for less than two dollars an acre; and shall, in every other respect, both as to public and private sales, be sold on the same terms and conditions as other public lands in the same districts; and patents shall be obtained in the manner, and on the terms, provided Patents.in case of other public lands sold by the United States.
+Medical and hospital department.
 
-Part of one tract to be sold at Marietta; and part of the other at Vincennes—
+For the medical and hospital department, fifty thousand dollars.
 
-to the highest bidder, &c.
+Quartermaster’s department.
 
-Days of sale.
+For the quartermaster’s department, five hundred and forty thousand dollars.
 
-Sales open six days.
+Arrearages.
 
-Price.
+For arrearages, arising from a deficiency in the appropriation for the quartermaster’s department, during the year eighteen hundred and eighteen, twenty-six thousand dollars.
 
-Patents.
+Extra pay for construction, &c. of military roads.
 
-4 dollars a day to superintendents.
+For extra pay to non-commissioned officers and soldiers employed in the construction and repairs of military roads, ten thousand dollars.
 
-And be it further enacted, That the superintendents of the public sales, directed by this act, shall each receive four dollars a day for each day’s attendance on the said sales.
+Contingencies of the army.
 
-Approved, March 18, 1818.
+For contingencies of the army, sixty thousand dollars.
+
+Arrearages.
+
+For arrearages arising from a deficiency in the appropriation to pay outstanding claims, one hundred and twenty-six thousand two hundred and seven dollars.
+
+Fortifications.
+
+For fortifications, five hundred thousand dollars.
+
+Survey of water courses.
+
+For making a survey of the water courses tributary to, and west of, the Mississippi; also those tributary to the same river, and north-west of the Ohio; six thousand five hundred dollars.
+
+Ordnance department.
+
+For the current expenses of the ordnance department, one hundred thousand dollars.
+
+Armories.
+
+For the armories at Springfield and Harper’s Ferry, three hundred and seventy-five thousand dollars.
+
+Arsenals, &c.
+
+For the erection and completion of arsenals, to wit: for completing the arsenal at Augusta, in Georgia, fifty thousand dollars; for erecting a powder magazine at Frankford, near Philadelphia, fifteen thousand dol-FIFTEENTH CONGRESS. Sess. II. Ch. 19. 1819.481lars; for completing the arsenal and other works at Watertown, near Boston, twenty thousand dollars; for completing the arsenal and other works at Pittsburg, Pennsylvania, five thousand dollars; for a levee round the arsenal at Watervliet, New York, six thousand dollars; for building a powder magazine at Baton Rouge, twenty thousand dollars.
+
+For cannon, powder, and shot, to fulfil existing contracts, for mounting Cannon, powder, &c.cannon, and for purchase of lead, one hundred and ninety-one thousand two hundred dollars.
+
+Cannon, powder, &c.
+
+To provide for the payment of the retained bounty, and the per diem Payment of retained bounty per diem, travelling allowance, &c.travelling allowance of pay and subsistence to soldiers discharged from the army, in the year eighteen hundred and nineteen, ninety-two thousand five hundred dollars.
+
+Payment of retained bounty per diem, travelling allowance, &c.
+
+For the purchase of maps, plans, books, and instruments, for the War Maps, &c. for the War Department.Department, one thousand five hundred dollars.
+
+Maps, &c. for the War Department.
+
+For fuel, maps, plans, books, erection of quarters, and other buildings, Maps, &c. for the academy at West Point.and for contingent expenses for the academy at West Point, thirty-five thousand six hundred and forty dollars.
+
+Maps, &c. for the academy at West Point.
+
+For marking and running the boundary line of the several cessions of Marking, &c. Indian boundary lines.land made by the Indians, fifteen thousand dollars.
+
+Marking, &c. Indian boundary lines.
+
+For the payment of the half-pay pensions to widows and orphans, two Payment of half pay pensions to widows and orphans. hundred thousand dollars.
+
+For the annual allowance to the invalid pensioners of the United States, three hundred and sixty-eight thousand and thirty-nine dollars.
+
+For the annual allowance to the revolutionary pensioners, under the Invalid pensioners. Revolutionary pensioners. 1818, ch. 19.law of March eighteenth, one thousand eight hundred and eighteen, one million seven hundred and eight thousand five hundred dollars.
+
+Invalid pensioners.
+
+Revolutionary pensioners. 1818, ch. 19.
+
+For arrearages arising from a deficiency in the appropriation for paying Arrearages for paying revolutionary pensions in 1818.the revolutionary pensions in the year eighteen hundred and eighteen, one hundred and thirty-nine thousand four hundred dollars and eighty-five cents.
+
+Arrearages for paying revolutionary pensions in 1818.
+
+For the Indian department, including arrearages incurred by holding Indian department.Indian treaties, two hundred and forty thousand two hundred and seventy-nine dollars, including twenty thousand dollars to defray an expense incurred under the Chickasaw treaty lately concluded; and including also, the further sum of seven thousand two hundred and seventy-nine dollars, being the aggregate amount of certain sums stipulated to be paid within sixty days, to certain individuals named in the above-mentioned treaty.
+
+Indian department.
+
+For annuity to the Creek nation, under the treaty of one thousand Annuity to the Creek nation.eight hundred and two, three thousand dollars.
+
+Annuity to the Creek nation.
+
+And be it further enacted, That the several appropriations hereinbefore made, shall be paid out of any moneys in the treasury not otherwise appropriated.
+
+Approved, February 15, 1819.
