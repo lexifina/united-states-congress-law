@@ -1,19 +1,11 @@
 ## An Act
 
-for the relief of James Tilford.
+for the relief of John E. Wool.
 
-Feb. 17, 1836.
+Feb. 9, 1837.
 
-That the Third Auditor of the Treasury be, and Claim to be settled for property destroyed.is hereby, authorized to settle the claim of James Tilford on the United States, in his individual and representative character, in the same manner as if said claim had been presented, and remained, on the ninth day of April, one thousand eight hundred and eighteen, unsettled on the files of the office of Commissioner of Claims, established by virtue of the Act of April 9, 1816, ch. 40.act entitled “An act to authorize the payment of property lost, captured, or destroyed by the enemy, while in the military service of the United Act of March 3, 1817, ch. 110.States, and for other purposes/’ passed ninth April, one thousand eight hundred and sixteen, and the act amendatory thereof, passed third March, one thousand eight hundred and seventeen.
+That so much of the thirteenth section of the act of June thirtieth, eighteen hundred and thirty-four, entitled “An act toPart of act of June 30, 1834, ch. 162, dispensed with, so far as regards him, &c. provide for the organization of the Department of Indian Affairs,” as prescribes “that all merchandise required by any Indian treaty for the Indians payable after making of such treaty, shall be purchased under the direction of the Secretary of War, upon proposals to be received to be based on notices previously to be given,” be dispensed with so far as it may affect the purchases made by Brigadier General J. E. Wool under the eighteenth article of the treaty with the Cherokee Indians of December twenty-ninth, eighteen hundred and thirty-five, prior to the second day of November, eighteen hundred and thirty-six, and that the sums expended by him previous to that date be passed to his credit in the settlement of his accounts, and the drafts drawn by him on the Department of War on account thereof, be paid without reference to the said provisions of the said act.
 
-Claim to be settled for property destroyed.
+Part of act of June 30, 1834, ch. 162, dispensed with, so far as regards him, &c.
 
-Act of April 9, 1816, ch. 40.
-
-Act of March 3, 1817, ch. 110.
-
-Appropriation.
-
-And be it further enacted, That whatever sum of money shall be found to be due and owing from the United States to the said James Tilford, on the liquidation of his claims thereon, shall be paid out of any money in the treasury not otherwise appropriated.
-
-Approved, February 17, 1836.
+Approved, February 9, 1837.
