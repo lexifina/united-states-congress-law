@@ -1,49 +1,31 @@
 ## An Act
 
-to incorporate the Washington Mail Steamboat Company.
+to reimburse the State of Kansas for Moneys expended for the United States in enrol liny, equipping, and provisioning Militia Forces to aid in suppressing the Rebellion.
 
-March 25, 1870.
+Feb. 2, 1871.
 
-Washington Mail Steamboat Company incorporated.
+Accounts of State of Kansas for expenses of certain militia to be examined and audited.
 
-That Charles Spear, Paul Stevens, W. H. Tenney, William L. Wall, William II. Philp, George II. Plant, J. L. Savage, D. C. Forney, II. Kilbourne, S. P. Brown, Alexander Ray, A. II. Herr, John Pearson, and their associates and successors, or a majority of them, are hereby created and constituted a body politic and corporate, by the name and style of the Washington Mail Steamboat Company.
+That immediately upon the passage of this act the Secretary of War shall detail three officers of the army, whose duty it shall be to examine and audit the accounts of the State of Kansas for moneys expended in payment of the expenses of the militia called into service by order of the governor, upon the requisition of Major-General Curtis, in eighteen hundred and sixty-four, to repel the invasion of General Price.
 
-Capital stock.And be it further enacted, That the capital stock of said company shall not be less than two hundred and fifty thousand dollars nor more than five hundred thousand dollars, to be divided into shares of Individual liability of stockholders.one hundred dollars each. And each corporator shall be individually liable, during the time he is a stockholder, for all debts of the company, to the amount of his stock therein, and for one year after any transfer of the same.
+What items of disbursements only to be allowed.And be it further enacted, That the officers so detailed shall proceed, subject to regulations to be prescribed by the Secretary of War, at once to examine all the items of expenditure made by said State for the purposes herein named, allowing only for disbursements made and amounts assumed by the State for enrolling, equipping, subsisting, transporting, and paying such troops as were called into service by the governor, at the request of the United States department commander commanding the district in which Kansas may at the time have been included, or by the express order, consent, or concurrence of such commander, or which may have been employed or used in suppressing rebellion in said State. And no allowance shall be made for any troops which did not perform actual military service in full concert and co-operation with the authorities of the United States and subject to their orders.
 
-Capital stock.
+What items of disbursements only to be allowed.
 
-Individual liability of stockholders.
+In the account certain amounts to be stated separately.Rate and time of compensation.And be it further enacted, That, in making up said account, the commissioners shall state separately the amounts expended, respectively, for enrolling, equipping, arming, subsisting, transporting, and paying said troops; and they shall not allow for any expenditure or compensation for service at a rate greater than was at the time authorized by the laws of the United States, and the regulations prescribed by the Secretary of War in similar cases, nor shall such compensation embrace a longer period than thirty days' service in any case.
 
-Powers of the corporation.And be it further enacted, That said company is authorized and empowered to establish and run a line or lines of steamers between the cities of Washington and Norfolk and other ports.
+In the account certain amounts to be stated separately.
 
-Powers of the corporation.
+Rate and time of compensation.
 
-And be it further enacted, That said company is also authorizedPowers of corporation. to buy, build, charter, or run steamers, and to purchase, hold, and grant such real, personal, or mixed estate as may be necessary to carry into effect the purposes of this act, and to build all necessary docks, wharves, and buildings thereon for their own use; may transport passengers and freight of every description, subject to the rules and regulations and laws of the United States ; may sue and be sued; may have a commonCommon seal. seal; and generally may have and possess the rights and privileges usually possessed by similar corporations, or granted under this act, and may issue bonds of the denomination of not less than one hundredBonds. dollars, in an amount not exceeding one half of the capital stock of said company.
+Written report to be made for reference to Congress.And be it further enacted, That as soon as said commissioners shall have made up said account and ascertained the balance, as herein directed, they shall make written report thereof, showing the different items of expenditure as hereinbefore stated, to the Secretary of War, to be by him referred to Congress for final action.
 
-Powers of corporation.
+Written report to be made for reference to Congress.
 
-Common seal.
+Commissioners to be sworn.And be it further enacted, That the commissioners to be appointed as aforesaid shall, before proceeding to the discharge of their duties, be sworn that they will carefully examine the accounts existing between the United States and the State of Kansas, and that they will, to the best of their ability, make a just, true, and impartial statement thereof, Their pay.as required by this act. They shall receive such compensation for their services as may be determined by the Secretary of the Treasury, not exceeding ten dollars per day for each commissioner.
 
-Bonds.
+Commissioners to be sworn.
 
-And be it further enacted, That the affairs of said companyOfficers and agents. shall be managed by such officers as the stockholders in general meeting shall elect, and such agents as may be appointed by the board of directors. The persons named in the first section of this act, or a majority of them, may call a meeting of the stockholders for the purpose of organizing said company at such time and place in the city of WashingtonOrganization of corporation. as they may determine upon, after advertising the time and place of such meeting for ten days in one or more newspapers published in the city of Washington. The officers of said company, once elected,Officers to hold for one year, or, &c. shall hold their offices for one year, or until their successors are chosen.
+Their pay.
 
-Officers and agents.
-
-Organization of corporation.
-
-Officers to hold for one year, or, &c.
-
-And be it further enacted, That the board of directors may make all necessary rules and by-laws for the issuing and transfer of theBy-laws. stock and general management of the business of said company.
-
-By-laws.
-
-And be it further enacted, That this act shall be enforced fromAct when to take effect; the passage thereof.
-
-Act when to take effect;
-
-And be it further enacted, That Congress may at any time hereaftermay be repealed, &c. alter, amend, or repeal this act
-
-may be repealed, &c.
-
-Approved, March 25, 1870.
+Approved, February 2, 1871.
