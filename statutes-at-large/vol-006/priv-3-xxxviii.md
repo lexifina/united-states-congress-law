@@ -1,11 +1,11 @@
 ## An Act
 
-to compensate Arthur St. Clair.
+for the relief of Robert Barton and others.
 
-May 31, 1794.
+March 2, 1795.
 
-That the accounting officers of the treasury, in Allowance to A. St. Clair in settlement of his accounts.the settlement of the accounts of Arthur St. Clair, allow him for his expenses while going from New York to Fort Pitt, and till his return to New York, between November, one thousand seven hundred and eighty-seven, and February, one thousand seven hundred and eighty-eight, at the rate of five dollars per diem. That he be further allowed, at the rate of five dollars per day, from the tenth day of June, one thousand seven hundred and eighty-eight, to the third day of May, one thousand seven hundred and eighty-nine, being the time he was employed in the business of Indian treaties, and till the delivery of the said treaties to the President of the United States. That he be allowed interest on the balance which shall be found due to him. That he be credited the sum of two hundred and fifty dollars advanced by him to Major Hamtramck, on public account, and that Major Hamtramck be chargeable therewith.
+That the collector of the district of Portland and Collector, &c. to receive oaths validating the certificates of enrolment of certain vessels.Falmouth be, and he is hereby authorized and required to receive from Robert Barton, and the other owners of the schooners Mary, Jane, Phoenix, Industry and Fanny, at any time within ninety days from the passing of this act, the oaths by law required for validating the certificates of enrolment by him granted for the said schooners; and that on the said oaths being received by the said collector, within the period aforesaid, the said certificates of enrolment shall have the same force and operation, and the said vessels shall be entitled to the same benefits, as if the said oaths had been received by the said collector within ninety days from the time of granting the said certificates of enrolment.
 
-Allowance to A. St. Clair in settlement of his accounts.
+Collector, &c. to receive oaths validating the certificates of enrolment of certain vessels.
 
-Approved, May 31, 1794.
+Approved, March 2, 1795.
