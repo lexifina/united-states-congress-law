@@ -1,13 +1,11 @@
 ## An Act
 
-to authorize the Payment of Bounty to Ann McCarthy.
+for the Relief of Charity Lodge Number one hundred and eleven of Free and Accepted Masons of Harper’s Ferry West Virginia
 
-June 10, 1872.
+March 3, 1873.
 
-That the Second Auditor ofBounty certifi- 702 FORTY-SECOND CONGRESS. Sess. II. Ch. 461–466. 1872. infancate to be issued to Ann McCarthy.the Treasury be, and he is hereby, authorized and directed to issue a certificate for a bounty of one hundred dollars, payable to Ann McCarthy, of Boston, Massachusetts, in lieu of treasury certificate number three hundred and nine thousand one hundred and fifty-nine, payable to John McCarthy, father of said Ann McCarthy, upon the surrender of said treasury certificate.
+That the sum of seven hundred Appropriation for Charity Lodge.and sixty-seven dollars and thirty-nine cents be and the same is hereby appropriated, out of any money in the treasury not otherwise appro priated to reimburse Charity Lodge number one hundred and eleven of Free and Accepted Masons of Harper’s Ferry West Virginia, for ex penses incurred by said lodge in refitting their lodge-room which said expense was made necessary by the occupation of the same by the United States troops from the year eighteen hundred and sixty-one to the year eighteen hundred and sixty-four.
 
-Bounty certifi-
+Appropriation for Charity Lodge.
 
-infancate to be issued to Ann McCarthy.
-
-Approved, June 10, 1872.
+Approved, March 3, 1873.
