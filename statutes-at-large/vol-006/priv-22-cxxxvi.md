@@ -1,11 +1,15 @@
 ## An Act
 
-to authorize the Secretary of the Treasury to compromise with the Trustee of the late firm of Thomas H. Smith and Son and their securities, the claims of the United Slates Upon the saidfirm and their securities.
+for the relief of Thadeus Phelps and Company.
 
-June 15, 1832.
+March 2, 1833.
 
-That the Secretary of the Treasury be, and he is hereby authorized to compromise, and finally settle with the trustee ofCompromise of claim against them. the late firm of Thomas H. Smith and Son, all the claims of the United States upon the said firm and their securities, upon such terms as he may deem most conducive to the best interest of the United States.
+That the Secretary of the Treasury be, and he Benefit of drawback to be allowed. is hereby, authorized to allow to Thadeus Phelps and Company, of the city of New York, the benefit of drawback upon one hundred and sixty bales of cotton, imported from the island of Cuba, and exported by the said Phelps and Company, in August, one thousand eight hundred and twenty-three, in the ship Commerce, to Liverpool, with a view to the benefit of drawback: Provided, That the Secretary Proviso. of the Treasury shall be satisfied that all the requirements of the law have been complied with, except those which relate to the time within which an oath should be taken and an export bond given: And provided, That the said Phelps and Company shall have first Proviso. paid or discharged all their bonds and other liabilities, to the United States.
 
-Compromise of claim against them.
+Benefit of drawback to be allowed.
 
-Approved, June 15, 1832.
+Proviso.
+
+Proviso.
+
+Approved, March 2, 1833.
