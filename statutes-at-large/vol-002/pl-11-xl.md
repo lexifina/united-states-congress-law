@@ -1,13 +1,11 @@
 ## An Act
 
-confirming the decisions of the Commissioners in favour of the claimants of land in the district of Kaskaskia.
+to increase the salaries of the Judges of the Circuit Court for the District of Columbia.
 
-May 1, 1810.
+March 3, 1811.
 
-Act of March 3, 1807, ch. 47, sec. 6.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,$200 per annum additional salary allowed to chief justice of the circuit court for the district of Columbia, and $400 additional to each of the assistant judges. That in addition to the compensation heretofore allowed by law to the judges of the circuit court for the district of Columbia, the sum of two hundred dollars per annum be paid to the chief justice of the said court, and the sum of four hundred dollars per annum be paid to each of the assistant judges, payable quarter yearly; the first quarterly payment to be made on the first day of April next.
 
-Decisions of the commissioners confirmed.
+$200 per annum additional salary allowed to chief justice of the circuit court for the district of Columbia, and $400 additional to each of the assistant judges.
 
-That ail the decisions made by the commissioners appointed for the purpose of examining the claims of persons claiming lands in the district of Kaskaskia, in favour of such claimants, as entered in the transcript of decisions, bearing date the thirty-first day of December, eighteen hundred and nine, which have been transmitted by the said commissioners to the Secretary of the Treasury according to law, be, and the same are hereby confirmed.
-
-Approved, May 1, 1810.
+Approved, March 3, 1811.
