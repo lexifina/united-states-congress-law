@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Henry Reens.
+granting a Pension to Elizabeth Clarice.
 
-July 13, 1868.
+March 3, 1869.
 
-That the Secretary of the InteriorPayment of pension to Henry Reens. is hereby authorized and directed to allow and pay to Henry Reens, late a private in company I, thirtieth regiment Massachusetts volunteers, now on the pension rolls, his pension from the third day of June, eighteen hundred and sixty-five, the date of his discharge from the service, until the sixteenth day of March, eighteen hundred and sixty-seven, on which day his present pension commenced.
+Pension to Elizabeth Clarke.
 
-Payment of pension to Henry Reens.
+That the Secretary of the Interior be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of Elizabeth Clarke, widow of Newman S. Clarke, late colonel of the sixth regiment of infantry, United States army, and to pay her a pension at the rate of thirty dollars per month, to commence from and after the passage of this act, and to continue during her widowhood.
 
-Approved, July 13, 1868.
+Approved, March 3, 1869.
