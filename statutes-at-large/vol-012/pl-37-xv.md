@@ -1,11 +1,33 @@
 ## An Act
 
-for the Relief of certain Musicians and Soldiers stationed at Port Sumter, in South Carolina.
+to authorize the President of the United States in certain Cases to take Possession of Railroad and Telegraph Lines, and for other Purposes.
 
-July 24, 1861.
+January 31, 1862.
 
-That the Secretary of the Treasury be, and he hereby is, directed to pay, out of any money in theCertain musicians and soldiers at Fort Sumter to be paid for losses of private property. Treasury not otherwise appropriated, the sum of eleven hundred and fifty dollars to remunerate soldiers and members of the band stationed at Fort Sumter, in South Carolina, for losses of private property incurred in the removal from Fort Moultrie to Fort Sumter, on the evening of December twenty-six, eighteen hundred and sixty; said sum to be distributed as follows, namely: To the band, four hundred dollars; to company E, first artillery, five hundred dollars; to company H, first artillery, two hundred and fifty dollars; and to be divided among the members of said band and 274THIRTY-SEVENTH CONGRESS. Sess. I. Ch. 16, 17, 18. 1861.said companies suffering losses, or the heirs of such persons as aforesaid, according to the award of the commanding officers of the several commands.
+Post, p. 625.
 
-Certain musicians and soldiers at Fort Sumter to be paid for losses of private property.
+That the President of the Railroad and telegraph lines may be taken possession of,United States, when in his judgment the public safety may require it, be, and he is hereby authorized to take possession of any or all the telegraph lines in the United States, their offices and appurtenances; to take possession of any or all the railroad lines in the United States, their rolling-stock, their offices, shops, buildings, and all their appendages and appurtenances; to prescribe rules and regulations for the holding, using, and maintaining of the aforesaid telegraph and railroad lines, and to extend, repair, and complete the same, in the manner most conducive to the may be used, extended, &c., and placed under military control.safety and interest of the Government; to place under military control all the officers, agents, and employés belonging to the telegraph and railroad lines thus taken possession of by the President, so that they shall be considered as a post road and a part of the military establishment of the United States, subject to all the restrictions imposed by the rules and articles of war.
 
-Approved, July 24, 1861.
+Railroad and telegraph lines may be taken possession of,
+
+may be used, extended, &c., and placed under military control.
+
+And be it further enacted, That any attempt by any party or parties whomsoever, in any State or District in which the laws of the Obstructing, or attempting to obstruct the government in the use thereof—how punished.United States are opposed, or the execution thereof obstructed by insurgents and rebels against the United States, too powerful to be suppressed by the ordinary course of judicial proceedings, to resist or interfere with the unrestrained use by Government of the property described in the preceding section, or any attempt to injure or destroy the property aforesaid, shall be punished as a military offence, by death, or such other penalty as a court-martial may impose.
+
+Obstructing, or attempting to obstruct the government in the use thereof—how punished.
+
+Commissioners to determine damagesAnd be it further enacted, That three commissioners shall be appointed by the President of the United States, by and with the advice and consent of the Senate, to assess and determine the damages suffered, or the compensation to which any railroad or telegraph company may be entitled by reason of the railroad or telegraph line being seized and used under the authority conferred by this act, and their award shall be submitted to Congress for their action.
+
+Commissioners to determine damages
+
+Transportation of troops, &c. to be under control of Secretary of War.And be it further enacted, That the transportation of troops, munitions of war, equipments, military property and stores, throughout the United States, shall be under the immediate control and supervision of the Secretary of War and such agents as he may appoint; and all rules, regulations, articles, usages, and laws in conflict with this provision are hereby annulled.
+
+Transportation of troops, &c. to be under control of Secretary of War.
+
+Pay of commissioners.Act, how long in force.And be it further enacted, That the compensation of each of the commissioners aforesaid shall be eight dollars per day while in actual service; and that the provisions of this act, so far as it relates to theTHIRTY-SEVENTH CONGRESS. Sess. II. Ch. 17. 1862.335 operating and using said railroads and telegraphs, shall not be in force any longer than is necessary for the suppression of this rebellion.
+
+Pay of commissioners.
+
+Act, how long in force.
+
+Approved, January 31, 1862.
