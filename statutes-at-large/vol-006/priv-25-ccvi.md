@@ -1,11 +1,15 @@
 ## An Act
 
-for the relief of the children and heirs of Lieutenant-Colonel Henry Irwin, deceased.
+for the relief of Henry Lynch.
 
-July 7, 1838.
+March 3, 1839.
 
-That the Secretary of the Treasury be, and he isAllowed seven years’ half pay of a lieutenant-colonel. hereby, authorized and directed to pay, out of any money in the treasury not otherwise appropriated, to the surviving children of Henry Irwin, deceased, formerly lieutenant-colonel of the fifth North Carolina regiment on continental establishment, and who was mortally wounded at the battle of Germantown, and died in the service of the United States, and to the legal representatives of the deceased children of the said Henry 730 TWENTY-FIFTH CONGRESS. Sess. II. Ch. 207, 208, 209, 210/211. 1838. Irwin, deceased, the seven years’ half pay allowed by the resolution of Congress, passed August twenty-fourth, one thousand seven hundred and eighty.
+That the Secretary of the Treasury be, and he isInterest of the U. S. in estate of his father, to be released. hereby authorized, on behalf of the United States, to cause to be released and assigned to the children of Henry Lynch, the interest in the estate of his father heretofore assigned by the said Henry, one of the sureties of his brother, Dominick Lynch, for the use of the United Act of March 2, 1831, ch. 62.States, upon obtaining the benefit of the act for the relief of certain insolvent debtors of the United States, passed the second of March, Act of July 14, 1832, ch. 230.eighteen hundred and thirty-one, and the act in addition thereto, passed the fourteenth of July, eighteen hundred and thirty-two.
 
-Allowed seven years’ half pay of a lieutenant-colonel.
+Interest of the U. S. in estate of his father, to be released.
 
-Approved, July 7, 1838.
+Act of March 2, 1831, ch. 62.
+
+Act of July 14, 1832, ch. 230.
+
+Approved, March 3, 1839.
