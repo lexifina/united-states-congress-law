@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Robert Layton’s children.
+for the relief of Charles Holt.
 
-March 3, 1843.
+June 17, 1844.
 
-That the Secretary of War pay to the widow ofPayment to them on account of a pension improperly suspended. Captain Robert Layton, if any widow there be, or, if no widow, to Richard Layton, Elizabeth Gordon, John Layton, and Charles Layton, the surviving children of Captain Robert Layton, deceased, late a pensioner of the United States, the sum of one thousand one hundred and twenty-four dollars, it being the amount of pension, improperly suspended, which fell due to said Captain Robert Layton between the fourth March, eighteen hundred and thirty-five, and the eighth day of March, eighteen hundred and thirty-eight, the day of the said Captain Layton’s death.
+That the Secretary of the Treasury be, and he hereby is, directed to pay to Charles Holt, of the city of New York,Amount of a fine under the alien and sedition laws, to be refunded. out of any moneys in the treasury not otherwise appropriated, the sum of two hundred dollars, with interest thereon at six per cent., to be computed from the eighteenth day of July, eighteen hundred, it being the amount of a fine imposed upon said Holt by the circuit court of Connecticut, under the “ alien and sedition” law.
 
-Payment to them on account of a pension improperly suspended.
+Amount of a fine under the alien and sedition laws, to be refunded.
 
-Approved, March 3, 1843.
+Approved, June 17, 1844.
