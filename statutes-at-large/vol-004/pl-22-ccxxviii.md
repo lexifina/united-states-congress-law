@@ -1,13 +1,25 @@
 ## An Act
 
-to amend the act, entitled “An act for the relief of certain surviving officers and soldiers of the army of the revolution.”
+to provide for the extinguishment of the Indian title to lands lying in the states of Missouri and Illinois, and for other purposes.
 
-May 31, 1830.
+July 14, 1832.
 
-Act of May 15, 1828, ch. 53.
+Appropriation for extinguishment of Indian title to lands in Missouri and Illinois.
 
-Invalid pensioners not to be subject to certain deductions.
+That the sum of forty-six thousand dollars be, and the same is hereby appropriated, to be applied, under the direction of the President, to the extinguishment of the title of the Kickapoos, Shawanees, and Delawares, of Cape Girardeau, to lands lying in the state of Missouri; and of the Piatikashaws, Weas, Peorias, and Kaskaskias, to lands lying in the state of Illinois; and, for the purpose of defraying all the expenses of treating with, removing, and subsisting, Annuity to the Shawnees, &c.said Indians for one year; for an additional compensation to the Shawnee Indians for their reservation at Wapaughkonitta, in Ohio, an annuity of two thousand dollars per annum, for fifteen years; and, also, the sum of three thousand dollars to defray the expenses of procuring the assent of the Menominee Indians, to the treaty between them and the United Slates, which was provisionally ratified during the present session of Congress.
 
-That the second section of the act, entitled “An act for the relief of certain surviving officers and soldiers of the army of the revolution,” approved the fifteenth of May, one thousand eight hundred and twenty-eight, shall not be construed to embrace invalid pensioners, and that the pension of invalid soldiers, shall not be deducted from the amount receivable by them under the said act.
+Annuity to the Shawnees, &c.
 
-Approved, May 31, 1830.
+Legal representatives of John and James Pettigrew.And be it further enacted, That the Secretary of the Treasury be, and he is hereby, directed to pay to the legal representatives of John Pettigrew and James Pettigrew, the sum of nine thousand seven hundred and fifty dollars, with interest, at the rate of six per centum, from the month of June, in the year seventeen hundred and ninety-four, until the time of payment.
+
+Legal representatives of John and James Pettigrew.
+
+Legatees of A. McKnight.And be it further enacted, That the Secretary of the Treasury be, and he is hereby, directed to pay to the legatees of Alexander McKnight the sum of two thousand one hundred and twenty dollars, with interest, at the rate of six per centum, from the month of June, in the year seventeen hundred and ninety-four, until the time of payment.
+
+Legatees of A. McKnight.
+
+To be paid from the treasury.And be it further enacted, That said sums be paid out of any money in the Treasury not otherwise appropriated.
+
+To be paid from the treasury.
+
+Approved, July 14, 1832.
