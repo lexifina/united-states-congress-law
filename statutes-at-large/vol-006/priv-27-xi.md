@@ -1,11 +1,11 @@
 ## An Act
 
-granting a pension to Margaret Jamison.
+for the relief of the legal representatives of Captain Samuel Shannon, deceased.
 
-March 19, 1842.
+January 20, 1843.
 
-That the Secretary of War be, and he is hereby,To be placed on pension roll. directed to place the name of Margaret Jamison, widow of Samuel Jamison, deceased, of the state of Pennsylvania, on the revolutionary pension roll, under the act of July fourth, eighteen hundred and thirty-six, for four months’ service of her late husband as a sergeant and two months as a lieutenant.
+That the Secretary of War be, and he hereby is,His accounts to be examined, &c. authorized and required to examine and audit the accounts of Captain Samuel Shannon, deceased, as assistant paymaster of the United States army, according to the principles of justice and equity, and report to the next session of Congress.
 
-To be placed on pension roll.
+His accounts to be examined, &c.
 
-Approved, March 19, 1842.
+Approved, January 20, 1843.
