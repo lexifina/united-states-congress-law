@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of the legal representatives of Josiah Blakely, deceased.
+for the relief of Thomas D. Gilson.
 
-July 9, 1842.
+March 1, 1843.
 
-That the Commissioner of the General LandLand patent to be issued. Office be, and he is hereby, required to issue a patent to the legal representatives, and those claiming under them, of Josiah Blakely, deceased, for twelve hundred and eighty acres of land on Blakely’s island, as surveyed by John James, deputy surveyor, and in accordance with certificate number sixty-four, of the register and receiver of St. Stephen’s, Alabama, dated the twenty-fifth of July, one thousand eight hundred and thirty-six.
+That the Secretary of the Treasury be, and he is hereby, authorized and required to pay, out of any money in the treasuryPayment for certain services. not otherwise appropriated, unto Thomas D. Gilson, late sheriff of Clinton county, New York, the sum of one hundred and fifty-one dollars and eighty-five cents, in full for his official services in assisting to preserve our neutral relations on the Champlain frontier.
 
-Land patent to be issued.
+Payment for certain services.
 
-Approved, July 9, 1842.
+Approved, March 1, 1843.
