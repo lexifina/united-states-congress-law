@@ -1,15 +1,15 @@
 ## An Act
 
-for the Relief of Martin Watkins, of East Windsor, Connecticut.
+to reimburse George S. Fisher for Losses sustained in the Building and Burning up of the Consulate of the United States at Kanagawa, Japan, November twenty sixth, eighteen hundred and sixty-six.
 
-April 29, 1872.
+Feb. 11, 1873.
 
-New bonds to be issued to Martin Watkins.
+That the Secretary of the DepartmentLosses of George S. Fisher, a consul, to be audited; of State be, and is hereby, authorized and empowered to audit the losses sustained by George S. Fisher while consul of the United States at Kanagawa, Japan, for the destruction of any public moneys for which he has accounted to the United States, not exceeding the amount of one thousand three hundred and eighty dollars, in value of Mexican dollars, lost and destroyed by the burning of the new consulate building at his post of duty by the same fire of November twenty-sixth, eighteen hundred and sixty-six.
 
-That the Secretary of the Treasury be, and he is hereby, authorized to issue two new bonds of fifty dollars each, with coupons from that of January first, eighteen hundred and sixty-nine, to Martin Watkins, of East Windsor, Connecticut, in place of two coupon bonds of fifty dollars-each, numbered twenty-eight thousand five hundred and sixty and twenty-eight thousand five hundred and sixty-one,1865, ch. 82. Vol. xiii. p. 498. respectively, act of March third, eighteen hundred and sixty-five, and issue of eighteen hundred and sixty-seven, which said bonds above named Bond of indemnity.were destroyed by flood: Provided, That before issuing the new bonds the Secretary of the Treasury shall require a sufficient bond of indemnity securing the government against the presentation of the aforesaid bonds alleged to have been destroyed.
+Losses of George S. Fisher, a consul, to be audited;
 
-1865, ch. 82. Vol. xiii. p. 498.
+That the Secretary of the Treasury be, and is hereby, authorizedand paid. to pay the sum so audited by the Secretary of the Department of State out of any money in the treasury not otherwise appropriated, not 728 FORTY-SECOND CONGRESS. Sess. III. Ch. 128–130. 1873. exceeding the sum stated in section one of this act, on the warrant of the Secretary of the Department of State drawn therefor.
 
-Bond of indemnity.
+and paid.
 
-Approved, April 29, 1872.
+Approved, February 11, 1873.
