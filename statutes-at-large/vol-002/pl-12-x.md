@@ -1,23 +1,17 @@
 ## An Act
 
-far completing the existing Military Establishment.
+providing Navy Pensions in certain cases.
 
-Dec. 24, 1811.
+Jan. 20, 1813.
 
 [Obsolete.]
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That the military establishment,Act of March 3, 1815, ch.78.The military establishment to be completed.Pay and bounty to officers and men. as now authorized by law, be immediately completed.
+Officers of the navy and ma-
 
-Act of March 3, 1815, ch.78.
+That if any officer of the navy or marines shall be killed or die, by reason of a wound received in the 791 TWELFTH CONGRESS. Sess. II. Ch. 11, 12, 1813. line of his duty, leaving a widow, or if no widow, a child or children,rines to be placed, in certain cases, on the navy pension list. under sixteen years of age, such widow, or if no widow, such child or children, shall be entitled to receive half the monthly pay to which the deceased was entitled at the time of his death, which allowance shall continue for and during the term of five years: but in case of the death or intermarriage of such widow, before the expiration of the said term of five years, the half pay for the remainder shall go to the child orAct of March 4, 1814, ch. 20. children of the said deceased officer: Provided, that such half pay shall cease on the death of such child or children: and the money required for this purpose shall be paid out of the navy pension fund, under the direction of the commissioners of that fund.
 
-The military establishment to be completed.
+rines to be placed, in certain cases, on the navy pension list.
 
-Pay and bounty to officers and men.
+Act of March 4, 1814, ch. 20.
 
-And be it further enacted, That there be allowed and paid to each effective, able bodied man, recruited or reenlisted for that service, for the term of five years, unless sooner discharged, the sum of sixteen dollars; but the payment of one half of the said bounty shall be deferred until he shall be mustered and have joined the corps in which he is to serve; and whenever any noncommissioned officer or soldier shall be discharged from the service, who shall have obtained from the commanding officer of his company, battalion or regiment a certificate thatNoncommissioned officers and soldiers when discharged to have one hundred and sixty acres of land and additional bounty. he had faithfully performed his duty whilst in service, he shall moreover be allowed and paid, in addition to the aforesaid bounty, three months pay, and one hundred and sixty acres of land; and the heirs and representatives of those noncommissioned officers or soldiers, who may be killed in action, or die in the service of the United States, shall likewise be paid and allowed the said additional bounty of three months’ pay, and one hundred and sixty acres of land, to be designated, surveyed and laid off 670TWELFTH CONGRESS. Sess. I. Ch. 11, 12. 1812.1812, ch. 77.at the public expense, in such manner and upon such terms and conditions, as may be provided by law.
-
-Noncommissioned officers and soldiers when discharged to have one hundred and sixty acres of land and additional bounty.
-
-1812, ch. 77.
-
-Approved, December 24, 1811.
+Approved, January 20, 1813.
