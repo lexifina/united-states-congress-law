@@ -1,11 +1,27 @@
 ## An Act
 
-to reduce Consular Feet for Vessels running to or between Foreign Ports.
+to secure to the Officers and Men actually employed in the Western Department, or Department of Missouri, their Pay, Bounty, and Pension.
 
-August 5, 1861.
+March 25, 1862.
 
-That American vessels runningConsular fees for certain vessels. regularly by weekly or monthly trips, or otherwise, to or between foreign ports, shall not be required to pay fees to consuls for more than four trips in a year, anything in the law or regulations respecting consular fees to the contrary notwithstanding.
+Post, p. 623.
 
-Consular fees for certain vessels.
+Pay to officers and men in the department of the West or of Missouri.
 
-Approved, August 5, 1861.
+That the Secretary of War be, and he is hereby, authorized and required to allow and pay to the officers, non-commissioned officers, musicians, and privates who have been heretofore actually employed in the military service of the United States, whether mustered into actual service or not, where their services were Post, pp. 385, 824.accepted and actually employed by the generals who have been in command of the department of the West, or the department of the Missouri, the pay and bounty as in cases of regular enlistment.
+
+Post, pp. 385, 824.
+
+Pensions.And be it further enacted, That the officers, non-commissioned officers, musicians, and privates so employed, who may have been wounded or incapacitated for service, shall be entitled to and receive the pension Proviso.allowed for such disability: Provided, That the length and character of their enlistment and service be such as to entitle them under existing laws to such pension.
+
+Pensions.
+
+Proviso.
+
+Heirs of those killed, &c., to have bounty and pay.And be it further enacted, That the heirs of those killed in battle, or of those who may have died from wounds received while so in service, shall be entitled to receive the bounty and pay to which they would have been entitled had they been regularly mustered into service: Proviso.Provided, That the bounty and pay referred to in this act shall not be payable unless their term of enlistment and service be of such duration as to entitle them to receive the same, according to existing laws.
+
+Heirs of those killed, &c., to have bounty and pay.
+
+Proviso.
+
+Approved, March 25, 1862.
