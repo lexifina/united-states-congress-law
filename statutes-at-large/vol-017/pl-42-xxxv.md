@@ -1,15 +1,15 @@
 ## An Act
 
-to defray the Expenses of District Judges from other Districts while holding District ar Circuit Courts in the southern District of New York.
+to amend Section twelve of an Act entitled “An Act to authorize the Appointment of Shipping-Commissioners,” &c., approved June seven, eighteen hundred and seventy-two.
 
-March 5, 1872.
+Jan. 15, 1873.
 
-ThatExpenses of district judges from other districts while holding courts in the southern district of New York, how to be paid.1871, ch. 113, § 3.Vol. xvi. p. 494. whenever, in virtue of section three of the act entitled “An act making appropriations for the legislative, executive, and judicial expenses of the government for the year ending June thirty, eighteen hundred and seventy-two,” passed March third, eighteen hundred and seventy-one, a district judge, from another district, shall hold a district or circuit court in the southern district of New York, his expenses, not exceeding ten dollars per day, certified by him, shall be paid by the marshal of said district, as a part of the expenses of the court, and be allowed in his account.
+1872, ch. 322, § 12.
 
-Expenses of district judges from other districts while holding courts in the southern district of New York, how to be paid.
+Ante, p. 234.
 
-1871, ch. 113, § 3.
+Law requiring masters of certain vessels to make a written agreement with seamen, before, &c., not to apply to vessels engaged in certain trade.
 
-Vol. xvi. p. 494.
+That section twelve of the act entitled “An act to authorize the appointment of shipping-commissioners,” &c., approved June seven, eighteen hundred and seventy-two, be amended by adding to said section the following proviso: “Provided further, That this section shall not apply to masters of vessels when engaged in trade between the United States and the British North American possessions, or the West India Islands, or the Republic of Mexico.”
 
-Approved, March 5, 1872.
+Approved, January 15, 1873.
