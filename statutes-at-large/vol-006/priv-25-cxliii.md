@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief if Leonard Loomis.
+for the relief if John Proton and Company.
 
-June 28, 1838.
+March 3, 1839.
 
-That the Secretary of War lie directed to place the name of Leonard Loomis on the list of invalid pensioners; and that there be paid to said Loomis a pension at the rate of six dollars a month,To be placed on pension list. commencing on the first day of January, anno Domini eighteen hundred and thirty-seven.
+That the Postmaster-General is hereby authorized Settlement with them, &c.and directed to settle with John Brown and Company, and pay to them such sum of money as they in justice and equity ought to receive for carrying the New Orleans mail from the city of Washington, in the District of Columbia, to Fredericktown, in the state of Maryland, from the twenty-third day of May, eighteen hundred and thirty-six, to the seventh day of July next following.
 
-To be placed on pension list.
+Settlement with them, &c.
 
-Approved, June 28, 1838.
+Approved, March 3, 1839.
