@@ -1,15 +1,19 @@
 ## An Act
 
-to provide for the Revision and Consolidation of the Statutes of the United States.
+supplementary to an Act to establish the Department of Justice.
 
-May 4, 1870.
+Feb. 25, 1871.
 
-Act of 1866, ch. 140 (Vol. xiv. p. 74) revived.
+1870, ch. 150.
 
-Commissioners to revise, &c. the statutes of the United States.
+Ante, p. 162.
 
-Proviso. See Post, p. 311.
+Additional assistant attorney, general authorized.
 
-That the act approved June twenty-seventh, eighteen hundred and sixty-six, entitled “An act to provide for the revision and consolidation of the statute laws of the United States,” be, and the same is hereby, revived; and the President is authorized, by and with the advice and consent of the Senate, to appoint three commissioners to prosecute and complete the work prescribed by said act: Provided, That the said commissioners shall devote their entire time and attention to their duties as commissioners, and shall receive no compensation after said work shall be completed, nor for a longer period than three years from the time when this act shall take effect.
+Appointment, pay, &c.
 
-Approved, May 4, 1870.
+Vol. xvii. p. 6.
+
+That there shall be in the Department of Justice an additional assistant of the Attorney-General, who shall be appointed by the President, by and with the advice and consent of the Senate, and shall hold his office until a successor shall be duly qualified, and who shall be paid the salary of other assistants of the Attorney-General.
+
+Approved, February 25, 1871.
