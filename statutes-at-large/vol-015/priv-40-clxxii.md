@@ -1,11 +1,9 @@
 ## An Act
 
-granting an Increase of Pension to Catharine Eckhardt.
+granting a Pension to Mrs. Lydia W. Ford.
 
-July 13, 1868.
+March 3, 1869.
 
-That the Secretary of the InteriorIncrease of pension to Catharine Eckhardt. is hereby authorized and directed to pay to Catharine Eckhardt, widow of Henry L. Eckhardt, late a private in company C, fifth regiment Missouri volunteers, in addition to the pension heretofore granted her, the further sum of two dollars per month, for and on account of the care, custody, and maintenance by her of Anna M. Eckhardt, a child under sixteen years of age of the said Henry L. Eckhardt by a former wife, from the third day of February, eighteen hundred and sixty-eight, while she has such care, custody, and maintenance, until the said child shall attain the age of sixteen years.
+That the Secretary of the Interior be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of Mrs. Lydia W. Ford, widow of Jefferson Ford, late an acting master in the United States navy, and allow and pay her a pension at the rate of twenty dollars per month, to commence on the eighteenth day of June, eighteen hundred and sixty-four, and to continue during her widowhood; said pension to be paid out of the naval pension fund.
 
-Increase of pension to Catharine Eckhardt.
-
-Approved, July 13, 1868.
+Approved, March 3, 1869.
