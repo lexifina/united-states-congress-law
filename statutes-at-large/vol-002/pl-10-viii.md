@@ -1,57 +1,45 @@
 ## An Act
 
-supplementary to the act, intituled “An act laying an embargo on all ships and vessels in the ports and harbors of the United States.”(a)(a) See notes to act of December 22, 1807, chap. 5.
+authorizing the proprietors of squares and lots in the City of Washington, to have the same subdivided and admitted to record.
 
-Jan. 9, 1808.
+Jan. 12, 1809.
 
-[Repealed.]
+Proprietors of squares, &c. &c. may subdivide them.
 
-That during the continuance Act of Dec. 22, 1807, ch. 5. Bonds to be given in cases of coasting vessels, sailing coast wise.of the act to which this act is a supplement, no vessel licensed for the coasting trade, shall be allowed to depart from any port of the United States, or shall receive a clearance, until the owner, consignee, agent or factor shall, with the master, give bond with one or more sureties to the United States, in a sum double the value of the vessel and cargo, that the vessel shall not proceed to any foreign port or place, and that the cargo shall be relanded in some port of the United States.
+That whenever the proprietor of any square or lot in the city of Washington shall deem it necessary to subdivide such square or lot into convenient building lots, pieces or portions for sale arid occupancy, and alleys for their accommodation, he may cause a plat of the same to be made, on which shall be expressed the dimensions and length of all the lines of such portions as are necessary, for defining and laying off the same on the ground, and may certify such subdivision under his hand and seal, in the presence of two or more credible witnesses, upon the same plat, or on a paper or parchment attached thereto.
 
-Act of Dec. 22, 1807, ch. 5.
+And be it further enacted, That at the request of the said proprietor,Subdivisions may be examined by the surveyor, and re corded. the surveyor of the city shall examine whether the lots, pieces or parcels into which any square or lot may be subdivided as aforesaid, agree in dimensions with the whole of the square or lot so intended to be subdivided, and whether the dimensions expressed on the plat of subdivision, be the true dimensions of the parts so expressed; and if upon such examination, he shall find the plat correct, he shall certify the same under his hand and seal, with such remarks as appear to him necessary 512 TENTH CONGRESS. Sess. II. Ch. 8. 1809. for the further illustration thereof, and record the said plat, as examined, in a book or books, to be kept by him for that purpose.
 
-Bonds to be given in cases of coasting vessels, sailing coast wise.
+Subdivisions may be examined by the surveyor, and re corded.
 
-And be it further enacted, That the owner or owners of all A general bond to be given in the cases of fishing vessels.vessels licensed for fisheries, or those bound on a whaling voyage, and having no other cargo than sea stores, salt and the usual fishing tackling and apparel, shall give a general bond, in four times the value of the vessel and cargo, that they will not, during the continuance of the above mentioned act, proceed to any foreign port or place, and will return with their fishing fare to some port or place within the United States: Provided, that it shall be lawful and shall be sufficient in the case of any licensed vessel, whose employment has uniformly been confined to rivers, Proviso in favour of licensed vessels uniformly employed on rivers, bays and sounds within the U. States.bays and sounds within the jurisdiction of the United Stales, to give bond, in an amount equal to three hundred dollars for each ton of said vessel, with condition that such vessel shall not be employed in any foreign trade during the time limited in the condition of the bond.
+Records of subdivisions to form evidence of the manner in which they were made.
 
-A general bond to be given in the cases of fishing vessels.
+And be it further enacted, That when such subdivision of any square or lot shall be so certified, examined and recorded, the purchaser of any part thereof, or any person interested therein, may refer to the said plat and record for description, in the same manner as to squares and lots divided between the commissioners and original proprietors; and the ways, alleys or passages, laid out or expressed on such plat of subdivision, shall be and remain to the public, or subject to the uses declared by the person making such subdivision, at all times under the same police regulations as the alleys laid off by the commissioners on division with the proprietors.
 
-Proviso in favour of licensed vessels uniformly employed on rivers, bays and sounds within the U. States.
+Deficiency, or excess, how to be apportioned.
 
-And be it further enacted, That if any ship or vessel shall, during the continuance of the act to which this act is a supplement, 454TENTH CONGRESS. Sess. I. Ch. 8. 1808.Forfeitures and penalties on vessels departing without a permit.depart from any port of the United Stales without a clearance or permit, or if any ship or vessel shall, contrary to the provisions of this act, or of the act to which this act is a supplement, proceed to a foreign port or place, or trade with or put on board of any other ship or vessel any goods, wares or merchandise, of foreign or domestic growth or manufacture, such ships or vessels, goods, wares and merchandise shall be wholly forfeited, If vessel shall not be seized the owner of the vessel shall be liable for a sum equal to double the value of the ship, vessel and cargo, and master of such vessel subjected to a penalty.and if the same shall not be seized, the owner or owners, agent, freighter or factors of any such ship or vessel shall for every such offence forfeit and pay a sum equal to double the value of the ship or vessel and cargo, and shall never thereafter be allowed a credit for duties on any goods, wares or merchandise imported by him or them into any of the ports of the United Stales, and the master or commander of such ship or vessel, as well as all other persons who shall knowingly be concerned in such prohibited foreign voyage, shall each respectively forfeit and pay a sum not exceeding twenty thousand, nor less than one thousand dollars, for every such offence, whether the vessel be seized and condemned or not, and the oath or affirmation of any master or commander knowingly offending against the provisions of this section, shall ever thereafter be inadmissible before any collector of the customs of the United States.
+And be it further enacted, Thar whenever the surveyor of the said city shall lay off any lot therein, or any of the parts into which a square or lot may be subdivided as aforesaid, he shall measure the whole of that front of the square on which such lot or part lies; and if, on such admeasurement, the whole front of the square exceeds or falls short of the aggregate of the fronts of the lots on that side of the square, as the same are recorded, he shall apportion such excess, or deficiency, among the lots or pieces on that front, agreeably to their respective dimensions. Whenever on such admeasurement, the wall of a house previously erected by any proprietor, shall appear to stand on the adjoining lot of any other person in part less than seven inches in width thereon, such wall shall be considered as standing altogether on the land of such proprietor, who shall pay to the owner of the lot on which the wall may stand, a reasonable price for the ground so occupied, to be decided by arbitrators or a jury, as the parties interested may agree; but if the wall of any house, already erected, cover seven inches or more in width of the adjoining lot, it shall be deemed a party wall, according to the regulations for building in said city, as promulgated by the President of the United States, and the ground so occupied, more than seven inches in width, shall be paid for as above. Which fact the surveyor shall ascertain and certify, and put on record at the request and expense of any person interested therein.
 
-Forfeitures and penalties on vessels departing without a permit.
+Surveyor to examine the foundation or walls of houses, &c. &c.
 
-If vessel shall not be seized the owner of the vessel shall be liable for a sum equal to double the value of the ship, vessel and cargo, and master of such vessel subjected to a penalty.
+And be it further enacted, That it shall be the duty of the surveyor to attend, when requested, and examine the foundation or walls of any house to be erected, when the same shall be level with the street or surface of the ground, for the purpose of adjusting the line of the front of such building to the line of the street, and correctly placing the party wall on the line of division between that and the adjoining lot; and his certificate of the fact shall be admitted as evidence, and binding on the parties interested.
 
-Provision in a former to extend only to public armed vessels, and shall not embrace privateers.
+Fees to the surveyor.
 
-And be it further enacted, That the exception made by the act to which this act is a supplement, in favour of armed vessels possessing public commissions from foreign powers, shall apply only to public armed vessels, and shall not be construed to embrace either privateers, vessels having letters of marque, or any other private armed vessels; but such private armed vessels shall be permitted to depart in the same manner, and on the same conditions as is provided for other private foreign ships or vessels.
+And be it further enacted, That the surveyor shall be authorized to receive from the persons for whom he shall perform the services required by this act, the fees following, that is to say: For examining the plat and calculations of any subdivision of a square or lot twelve and an half cents for each of the lots or portions into which it Proviso.may be subdivided: Provided, that no more shall be paid for the lots in one square than one dollar and fifty cents; for examining any building and giving the certificate required by the fifth section of this act, and recording the same, one dollar and fifty cents; for recording any division or subdivision of any square or lots, for transcripts from records, and for searches in his office, the same fees that have heretofore been Proviso.paid to the clerk of the county: Provided, that they do not in any case exceed the fee hereby allowed for examination.
 
-Foreign vessels prohibited from shipping specie, merchandise, &c. &c.
+Proviso.
 
-Penalties.
+Proviso.
 
-Specie may be seized and condemned.
+Records of divisions, where to be kept.
 
-And be it further enacted, That if any foreign ship or vessel shall, during the continuance of the act to which this act is a supplement, take on board any specie or any goods, wares, or merchandise, other than the provisions and sea stores necessary for the voyage, such ship or vessel and the specie and cargo on board shall be wholly forfeited, and may be seized and condemned in any court of the United States, having competent jurisdiction, and every person concerned in such unlawful shipment shall forfeit and pay a sum not exceeding twenty thousand dollars, nor less than one thousand dollars for every such offence.
+And be it further enacted, That all records of the division of squares and lots heretofore made between the public and original proprietors, or which are authorized by this act, shall be kept in the office of the surveyor of the city; and all transcripts therefrom, certified 513 TENTH CONGRESS. Sess. II. Ch. 9. 1809. by him, shall be evidence equally valid with certified transcripts from the keeper of the office for recording deeds for the conveyance of land in the county of Washington.
 
-Distribution of forfeitures, penalties, &c.
+And be it further enacted, That whenever the President ofPublic property may be subdivided by direction of the President. the United States shall deem it necessary to subdivide any square or lot belonging to the United States within the city of Washington, which may not have been reserved for public purposes, into convenient building lots, pieces or portions for sale and occupancy, and alleys for their accommodation, he may cause a plat to be made by the surveyor of the city in the manner prescribed in the first section of this act, which plat shall be recorded by the said surveyor, and the provisions of this act shall extend to the lots, pieces and parcels of ground contained in such plat as fully as to subdivisions made by individual proprietors.
 
-Act of March 2, 1799, ch. 22.
+Public property may be subdivided by direction of the President.
 
-Distribution of forfeitures, penalties, &c.
+And be it further enacted, That the surveyor of the city of Washington, before entering upon the discharge of the duties required of him by this act, shall take an oath or affirmation before the mayor of the city of Washington, that he will faithfully and impartially perform the duties herein before required of him.
 
-Act of March 2, 1799, ch. 22.
-
-And be it further enacted, That all penalties and forfeitures incurred by force of this act shall be sued for, recovered, distributed, and accounted for in the manner prescribed, by the act, intituled “An act to regulate the collection of duties on imports and tonnage,” passed the second day of March, one thousand seven hundred and ninety-nine, and may be mitigated or remitted in the manner prescribed by the act, intituled Act of March 3, 1797, ch. 13. Act of Feb. 11, 1800, ch. 6.“An act to provide for mitigating or remitting the forfeitures, penalties and disabilities, accruing in certain cases therein mentioned,” passed the third of March, one thousand seven hundred and ninety-seven, and made perpetual by an act passed the eleventh of February one thousand eight hundred.
-
-Act of March 3, 1797, ch. 13.
-
-Act of Feb. 11, 1800, ch. 6.
-
-Drawbacks not to be affected by this act.
-
-And be it further enacted, That the time during which the act to which this act is a supplement, shall continue in force, shall not be computed as making part of the term of twelve calendar months during which goods, wares or merchandise, imported into the United States, must be re-exported in order to be entitled to a drawback of the duties paid on the importation thereof.
-
-Approved, January 9, 1808.
+Approved, January 12, 1809.
