@@ -1,21 +1,13 @@
 ## An Act
 
-for the Belief of Hannibal Faulk and Eliza S. Collier, (formerly Widow Scriber,) and the Heirs and Legal Representatives of Benjamin Scriber, deceased.
+for the Relief of the Inhabitants of the Parish of Ascension, State of Louisiana.
 
-August 18, 1856.
+March 3, 1857.
 
-ThatH. Faulk and others, heirs of Benj. Scriber, confirmed in their title to certain laud in La. Hannibal Faulk and Eliza S. Collier, (formerly widow Scriber,) and Abraham H. Scriber, Mary Ann Scriber, and William J. C. Scriber, heirs at law of Benjamin Scriber, deceased, according to their respective interests, be, and they are hereby, confirmed in their title to a certain tract of land, lying within the Baron de Bastrop grant, in the State of Louisiana, being a remainder of twenty-two hundred and fifty arpens of a tract of three thousand arpens, reported on by the register and receiver of the land-office at Monroe, Louisiana, under date of July thirtieth, eighteen hundred and fifty-two, and numbered in said report as number one, of the first class; and being, also, that portion of said tract of land which was rejected by the said register and receiver, but recommended to the discretion and liberality ofConfirmation, how, to operate.1854, ch. 68.Vol. x. p. 299. the Government. The confirmation hereby made, together with the confirmation under the act of Congress, approved June twenty-nine, eighteen hundred and fifty-four, shall be construed to confirm the title to the entire tract of land containing three thousand arpens, claimed by the said parties before the said register and receiver, and more particularly described in the deed from John McBride to Abraham Scriber, dated the fifteenth June, eighteen hundred and eighteen, a copy of which accompanies the said report of the thirtieth July, eighteen hundred and fifty-two.
+That all that certain tract or Land claim in Louisiana confirmed to the Parish of Ascension.parcel of land situate on the west side of the Mississippi, in the parish of Ascension, containing four arpents one toise and five feet in front, and forty arpents in depth, as claimed by Isadora Blanchard, for the parish church of the parish of Ascension, under number three hundred and ninety-one, and reported favorably on by the old board of commissioners for the eastern district of New Orleans Territory, and as represented in the survey of a portion of township eleven south, in ranges fourteen and fifteen east, in the surveys of the United States, southeastern district of Louisiana, west of the Mississippi, be and the same is hereby confirmed to the inhabitants of the parish of Ascension, to and for the uses and purposes for which the same has been heretofore held and used: Provided also, Act to operate only as a relinquishmentThat this act shall be only considered a relinquishment on the part of the United States, and not to interfere with the rights of others.
 
-H. Faulk and others, heirs of Benj. Scriber, confirmed in their title to certain laud in La.
+Land claim in Louisiana confirmed to the Parish of Ascension.
 
-Confirmation, how, to operate.
+Act to operate only as a relinquishment
 
-1854, ch. 68.
-
-Vol. x. p. 299.
-
-And be it further enacted, ThatPatent, how issued. the Commissioner of the General Land-Office, upon the receipt of a plat and survey of the said tract of land, executed by the proper officer, shall cause a patent to be issued ther for: Provided, however, That such patent shall only operate as a relinquishment of title on the part of the United States, and shall not affect the right of any third person, whether entitled to a preemption under the laws of the United States, or having other valid claim to any part of said land.
-
-Patent, how issued.
-
-Approved, August 18, 1856.
+Approved, March 3, 1857.
