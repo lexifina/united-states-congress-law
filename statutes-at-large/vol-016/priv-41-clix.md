@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of J. Allen Porter.
+granting a Pension to Rachel W. Huston.
 
-June 23, 1870.
+March 3, 1871.
 
-That there be paid to J. AllenPayment to J. Allen Porter. Porter, sole heir of the late William L. Porter, lieutenant fifth United States cavalry, the pay of an assistant adjutant-general of volunteers, from November ten, eighteen hundred and sixty-four, the date of his muster-out as first lieutenant fifty-sixth Ohio volunteers, to May one, eighteen hundred and sixty-five, the date of his appointment as captain and assistant adjutant-general of volunteers; he having been on duty at head-quarters Department of the Cumberland during such interval in that capacity.
+That the Secretary of the InteriorPension to Rachel W. Huston. be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of Rachel W. Huston, widow of Chancy F. Huston, late a corporal in company “G,” sixty-first Pennsylvania volunteers, from and after the passage of this act.
 
-Payment to J. Allen Porter.
+Pension to Rachel W. Huston.
 
-Approved, June 23, 1870.
+Approved, March 3, 1871.
