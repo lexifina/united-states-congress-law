@@ -1,25 +1,27 @@
 ## An Act
 
-supplementary to an act intituled “An act authorizing a loan for the use of the City of Washington, in the District of Columbia; and for other purposes therein mentioned.”
+in addition to an act intituled “An act for the more general promulgation of the Laws of the United States.”
 
-April 18, 1798.
+March 2, 1799.
 
-Ante, p. 461.
+Act of March 3, 1795, ch. 50.
 
-[Obsolete.]
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,Laws, &c. to be published in one or more newspapers in each state. That the Secretary of State shall, as soon as conveniently may be, after he shall receive any order, resolution or law passed by Congress, cause the same to be published at least in one of the public newspapers printed within each state; and whenever in any state, the aforesaid publication shall be found not sufficiently extensive for the promulgation thereof, the Secretary of State shall cause such orders, resolutions and laws to be published in a greater number of newspapers printed within such state, not exceeding three in any state.
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,President may cause $100,000 to be loaned to the commissioners of the city of Washington. That the President of the United States be, and he hereby is authorized, to cause to be loaned to the commissioners appointed under the act, intituled “An act for establishing the temporary and permanent seat of the government of the United States,” the sum of one hundred thousand dollars, fifty thousand of which shall be advanced in the present year, and theAnte, p. 130. remaining fifty thousand shall be advanced in the year one thousand seven hundred and ninety-nine, at an interest of six per cent, per annum, to be computed upon each instalment, from the time it shall be advanced; which sum of one hundred thousand dollars is declared to be in full of the monies which the said commissioners are now authorized to borrow, under the direction of the President of the United States, by virtue of the act, intituled “An act authorizing a loan for the use of the city of Washington, in the district of Columbia; and for other purposes therein mentioned.”
+Laws, &c. to be published in one or more newspapers in each state.
 
-President may cause $100,000 to be loaned to the commissioners of the city of Washington.
+Additional copies of the laws of each session to be printed and distributed.
 
-Ante, p. 130.
+And be it further enacted, That in addition to the number of copies of the laws now required to be printed, at the end of every session of Congress, there shall be printed, under the direction of the Secretary of State, five thousand copies; one copy whereof he shall cause to be delivered to each of the judges of the courts of the United States; one copy to the clerks of the said courts respectively, for the use of the said courts; and one copy to each of the district attornies and marshals of the United States:—the rest to be furnished according to the rule for apportioning representatives to the several states, and sent to the Executives thereof, to be by them distributed according to the FIFTH CONGRESS. Sess. III. Ch. 31. 1799.725usage of the states, respectively, as to their own laws, or according to such laws of the states, respectively, as may be provided for the purpose.
 
-Be it further enacted, That the sum herein authorizedHow the loan is to be reimbursed. to be borrowed shall be reimbursed by instalments of one fifth part of said loan, and the interest thereon, commencing in the year one thousand eight hundred and five, and continuing, annually thereafter, till the whole shall be repaid; and all the lots in the city of Washington, now vested in the said commissioners, or in trustees, in any manner, for the use of the United States, and now remaining unsold, excepting those set apart for public purposes, shall be, and are hereby declared and made chargeable with the repayment of the sums which shall be advanced, in pursuance of this act, and the interest accruing thereon, and shall be disposed of in the manner, and under the regulations prescribed by the act herein last mentioned.
+And be it further enacted, That the Secretary of State shallConstitution and amendments to be printed. cause a copy of the constitution of the United States, and of the amendments which have been made thereto, to be added to each copy of the laws of the present session of Congress, which is to be printed.
 
-How the loan is to be reimbursed.
+Constitution and amendments to be printed.
 
-And be it further enacted, That the sum of fifty thousandAppropriation. dollars for the present year, and of fifty thousand dollars for the next succeeding year, be, and hereby are appropriated for the purposes aforesaid, out of any money in the treasury of the United States, not otherwise appropriated.
+And be it further enacted, That so much of the second sectionPart of former act repealed. of the act, intituled “An act to provide for the safe keeping of the acts, records and seal of the United States,” as relates to the publishing1789, ch. 14. the laws, orders, resolutions and votes passed by Congress, in the public newspapers, be, and the same is hereby repealed.
 
-Appropriation.
+Part of former act repealed.
 
-Approved, April 18, 1798.
+1789, ch. 14.
+
+Approved, March 2, 1799.
