@@ -1,15 +1,11 @@
 ## An Act
 
-for the relief of the heirs of Guiseppe Franzoni, and the heirs of Francis Jaraella.
+for the relief of D. P. Madison.
 
-Feb. 9, 1836.
+Oct. 14, 1837.
 
-That the Secretary of the Treasury pay, out of Allowance to Virginia Franzoni as administratrix, &c.any money in the treasury not otherwise appropriated, the sum of four hundred dollars, to Virginia Franzoni, as administratrix of Guiseppe Franzoni, as an allowance to close a contract with him to return his family to Italy, their native country.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,, That the President ofAllowed to publish in foreign countries, the debates of the convention, &c. the United States be, and he is hereby, authorized and requested to cause to be executed, a grant and re-conveyance to Mrs. D. P. Madison, her executors, administrators, and assigns, of the right to publish in foreign countries, for her own benefit, the manuscript debates of the Convention which formed the Constitution of this Government, as well as the nett avails of any such publication which may have been ordered by her: Provided, however, That she shall not be allowed to withdraw from the possession of the Government either of the copies of said debates which accompanied her conveyance.
 
-Allowance to Virginia Franzoni as administratrix, &c.
+Allowed to publish in foreign countries, the debates of the convention, &c.
 
-And be it further enacted, That the Secretary of the TreasuryPayment for services of F. Jardella. pay, out of any money in the treasury not otherwise appropriated, the sum of one thousand and fifty dollars, to Virginia Franzoni, as guardian of the children and heirs of Francis Jardella, being the amount due said Jardella for services on the Capitol, in executing the ornamental fine carving, and superintending the same, in addition to what he received in his life-time.
-
-Payment for services of F. Jardella.
-
-Approved, February 9, 1836.
+Approved, October 14, 1837.
