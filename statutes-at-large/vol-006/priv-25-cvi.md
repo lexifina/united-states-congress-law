@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Motes Van Campen.
+for the relief of James Moore.
 
-June 12, 1838.
+March 3, 1839.
 
-That the proper accounting officers of the treasury do settle the account of Moses Van Campen, and allow him fiveFive years’ full pay of a lieutenant to be allowed. years’ full pay as a lieutenant of infantry in the Pennsylvania line on continental establishment; and that the said five years’ full pay be paid out of any money in the treasury not otherwise appropriated.
+That James Moore, of the county of Bibb, in the May surrender land certificate, and receive another therefor.state of Alabama, be, and he hereby is, authorized to surrender the certificate which issued to him from the land office at Tuscaloosa, in the said state, on the tenth day of July, eighteen hundred and thirty-two, for the south-west quarter of the south-west quarter of section three, in township number twenty-three, of range twelve east, in the said district, which was purchased and paid for by him through mistake; and, upon the surrender of said certificate, or, if a patent shall have issued for the said tract of laud, upon the surrender of his patent, and filing his relinquishment in said land office, the said James Moore shall be entitled to a certificate from the register and receiver of said land office for the amount which was so paid by mistake; which shall be received in payment for any other tract of land in said land district which may be subject to private entry.
 
-Five years’ full pay of a lieutenant to be allowed.
+May surrender land certificate, and receive another therefor.
 
-Approved, June 12, 1838.
+Approved, March 3, 1839.
