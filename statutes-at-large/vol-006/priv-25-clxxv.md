@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Joseph R. Folsom and the owners and crew of the schooner Galaxy, of Bucksport, in the state of Maine.
+for the relief of Jeremiah Kimball.
 
-March 3, 1839.
+March 3, 1843.
 
-That the collector of the customs for the districtAllowance to a fishing schooner lost at sea. of Penobscot, in the state of Maine, is hereby authorized and directed to pay to Joseph R. Folsom, the owners, master, and crew of the fishing 778 TWENTY-FIFTH CONGRESS. Sess. III. Ch. 176, 177, 178. 1839. schooner Galaxy, of Bucksport, to be distributed according to law, the same said vessel would have been entitled to receive as a bounty, or drawback, if she had been actually at sea during the whole time required by law to be entitled to said bounty, she having been lost before she had accomplished her full term required by law.
+That the Secretary of War is hereby directed to restore the name of Jeremiah Kimball, of Watertown, in the state ofTo be restored to pension roll. New York, to the roll of invalid pensioners, and to pay him, during his natural life, a pension of five dollars and thirty-three and a third cents per month; commencing on the second day of August, in the year eighteen hundred and thirty-nine.
 
-Allowance to a fishing schooner lost at sea.
+To be restored to pension roll.
 
-Approved, March 3, 1839.
+Approved, March 3, 1843.
