@@ -1,11 +1,11 @@
 ## An Act
 
-to regulate the Salary of the Consul at Tien Tsin, China.
+to provide for the Payment for certain Property taken by the Government for the Extension of the military Reservation at Camp Mohave, in the Territory of Arizona.
 
-May 17, 1872.
+Feb. 19, 1873.
 
-Salary of consul at Tien Tsin, China, established.That the salary of the United States consul at Tien Tsin, China, shall, from and after the passage of tills act, be thirty-five hundred dollars; and the laws regulating the duties of salaried consuls shall govern said consul.
+Appropriation to pay for property taken to extend the military reservation at Camp Mohave.
 
-Salary of consul at Tien Tsin, China, established.
+That the sum of fourteen thousand two hundred and nineteen dollars is hereby appropriated, out of any money in the treasury not otherwise appropriated, to be paid under the direction of the Secretary of War, to the claimants for private property taken by the government in the extension of the military reservation at Camp Mohave, in the Territory of Arizona, under general orders number seventy-four, adjutant-general’s office, November second, eighteen hundred and sixty-nine, said sum being the total amount awarded by a board of military officers convened by proper authority at said camp in September, eighteen hundred and seventy, as per their report duly approved by the War Department.
 
-Approved, May 17, 1872.
+Approved, February 19, 1873.
