@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to Ann Kelly, Widow of Bernard Kelly.
+granting a Pension to Benjamin C. Stone.
 
-July 13, 1868.
+March 3, 1869.
 
-That the Secretary of the InteriorPension to Ann Kelly. is hereby authorized and directed to place the name of Ann Kelly, widow of Bernard Kelly, late a private in company I, thirteenth New York heavy artillery volunteers, on the pension roll, at the rate of eight dollars per month, to commence on the thirteenth day of May, eighteen hundred and sixty-four, and to continue during her widowhood.
+Pension to Benjamin C. Stone.
 
-Pension to Ann Kelly.
+That the Secretary of the Interior be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of Benjamin C. Stone, late a private in company I, ninth regiment Vermont infantry volunteers, and to pay him a pension, to commence on the twenty-seventh day of June, eighteen hundred and sixty-five.
 
-Approved, July 13, 1868.
+Approved, March 3, 1869.
