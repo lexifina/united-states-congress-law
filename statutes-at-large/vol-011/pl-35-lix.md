@@ -1,23 +1,15 @@
 ## An Act
 
-to amend the “Act to incorporate the Columbia Institution for the Instruction of the Deaf and Dumb and the Blind,” approved February sixteenth, eighteen hundred and fifty-seven.
+to protect the Land Fund for School Purposes in Sarpy County, Nebraska Territory.
 
-May 29, 1858.
+Feb. 26, 1859.
 
-1857, ch. 46.
+Preamble.
 
-Ante, p. 161.
+Superintendent of schools for Sarpy county, Nebraska territory, may select public lands in lieu of lands preempted and reserved.
 
-That, in addition to the provision$3,000 a year, for five years, allowed for salaries and incidental expenses. made in the above-recited act for the maintenance and tuition of pupils in the said institution, the sum of three thousand dollars per annum, payable quarterly, shall be allowed, for five years, for the payment of salaries and incidental expenses of said institution, and that three thousand dollars be, 294THIRTY-FIFTH CONGRESS. Sess. I. Ch. 59, 81. 1858. and is hereby, appropriated for the present fiscal year, payable out of any moneys in the treasury not otherwise appropriated.
+Proviso.
 
-$3,000 a year, for five years, allowed for salaries and incidental expenses.
+That the superintendent of common schools of the county of Sarpy, in which said land is, shall be, and [he] hereby is, authorized to select six hundred and forty acres of any unoccupied public lands in said county in subdivisions of not less than one quarter section, in lieu of the aforesaid section thirty-six: Provided, That as soon as such selection shall be made it shall be the duty of such superintendent to file a notice thereof, with a description of the land selected, in the office of the register of the land-office in the Omaha district, who shall thereupon withdraw such land so selected from the list of lands subject to preemption, or public or private sale in said land district, and shall report the fact to the United States Commissioner of Public Lands, and the land so selected shall, after such filing with the register, belong to the school fund of said county in all respects the same as other school lands; and the fraction of said section thirty-six remaining after satisfying the terms of said treaty, and after said preemptions as mentioned in the foregoing preamble, shall be subject to preemption, public sale, or private entry, the same as other public lands.
 
-And be it further enacted, That the deaf and dumb and the blindDeaf and dumb and blind children of persons in U. S. military and naval service entitled to instruction. children of all persons in the military and naval service of the United States, while such persons are actually in such service, shall be entitled to instruction in said institution, on the same terms as deaf and dumb and blind children belonging to the District of Columbia.
-
-Deaf and dumb and blind children of persons in U. S. military and naval service entitled to instruction.
-
-And be it further enacted, That all receipts and disbursementsReceipts, &c. to be reported to Secretary of Interior. under this act shall be reported to the Secretary of the Interior, as required in the sixth section of the act to which this is an amendment.
-
-Receipts, &c. to be reported to Secretary of Interior.
-
-Approved, May 29, 1858.
+Approved, February 26, 1859.
