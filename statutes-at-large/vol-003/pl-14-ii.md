@@ -1,31 +1,13 @@
-## An Act
+## Resolution
 
-making additional appropriations to defray the expenses of the army and militia, during the late war with Great Britain.
+to employ John Trumbull, to compose and execute certain paintings.
 
-Dec. 21, 1815.
+February 6, 1817.
 
-That for defraying the expenses of the military establishment, and those incurred by calling out the militia, during the late war with Great Britain, in addition to the 251FOURTEENTH CONGRESS. Sess. I. Ch. 3, 7. 1815.252 sums heretofore appropriated by law, to those objects, the following sums be, and they are hereby appropriated, viz.:
+Resolved by the Senate and House of Representatives of the United Four paintings to be placed in the capitol. States of America, in Congress assembled,
 
-For the quarter master’s department, nine hundred and fifty thousand Specific appropriations. dollars.
+Four paintings to be placed in the capitol.
 
-Specific appropriations.
+That the President of the United States be, and he is hereby, authorized to employ John Trumbull, of Connecticut, to compose and execute four paintings commemorative of the most important events of the American Revolution, to be placed, when finished, in the capitol of the United States.
 
-For the pay of the army and militia, five million six hundred and seventeen thousand dollars.
-
-For the subsistence of the army and militia, two millions three hundred and ten thousand three hundred and seventy-two dollars.
-
-For forage, sixty thousand dollars.
-
-For clothing, one hundred and eight thousand dollars.
-
-For bounties and premiums, four hundred thousand dollars.
-
-For the medical and hospital department, one hundred thousand dollars.
-
-For fortifications, two hundred thousand dollars.
-
-For the ordnance department, one hundred and forty thousand dollars.
-
-And be it further enacted, That the several appropriations herein before made, shall be paid out of any money in the treasury not otherwise appropriated.
-
-Approved, December 21, 1815.
+Approved, February 6, 1817.
