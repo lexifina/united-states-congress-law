@@ -1,19 +1,27 @@
-# Statutes at Large Vol. 1, Item 231
+## An Act
 
-Resolved by the Senate and House of Representatives of theJune 9, 1794.[Obsolete.] United States of America in Congress assembled,
+making appropriations for the support of the military establishment for the year one thousand seven hundred and ninety five; and for the expenses of the Militia lately called into the service of the United States.
 
-June 9, 1794.
+Dec. 31, 1794.
 
 [Obsolete.]
 
-That the Secretary forRelating to invalid pensioners. the department of War be, and he is hereby directed to make out an exact list, of the names of each person, returned to him as invalid pensioners, by the judges of the circuit courts of the United States, (signing themselves as commissioners,) under the act of Congress, passed the twenty-third of March, one thousand seven hundred and ninety-two, intituled “An act to provide for the settlement of claims of widows and orphans,1792, ch. 11. barred by the limitations heretofore established, and to regulate the claims to invalid pensions,” and return to the judge of each district, one copy of such list, stating particularly the district from which each person was returned, and that all are by Congress directed not to be entered on the pension list. And the said secretary is further directed to return to each district judge, a list of the names of all such persons, as have been returned as invalid pensioners by the district judges, under the act of Congress, passed the twenty-eighth of February, one thousand seven hundred and ninety-three, intituled “An act to regulate claims to1792, ch. 11. invalid pensions;” distinguishing those who have been placed on the pension list; and those who have not been placed on the same, by reason of their testimony being incomplete, stating, particularly, the legal requisite or requisites, wanting in the evidence of each; and naming such of them, whose evidence of leaving service is not lodged in his office. And the judges of the several district courts, upon receipt of the above described lists and statements, from the Secretary for the1794, ch. 57. department of War, are hereby directed forthwith to publish the same, in one or more of the newspapers published in their respective districts, adding to such publication, the time when the act regulating the claims to invalid pensions expires.
+Specific appropriations for militia on expedition to western counties of Pennsylvania.
 
-Relating to invalid pensioners.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That there be appropriated for the pay, subsistence, forage and other expenses attending the militia in their late expedition to the western counties of Pennsylvania, a sum not exceeding one million, one hundred and twenty-two thousand, five hundred and sixty-nine dollars and one cent; that is to say:—For the pay, subsistence and forage of the general staff, eighteen thousand six hundred and eighty-one dollars and thirty-four cents:—For the pay, subsistence and forage of the militia of New Jersey, eighty-eight thousand, seven hundred and eighteen dollars, and twenty-five cents:—For the pay, subsistence and forage of the militia of Pennsylvania, two hundred and ten thousand, eight hundred and seventy-five dollars and thirty cents :—For the pay, subsistence and forage of the THIRD CONGRESS. Sess. II. Ch. 8. 1795.405militia of Maryland, fifty-eight thousand six hundred and sixty dollarsSpecific appropriations, &c. and ninety-one cents:—For the pay, subsistence and forage of the militia of Virginia, one hundred and seventy-five thousand and seven dollars and five cents:—For the pay and subsistence of artificers and drivers of ordnance, two thousand seven hundred and thirty-four dollars:—For the pay and subsistence of the cavalry of Virginia, twenty-two thousand three hundred and ninety-seven dollars and sixteen cents:—For clothing, eighty-three thousand one hundred and forty dollars:—For camp equipage, twenty-eight thousand seven hundred and seventeen dollars:—For hospital stores, two thousand seven hundred and seventy dollars:—For military stores, thirty-four thousand one hundred dollars:—For the quartermaster’s and paymaster’s departments, three hundred and sixty-three thousand six hundred dollars:—For forage for the cavalry, thirty-three thousand one hundred and sixty-eight dollars.
 
-1792, ch. 11.
+Specific appropriations, &c.
 
-1792, ch. 11.
+And be it further enacted, That a sum not exceeding fivefor military establishment for 1795. hundred thousand dollars, be appropriated towards defraying the expense of the military establishment, for the year one thousand seven hundred and ninety-five.
 
-1794, ch. 57.
+for military establishment for 1795.
 
-Approved, June 9, 1794.
+And be it further enacted, That the several sums of moneyOut of what funds payable. aforesaid, shall be paid and discharged out of the funds following, to wit:—First, the balance which may remain unexpended, of the sum of six hundred thousand dollars, reserved by the act making provision for1790, ch. 34. the debt of the United States, after satisfying the appropriations made in the present session, for the support of government:—Secondly, the surplus of revenue and income beyond the appropriations heretofore charged thereupon, to the end of the year one thousand seven hundred and ninety-five.wit:—First, the balance which may remain unexpended, of the sum of six hundred thousand dollars, reserved by the act making provision for1790, ch. 34. the debt of the United States, after satisfying the appropriations made in the present session, for the support of government:—Secondly, the surplus of revenue and income beyond the appropriations heretofore charged thereupon, to the end of the year one thousand seven hundred and ninety-five.
+
+Out of what funds payable.
+
+1790, ch. 34.
+
+1790, ch. 34.
+
+Approved, December 31, 1794.
