@@ -1,13 +1,27 @@
 ## An Act
 
-to allow the benefit of drawback on merchandise transported, by land conveyance from Newport to Boston, and from Boston to Newport, in like manner as if the same were transported coastwise.
+supplementary in the act, entituled “An act concerning the commercial intercourse between the United States and Great Britain and France and their dependencies, and for other purposes.”(a)(a) Act of March 1, 1809, chap. 24; act of May 30, 1809, chap. 1; act of June 28, 1809, chap. 9; act of May 1, 1810, chap. 39.
 
-April 25, 1810.
+March 2, 1811.
 
-All goods imported into Boston and Newport which shall be conveyed by Rhode Island bridge and Taunton, or exported by the same routes from Boston, shall be entitled to the benefit of a drawback upon exportation to a foreign port.
+[Repealed.]
 
-That all goods, wares and merchandise, duly imported into either of the ports of Boston and Newport, which shall be transported by land conveyance from the port of Newport, by the way of Rhode Island bridge and Taunton, to Boston; or from Boston, by the same route, to Newport, and which being imported into Newport, shall be exported from Boston: or which being imported into Boston shall be exported from Newport, shall be entitled to the benefit of a drawback of the duties upon exportation, to any foreign port or place, under the same provisions, regulations, restrictions and limitations, as if the said goods, wares and merchandise were transported coastwise from one to another of the said districts; and on the proviso that all the provisions, regulations, limitations and restrictions existing in the case of goods, wares and merchandise, transported by any of the routes mentioned in the seventy-ninth section of the act, Act of March 2, 1799, ch. 22.entituled “An act to regulate the collection of duties on imports and tonnage,” passed the second of March, one thousand seven hundred and ninety-nine, shall be duly observed.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,Act of April 14, 1814, ch. 56.Vessels leaving England before 2d February, not liable to seizure owned wholly by citizens of the U. States. That no vessel owned wholly by a citizen or citizens of the United States, which shall have departed from a British port prior to the second day of February, one thousand eight hundred and eleven, and no merchandise, owned wholly by a citizen or citizens of the United States, imported in such vessel, shall be liable to seizure or forfeiture, on account of any infraction or presumed infraction of the provisions of the act to which this act is a supplement.
 
-Act of March 2, 1799, ch. 22.
+Act of April 14, 1814, ch. 56.
 
-Approved, April 25, 1810.
+Vessels leaving England before 2d February, not liable to seizure owned wholly by citizens of the U. States.
+
+And be it further enacted, That in case Great Britain shall so1810, ch. 39.Great Britain revoking its decrees, &c. &c. the fact to be declared by proclamation, &c. revoke or modify her edicts, as that they shall cease to violate the neutral commerce of the United States, the President of the United States shall declare the fact by proclamation; and such proclamation shall be admitted as evidence, and no other evidence shall be admitted of such revocation or modification in any suit or prosecution which may be instituted under the fourth section of the act to which this act is a supplement. And the restrictions imposed or which may be imposed by virtue of the said act, shall, from the date of such proclamation, cease and be discontinued.
+
+1810, ch. 39.
+
+Great Britain revoking its decrees, &c. &c. the fact to be declared by proclamation, &c.
+
+And be it further enacted, That until the proclamation aforesaidCertain sections of a former law to be in force.Act of March 1, 1809, ch. 24. shall have been issued, the several provisions of the third, fourth, fifth, sixth, seventh, eighth, ninth, tenth and eighteenth sections of the act, entituled “An act to interdict the commercial intercourse between the United States and Great Britain and France and their dependencies, and for other purposes,” shall have full force and be immediately carried into effect against Great Britain, her colonies and dependencies: Provided however, that any vessel or merchandise which may in pursuance thereof be seized, prior to the fact being ascertained, whether Great Britain shall, on or before the second day of February, one thousand eight hundred and eleven, have revoked or modified her edicts in the manner above mentioned, shall nevertheless be restored on application of the parties, on652 ELEVENTH CONGRESS. Sess. III. Ch. 30. 1811. their giving bond with approved sureties to the United States, in a sum equal to the value thereof, to abide the decision of the proper court of the United States thereon; and any such bond shall be considered as satisfied if Great Britain shall, on or before the second day of February, one thousand eight hundred and eleven, have revoked or modified her edicts in the manner above mentioned: Provided also, that nothing herein contained shall be construed to affect any ships or vessels or the cargoes of ships or vessels wholly owned by a citizen or citizens of the United States, which had cleared out for the Cape of Good Hope, or for any port beyond the same, prior to the tenth day of November, one thousand eight hundred and ten.
+
+Certain sections of a former law to be in force.
+
+Act of March 1, 1809, ch. 24.
+
+Approved, March 2, 1811.
