@@ -1,11 +1,13 @@
-## An Act
+## Resolution
 
-making a further appropriation for carrying into effect the treaty of amity, commerce and navigation, between his Britannic Majesty and the United States of America.
+expressive of the sense of Congress of the gallant conduct of Captain Stephen Decatur, the officers and crew of the United States ketch Intrepid, in attacking, in the harbor of Tripoli, and destroying a Tripolitan frigate of forty-four guns.
 
-Nov. 24, 1804.
+Nov. 27, 1804.
 
-Appropriation for carrying into effect the seventh article of the treaty between England and the United States.
+Resolved by the Senate and House of Representatives of the United A sword to be presented to Captain Stephen Decatur. States of America in Congress assembled,
 
-That a sum not exceeding seventy thousand dollars, be, and the same hereby is appropriated, to be paid under the direction of the President of the United States out of any monies in the treasury, not otherwise appropriated, for the purpose of carrying into effect the seventh article of the treaty of amity, commerce and navigation between his Britannic Majesty and the United States of America.
+A sword to be presented to Captain Stephen Decatur.
 
-Approved, November 24, 1804.
+That the President of the United States be requested to present, in the name of Congress, to Captain Stephen Decatur, a sword, and to each of the officers and crew of the United States ketch Intrepid, two months pay, as a testimony of the high sense entertained by Congress of the gallantry, good conduct and services of Captain Decatur, the officers and crew of the said ketch, in attacking, in the harbor of Tripoli, and destroying a Tripolitan frigate of forty-four guns.
+
+Approved, November 27, 1804.
