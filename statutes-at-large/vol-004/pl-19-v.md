@@ -1,15 +1,13 @@
-## Resolution
+## An Act
 
-directing surveys and estimates for dry docks.
+concerning the selection of certain lands heretofore granted by compact, to the state of Missouri, for seminaries of learning.
 
-May 22, 1826.
+Jan. 24, 1827.
 
-Resolved by the Senate and House of Representatives of the United States of America, in Congress assembled,
+[Obsolete.]
 
-President of the United States to cause an examination, &c., to be made, for
+Certain lands to be selected for seminaries of learning.
 
-That the President of the United States cause an examination and accurate survey to be made by a skilful engineer, of a site for a dry dock, at the navy yard at Ports- 196 NINETEENTH CONGRESS. Sess. I. Res. 5. 1826. a site for a dry dock at certain navy yards.mouth, New Hampshire; Charlestown, Massachusetts; Brooklyn, New York; and Gosport, Virginia; and that such engineer be required to state the dimensions necessary for such docks, the advantages of each of the above-named places for such establishment, the objections that apply to either, with a detailed estimate of the expense of a suitable site, and of constructing a dock at each of said places; and that the President be requested to communicate the same to Congress in the first week of the next session.
+That it shall be the duty of the President of the United States, as soon as may be, to cause to be selected, from any of the public lands of the United States in Missouri, the sale of which is authorized by law, and in quantities not less than a section, according to the divisional lines of the public surveys, the several townships of land heretofore secured by compact to the state of Missouri, for the purposes of a seminary or seminaries of learning in that state, and to cause one descriptive list of such selections to be filed with the governor of Missouri, in the office of the secretary of that state; and another like list to be filed in the general land office of the United States; and the lands so selected shall, immediately thereupon, vest in the state of Missouri, according to, and in satisfaction of, the above-mentioned compact with the United States.
 
-a site for a dry dock at certain navy yards.
-
-Approved, May 22, 1826.
+Approved, January 24, 1827.
