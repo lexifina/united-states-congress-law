@@ -1,17 +1,19 @@
 ## An Act
 
-respecting the enrolling and licensing of Steamboats.
+to continue in force, for a limited time, the first section of the act entitled “An act further to protect the commerce and seamen of the United States against the Barbary powers.”
 
-March 12, 1812.
+Feb. 27, 1813.
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, Steamboats belonging to aliens, to be enrolled and licensed. That from and after the passing of this act, a steamboat employed, or intended to be employed only in a river or bay of the United States, owned wholly or in part by an alien, resident within the United States, may, and shall be enrolled and licensed, as if the same belonged to a citizen of the United States, according to, and subject to all the conditions, limitations and provisions Act of Feb. 18, 1793, ch. 8.contained in the act, entituled “An act for enrolling and licensing ships or vessels to be employed in the coasting trade and fisheries, and for regulating the same,” except that, in such case, no oath or affirmation shall be required that the said boat belongs to a citizen or citizens of the United States.
+[Obsolete.]
 
-Steamboats belonging to aliens, to be enrolled and licensed.
+March 26, 1804, ch. 46.
 
-Act of Feb. 18, 1793, ch. 8.
+First section of the act continued in force.
 
-Owners of such boats to give bonds, &c.
+That so much of the act passed on the twenty-fifth day of March, one thousand eight hundred and four, entitled “An act further to protect the commerce and seamen of the United States against the Barbary powers,” as is contained in the first section of the said act, and which was continued in force for the time therein mentioned, by an act, entitled “An act to continue in force for a further time the first section of the act, entitled An act further to1812, ch. 18. protect the commerce and seamen of the United States against the Barbary powers,” passed on the thirty-first day of January, one thousand eight hundred and twelve, be, and the same is hereby continued in force until the first day of April, one thousand eight hundred and fourteen, and thence to the end of the next ensuing session of Congress: Provided however,Proviso. that the additional duty laid by said section shall be collected on all such goods, wares, and merchandise, liable to pay the same, as shall have been imported previous to the end of that session of Congress.
 
-And be it further enacted, That the owner or owners of such steamboat, upon application for enrolment or license, shall give bond to the collector of the district, to and for the use of the United States, in the penalty of one thousand dollars, with sufficient surety, conditioned, that the said boat shall not be employed in other waters than the rivers and bays of the United States.
+1812, ch. 18.
 
-Approved, March 12, 1812.
+Proviso.
+
+Approved, February 27, 1813.
