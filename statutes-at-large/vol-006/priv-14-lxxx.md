@@ -1,11 +1,15 @@
 ## An Act
 
-authorizing the payment of a sum of money to John T. Courtnay and Samuel Harrison, or their legal representatives.
+for the relief of Journonville de Villiers.
 
-April 26, 1816.
+March 3, 1817.
 
-$375 to be paid them.
+That the additional accountant of the war departmentClaim for a fence used as fuel, to be settled. be, and he is hereby authorized and directed to audit and settle the claim of Journonville de Villiers, for a fence, used as fuel by the troops of the United States, by ascertaining, or causing to be ascertained, the value thereof, in such manner and upon such terms as may be equitable and just.
 
-That the Secretary of the Treasury be, and he is hereby authorized and required to pay to John T. Courtnay and Samuel Harrison, citizens of Virginia, or if either or both of them be dead, then to their legal representatives, the sum of three hundred and seventy-five dollars, to be equally divided between them; which sum is paid them in consequence of their exertions in saving from being destroyed by fire, the gun-boat schooner Asp, belonging to the United States, when she was set on fire and left burning by the enemy, after having been taken by them, in an action in the month of July, one thousand eight hundred and thirteen, in the river Potomac.
+Claim for a fence used as fuel, to be settled.
 
-Approved, April 26, 1816.
+Appropriation.
+
+And be it further enacted, That the value thereof, when so ascertained, shall be paid to the said Journonville de Villiers, or his representatives, out of any money in the treasury not otherwise appropriated.
+
+Approved, March 3, 1817.
