@@ -1,13 +1,15 @@
 ## An Act
 
-to continue in force to the end of the next session, certain acts, and parts of acts, of limited duration.
+to amend the several acts for laying duties on Spirits distilled within the United States, and on Stills.
 
-July 5, 1797.
+Jan. 29, 1798.
 
 [Obsolete.]
 
-Certain laws declared in force till the end of next session.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,Owners of stills to elect as to the time they will pay duties. That from and after the passing of this act, it shall be lawful for all owners of stills within the United States, which shall have been duly entered according to law, to make their election, at any time of the year, both as to the rate ofRepealed April 6, 1802. duty which they may choose to pay for the employment of their said stills, whether for a year, or for such other shorter period, as may be allowed by law; and also, as to the time of commencing such employment.
 
-That all laws of the United States, and parts of laws now in force, and which, by the terms of their limitation, will expire with the end of this session of Congress, shall be, and hereby are continued in force, until the end of the next session.
+Owners of stills to elect as to the time they will pay duties.
 
-Approved, July 5, 1797.
+Repealed April 6, 1802.
+
+Approved, January 29, 1798.
