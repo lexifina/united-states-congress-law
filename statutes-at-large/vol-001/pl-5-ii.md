@@ -1,35 +1,21 @@
 ## An Act
 
-prohibiting, for a limited time, the Exportation of Arms and Ammunition, and for encouraging the Importation thereof.
+making certain partial appropriations for the year one thousand seven hundred and ninety-eight.
 
-June 14, 1797.
+Jan. 15, 1798.
 
-[Expired.]
+[Obsolete.]
 
-Exportation of cannon, &c. unlawful until March 3, 1798.
+Appropriations relative to the War Department.
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That it shall not be lawful to export from the United States any cannon, muskets, pistols, bayonets, swords, cutlasses, musket-balls, lead, bombs, grenadoes, gunpowder, sulphur or saltpetre, but the exportation of all the aforesaid articles is hereby prohibited, until to the end of the next session of Congress, and no longer.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That the sum of one hundred thousand dollars shall be, and the same hereby is appropriated towards defraying the expenses during the year one thousand seven hundred and ninety-eight, of the quartermaster’s, and Indian departments, of the defensive protection of the frontiers, of bounties; and of the contingent charges of the war department; and a like sum towards defraying the expenses, during the said year, of the subsistence of the officers, non-commissioned officers, and privates of the army of the United States.
 
-Vessels.
+For awards in favour of British subjects under seventh article of the treaty of amity, &c.
 
-And be it further enacted, That any of the aforesaid articles, excepting such of them as may constitute a part of the equipment of 520FIFTH CONGRESS. Sess. I. Ch. 3. 1797.521any vessel, which during the continuance of this prohibition shall beVessels exporting the same to be forfeited. found on board of any vessel in any river, port, bay or harbour within the territory of the United States, put on board with an intent to be exported from the United States, shall be forfeited, and in case the value thereof shall amount to one hundred dollars, the vessel on board of which the same shall be seized, together with her tackle, apparel and furniture, shall also be forfeited. Provided nevertheless, that nothing in this actProhibition not to extend to removal of such articles from one part of the United States to another. shall be construed to prohibit the removal or transportation of any of the articles aforesaid from one port to another port within the United States, in any vessel having a license as a coasting vessel, the master, agent or owner of which shall have given bond, with one or more sufficient sureties, to the collector of the district from which such vessel is about to depart, in a sum double the value of such vessel and of such of the said articles as may be laden on board her, that the said articles shall be re-landed and delivered in some port of the United States. Or to prevent the exportation of any of the above articles on public account, under the direction of the President of the United States.
+And be it further enacted, That the sum of fifty-two thousand dollars be, and the same hereby is appropriated for paying and discharging such awards as have been, or may be made, pursuant to the seventh article of the Treaty of Amity, Commerce, and Navigation between the United States and Great Britain, in favour of British subjects, whose property has been captured within the jurisdiction of the United States, or by vessels armed or fitted out therein.
 
-Vessels exporting the same to be forfeited.
+And be it further enacted, That the aforesaid sums shall beHow to be paid. paid and discharged out of any monies in the treasury of the United States, not otherwise appropriated.
 
-Prohibition not to extend to removal of such articles from one part of the United States to another.
+How to be paid.
 
-And be it further enacted, That if any of the articles aforesaidMaster of vessel shall be liable to indictment for violating this act. shall, contrary to the prohibitions of this act, be exported from the United States, the vessel in which the same shall have been exported, together with her tackle, apparel and furniture, shall be forfeited, and the captain or master of such vessel, knowingly offending in the premises, shall be liable to indictment, and upon conviction shall forfeit and pay a sum not exceeding one thousand dollars; which shall be distributed in like manner as is herein after provided as to other forfeitures incurred under this act.
-
-Master of vessel shall be liable to indictment for violating this act.
-
-And be it further enacted, That it shall be the duty of theDuty of custom house officers herein. custom-house officers, and of all persons employed in the collection of the revenue, to attend to the execution of this law, and all forfeitures and penalties incurred under it and not otherwise directed to be prosecuted and recovered, shall be sued for, prosecuted, adjudged and distributed in like manner as is provided in the act, entitled “An act toAnte, p. 145. provide more effectually for the collection of the duties imposed by law on goods, wares and merchandise imported into the United States, and on the tonnage of ships and vessels.”
-
-Duty of custom house officers herein.
-
-Ante, p. 145.
-
-And be it further enacted, That all brass cannon, musketsSuch articles may be imported free of duty. and firelocks with bayonets suited to the same, pistols, swords, cutlasses, musket-ball, lead, and gunpowder, which shall be imported into the United States from any foreign country, within the term of one year, and all sulphur and saltpetre which shall be so imported within the term of two years from and after the passing of this act, shall be free of duty; any thing in any former law to the contrary notwithstanding.
-
-Such articles may be imported free of duty.
-
-Approved, June 14, 1797.
+Approved, January 15, 1798.
