@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Isaac D. Saunders.
+for the relief of George Waddle.
 
-March 3, 1839.
+March 3, 1843.
 
-That the Secretary of War cause to be issued toA bounty land certificate to be issued. Isaac D. Saunders, as assignee of Edward Bevin, a bounty land certificate for one hundred and sixty acres of land; to be located on some part of the public lands set apart for that purpose.
+That the Secretary of War be directed to placeTo be placed on pension roll. the name of George Waddle, of Kentucky, on the roll of invalid pensioners, and pay him four dollars per month, to commence on the fourth day of March, eighteen hundred and forty.
 
-A bounty land certificate to be issued.
+To be placed on pension roll.
 
-Approved, March 3, 1839.
+Approved, March 3, 1843.
