@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of James Jeffries and Jeremiah M. Smith.
+for the Relief of Lincoln Bates.
 
-June 29, 1854.
+Feb. 13, 1855.
 
-That the Postmaster-General Postmaster-General authorized to release Jeffries and Jeremiah M. Smith from penalty incurred by failure to carry the U.S. mail.be, and he is hereby, authorized in his discretion to cause James Jeffries and Jeremiah M. Smith and their guarantors to be released from the penalty incurred by the failure, on the part of said Jeffries and Smith, to carry the United States mail upon routes six thousand two hundred and sixty-eight, six thousand two hundred and sixty-nine, and six thousand two hundred and seventy-seven, according to the bid offered by them and accepted by the Post-Office Department, and that he also cause to be refunded to the said Jeffries and Smith the amount of any fines paid by them in consequence of any failure on their part to carry the mails upon said routes.
+That the Secretary of the Treasury be directed to pay to Lincoln Bates, out of moneys not otherwise appropriated,Lincoln Bates to be paid $55. the sum of fifty-five dollars, in full of the damages sustained by him as a night watchman in the public stores at New York, in July, one thousand eight hundred and forty-nine, in suppressing a fire therein, being the amount of his account, as now on file in the Treasury Department.
 
-Postmaster-General authorized to release Jeffries and Jeremiah M. Smith from penalty incurred by failure to carry the U.S. mail.
+Lincoln Bates to be paid $55.
 
-Approved, June 29, 1854.
+Approved, February 13, 1855.
