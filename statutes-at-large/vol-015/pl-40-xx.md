@@ -1,19 +1,53 @@
 ## An Act
 
-restoring Lands to Market along the Line of the Pacific Railroads and Branches.
+making Appropriations for the Payment of Invalid and other Pensions of the United States for the Year ending June thirtieth, eighteen hundred and seventy.
 
-March 6, 1868.
+Feb. 2, 1869.
 
-That nothing in the act approved Lands on line of Pacific railroads and branches restored to market 1862, ch. 120.July first, eighteen hundred and sixty-two, entitled “An act to aid in the construction of a railroad and telegraph line from the Missouri river to the Pacific ocean, and to secure to the government the use of the same for postal, military, and other purposes,” and the acts amendatory thereof, Vol. xii. p. 489. 1864, ch. 216. Vol. xiii. p. 356. 1866, ch. 156.shall be held to authorize the withdrawal or exclusion from settlement and entry, under the provisions of the pre-emption or homestead laws, the even-numbered sections along the routes of the several Vol. xiv. p. 79. Vol. xiv. pp.355, 867.roads therein mentioned which have been or may be hereafter located: Provided, That such sections shall be rated at two dollars and fifty cents Price of lands.per acre, and subject only to entry under those laws; and the SecretaryHomestead and pre-emption rights. of the Interior be, and is hereby, authorized and directed to restore to homestead settlement, pre-emption, or entry, according to existing laws, all the even-numbered sections of land belonging to the government, and now withdrawn from market, on both sides of the Pacific railroad and branches, wherever said road and branches have been definitely located.
+That the following sums be, and Pensions appropriation.the same are hereby, appropriated, out of any money in the treasury not otherwise appropriated, for the payment of pensions for the year ending the thirtieth of June, eighteen hundred and seventy:
 
-Lands on line of Pacific railroads and branches restored to market 1862, ch. 120.
+Pensions appropriation.
 
-Vol. xii. p. 489. 1864, ch. 216. Vol. xiii. p. 356. 1866, ch. 156.
+Invalid.
 
-Vol. xiv. p. 79. Vol. xiv. pp.355, 867.
+For invalid pensions under various acts, nine million dollars.
 
-Price of lands.
+Revolutionary, pension agents and expenses of agencies.
 
-Homestead and pre-emption rights.
+1818, ch. 19.
 
-Approved, March 6, 1868.
+1828, ch. 58.
+
+1832, ch. 126.
+
+1836, ch. 362.
+
+1S38, ch. 189.
+
+1843, ch. 102.
+
+1844, ch. 102.
+
+1848, ch. 8, 108, 120.
+
+1853, ch. 41.
+
+1858, ch. 85.
+
+1862, ch. 166.
+
+1864, ch. 247.
+
+1865, ch. 84.
+
+1866, ch. 106.
+
+1868, ch. 264.
+
+For pensions of widows, children, mothers, fathers, brothers, and sisters of soldiers, as provided for by acts of March eighteenth, eighteen hundred and eighteen; May fifteenth, eighteen hundred and twenty-eight; June seventh, eighteen hundred and thirty-two; July fourth, eighteen hundred and thirty-six; July seventh, eighteen hundred and thirty-eight; March third, eighteen hundred and forty-three; June seventeenth, eighteen hundred and forty-four; February second, July twenty-first, and July twenty-ninth, eighteen hundred and forty-eight; February third, eighteen hundred and fifty-three; June third, eighteen hundred and fifty-eight; and July fourteenth, eighteen hundred and sixty-two, with its supplementary acts, and under various special acts, and lor compensation to pension agents and expenses of agencies, ten million dollars.
+
+For navy pensions to invalids, widows, and children, and other relatives of the officers and men of the navy dying in the line of duty, now provided by law, two hundred and fifty thousand dollars.
+
+Navy pensions.
+
+Approved, February 2, 1869.
