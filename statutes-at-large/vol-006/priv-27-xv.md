@@ -1,11 +1,11 @@
 ## An Act
 
-granting a pension to William Band.
+for the relief of Peter Lionberger.
 
-March 19, 1842.
+January 20, 1843.
 
-That the Secretary of War be, and he is hereby, authorized and required to place the name of William Rand, of Deer-field,To be placed on pension list. in the state of New Hampshire, on the list of revolutionary pensioners, and to pay him a pension at the rate of twenty dollars per annum during his natural life, to commence on the fourth day of March, one thousand eight hundred and thirty-one.
+That the Secretary of the Treasury be, and hePayment for a horse lost. hereby is, authorized to pay to Peter Lionberger, out of any money in the treasury not otherwise appropriated, the sum of one hundred dollars, for the value of a horse of the said Peter Lionberger, which died while in the service of the United States in eighteen hundred and thirteen, for want of sufficient forage.
 
-To be placed on pension list.
+Payment for a horse lost.
 
-Approved, March 19, 1842.
+Approved, January 20, 1843.
