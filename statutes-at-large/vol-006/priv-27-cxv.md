@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Benjamin F. Hard.
+for the relief of Jonathan Britton.
 
-August 1, 1842.
+March 3, 1843.
 
-That the Secretary of the Treasury be, and he isPayment to him. hereby, directed to pay Benjamin F. Hard the sum of one thousand three hundred and twenty-nine dollars and fifty cents, out of any money in the treasury not otherwise appropriated.
+That the Secretary of War be directed to placeTo be placed on pension roll. the name of Jonathan Britton, of Otisfield, Cumberland county, and state of Maine, on the pension roll, and pay him a pension, at the rate of eighty dollars per annum, from the fourth day of March, one thousand eight hundred and thirty-one, during his natural life.
 
-Payment to him.
+To be placed on pension roll.
 
-Approved, August 1, 1842.
+Approved, March 3, 1843.
