@@ -1,15 +1,35 @@
 ## An Act
 
-to defray the expenses of the militia when marching to places of rendezvous.
+making appropriations for the public buildings, fur the purchase of a lot of land, and furnishing a supply of water for the use of certain public buildings.
 
-April 20, 1818.
+March 3, 1819.
 
-That the expenses incurred, Act of Feb. 28, 1795, ch.36, vol. i. 424. Expenses incurred by marching militia to places of rendezvous to be adjusted and paid in the same manner as expenses incurred after arrival. Proviso.or to be incurred, by marching the militia of any state or territory of the United States to their places of rendezvous, in pursuance of a requisition of the President of the United States, or which shall have been, or may be, incurred in cases of calls made by the authority of any state or territory, which shall have been, or may be, approved by him, shall be adjusted and paid in like manner as the expenses incurred after their arrival at such places of rendezvous, on the requisition of the President of the United States: Provided, That nothing herein contained shall be considered as authorizing any species of expenditure, previous to arriving at the place of rendezvous, which is not provided by existing laws to be paid for after their arrival at such place of rendezvous.
+[Obsolete.]
 
-Act of Feb. 28, 1795, ch.36, vol. i. 424.
+That there be appropriated Appropriations for finishing the wings of the Capitol.for finishing the wings of the Capitol, in addition to the sums already appropriated, the further sum of fifty-one thousand three hundred and thirty-two dollars.
 
-Expenses incurred by marching militia to places of rendezvous to be adjusted and paid in the same manner as expenses incurred after arrival.
+Appropriations for finishing the wings of the Capitol.
 
-Proviso.
+Centre building.
 
-Approved, April 20, 1818.
+For erecting the centre building of the Capitol, one hundred and thirty-six thousand six hundred and forty-four dollars.
+
+Gates, iron railing, &c.,
+
+For finishing the gates, the iron railing, and the enclosure north of the President’s house, five thousand three hundred and forty-four dollars.
+
+Enlarging offices west of President’s house.
+
+For enlarging the offices west of the President’s house, eight thousand one hundred and thirty-seven dollars.
+
+Purchasing a lot of land, and supplying the executive offices with water.
+
+To be paid out of money in the treasury.
+
+For purchasing a lot of land, and for constructing pipes, for supplying the executive offices and President’s house with water, nine thousand one hundred and twenty-five dollars.
+
+Which said several sums of money, hereby appropriated, shall be paid out of any money in the treasury not otherwise appropriated.
+
+And be it further enacted, That the several sums hereby appropriated, shall be expended under the direction of the President of the United States.
+
+Approved, March 3, 1819.
