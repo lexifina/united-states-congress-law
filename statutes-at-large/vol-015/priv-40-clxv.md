@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to Anna M. Howard.
+for the Relief of Peter McGough, Collector of Internal Revenue and disbursing Agent, Twentieth District, Pennsylvania.
 
-July 13, 1868.
+March 3, 1869.
 
-That the Secretary of the Interior is hereby authorized and directed to place upon the pension rolls,Pension to Anna M. Howard. subject to the provisions and limitations of the pension laws, the name of Anna M. Howard, mother of Geo. W. Howard, late a private in company C, eleventh regiment New Jersey volunteers, and allow and pay her a pension at the rate of eight dollars per month, from the twelfth day of February, eighteen hundred and sixty-four, to continue during her widowhood.
+That the proper accountingCredit to be allowed to Peter McGough. officers of the treasury be, and they are hereby, authorized to allow to Peter McGough, collector and disbursing agent of the twentieth internal revenue district of Pennsylvania, a credit for the sum of four thousand seven hundred and fifty dollars and sixty-four cents, public money deposited in pursuance of law in the Venango National Bank, late a United States designated depository, and lost by the failure of said bank, without fault or neglect of the said collector and disbursing agent.
 
-Pension to Anna M. Howard.
+Credit to be allowed to Peter McGough.
 
-Approved, July 13, 1868.
+Approved, March 3, 1869.
