@@ -1,37 +1,13 @@
-## An Act
+## Resolution
 
-making appropriations for certain arrearages in the naval service for the year one thousand eight hundred and twenty-nine.
+for the distribution of the returns of the fifth census.
 
-Jan. 30, 1830.
+July 3, 1832.
 
-[Obsolete.]
+Resolved by the Senate and House of Representatives of the United States of America, in Congress assembled,
 
-Appropriations for arrearages in naval service, for 1829.
+Distribution of the returns of the fifth census.
 
-That the following sums be, and they are hereby, appropriated, to be paid out of any unappropriated money in the treasury, for certain arrearages in the naval service, for the year one thousand eight hundred and twenty-nine, viz:
+That the Secretary of State be instructed to furnish to each member of the present Congress, and the delegates from the territories, the President and Vice President of the United States, to each five copies: and to the executive of each state and territory, and the presiding officer of each branch of every state or territorial legislature, for the use of the body over which he presides; to the several colleges and incorporated historical societies and athenæums, in the United States, and the academy at West Point, each one copy; for the use of the Departments, State, Treasury, War, and Navy, five copies each; for the use of the Senate, ten copies, and for the use of the House of Representatives, twenty copies of the marshals’ returns of the filth census, and of die revision of the former returns of the population of the United States; and that the residue of the copies thereof be deposited in the library of Congress.
 
-For pay and subsistence of officers, and pay of seamen, other thanPay and subsistence, &c. those at navy yards, shore stations, and in ordinary, one hundred and thirty-six thousand nine hundred and twenty-two dollars and sixty-one cents.
-
-Pay and subsistence, &c.
-
-For repair of vessels in ordinary, and for wear and tear of vessels inRepairs, and wear and tear. commission, eighty-two thousand eight hundred and forty dollars and eighty-eight cents.
-
-Repairs, and wear and tear.
-
-For contingent expenses in the naval service, thirty thousand threeContingent expenses. hundred and ninety-one dollars and sixty-nine cents.
-
-Contingent expenses.
-
-For pay of superintendents, naval constructor, and all the civil establishmentSuperintendents, naval constructors, &c. at the yards and stations, three hundred and ninety-two dollars and seven cents.
-
-Superintendents, naval constructors, &c.
-
-For medicines, surgical instruments, and hospital stores, two thousandMedicines, &c. two hundred and six dollars and fifty cents.
-
-Medicines, &c.
-
-For pay and subsistence of the marine corps, sixteen thousand sevenMarine corps. hundred and fifty-seven dollars and ten cents.
-
-Marine corps.
-
-Approved, January 30, 1830.
+Approved, July 3, 1832.
