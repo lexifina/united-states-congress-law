@@ -1,11 +1,11 @@
 ## An Act
 
-authorizing the Secretary of War to place at the Disposal of the Lyons Monument Association, of Missouri, certain condemned Cannon.
+in Relation to the Embassy from Japan.
 
-April 15, 1871.
+Feb. 2, 1872.
 
-ThatCondemned cannon for the Lyon Monument Association of the State of Missouri. the Secretary of War be, and he is hereby, authorized and directed to place at the disposal of the Lyon Monument Association, of the State of Missouri, twelve condemned cannon, to be used for the purpose of erecting a monument in the city of St. Louis, Missouri, to the memory of the late Brigadier-General Nathaniel Lyon.
+ThatAppropriation for expenses of embassy from Japan. the sum of fifty thousand dollars be, and the same is hereby, appropriated, to be paid out of any money in the treasury not otherwise appropriated, to defray such expenses of the embassy and its suite from Japan, which has arrived in the United States, as the Secretary of State may deem proper, but not to exceed the amount herein appropriated; this sum or so much thereof as may be necessary, to be expended under the direction of the Secretary of State, and on vouchers to be filed in the Treasury Department, and a statement thereof to be reported to Congress by the Secretary of State.
 
-Condemned cannon for the Lyon Monument Association of the State of Missouri.
+Appropriation for expenses of embassy from Japan.
 
-Approved, April 15, 1871.
+Approved, February 2, 1872.
