@@ -1,107 +1,61 @@
 ## An Act
 
-making appropriations for the improvement of certain harbors and rivers.
+making appropriations for the service of the Post Office Department, for the year ending thirtieth June, eighteen hundred and forty-six.
 
-June 11, 1844.
+March 3, 1845.
 
-That the following sums be, and the same are hereby, appropriated, to be paid out of any unappropriated money in the treasury, for the prosecution and completion of the following works, viz:
+Appropriations from revenues of Post Office Department.That the following sums of money be, and the same are hereby appropriated, for the service740TWENTY-EIGHTH CONGRESS. Sess. II. Ch. 45, 46. 1845.of the Post Office Department for the year ending on the thirtieth June, eighteen hundred and forty-six, out of any moneys in the Treasury arising from the revenues of the said department, in conformity to the act of second July, eighteen hundred and thirty-six, viz:
 
-For the improvement of the Ohio river between Pittsburg and the Ohio river. Falls of Louisville, one hundred thousand dollars:
+Appropriations from revenues of Post Office Department.
 
-Ohio river.
+Transportation.For transportation of the mail, three million and fifty thousand dollars;
 
-For the improvement of the Ohio river below the Falls at Louisville, and of the Mississippi, Missouri, and Arkansas rivers, one hundred and eighty thousand dollars:
+Transportation.
 
-For removing obstructions to the navigation in the harbor of St. Louis, Harbor of St. Louis. twenty-five thousand dollars:
+Postmasters.For compensation to postmasters, nine hundred and seventy-five thousand dollars;
 
-Harbor of St. Louis.
+Postmasters.
 
-For the continuation of the breakwater structure at Burlington, Lake Breakwater at Burlington, Vt. Champlain, State of Vermont, ten thousand dollars:
+Letters.For ship, steamboat, and way letters, twelve thousand dollars;
 
-Breakwater at Burlington, Vt.
+Letters.
 
-For the continuation of the breakwater structure at Plattsburg, on Breakwater at Plattsburg, N. York. Lake Champlain, State of New York, ten thousand dollars:
+Wrapping paper.For wrapping paper, sixteen thousand dollars;
 
-Breakwater at Plattsburg, N. York.
+Wrapping paper.
 
-For the continuation of the works at Port Ontario, Lake Ontario, five Port Ontario. thousand dollars:
+Office furniture.For office furniture, (for the offices of postmasters,) four thousand dollars;
 
-Port Ontario.
+Office furniture.
 
-For the continuation of the works at the harbor of Oswego, Lake Oswego harbor. Ontario, State of New York, twenty thousand dollars:
+Advertising.For advertising, thirty thousand dollars;
 
-Oswego harbor.
+Advertising.
 
-For the further removal of obstructions at the mouth of the Genesee Genesee river. river, in the State of New York, ten thousand dollars:
+Mail bags.For mail bags, sixteen thousand dollars;
 
-Genesee river.
+Mail bags.
 
-For the continuation of the work at Oak Orchard Creek, Lake Ontario, Oak Orchard creek. five thousand dollars:
+Blanks.For blanks, twenty-two thousand dollars;
 
-Oak Orchard creek.
+Blanks.
 
-For continuing the improvement at Big Sodus bay, Lake Ontario, Big Sodus bay. five thousand dollars:
+Mail locks.For mail locks, keys, and stamps, six thousand dollars;
 
-Big Sodus bay.
+Mail locks.
 
-For continuation and enlargement of the present harbor at Buffalo, Buffalo harbor. State of New York, forty thousand dollars:
+Depredations, &c.For mail depredations and special agents, thirty thousand dollars: Provided, however, That Pay and allowances to special agents fixed.no greater sum shall be paid to any mail agent of any description than one thousand dollars per annum, and no greater sum for all his travelling and incidental expenses, than at the rate of two dollars for each day he shall be actually employed in the capacity of mail agent;
 
-Buffalo harbor.
+Depredations, &c.
 
-For continuation of the works at Dunkirk, State of New York, five Dunkirk. thousand dollars:
+Pay and allowances to special agents fixed.
 
-Dunkirk.
+Clerks.For clerks for offices, (for the offices of postmasters,) two hundred thousand dollars;
 
-For continuation of the works at the harbor of Erie, on Lake Erie, Erie harbor. forty thousand dollars:
+Clerks.
 
-Erie harbor.
+Miscellaneous.For miscellaneous, fifty-five thousand dollars.
 
-For the continuation of the works at Conneaut harbor, in the State Conneaut harbor.of Ohio, five thousand dollars:
+Miscellaneous.
 
-Conneaut harbor.
-
-For continuing the improvement of the harbor at Ashtabula, Ohio, Ashtabula harbor. five thousand dollars:
-
-Ashtabula harbor.
-
-For the further improvement of Grand River harbor, in the State of Grand River harbor. Ohio, ten thousand dollars:
-
-Grand River harbor.
-
-For continuing the works at the Huron harbor, on Lake Erie, five Huron harbor. thousand dollars:
-
-Huron harbor.
-
-For the continuation of the works at the harbor of Cleveland, Ohio, Cleveland harbor. twenty-five thousand dollars:
-
-Cleveland harbor.
-
-For the preservation of the harbor at Sandusky city, Ohio, and improving Harbor of Sandusky city. the same, fifteen thousand dollars; the same to be expended under the orders of the Secretary of War, and according to such plan of improvement as may be recommended by him:
-
-Harbor of Sandusky city.
-
-For the further improvement of River Raisin harbor, Michigan, River Raisin harbor. twenty thousand dollars:
-
-River Raisin harbor.
-
-For the further improvement of the harbor at St. Joseph, Michigan, Harbor of St. Joseph. twenty thousand dollars:
-
-Harbor of St. Joseph.
-
-For continuing the improvement of the harbor of Michigan city, Harbor of Michigan city. State of Indiana, twenty-five thousand dollars:
-
-Harbor of Michigan city.
-
-For the further improvement of the harbor of Chicago, Illinois, thirty Harbor of Chicago. thousand dollars:
-
-Harbor of Chicago.
-
-For continuing the works at the harbor at Milwaukie, Wisconsin, Harbor of Milwaukie. twenty thousand dollars:
-
-Harbor of Milwaukie.
-
-For the preservation and repair of harbors on the lakes, other than Harbors on the lakes, not enumerated, but authorized by law. those enumerated, the construction of which has been authorized by law, and which have been partially completed, twenty thousand dollars.
-
-Harbors on the lakes, not enumerated, but authorized by law.
-
-Approved, June 11, 1844.
+Approved, March 3, 1845.
