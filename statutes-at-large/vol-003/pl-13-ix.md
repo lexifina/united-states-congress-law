@@ -1,17 +1,17 @@
-## An Act
+## Resolution,
 
-authorizing the President of the United States to cause certain regiments therein mentioned to be enlisted for five years, or during the war.
+expressive of the high sense entertained by Congress of the gallantry and good conduct of Commodore D. T. Patterson, and Major D. Carmick, and of the officers, seamen, and marines under their command, in the defence of New Orleans.
 
-Jan. 28, 1814.
+Resolved by the Senate and House of Representatives of the United States of America, in Congress assembled,
 
-[Obsolete.]
+Commodore D. T. Patterson.
 
-Fourteen regiments of infantry enlisted for one year may be enlisted for the term of five years or the war.
+That Congress entertain a high sense of the valour and good conduct of Commodore D. T. Patterson, of the officers, petty officers and seamen attached to his command, for their prompt and efficient co-operation with General Jackson, in the late gallant and successful defence of the city of New Orleans, when assailed by a powerful British force.
 
-Bounty, pay, and emoluments, in money and land.
+Resolved,
 
-That the President of the United States be, and he hereby is authorized and empowered to cause to be enlisted for the term of five years, or during the war, the fourteen regiments of infantry which are now by law authorized to be enlisted for the term of one year, or such number of them, or of the troops composing the same, as in his opinion will best promote the public service.
+That Congress entertain a high sense of the valour and goodMajor Daniel Carmick. conduct of Major Daniel Carmick, of the officers, non-commissioned officers, and marines, under his command, in the defence of the said city, on the late memorable occasion.
 
-And be it further enacted, That each man enlisted under the authority of this act, shall be allowed the same bounty in money and land as is now by law allowed to men enlisted for five years or during the war, and that the officers, non-commissioned officers, musicians, and privates, shall receive the same pay, clothing, subsistence, and forage, be entitled to the same benefits, be subject to the same rules and regulations, and be placed in every respect on the same footing as the other regular troops of the United States.
+Major Daniel Carmick.
 
-Approved, January 28, 1814.
+Approved, February 22, 1815.
