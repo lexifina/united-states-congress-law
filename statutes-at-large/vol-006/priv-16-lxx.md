@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Amy Wilson.
+authorizing the Secretary of the Navy to place the name of Doctor John P. Briggs on the navy pension list.
 
-May 14, 1836.
+March 3, 1837.
 
-That the Secretary of War pay to Amy Wilson, Payment of amount due on a pension certificate.widow of Valentine Wilson, the sum of eighty-nine dollars and forty-three cents, being the amount due on a pension certificate given in favor of the said Valentine Wilson at the War Office of the United States, on the eighth day of March, one thousand eight hundred and thirty-four, and subsequently to his death, which took place on the fourth day of July, eighteen hundred and thirty-three.
+That the Secretary of the Navy be, and he hereby is, authorized and required to place upon the list of invalid pensionersTo be placed on pension list. of the navy pension fund, at the rate of twenty-five dollars per month, to be paid out of said fund, John P. Briggs, late an acting surgeon on board of the ship Saratoga, who was wounded by a splinter in the action with the British fleet on Lake Champlain, on the eleventh of September, eighteen hundred and fourteen; to commence on the first of October, eighteen hundred and thirty-two.
 
-Payment of amount due on a pension certificate.
+To be placed on pension list.
 
-Approved, May 14, 1836.
+Approved, March 3, 1837.
