@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Lyman N. Cook.
+for the Relief of the Administrator of Thomas Wishart.
 
-April 12, 1854.
+Jan. 18, 1855.
 
-That the name of Lyman Lyman N. Cook placed on pension roll at $22.50 per month, during his natural life.N. Cook be placed on the pension roll of the United States, and that he receive an annual pension of twenty-two dollars and fifty cents per month during his natural life, to be paid to him out of the Treasury of the United States.
+That the Secretary of the Treasury be, and he is hereby, required to pay, out of any money in thePayment to representatives of Thomas Wishart. treasury not otherwise appropriated, to the legal representative or representatives of Thomas Wishart, late a lieutenant in the continental line of the army of the United States in the war of the Revolution, five years’ full pay of a lieutenant of infantry.
 
-Lyman N. Cook placed on pension roll at $22.50 per month, during his natural life.
+Payment to representatives of Thomas Wishart.
 
-Approved, April 12, 1854.
+Approved, January 18, 1855.
