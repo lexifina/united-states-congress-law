@@ -1,15 +1,11 @@
 ## An Act
 
-to increase the Force in the Patent-Office.
+in Relation to Islands in the Great Miami River.
 
-March 29, 1867.
+March 2, 1868.
 
-Additional principal and assistant exam That the commissioner of patents is authorized from time to time to appoint, in the manner already 11provided for by law, such an additional number of principal examiners,iners may be appointed in the patent-office. first assistant examiners, and second assistant examiners, as may be required to transact the current business of the office with dispatch: Provided, That the whole number of such additional examiners shall notProviso. exceed four of each class, and that the total annual expense of the patent office shall not exceed its annual receipts.
+That in the case of such islands Islands in the Great Miami river.in the Great Miami river, in the State of Ohio, as are undisposed of, or any vacant public lands adjacent thereto, which are in the actual and exclusive occupancy of any persons who have made improvements thereon, or of their heirs or assigns, such occupants thereof shall have the preference right to enter the same at two dollars and fifty cents per acre, on making proof of the facts to the satisfaction of the commissioner of the general land office, and paying for the land within twelve months from the passage of this act, and patents shall issue for the tracts so entered as usual in entries of public lands.
 
-Additional principal and assistant exam
+Islands in the Great Miami river.
 
-iners may be appointed in the patent-office.
-
-Proviso.
-
-Approved, March 29, 1867.
+Approved, March 2, 1868.
