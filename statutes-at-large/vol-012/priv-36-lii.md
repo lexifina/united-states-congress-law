@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of George B. Bacon, late acting Purser of the Sloop-of-War Portsmouth.
+for the Relief of Mary Walbach, Widow of the late Brevet Brigadier General John De B. Walbach, of the United States Army.
 
-May 22, 1860.
+February 23, 1861.
 
-That the proper accounting officers of the treasury be, and they are hereby, directed to allow to GeorgeGeorge B. Bacon to be allowed pay of purser, in settlement of his account. B. Bacon, late acting purser of the sloop-of-war Portsmouth, in the settlement of his accounts, out of any money in the treasury not otherwise appropriated, the amount properly payable to a purser of a sloop-of-war, for his services as acting purser as aforesaid, during the period he acted as purser, deducting therefrom the amount paid to said Bacon, for the same period, as commander’s clerk.
+That the Secretary of the Interior be directed to place the name of Mary Walbach, widow of the lateLife-pension to Mary Walbach. Brevet Brigadier General John De B. Walbach, on the pension roll, at the rate of fifty dollars per month, commencing on the tenth day of June, eighteen hundred and fifty-seven, for and during her natural life.
 
-George B. Bacon to be allowed pay of purser, in settlement of his account.
+Life-pension to Mary Walbach.
 
-Approved, May 22, 1860.
+Approved, February 23, 1861.
