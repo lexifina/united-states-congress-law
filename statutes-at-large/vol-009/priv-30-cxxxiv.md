@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Elijah H. Willis.
+for the Relief of Henry D. Garrison.
 
-Aug. 5, 1848.
+March 3, 1849.
 
-Collector of Plymouth, North Carolina, to pay Elijah H. Willis $26 65 for his services as inspector and measurer in the year 1845.
+H. D. Garrison to be paid $800 on account of the claim of Wah-in-gun, under the treaty with the Saginaw band of Chippewas.
 
-That the collector of Plymouth, in the State of North Carolina, is hereby authorized to pay Elijah II, Willis the sum of twenty-six dollars and sixty-five cents for his services as inspector and measurer, in the discharge of the cargo of schooner Carpenter’s Son, in the year eighteen hundred and forty-five; and that the Secretary of the Treasury allow to the collector aforesaid, in his account with the United States, the sum of twenty-six dollars and sixty-five cents aforesaid.
+That the sum of eight hundred dollars be paid to Henry D. Garrison, under the direction of the Secretary of War, out of any money in the treasury not otherwise appropriated, on due and satisfactory proof being furnished that the claim of Wah-in-gun for said sum in schedule B, annexed to the treaty with the Saginaw band of Chippewa Indians, on the four-teenth day of January, eighteen hundred and thirty-seven, has been regularly and legally transferred to him.
 
-Approved, August 5, 1848.
+Approved, March 3, 1849.
