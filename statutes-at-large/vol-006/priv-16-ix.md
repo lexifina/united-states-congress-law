@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Tuffs and Clark.
+for the relief of the legal representatives of William Findlay.
 
-Jan. 27, 1835.
+Feb. 17, 1836.
 
-That the Secretary of the Treasury is hereby Payment for sugars seized by U. S., &c.authorized and directed to pay unto Tuffs and Clark, of New Orleans, out of any money in the treasury not otherwise appropriated, the sum of one thousand and seventy-five dollars and three cents, beinrr the amount of a parcel of sugars seized at New Orleans, and paid into the United States treasury, but afterwards restored by the decision of the United States Supreme Court.
+That the Secretary of the Treasury pay, out of any money in the treasury not otherwise appropriated, to the legalPayment to member of Congress. representatives of William Findlay, two thousand and eight]’ dollars, the balance due the said Findlay as a member of the House of Representatives from the state of Pennsylvania to the fourteenth Congress.
 
-Payment for sugars seized by U. S., &c.
+Payment to member of Congress.
 
-Approved, January 27, 1835.
+Approved, February 17, 1836.
