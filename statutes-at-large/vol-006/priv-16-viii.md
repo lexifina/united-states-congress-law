@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of the heirs of Evan Edwards.
+for the relief of Doctor William Baker, of the District of Columbia.
 
-Jan. 27, 1835.
+Feb. 17, 1836.
 
-That the Secretary of the Treasury be, and he hereby is, A duplicate land warrant to issue to them.authorized to issue a duplicate warrant to the heirs at law of Major Evan Edwards, for four hundred acres of land, in lieu of warrant numbered twelve hundred and five, issued on the ninth of February, eighteen hundred and twenty-seven, and which is alleged to have been lost.
+That there be paid, out of any money in the treasury not otherwise appropriated, the sum of sixty dollars to Dr. WilliamPayment for surgical services. Baker, of the District of Columbia, for surgical services rendered by him to British prisoners of war, left at Washington, in August, in the year one thousand eight hundred and fourteen.
 
-A duplicate land warrant to issue to them.
+Payment for surgical services.
 
-Approved, January 27, 1835.
+Approved, February 17, 1836.
