@@ -1,11 +1,11 @@
 ## An Act
 
-authorizing the discharge of William Hawkins from his imprisonment.
+for the relief of William Mills.
 
-Feb. 20, 1810.
+Feb. 7, 1811.
 
-That the marshal for the district of Maine be, and To be discharged from imprisonment.he is hereby authorized and directed to discharge William Hawkins from his imprisonment, upon an execution issued against him in behalf of the United States: Provided, That the said William Hawkins shall pay and satisfy all the costs that have arisen on the part of the United States in the said prosecution, and shall assign and convey all the estate, real and personal, which he may own, or be entitled to, to some person for the use and benefit of the United States, under the direction of the secretary of the treasury: And provided also, That any estate, real or personal, which the said William Hawkins may hereafter acquire, shall be liable to be taken and sold, in the same manner as if he had never been imprisoned and discharged as aforesaid.
+That William Mills, now imprisoned in the county of Middlesex, and State of Connecticut, shall be and is hereby releasedTo be discharged from imprisonment. and discharged from all claim and demand of the United States, to or upon a certain judgment, before the district court for the district of Connecticut, holden at New Haven, in the month of August, one thousand eight hundred and ten, recovered for the sum of two thousand dollars, with costs, at their suit, on his recognizance for appearance as witness, in the case of a prosecution on behalf of the United States before the circuit court in the same district.
 
 To be discharged from imprisonment.
 
-Approved, February 20, 1810.
+Approved, February 7, 1811.
