@@ -1,13 +1,13 @@
 ## An Act
 
-to authorize the issuing of a Register to the Brig Encarnacion.
+for the Relief of the Owners of the Spanish Brig Restaurador.
 
-May 17, 1848.
+Feb. 1, 1849.
 
-A register to be issued.
+Certain discriminating duties exacted from owners of the Restaurador to be refunded.
 
-That there be issued, under the direction of the Secretary of the Treasury, a register to the brig Encarnacion, formerly a Danish vessel, but now owned by John B. Brown, Jedediah Jewett, and Mark P. Emery, of Portland, in the State of Maine, citizens of the United States, the said vessel having sustained great damage on a voyage from St. Thomas to Portland, and the aforesaid owners having caused the said vessel to be repaired and Proviso as to cost of repairs.refitted for sea at great expense: Provided, It shall be proved to the satisfaction of the Secretary of the Treasury that the cost of the repairs and refitting said vessel in the United States exceeds three fourths of the original cost cf building a vessel of the same tonnage in the United States.
+That the Secretary of the Treasury be, and he is hereby, directed to refund to William Howell and Son, in behalf of the owners of the Spanish brig Restaurador, out of any money in the treasury not otherwise appropriated, the discriminating duty charged by the collector of the port of Baltimore, in January, eighteen hundred and forty, on fifteen hundred barrels of flour shipped to the Havana by that vessel: Provided, ItProviso. shall be proved to his satisfaction that the said flour was actually landed at the port of Montevideo.
 
-Proviso as to cost of repairs.
+Proviso.
 
-Approved, May 17, 1848.
+Approved, February 1, 1849.
