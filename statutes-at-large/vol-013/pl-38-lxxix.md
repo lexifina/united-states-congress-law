@@ -1,59 +1,159 @@
 ## An Act
 
-making a Grant of Lands to the State of Minnesota, to aid in the Construction of the Railroad from Saint Paul to Lake Superior.
+to amend the several Acts heretofore passed to provide for the Enrolling and Calling out the National Forces, and for other Purposes.
 
-May 5, 1864.
+March 3, 1865.
 
-Lands granted to Minnesota for a railroad from Saint Paul to head of Lake Superior.
+Ante, p. 6.
 
-That there be, and there is hereby, granted to the state of Minnesota for the purpose of aiding in the construction of a railroad in said state from the city of Saint Paul to the head of Lake Superior, every alternate section of public land of the United States, not mineral, designated by odd numbers, to the amount of five alternate sections per mile on each side of the said railroad on the line thereof, within the state of Minnesota; but in case it shall appear that the United. States have, when the line or route of said road is definitely fixed, Reserved or preempted lands.sold, appropriated, reserved, or otherwise disposed of any sections, or any part thereof, granted as aforesaid, or that the right of preemption or homestead settlement has attached to the Same, then it shall be the duty of the Secretary of the Interior to select from the lands of the United States nearest to the lines of sections above specified, in alternate sections or parts thereof, so much public land of the United States, not mineral, as shall be equal in amount to such lands as the United States have sold or otherwise appropriated, or to which the rights of preemption or homestead settlement may have attached, as aforesaid; which lands thus selected in lieu of those sold, reserved, or otherwise appropriated or disposed of, or to which the rights of preemption or homestead settlement may have attached, as aforesaid, together with the sections and parts of sections designated as aforesaid, and appropriated as aforesaid, shall be held and disposed of by Land not to be located more than twenty miles from the road.Lands granted, how to be applied.the said state for the use and purpose aforesaid: Provided, That the land to be so selected shall in no case be located farther than twenty miles from the lines of said road: And provided, further, That the lands hereby granted for and on account of said road shall be exclusively applied in the construction of the same, and for no other purpose whatever, and shall be disposed of only as the work progresses through the same, as in this act Not to be applied to certain roads.hereinafter provided: Provided, also, That no part of the land granted by this act shall be applied to aid in the construction of any railroad, or part thereof, for the construction of which any previous grant of land may have Former reservations not within this act.been made by congress: And provided, further, That any and all lands heretofore reserved to the United States by any act of congress, or in any other manner by competent authority, for the purpose of aiding in any object of internal improvement, or for any other purpose whatsoever, be, and the same are hereby, reserved to the United States, from the operations of this act, except so far as it may be found necessary to locate the route of the said road through such reserved lands; in which case the right of way only shall be granted, subject to the approval of the President Minimum price of the lands not granted.of the United States: Provided, further, That the minimum price of the even sections and parts of sections of the public lands of the United States, within the limits of ten miles on each side of the line of said road, shall be two dollars and fifty cents per acre.
+That the measure of allowance Officers’ servants.for pay for an officer’s servant is the pay of a private soldier as fixed by law at the time; that no non-commissioned officer shall be detailed or employed to act as a servant, nor shall any private soldier be so detailed or employed except with his own consent; that for each soldier employed as a servant by any officer there shall be deducted from the monthly pay of such officer the full monthly pay and allowances of the soldier so employed; and that, including any soldier or soldiers so employed, no officer shall be allowed for any greater number of servants than is now provided by law, nor be allowed for any servant not actually and in fact in his employ.
 
-Reserved or preempted lands.
+Officers’ servants.
 
-Land not to be located more than twenty miles from the road.
+And be it further enacted, That non-commissioned officers and Clothing for soldiers in volunteer service.privates in the volunteer service shall receive the same amount of clothing as non-commissioned officers and privates of the same arm of the regular army.
 
-Lands granted, how to be applied.
+Clothing for soldiers in volunteer service.
 
-Not to be applied to certain roads.
+And be it further enacted, That if a soldier, discharged for Bounty due certain soldiers, to whom payable. 1863, ch. 84. Vol. xii. p. 758.wounds received in battle, die before receiving the bounty provided by the act of March third, eighteen hundred and sixty-three, entitled “An act to amend an act to authorize the employment of volunteers, and so forth,” the bounty due shall be paid to the following persons, and in the order following, and to no other person, to wit: first, to the widow of such deceased soldier, if there be one; second, if there be no widow, then to the children of such deceased soldier, share and share alike; third, if such soldier left neither a widow, or child or children, then and in that case such bounty shall be paid to the following persons, provided they be resi dents of the United States, to wit: first, to his father; or if he shall not be living, or has abandoned the support of his family, then to the mother of such soldier; and if there be neither father nor mother as aforesaid, then such bounty shall be paid to the brothers and sisters of the deceased soldier, resident as aforesaid. When act takes effect.
 
-Former reservations not within this act.
+Bounty due certain soldiers, to whom payable.
 
-Minimum price of the lands not granted.
+1863, ch. 84.
 
-And be it further enacted, That whenever said state shall 65cause to be completed twenty consecutive miles of any portion of saidPatents for the granted lands, when and how to issue. railroad, supplied with all necessary drains, culverts, viaducts, crossings, sidings, bridges, turn-outs, watering-places, depots, equipments, furniture, and all other appurtenances of a first-class railroad, patents shall issue conveying the right and title to said lands to said state, on each side of the road, as far as the same is completed, and coterminous with said completed section, not exceeding the amount aforesaid, and patents shall in like manner issue as each twenty miles of said road is completed: Provided, however, That no patents shall issue for any of said lands unless there shall be presented to the Secretary of the Interior a statement, certifiedCertificate of governor of Minnesota. by the governor of the state of Minnesota, that such twenty miles have been completed in the manner required by this act, and setting forth with certainly the points where such twenty miles begin and where the same end.
+Vol. xii. p. 758.
 
-Patents for the granted lands, when and how to issue.
+Persons discharged by reason of wounds, &c., to receive bounty.
 
-Certificate of governor of Minnesota.
+And be it further enacted, That every non-commissioned officer, private, or other person, who has been, or shall hereafter be, discharged from the army of the United States by reason of wounds received in battle, on skirmish, on picket, or in action, or in the line of duty, shall be entitled to receive the same bounty as if he had served out his full term; and all acts and parts of acts inconsistent with this are hereby repealed.
 
-And be it further enacted, That when the said road shall beLands granted, when not to be subject to preemption, &c. definitely located, and a plat thereof filed with the Secretary of the Interior, the lands hereby granted shall not thereafter be subject to settlement, preemption, or private entry adverse to this grant.
+Pay and allowances of persons of color enlisted, &c.
 
-Lands granted, when not to be subject to preemption, &c.
+And be it further enacted, That all persons of color who were enlisted and mustered into the military service of the United States in South Carolina, by and under the direction of Major-General Hunter and Brigadier-General Saxton, in pursuance of the authority from the Secretary of War, dated August twenty-fifth, eighteen hundred and sixty-two, “that the persons so received into service, and their officers, to be entitled to and receive the same pay and rations as are allowed by law to other volunteers in the service;” and in every case where it shall be made to appear to the satisfaction of the Secretary of War that any regiment of colored troops has been mustered into the service of the United States, under any assurance by the President or the Secretary of War, that the non-commissioned officers and privates of such regiment should be paid the same as other troops of the same arm of the service, shall, from the date of their enlistment, receive the same pay and allowances as are allowed by law to other volunteers in the military service; and the Secretary of War shall make all necessary regulations to cause payment to be made in accordance herewith.
 
-And be it further enacted, That the said state, in addition to theRight of way over public lands. grant heretofore mentioned, is hereby authorized to locate the said road over any public lands of the United States, not otherwise appropriated, reserved, or disposed of, and that the right of way over said lands of the United States for the purpose aforesaid is hereby granted to said state to the width of one hundred feet on each side of said road as located.Width.
+Six regiments of volunteer engineers.
 
-Right of way over public lands.
+And be it further enacted, That the President is hereby authorized to enlist or organize, out of troops already in the service, six regiments of volunteer engineers, to be organized in accordance with existing laws, Pay, &c.to have the same pay and allowances of engineer troops of the regular army, and to be subjected to the rules and articles of war.
 
-Width.
+Pay, &c.
 
-And be it further enacted, That the said lands hereby grantedLands to be used only for purposes of roads. when patented to said state, shall be subject to the disposal of said stale for the purposes aforesaid, and for no other; and the said railroad shall be and. remain a public highway for the use of the government of theRoad to be public highway. United States, free from all toll or other charge, for the transportation of any properly or troops of the United States.
+Volunteer engineers.
 
-Lands to be used only for purposes of roads.
+And be it further enacted, That the President is hereby authorized to enlist two additional companies to be added to the regiment of volunteer engineers raised under the provisions of an act approved May 1864, ch. 92. Ante, p. 80.twentieth, eighteen hundred and sixty-four, entitled “An act to organize a regiment of veteran volunteers,” and said regiment shall be considered one of the regiments authorized in the preceding section of this act.
 
-Road to be public highway.
+1864, ch. 92.
 
-And be it further enacted, That if said road is not completedRoad to be completed within eight years, if not, lands to revert. within eight years from the Lime of the passage of this act. as provided herein, no further patents shall be issued for said lands, and no further sale shall be made, and the lands unsold shall revert to the United States.
+Ante, p. 80.
 
-Road to be completed within eight years, if not, lands to revert.
+Reduced regular regiments.
 
-And be it further enacted, That the United States mail shallMails to be carried at such price as congress directs, &c. be transported over said road, under the direction of the Post-Office Department, at such price as congress may by law direct: Provided, That until such price is fixed by law the Postmaster-General shall have the power to determine the same.
+And be it further enacted, That whenever a regiment in the regular army is reduced below the minimum number, no officer shall be appointed in such a regiment beyond those necessary for the command of such reduced number.
 
-Mails to be carried at such price as congress directs, &c.
+Brevet officers in regular army.
 
-And be it further enacted, That any railroad which may hereafterCertain railroads hereafter constructed may connect with this. be constructed from any point on the Bay of Superior, in the state of Wisconsin, shall be permitted to connect with the said railroad, for the construction of which the said lands are hereby granted, at any point which may be selected by the president and directors of said railroad company so permitted to connect their said road, and the said railroad company so permitted to connect shall have the right and privilege to trans-port, or have transported, over the track of said railroad, for the construction of which the said Ends are hereby granted, all or any of its ears, passengers, or freights, and the said railroad company controlling theThis railroad may connect with those. said road, for the construction of which the said lands are hereby granted, shall have the same right and privilege to transport or have transported all or any of its cars, freights, or passengers over the track of the said railroad of the company so permitted to connect, and said transportation shall be paid by the railroad company using, to the railroad company according the same, at the usual rates or charges which may be imposed by the said company upon all other cars, freights, or passengers.
+And be it further enacted, That officers by brevet in the regular army shall receive the same pay and allowance as brevet officers of the same grade or rank in the volunteer service, and no more.
 
-Certain railroads hereafter constructed may connect with this.
+Double rations allowed only to what officers.
 
-This railroad may connect with those.
+1842, ch. 186, § 6.
 
-Approved, May 5, 1864.
+Vol. v. p. 513.
+
+And be it further enacted, That the true construction of the sixth section of the “act respecting the organization of the army, and for other purposes,” approved August twenty-third, eighteen hundred and forty-two, and of all laws relating in any way to the allowance of double rations to officers, authorizes such allowance to the following officers, and to no others whatever: to the general-in-chief commanding the armies of the United States; to each general officer commanding in chief a separate army actually in the field; to each general officer commanding a geographical division embracing one or more military departments; and to each officer commanding a military geographical department; and that any general order or regulation or usage allowing double rations to a chief of staff or any other officer than those above mentioned is illegal and void.
+
+Bounty to widow, &c., of volunteers killed in battle.
+
+And be it further enacted, That the bounty of one hundred dollars, provided by present laws to be paid to the heirs of volunteers killed in battle, shall be extended to the widow if living, or if she be dead to the children of any volunteer who shall have been or may be killed in the service, whether he shall have enlisted for two years or for a less period of time.
+
+And be it further enacted, That in case any officer of the military Officers dismissed may apply for a trial.or naval service who may be hereafter dismissed by authority of the President shall make an application in writing for a trial, setting forth under oath that he has been wrongfully and unjustly dismissed, the President shall, as soon as the necessities of the public service may permit, convene a court-martial to try such officer on the c h arges on which he was dismissed. And if such court-martial shall not award dismissal or When order of dismissal void.death as the punishment of such officer, the order of dismissal shall be void. And if the court-martial aforesaid shall not be convened for the trial of such officer within six month from the presentation of his application for trial, the sentence of dismissal shall be void.
+
+Officers dismissed may apply for a trial.
+
+When order of dismissal void.
+
+And be it further enacted, That where any revised enrollment Revised enrolment.in any congressional or draft district h as been obtained or made prior to any actual drawing of names from the enrollment lists, the quota of such district may be adjusted and apportioned to such revised enrollment in stead of being applied to or based upon the enrollment as it may have stood before the revision.
+
+Revised enrolment.
+
+And be it further enacted, That hereafter all persons mustered Persons mustered into service, where to be credited.in [to] the military or naval service, whether as volunteers, substitutes, representatives, or otherwise, shall be credited to the state and to the ward, township, precinct, or other enrolment sub-district where such persons belong by actual residence, (if such persons have an actual residence within the United States,) and where such persons were or shall be en rolled, (if liable to enrolment;) and it is hereby made the duty of the provost-marshal general to make such rules and give such instructions to Rules and instructions.the several provost-marshals, boards of enrollment, and mustering officers as shall be necessary for the faithful enforcement of the provisions of this section, to the end that fair and just credit shall be given to every section of the country: Provided, That in any call for troops hereafter no county, town, township, ward, precinct, or election district shall have credit except Credits on future calls.for men actually furnished on said call or the preceding call by said county, town, township, ward, precinct, or election district, and mustered into the military or naval service on the quota thereof.
+
+Persons mustered into service, where to be credited.
+
+Rules and instructions.
+
+Credits on future calls.
+
+And be it further enacted, That in computing quotas hereafter, Credits in computing quotas.credit shall be given to the several states, districts, and sub-districts for all meu furnished from them, respectively, and not heretofore credited, during the present rebellion, for any period of service of not less than three months, calculating the number of days for which such service was furnished, and reducing the same to years: Provided, That such credits Proviso. shall not be applied to the call for additional troops made by the Presi dent on the twenty-first day of December, eighteen hundred and sixty-four.
+
+Credits in computing quotas.
+
+Proviso.
+
+And be it further enacted, That persons who have been, or Drafted persons furnishing substitutes, to be exempt, &c.may hereafter be, drafted, under the provisions of the several acts to which this is an amendment, for the term of one year, and who have actually fur n ished, or may actually furnish, acceptable substitutes (not liable to draft) for the term of three years, shall be exempt from military duty during the time for which such substitutes shall not be liable to draft, not exceeding the time for which such substitutes shall have been mustered into the service, anything in the act of February twenty-fourth, 1864, ch. 13. Ante, p. 6.eighteen hundred and sixty-four, to the contrary notwithstanding.
+
+Drafted persons furnishing substitutes, to be exempt, &c.
+
+1864, ch. 13.
+
+Ante, p. 6.
+
+And be it further enacted, That any recruiting agent, substitute Penalty for enlisting insane persons, convicts, minors, &c.broker, or other person who, for pay or profit, shall enlist, or cause to be enlisted, as a volunteer or substitute, any insane person, or convict, or person under indictment for a felony, or who is held to bail to answer for a felony, or person in a condition of intoxication, or a deserter from the military or naval service, or any minor between the ages of sixteen and eighteen years, without the consent of his parents or guardian, or any minor under the age of sixteen years, knowing him, in either case before 490Penalty for depriving soldier of bounty.mentioned, to be such, or who shall defraud or illegally deprive any volunteer or substitute of any portion of the State, local, or United States bounty, to which he may be entitled, shall, upon conviction in any court of competent jurisdiction, be fined not exceeding one thousand dollars, nor less than two hundred dollars, or imprisoned not exceeding two years and not less than three months, or both, in the discretion of the court afore-said.
+
+Penalty for enlisting insane persons, convicts, minors, &c.
+
+Penalty for depriving soldier of bounty.
+
+Penalty for mustering deserters, &c., into service.
+
+And be it further enacted, That any officer who shall muster into the military or naval service of the United States any deserter from said service, or insane person, or person in a condition of intoxication, or any minor between the ages of sixteen and eighteen years, without the consent of his parents or guardian, or any minor under the age of sixteen years, knowing him to be such, shall, upon conviction by any court-martial, be dishonorably dismissed the service of the United States.
+
+Proceedings where improper persons have been furnished as substitutes.
+
+And be it further enacted, That in every case where a substitute is furnished to take the place of an enrolled or drafted num, and it is shown by evidence that shall be satisfactory to the Secretary of War that such substitute was, at the time of his enlistment, known by the party furnishing him to be non compos mentis, or in a condition of intoxication, or under conviction or indictment for any offence of the grade of felony at the common law, or to have been guilty of a previous act of desertion unsatisfied by pardon or punishment, or by reason of any existing infirmity or ailment, physically incapable of performing the ordinary duties of a soldier in actual service in the ranks, or minor between the ages of sixteen and eighteen years, without the consent of his parent or guardian, or aminor under the age of sixteen years, it shall be the duty of the provost-marshal general, on advice of the fact, to report the same to the provost-marshal of the proper district; and if such person so enlisted a n d incapable shall have been, since the passage of this act, mustered into the service as a substitute for a person liable to draft and not actually drafted, the name of the person so liable who furnished such substitute shall be again placed on the list, and he shall be subject to draft there-after as though no such substitute had been furnished by him; and if such substitute so enlisted and incapable as aforesaid shall have been, since the passage of this act, mustered into the service as a substitute for a person actually drafted, then it shall be the duty of the provost-marshal general to direct the provost-marshal of the district immediately to notify the person who furnished such substitute that he is held to service in the place of such substitute, and he shall stand in the same relation and be subject to the same liability as before the furnishing of such substitute.
+
+Substitute deserting, principal to take the place, if, &c.
+
+And be it further enacted, That in case any substitute shall desert from the army, and it shall appear by evidence satisfactory to the Secretary of War that the party furnishing such substitute shall have, in a n y way, directly or indirectly, aided or abetted such desertion, or to have been privy to any intention on the part of such substitute to desert, then such person shall be immediately placed in the army, and shall serve for the period f or which he was liable to draft, such service to commence atthe date of the desertion of the substitute.
+
+Penalty for desertion, &c.
+
+And be it further enacted, That, in addition to the other lawful penalties of the crime of desertion from the military or naval service, all persons w ho have deserted the military or naval service of the United States, who shall not return to said service, or report themselves to a provost-marshal within sixty days after the proclamation hereinafter mentioned, shall be deemed and taken to have voluntarily relinquished Rights as citizens forfeited.and forfeited their rights of citizenship and their rights to become citizens; and such deserters shall be forever incapable of holding any office of trust or profit under the United States, or of exercising any rights of citizens thereof; and all persons who shall hereafter desert the military or naval service, and all persons who, being duly enrolled, shall depart the juris-THIRTY-EIGHTH CONGRESS. Sess. II. Ch. 79, 80. 1865 491diction of the district in which he is enrolled, or go beyond the limits of Leaving the country to avoid draft to incur like penalty. President to proclaim this law.the United States, with intent to avoid any draft into the military or naval service, duly ordered, shall be liable to the penalties of this section. And the President is hereby authorized and required forthwith, on the passage of this act, to issue his proclamation setting forth the provisions of this section, in which proclamation the President is requested to notify all deserters returning withi n sixty days as aforesaid that they shall be pardoned on condition of returning to their regiments and companies or to such other organizations as they may be assigned to, until they shall have served for a period of time equal to their original term of enlistment.
+
+Rights as citizens forfeited.
+
+Leaving the country to avoid draft to incur like penalty.
+
+President to proclaim this law.
+
+And be it further enacted, That the third section of the act Permission to recruit in states in rebellion repealed. 1864, ch. 237, § 3. entitled “An act [further] to regulate and provide for the enrolling and calling out the national forces, and for other purposes,” approved July fourth, eighteen hundred and sixty-four, be, and the same is hereby, repealed.
+
+Permission to recruit in states in rebellion repealed.
+
+1864, ch. 237, § 3.
+
+And be it further enacted, That any person or persons enrolled Ante, p. 379. Enrolled persons may cause recruits to be mustered into service, when, &c.in any sub-district may, after notice of a draft, and before the same shall have taken place, cause to be mustered into the service of the United States such number of recruits, not subject to draft, as they may deem expedient, which recruits shall stand to the credit of the persons thus causing them to be mustered in, and shall be taken as substitutes for such persons, or so many of them as may be drafted, to the extent of the number of such recruits, and in the order designated by the principals, at the time such recruits are thus as aforesaid mustered in.
+
+Ante, p. 379.
+
+Enrolled persons may cause recruits to be mustered into service, when, &c.
+
+And be it further enacted, That section fifteen of the act Penalty for false swearing before board ol enrolment. 1864, ch. 13, § 15. Ante, p. 9.approved February twenty-fourth, eighteen hundred and sixty-four, entitled “An act for enrolling and calling out the national forces, and for other purposes,” be, and the same is hereby, amended by inserting after the words “any civil magistrate,” the words “or any person authorized by law to administer oaths.”
+
+Penalty for false swearing before board ol enrolment.
+
+1864, ch. 13, § 15.
+
+Ante, p. 9.
+
+And be it further enacted, That the Secretary of War is hereby Officer to administer oaths.authorized to detail one or more of the employees of the War Depart-ment for the purpose of administering the oa th required by law i n the settlement of officers’ accounts for clothing, camp, and garrison equipage, quartermaster’s stores, and ordnance, which oath shall be administered without expense to the parties taking them, and shall be as binding upon the persons taking the same, and if falsely taken, shall subject them to the same penalties, as if the same were administered by a magistrate or justice of the peace.
+
+Officer to administer oaths.
+
+And be it further enacted, That acting assistant surgeons, Certain acting assistant surgeons, &c., not liable to draft.contract surgeons, and surgeons and commissioners on the enrolling boards, while in the military service of the United States,, shall hereafter be exempt from all liability to he drafted under the provisions of any act for enrolling and calling out the national forces.
+
+Certain acting assistant surgeons, &c., not liable to draft.
+
+And be it further enacted, That this act shall take effect When act takes effect.from and after its passage: Provided, That nothing herein contained shall operate to postpone the pending draft, or interfere with the quotas assigned therefor.
+
+When act takes effect.
+
+Approved, March 3, 1865.
