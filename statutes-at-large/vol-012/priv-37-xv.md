@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of certain Musicians and Soldiers stationed at Fort Sumter, in South Carolina.
+for the Relief of William B. Snowhook and others.
 
-July 24, 1861.
+January 30, 1863.
 
-That the Secretary of theCertain musicians and soldiers at Fort Sumter to be paid for losses of private property. Treasury be, and he hereby, is directed to pay, out of any money in the Treasury not otherwise appropriated, the sum of eleven hundred and fifty dollars, to remunerate soldiers and members of the band stationed at Fort Sumter, in South Carolina, for losses of private property incurred in the removal from Fort Moultrie to Fort Sumter on the evening of December twenty-six, eighteen hundred and sixty; said sum to be distributed as follows, namely: To the band, four hundred dollars; to company E, first artillery, five hundred dollars; to company H, first artillery, two hundred and fifty dollars; and to be divided among the members of said band and said companies suffering losses, or the heirs of such persons as aforesaid, according to the award of the commanding officers of the several commands.
+Sureties of Charles H. Pine to be credited with $2500 on a judgment against them.
 
-Certain musicians and soldiers at Fort Sumter to be paid for losses of private property.
+That the Solicitor of the Treasury be, and he is hereby, authorized and directed to remit to the said sureties, as a credit upon the amount of said judgment in satisfaction pro tanto, the said sum of twenty-five hundred dollars, upon the payment of the balance of said judgment by the said securities: Provided, however, That nothing herein contained shall in anywise have the effect to release the principal in said bond from his liability thereon.
 
-Approved, July 24, 1861.
+Approved, January 30, 1863.
