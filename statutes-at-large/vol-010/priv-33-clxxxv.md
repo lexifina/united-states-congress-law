@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of William Brown.
+for the Relief of the Heirs of Thomas Park, deceased.
 
-Aug. 1, 1854.
+March 3, 1855.
 
-That the Secretary of the Interior William Brown to be placed on the pension roll at $90 per annum, from May 30, 1844, for his life.be, and he is hereby, instructed to place the name of William Brown, alias Billy Brown, a colored man, now a resident of Portland, in the State of Maine, on the pension roll, and pay to him a pension of ninety-six dollars per annum, commencing on the thirtieth day of May, eighteen hundred and forty-four, and continuing during his natural life.
+That the Secretary of the Payment to representatives of Thomas Park in full.Treasury be, and he is hereby, authorized to pay to the legal representatives of Thomas Park, deceased, out of any money in the treasury not otherwise appropriated, the sum of eight hundred dollars, said sum of eight hundred dollars being the amount and value of certain sails and THIRTY-THIRD CONGRESS. Sess. II. Ch. 186, 187, 188, 189. 1855. 865 rigging sold by the said Thomas Park to Captain Harding, as agent of the United States, during the revolutionary war: Provided, that the said sum shall be received in full of all demands against the government on this account.
 
-William Brown to be placed on the pension roll at $90 per annum, from May 30, 1844, for his life.
+Payment to representatives of Thomas Park in full.
 
-Approved, August 1, 1854.
+Approved, March 3, 1855.
