@@ -1,0 +1,15 @@
+## AN ACT
+
+For the relief of the estate of Edwin Perry Ashcraft.
+
+February 12, 1946
+
+[H. R. 1085]
+
+[Private Law 368]
+
+Edwin Petty Ashcraft, estate.
+
+That the Secretary of the Treasury is authorized and directed to pay, out of any money in the Treasury not otherwise appropriated, to the estate of Edwin Perry Ashcraft, the sum of $5,231.82. The payment of such sum shall be in full settlement of all claims of the said estate against the United States on account of the death of Edwin Perry Ashcraft, who died on March 1, 1944, as the result of personal injuries sustained on February 21, 1944, when he was struck by a United States Army truck while walking at a distance of several feet off a highway in Gore, Oklahoma: Provided, That no part of the amount appropriated in this Act in excess of 10 per centum thereof shall be paid or delivered to or received by any agent or attorney on account of services rendered in connection with this claim, and the same shall be unlawful, any contract to the contrary notwithstanding. Any person violating the provisions of this Act shall be deemed guilty of a misdemeanor and upon conviction thereof shall be fined in any sum not exceeding $1,000.
+
+Approved February 12, 1946.
