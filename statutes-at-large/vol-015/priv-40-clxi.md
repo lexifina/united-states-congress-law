@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Mrs. Mary Gaither, Widow of Wiley Gaither, deceased.
+for the Relief of Lieutenant-Colonel John W. Davidson, of the United States Army.
 
-July 13, 1868.
+March 3, 1869.
 
-That the Secretary of the InteriorPayment of pension to Mary Gaither. is hereby authorized and directed to allow and pay to Mrs. Mary Gaither, widow of Wiley Gaither, late a private in company A, twenty-seventh regiment Kentucky infantry volunteers, her pension as such widow from the twenty-seventh day of March, eighteen hundred and sixty-two, the day of his death, until the thirteenth day of June, eighteen hundred and sixty-six, on which day her present pension commenced.
+Payment to Lieut.-Colonel John W. Davidson, for money stolen.
 
-Payment of pension to Mary Gaither.
+That the Secretary of the Treasury be, and he is hereby, authorized and directed to pay to Lieutenant-Colonel John W. Davidson, of the United States army, out of any money in the treasury not otherwise appropriated, the sum of two hundred and eighteen dollars and twenty-five cents, being the amount of public money stolen from him while in his possession at Los Angelos, California, in August, eighteen hundred and forty-seven.
 
-Approved, July 13, 1868.
+Approved, March 3, 1869.
