@@ -1,13 +1,11 @@
 ## An Act
 
-for the Relief of W. A. Howard.
+granting increase of Pension to Robert S. Dumont.
 
-June 8, 1872.
+March 3, 1873.
 
-That the proper accounting officerPayment to the legal representatives of W. A. Howard. of the treasury is hereby directed to cause to be paid to the legal representative of W. A. Howard, deceased, late of the New York marine artillery and of the thirteenth New York heavy artillery, the full pay and emoluments of a colonel of artillery, from September twenty-first, eighteen hundred and sixty-one, to May twenty-ninth, eighteen hundred and sixty-two: Provided, That all pay and emoluments received by said W. A. HowardProviso. as an officer of the United States during the aforesaid period shall be deducted from the amount authorized by this act.
+That the Secretary of the Interior Pension to Robert S. Dumont.be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of Robert 8. Dumont, late admiral’s secretary, at the rate of twenty-five dollars per month from the passage of this act, the pension certificate now held by said Dumont to be given up, surrendered and cancelled from and after the time this act shall take effect; and that all money expended by virtue of this act shall be paid from the naval pension fund.
 
-Payment to the legal representatives of W. A. Howard.
+Pension to Robert S. Dumont.
 
-Proviso.
-
-Approved, June 8, 1872.
+Approved, March 3, 1873.
