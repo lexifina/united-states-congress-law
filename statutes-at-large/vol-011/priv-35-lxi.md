@@ -1,11 +1,13 @@
 ## An Act
 
-for the Relief of Elijah F. Smith, Gilman H. Perkins, and Charles F. Smith.
+for the Relief of Mary Bainbridge.
 
-June 1, 1858.
+Feb. 26, 1859.
 
-That the Secretary of the $837, penalty of debenture bond, to be refunded to Elijah F. Smith, Gilman H. Perkins, and Charles F. Smith.Treasury he, and hereby is, authorized and required to refund to Elijah F. Smith, Gilman H. Perkins, and Charles F. Smith, or the survivors of them, composing the firm of Smith, Perkins and Company, of Rochester, New York, the sum of eight hundred and thirty-seven dollars, paid by them to the United States on one debenture bond, executed by John B. Glover and Company, dated April second, eighteen hundred and fifty-seven, as penalty over and above the regular duties on the merchandise therein mentioned.
+That the name of Mary Bainbridge, Mary Bainbridge to have pension of $30 a month from June 1, 1857.of Massachusetts, be, and the same is hereby, placed upon the pension list of the United States.
 
-$837, penalty of debenture bond, to be refunded to Elijah F. Smith, Gilman H. Perkins, and Charles F. Smith.
+Mary Bainbridge to have pension of $30 a month from June 1, 1857.
 
-Approved, June 1, 1858.
+And be it farther enacted, That the Secretary of the Interior pay, or cause to be paid, to the said Mary Bainbridge the sum of thirty dollars per month, commencing on the first day of June, eighteen hundred and fifty-seven, and to continue during her natural life.
+
+Approved, February 26, 1859.
