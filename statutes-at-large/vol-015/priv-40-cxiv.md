@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of the Widow and Minor Children of Benjamin B. Naylor, late a Pilot on the Gunboat Patapsco.
+granting a Pension to John A. Parker, a Soldier in the War of eighteen hundred and sixty-one.
 
-June 25, 1868.
+March 1, 1869.
 
-That the Secretary of the InteriorPension to widow and minor children of Benjamin B. Naylor. be, and he is hereby, directed to place the names of the widow and minor children under sixteen years of age of Benjamin B. Naylor, late a pilot on the gunboat Patapsco, on the pension rolls, at the rate allowed by law to pilots in the navy, to commence on the fifteenth day of January, eighteen hundred and sixty-five, the same to be subject to the provisions and limitations of the pension laws, and paid out of the naval pension fund.
+That the Secretary of the InteriorPension to John A. Parker. be, and is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of John A. Parker, late a private in company K, fifth regiment of Kansas cavalry volunteers, who had his left arm shattered in battle so as to render amputation necessary, and that he be paid during his natural life, out of the pension fund, the sum of fifteen dollars per month, to commence on the first day of January, anno Domini one thousand eight hundred and sixty-five.
 
-Pension to widow and minor children of Benjamin B. Naylor.
+Pension to John A. Parker.
 
-Approved, June 25, 1868.
+Approved, March 1, 1869.
