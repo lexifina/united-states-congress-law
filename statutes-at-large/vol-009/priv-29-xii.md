@@ -1,11 +1,13 @@
 ## An Act
 
-for the Relief of David F. Williamson, of Pope County, State of Arkansas.
+for the Relief of Thomas Brownell.
 
-April 27, 1846.
+Feb. 18, 1847.
 
-Entry of section in the name of David F. Williamson confirmed, and a patent to issue.That the entry of the north-west quarter of section number twenty-nine, in township number eight north of range number twenty west, in the name of David F. Williamson, made at the Johnson Court-House land office, in the State of Arkansas, per certificate number six hundred and seventeen of that office, be, and the same is hereby, confirmed, and a patent shall issue thereon as in other cases.
+Thomas Brownell to be placed on the roll of navy pensioners, and to be paid at the rate of $10 per month.
 
-Entry of section in the name of David F. Williamson confirmed, and a patent to issue.
+That the name of Thomas Brownell be placed upon the roll of navy pensioners, and that he be paid ten dollars a month, commencing on the first day of October, eighteen hundred and forty, for disability incurred by him while in the discharge of his duty as master on board the Lawrence, under command of Commodore Perry, in the year eighteen hundred and thirteen; the payment of said pension to be subject to the provisions of the second section of an act passed August sixteenth, eighteen 1841, ch. 8.hundred and forty-one, entitled “An Act for the Payment of Navy Pensions.”
 
-Approved, April 27, 1846.
+1841, ch. 8.
+
+Approved, February 18, 1847.
