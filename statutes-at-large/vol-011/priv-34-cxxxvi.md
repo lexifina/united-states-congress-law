@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Pranas A. Gibbons and Francis X. Kelly.
+for the Relief of Brevet Captain Frederick Steele, United States Army.
 
-August 18, 1856.
+March 3, 1857.
 
-ThatPayment to F. A. Gibbons and F. X. Kelly for building light-houses in California and Oregon. the Secretary of the Treasury be and he hereby is directed, out of any money in the treasury not otherwise appropriated, to pay to Francis A. Gibbons and Francis X. Kelly, the sum of thirty-one thousand one hundred and ninety dollars and fifty-four cents, in full for the balance due them, under their contract with the United States for the building of light-houses in California and Oregon.
+That in the settlement of the Frederick Steele to be allowed a credit in his account.accounts of Brevet Captain Frederick Steele, of the United States army, the proper accounting officers of the treasury allow to his credit the sum of three thousand dollars, the same being the amount of government money of which he was robbed, whilst he was acting assistant quartermaster and commissary, near Stockton, in the State of California, on the fourth of March, eighteen hundred and forty-nine.
 
-Payment to F. A. Gibbons and F. X. Kelly for building light-houses in California and Oregon.
+Frederick Steele to be allowed a credit in his account.
 
-Approved, August 18, 1856.
+Approved, March 3, 1857.
