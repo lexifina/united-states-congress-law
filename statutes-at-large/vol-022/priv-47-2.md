@@ -1,13 +1,15 @@
 ## Joint resolution
 
-for the relief of Isaac R. Hill.December 21, 1881.
+authorizing the payment of a portion of the Virginius indemnity fund to the mother of General W. A. C. Ryan.
 
-December 21, 1881.
+Dec. 16, 1882.
 
 Resolved by the Senate and House of Representatives of the United States of America in Congress assembled,
 
-Isaac R. Hill, payment to.
+Eliza Dunne.
 
-That the Secretary of the Treasury be, and he is hereby authorized and directed to pay out of any money in the Treasury not otherwise appropriated to Isaac R. Hill, the sum of one hundred and fifty dollars, for services as assistant Sergeant at Arms, to the House of Representatives during the month of December eighteen hundred eighty one
+Payment to.
 
-Approved, December 21, 1881.
+That the Secretary of State be, and he is hereby, authorized and directed to pay to Mrs. Eliza Dunne, the mother of General W. A. C. Ryan, the pro rata of the indemnity fund paid by the Government of Spain on account of the murder of the officers and crew of the steamer Virginius, at Santiago de Cuba, November fourth, eighteen hundred and seventy-three.
+
+Approved, December 16, 1882.
