@@ -1,21 +1,27 @@
 ## An Act
 
-extending the time for issuing and locating military land warrants.
+to continue in force for a further time the first section of the act, entituled “An act further to protect the commerce and seamen of the United States against the Barbary powers.”
 
-Dec. 19, 1809.
+Jan. 7, 1811.
 
-[Obsolete.]
+[Expired.]
 
-Act of June 9, 1794, ch. 62.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,Act of March 26, 1804, ch. 46.Act of Feb. 27, 1813, ch. 40.Mediterranean fund continued till 4th March, 1812.Act of March 26, 1804, ch. 46. That so much of the act passed on the twenty-fifth [twenty-sixth] day of March, one thousand eight hundred and four, entituled “An act further to protect the com-614 ELEVENTH CONGRESS. Sess. III. Ch. 4, 7, 9. 1811. 615merce and seamen of the United States against the Barbary powers,” as is contained in the first section of the said act, and which was revivedAct of March 26, 1804, ch. 46. 1810, ch. 5.Act of Jan. 31, 1812, ch. 15.The additional duty laid by the 3d section shall be collected on all goods imported previous to March 4, 1812. and continued in force for the time therein mentioned, by an act, entituled “An act to revive and continue in force for a further time the first section of the act, entituled An act further to protect the commerce and seamen of the United States against the Barbary powers,” passed on the twelfth day of January, one thousand eight hundred and ten, be, and the same is hereby continued in force until the fourth day of March, one thousand eight hundred and twelve: Provided however, That the additional duty laid by the said section, shall be collected on all such goods, wares and merchandise liable to pay the same, as shall have been imported previous to that day.
 
-Act of March 21, 1808, ch. 37.
+Act of March 26, 1804, ch. 46.
 
-Act of July 5, 1813, ch. 7.
+Act of Feb. 27, 1813, ch. 40.
 
-Secretary of War may issue certain military land warrants.
+Mediterranean fund continued till 4th March, 1812.
 
-Where to be located.
+Act of March 26, 1804, ch. 46.
 
-That the Secretary of War be authorized to issue military land warrants to such persons as have or shall, before the first day of March, one thousand eight hundred and thirteen, produce to him satisfactory evidence of the validity of their claims; which warrants, with those heretofore issued and not yet satisfied, shall, and may be located in the names of the holders or proprietors thereof, prior to the first day of October, one thousand eight hundred and thirteen, on any unlocated parts of the fifty quarter townships and the fractional quarter townships, reserved by law for original holders of military land warrants.
+Act of March 26, 1804, ch. 46.
 
-Approved, December 19, 1809.
+1810, ch. 5.
+
+Act of Jan. 31, 1812, ch. 15.
+
+The additional duty laid by the 3d section shall be collected on all goods imported previous to March 4, 1812.
+
+Approved, January 7, 1811.
