@@ -1,11 +1,13 @@
 ## An Act
 
-relating to the Harbor at Buffalo, New York.
+to establish certain Post-routes in the State of Iowa.
 
-April 15, 1871.
+Feb. 2, 1872.
 
-ThatContract for improvement of harbor at Buffalo may be extended by Secretary of War. the Secretary of War be authorized, when in bis judgment he thinks it will be for the interest of the United States, to extend or continue the contract for the improvement of the harbor at Buffalo, made and entered into upon the twentieth day of January, eighteen hundred and sixty-eight.
+Post-routes established in Iowa.
 
-Contract for improvement of harbor at Buffalo may be extended by Secretary of War.
+From Franklin, in Winnesheik County, State of Iowa, to Washington Prairie, in the same county: also,
 
-Approved, April 15, 1871.
+From Waukon, in Allamakee County, State of Iowa, via Rud’s, Dorchester, Wilmington, to Caledonia, in the State of Minnesota.
+
+Approved, February 2, 1872.
