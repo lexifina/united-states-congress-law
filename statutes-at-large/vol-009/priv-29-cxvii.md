@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of William B. Lang.
+for the Relief of George B. Russell and others.
 
-Aug. 8, 1846.
+March 3, 1847.
 
-Wm. B. Lang to be paid $415.22, provided requisite proof be given to Secretary of the Treasury.
+Accounting officers to ascertain and pay George B. Russell and others, the amount of their claims for provisions and clothing furnished the Cherokee Indians.
 
-That the Secretary of the Treasury is hereby authorized to pay to William B. Lang, of Boston, Massachusetts, out of any money in the treasury not otherwise appropriated, the sum of four hundred and fifteen dollars and twenty-two cents: Provided, It shall be proved to his satisfaction that the collector of the customs for the port of Boston has assessed and collected from the said William B. Lang, on the importation of sheetsteel, duties to this amount, greater than the said steel was liable by law to be charged with.
+That the proper accounting officers of the Treasury Department be directed to ascertain, by competent and satisfactory proof, the amount of the claims, respectively, of George B. Russell, George M. Lavender, George E. Mountcarth, John M. Bruce, R. J. Loyless, John Dawson, and S. C. Newman, and that the same be paid to them, or their heirs, out of any money in the treasury not otherwise appropriated; it being for bread, meat, and clothing furnished the Cherokee Indians, to induce them to accept Ridge’s treaty, and under the appointment and authority of Benjamin F. Curry, superintendent of Cherokee removals.
 
-Approved, August 8, 1846.
+Approved, March 3, 1847.
