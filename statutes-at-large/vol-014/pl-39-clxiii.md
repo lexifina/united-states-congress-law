@@ -1,13 +1,11 @@
 ## An Act
 
-for the Relief of the Members of the Thirty-seventh Regiment of Iowa Volunteer Infantry.
+supplemental to “An Act to establish the Treasury Department,” approved the second of September, seventeen hundred and eighty-nine.
 
-July 3, 1866.
+March 2, 1867.
 
-That there shall be paid to theBounty to members of thirty-seventh regiment Iowa volunteer infantry. members of the thirty-seventh regiment of Iowa Volunteer infantry the same bounty provided by law, or which may hereafter be provided by law to soldiers enlisted into the volunteer forces of the United States during the year eighteen hundred and sixty-two; and in case any of the membersIn case of death, &c. of said regiment are dead or may die before the payment of said bounty, the same shall be paid to their representatives in the same order provided by law for the payment of bounty in other cases.
+That the Secretary of theThe Secretary of the Treasury may authorize one of the assistant secretaries to sign warrants to pay money, &c. Treasury shall have power, by an appointment under his hand and official seal, to delegate to one of the assistant secretaries of the treasury, authority to sign in his stead all warrants for the payment of money into the public treasury, and all warrants for the disbursement from the public treasury of money certified by the proper accounting officers of the 440 THIRTY-NINTH CONGRESS. Sess. II. Ch. 163, 164, 165, 166. 1867. treasury to be due upon accounts duly audited and settled by them; and such warrants so signed shall be in all cases of the same validity as if they had been signed by the Secretary of the Treasury himself.
 
-Bounty to members of thirty-seventh regiment Iowa volunteer infantry.
+The Secretary of the Treasury may authorize one of the assistant secretaries to sign warrants to pay money, &c.
 
-In case of death, &c.
-
-Approved, July 3, 1866.
+Approved, March 2, 1867.
