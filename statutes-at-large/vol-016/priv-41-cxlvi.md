@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of James H. Bunce.
+for the Relief of W. B. Carpenter.
 
-June 21, 1870.
+March 3, 1871.
 
-That the Secretary of the InteriorPension to James H. Bunce. be, and he is hereby, authorized and directed to place the name of James H. Bunce, late captain of the United States tow-boat Nick W. Hughes, who lost his left leg in the United States service, on the sixteenth of April, eighteen hundred and sixty-five, upon the pension rolls, at the rate of seventeen dollars per month from the sixteenth of April, eighteen hundred and sixty-five.
+That the proper accountingPayment to W. B. Carpenter. officer of the treasury of the United States pay to W. B. Carpenter the pay and allowances of an assistant surgeon of the army of the United States from January one, eighteen hundred and sixty-two, to May twenty-seven, eighteen hundred and sixty-two.
 
-Pension to James H. Bunce.
+Payment to W. B. Carpenter.
 
-Approved, June 21, 1870.
+Approved, March 3, 1871.
