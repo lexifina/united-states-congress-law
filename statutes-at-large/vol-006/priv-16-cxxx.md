@@ -1,13 +1,11 @@
 ## An Act
 
-for the relief of Thomas Hunter.
+for the relief of the legal representatives of Doctor Absalom Baird, deceased.
 
-May 15, 1820.
+June 23, 1836.
 
-That the proper accounting officers of the treasuryClaim to be settled, and amount paid to S. Johnson. department audit and settle the claim of Thomas Hunter, late a soldier in the nineteenth regiment of United States infantry, for retained bounty, pay, and travelling allowances, due him at the time of his honourable discharge; and to pay the amount due him to Sterling Johnson, his attorney in fact, out of any unappropriated money in the treasury: Provided, That the said Sterling Johnson shall make and deliver,Proviso. to the First Comptroller of the Treasury, a bond, in such sum, and with such surety, as the said Comptroller may direct, to secure the United States against a repayment of the sum which may be allowed and paid as aforesaid.
+That the proper accounting officers of the treasury be, and they are hereby, required to settle the account of DoctorAccount to be settled, and allowance made. Absalom Baird, deceased, as a surgeon in the regiment of artificers of the army of the United States during the revolutionary war, and to allow his legal representatives compensation equal to five years’ full pay of a captain of infantry in the service of the United States, on continental establishment, without interest; which five years’ full pay is the commutation for his half pay for life, to be paid to the legal representatives of the said Absalom Baird out of any money in the treasury not otherwise appropriated.
 
-Claim to be settled, and amount paid to S. Johnson.
+Account to be settled, and allowance made.
 
-Proviso.
-
-Approved, May 15, 1820.
+Approved, June 23, 1836.
