@@ -1,13 +1,19 @@
 ## An Act
 
-in Addition to an Act to refund and remit the Duties on Arms imported by States, approved July ten, eighteen hundred and sixty-one.
+extending the Time for carrying into Effect the Provisions of the Third Section of the Act entitled “An Act relating to Highways in the County of Washington and District of Columbia,” approved May three, eighteen hundred and sixty-two.
 
-April 2, 1862.
+Feb. 21, 1863.
 
-Duties on arms, &c., extension of time for remitting.
+1862, ch. 63, § 3.
 
-That the authority given to the Secretary of the Treasury to refund and remit, the duties and imposts on all arms imported into the United States by or for the account of any State as provided in the act to which this is an addition, shall extend to arms for which orders or contracts were made prior to the first day of January, eighteen hundred and sixty-two: Provided, That said SecretaryProviso. shall have satisfactory proofs exhibited to him that the said arms were actually purchased in a foreign country for account of a State, and that the price paid for the same by the State was only the first cost, and the usual and customary charges attending the purchase and importation of the same, exclusive of duty.
+Ante, p. 383.
 
-Proviso.
+That the period named in theTime extended to three years. third section of the act entitled “An act relating to highways in the county of Washington and District of Columbia,” approved May three, eighteen hundred and sixty-two, requiring that the roads designated in said section shall be surveyed, platted, and recorded within one year from the passage of said act, be extended to three years; and the levy court of said county of Washington is hereby authorized to cause the survey, platting, and recording of such roads, in each year, as it may deem proper and necessary: Provided, That all of said roads be so surveyed, platted, and recorded within the period of three years.
 
-Approved, April 2, 1862.
+Time extended to three years.
+
+And be it further enacted, That the President of the UnitedPresident may fill vacancies in levy court. States be, and he is hereby empowered, by and with the advice and consent of the Senate, to fill any vacancy that may hereafter occur in said levy court; and all acts or parts of acts inconsistent with the above recited act or with this act are hereby repealed.
+
+President may fill vacancies in levy court.
+
+Approved, February 21, 1863.
