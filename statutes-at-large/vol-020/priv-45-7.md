@@ -1,13 +1,19 @@
-## Joint resolution
+## AN ACT
 
-authorizing Rear Admiral William Reynolds, of the United States Navy, to accept certain presents tendered him by Kings of Siam.
+to authorize the issue of certain duplicate registered bonds for the benefit of the Manhattan Savings Institution.
 
-Jan. 26, 1878.
+Dec. 19, 1878
 
-Resolved by the Senate and House of Representatives of the United States of America in Congress assembled,
+Manhattan Savings Institution.
 
-Rear-Admiral Reynolds may accept present.
+That the Secretary of the, Treas-(589) 590 FORTY-FIFTH CONGRESS. Sess. III. Ch. 7,13,14. 1878-79. ury is hereby directed to issue duplicates of the hereinafter described Duplicate bonds.bonds of the United States, alleged to have been stolen from the Manhattan Savings Institution, of New York City, on the twenty-seventh of October, eighteen hundred and seventy-eight, upon evidence clear and Conditions.satisfactory to him being furnished that they have not been assigned, but are still the property of said institution, and upon the condition that a sufficient number of these duplicate bonds be issued to the Treasurer of the United States in trust for the said Manhattan Savings Institution, to be by him held for such time as, in the judgment of the Secretary of the Treasury, will secure the Treasurer of the United States against loss.
 
-That Rear Admiral William Reynolds, of the United States Navy, be, and is hereby, authorized to accept, from His Majesty, the King of Siam, a Chenam box, an enameled vase, and silver medal, not intended to be worn, as tendered to him by the King on the occasion of the visit of the flagship Tennessee to Bangkok during the present year; also, an enameled vase from a younger brother of the King, and a similar vase from the second King, on the same occasion.
+Duplicate bonds.
 
-Approved, January 26, 1878.
+Conditions.
+
+The bonds are described as follows : Registered bonds numbersList of bonds. thirteen thousand four hundred and eighty-six to thirteen thousand four hundred and ninety-five inclusive, for ten thousand dollars each, and numbers one hundred and sixty-five, one hundred and sixty-six, six hundred and forty-three to six hundred and forty-six inclusive, and seven hundred and thirty-seven and seven hundred and thirty-eight, for fifty thousand dollars each, acts of July fourteenth, eighteen hundred and seventy, and January twentieth, eighteen hundred and seventy-one, five per centum interest, amounting to five hundred thousand dollars, standing in the name of “Manhattan Savings Institution, New York.” Registered bonds numbers nine thousand two hundred and seventy-six to nine thousand two hundred and ninety-five inclusive, for ten thousand dollars each, acts of July seventeenth and August fifth, eighteen hundred and sixty-one, amounting to two hundred thousand dollars, standing in the name of “ The Manhattan Savings Institution, New York.” Registered bonds numbers eight thousand seven hundred and forty- four to eight thousand seven hundred and sixty-three inclusive, and numbers eighteen thousand nine hundred and three to eighteen thousand nine hundred and forty-two inclusive, for ten thousand dollar’s each, act of March third, eighteen hundred and sixty-four, ten-forties, amounting to six hundred thousand dollars, standing in the name of “ The Manhattan Savings Institution.” Registered bonds numbers one thousand nine hundred and seventy-one to two thousand inclusive, for ten thousand dollars each, acts July fourteenth, eighteen hundred and seventy, and January twentieth, eighteen hundred and seventy-one, four per centum interest, consols of nineteen hundred and seven, amounting to three hundred thousand dollars, standing in the name of “ Manhattan Savings Institution of New York.”
+
+List of bonds.
+
+Approved, December 19, 1878.
