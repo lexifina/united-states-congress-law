@@ -1,27 +1,15 @@
 ## An Act
 
-to carry into Effect the Convention with Ecuador for the mutual Adjustment of Claims.
+to enlarge the Port of Entry and Delivery for the District of Philadelphia.
 
-March 28, 1864.
+Feb. 20, 1865.
 
-Pay of commissioner under convention with Ecuador.
+That the port of entry and delivery Boundary of the port of entry &c., of Philadelphia. Repealing clause.for the district of Philadelphia shall be bounded on the river Delaware by Frankford Creek, on the north, and Broad Street, on the south.
 
-That, for the purpose of carrying into effect the convention with Ecuador for the mutual adjust-38THIRTY-EIGHTH CONGRESS. Sess. I. Ch. 45. 1864.ment of claims, signed at Quito, on the twenty-fifth day of November, eighteen hundred and sixty-two, the com mission er to be appointed by the President of the United States, by and with the advice and consent of the Senate, shall be allowed a compensation, in full for his services, of three thousand dollars, and ten dollars a day in commutation of travelling expenses for the time actually and necessarily occupied in going from the place of his residence to Guayaquil and returning to his home after the termination of his duties.
+Boundary of the port of entry &c., of Philadelphia.
 
-Pay, if minister resident at Ecuador is appointed Commissioner.
+Repealing clause.
 
-And be it further enacted, That if the President shall elect to appoint the minister resident of the United States in Ecuador to perform the duties of commissioner under the convention aforesaid, said minister shall receive a compensation for his services of fifty per centum of the 1856, ch. 127, § 9.Vol. xi. p. 56.sum hereinbefore mentioned, pursuant to the provisions of the ninth section of the act of August eighteenth, eighteen hundred and fifty-six, “to regulate the diplomatic and consular systems of the United States.”
+And be it further enacted, That all acts or parts of acts conflicting with the provisions of this act be, and the same are hereby, repealed.
 
-1856, ch. 127, § 9.
-
-Vol. xi. p. 56.
-
-And be it further enacted, That the President be, and hereby Contingent expenses and those of umpire.is, authorized to make such provision for the contingent expenses of the commission under the said convention, including the moiety of the United States for the compensation of the umpire, and of the secretary who may be chosen by the commissioners, pursuant to the provisions of the convention, as he shall deem just and proper.
-
-Contingent expenses and those of umpire.
-
-And be it further enacted, That such sums of money as may Appropriation.be necessary to carry out the provisions of this act be, and they are hereby, appropriated out of any money in the treasury not otherwise appropriated.
-
-Appropriation.
-
-Approved, March 28, 1864.
+Approved, February 20, 1865.
