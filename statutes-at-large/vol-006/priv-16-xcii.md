@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of George C. Seaton.
+for the relief of Henry Darling.
 
-March 3, 1835.
+June 14, 1836.
 
-That the Secretary of the Treasury be, and hePayment of arrears of pension is hereby, directed to pay out of any moneys in the treasury not other-wise appropriated, to George C. Seaton, of Washington county, Pennsylvania, the sum of two hundred and eighty-eight dollars, arrears of pension from the fourth of March, one thousand eight hundred and twenty-nine, when his proof was completed, till the fifth of March, one thousand eight hundred and thirty-two, when his case was finally determined at the War Department, and his certificate of pension issued.
+That the Secretary of the Treasury be, and he is hereby, authorized and directed to pay to Henry Darling, of Bucksport,Payment of a moiety of a certain forfeiture. out of any money in the treasury not otherwise appropriated, the sum of two hundred and forty-eight dollars and seventy-five cents, being the moiety of a forfeiture on a license bond recovered from said Darling as a surety of John Phillips, and paid into the treasury of the Uni-ted States.
 
-Payment of arrears of pension
+Payment of a moiety of a certain forfeiture.
 
-Approved, March 3, 1835.
+Approved, June 14, 1836.
