@@ -1,17 +1,23 @@
 ## An Act
 
-respecting the Mint.(a)(a) Sec an act to establish the mint, &c., April 13, 1792, chap. 16, and the note, Vol. i. 246.
+for erecting Lighthouses on New Point Comfort, and on Smith’s Point, in the state of Virginia, and on Faulkner’s Island in Long Island Sound, in the state of Connecticut, and for placing buoys in Naraganset Bay.
 
-April 24, 1800.
+March 3, 1801.
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That a sum 54 SIXTH CONGRESS. Sess. I. Ch. 35, 36. 1800. Appropriation for the purchase of copper.Act of May 8, 1792, ch. 39.equal to the amount of the cents and half cents, which shall have been coined at the mint, and delivered to the treasurer of the United States, subsequent to the third day of March, in the year one thousand seven hundred and ninety-nine, shall be, and the same is hereby appropriated for the purchase of copper for the further coinage of cents and half, cents; and that a sum equal to the amount of cents and half cents, which shall be hereafter coined at the mint, and delivered to the treasurer of the United States in any one year, shall be, and the same is hereby appropriated for the annual purchase of copper for the coinage of cents and half cents, which sums shall be payable out of any monies in the treasury not otherwise appropriated.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, Lighthouses to be erected on New Point Comfort and on Smith’s Point.That as soon as a cession shall be made by the state of Virginia to the United States, of the jurisdiction over the land proper for the purpose, the Secretary of the Treasury be, and he is hereby authorized to provide by contract, to be approved by the President of the United States, for building a lighthouse on New Point Comfort, and another lighthouse on Smith’s Point, both in the state aforesaid, and to furnish the same with all necessary supplies; and also to agree for the salaries or wages of the persons, who may be appointed by the President for the superintendence and care of the same, and that the President be authorized to make the said appointments.
 
-Appropriation for the purchase of copper.
+Lighthouses to be erected on New Point Comfort and on Smith’s Point.
 
-Act of May 8, 1792, ch. 39.
+And be it further enacted, That as soon as a cession shallA lighthouse to be erected on Faulkner’s Island. be made by the state of Connecticut, of the jurisdiction over the land proper for the purpose, the Secretary be, and he is hereby authorized to provide by contract, to be approved by the President of the United States, for building a lighthouse on Faulkner’s Island, in Long Island Sound, in the said state of Connecticut, and to furnish the same with all necessary supplies, and also to agree for the salaries or wages of the person or persons appointed by the President for the superintendence and care of the same, and that the President be authorized to make the said appointments.
 
-Part of bullion deposited, to be retained for the expense of refining.
+A lighthouse to be erected on Faulkner’s Island.
 
-And be it further enacted, That there shall be retained from every deposit in the mint, of gold or silver bullion below the standard of the United States, such sum as shall be equivalent to the expense incurred in refining the same, and an accurate account of such expense on every such deposit shall be kept, and of the sums retained on account of the same, which shall be accounted for by the treasurer of the mint, with the treasury of the United States.
+And be it further enacted, That the Secretary of the TreasuryBuoys to be placed in Naraganset Bay. be, and he is hereby authorized and directed to cause to be placed one buoy on the shoal south of Kinnimicut Point, and one buoy on a ledge called thehalfway rock, in the Naraganset Bay, in the state of Rhode Island.
 
-Approved, April 24, 1800.
+Buoys to be placed in Naraganset Bay.
+
+And be it further enacted, That there be appropriated andAppropriation. paid, out of the monies arising from imports and tonnage, the sum of five thousand dollars for the purpose of erecting the lighthouse as aforesaid on New Point Comfort; the sum of nine thousand dollars for the purpose of erecting the lighthouse as aforesaid on Smith’s Point; and the sum of six thousand dollars for erecting the lighthouse as aforesaid on Faulkner’s Island in Long Island Sound, and the sum of one hundred and fifty dollars for placing two buoys as aforesaid in the Naraganset Bay, in the state of Rhode Island.
+
+Appropriation.
+
+Approved, March 3, 1801.
