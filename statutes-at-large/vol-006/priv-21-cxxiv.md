@@ -1,17 +1,17 @@
 ## An Act
 
-for the relief of John Cooper, William Saunders, and William R. Porter.
+for the relief of Samuel Coburn, of the state of Mississippi.
 
-May 28, 1830.
+March 3, 1831.
 
-That a judgment obtained by the United States against John Cooper, William Saunders, and William R. Porter, in theCertain judgment against them to be held as security for the payment of $964.83 with interest. Circuit Court of the United States for the fifth Circuit and Virginia district, on the fifth day of April, in the year one thousand eight hundred and twenty-four, for the sum of five thousand and thirty dollars and seventy-one cents, with interest from the twentieth day of March, in the year one thousand eight hundred and sixteen, be henceforth held, and taken to have been, and to be, a security only for the payment to 430 TWENTY-FIRST CONGRESS. Sess. I. Ch. 125, 126. 1830. the United States, of the sum of nine hundred and fifty-four dollars and eighty-three cents, with interest thereon from the first day of January, one thousand eight hundred and nineteen, and the costs of said judgment; and, also, as security for all such sums of money as may rightfully, hereafter, be paid at the treasury, in discharge of balances due the fourth regiment of Virginia militia, to pay which the funds were placed in the hands of William Estes, paymaster to that, regiment, and for whose default the judgment aforesaid was rendered against the defendants as his sureties.
+That the Surveyor-General of the public lands south of the state of Tennessee, be, and he is hereby, authorized andSurvey of land claim. required to cause to be surveyed by the proper officer a certain tract of land, claimed by Samuel Coburn, lying on the waters of Chubby’s Fork of the Bayou Pierre, Claiborne county, Mississippi, originally claimed by William Thomas, by virtue of a Spanish warrant or order of survey, granted to said Thomas on the twenty-first of March, one thousand seven hundred and ninety-five; and that a correct return and plat of the same be made to his office, stating how much of said claim has been sold or confirmed by the United States, to Abraham Barnes or any other person.
 
-Certain judgment against them to be held as security for the payment of $964.83 with interest.
+Survey of land claim.
 
-Proceedings on the j udgment
+And be it further enacted, That the said Samuel CoburnLocation of land. is authorized to locate, on any of the public lands within the state of Mississippi, so many acres of the claim above referred to as may be ascertained by said survey and plat to be sold or confirmed to Abraham Barnes or any other person; and that the remainder of the original Spanish grant to Thomas be, and the same is hereby, confirmed to Samuel Coburn: Provided, That such confirmation shall only operate as aProviso. relinquishment of all right and title on the part of the United States to said land.
 
-And be it further enacted, That, whensoever any payment or payments shall hereafter be made by the treasury department which ought to have been made by the said William Estes, out of the money placed in his hands for the payment of balances due the fourth regiment of Virginia militia, of which he was paymaster, that the United States shall and may, from time to time, have writs of scire facias, on the judgment aforesaid, against the defendants, their executors, or administrators, to have execution for the sums so paid, with interest from the times of payment until the whole amount of said judgment shall be levied and paid.
+Location of land.
 
-And be it further enacted, That, whenever demand of payment shall hereafter be made at the treasury department, by any of those who were entitled to be paid out of the funds so held by William Estes, payment of such demand shall be suspended, until notice thereof be given to the defendants, or such of them as may afterwards be proceeded against, and time allowed to investigate the justice of the claim at the said department and not elsewhere.
+Proviso.
 
-Approved, May 28, 1830.
+Approved, March 3, 1831.
