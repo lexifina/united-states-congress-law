@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Grafton Baker.
+for the Relief of William Hankins.
 
-May 3, 1854.
+Jan. 31, 1855.
 
-That the Secretary of the Grafton Bakor to be paid $366,50.Treasury be, and he is hereby, authorized to pay to Grafton Baker the sum of three hundred and sixty-six dollars and fifty cents; which payment shall be in full for services rendered and expenses incurred by said Baker, as bearer of despatches from the Governor of New Mexico to the President of the United States, in the year eighteen hundred and fifty-two.
+That the Secretary of War be, William Hankins to be paid $244.80 in full of a certain contract.and he is hereby, authorized to pay to William Hankins, the sum of two hundred and forty-four dollars and eighty cents; which sum is to be received in full discharge of all claim against the United States growing out of a contract made on the fifteenth of August, one thousand eight hundred and thirty-five, for the delivery of wood at Fort Johnson, in the State of North Carolina.
 
-Grafton Bakor to be paid $366,50.
+William Hankins to be paid $244.80 in full of a certain contract.
 
-Approved, May 3, 1854.
+Approved, January 31, 1855.
