@@ -1,37 +1,13 @@
 ## An Act
 
-making certain partial Appropriations for the year one thousand eight hundred and two.
+for the relief of the sufferers by fire, in the town of Portsmouth.
 
-Feb. 23, 1802.
+Feb. 19, 1803.
 
-[Obsolete.]
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That all persons who, beingSufferers by fire at Portsmouth to have the indulgence further time for discharging their custom-house bonds. indebted to the United States, for duties on merchandise, have given bond therefor, with one or more sureties, payable to the collector of for the district of Portsmouth, and who have suffered a loss of property by the late conflagration at that place, shall be, and they hereby are allowed to take up, or have cancelled, all bonds heretofore given for duties as aforesaid, upon giving to the said collector new bonds, with one or more sureties, to the satisfaction of said collector, for the sums of their former bonds respectively, payable in twelve months from and after the day of payment specified in the bonds to be taken up or cancelled as aforesaid ; and the said collector is hereby authorized and directed, to give up or cancel, all such bonds upon the receipt of others as described in this act ; which last mentioned bonds shall be proceeded with, in all respects, like other bonds which are taken by collectors for Proviso that this act shall not extend to bonds due before the 26th December, 1802. duties due to the United States: Provided however, that nothing in this act contained shall extend to bonds which had fallen due before the twenty-sixth day of December last.
 
-Specific appropriations.
+Sufferers by fire at Portsmouth to have the indulgence further time for discharging their custom-house bonds.
 
-That the sum of sixty thousand dollars be, and the same hereby is appropriated towards defraying the expense of the pay of the army, during the year one thousand eight hundred and two.
+Proviso that this act shall not extend to bonds due before the 26th December, 1802.
 
-And be it further enacted, That the following sums be, and the same hereby are appropriated to the purposes herein recited, respectively, that is to say: for the contingent expenses of the department of the treasury, to make good the deficiency of former appropriations for the same, the sum of sixteen hundred and thirteen dollars, and fifty-seven cents.
-
-For the printing of the public accounts, to make good the deficiency of former appropriations for the same, the sum of fourteen hundred dollars.
-
-Towards the contingent expenses of the department of the treasury, during the year one thousand eight hundred and two, the sum of one thousand dollars.
-
-Towards the contingent expenses of the House of Representatives, during the year one thousand eight hundred and two, the sum of three thousand dollars.
-
-And be it further enacted, That the accounting officers of the treasury department be, and they hereby are authorized, in the settlement of the accounts of the several officers herein after mentioned, to make the following allowances for clerk hire, during the year one thousand eight hundred and one, in addition to the allowances now established by law, that is to say:
-
-To the accountant of the navy department, one thousand nine hundred dollars, and thirty-one cents.
-
-To the purveyor of public supplies, seven hundred dollars.
-
-To the superintendent of stamps, three hundred and seventy-seven dollars, and seventy-eight cents.
-
-To the commissioner of loans of Pennsylvania, one thousand five hundred dollars.
-
-Provided however, That the expense, thus allowed, shall have beenExpenses allowed not to exceed the sums appropriated by law. actually incurred: And provided also, that the whole amount paid to each abovementioned officer, respectively, for his compensation, and that of his clerks and persons employed in his office, for the year aforesaid, shall not exceed the sums heretofore appropriated, by law, to those objects, respectively, during the said year.
-
-Expenses allowed not to exceed the sums appropriated by law.
-
-And be it further enacted, That the aforesaid sums shall be paid and discharged out of any monies in the treasury of the United States, not otherwise appropriated.
-
-Approved, February 23, 1802.
+Approved, February 19, 1803.
