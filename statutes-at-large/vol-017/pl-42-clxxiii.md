@@ -1,23 +1,15 @@
 ## An Act
 
-to amend an Act entitled “An Act to establish and to protect national Cemeteries,” approved February twenty-second, eighteen hundred and sixty-seven.
+to remit the Excise Taxes upon Alcohol used by Universities and Colleges for scientific Purposes.
 
-May 18, 1872.
+Feb. 21, 1873.
 
-1867, ch. 61
+Excise taxes upon alcohol used by scientific institutions and colleges may be remitted.
 
-Vol. xiv. p. 399
+That the Secretary of the Treasury be, and lie is hereby, authorized to grant permits to incorporated or chartered scientific institutions or colleges of learning to withdraw alcohol in specified quantities from bond without payment of the internal-revenue tax on the same, or on the spirits from which the alcohol has been distilled, for the sole and exclusive purpose of preserving specimens of anatomy, physiology, or of natural history belonging to such institutions, or Who to make application and give bond.for use in any chemical laboratory of such institutions: Provided, That application for permits shall be made by the presidents or curators of such institutions, who shall file a bond for double the amount of the tax on the alcohol to be withdrawn, with two good and sufficient sureties, to be approved by the commissioner of internal revenue, and conditioned that the whole quantity of alcohol so withdrawn from bond shall be used for the purposes above specified, and for no other; and that the said presidents and curators shall comply with such other requirements and regulations as the Penalty if the alcohol is used except for the specified purposes.Secretary of the Treasury may prescribe. And if any alcohol so obtained shall be used by any officer, as aforesaid, of such institutions for any purposes other than that above specified, then the said officers or sureties shall pay the tax on the whole amount of alcohol withdrawn from bond, together with a like amount as a penalty in addition thereto.
 
-That the Secretary of War isSuperintendents of national cemeteries to be selected from honorably discharged trustworthy disabled soldiers; hereby authorized to select the superintendents of the national cemeteries from meritorious and trustworthy soldiers, either commissioned officers or enlisted men of the volunteer or regular army, who have been honorably mustered out or discharged from the service of the United States, and who may have been disabled for active field service in the line of duty.
+Who to make application and give bond.
 
-Superintendents of national cemeteries to be selected from honorably discharged trustworthy disabled soldiers;
+Penalty if the alcohol is used except for the specified purposes.
 
-That the superintendents of the national cemeteries shall receivetheir pay, quarters, and fuel. for their compensation from sixty dollars to seventy-five dollars per month, according to the extent and importance of the cemeteries to which they may be respectively assigned, to be determined by the Secretary of War; and they shall also be furnished with quarters and fuel, as now provided at the several cemeteries.
-
-their pay, quarters, and fuel.
-
-That all acts and parts of acts inconsistent with the provisionsRepealing clause. of this act are hereby repealed.
-
-Repealing clause.
-
-Approved, May 18, 1872.
+Approved, February 21, 1873.
