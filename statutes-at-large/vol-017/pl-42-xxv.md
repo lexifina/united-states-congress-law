@@ -1,15 +1,13 @@
 ## An Act
 
-amending an Act to reduce internal Taxes, and for other Purposes, approved July fourteenth, eighteen hundred and seventy.
+to constitute Shreveport, in the State of Louisiana, a Port of Delivery.
 
-April 20, 1871.
+March 1, 1872.
 
-ThatBonded merchandise transported by carriers by rail, may be transferred from car to car when the gauges of connecting railroads differ, under, &c.1870, ch. 255, § 32.Vol. xvi. p. 271. the thirty-second section of said act is hereby amended by adding to the last clause thereof as follows: Provided, That in case of difference in width of gauges of connecting railroads, the goods may be immediately transferred from one car to another under the personal supervision of an inspector, and such rules and regulations as the Secretary of the Treasury may prescribe.
+ThatShreveport made a port of delivery.Deputy-collector, salary, &c. Shreveport, in the State of Louisiana, shall be, and is hereby, constituted a port of delivery, within the collection district of New Orleans; and there shall be appointed a deputy-collector of customs, to reside at said port, who shall receive a salary, to be determined by the Secretary of the Treasury, not exceeding fifteen hundred dollars per annum.
 
-Bonded merchandise transported by carriers by rail, may be transferred from car to car when the gauges of connecting railroads differ, under, &c.
+Shreveport made a port of delivery.
 
-1870, ch. 255, § 32.
+Deputy-collector, salary, &c.
 
-Vol. xvi. p. 271.
-
-Approved, April 20, 1871.
+Approved, March 1, 1872.
