@@ -1,13 +1,11 @@
 ## An Act
 
-to relieve certain Persons therein named from legal and political Disabilities imposed by the fourteenth Amendment of the Constitution of the United States, and for other Purposes.
+for the Relief of Janes, Fowler, Kirtland, and Company.
 
-April 1, 1870.
+Feb. 9, 1871.
 
-(two thirds of each House concurring therein,) That all legal and political disabilities imposed by theLegal, &c. disabilities removed from Henry B. Harnsburger, Nicholas K. Trout, and J. W. Ware, of Virginia.Vol. xv. p. 709. fourteenth amendment of the Constitution of the United States by reason of participation in the late rebellion, be, and they hereby are, removed from the following persons, namely: Henry B. Harnsburger, Rockingham county; Nicholas K. Trout, Augusta county; and J. W. Ware, of Clarke county, in the State of Virginia.
+That the Secretary of thePayment to Janes, Fowler, Kirtland, and Company. Treasury be, and he is hereby, authorized and directed to pay to Janes, Fowler, Kirtland, and Company, of New York, contractors for building the dome of the Capitol at Washington, out of any money in the treasury not otherwise appropriated, the sum of sixty thousand dollars in full satisfaction of all claim for losses or damages arising from the action of the government in stopping, ordering, and directing the construction of said work.
 
-Legal, &c. disabilities removed from Henry B. Harnsburger, Nicholas K. Trout, and J. W. Ware, of Virginia.
+Payment to Janes, Fowler, Kirtland, and Company.
 
-Vol. xv. p. 709.
-
-Approved, April 1, 1870.
+Approved, February 9, 1871.
