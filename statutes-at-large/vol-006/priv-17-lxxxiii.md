@@ -1,19 +1,13 @@
 ## An Act
 
-for the relief of James Brisban and Jonah Lewis.
+for the relief of the legal representative of James M’ Clung, deceased.
 
-May 7, 1822.
+March 3, 1823.
 
-That the Secretary of War cause to be issued to Duplicate of land warrant to be issued.James Brisban, a duplicate of land warrant number thirty-two, originally issued to James Hoyt, a Canadian volunteer, and by him subsequently assigned to the said James Brisban, by whom the same has been lost; which said duplicate may be located, and a patent issued thereon, in Act of March 3, 1821, ch. 44.the manner provided by the act, entitled “An act to regulate the location of land warrants and the issuing of patents in certain cases,” approved March third, eighteen hundred and twenty-one.
+74 dollars 62 cents to be paid.
 
-Duplicate of land warrant to be issued.
+That there shall be paid to the legal representative of James M’Clung, deceased, out of any money in the treasury not otherwise appropriated, the sum of seventy-four dollars and sixty-two cents, being the amount of a final settlement certificate, numbered nine hundred and fifty-nine, issued to the said James M’Clung, and which certificate appears to be outstanding on the books of the treasury, with interest, at the rate of six per centum per annum, from the first day of January, one thousand seven hundred and eighty-eight: Proviso.Provided, That the said legal representative shall first execute and deliver to the Comptroller of the Treasury a bond of indemnity, in such sum, and with such security, as shall be satisfactory to the said Comptroller.
 
-Act of March 3, 1821, ch. 44.
+Proviso.
 
-Duplicate of land warrant to be issued.
-
-And be it further enacted, That the Secretary of War cause to be issued to Jonah Lewis, a duplicate of land warrant number thirty-four, which issued to him as a Canadian volunteer; which duplicate may be located, and a patent issued, in the manner provided by the act Act of March 3, 1817, ch. 107.under which the original issued, and the act amendatory thereto, passed the third of March, eighteen hundred and seventeen.
-
-Act of March 3, 1817, ch. 107.
-
-Approved, May 7, 1822.
+Approved, March 3, 1823.
