@@ -1,13 +1,15 @@
 ## An Act
 
-for the Relief of Sylvester Pettibone
+for the Relief of Ferdinand Clark.
 
-Aug. 1, 1854.
+March 3, 1855.
 
-That Sylvester Pettibone, of The property of S. Pettibone released from two judgments obtained by the U. S. against him. Proviso.Wisconsin, and his real and personal property, be and they are hereby released and relieved from two judgments in favor of the United States, obtained against him, the said Pettibone, in the District Court of the United States, for the District of Wisconsin, and from all liens and incumbrances created by said judgment: Provided That the costs of the suit in which said judgment was rendered shall first be paid by said Pettibone.
+That the duties imposed by the act of June thirtieth, eighteen hundred and thirty-four, entitled “An act concerning tonnage upon Spanish vessels,” on the Spanish brig Conde de Villanueva, Captain Carlos de Agao, and paid to the collector of the Duties to be refunded to Ferdinand Clark.1834, ch. 170.port of Charleston, in South Carolina, previous to the clearance of said vessel from that port for Cuba, on the eleventh of September, eighteen hundred and thirty-five, with a cargo of rice and lard, be, and the same are hereby, refunded to Ferdinand Clark, the owner of said brig, she having been wrecked on the coast of Florida, on the seventeenth of the same month, and lost, with the greater portion of her cargo.
 
-The property of S. Pettibone released from two judgments obtained by the U. S. against him.
+Duties to be refunded to Ferdinand Clark.
 
-Proviso.
+1834, ch. 170.
 
-Approved, August 1, 1854.
+And be it further enacted, That the amount hereby refunded to the said Ferdinand Clark shall be paid out of any moneys in the treasury not otherwise appropriated.
+
+Approved, March 3, 1855.
