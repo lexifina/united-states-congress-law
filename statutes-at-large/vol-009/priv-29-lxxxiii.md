@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of James Low.
+for the Relief of John Pickett and others.
 
-Aug. 4, 1846
+March 3, 1847.
 
-Pension of $6 per month allowed to James Low.
+Solicitor of Treasury to examine claims of John Pickett and others upon principles of justice and equity, and report result to Congress.
 
-That the Secretary of the Navy be, and he is hereby, directed to place the name of James Low on the pension roll of invalid pensioners, at the rate of six dollars per month, commencing on the first day of January, eighteen hundred and forty-six.
+That the Solicitor of the Treasury be, and he is hereby, authorized and directed to examine the case of John Pickett and others, owners of the brig Albert, and ascertain what is due to the claimants, (if any thing,) upon principles of law and equity, and to report to Congress at its next session the result of his examination.
 
-Approved, August 4, 1846.
+Approved, March 3, 1847.
