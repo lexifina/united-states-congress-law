@@ -1,11 +1,11 @@
 ## An Act
 
-to continue a Pension to Christine Barnard, Widow of the late Brevet Major Moses J. Barnard, United States Army.
+for the Relief of Captain A. W. Reynolds.
 
-June 1, 1858.
+March 1, 1859.
 
-That the Secretary of the Interior Pension of $30 a month, from July 4, 1857, to be continued to Christine Barnard.be, and he is hereby, directed to continue upon the pension roll, at the rate of thirty dollars per month, from and after the fourth day of July, eighteen hundred and fifty-seven, when her pension expired, the name of Christine Barnard, widow of the late Brevet Major Moses J. Barnard, captain in company H, regiment of voltigeurs, who was twice wounded in planting the American colors upon the parapet of Chepultepec while storming that fortress, and who died from disease contracted in, and greatly enhanced by hardships and fatigue of the Mexican campaign; said pension to be held by her, or by her children, in accordance with existing laws in reference to the widows and children of those who died from wounds or disease received or contracted during the Mexican war.
+That the Secretary of the Treasury $430.63 and interest to be paid A. W. Reynolds as by award.be, and he is hereby, authorized and required to pay to Captain A. W. Reynolds, out of any money in the treasury not otherwise appropriated, the sum of four hundred and thirty dollars and sixty-three cents, 566 THIRTY-FIFTH CONGRESS. Sess. II. Ch. 70, 71, 72, 73. 1859.with legal interest thereon from the fourth day of September, Anno Domini eighteen hundred and fifty-seven, the date of the rendition of the award of the arbitrators, R. T. Matthews, Charles I. Biddle, and Rush Van Dyke, in the case of the United States against A. W. Reynolds—till paid; and the said Secretary of the Treasury is hereby directed to pay to the parties legally- en titled, the costs, as stated in the said award, upon the presentation of the proper evidence and certificates from the District Court of the United States.
 
-Pension of $30 a month, from July 4, 1857, to be continued to Christine Barnard.
+$430.63 and interest to be paid A. W. Reynolds as by award.
 
-Approved, June 1, 1858.
+Approved, March 1, 1859.
