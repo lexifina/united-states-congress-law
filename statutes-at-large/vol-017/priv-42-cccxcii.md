@@ -1,11 +1,11 @@
 ## An Act
 
-for Cancellation of Bonds for manufactured Tobacco lost on Steamer Geo. P. Upton, between the Cities of Richmond and New York.
+granting a Pension to Mrs. Ann M. Wood, Widow of Robert C. Wood, lale assistant Surgeon-General of the United States Army, and Daughter of Zachary Taylor, late President of the United States—
 
-June 8, 1872.
+March 3, 1873.
 
-That the Secretary of the TreasuryCertain bonds for manufactured tobacco lost on the steamer George P. Upton may be cancelled. be, and he is hereby, authorized, on the production of proof satisfactory to him of the loss at sea of any manufactured tobacco on board the steamer George P. Upton, by accidental fire, without fraud, collusion, or negligence on the part of the owners of said manufactured tobacco, while the same was in custody of the United States in transitu to bonded warehouses in New York city, to cancel such bonds as may have been given to secure the payment of the tax thereon to the government: Provided, That if any portion of the taxes covered by any of said bonds shall be protected by insurance, the amount of said insurance shall be paid to the proper officers of the United States before the bonds of the persons entitled to the benefit of such insurance shall be cancelled.
+That the Secretary of the Interior Pension to Mrs. Ann M. Wood.is hereby directed to place on the pension roll, the name of Mrs. Ann M. Wood, widow of Robert C. Wood, late assistant surgeon-general of the United States Army, and daughter of Zachary Taylor, late President of the United States, at the rate of fifty dollars per month, to date from the death of her husband, March twenty-eighth, eighteen hundred and sixty-nine—
 
-Certain bonds for manufactured tobacco lost on the steamer George P. Upton may be cancelled.
+Pension to Mrs. Ann M. Wood.
 
-Approved, June 8, 1872.
+Approved, March 3, 1873.
