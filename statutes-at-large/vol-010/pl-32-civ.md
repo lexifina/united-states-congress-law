@@ -1,421 +1,1005 @@
 ## An Act
 
-making Appropriations for the Improvement of certain Harbors and Rivers.
+making Appropriations for the current and contingent Expenses of the Indian Department, and for fulfilling Treaty Stipulations with various Indian Tribes, for the year ending June thirtieth, one thousand eight hundred and fifty-four.
 
-August 30, 1852.
+March 3, 1853.
 
-That the following sums of money be, and the same are hereby appropriated, to be paid out of any money in the treasury not otherwise appropriated, and to be expended under the superintendence of the Secretary of War, for the following purposes, to wit:
+That the following sums be and they are hereby appropriated, out of any money in the Treasury not otherwise appropriated, for the purpose of paying the current and contingent expenses of the Indian Department, and fulfilling treaty stipulations with the various Indian tribes.
 
-Delaware.For the continuation of the Delaware breakwater, thirty thousand dollars.
+For the current and contingent expenses of the Indian Department, viz.:
 
-Delaware.
+Superintendents.1850, ch. 16.1851, ch. 14.1852, ch. 11.For the pay of Superintendents of Indian Affairs, per acts of fifth June, eighteen hundred and fifty, twenty-seventh February, eighteen hundred and fifty-one, and third March, eighteen hundred and fifty-two, twelve thousand five hundred dollars;
 
-Reedy Island.For the construction of a harbor on the east side of Reedy Island, Port Penn, Delaware, fifty-one thousand and ninety dollars.
+Superintendents.
 
-Reedy Island.
+1850, ch. 16.
 
-Chester.For the repairs of the works at the harbor of Chester, on the Delaware River, five thousand dollars.
+1851, ch. 14.
 
-Chester.
+1852, ch. 11.
 
-Savannah River.For the removal of obstructions in the Savannah River, at a place called the Wrecks, and the improvement of the navigation of said river, forty thousand dollars.
+Agents.1850, ch. 16.1850, ch. 83.1851, ch. 14.For the pay of the several Indian Agents, per acts of fifth June, eighteen hundred and fifty, twenty-eighth September, eighteen hundred and fifty, and twenty-seventh February, eighteen hundred and fifty-one, forty-three thousand seven hundred and fifty dollars;
 
-Savannah River.
+Agents.
 
-Hudson River.For continuing the improvement of the navigation of the Hudson River, above and below Albany, and not above Troy, fifty thousand dollars.
+1850, ch. 16.
 
-Hudson River.
+1850, ch. 83.
 
-Mississippi, Missouri, Arkansas and Ohio Rivers.For the improvement of the navigation of the Mississippi River, below the rapids, ninety thousand dollars; the Ohio, including the repairs of the dam at Cumberland Island, ninety thousand dollars; the Missouri, and the Arkansas Rivers, each forty thousand dollars; and for the construction and repair of snag-boats, dredge-boats, discharging scows and Snag boats, &c.machinery to be used on the Mississippi, Ohio, Missouri, Arkansas, and other western rivers, one hundred and fifty thousand dollars.
+1851, ch. 14.
 
-Mississippi, Missouri, Arkansas and Ohio Rivers.
+Interpreters.1834, ch. 162.1851, ch. 14.For the pay of Interpreters, per acts of the thirtieth June, eighteen hundred and thirty-four, and twenty-seventh February, eighteen hundred and fifty-one, twenty-eight thousand dollars;
 
-Snag boats, &c.
+Interpreters.
 
-For the improvement of the James, and Appomattox Rivers, belowJames and Appomattox Rivers. the cities of Richmond and Petersburg, forty-five thousand dollars.
+1834, ch. 162.
 
-James and Appomattox Rivers.
+1851, ch. 14.
 
-For the improvement of the Rock River rapids, and the Des MoinesMississippi River. rapids in the Mississippi River, at the lower chain and the English chain, one hundred thousand dollars.
+Clerk at St. Louis.1646, ch. 34.For the pay of Clerk to Superintendent at St. Louis, Missouri, per act of twenty-seventh June, eighteen hundred and forty-six, one thousand two hundred dollars;
 
-Mississippi River.
+Clerk at St. Louis.
 
-For opening a ship channel of sufficient capacity to accommodate theShip channel from tho Mississippi to the Gulf of Mexico. wants of commerce, through the most convenient pass leading from the Mississippi River into the Gulf of Mexico, seventy-five thousand dollars. And it shall be the duty of the Secretary of War, to apply said moneys to the opening of said ship channel by contract, and at an early day in the next session of Congress to report the progress of the work, the amount necessary to complete it, and an estimate of the annual cost of keeping said channel open, and any contract made shall be limited to the amount hereby appropriated.
+1646, ch. 34.
 
-Ship channel from tho Mississippi to the Gulf of Mexico.
+At Van Buren.1846, ch. 34.For the pay of Clerk to Superintendent at Van Buren, Arkansas, per act of twenty-seventh of June, eighteen hundred and forty-six, one thousand dollars;
 
-For removing the raft of Red River, one hundred thousand dollars, andRed River raft.Post, p. 260. that the Secretary of War be authorized to contract with the lowest responsible bidder within this appropriation, for the removal of said raft after reasonable public notice.
+At Van Buren.
 
-Red River raft.
+1846, ch. 34.
 
-Post, p. 260.
+In California.1852, ch. 11.For the pay of Clerk to Superintendent in California, per act of third March, eighteen hundred and fifty-two, two thousand five hundred dollars;
 
-For the improvement of the navigation of the Colorado River, Texas,Colorado River. twenty thousand dollars.
+In California.
 
-Colorado River.
+1852, ch. 11.
 
-For the survey of the Trinity River, Texas, including the bar at theTrinity River. mouth, three thousand dollars.
+Superintendent in Oregon.For office rent, fuel, lights, and stationery, for the Superintendent of Indian Affairs in Oregon, two thousand four hundred dollars;
 
-Trinity River.
+Superintendent in Oregon.
 
-For a breakwater at Richmond Island harbor, and repairing theBreakwaters. breakwater in Portland harbor, Maine, ten thousand dollars.
+For travelling expenses of Superintendent of Indian Affairs in Oregon, and agents therein, two thousand dollars;
 
-Breakwaters.
+Contingencies in California.For general incidental expenses of the Indian service in the State of California, thirty thousand dollars;
 
-For removing the rocks obstructing the navigation near Falls Island,Cobscook Bay. Cobscook Bay, Maine, five thousand dollars.
+Contingencies in California.
 
-Cobscook Bay.
+New Mexico.For general incidental expenses of the Indian service in the Territory of New Mexico, ten thousand dollars;
 
-For a survey in reference to the construction of a breakwater on theSurvey at Martinicus. eastern side of the Island of Martinicus, Maine, one thousand dollars.
+New Mexico.
 
-Survey at Martinicus.
+Utah.For general incidental expenses of the Indian service in the Territory of Utah, ten thousand dollars;
 
-For the protection of Great Brewster Island, in the harbor of Boston,Great Brewster Island. thirty thousand dollars.
+Utah.
 
-Great Brewster Island.
+Vaccination.For expenses already incurred, and that may hereafter be necessary, for vaccination of Indians, five thousand dollars;
 
-For the preservation of Cape Cod harbor, at and near Provincetown,Capo Cod Harbor. Massachusetts, five thousand dollars.
+Vaccination.
 
-Capo Cod Harbor.
+Presents.For presents to Indians, five thousand dollars;
 
-For repairing the breakwater at Hyannis Harbor, Massachusetts, fiveHyannis thousand dollars.
+Presents.
 
-Hyannis
+Provisions.For provisions for Indians, eleven thousand eight hundred dollars;
 
-For the preservation of Great Woods Hole harbor, two thousand fiveGreat Woods Hole Harbor. hundred dollars.
+Provisions.
 
-Great Woods Hole Harbor.
+Repairs.For repairs of buildings at agencies, two thousand dollars;
 
-For a survey in reference to the construction of a breakwater at EastSurvey at East Donnie. Dennis, Barnstable Bay, Massachusetts, one thousand five hundred dollars.
+Repairs.
 
-Survey at East Donnie.
+Contingencies.For contingencies of the Indian Department, thirty-six thousand five hundred dollars;
 
-For repairing the injuries done to the government works on PlymouthPlymouth Beach. beach, in the great storm of eighteen hundred and fifty-one, five thousand dollars.
+Contingencies.
 
-Plymouth Beach.
+For deficiencies in the fund for the contingencies of the Indian Department, fifteen thousand dollars;
 
-For a survey in reference to the improvement of the harbor of Scituate,Survey at Scituate. in connection with the North River, Massachusetts, one thousand dollars.
+Christian Indians.1824, ch. 174.1826, ch. 128.To the Christian Indians.—For permanent annuity, stipulated in the acts of May twenty-sixth, eighteen hundred and twenty-four, and May twentieth, eighteen hundred and twenty-six, four hundred dollars.
 
-Survey at Scituate.
+Christian Indians.
 
-For the removal of Middle Rock, designated on the chart as RockyNew Haven. Buoy, in the harbor of New Haven, Connecticut, six thousand dollars.
+1824, ch. 174.
 
-New Haven.
+1826, ch. 128.
 
-For removing a rock near the mouth of the Sekonk River, harbor ofSekonk River. Providence, Rhode Island, five thousand dollars.
+Chippewas of Saganaw.Vol. vii. p. 51.To the Chippewas of Saganaw.—For permanent annuity, stipulated in the fourth article of the treaty of third of August, seventeen hundred and ninety-five, one thousand dollars;
 
-Sekonk River.
+Chippewas of Saganaw.
 
-For the further improvement of the harbor of New York, by removingN. Y. Harbor. the rocks at Hell Gate and Diamond Beef, in the East River, twenty thousand dollars.
+Vol. vii. p. 51.
 
-N. Y. Harbor.
+Vol. vii. p. 105.For permanent annuity, stipulated in the second article of the treaty of seventeenth November, eighteen hundred And seven, eight hundred dollars;
 
-For a survey of the harbor of Port Jefferson, New York, with referencePort Jefferson. to the improvement thereof, twelve hundred dollars.
+Vol. vii. p. 105.
 
-Port Jefferson.
+For permanent annuity, stipulated in the fourth article of the treatyVol. vii. p. 204. of twenty-fourth of September, eighteen hundred and nineteen, one thousand dollars;
 
-For the removal of the bar at the junction of the Passaic and HackensackNewark Bay rivers, in Newark Bay, New Jersey, ten thousand dollars.
+Vol. vii. p. 204.
 
-Newark Bay
+For permanent provision for the support of blacksmiths, and for farmingVol. vii. p. 204. utensils and cattle, and for the employment of persons to aid them in agriculture, stipulated in the eighth article of the treaty of the twenty-fourth of September, eighteen hundred and nineteen, and the seventh article of the treaty of fourteenth of January, eighteen hundred andVol. vii. p. 529. thirty seven, two thousand dollars;
 
-For the survey of Cranbury Inlet, Barnegat Bay, New Jersey, inCranbury Inlet. reference to its improvement, one thousand dollars.
+Vol. vii. p. 204.
 
-Cranbury Inlet.
+Vol. vii. p. 529.
 
-Patapsco River.For the improvement of the Patapsco River, from Fort McHenry to the mouth of said river, twenty thousand dollars.
+For education, during the pleasure of Congress, stipulated in the sixth article of the treaty of the fifth of August, eighteen hundred and twenty-six,Vol. vii. p. 291. one thousand dollars.
 
-Patapsco River.
+Vol. vii. p. 291.
 
-Steam-dredge, &c.For the construction of a steam-dredge, equipment and discharging scows, for the waters of the Chesapeake Bay and the Atlantic coast, twenty thousand dollars.
+Chippewas, Menomonies, Winnebagoes, and New York Indians.—Chippewas, Menomonies, Winnebagoes, and New York Indians.Vol. vii. p. 304.For education, during the pleasure of Congress, stipulated in the fifth article of the treaty of the eleventh of August, eighteen hundred and twenty-seven, one thousand five hundred dollars.
 
-Steam-dredge, &c.
+Chippewas, Menomonies, Winnebagoes, and New York Indians.
 
-Susquehanna.For removing obstructions at the mouth of the Susquehanna River, near Havre-de-Grace, Maryland, ten thousand dollars.
+Vol. vii. p. 304.
 
-Susquehanna.
+Choctaws.—For permanent annuity, stipulated in the second articleChoctaws.Vol. vii. p. 90. of the treaty of sixteenth of November, eighteen hundred and five, three thousand dollars;
 
-Breakwater across Croatan Sound.1855, ch. 103.For reopening a communication between Albemarle Sound, North Carolina, and the Atlantic Ocean, by the construction of a breakwater across Croatan Sound, fifty thousand dollars.
+Choctaws.
 
-Breakwater across Croatan Sound.
+Vol. vii. p. 90.
 
-1855, ch. 103.
+For permanent annuity, stipulated in the thirteenth article of the treaty of the eighteenth of October, eighteen hundred and twenty, sixVol. vii. p. 213. hundred dollars;
 
-Washington Harbor, N. C.For completing the improvement of the harbor of Washington, North Carolina, five thousand dollars.
+Vol. vii. p. 213.
 
-Washington Harbor, N. C.
+For permanent annuity for education, stipulated in the second article of the treaty of twentieth of January, eighteen hundred and twenty-five,Vol. vii. p, 235. six thousand dollars;
 
-For the improvement of the harbor of Charleston, South Carolina, Charleston.fifty thousand dollars.
+Vol. vii. p, 235.
 
-Charleston.
+For permanent provision for blacksmith, stipulated in the sixth article of the treaty of eighteenth of October, eighteen hundred and twenty, andVol. vii. p. 212.Vol. vii. p. 230. the ninth article of the treaty of twentieth of January, eighteen hundred and twenty-five, six hundred dollars;
 
-For the improvement of the harbor of Mobile, Alabama, at Dog River Mobile.Bar and the Choctaw Pass, fifty thousand dollars.
+Vol. vii. p. 212.
 
-Mobile.
+Vol. vii. p. 230.
 
-For a survey in reference to the removal of obstructions to the navigation Bayou La Fouche.of Bayou La Fouche, Louisiana, two thousand five hundred dollars.
+For iron and steel, etc., for shop, stipulated in the ninth article of the treaty of twentieth of January, eighteen hundred and twenty-five, threeVol. vii. p. 835. hundred and twenty dollars.
 
-Bayou La Fouche.
+Vol. vii. p. 835.
 
-Lake Pontchartrain.For the construction of a harbor on Lake Pontchartrain, near the city of New Orleans, twenty-five thousand dollars.
+That the authority of the Secretary of the Interior to examine theExamination of Choctaw claims. claims of Choctaws to reservations of land under the treaty of eighteen hundred and thirty shall extend to all cases recommended by either of the Boards of Commissioners appointed to examine said claims, and his awards in scrip shall be received by them in full satisfaction of all their claims against the Government arising under said treaty, and the scripScrip receivable for public lands. thus awarded shall be received as other warrants in payment for any public lands subject to sale at private entry.
 
-Lake Pontchartrain.
+Examination of Choctaw claims.
 
-Surveys of the Lakes.For continuing the surveys of the northern and north-western lakes, including Lake Superior, twenty-five thousand dollars.
+Scrip receivable for public lands.
 
-Surveys of the Lakes.
+Chickasaws.—For permanent annuity, stipulated in the act of theChickasaws.1739, oh. 11. twenty-fifth of February, seventeen hundred and ninety-nine, three thousand dollars.
 
-Manitowoc Harbor.For the improvement of the harbor of Manitowoc, Wisconsin, eight thousand dollars.
+Chickasaws.
 
-Manitowoc Harbor.
+1739, oh. 11.
 
-Sheboygan.For the improvement of the harbor of Sheboygan, Wisconsin, ten thousand dollars.
+Chippewas of Lake Superior and the Mississippi.—For seventeenthChippewas.Vol. vii. p. 536. of twenty instalments in money, stipulated in the second article of the treaty of the twenty-ninth of July, eighteen hundred and thirty-seven, nine thousand five hundred dollars;
 
-Sheboygan.
+Chippewas.
 
-Racine.For continuing the improvement of the harbor of Racine, Wisconsin, ten thousand dollars.
+Vol. vii. p. 536.
 
-Racine.
+For seventeenth of twenty instalments in goods, stipulated in theVol. vii. p. 536. second article of the treaty of the twenty-ninth of July, eighteen hundred and thirty-seven, nineteen thousand dollars;
 
-Milwaukie.For continuing the improvement of the harbor of Milwaukie, Wisconsin, fifteen thousand dollars, to be expended at the point on the Milwaukie River known as the “North Cut,” surveyed by Lieutenant Centre.
+Vol. vii. p. 536.
 
-Milwaukie.
+For seventeenth of twenty instalments for the establishment of three smiths’ shops, supporting three smiths, and furnishing iron and steel,Vol. vii. p. 536. stipulated in the second article of the treaty of the twenty-ninth of July, eighteen hundred and thirty-seven, three thousand dollars.
 
-Kenosha, (South Port.)For continuing the improvement of the harbor of Kenosha, (formerly South Port,) Wisconsin, ten thousand dollars.
+Vol. vii. p. 536.
 
-Kenosha, (South Port.)
+For seventeenth of twenty instalments for the support of farmers, purchase of implements, grain or seed, and to carry on their agricultural pursuits, stipulated in the second article of the treaty of the twenty-ninthVol. vii. p. 536. of July, eighteen hundred and thirty-seven, one thousand dollars;
 
-Chicago.For continuing the improvement of the harbor of Chicago, Illinois, twenty thousand dollars.
+Vol. vii. p. 536.
 
-Chicago.
+For seventeenth of twenty instalments for the purchase of provisions,228Vol. vii. p. 536.stipulated in the second article of the treaty of the twenty-ninth of July, eighteen hundred and thirty-seven, two thousand dollars;
 
-Michigan City.For continuing the improvement of the harbor of Michigan city, Indiana, or the laying down of a floating breakwater and safety anchorage, as the Secretary of War may determine, twenty thousand dollars.
+Vol. vii. p. 536.
 
-Michigan City.
+For seventeenth of twenty instalments for the purchase of tobacco, Vol. vii. p. 636.stipulated in the second article of the treaty of the twenty-ninth July, eighteen hundred and thirty-seven, five hundred dollars;
 
-New Buffalo.For the improvement of the harbor of New Buffalo, Michigan, eight thousand dollars.
+Vol. vii. p. 636.
 
-New Buffalo.
+For twelfth of twenty-five instalments in money stipulated in the Vol. vii. p. 592.fourth article of the treaty of the fourth of October, eighteen hundred and forty-two, twelve thousand five hundred dollars;
 
-St. Joseph (Mich.)For continuing the improvement of the harbor of St. Joseph, Michigan, ten thousand dollars.
+Vol. vii. p. 592.
 
-St. Joseph (Mich.)
+Vol. vii. p. 692.For twelfth of twenty-five instalments in goods, stipulated in the fourth article of the treaty of the fourth of October, eighteen hundred and forty-two, ten thousand five hundred dollars;
 
-Black Lake Harbor.For the improvement of Black Lake harbor, Michigan, eight thousand dollars.
+Vol. vii. p. 692.
 
-Black Lake Harbor.
+For twelfth of twenty-five instalments for the support of two smiths’ Vol. vii. p. 592.shops, including the pay of two smiths, and furnishing iron and steel, stipulated in the fourth article of the treaty of the fourth of October, eighteen hundred and forty-two, two thousand dollars;
 
-Grand River.For the preservation of the harbor at the mouth of Grand River, Michigan, two thousand dollars.
+Vol. vii. p. 592.
 
-Grand River.
+For twelfth of twenty-five instalments for the pay of two farmers, Vol. vii. p. 592.stipulated in the fourth article of the treaty of the fourth of October, eighteen hundred and forty-two, one thousand dollars;
 
-Clinton River.For the improvement of the harbor at the mouth of Clinton River, Michigan, five thousand dollars.
+Vol. vii. p. 592.
 
-Clinton River.
+For twelfth of twenty-five instalments for the pay of two carpenters, Vol. vii. p. 592.stipulated in the fourth article of the treaty of the fourth of October eighteen hundred and forty-two, one thousand two hundred dollars;
 
-St. Clair flats.For the improvement of the navigation of the Saint Clair Flats, connecting the upper and lower lakes, twenty thousand dollars.
+Vol. vii. p. 592.
 
-St. Clair flats.
+For twelfth of twenty-five instalments for the support of schools, stipulated Vol. vii. p. 593.in the fourth article of the treaty of the fourth of October, eighteen hundred and forty-two, two thousand dollars;
 
-River Raisin Harbor.For completing the improvement of the River Raisin harbor, Michigan, fourteen thousand dollars.
+Vol. vii. p. 593.
 
-River Raisin Harbor.
+For twelfth of twenty-five instalments for the purchase of provisions Vol. vii. p. 592.and tobacco, stipulated in the fourth article of the treaty of the fourth of October, eighteen hundred and forty-two, two thousand dollars;
 
-Steam-dredge on Lake Michigan.For constructing a steam-dredge, equipment and discharging scows for Lake Michigan, twenty thousand dollars.
+Vol. vii. p. 592.
 
-Steam-dredge on Lake Michigan.
+Creeks.Vol. vii. p. 36.Creeks.—For permanent annuity, stipulated in the fourth article of the treaty of the seventh of August, seventeen hundred and ninety, one thousand five hundred dollars;
 
-Sandusky City.For preserving the harbor of Sandusky city, and improving the same, fifteen thousand dollars.
+Creeks.
 
-Sandusky City.
+Vol. vii. p. 36.
 
-Black River Harbor.For continuing the improvement of the harbor at the mouth of Black River, on Lake Erie, Ohio, five thousand dollars.
+For permanent annuity, stipulated in the second article of the treaty Vol. vii. p. 69.of the sixteenth of June, eighteen hundred and two, three thousand dollars;
 
-Black River Harbor.
+Vol. vii. p. 69.
 
-For continuing the improvement of the harbor of Cleveland, Ohio,Cleveland. thirty thousand dollars.
+For permanent annuity, stipulated in the fourth article of the treaty Vol. vii. p. 287.of the twenty-fourth of January, eighteen hundred and twenty-six, twenty thousand dollars;
 
-Cleveland.
+Vol. vii. p. 287.
 
-For the further improvement of the harbor of Fairport, at the mouthFairport, (Ohio.) of Grand River, Ohio, ten thousand dollars.
+For permanent provision for blacksmith and assistant, stipulated in the eighth article of the Vol. vii, p. 287.treaty of the twenty-fourth of January, eighteen hundred and twenty-six, eight hundred and forty dollars;
 
-Fairport, (Ohio.)
+Vol. vii, p. 287.
 
-For continuing the improvement of the harbor of Ashtabula, Ohio, tenAshtabula. thousand dollars.
+For iron, steel, &c., for shops, stipulated in the eighth article of the Vol. vii. p. 287.treaty of the twenty-fourth of January, eighteen hundred and twenty-six, two hundred and seventy dollars;
 
-Ashtabula.
+Vol. vii. p. 287.
 
-For continuing the improvement of the harbor of Erie, Pennsylvania,Erie, (Penn.) thirty thousand dollars.
+For seventeenth of twenty instalments for the pay of two blacksmitlis and assistants, stipulated in the thirtieth article of the treaty of the Vol. vii. p. 368.twenty-fourth of March, eighteen hundred and thirty-two, one thousand six hundred and eighty dollars;
 
-Erie, (Penn.)
+Vol. vii. p. 368.
 
-For continuing the improvement of the harbor of Dunkirk, New York,Dunkirk. thirty thousand dollars.
+For iron, steel, &c., stipulated in the thirtieth article of the treaty of Vol. vii. p. 368.the twenty-fourth of March, eighteen hundred and thirty-two, five hundred and forty dollars;
 
-Dunkirk.
+Vol. vii. p. 368.
 
-For repairing the sea-wall at the harbor of Buffalo, New York, fourteenBuffalo. thousand dollars.
+For permanent provision for the pay of a wheelwright, stipulated in Vol. vii. p. 287.the eighth article of the treaty of the twenty-fourth of January, eighteen hundred and twenty-six, six hundred dollars;
 
-Buffalo.
+Vol. vii. p. 287.
 
-For constructing a steam-dredge, equipment and discharging scows forSteam-dredge on Lake Erie. Lake Erie, twenty thousand dollars.
+For twenty-third of thirty-three instalments for education, stipulated Vol. vii. p. 368.Vol. ix. p. 822.in the thirteenth article of the treaty of the twenty-fourth of March, one thousand eight hundred and thirty-two, and fourth article of the treaty of the fourth of January, eighteen hundred and forty-five, three thousand dollars;
 
-Steam-dredge on Lake Erie.
+Vol. vii. p. 368.
 
-For continuing the improvement of the harbor of Oak Orchard Creek,Oak Orchard Creek Harbor. Lake Ontario, New York, ten thousand five hundred dollars.
+Vol. ix. p. 822.
 
-Oak Orchard Creek Harbor.
+For interest on three hundred and fifty thousand dollars, at five per Vol. vii. p. 574.centum, stipulated in the third article of the treaty of the twenty-third229 of November, eighteen hundred and thirty-eight, seventeen thousand five hundred dollars;
 
-For continuing the removal of obstructions in the harbor at the mouthGenesee River. of the Genesee River, Lake Ontario, New York, twenty thousand dollars.
+Vol. vii. p. 574.
 
-Genesee River.
+For tenth of twenty instalments for education, stipulated in the fourthVol. ix. p. 822. article of the treaty of the fourth of January, eighteen hundred and forty-five, three thousand dollars;
 
-For the improvement of the harbor of Sodus Bay, Lake Ontario, CayugaSodus Buy. county, New York, ten thousand dollars.
+Vol. ix. p. 822.
 
-Sodus Buy.
+For blacksmith and assistant during the pleasure of the President, stipulatedVol. vii. p. 419. in the fifth article of the treaty of the fourteenth of February, eighteen hundred and thirty-three, eight hundred and forty dollars;
 
-For continuing the improvement of the harbor of Oswego, Lake Ontario,Oswego. New York, forty thousand dollars.
+Vol. vii. p. 419.
 
-Oswego.
+For iron, steel, and coal, during the pleasure of the President, stipulated in the fifth article of the treaty of the fourteenth of February, eighteenVol. vii. p. 419. hundred and thirty-three, two hundred and seventy dollars;
 
-For constructing a steam-dredge, equipment, and discharging scowsSteam-dredge on Lake Ontario. for Lake Ontario, twenty thousand dollars.
+Vol. vii. p. 419.
 
-Steam-dredge on Lake Ontario.
+For wagon-maker, during the pleasure of the President, stipulated in the fifth article of the treaty of the fourteenth of February, eighteen hundredVol. vii. p. 419. and thirty-three, six hundred dollars;
 
-For a survey of the Rappahannock River, Virginia, three thousandRappahannock River. dollars.
+Vol. vii. p. 419.
 
-Rappahannock River.
+For agricultural implements, during the pleasure of the President, stipulated in the eighth article of the treaty of the twenty-fourth of January,Vol. vii. p. 287. eighteen hundred and twenty-six, two thousand dollars;
 
-For a survey of Taunton River and New Bedford harbor, Massachusetts,Taunton River and N. Bedford Harbor. three thousand dollars.
+Vol. vii. p. 287.
 
-Taunton River and N. Bedford Harbor.
+For education, during the pleasure of the President, stipulated in the fifth article of the treaty of the fourteenth of February, eighteen hundredVol. vii. p. 419. and thirty-three, one thousand dollars;
 
-For improving the Kennebeck River from the United States arsenalKennebeek River. wharf, in Augusta, Maine, to Lovejoy’s Narrows, six thousand, dollars.
+Vol. vii. p. 419.
 
-Kennebeek River.
+Delawares.—For permanent annuity, stipulated in the fourth articleDelawares.Vol. vii. p. 51. of the treaty of the third of August, seventeen hundred and ninety-five, one thousand dollars;
 
-For a survey of San Antonio River, Texas, one thousand five hundredSan Antonio River. dollars.
+Delawares.
 
-San Antonio River.
+Vol. vii. p. 51.
 
-For surveys of the harbors at Sabine, Galveston, Paso Cavallo, Velasco,Harbors in Texas. Brazos de Santiago, and Corpus Christi, and the rivers Sabine, Brazos, and Trinity, Texas, five thousand dollars.
+For permanent annuity, stipulated in the third article of the treaty of the thirtieth of September, eighteen hundred and nine, five hundred dollars;Vol. vii. p. 114.
 
-Harbors in Texas.
+Vol. vii. p. 114.
 
-For repairing the public works at Little Egg Harbor, New Jersey,Little Egg Harbor. eight thousand five hundred dollars.
+For permanent annuity, stipulated in the fifth article of the treaty of the third of October, eighteen hundred and eighteen, four thousand dollars;Vol. vii. p. 168.
 
-Little Egg Harbor.
+Vol. vii. p. 168.
 
-For a survey of East Pascagoula River, Mississippi, five thousandE. Pascagoula River. dollars.
+For permanent annuity, stipulated in the supplemental treaty of the twenty-fourth of September, eighteen hundred and twenty-nine, oneVol. vii. p. 827. thousand dollars;
 
-E. Pascagoula River.
+Vol. vii. p. 827.
 
-For a survey of Providence harbor, Rhode Island, fifteen hundredProvidence. dollars.
+For life annuity to chiefs, stipulated in the private article of supplemental treaty of the twenty-fourth of September, eighteen hundred and twenty-nine, to the treaty of the third of October, eighteen hundred and eighteen, two hundred dollars;
 
-Providence.
+For life annuity to chiefs, stipulated in the supplemental article to the treaty of the twenty-sixth of October, eighteen hundred and thirty-two,Vol. vii. p. 399. one hundred dollars;
 
-For a survey and examination of the falls of the Ohio River, by aSurvey of the Falls of the Ohio.Board to be constituted and to report. board of topographical and civil engineers to be appointed by the Secretary of War, to report upon the expediency of an additional canal around said falls, and the comparative cost, advantages, and disadvantages of making such additional canal on the Kentucky and Indiana shores of said river respectively, and also the cost, advantages, and disadvantages of enlarging and extending the present canal so as to avoid the rocks at Sandy Island; retaining the present locks in their present condition, five thousand dollars.
+Vol. vii. p. 399.
 
-Survey of the Falls of the Ohio.
+For permanent provision for the purchase of salt, stipulated in the third article of the treaty of the seventh of June, eighteen hundred andVol. vii. p. 75. three, one hundred dollars;
 
-Board to be constituted and to report.
+Vol. vii. p. 75.
 
-For the repair of the sea-wall at Marblehead, Massachusetts, five hundredMarblehead. dollars.
+For permanent provision forblacksmith and assistant, stipulated in the sixth article of the treaty of the third of October, eighteen hundred andVol. vii. p. 188. eighteen, seven hundred and twenty dollars;
 
-Marblehead.
+Vol. vii. p. 188.
 
-For a survey of the harbor of Georgetown, South Carolina, three thousandGeorgetown, (S. C.) dollars.
+For iron, steel, etc., for shop, stipulated in the sixth article of the treaty of the third of October, eighteen hundred and eighteen, two hundredVol. vii. p. 188. and twenty dollars;
 
-Georgetown, (S. C.)
+Vol. vii. p. 188.
 
-For a survey of Shrewsbury River, New Jersey, fifteen hundred dollars.Shrewsbury River.
+For interest on forty-six thousand and eighty dollars at five per centum, being the value of thirty-six sections of land set apart by treaty of eighteenVol. vii. p. 327. hundred and twenty-nine, for education, stipulated in resolution of the Senate of the nineteenth of January, eighteen hundred and thirty-eight, two thousand three hundred and four dollars.
 
-Shrewsbury River.
+Vol. vii. p. 327.
 
-For repairing the piers at Kennebunk, Maine, seven thousand fiveKennebunk. hundred dollars.
+Florida Indians, or Seminoles.—For the removal and subsistence ofFlorida Indians. Seminoles now in Florida, two hundred thousand dollars, this amount having been heretofore appropriated and carried to the surplus fund under the act approved the thirty-first of August, eighteen hundred and1852, ch. 108. fifty-two, making appropriations for the civil and diplomatic expenses of the Government;
 
-Kennebunk.
+Florida Indians.
 
-Breakwater in Maine.For a breakwater at Owlshead harbor, or at Rockland harbor, in Maine, as the Department of War shall decide, fifteen thousand dollars.
+1852, ch. 108.
 
-Breakwater in Maine.
+For tenth of fifteen instalments in goods, stipulated in the sixth article Vol. ix. p. 822.of the treaty of the fourth of January, eighteen hundred and forty-five, two thousand dollars;
 
-Dubuque.For the further removal of obstructions and the improvement of the harbor of Dubuque, Iowa, fifteen thousand dollars.
+Vol. ix. p. 822.
 
-Dubuque.
+For tenth of fifteen instalments in money, stipulated in the fourth article Vol. ix. p. 822.of the treaty of the fourth of January, eighteen hundred and forty-five, three thousand dollars.
 
-Great Sodus Bay.For repairing the piers in Great Sodus Bay, New York, ten thousand dollars.
+Vol. ix. p. 822.
 
-Great Sodus Bay.
+Iowas.Vol. vii. p. 568.Iowas.—For interest on one hundred and fifty-seven thousand five hundred dollars, at five per centum, stipulated in the second article of the treaty of the nineteenth of October, eighteen hundred and thirty-eight, seven thousand eight hundred and seventy-five dollars.
 
-Cape Fear River.For improving Cape Fear River at and below Wilmington, North Carolina, twenty thousand dollars.
+Iowas.
 
-Cape Fear River.
+Vol. vii. p. 568.
 
-Huron River.For repairing the piers at Huron River harbor, Ohio, ten thousand dollars.
+Kanzas.Vol. ix. p. 842.Kansas.—For interest on two hundred thousand dollars at five per centum, stipulated in the second article of the treaty of the fourteenth of January, eighteen hundred and forty-six, ten thousand dollars.
 
-Huron River.
+Kanzas.
 
-Burlington, (Vt.)For continuing and repairing the breakwater at Burlington, Vermont, ten thousand dollars.
+Vol. ix. p. 842.
 
-Burlington, (Vt.)
+MiamiesVol. vii. p. 301.Miamies.—For permanent annuity, stipulated in the fourth article of the treaty of the twenty-third of October, eighteen hundred and twenty-six, twenty-five thousand dollars;
 
-Conneaught, (Ohio.)For repairing the piers at Conneaught, Ohio, ten thousand dollars.
+Miamies
 
-Conneaught, (Ohio.)
+Vol. vii. p. 301.
 
-New Castle, (Del.)For repairing the piers and for improving the harbor at New Castle, Delaware, fifteen thousand dollars.
+For permanent provision for blacksmith and assistant, stipulated in the Vol. vii. p. 191.fifth article of the treaty of the sixth of October, eighteen hundred and eighteen, seven hundred and twenty dollars;
 
-New Castle, (Del.)
+Vol. vii. p. 191.
 
-Bridgeport, (Conn.)For the further improvement of the harbor at Bridgeport, Connecticut, ten thousand dollars.
+For iron, steel, &c., stipulated in the fifth article of the treaty of the Vol. vii. p. 191.sixth of October, eighteen hundred and eighteen, two hundred and twenty dollars;
 
-Bridgeport, (Conn.)
+Vol. vii. p. 191.
 
-River St. John, (Fl.)For the improvement of the river Saint John, Florida, ten thousand dollars.
+For permanent provision for the purchase of one thousand pounds of tobacco, two thousand pounds of iron, and one thousand pounds of steel, Vol. vii. p. 301.stipulated in the fourth article of the treaty of the twenty-third of October, eighteen hundred and twenty-six, seven hundred and seventy dollars;
 
-River St. John, (Fl.)
+Vol. vii. p. 301.
 
-Ship canal across Florida.For the completion of the old line of survey, or new line, as may be deemed expedient, for a ship canal across the peninsula of Florida, twenty thousand dollars.
+For permanent provision for pay of miller in lieu of gunsmith, stipulated in the fifth article of the treaty of the sixth of October, eighteen hundred and eighteen, and the fifth article of the treaty of the twenty-fourth of October, Vol. vii. p. 191.Vol. vii. p. 484.eighteen hundred and thirty-four, six hundred dollars;
 
-Ship canal across Florida.
+Vol. vii. p. 191.
 
-Newark Bay.For a survey of the sand bars in Newark Bay, New Jersey, two thousand dollars.
+Vol. vii. p. 484.
 
-Newark Bay.
+For permanent provision for the purchase of one hundred and sixty bushels of salt, stipulated in the fifth article of the treaty of the sixth of Vol. vii. p. 191.October, eighteen hundred and eighteen, three hundred and twenty dollars;
 
-Levee across the San Diego.For building a levee across the mouth of the river San Diego, in the State of California, to turn it into its former channel, into False Bay, thirty thousand dollars, to be expended under the direction of the Secretary of War.
+Vol. vii. p. 191.
 
-Levee across the San Diego.
+For education and support of poor during the pleasure of Congress, Vol. vii. p. 301.stipulated in the sixth article of the treaty of the twenty-third of October, eighteen hundred and twenty-six, two thousand dollars;
 
-Ogdensburg.For a survey of the harbor of Ogdensburg, New York, with reference to its improvement, three thousand dollars.
+Vol. vii. p. 301.
 
-Ogdensburg.
+For thirteenth of twenty instalments in money, stipulated in the second Vol. vii. p. 583.article of the treaty of the twenty-eighth of November, eighteen hundred and forty, twelve thousand five hundred dollars;
 
-Steam-dredge on Lake Champlain.For constructing a steam-dredge, equipment, and discharging scows for Lake Champlain, and improving the navigation thereof, twenty thousand dollars.
+Vol. vii. p. 583.
 
-Steam-dredge on Lake Champlain.
+For permanent provision for payment in lieu of laborers, stipulated in the Vol. vii. p. 583.sixth article of the treaty of the twenty-eighth of November, eighteen hundred and forty, two hundred and fifty dollars;
 
-Miscellaneous.For connecting the waters of the Indian River, and Mosquito lagoon, at the Haulover, Florida, five thousand dollars.
+Vol. vii. p. 583.
+
+For permanent provision for agricultural assistance, stipulated in the Vol. vii. p. 191.fifth article of the treaty of the sixth of October, eighteen hundred and eighteen, two hundred dollars.
+
+Vol. vii. p. 191.
+
+Eel Rivers.
+
+Miamies.Vol. vii. p. 61.Miamies.—For permanent annuity, stipulated in the fourth article of the treaty of the third of August, seventeen hundred and ninety-five, five hundred dollars;
+
+Miamies.
+
+Vol. vii. p. 61.
+
+For permanent annuity, stipulated in the third article of the treaty of Vol. vii. p. 91.the twenty-first of August, eighteen hundred and five, two hundred and fifty dollars;
+
+Vol. vii. p. 91.
+
+For permanent annuity, stipulated in the third article of the treaty of Vol. vii. p. 114.the thirtieth of September, eighteen hundred and nine, three hundred and fifty dollars.
+
+Vol. vii. p. 114.
+
+Menomonies.Menomonies.—For eighteenth of twenty instalments as annuity, stipu-231lated in the second article of the treaty of the third of September,Vol. vii. p. 607. eighteen hundred and thirty-six, twenty thousand dollars;
+
+Menomonies.
+
+Vol. vii. p. 607.
+
+For eighteenth of twenty instalments for two blacksmiths and assistants, stipulated in the second article of the treaty of the third of September,Vol. vii. p. 507. eighteen hundred and thirty-six, one thousand four hundred and forty dollars;
+
+Vol. vii. p. 507.
+
+For eighteenth of twenty instalments for iron, steel, &c., for shops, stipulated in the second article of the treaty of the third of September,Vol. vii. p. 507. eighteen hundred and thirty-six, four hundred and forty dollars;
+
+Vol. vii. p. 507.
+
+For eighteenth of twenty instalments for the purchase of provisions, stipulated in the second article of the treaty of the third of September,Vol. vii. p. 507. eighteen hundred and thirty-six, three thousand dollars;
+
+Vol. vii. p. 507.
+
+For eighteenth of twenty instalments for the purchase of two thousand pounds of tobacco, stipulated in the second article of the treaty of theVol. vii. p. 507. third of September, eighteen hundred and thirty-six, four hundred dollars;
+
+Vol. vii. p. 507.
+
+For eighteenth of twenty instalments for farming utensils and cattle, stipulated in the second article of the treaty of the third of September,Vol. vii. p. 507. eighteen hundred and thirty-six, five hundred dollars;
+
+Vol. vii. p. 507.
+
+For eighteenth of twenty instalments for thirty barrels of salt, stipulated in the second article of the treaty of the third of September,Vol. vii. p. 507. eighteen hundred and thirty-six, one hundred and fifty dollars;
+
+Vol. vii. p. 507.
+
+For second of fifteen instalments for pay of miller, stipulated in the fourth article of the treaty of the eighteenth of October, eighteen hundredVol. ix. p. 952. and forty-eight, six hundred dollars.
+
+Vol. ix. p. 952.
+
+Omahas.—For blacksmith and assistant, during the pleasure of theOmahas. President, stipulated in the fourth article of the treaty of the fifteenth of July, eighteen hundred and thirty, seven hundred and twenty dollars:
+
+Omahas.
+
+For iron, steel, &c., for shops, during the pleasure of the President, stipulated in the fourth article of the treaty of the fifteenth of July,Vol. vii. p. 329. eighteen hundred and thirty, two hundred and twenty dollars;
+
+Vol. vii. p. 329.
+
+For agricultural implements, during the pleasure of the President, stipulated in the fourth article of the treaty of the fifteenth of July,Vol. vii. p. 329. eighteen hundred and thirty, five hundred dollars.
+
+Vol. vii. p. 329.
+
+Ottoes and Missourias.—For education, during the pleasure of theOttoes and Missourias.Vol. vii. p. 430 President, stipulated in the fourth article of the treaty of the twenty-first of September, eighteen hundred and thirty-three, five hundred dollars;
+
+Ottoes and Missourias.
+
+Vol. vii. p. 430
+
+For pay of farmer, during the pleasure of the President, stipulated in the fifth article of the treaty of the twenty-first of September, eighteenVol. vii. p. 480. hundred and thirty-three, six hundred dollars;
+
+Vol. vii. p. 480.
+
+For blacksmith and assistant, during the pleasure of the President, stipulated in the fourth article of the treaty of the fifteenth of July,Vol. vii. p. 329. eighteen hundred and thirty, seven hundred and twenty dollars;
+
+Vol. vii. p. 329.
+
+For iron, steel, &c., during the pleasure of the President, stipulated in the fourth article of the treaty of the fifteenth of July, eighteen hundredVol. vii. p. 329. and thirty, two hundred and twenty dollars.
+
+Vol. vii. p. 329.
+
+Ottowas.—For permanent annuity, stipulated in the fourth article ofOttowas.Vol. vii. p. 51. the treaty, of the treaty of the third of August, seventeen hundred and ninety-five, one thousand dollars;
+
+Ottowas.
+
+Vol. vii. p. 51.
+
+For permanent annuity, stipulated in the second article of the treaty of the seventeenth of November, eighteen hundred and seven, eightVol. vii. p. 105. hundred dollars;
+
+Vol. vii. p. 105.
+
+For permanent annuity, stipulated in the fourth article of the treaty of the seventeenth of September, eighteen hundred and eighteen, oneVol. vii. p. 170. thousand five hundred dollars;
+
+Vol. vii. p. 170.
+
+For permanent annuity, stipulated in the fourth article of the treaty of the twenty-ninth of August, eighteen hundred and twenty-one, oneVol. vii. p. 220. thousand dollars.
+
+Vol. vii. p. 220.
+
+Ottowas and Chippewas.Ottowas and Chippewas.—For nineteenth of twenty instalments, stipulated in the fourth article of the treaty of the twenty-eighth day of Vol. vii. p. 492.March, eighteen hundred and thirty-six, thirty thousand dollars;
+
+Ottowas and Chippewas.
+
+Vol. vii. p. 492.
+
+For interest to be paid as annuity, on two hundred thousand dollars, at six per cent, per annum, stipulated in the resolution of the Senate of the Vol. vii. p. 492.twenty-seventh of May, eighteen hundred and thirty-six, twelve thousand dollars;
+
+Vol. vii. p. 492.
+
+For education for twenty years, and during the pleasure of Congress, stipulated in the fourth article of the treaty of the twenty-eighth of March, Vol. vii. p. 492.eighteen hundred and thirty-six, five thousand dollars;
+
+Vol. vii. p. 492.
+
+For missions for twenty years, and during the pleasure of Congress, stipulated in the fourth article of the treaty of the twenty-eighth of Vol. vii. p. 492.March, eighteen hundred and thirty-six, three thousand dollars;
+
+Vol. vii. p. 492.
+
+For vaccine matter, medicines, and pay of physicians, so long as the Indians remain on their reservation, stipulated in the fourth article of the Vol. vii. p. 492.treaty of the twenty-eighth of March, eighteen hundred and thirty-six, three hundred dollars;
+
+Vol. vii. p. 492.
+
+For nineteenth of twenty instalments, for the purchase of provisions, stipulated in the fourth article of the treaty of the twenty-eighth of Vol. vii. p. 492.March, eighteen hundred and thirty-six, two thousand dollars;
+
+Vol. vii. p. 492.
+
+For nineteenth of twenty instalments for the purchase of six thousand five hundred pounds of tobacco, stipulated in the fourth article of the Vol. vii. p. 492.treaty of the twenty-eighth of March, eighteen hundred and thirty-six, eight hundred dollars;
+
+Vol. vii. p. 492.
+
+For nineteenth of twenty instalments for the purchase of one hundred barrels of salt, stipulated in the fourth article of the treaty of the twenty-eighth Vol. vii. p. 492.of March, eighteen hundred and thirty-six, two hundred dollars;
+
+Vol. vii. p. 492.
+
+For nineteenth of twenty instalments, for the purchase of five hundred fish barrels, stipulated in the fourth article of the treaty of the twenty-eighth Vol. vii. p. 492.of March, eighteen hundred and thirty-six, four hundred dollars;
+
+Vol. vii. p. 492.
+
+For three blacksmiths and assistants, for twenty years, and during the pleasure of Congress, stipulated in the seventh article of the treaty of Vol. vii. p. 492.the twenty-eighth of March, eighteen hundred and thirty-six, two thousand one hundred and sixty dollars;
+
+Vol. vii. p. 492.
+
+For iron, steel, &c. for shops, for twenty years, and during the pleasure of Congress, stipulated in the seventh article of the treaty of the Vol. vii. p. 492.twenty-eighth of March, eighteen hundred and thirty-six, six hundred and sixty dollars;
+
+Vol. vii. p. 492.
+
+For gunsmith at Mackinac for twenty years, and during the pleasure of Congress, stipulated in the seventh article of the treaty of the twenty-eighth Vol. vii. p. 492.of March, eighteen hundred and thirty-six, six hundred dollars;
+
+Vol. vii. p. 492.
+
+For iron, steel, &c. for shop, for twenty years, and during the pleasure of Congress, stipulated in the seventh article of the treaty of the twenty-Vol. vii. p. 493.eighth of March, eighteen hundred and thirty-six, two hundred and twenty dollars;
+
+Vol. vii. p. 493.
+
+For two farmers and assistant, during the pleasure of the President, stipulated in the seventh article of the treaty of the twenty-eighth of Vol. vii. p. 492.March, eighteen hundred and thirty-six, one thousand six hundred dollars;
+
+Vol. vii. p. 492.
+
+For two mechanics, during the pleasure of the President, stipulated Vol. vii. p. 492.in the seventh article of the treaty of the twenty-eighth of March, eighteen hundred and thirty-six, one thousand two hundred dollars.
+
+Vol. vii. p. 492.
+
+Osages.Vol. vii. p. 576.Osages.—For sixteenth of twenty instalments as annuity, stipulated in the second article of the treaty of the eleventh of January, eighteen hundred and thirty-nine, twenty thousand dollars;
+
+Osages.
+
+Vol. vii. p. 576.
+
+For sixteenth of twenty instalments for two smiths’ establishments, Vol. vii. p. 576.stipulated in the second article of the treaty of the eleventh of January, eighteen hundred and thirty-nine, two thousand dollars;
+
+Vol. vii. p. 576.
+
+For interest on sixty-nine thousand one hundred and twenty dollars at five per centum, being the valuation of fifty-four sections of land, setVol. vii. p. 242. apart by the treaty of the second of June, eighteen hundred and twenty-five, for educational purposes, per resolution of the Senate of the nineteenth of January, eighteen hundred and thirty-eight, three thousand four hundred and fifty-six dollars.
+
+Vol. vii. p. 242.
+
+Piankeshaws.—For permanent annuity, stipulated in the fourth articlePiankeshaws.Vol. vii. p. 51. of the treaty of the third of August, seventeen hundred and ninety-five, five hundred dollars;
+
+Piankeshaws.
+
+Vol. vii. p. 51.
+
+For permanent annuity, stipulated in the third article of the treaty of the thirtieth of December, eighteen hundred and five, three hundredVol. vii. p. 101. dollars.
+
+Vol. vii. p. 101.
+
+Pawnees.—For agricultural implements, during the pleasure of thePawnees. President, stipulated in the fourth article of the treaty of the ninth ofVol. vii. p. 448. October, eighteen hundred and thirty-three, one thousand dollars.
+
+Pawnees.
+
+Vol. vii. p. 448.
+
+Pottawatomies of Huron.—For permanent annuity, stipulated in thePottawatomies of Huron.Vol. vii. p. 107. second article of the treaty of the seventeenth of November, eighteen hundred and seven, four hundred dollars.
+
+Pottawatomies of Huron.
+
+Vol. vii. p. 107.
+
+Pottawatomies.—For permanent annuity, stipulated in the fourth articlePottawatomies.Vol. vii. p. 51. of the treaty of the third of August, seventeen hundred and ninety-five, one thousand dollars;
+
+Pottawatomies.
+
+Vol. vii. p. 51.
+
+For permanent annuity, stipulated in the third article of the treaty of the thirtieth of September, eighteen hundred and nine, five hundredVol. vii. p. 114. dollars;
+
+Vol. vii. p. 114.
+
+For permanent annuity, stipulated in the third article of the treaty of the second of October, eighteen hundred and eighteen, twp thousand fiveVol. vii. p. 185. hundred dollars;
+
+Vol. vii. p. 185.
+
+For permanent annuity, stipulated in the second article of the treaty of the twentieth of September, eighteen hundred and twenty eight, twoVol. vii. p. 317. thousand dollars;
+
+Vol. vii. p. 317.
+
+For life annuity to chiefs, stipulated in the second article of the treaty of the twentieth of September, eighteen hundred and twenty-eight, oneVol. vii. p. 317. hundred dollars;
+
+Vol. vii. p. 317.
+
+For permanent annuity, stipulated in the second article of the treaty of the twenty-ninth of July, eighteen hundred and twenty-nine, sixteenVol. vii. p. 320. thousand dollars;
+
+Vol. vii. p. 320.
+
+For life annuity to chiefs, stipulated in the third article of the treaty of the twentieth of October, eighteen hundred and thirty-two, four hundredVol. vii. p. 379. dollars;
+
+Vol. vii. p. 379.
+
+For nineteenth of twenty instalments as annuity, stipulated in the third article of the treaty of the twenty-sixth of September, eighteen hundredVol. vii. p. 895. and thirty-three, fourteen thousand dollars;
+
+Vol. vii. p. 895.
+
+For life annuity to chiefs, stipulated in the third article of the treaty of the twenty-sixth of September, eighteen hundred and thirty-three,Vol. vii. p. 396. seven hundred dollars;
+
+Vol. vii. p. 396.
+
+For nineteenth of twenty instalments as annuity, stipulated in the second supplemental article of the treaty of the twenty-sixth of September,Vol. vii. p. 395. eighteen hundred and thirty-three, two thousand dollars;
+
+Vol. vii. p. 395.
+
+For permanent provision for the purchase of salt, stipulated in the third article of the treaty of the seventh of June, eighteen hundred andVol. vii. p. 75. three, one hundred and forty dollars;
+
+Vol. vii. p. 75.
+
+For permanent provision for the purchase of one hundred and sixty bushels of salt, stipulated in the third article of the treaty of the sixteenthVol. vii. p. 298. of October, eighteen hundred and twenty-six, three hundred and twenty dollars;
+
+Vol. vii. p. 298.
+
+For education during the pleasure of Congress, stipulated in the third article of the treaty of the sixteenth of October, eighteen hundred andVol. vii. p. 298. twenty-six, two thousand dollars;
+
+Vol. vii. p. 298.
+
+For permanent provision for blacksmith and assistant, stipulated in234 Vol. vii. p. 296.the third article of the treaty of the sixteenth of October, eighteen hundred and twenty-six, seven hundred and twenty dollars;
+
+Vol. vii. p. 296.
+
+For permanent provision for iron, steel. &c. for shop, stipulated in the Vol. vii. p. 296.third article of the treaty of the sixteenth of October, eighteen hundred and twenty-six, two hundred and twenty dollars;
+
+Vol. vii. p. 296.
+
+For education during the pleasure of Congress, stipulated in the secondVol. vii. p. 317. article of the treaty of the twentieth of September, eighteen hundred and twenty-eight, one thousand dollars;
+
+Vol. vii. p. 317.
+
+For permanent provision for the payment in money, in lieu of two thousand pounds of tobacco, fifteen hundred pounds of iron, and three hundred and fifty pounds of steel, stipulated in the second article of the Vol. vii. p. 317.treaty of the twentieth of September, eighteen hundred and twenty-eighth, and the tenth article of the treaty of the fifth of June, eighteen hundred and forty-six, three hundred dollars;
+
+Vol. vii. p. 317.
+
+For permanent provision for blacksmith and assistant, stipulated in Vol. vii. p. 317.the second article of the treaty of the twentieth of September, eighteen hundred and twenty-eight, seven hundred and twenty dollars;
+
+Vol. vii. p. 317.
+
+For permanent provision for iron, steel, &c. for shop, stipulated in Vol. vii. p. 317.the second article of the treaty of the twentieth of September, eighteen hundred and twenty-eight, two hundred and twenty dollars;
+
+Vol. vii. p. 317.
+
+For permanent provision for the purchase of fifty barrels of salt, stipulated Vol. vii. p. 320.in the second article of the treaty of the twenty-ninth of July, eighteen hundred and twenty-nine, two hundred and fifty dollars;
+
+Vol. vii. p. 320.
+
+For education during the pleasure of Congress, stipulated in the fourth Vol. vii. p. 401.article of the treaty of the twenty-seventh of October, eighteen hundred and thirty-two, two thousand dollars;
+
+Vol. vii. p. 401.
+
+For interest on six hundred and forty-three thousand dollars, at five per centum, stipulated in the seventh article of the treaty, of the fifth of Vol. ix. p. 854.June, eighteen hundred and. forty-six, thirty-two thousand one hundred and fifty dollars;
+
+Vol. ix. p. 854.
+
+To supply a deficiency in the appropriation of September thirtieth, 1850, ch. 91.eighteen hundred and fifty for the payment of the balance of the awards of General William B. Mitchell, Commissioner under the treaty of Chicago of the twenty-sixth of September, eighteen hundred and thirty-three, with the Pottawatomies, reported by him to the Secretary of War on the twenty-eighth day of January, eighteen hundred and forty-one, as adjudicated and approved by the said Secretary in his decision of March the third, eighteen hundred and forty-one, the sum of four thousand two hundred dollars.
+
+1850, ch. 91.
+
+Quapaws.Vol. vii. p. 425.Quapaws.—For education, during the pleasure of the President, stipulated in the third article of the treaty of the thirteenth of May, eighteen hundred and thirty-three, one thousand dollars;
+
+Quapaws.
+
+Vol. vii. p. 425.
+
+For blacksmith and assistant, during the pleasure of the President, Vol. Vii. p. 425.stipulated in the third article of the treaty of the thirteenth of May, eighteen hundred and thirty-three, eight hundred and forty dollars;
+
+Vol. Vii. p. 425.
+
+For iron, steel, etc. for shop, during the pleasure of the President, Vol. vii. p. 425.stipulated in the third article of the treaty of the thirteenth of May, eighteen hundred and thirty-three, two hundred and twenty dollars;
+
+Vol. vii. p. 425.
+
+For pay of farmer, during the pleasure of the President, stipulated in Vol. vii. p. 425.the third article of the treaty of the thirteenth of May, eighteen hundred and thirty-three, six hundred dollars.
+
+Vol. vii. p. 425.
+
+Six Nations of New York.Vol. vii. p. 46.Six Nations of New York.—For permanent annuity, stipulated in the sixth article of the treaty of the eleventh of November, seventeen hundred and ninety-four, four thousand five hundred dollars.
+
+Six Nations of New York.
+
+Vol. vii. p. 46.
+
+Senecas of New York.1831, ch. 26.Senecas of New York.—For permanent annuity, in lieu of interest on stock, per act of the nineteenth of February, eighteen hundred and thirty-one, six thousand dollars.
+
+Senecas of New York.
+
+1831, ch. 26.
+
+For interest, in lieu of investment, on seventy-five thousand dollars, at five 1846, ch. 34.per centum, per act of twenty-seventh of June, eighteen hundred and forty-six, three thousand seven hundred and fifty dollars.
+
+1846, ch. 34.
+
+Stockbridges.—For interest on sixteen thousand five hundred dollars,Stockbridges.Vol. ix. p. 957. at five per centum, stipulated in the ninth article of the treaty of the twenty-fourth of November, eighteen hundred and forty-eight, eight hundred and twenty-five dollars;
+
+Stockbridges.
+
+Vol. ix. p. 957.
+
+For the reappropriation of this amount, being a part of the sum carried to the surplus fund per warrant number thirteen, dated the thirtieth of June, eighteen hundred and forty-six, for payment of claims (of that portion of the Stockbridge and Munsee tribe of Indians who emigrated West) under the sixth article of the treaty of September third, eighteenVol. vii. p. 581. hundred and thirty-nine, seven hundred and two dollars.
+
+Vol. vii. p. 581.
+
+Sioux of Mississippi.—For interest on three hundred thousand dollars,Sioux of Mississippi.Vol. vii. p. 638. at five per centum, stipulated in the second article of the treaty of the twenty-ninth of September, eighteen hundred and thirty-seven, fifteen thousand dollars;
+
+Sioux of Mississippi.
+
+Vol. vii. p. 638.
+
+For seventeenth of twenty instalments as annuity in goods, stipulated in the second article of the treaty of the twenty-ninth of September, eighteen hundred and thirty-seven, ten thousand dollars;
+
+For seventeenth of twenty instalments for the purchase of medicines, agricultural implements, and stock, and for support of farmers, physicians, and blacksmith, &c., stipulated in the second article of the treaty ofVol. vii. p. 638. the twenty-ninth of September, eighteen hundred and thirty-seven, eight thousand two hundred and fifty dollars;
+
+Vol. vii. p. 638.
+
+For seventeenth of twenty instalments for the purchase of provisions, stipulated in the second article of the treaty of the twenty-ninth ofVol. vii. p. 638. September, eighteen hundred and thirty-seven, five thousand five hundred dollars;
+
+Vol. vii. p. 638.
+
+For second of fifty instalments of interest, at the rate of five per centum, on one million three hundred and sixty thousand dollars, stipulated in the fourth article of the treaty of the twenty-third of July, one thousand eight hundred and fifty-one, sixty-eight thousand dollars;
+
+For second of fifty instalments of interest, at the rate of five per centum, on one hundred and twelve thousand dollars, being the amount in lieu of the reservation set apart in the third article per Senate’s amendment to treaty twenty-third July, one thousand eight hundred and fifty-one, five thousand six hundred dollars;
+
+For second of fifty instalments of interest, at the rate of five per centum on one million one hundred and sixty thousand dollars, stipulated in the fourth article of the treaty of fifth of August, one thousand eight hundred and fifty-one, fifty-eight thousand dollars;
+
+For second of fifty instalments of interest, at the rate of five per centum, on sixty-nine thousand dollars, being the amount allowed in lieu of the reservation of lands set apart by the third article per Senate’s amendment to treaty of fifth of August, one thousand eight hundred and fifty-one, three thousand four hundred and fifty dollars.
+
+Sacs and Foxes of Missouri.—For interest on one hundred and fifty-sevenSacs and Foxes of Missouri. thousand four hundred dollars, at five per centum, stipulated in the second article of the treaty of the twenty-first of October, eighteen hundredVol. vii. p. 540. and thirty-seven, seven thousand eight hundred and seventy dollars.
+
+Sacs and Foxes of Missouri.
+
+Vol. vii. p. 540.
+
+Sacs and Foxes of Mississippi.—For permanent annuity, stipulatedSacs and Foxes of Mississippi.Vol. vii. p. 85. in the third article of the treaty of the third of November, eighteen hundred and four, one thousand dollars;
+
+Sacs and Foxes of Mississippi.
+
+Vol. vii. p. 85.
+
+For twenty-second of thirty instalments, as annuity, stipulated in the third article of the treaty of the twenty-first of September, eighteen hundredVol. vii. p. 375. and thirty-two, twenty thousand dollars;
+
+Vol. vii. p. 375.
+
+For twenty-second of thirty instalments for gunsmith, stipulated in the fourth article of the treaty of the twenty-first of September, eighteenVol. vii. p. 375. hundred and thirty-two, six hundred dollars;
+
+Vol. vii. p. 375.
+
+For twenty-second of thirty instalments for iron, steel, etc., for shop, stipulated in the fourth article of the treaty of the twenty-first of Sep-Vol. vii. p. 875.236tember, eighteen hundred and thirty-two, two hundred and twenty dollars;
+
+Vol. vii. p. 875.
+
+For twenty-second of thirty instalments for blacksmith and assistant, Vol. vii. p. 375.stipulated in the fourth article of the treaty of the twenty-first of September, eighteen hundred and thirty-two, eight hundred and forty dollars;
+
+Vol. vii. p. 375.
+
+For twenty-second of thirty instalments for iron, steel, etc., stipulated Vol. vii. p. 375.in the fourth article of the treaty of the twenty-first of September, eighteen hundred and thirty-two, two hundred and twenty dollars;
+
+Vol. vii. p. 375.
+
+For twenty-second of thirty instalments for forty barrels of salt, stipulated Vol. vii. p. 375.in the fourth article of the treaty of the twenty-first of September, eighteen hundred and thirty-two, two hundred dollars;
+
+Vol. vii. p. 375.
+
+For twenty-second of thirty instalments for forty kegs of tobacco, stipulated Vol. vii. p. 375.in the fourth article of the treaty of the twenty-first of September, eighteen hundred and thirty-two, eight hundred dollars;
+
+Vol. vii. p. 375.
+
+For interest on two hundred thousand dollars at five per centum, stipulated Vol. vii. p. 596.in the second article of the treaty of the twenty-first of October, eighteen hundred and thirty-seven, ten thousand dollars;
+
+Vol. vii. p. 596.
+
+For interest on eight hundred thousand dollars at five per centum, stipulated Vol. vii. p. 596.in the second article of the treaty of the eleventh of October, eighteen hundred and forty-two, forty thousand dollars.
+
+Vol. vii. p. 596.
+
+Shawnees.Vol. vii. p. 51.Shawnees.—For permanent annuity, stipulated in the fourth article of the treaty of the third of August, seventeen hundred and ninety-five, one thousand dollars;
+
+Shawnees.
+
+Vol. vii. p. 51.
+
+For permanent annuity, stipulated in the fourth article of the treaty Vol. vii. p. 161.of the twenty-ninth of September, eighteen hundred and seventeen, two thousand dollars;
+
+Vol. vii. p. 161.
+
+For permanent provision for the purchase of salt, stipulated in the third Vol. vii. p. 75.article of the treaty of the seventh of June, eighteen hundred and three, sixty dollars;
+
+Vol. vii. p. 75.
+
+For blacksmith and assistant, during the pleasure of the President, stipulated Vol. vii. p. 356.in the fourth article of the treaty of the eight of August, eighteen hundred and thirty-one, eight hundred and forty dollars;
+
+Vol. vii. p. 356.
+
+For iron, steel, &c., during the pleasure of the President, stipulated Vol. vii. p. 856.in the fourth article of the treaty of the eighth of August, eighteen hundred and thirty-one, two hundred and twenty dollars;
+
+Vol. vii. p. 856.
+
+For payment in full of all claim under that part of the treaty of eighteen Vol. vii. p. 356.hundred and thirty-one which has relation to the grant of one hundred thousand acres of land, in fee simple, to the then Ohio Shawnees, sixty-six thousand two hundred and forty-six dollars and twenty-three cents: Provided, That the receipt therefor shall specify that it is in full satisfaction of such claim: Provided, That this appropriation shall not be held to affect the title of the Ohio Shawnees to land under the treaties of eighteen hundred and twenty-five, and eighteen hundred and thirty-one, within the fifty miles square ceded to the Shawnees of Missouri by the treaty of eighteen hundred and twenty-five.
+
+Vol. vii. p. 356.
+
+Senecas and Shawnees.Vol. vii. p. 179.Senecas and Shawnees.—For permanent annuity, stipulated in the fourth article of the treaty of the seventeenth of September, eighteen hundred and eighteen, one thousand dollars;
+
+Senecas and Shawnees.
+
+Vol. vii. p. 179.
+
+For blacksmith and assistant, during the pleasure of the President, Vol. vii. p. 352.stipulated in the fourth article of the treaty of the twentieth of July, eighteen hundred and thirty-one, eight hundred and forty dollars;
+
+Vol. vii. p. 352.
+
+For iron, steel, &c., for shops, during the pleasure of the President, Vol. vii. p. 352.stipulated in the fourth article of the treaty of the twentieth of. July, eighteen hundred and thirty-one, two hundred and twenty dollars.
+
+Vol. vii. p. 352.
+
+Senecas.Vol. vii. p. 161.Senecas.—For permanent annuity, stipulated in the fourth article of the treaty of the twenty-ninth of September, eighteen hundred and seventeen, five hundred dollars;
+
+Senecas.
+
+Vol. vii. p. 161.
+
+For permanent annuity, stipulated in the fourth article of the treaty of the seventeenth of September, eighteen hundred and eighteen, fiveVol. vii. p. 179. hundred dollars;
+
+Vol. vii. p. 179.
+
+For blacksmith and assistant, during the pleasure of the President, stipulated in the fourth article of the treaty of the twenty-eighth ofVol. vii. p. 349. February, eighteen hundred and thirty-one, eight hundred and forty dollars;
+
+Vol. vii. p. 349.
+
+For iron, steel, &c., for shop, during the pleasure of the President, stipulated in the fourth article of the treaty of the twenty-eighth ofVol. vii. p. 349. February, eighteen hundred and thirty-one, two hundred and twenty dollars;
+
+Vol. vii. p. 349.
+
+For pay of miller, during the pleasure of the President, stipulated in the fourth article of the treaty of the twenty-eighth of February,Vol. vii. p. 349. eighteen hundred and thirty-one, six hundred dollars.
+
+Vol. vii. p. 349.
+
+Wyandots.—For permanent annuity, stipulated in the third article ofWyandots. the treaty of the seventeenth of March, eighteen hundred and forty-two, seventeen thousand five hundred dollars;
+
+Wyandots.
+
+For permanent provision for blacksmith and assistant, stipulated in the eighth article of the treaty of the seventeenth of March, eighteenVol. vii. p. 592. hundred and forty-two, eight hundred and forty dollars;
+
+Vol. vii. p. 592.
+
+For permanent provision for iron, steel, &c. for shop, stipulated in the eighth article of the treaty of the seventeenth of March, eighteen hundred and forty-two,Vol. vii. p. 592. three hundred and seventy dollars;
+
+Vol. vii. p. 592.
+
+For permanent provision for education, stipulated in the fourth article of the treaty of the seventeenth of March, eighteen hundred and forty-two,Vol. vii. p. 592. five hundred dollars.
+
+Vol. vii. p. 592.
+
+Weas.—For permanent annuity, stipulated in the fifth article of theWeas.Vol. vii. p. 187. treaty of the second of October, eighteen hundred and eighteen, three thousand dollars.
+
+Weas.
+
+Vol. vii. p. 187.
+
+Winnebagoes.—For twenty-fifth of thirty instalments as annuity, stipulatedWinnebagoes.Vol. vii. p. 323. in the second article of the treaty of the first of August, eighteen hundred and twenty-nine, eighteen thousand dollars;
+
+Winnebagoes.
+
+Vol. vii. p. 323.
+
+For twenty-second of twenty-seven instalments, as annuity, stipulated in the third article of the treaty of the fifteenth of September, eighteenVol. vii. p. 371. hundred and thirty-two, ten thousand dollars;
+
+Vol. vii. p. 371.
+
+For twenty-fifth of thirty instalments, for the purchase of fifty barrelsVol. vii. p. 323. of salt, stipulated in the second article of the treaty of the first of August, eighteen hundred and twenty-nine, two hundred and fitly dollars;
+
+Vol. vii. p. 323.
+
+For twenty-fifth of thirty instalments, for the purchase of three thousand pounds of tobacco, stipulated in the second article of the treaty of the first of August,Vol. vii. p. 323. eighteen hundred and twenty-nine, six hundred dollars;
+
+Vol. vii. p. 323.
+
+For twenty-second of twenty-seven instalments, for the purchase of one thousand five hundred pounds of tobacco, stipulated in the fifth article of the treaty of the fifteenth of September, eighteenVol. vii. p. 371. hundred and thirty-two, three hundred dollars;
+
+Vol. vii. p. 371.
+
+For twenty-fifth of thirty instalments for three blacksmiths and assistants, stipulated in the third article of the treaty of the first of August,Vol. vii. p. 323. eighteen hundred and twenty-nipe, two thousand one hundred and sixty dollars;
+
+Vol. vii. p. 323.
+
+For twenty-fifth of thirty instalments for iron, steel, &c., for shop, stipulated in the third article of the treaty of the first of August, eighteenVol. vii. p. 323. hundred and twenty-nine, six hundred and sixty dollars;
+
+Vol. vii. p. 323.
+
+For twenty-fifth of thirty instalments, for laborers and oxen, stipulated in the third article of the treaty of the first of August, eighteen hundredVol. vii. p. 323. and twenty-nine, three hundred and sixty-five dollars;
+
+Vol. vii. p. 323.
+
+For twenty-second of twenty-seven instalments, for education, stipulated in the fourth article of the treaty of the fifteenth of September,Vol. vii. p. 371. eighteen hundred and thirty-two, three thousand dollars;
+
+Vol. vii. p. 371.
+
+For twenty-second of twenty-seven instalments, for six agriculturists, purchase of oxen, ploughs, and other implements, stipulated in the fifth Vol. vii. p. 371.article of the treaty of the fifteenth of September, eighteen hundred and thirty-two, two thousand five hundred dollars;
+
+Vol. vii. p. 371.
+
+For twenty-second of twenty-seven instalments for pay of two physicians, Vol. vii. p. 371.stipulated in the treaty of the fifteenth of September, eighteen hundred and thirty-two, four hundred dollars;
+
+Vol. vii. p. 371.
+
+For interest on one million one hundred thousand dollars, at five per Vol. vii. p. 545.centum, stipulated in the fourth article of the treaty of the first of November, eighteen hundred and thirty-seven, fifty-five thousand dollars;
+
+Vol. vii. p. 545.
+
+For interest on eighty-five thousand dollars at five per centum, stipulated Vol. ix. p. 878.in the fourth article of the treaty of the thirteenth of October, eighteen hundred and forty-six, four thousand two hundred and fifty dollars.
+
+Vol. ix. p. 878.
+
+Texas Indians.Agents, interpreters, and presents.Texas Indians.—For compensation to three special Agents and four Interpreters for the Indian tribes of Texas, and for the purchase of presents, thirty thousand dollars, of which the sum of fifteen thousand dollars may be used in such manner as the Secretary of the Interior may deem necessary for subsistence and preserving peace with said Indians.
+
+Texas Indians.
+
+Agents, interpreters, and presents.
+
+Miscellaneous.Treaty of Fort Laramie.Miscellaneous.—For payment of the third of ten instalments in provisions, merchandise, etc,, and the transportation of the same to certain tribes of Indians, per seventh article of the treaty of Fort Laramie, of seventeenth of September, one thousand eight hundred and fifty-one, Proviso.sixty thousand dollars: Provided, That the same shall not be paid until the said tribes of Indians shall have assented to the amendments of the Senate of the United States to the above recited treaty;
 
 Miscellaneous.
 
-For the repairs, preservation, and contingencies of the harbor-works on the Atlantic coast, ten thousand dollars.
+Treaty of Fort Laramie.
 
-For repairs and contingencies of harbors and rivers and to meet charges for transportation of officers and for fuel and quarters, the payment of which is no longer made by the Quartermaster’s Department, and for extra allowance to meet extra expenses under the special direction of the Secretary of War, ten thousand dollars.
+Proviso.
 
-Tennessee and Illinois Rivers.For the improvement of the navigation of the Tennessee River, fifty thousand dollars, in conformity with the estimates of the War Department of the thirteenth July, eighteen hundred and fifty-two, and for the improvement of the navigation of the Illinois River, the sum of thirty thousand dollars.
+Statistics.1847, ch. 66.1650, ch. 91.1851, ch. 12.1852, ch. 66.For continuing the collection and for publishing the statistics and other information, authorized by the act of third March, eighteen hundred and forty-seven, and subsequent acts, seventeen thousand six hundred and twenty dollars and fifty cents;
 
-Tennessee and Illinois Rivers.
+Statistics.
 
-Waukegan, (Ill.)For the improvement of the harbor and breakwater at Waukegan, Illinois, fifteen thousand dollars.
+1847, ch. 66.
 
-Waukegan, (Ill.)
+1650, ch. 91.
 
-Surveys in Georgia.That the Secretary of War cause to be examined and surveyed the rivers Savannah, from the city of Savannah, as high up as the city of Augusta, the Ockmulgee up to Macon, and the Flint up to Albany, and the Chattahoochee up to Columbus, in the State of Georgia, and to report to Congress the amount of money which may remove any obstructions to navigation, and that the sum of ten thousand dollars be appropriated for that purpose.
+1851, ch. 12.
 
-Surveys in Georgia.
+1852, ch. 66.
 
-St. Augustine.For filling in behind the United States sea-wall in the harbor of St Augustine, Florida, with earth, three thousand dollars.
+John P. Gaines and C. M. Walker.For the payment of the accounts of Governor John P. Gaines and Courtney M. Walker, for expenses incurred by them in quelling the difficulties with the Rogue River Indians of Oregon, in the year eighteen hundred and fifty-one, four thousand nine hundred and seventy-nine dollars;
 
-St. Augustine.
+John P. Gaines and C. M. Walker.
 
-Approved, August 30, 1852.
+Medals.To enable the Department to procure the medals of the next President of the United States for presentation to Chiefs and Headmen of the Indian tribes, twenty-five hundred dollars;
+
+Medals.
+
+Military reservations in California, Utah, and New Mexico, for Indians authorized.That the President of the United States, if upon examination he shall approve of the plan hereinafter provided for the protection of the Indians, be and he is hereby authorized to make five military reservations from the public domain in the State of California or the Territories of Utah and New Mexico bordering on said State, for Indian purposes: Provisos.Provided, That such reservations shall not contain more than twenty-five thousand acres in each: And provided further, That said reservation shall not be made upon any lands inhabited by citizens of California, and the sum of two hundred and fifty thousand dollars is hereby appropriated, out of any money in the Treasury not otherwise appropriated, to defray the expense of subsisting the Indians in California and removing them to said reservations for protection: Provided, further, if the foregoing 1855, ch. 204.plan shall be adopted by the President, the three Indian agencies in California shall be thereupon abolished.
+
+Military reservations in California, Utah, and New Mexico, for Indians authorized.
+
+Provisos.
+
+1855, ch. 204.
+
+Negotiations with Indians west of Missouri, and Iowa.And be it further enacted, That the President of the United States be, and he hereby is, authorized, immediately after the passage of this act, to enter into negotiation with the Indian tribes west of the States of Missouri and Iowa for the purpose of securing the assent of said tribes to the settlement of the citizens of the United States upon the lands claimed by said Indians, and for the purpose of extinguishing the title of said Indian tribes in whole or in part to said lands; and that, for theTHIRTY-SECOND CONGRESS. Sess. II. Ch. 139. 1853.239 purpose of carrying into effect the provisions of this section, the sum of fifty thousand dollars is hereby appropriated, out of any moneys in the Treasury not otherwise appropriated.
+
+Negotiations with Indians west of Missouri, and Iowa.
+
+And be it further enacted, That no part of the appropriationsPayments to tribes how made, 1854, ch. 107, §2. herein made, or that may hereafter be made, for the benefit of any Indian, or tribe, or part of a tribe of Indians, shall be paid to any attorney or agent of such Indian, or tribe, or part of a tribe, but shall in every case be paid directly to the Indian or Indians themselves to whom it shall be due, or to the tribe or part of a tribe per capita, unless the imperious interest of the Indian or Indians or some treaty stipulation shall require the payment to be made otherwise, under the special direction of the President; nor shall the Executive branch of the Government now orContracts with agents not recognized. hereafter recognize any contract between any Indian, or tribe, or part of a tribe, and any attorney or agent for the prosecution of any claim against any of the Departments of the Government; and that the sum of six hundred and eighty-two dollars be appropriated, out of any moneys in the Treasury not otherwise appropriated, to enable the Commissioner of Indian Affairs to pay the amount due the legal representatives of Armee, a Cherokee, in accordance with the recommendation of the Secretary of the Interior and the Commissioner of Indian Affairs.
+
+Payments to tribes how made, 1854, ch. 107, §2.
+
+Contracts with agents not recognized.
+
+And be it further enacted, That if any officer who is or mayTaking receipts for larger sums than are paid, to be deemed embezzlement. hereafter be charged with the payment of any of the appropriations made by this or any other act of Congress shall pay to any cleric, or other employee of the United States, a sum less than that provided by law, and require such employee to receipt or give voucher for an amount greater than that actually paid to and received by him, such officer thus acting shall be deemed guilty of embezzlement, shall be fined in a sum doublePenalty. the amount so withheld from any employee of Government, and shall be imprisoned for the term of two years, and may be prosecuted and punished in any court of the United States, having jurisdiction for the trial of such offences, in the district where such offence shall be committed.
+
+Taking receipts for larger sums than are paid, to be deemed embezzlement.
+
+Penalty.
+
+Approved, March 3, 1853.
