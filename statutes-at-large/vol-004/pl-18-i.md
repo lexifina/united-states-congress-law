@@ -1,15 +1,13 @@
-## An Act
+## Resolution
 
-making a partial appropriation for the year one thousand eight hundred and twenty-four [five.]
+authorizing the public documents, printed by order of Congress, to be furnished to the Gardiner Lyceum.
 
-Dec. 15, 1824.
+March 3, 1825.
 
-[Obsolete.]
+Resolved by the Senate and House of Representatives of the United States of America, in Congress assembled,
 
-265,000 dollars appropriated for the Senate and House of Representatives.
+One copy of Seybert’s Statistical Annals, &c., to be furnished the Gardiner Lyceum.
 
-1825, ch. 13.
+That one copy of Seybert’s Statistical Annals, and of Pitkin’s Statistical View, and also one copy of the public journals of the Senate and House of Representatives, and of the documents published under the orders of the Senate and House of Representatives, respectively, which have been, or shall be, published, by virtue of a resolution passed December twenty-seventh, one thousand eight hundred and thirteen, be transmitted to the executive of the state of Maine, for the use and benefit of the Gardiner Lyceum, in said state.
 
-That the sum of two hundred and sixty-five thousand dollars be, and the same is hereby, appropriated, for the compensation granted by law to the Senate and House of Representatives, and to the officers and clerks, and servants of both houses of Congress, and for defraying the contingent expenses thereof; and that the same be paid out of any money in the treasury not otherwise appropriated.
-
-Approved, December 15, 1824.
+Approved, March 3, 1825.
