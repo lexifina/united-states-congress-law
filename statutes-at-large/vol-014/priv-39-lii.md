@@ -1,11 +1,11 @@
 ## An Act
 
-granting Pension to Virginia K. V. Moore.
+for the Relief of Lemuel Worster.
 
-April 17, 1866.
+Feb. 18, 1867.
 
-That the Secretary of the Interior be, and he is hereby, authorized and directed to place the name of Pension to Virginia K. V. Moore.Virginia K. V. Moore, daughter of Richard D. Moore, deceased, late of Co. “K,” seventy-second regiment Illinois Volunteers, on the list of invalid pensioners, and pay to her, or her legally appointed guardian, the sum of eight dollars per month, from December third, eighteen hundred and sixty-three, the date of the death of Richard D. Moore, until she shall have attained the age of sixteen years.
+That the Secretary of the InteriorPension to Lemuel Worster. be, and he is hereby, directed to place the name of Lemuel Worster, of Lebanon, York county, and State of Maine, upon the roll of invalid pensioners, and pay to him the sum of eight dollars per month.
 
-Pension to Virginia K. V. Moore.
+Pension to Lemuel Worster.
 
-Approved, April 17, 1866.
+Approved, February 18, 1867.
