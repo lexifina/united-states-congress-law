@@ -1,19 +1,17 @@
 ## An Act
 
-For the relief of John Cestnik, junior.
+For the relief of Thomas B. Smith.
 
-December 15, 1921.
+December 14, 1922.
 
-[H. R. 5511.]
+[H. R. 8264.]
 
-[Private, No. 16.]
+[Private, No. 151.]
 
-That the Northern PacificJohn Cestnik, jr. Homestead entry of, confirmed. Relinquishment by Northern Pacific Railway Company, and lieu selection allowed. Railway Company, upon its filing with the Secretary of the Interior a proper relinquishment disclaiming in favor of the United States all title and interest in or to the south half of the southwest quarter, section eleven, township eight south, range twenty east, in the Bozeman, Montana, land district, under its mineral indemnity selection, list numbered one hundred forty-six, embracing said tract, shall be entitled to select and receive a patent for other vacant unreserved nonmineral public lands of an equal area in that State; and the Secretary of the Interior is hereby authorized and directed to permit, after the filing of such relinquishment by said railway company, the homestead entry of John Cestnik, junior, to remain intact as though said entry had been properly allowed, the same to remain subject to compliance with the laws governing entries of like character.
+That the Secretary of the Thomas B. Smith,Reimbursement to.Treasury be, and he is hereby, authorized and directed to pay, out 1765 1766of any money in the Treasury not otherwise appropriated, to Thomas B. Smith, of Cheriton, Virginia, the sum of $185.66, to reimburse him for expenses incurred by him from April 20 to June 6, 1917, for travel performed by him while an ensign with the United States Naval Reserve Force attached to the Seventh Squadron, United States Navy.
 
-John Cestnik, jr.
+Thomas B. Smith,
 
-Homestead entry of, confirmed.
+Reimbursement to.
 
-Relinquishment by Northern Pacific Railway Company, and lieu selection allowed.
-
-Approved, December 15, 1921.
+Approved, December 14, 1922.
