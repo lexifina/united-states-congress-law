@@ -1,13 +1,11 @@
 ## An Act
 
-for the relief of the heirs and legal representatives of Nicholas Vreeland, deceased.
+for the relief of Pierre Dennis De La Ronde.
 
-April 5, 1820.
+March 2, 1821.
 
-That the proper accounting officers of the treasuryClaim to be settled. department be authorized to audit and settle the claim of the heirs and legal representatives of Nicholas Vreeland, deceased, on account of a certificate issued to the said Nicholas Vreeland, on the thirtieth of November, one thousand seven hundred and eighty-four, for two hun- SIXTEENTH CONGRESS. Sess. I. Ch. 31, 32, 33, 34. 1820. 239 dred and forty-five dollars and sixty-six ninetieths, and numbered sixteen hundred and fifty; which certificate is alleged to have been accidentally destroyed, and appears, by the records of the treasury, to be outstanding and unpaid; and to pay to the surviving executors of said deceased, for the use and benefit of the heirs and representatives of the said deceased, the principal of said certificate, and so much of the interest thereof as may remain due thereon: Provided, That the saidProviso. surviving executors execute and deliver to the comptroller of the treasury a bond of indemnity, in such sum, and with such security, as the said comptroller may direct and approve.
+That there be paid to Pierre Dennis De La Ronde, or his legal representatives, out of any money in the treasury not otherwiseTo be paid for injury sustained from U. S. troops. appropriated, the sum of five thousand seven hundred seventy dollars and fifty cents, in full for the injury sustained by him, in consequence of his plantation and buildings having been occupied by the troops of the United States, from the twenty-third to the twenty-eighth of December, eighteen hundred and fourteen.
 
-Claim to be settled.
+To be paid for injury sustained from U. S. troops.
 
-Proviso.
-
-Approved, April 5, 1820.
+Approved, March 2, 1821.
