@@ -1,27 +1,27 @@
 ## An Act
 
-changing the times of holding the circuit and district courts of the United States for the districts of East and West Tennessee.(a)(a) See notes to the act of June 18, 1839, chap. 3.
+to amend the charter of the town of Alexandria.
 
-May 18, 1842.
+Feb. 15, 1843.
 
-That the circuit and Act of June 18, 1838, ch. 118. Act of Jan. 18, 1839, ch. 3. Vol. 2, 273. Times of holding said courts in East Tennessee. West Tennessee.district courts of the United States for the district of East Tennessee, shall hereafter be held at Knoxville in said district, on the first Mondays in November and May, in each and every year, instead of the times heretofore fixed by law; and that the circuit and district courts for the district of West Tennessee shall hereafter be held at Jackson, in said district, on the second Mondays in October and April, in each and every year, instead of the times heretofore fixed by law—the spring terms of said circuit court at Knoxville and Jackson, as herein provided, to be held by the district judge; and should any difficult question of law arise The judge may adjourn a cause.in any cause, said judge may, at his discretion, adjourn said cause to the succeeding term of said court. And all writs, pleas, suits, recognizances, indictments, or other proceedings, civil or criminal, issued, commenced, or pending in either of said courts, shall be returnable to, be entered and have day in court, and be heard and tried according to the times of holding said courts, as herein provided.
+That the Mayor of Vol. 2, 255. Election of the Mayor.the town of Alexandria shall hereafter be annually elected, by ballot, by the citizens qualified to vote for members of the Common Council of the said town; and that the votes for Mayor shall be taken by the Com missioners appointed to superintend the election for members of the Common Council in the several wards of the said town, under the same laws and regulations as now govern the election of members of the Common Council, and at the same time and places appointed therefor, excepting so far as may by this act be otherwise hereinafter directed; and the Commissioners for all the wards, or a majority of the Commissioners for each ward, shall meet on the day after the said election at the Council Chamber in the town of Alexandria, or at such other fit and convenient place as the Common Council may, from time to time, direct, and then and there add and compare the votes given for Mayor in their respective wards, and the individual having the highest number of votes for the office of Mayor, shall be declared by the Commissioners so assembled to be duly elected; and they shall make out a certificate thereof, and cause the same to be delivered to the person elected, and a duplicate thereof to the Clerk of the Common Council; and if two or more persons voted for as Mayor shall have an equal and the highest number of votes, the Commissioners shall certify that fact, with the names of such persons, to the President or Chairman of the Common Council, whereupon the Common Council shall proceed to elect the Mayor from among those who received the equal and highest number of votes, in the manner now provided by law.
 
-Act of June 18, 1838, ch. 118.
+Vol. 2, 255.
 
-Act of Jan. 18, 1839, ch. 3.
+Election of the Mayor.
 
-Vol. 2, 273.
+And be it further enacted, That the said Commissioners, Commissioners of election to take an additional oath.before they shall receive any vote for Mayor, shall, in addition to the oath or affirmation now required of them by law, severally take an oath or affirmation, truly and faithfully to receive and count the votes of such persons as are by law entitled to vote for Mayor of Alexandria in ward No. _____, and not knowingly to receive the vote of any person for Mayor who is not legally entitled to the same, which oath shall be ad ministered by the Mayor, or any justice of the peace for the county of Alexandria.
 
-Times of holding said courts in East Tennessee.
+Commissioners of election to take an additional oath.
 
-West Tennessee.
+And be it further enacted, That on the refusal of any person In case of vacancy, the Common Council to make the election.elected to the office of Mayor of Alexandria, in the mode prescribed in the foregoing sections, to accept the same, or on the death, resignation, inability, or removal of any person filling such office of Mayor of Alexandria, the Common Council of said town shall proceed to elect another person to fill said office for the remainder of the year.
 
-The judge may adjourn a cause.
+In case of vacancy, the Common Council to make the election.
 
-Rule days to be fixed, and orders made by the courts.
+And be it further enacted, That the first election under this Time of the first election. Proviso, limiting the effect of this act.act shall be held at the time when the members of the Common Council of Alexandria are elected next after this act goes into effect: Provided, however, That nothing in the foregoing sections contained, shall in any wise alter, change, or affect the powers, duties, qualifications, or term of service of the Mayor of said town of Alexandria, as now provided by law, except so far as the same may be in conflict with this enactment.
 
-And be it further enacted, That such rule days, for the return of process and the filing of pleadings, may from time to time be fixed, and other orders made by said courts, respectively, not inconsistent with the Constitution and laws of the United States, as may be necessary or proper for the convenience of parties and the advancement 1st sec. act 4th July 1840, ch. 42, repealed.of business in said courts; and that the first section of “An act to amend an act, approved the eighteenth of January, eighteen hundred and thirty-nine, entitled ‘An act to amend an act entitled an act to require the judge of the district of East and West Tennessee to hold a court at Jackson, in said State,’ approved June the eighteenth, eighteen hundred and thirty-eight, and for other purposes,” approved July the fourth, eighteen hundred and forty, be, and the same is hereby, repealed.
+Time of the first election.
 
-1st sec. act 4th July 1840, ch. 42, repealed.
+Proviso, limiting the effect of this act.
 
-Approved, May 18, 1842.
+Approved, February 15, 1843.
