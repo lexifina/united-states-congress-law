@@ -1,19 +1,27 @@
 ## An Act
 
-to authorize the payment of interest due to the city of Baltimore.
+authorizing the payment of interest to the state of Pennsylvania.
 
-May 20, 1826.
+March 3, 1827.
 
-Accounting officers of the Treasury Department to liquidate the claims of the city of Baltimore, &c.
+[Obsolete.]
 
-That the proper accounting officers of the Treasury Department be, and they are hereby, authorized and directed to liquidate and settle the claim of the city of Baltimore against the United States, for interest upon money borrowed, and actually expended by the city in its defence, during the late war with Great Britain.
+Accounting officers of the Treasury Department to liquidate the claims of the state of Pennsylvania against the U. S.
 
-And be it further enacted, That, in ascertaining the amountRules to be adhered to in ascertaining the amount of interest due said city. of interest due to the city of Baltimore, the following rules shall be adhered to, to wit: That interest shall not be computed on any sum which the city of Baltimore has not expended for the benefit of the United States, which sum shall be evidenced by the amount refunded or repaid to the city of Baltimore by the United States; that no interest shall be paid on any sum on which the city of Baltimore has not paid interest; and that when the principal, or any part of it, has been paid by the United States to the city of Baltimore, the interest on the sum so paid shall cease, and not be chargeable to the United States any longer than to the time of repayment.
+That the proper accounting officers of the Treasury Department be, and they are hereby, authorized and directed to liquidate and settle the claim of the state of Pennsylvania against the United States, for interest upon loans or moneys borrowed, and actually expended by her, for the use and benefit of the United States, during the late war with Great Britain.
 
-Rules to be adhered to in ascertaining the amount of interest due said city.
+And be it further enacted, That, in ascertaining the amountRules, applicable to the case, when the amount of interest is ascertained.First. of interest, as aforesaid, due to the state of Pennsylvania, the following rules shall be understood as applicable to, and governing the case, to wit: First, that interest shall not be computed on any sum which Pennsylvania has not expended for the use and benefit of the United States, as evinced by the amount refunded or repaid to Pennsylvania by the United States. Second, that no interest shall be paid on any sum on which she has notSecond.Third. paid interest. Third, that when the principal, or any part of it, has been paid or refunded by the United States, or money placed in the hands of Pennsylvania for that purpose, the interest on the sum or sums so paid or refunded, shall cease, and not be considered as chargeable to the United States any longer than up to the time of the re-payment, as aforesaid.
 
-And be it further enacted, That the amount of the interest,Amount of interest, when ascertained, to be paid from the treasury. when ascertained as aforesaid, shall be paid out of any moneys in the treasury not otherwise appropriated.
+Rules, applicable to the case, when the amount of interest is ascertained.
 
-Amount of interest, when ascertained, to be paid from the treasury.
+First.
 
-Approved, May 20, 1826.
+Second.
+
+Third.
+
+And be it further enacted, That the amount of interest, whenAmount of interest to be paid from the treasury. ascertained as aforesaid, shall be paid out of any money in the treasury not otherwise appropriated.
+
+Amount of interest to be paid from the treasury.
+
+Approved, March 3, 1827.
