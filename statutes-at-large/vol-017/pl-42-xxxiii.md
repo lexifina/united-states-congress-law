@@ -1,15 +1,31 @@
 ## An Act
 
-Io repeal the Paragraphs of Schedule Cof the infernal Revenue Acts imposing Taxes on canned Meats, Fish, and certain other Articles,
+authorizing the East Chester National Bank of Mount Vernon to change its Location and Name.
 
-March 5, 1872.
+Jan. 11, 1873.
 
-ThatInternal revenue tax on canned meats, &c, repealed.1860, ch. 184. § 9.Vol. xiv. p. 145. from and after the passage of this act so much of Schedule C of the internal revenue acts as imposes a tax on any “can. bottle, or other single package containing meats, fish, shellfish, fruits, vegetables, sauces, sirups, prepared mustard, jams, or jellies,” be, and the same is hereby, repealed.
+East Chester National Bank of Mount Vernon may change its location and name.
 
-Internal revenue tax on canned meats, &c, repealed.
+That the East Chester National Bank of Mount Vernon, now located in the village of Mount Vernon, county of Westchester, and State of New York, is hereby authorized to change its location to the city of Evansville, county of Vanderburgh, and State of Indiana. Whenever the stockholders, representing three-fourths of the capital of said bank, at a meeting called for that purpose, determine to make such change, the president and cashier shall execute aProceedings certificate under the corporate seal of the bank, specifying such determination, and shall cause the same to be recorded in the office of the comptroller of the currency; and thereupon such change of location shall be effected, and the operations of discount and deposit of said bank shall be earned on, and its general business conducted, in the city of Evansville, Indiana.
 
-1860, ch. 184. § 9.
+Proceedings
 
-Vol. xiv. p. 145.
+Rights and liabilities of bank not affected.That nothing in this act contained shall be so construed as in any manner to release the said bank from any liability, or affect any action or proceeding in law in which the said bank may be a party or interested. Change to be advertised.And when such change shall have been determined upon as aforesaid, notice thereof, and of such change, shall be published in one weekly paper in the village of Mount Vernon not less than four weeks.
 
-Approved, March 5, 1872.
+Rights and liabilities of bank not affected.
+
+Change to be advertised.
+
+When location is changed, name to be German National Bank of Evansville, if, &c.That whenever the location of said bank shall have been changed from the village of Mount Vernon to the city of Evansville, in accordance with the first section of this act, its name shall be changed to the German National Bank of Evansville, if the board of directors of said bank shall accept the new name by resolution of the board, and cause a copy of such resolution, duly authenticated, to be filed with the comptroller of the currency.
+
+When location is changed, name to be German National Bank of Evansville, if, &c.
+
+Rights, liabilities, &c., to continue on the bank under the new name.That all the debts, demands, liabilities, rights, privileges, and powers of the East Chester National Bank of Mount Vernon shah devolve upon the German National Bank of Evansville whenever the change of location and name as provided in the first section of this act shall be effected.
+
+Rights, liabilities, &c., to continue on the bank under the new name.
+
+When act takes effect.That this act shall take effect and be in force from and after the date of its passage.
+
+When act takes effect.
+
+Approved, January 11, 1873.
