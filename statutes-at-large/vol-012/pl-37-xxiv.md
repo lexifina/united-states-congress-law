@@ -1,75 +1,27 @@
 ## An Act
 
-to increase the present Military Establishment of the United States.
+to amend an Act entitled “An Act to regulate Trade and Intercourse with the Indian Tribes, and to preserve Peace on the Frontiers” approved June thirtieth, eighteen hundred and thirty-four.
 
-July 29, 1861.
+February 13, 1862.
 
-1861, ch. 47.
+That the twentieth section of 1834, ch. 161, 120.Vol. iv. p. 732.the “Act to regulate trade and intercourse with the Indian tribes, and to preserve peace on the frontiers,” approved June thirtieth, eighteen hundred and thirty-four, be, and the same is hereby, amended so as to read as follows, to wit:— THIRTY-SEVENTH CONGRESS. Sess. II. Ch. 24, 25. 1862. 339 “Sec. 20. And be it further enacted, That if any person shall sell,Sale, &c., of spirituous liquors, &c., to Indians, how punished. exchange, give, barter, or dispose of any spirituous liquor or wine to any Indian under the charge of any Indian superintendent or Indian agent appointed by the United States, or shall introduce or attempt to introduce any spirituous liquor or wine into the Indian country, such person, on conviction thereof before the proper district court of the United States, shall be imprisoned for a period not exceeding two years, and shall be fined not more than three hundred dollars: Provided, however,Proviso. That it shall be a sufficient defence to any charge of introducing or attempting to introduce liquor into the Indian country if it be proved to be done by order of the War Department, or of any officer duly authorized thereto by the War Department. And if any superintendentSuperintendent, &c., may cause search to be made of suspected places for liquor. of Indian affairs, Indian agent or sub-agent, or commanding officer of a military post, has reason to suspect or is informed that any white person or Indian is about to introduce or has introduced any spirituous liquor or wine into the Indian country, in violation of the provisions of this section, it shall be lawful for such superintendent, agent, subagent, or commanding officer, to cause the boats, stores, packages, wagons, sleds, and places of deposit of such person to be searched; and if any such liquor is found therein, the same, together with the boats, teams, wagons, and sleds used in conveying the same, and also the goods, packages, and peltries of such person, shall be seized and delivered to the proper officer, and shall be proceeded against by libel in the properProceedings if liquor is found. court, and forfeited, one half to the informer and the other half to the use of the United States; and if such person be a trader, his license shall be revoked and his bond put in suit. And it shall moreover be lawful for any person in the service of the United States, or for anyArdent spirits or wine found in Indian country, except. &c., may be destroyed.Indians may be witnesses under this act. Indian, to take and destroy any ardent spirits or wine found in the Indian country, except such as may be introduced therein by the War Department. And in all cases arising under this act Indians shall be competent witnesses.” Approved, February 13, 1862.
 
-Post, p. 314.
+1834, ch. 161, 120.
 
-That there shall be added to the regular army, as now authorized by law, nine regiments of infantry,Increase of military establishment.Organization of infantry regiments.Battalions.Companies. one regiment of cavalry, and one regiment of artillery; each regiment of infantry to consist of not less than two nor more than three battalions, as the exigencies of the public service may, in the opinion of the President of the United States, demand; each battalion to consist of eight companies; each company to consist of one captain, one first and one second lieutenant, one first sergeant, four sergeants, eight corporals, two musicians, and as many privates, not exceeding eighty-two, as the President of the United States may, according to the requirements of military service, direct. The regiment of cavalry hereby authorized shall consist of notCavalry regiment.Squadrons. more than three battalions of not more than two squadrons each; and each squadron shall consist of two companies, each company to be composed of one captain, one first and one second lieutenant, one first ser-280THIRTY-SEVENTH CONGRESS. Sess. I. Ch. 24. 1861.geant, one quartermaster-sergeant, four sergeants, eight corporals, two musicians, two farriers, one saddler, one wagoner, and as many privates, not exceeding seventy-two, as the President of the United States may according to the requirements of the military service, direct. The regiment Artillery regiment.of artillery hereby authorized shall consist of not more than twelve batteries; and each battery shall consist of one captain, one first and one second lieutenant, one first sergeant, one quartermaster-sergeant, four Batteries.sergeants, eight corporals, two musicians, two artificers, one wagoner, and as many privates, not exceeding one hundred and twenty-two, as the President of the United States may, according to the requirements of the military service, direct. And there may be added to the aforesaid battery organization, at the discretion of the President, having due regard to the public necessities and means, one first and one second lieutenant, two sergeants, and four corporals.
+Vol. iv. p. 732.
 
-Increase of military establishment.
+And be it further enacted, That if any person shall sell,Sale, &c., of spirituous liquors, &c., to Indians, how punished. exchange, give, barter, or dispose of any spirituous liquor or wine to any Indian under the charge of any Indian superintendent or Indian agent appointed by the United States, or shall introduce or attempt to introduce any spirituous liquor or wine into the Indian country, such person, on conviction thereof before the proper district court of the United States, shall be imprisoned for a period not exceeding two years, and shall be fined not more than three hundred dollars: Provided, however,Proviso. That it shall be a sufficient defence to any charge of introducing or attempting to introduce liquor into the Indian country if it be proved to be done by order of the War Department, or of any officer duly authorized thereto by the War Department. And if any superintendentSuperintendent, &c., may cause search to be made of suspected places for liquor. of Indian affairs, Indian agent or sub-agent, or commanding officer of a military post, has reason to suspect or is informed that any white person or Indian is about to introduce or has introduced any spirituous liquor or wine into the Indian country, in violation of the provisions of this section, it shall be lawful for such superintendent, agent, subagent, or commanding officer, to cause the boats, stores, packages, wagons, sleds, and places of deposit of such person to be searched; and if any such liquor is found therein, the same, together with the boats, teams, wagons, and sleds used in conveying the same, and also the goods, packages, and peltries of such person, shall be seized and delivered to the proper officer, and shall be proceeded against by libel in the properProceedings if liquor is found. court, and forfeited, one half to the informer and the other half to the use of the United States; and if such person be a trader, his license shall be revoked and his bond put in suit. And it shall moreover be lawful for any person in the service of the United States, or for anyArdent spirits or wine found in Indian country, except. &c., may be destroyed.Indians may be witnesses under this act. Indian, to take and destroy any ardent spirits or wine found in the Indian country, except such as may be introduced therein by the War Department. And in all cases arising under this act Indians shall be competent witnesses.”
 
-Organization of infantry regiments.
+Sale, &c., of spirituous liquors, &c., to Indians, how punished.
 
-Battalions.
+Proviso.
 
-Companies.
+Superintendent, &c., may cause search to be made of suspected places for liquor.
 
-Cavalry regiment.
+Proceedings if liquor is found.
 
-Squadrons.
+Ardent spirits or wine found in Indian country, except. &c., may be destroyed.
 
-Artillery regiment.
+Indians may be witnesses under this act.
 
-Batteries.
-
-Field and staff commissioned and non-commissioned officers.
-
-Infantry regiments.
-
-And be it further enacted, That the field and staff commissioned and non-commissioned officers of the regiments hereinbefore authorized shall be as follows: To each regiment of infantry, one colonel, one lieutenant-colonel, one regimental adjutant, one regimental quartermaster and commissary, one drum-major, or leader of the band, and two principal musicians; and to each battalion of infantry, one major, one battalion adjutant, one battalion quartermaster and commissary, one sergeant-major, one quartermaster-sergeant, one commissary-sergeant, and one hospital-steward; the regimental and battalion adjutants, and quartermasters and commissaries, to be taken from the lieutenants of the regiments and battalions, Cavalry regiments.respectively: To the regiment of cavalry, one colonel, one lieutenant-colonel, one regimental adjutant, one regimental quartermaster and commissary, and two chief buglers; and to each battalion of cavalry, one major, one battalion adjutant, one battalion quartermaster and commissary, one sergeant-major, one quartermaster-sergeant, one commissary-sergeant, one hospital-steward, one saddler sergeant, and one veterinary sergeant; the regimental adjutant and the regimental and battalion quartermasters and commissaries to be taken from the lieutenants of the regiments and Artillery regiments.battalions, respectively: To the regiment of artillery, one colonel, one lieutenant-colonel, one major to every four batteries, one adjutant, one regimental quartermaster and commissary, to be taken from the lieutenants of the regiment, one sergeant-major, one quartermaster-sergeant, one commissary-sergeant, two principal musicians, and one hospital-steward — and the bands of the regular regiments shall consist of not more than twenty-four musicians for each regiment of infantry and artillery, and sixteen musicians for each regiment of mounted troops.
-
-Cavalry regiments.
-
-Artillery regiments.
-
-Four major-generals and six brigadier-generals to be added to army.
-
-Post, pp. 314, 509.
-
-And be it further enacted, That there shall be added to the army of the United States the following general officers, namely: Four major-generals, with three aides-de-camp each, to be taken from captains or lieutenants of the army, and six brigadier-generals, with two aides-de-camp each, to be taken from the lieutenants of the army.
-
-Pay of officers and men.
-
-And be it further enacted, That the officers and enlisted men raised in pursuance of the foregoing sections shall receive the same pay, emoluments, and allowances, and be on the same footing, in every respect, with those of corresponding grades and corps now in the regular service. Regimental bands.The regimental bands will be paid as follows: one-fourth of each, the pay and allowances of sergeants of engineer soldiers; one-fourth, those of corporals of engineer soldiers; and one-half, those of engineer soldiers of the first class. The drum-major, or leader of the band, the pay and emoluments Saddler, &c., sergeants.of a second lieutenant of infantry. The saddler sergeants, veterinary sergeants, company quartermaster-sergeants, and drum-majors, will receive the pay and allowances of sergeants of cavalry. The battalion Quartermasters and commissaries.adjutant and battalion quartermasters and commissaries will receive the emoluments now provided by law for regimental adjutants.
-
-Regimental bands.
-
-Saddler, &c., sergeants.
-
-Quartermasters and commissaries.
-
-Term of enlistments.
-
-And be it further enacted, That the term of enlistments made THIRTY-SEVENTH CONGRESS. Sess. I. Ch. 24, 25. 1861.281and to be made in the years eighteen hundred and sixty-one and eighteen hundred and sixty-two, in the regular army, including the force authorized by this act, shall be for the period of three years, and those to be made after January one, eighteen hundred and sixty-three, shall he for the term of five years, as at present authorized, and that the men enlisted in the regular forces, after the first day of July, eighteen hundred and sixty-one, shall be entitled to the same bounties, in every respect, as those allowed or to be allowed to the men of the volunteer forces.
-
-And be it further enacted, That the increase of the militaryIncrease of military establishment to last during rebellion; when to be reduced to 25,000 men. establishment created or authorized by this act is declared to be for service during the existing insurrection and rebellion; and within one year after the constitutional authority of the Government of the United States shall be reestablished, and organized resistance to such authority shall no longer exist, the military establishment may be reduced to a number not exceeding twenty-five thousand men, unless otherwise ordered by Congress.
-
-Increase of military establishment to last during rebellion; when to be reduced to 25,000 men.
-
-And be it further enacted, That the President of the UnitedProvision for disbandment States shall cause regiments, battalions, and companies to be disbanded, and officers, non-commissioned officers, musicians, and privates to be discharged, so as to reduce the military establishment as is provided by the preceding section: Provided, That all of the officers of the regularOfficers of regular army in other corps to retain rank, &c. army who have been or may be detached or assigned to duty for service in any Other regiment or corps shall resume their positions in the regular army, and shall be entitled to the same rank, promotion, and emoluments as if they had continued to serve in their own regiments or corps.
-
-Provision for disbandment
-
-Officers of regular army in other corps to retain rank, &c.
-
-And be it further enacted, That the enlistments for the regimentsEnlistments to be in charge of officers appointed from civil life. authorized by this act shall be in charge of the officers detailed for that purpose who are appointed to said regiments from civil life; and that in the mean time the officers appointed to the same from the regular armyOther officers to be on duty in the field. shall be detailed by the commanding general to such service in the volunteer regiments now in the field as will, in his judgment, give them the greatest military instruction and efficiency; and that the commanding general may, in his discretion, employ said officers with any part of the regular forces now in the field until the regiments authorized by this act shall have been fully recruited, and detail any of the officers now in the regular army to service with the volunteer regiments now in the field, or which may hereafter be called out, with such rank as may be offered them in said volunteer regiments, for the purpose of imparting to them military instruction and efficiency.
-
-Enlistments to be in charge of officers appointed from civil life.
-
-Other officers to be on duty in the field.
-
-Approved, July 29, 1861.
+Approved, February 13, 1862.
