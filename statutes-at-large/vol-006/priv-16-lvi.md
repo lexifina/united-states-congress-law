@@ -1,13 +1,13 @@
 ## An Act
 
-for the relief of Abraham E. Boutwell and David Pearson.
+for the relief of Ebenezer Breed.
 
-March 3, 1835.
+March 3, 1837.
 
-Certain names to be placed on pension roll.
+That the Secretary of the Treasury be, and he is hereby, authorized to pay to Ebenezer Breed, merchant, out of anyPayment of duties on wine destroyed while in custody of the customs. money in the treasury, not otherwise appropriated, the amount of duties paid on twenty-one thousand nine hundred and seventy-seven gallons of wine, imported in the brig Gazelle, on the first day of August in the year eighteen hundred and twenty-nine, into the port of Boston and Charlestown, which wine was destroyed by fire while in the custody of the customs: Provided, That the Secretary of the TreasuryProviso. be furnished with satisfactory proof that said goods were so destroyed by fire, and were not insured.
 
-That the Secretary of War be, and he hereby is, authorized, directed, and empowered to place the names of the following persons on the invalid pension roll of the United States, that is to say:
+Payment of duties on wine destroyed while in custody of the customs.
 
-Abraham E. Boutwell, at the rate of six dollars per month, commencing on the first day of January, eighteen hundred and thirty-four, and that he pay him at that rate during his natural life; and David Pearson, at the rate of five dollars and thirty-three cents per month, commencing on the. first day of January, eighteen hundred and thirty-four, and that he pay him at that rate during his natural life.
+Proviso.
 
-Approved, March 3, 1835.
+Approved, March 3, 1837.
