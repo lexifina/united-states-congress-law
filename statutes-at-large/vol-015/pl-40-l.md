@@ -1,11 +1,13 @@
 ## An Act
 
-declaring Saint George, Boothbay, Bucksport, Vinalhaven, and North Haven, in the State of Maine, and San Antonio, in the State of Texas, Ports of Delivery.
+establishing the Term of Office of the House of Representatives, and providing for biennial Sessions of the legislative Assembly of the Territory of Montana.
 
-June 5, 1868.
+March 1, 1869.
 
-That Saint George and Boothbay,Ports of delivery established in Maine and Texas. in the State of Maine, in the collection districts of Waldoboro’ and Wiscassett, respectively, and San Antonio, Texas, in the collection district of Saluria, and Bucksport and Vinalhaven and North Haven, in the State of Maine, in the districts of Castine and Belfast, respectively, be, and the same are hereby, declared ports of delivery: Provided, That nothing in this act contained shall occasion additional expense to the government of the United States.
+That hereafter the members of Representatives in Montana to bo elected for two years and sessions of assembly to be biennial. Post, p. 300.the house of representatives of the Territory of Montana shall be elected for the term of two years, and the stated sessions of the legislative assembly shall be biennial. And the said legislative assembly, at its first session after the passage of this act, shall provide by law for carrying this act into effect.
 
-Ports of delivery established in Maine and Texas.
+Representatives in Montana to bo elected for two years and sessions of assembly to be biennial.
 
-Approved, June 5, 1868.
+Post, p. 300.
+
+Approved, March 1, 1869.
