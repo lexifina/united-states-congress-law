@@ -1,11 +1,17 @@
 ## An Act
 
-to authorize the Entry of certain Lands in the State of Iowa by Mrs. Caroline Newington.
+for the Relief of Henry T. Mudd, of Missouri.
 
-July 30, 1856.
+March 2, 1857.
 
-ThatMrs. Caroline Newington authorized to enter certain lands in Iowa within six months. Mrs. Caroline Newington be and she is hereby authorized to enter, at the proper land-office, in the State of Iowa, the east half of section seven and the west half of section eight, in township ninety-six north of range nine west, situated in the State of Iowa, upon payment to the receiver of the proper land-office one dollar and twenty-five cents per acre: Provided, That said entry shall be made within six months after the passage of this act.
+Preamble.
 
-Mrs. Caroline Newington authorized to enter certain lands in Iowa within six months.
+1841, ch. 16.
 
-Approved, July 30, 1856.
+Vol. v. p. 463.
+
+That the said transfer of said Payment to Henry T. Mudd.Burke to said Mudd shall be received and treated as an admission of the right of said Mudd to the repayment of the purchase-money on said entry, viz: the said sum of two hundred dollars, and that the same shall be refunded to him accordingly.
+
+Payment to Henry T. Mudd.
+
+Approved, March 2, 1857.
