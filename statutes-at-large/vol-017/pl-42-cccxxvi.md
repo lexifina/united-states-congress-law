@@ -1,11 +1,15 @@
 ## An Act
 
-relating to a Site for public Buildings in Harrisburgh, Pennsylvania, and Sacramento, California.
+to extend the Works of the Georgetown Gaslight Company.
 
-June 7, 1872.
+March 3, 1873.
 
-That the Secretary of the TreasuryExamination for suitable sites for public buildings in Harrisburgh, Pa., and Sacramento, Cal. be, and he is hereby, authorized to make an examination, and report to Congress the terms upon which suitable sites can be obtained for the erection of any needed public buildings in Harrisburgh, Pennsylvania, and Sacramento, California.
+ThatRights or Georgetown Gaslight Company extended.1854, ch. 98.Vol. x. p. 786. the rights and privileges granted by the act approved July twentieth, eighteen hundred and fifty-four, entitled “An act to incorporate the Georgetown Gaslight company,” be, and the same are hereby, so extended as to cover all the Territory within the limits of the District of Columbia, lying on the western side of Rock creek.
 
-Examination for suitable sites for public buildings in Harrisburgh, Pa., and Sacramento, Cal.
+Rights or Georgetown Gaslight Company extended.
 
-Approved, June 7, 1872.
+1854, ch. 98.
+
+Vol. x. p. 786.
+
+Approved, March 3, 1873.
