@@ -1,9 +1,17 @@
 ## An Act
 
-confirming to the Navigation Company of New Orleans the use and possession of a lot in the said city.
+for the relief of Isaac Lawrence and others, merchants, residing in the city of New York.
 
-April 16, 1816.
+March 3, 1817.
 
-That all the right and claim of the United States to the title, possession, and occupancy, of a lot of ground of three hundred feet front on Rampart street, in the city of New Orleans, by six hundred feet in depth, on a line with St. Peter street, on which was erected the former hospital of charity, in the said city, be, and the same is hereby vested in the navigation company of New Orleans: Provided, That nothing in this act contained shall affect the claim or claims of any individual or individuals, if any such there be.
+That the Secretary of the Treasury be, and he is hereby, authorized and empowered, to pay to Isaac Lawrence, GilbertCertain debentures to be paid. Aspenwell, John Shaw, George Rozier and Roulet, John B. Desdorty by his executor, John S. Roulet, Isaac Roget, Joseph Bouchard, Robert Steuart, Joseph Winter, Robert Bowne, Peter Mackie, Peter Kemble for Governeur and Kemble, Abraham Ogden, Robert H. Bowne, William Hill, A. L. Steuart, Nathan M’Vicar, William Radcliff, I. L. Steinback, Falconer and Stewart, I. P. Longchamp, Alexander M’Gregor, William Maxwell, James Thompson, John R. Murray, Martin Hoffman, Archibald M’Vicar, and Wait and Pierce, merchants, now, or lately, residents of the city of New York and of Salem, the amount of their several debentures, which were issued to the persons above mentioned, in their own rights, or held by them as legal representatives or assignees of the persons to whom such debentures were originally issued by Joshua Sands, when collector of the customs for the port of New York, and by Joseph Hiller, when collector of Salem and Beverly, for 188 FOURTEENTH CONGRESS. Sess. II. Ch. 52, 53, 54, 55. 1817. the payment of the drawbacks of duties on merchandise exported to New Orleans between the first day of July, one thousand seven hundred and ninety-nine, and the tenth day of February, one thousand Proviso.eight hundred: Provided, however, That satisfactory proof be first given, to the Secretary of the Treasury, that the goods, wares, or merchandise, on which the drawback of duties is hereby allowed, were landed at New Orleans.
 
-Approved, April 16, 1816.
+Certain debentures to be paid.
+
+Proviso.
+
+Appropriation.
+
+And be it further enacted, That the sum of twenty-two thousand dollars be, and the same is hereby, appropriated out of any moneys in the treasury not otherwise appropriated, for the purpose of paying the debentures above mentioned.
+
+Approved, March 3, 1817.
