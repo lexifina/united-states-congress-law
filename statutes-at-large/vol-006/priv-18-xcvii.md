@@ -1,11 +1,33 @@
 ## An Act
 
-for the relief of Thomas Williams.
+amendatory of the act, entitled “An act to incorporate the Provident Association of Clerks in the Civil Department of the Government of the United States, in the District of Columbia.
 
-May 18, 1824.
+March 3, 1825.
 
-That the Secretary of War be, and he is hereby, A warrant for 100 acres of land to be issued to him.authorized and required, on application, to cause to be issued to Thomas Williams, who was a soldier in Captain Ransom’s company of Colonel Dunker’s regiment of the American army, in the revolutionary war, a warrant for one hundred acres of land, which may be located on any vacant part of the fifty quarter townships, and fractional townships, reserved by law for the holders of military warrants, and a patent issue, as in other cases.
+That, from and after the first day of April, eighteen hundred and twenty-four, the funds of “The Provident Association of Clerks” shall be appropriatedRates, after the 1st April, 1824, to be allowed by the Provident Association of Clerks to the families of deceased members. and paid to the families of deceased members, at the following rates, to wit: to the families of such members as may die before the expiration of the fifth year of their membership, twice the amount of the subscription which shall have been paid by such members, respectively: to the families of members dying after the expiration of the fifth year of their membership, one hundred dollars; and, after the expiration of each succeeding year, until the fifteenth year of their membership shall have expired, the additional sum of fifty dollars shall be paid—so that every member dying after the fifteenth year of his membership, shall have provided for his family, out of the funds of the Association, the sum of six hundred dollars: to the families of such members as may die, at any time after the expiration of the sixteeenth year of their membership, there shall be paid six hundred dollars, and an interest of twelve per centum per annum, on the sum of one hundred and fifty dollars, computing the said interest from the expiration of the fifteenth year, to the commencement of the year in which such deaths may occur, and a further interest of twelve per centum per annum, upon all sums, exclusive of fines, which shall have been paid into the funds of the Association by such members, respectively, after the said sixteenth year of their membership, to be computed from the periods at which such payments shall have been made, to the commencement of the year in which such deaths may occur: Provided, however, That, if it shall happen that the payments hereinProviso. directed to be made, shall, in any year, diminish the funds of the Association below the amount thereof at the end of the next preceding year, the President and Board of Officers be, and they are hereby, authorized and directed to reduce the amount of interest, so as to prevent the recurrence of such diminution of the funds: And provided, also, and it is further directed,Proviso. That it shall be the duty of the eaid President and Board of Officers, at the end of each successive period of five years, computing from the first of January, one thousand eight hundred and twenty-four, if it shall appear that the increase of the funds of the Association shall have been, during such periods, respectively, at a rate greater than six per centum per annum, at compound interest, to pay to each of the families of such as may have died during the next preceding five years, such additional sum as shall be proportioned to the sums herein before provided: Provided,Proviso. That such additional sums shall not, in the aggregate, exceed the amount of the funds of the Association, over and above the amount produced by the aforesaid interest of six per centum per annum.
 
-A warrant for 100 acres of land to be issued to him.
+Rates, after the 1st April, 1824, to be allowed by the Provident Association of Clerks to the families of deceased members.
 
-Approved, May 18, 1824.
+Proviso.
+
+Proviso.
+
+Proviso.
+
+And be it further enacted, That the President and Board of Officers of theThe President, &c. of Association to sell the stock whenever advantageous. Provident Association of Clerks, be, and they are hereby authorized, whenever they shall judge it expedient and advantageous to the Association, either for the purpose of paying the debts of the Association, or for the purpose of reinvesting it in more safe and profitable stock, to sell any of the stock now belonging to, or that may, at any time hereafter, belong to, the said Association.
+
+The President, &c. of Association to sell the stock whenever advantageous.
+
+And be it further enacted, That the membership of persons belonging toCommencement of membership. “The Provident Association of Clerks,” shall commence from the date of their first quarterly payments, made agreeably to law.
+
+Commencement of membership.
+
+And be it further enacted, That any member of the Association may designate,Any member may designate the person to whom payment shall be made. in writing, addressed to the President and Board of Officers, the particular person or persons to whom the payment of money, accruing from the Association, shall be made for the benefit of his family; which person or persons, so designated, shall receive the same, and his or their receipt therefor to the Treasurer, shall be a full acquittal to the Association.
+
+Any member may designate the person to whom payment shall be made.
+
+And be it further enacted, That so much of the act, of which this is amendatory,Parts of former act repealed. as is inconsistent with the provisions of this act, be, and the same is hereby, repealed.
+
+Parts of former act repealed.
+
+Approved, March 3, 1825.
