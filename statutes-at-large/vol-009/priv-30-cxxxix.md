@@ -1,13 +1,13 @@
 ## An Act
 
-for the Relief of Jonathan Moore, of the State of Massachusetts.
+for the Relief of John P. Skinner and the legal Representatives of Isaac Green.
 
-Aug. 5, 1848.
+March 3, 1849.
 
-Name of Jonathan Moore to be placed on the roll of revolutionary pensioners.
+John P. Skinner, &c., to be paid $8313 34, the amount of a judgment recovered against them as sureties of Thos. Emmerson.
 
-That the Secretary of War be, and he is hereby, directed to place the name of Jonathan Moore, of the State of Massachusetts, on the roll of revolutionary pensioners, and that he be allowed such pension, under the act of June 1832, ch. 126.seventh, eighteen hundred and thirty-two, as would be allowed him if he had served six months; said pension to commence on the fourth of September, eighteen hundred and forty-seven.
+That the Secretary of the Treasury be, and he is hereby, authorized and required to pay, out of any moneys in the treasury not otherwise appropriated, to John P. Skinner and the legal representatives of Isaac Green the sum of eight thousand three hundred and thirteen dollars and thirty-four cents, being the amount received by the United States on a judgment recovered by them against the said John P. Skinner and Isaac Green, in Proviso.his lifetime, as sureties of Thomas Emmerson: Provided, That nothing in this act shall be construed to discharge the said Emmerson from liability under said judgment.
 
-1832, ch. 126.
+Proviso.
 
-Approved, August 5, 1848.
+Approved, March 3, 1849.
