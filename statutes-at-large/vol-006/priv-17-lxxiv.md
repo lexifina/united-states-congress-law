@@ -1,11 +1,13 @@
 ## An Act
 
-for the relief of the heirs of Edward M’Carty, deceased.
+for the relief of Edward Evat.
 
-May 7, 1822.
+March 3, 1823.
 
-Compensation for property destroyed during the invasion of Louisiana.
+That the Secretary of the Treasury be, and he1338 dollars 81 cents to be paid to Edward Evat. is hereby, authorized and directed to pay to Edward Evat, out of any moneys in the treasury not otherwise appropriated, thirteen hundred and thirty-eight dollars and eighty-one cents, being for the value of a house, burnt while occupied by the American troops: Provided, however,Proviso. That there shall be deducted out of the aforesaid sum of thirteen hundred and thirty-eight dollars and eighty-one cents, whatever amount may have been paid to the said Evat for the hire or use of the said house.
 
-That there be paid to the heirs of Edward M’Carty, deceased, or to their legal representative, the sum of two thousand nine hundred and forty dollars, in full for property destroyed during the invasion of Louisiana, during the late war; and that the same be paid out of any money in the treasury not otherwise appropriated.
+1338 dollars 81 cents to be paid to Edward Evat.
 
-Approved, May 7, 1822.
+Proviso.
+
+Approved, March 3, 1823.
