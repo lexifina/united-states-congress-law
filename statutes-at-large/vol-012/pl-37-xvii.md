@@ -1,107 +1,61 @@
 ## An Act
 
-making Appropriations for the Consular and Diplomatic Expenses of the Government for the Year ending thirtieth June, eighteen hundred and sixty-three, and additional Appropriations for the Year ending thirtieth June, eighteen hundred and sixty-two.
+making Appropriations for the Payment of Invalid and other Pensions of the United States for the Year ending the thirtieth of June, eighteen hundred and sixty-four.
 
-February 4, 1862
+February 3, 1863.
 
-That the following sums be, andConsular and diplomatic appropriation. the same are hereby appropriated, out of any money in the Treasury not otherwise appropriated, for the objects hereafter expressed, for the fiscal year ending the thirtieth of June, eighteen hundred and sixty-three, namely:
+That the following sums be andPensions and appropriations. the same are hereby appropriated, out of any money in the Treasury not otherwise appropriated, for the payment of pensions for the year ending the thirtieth of June, eighteen hundred and sixty-four.
 
-Consular and diplomatic appropriation.
+Pensions and appropriations.
 
-For salaries of Envoys Extraordinary, Ministers, and CommissionersEnvoys, Ministers, and Commissioners. of the United States at Great Britain, France, Russia, Prussia, Spain, Austria, Brazil, Mexico, China, Italy, Chili, Peru, Portugal, Switzerland, Rome, Belgium, Holland, Denmark, Sweden, Turkey, New Granada, Bolivia, Ecuador, Venezuela, Guatemala, Nicaragua, Sandwich Islands, Costa Rica, Honduras, Argentine Confederation, Paraguay, and Japan, three hundred and one thousand dollars.
+For army invalid pensions under various acts, three million dollars.Army invalid pensions.
 
-Envoys, Ministers, and Commissioners.
+Army invalid pensions.
 
-For salaries of Secretaries of Legation, forty-three thousand threeSecretaries of Legation, &c. hundred and fifty dollars.
+For pensions to Revolutionary soldiers, and the widows of those who1818, ch. 19.1828, ch. 53.1832, ch. 126.1836, ch. 362, § 3.1838, ch. 184.1843, ch. 102.1844, ch. 102.1848, ch. 8 and 120.1853, ch. 41. served in the Revolutionary War, under acts of eighteenth March, eighteen hundred and eighteen, fifteenth May, eighteen hundred and twenty-eight, and seventh June, eighteen hundred and thirty-two, the third section of the act of fourth July, eighteen hundred and thirty-six, the acts of seventh July, eighteen hundred and thirty-eight, third March, eighteen hundred and forty-three, seventeenth June, eighteen hundred and forty-four, second February and twenty-ninth July, eighteen hundred and forty-eight, and second section act of third February, eighteen hundred and fifty-three, two hundred and fifty thousand dollars.
 
-Secretaries of Legation, &c.
+1818, ch. 19.
 
-For salaries of Assistant Secretaries of Legation at London and Paris, three thousand dollars.
+1828, ch. 53.
 
-For salary of the Interpreter to the Legation to China, five thousand dollars.
+1832, ch. 126.
 
-For salary of the Secretary of Legation to Turkey, acting as Interpreter, three thousand dollars.
+1836, ch. 362, § 3.
 
-For salary of the Interpreter to the Legation to Japan, two thousand five hundred dollars.
+1838, ch. 184.
 
-For compensation to an Interpreter to the Consulate at Kanagawa, fifteen hundred dollars.
+1843, ch. 102.
 
-For contingent expenses of all the missions abroad, fifty thousand dollars.
+1844, ch. 102.
 
-For contingent expenses of foreign intercourse, one hundred thousandContingent expenses of foreign intercourse. dollars.
+1848, ch. 8 and 120.
 
-Contingent expenses of foreign intercourse.
+1853, ch. 41.
 
-For expenses of intercourse with the Barbary Powers, three thousandBarbary Powers. dollars.
+For pensions to widows and orphans, under first section act fourth July,Widows and orphans.1848, ch 108.1858, ch. 85.1862, ch. 106. eighteen hundred and thirty-six, act of twenty-first July, eighteen hundred and forty-eight, first section act of third February, eighteen hundred fifty-three, act third June, eighteen hundred and fifty-eight, and act fourteenth July, eighteen hundred and sixty-two, three million eight hundred thousand dollars.
 
-Barbary Powers.
+Widows and orphans.
 
-For expenses of the Consulates in the Turkish dominions, namely, interpreters,Turkish Consulates. guards, and other expenses of the Consulates at Constantinople, Smyrna, Candia, Alexandria, and Beirut, two thousand five hundred dollars.
+1848, ch 108.
 
-Turkish Consulates.
+1858, ch. 85.
 
-For the relief and protection of American seamen in foreign countries,Relief, &c. of Seamen. two hundred thousand dollars.
+1862, ch. 106.
 
-Relief, &c. of Seamen.
+For navy invalid pensions, one hundred and thirty-five thousand dollars.Navy invalid pensions.
 
-For expenses which may be incurred in acknowledging the services of the masters and crews of foreign vessels in rescuing citizens of the United States from shipwreck, seven thousand five hundred dollars.
+Navy invalid pensions.
 
-For the purchase of blank books, stationery, arms of the United States,Blank books, &c. seals, presses, flags, postages, and for the payment of miscellaneous expenses of the Consuls of the United States, including the preservation of the archives of the Consulates, forty-five thousand dollars.
+For navy pensions to widows and orphans, under act of eleventh Au-Navy pensions.638THIRTY-SEVENTH CONGRESS. Sess. III. Ch. 17, 19. 1863.gust, eighteen hundred and forty-eight, and fourteenth July, eighteen hundred1848, ch. 155. and sixty-two, five hundred thousand dollars.
 
-Blank books, &c.
+Navy pensions.
 
-For office rent for those Consuls General, Consuls, and CommercialOffice rent of Consuls-General, &c. Agents, who are not allowed to trade, including loss by exchange thereon, twenty-seven thousand three hundred and seventy dollars.
+1848, ch. 155.
 
-Office rent of Consuls-General, &c.
+For privateer invalid pensions, three hundred dollars: Provided, ThatPrivateer.Pensions not to be paid to those in rebellion, &c. no pension shall be paid under this act to any person who has been engaged in the present rebellion against the Government of the United States, or has in any way given aid and comfort to those engaged in the rebellion.
 
-For salaries of Consuls General at Quebec, Calcutta, Alexandria, Havana,Salaries of Consuls General and Consuls. Constantinople, Frankfort-on-the-Main; Consuls at Kanagawa and Nangasaki, in Japan, Liverpool, London, Melbourne, Hong Kong, Glasgow, Mauritius, Singapore, Belfast, Cork, Dundee, Deinarara, Halifax,336 Kingston (Jamaica), Leeds, Manchester, Nassau (New Providence), Southampton, Turk’s Island, Prince Edward’s Island, Havre, Paris, Marseilles, Bordeaux, La Rochelle, Lyons, Moscow, Odessa, Revel, St. Petersburgh, Matanzas, Trinidad de Cuba, Santiago de Cuba, San Juan (Porto Rico), Cadiz, Malaga. Ponce (Porto Rico), Trieste, Vienna, Aix-la-Chapelle, Canton, Shanghai, Fouchou, Amoy, Ningpo, Beirut, Smyrna, Jerusalem, Rotterdam, Amsterdam, Antwerp, Funchal, Oporto, Saint Thomas, Elsineur, Genoa, Basle, Geneva, Messina, Naples, Palermo, Leipsic, Munich, Leghorn, Stuttgardt, Bremen, Hamburg, Tangiers, Tripoli, Tunis, Rio de Janeiro, Pernambuco, Vera Cruz, Acapulco, Callao, Valparaiso, Buenos Ayres, San Juan del Sur, Aspinwall, Panama, Laguayra, Honolulu, Lahaina, Capetown, Falkland Islands, Venice, Stettin, Candia, Cyprus, Batavia, Fayal, Santiago (Cape de Verdes), Saint Croix, Spezzia, Athens, Zanzibar, Bahia, Maranham Island, Para, Rio Grande, Matamoras. Mexico (city), Tampico. Paso del Norte, Tabasco, Paita, Tumbez, Talcahuano, Carthagena, Sabanillo, Omoa, Guayaquil, Cobija, Montevideo, Tahiti, Bay of Islands, Apia, Lanthala, Bristol, Cardiff, Malta, St. John (Newfoundland), St-John (New Brunswick), Pictou (Nova Scotia), La Union, Barbadoes, Bermuda, Antigua, Nantes, Napoleon Vendee, Nice, Lisbon, Gottenburg, Tehuantepec, Santos, St. Catherine, Balize, Gaspe Basin, Valencia, Port Mahon, Martinique, Taranto, Santander, Galatz, Bilbao, Scio, Paramaribo, Macao, Stockholm, Ancona, Otranto, Swatow, La Paz, Bergen, Trinidad, Barcelona, Quebec, Maricaibo, Algiers, Port an Prince, San Domingo (city), Monrovia, Cape Haytien, Aux Cayes, and New Castle-upon-Tyne; Commercial Agents at San Juan del Norte, St. Paul de Loanda (Angola), Gaboon, St. Marc, Curaçoa, and Amoor River, three hundred and fifty-one thousand five hundred and fifty dollars. And the salary of the Consul at Bremen shall be Salary of Consul at Bremen,three thousand dollars, to commence on the first day of January, eighteen hundred and sixty-two; and the Consul at Pictou (Nova Scotia) shall at Pictou,receive a salary of fifteen hundred dollars, to commence on the first day of January, eighteen hundred and sixty-two; and the salary of the Consul at Swatow,at Swatow shall be thirty-five hundred dollars, to commence on the twenty-first day of September, eighteen hundred and sixty; and the at Port Mahon.Consul at Port Mahon shall receive a salary of fifteen hundred dollars: Provided, That all consular officers whose respective salaries exceed one Consular officers whose salaries exceed $1000 not to engage in mercantile business.1856, ch. 127, § 5.Vol. xi. p. 55.Proviso.thousand dollars per annum shall be subject to the provisions of the fifth section of the act to regulate the diplomatic and consular systems of the United States, approved August eighteen, eighteen hundred and fifty-six; and their respective Consulates shall be included in schedule B, of the list of salaried Consulates: And provided further, That no appointments of Consuls shall hereafter be made, nor the compensation of Consuls 1861, ch. 35.Ante, p. 285.raised, under the act of August two, eighteen hundred and sixty-one, except to the places herein mentioned. And the Consul at New Castle-upon-Tyne Salary of Consul at flew Castle-upon-Tyne.shall receive a salary of fifteen hundred dollars per annum, commencing on the first day of January, eighteen hundred and sixty-two.
+Privateer.
 
-Salaries of Consuls General and Consuls.
+Pensions not to be paid to those in rebellion, &c.
 
-Salary of Consul at Bremen,
-
-at Pictou,
-
-at Swatow,
-
-at Port Mahon.
-
-Consular officers whose salaries exceed $1000 not to engage in mercantile business.
-
-1856, ch. 127, § 5.
-
-Vol. xi. p. 55.
-
-Proviso.
-
-1861, ch. 35.
-
-Ante, p. 285.
-
-Salary of Consul at flew Castle-upon-Tyne.
-
-Interpreters in China.For Interpreters to the Consulates in China, four thousand five hundred dollars.
-
-Interpreters in China.
-
-Marshals in Consular Courts.For salaries of the marshals for the Consular Courts in Japan, China, Siam, and Turkey, seven thousand dollars.
-
-Marshals in Consular Courts.
-
-Prisons in Japan, &c.For rent of prisons for American convicts in Japan, China, Siam, and Turkey, and for wages of the keepers of the same, nine thousand dollars.
-
-Prisons in Japan, &c.
-
-Appropriation for 1862.And be it further enacted, That the following sums be and the same are hereby appropriated for the service of the year ending the thirtieth June, eighteen hundred and sixty-two, namely:
-
-Appropriation for 1862.
-
-Increased pay to certain Consuls.For compensation and increased salaries to sundry Consuls, under the act of second August, eighteen hundred and sixty-one, fifty-four thousand one hundred and eleven dollars and ninety-seven cents.
-
-Increased pay to certain Consuls.
-
-To meet an extraordinary emergency which has arisen in bringing from Sidney, New South Wales, eight seamen, belonging to the shipSeamen of ship Junior. “Junior,” charged with the crimes of mutiny and murder, a guard of seven men, and also eleven of the crew as witnesses, fifteen thousand and seven dollars and ninety-two cents, or so much thereof as may be just and fair; said sum to be expended under the direction of the Secretary of State.
-
-Seamen of ship Junior.
-
-Approved, February 4, 1862.
+Approved, February 3, 1863.
