@@ -1,13 +1,11 @@
 ## An Act
 
-to authorize the issuing a Register to the Schooner Caroline, of Barnstable.
+for the Relief of the Widows and Relatives of certain Officers and Seamen of the United States brig Washington, who were lost overboard in a hurricane.
 
-June 10, 1852.
+Feb. 3, 1853.
 
-That there be issued, Register to issue to the Caroline.under the direction of the Secretary of the Treasury, a register to the schooner Caroline, a British vessel which was wrecked on the coast of the United States in January, eighteen hundred and fifty-two, and purchased by Lewis Crosby, a citizen of the United States, and by him repaired: Provided, It shall be proved to the satisfaction of the Secretary Proviso.of the Treasury, that the cost of the repairs made in the United States, after the purchase of the vessel by the present owner, shall exceed three fourths of the present value of said vessel, after having been so repaired.
+That the same provision as is Relief to widows and relatives of the officers and crew of the Washington.made by the act entitled “An act for the relief of the widows and orphans of the officers, seamen and marines of the brig-of-war Somers,” approved the fourteenth of August, eighteen hundred and forty-eight, be THIRTY-SECOND CONGRESS. Sess. II. Ch. 40, 50, 51, 52. 1853. 749also extended to the widows and relatives of those officers and seamen of the navy attached to the United States brig Washington, who were lost overboard in a hurricane, on the seventh of September, eighteen hundred and forty-six.
 
-Register to issue to the Caroline.
+Relief to widows and relatives of the officers and crew of the Washington.
 
-Proviso.
-
-Approved, June 10, 1852.
+Approved, February 3, 1853.
