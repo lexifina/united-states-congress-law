@@ -1,13 +1,17 @@
 ## An Act
 
-for the relief of the executor of Charles Wilkins.
+to amend an act approved the second of July, eighteen hundred and thirty-six, for the relief of Samuel Smith, Linn McGhee, and Semoice, Creek Indians; and, also, an act passed the second July, eighteen hundred and thirty-six, for the relief of Susan Marlow.
 
-Feb. 17, 1836.
+March 2, 1837.
 
-That the Secretary of the Treasury be directed Amount of interest found due on his claim to be paid.to settle the claim of Benjamin W. Dudley, executor of Charles Wilkins, deceased, against the United States, for interest on a liquidated demand in favor of Jonathan Taylor, James Morrison and the said Charles Wilkins, who were lessees of the United States of the salt works, in the state of Illinois, upon the same principles that the interest upon the said demand was settled with the legal representatives of the said James Act of May 1, 1834, ch. 35.Morrison, deceased, pursuant to the act of Congress, approved the first of May, eighteen hundred and thirty-four, and that the portion of said interest ascertained to be due to the said Benjamin W. Dudley, executor as aforesaid, be paid out of any money in the treasury not otherwise appropriated.
+1836, ch. 333.1836, ch. 334. That so much of the acts for the relief of Samuel Smith, Lion McGhee, Semoice, and Susan Marlow, as restrict them toSo much of acts as restricts them to one section, repealed.Authorized to enter, &c. the entry of one entire section of land, be, and the same is hereby re-pealed; and the said Samuel Smith, Linn McGhee, Semoice, and Susan Marlow, are hereby authorized to enter, without payment, and by legal subdivisions, a quantity of land not exceeding six hundred and forty acres each, which is subject to entry at private sale.
 
-Amount of interest found due on his claim to be paid.
+1836, ch. 333.
 
-Act of May 1, 1834, ch. 35.
+1836, ch. 334.
 
-Approved, February 17, 1836.
+So much of acts as restricts them to one section, repealed.
+
+Authorized to enter, &c.
+
+Approved, March 2, 1837.
