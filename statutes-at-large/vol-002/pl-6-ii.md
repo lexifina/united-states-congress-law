@@ -1,13 +1,15 @@
-## An Act
+# Statutes at Large Vol. 2, Item 65
 
-extending the privilege if franking to William Henry Harrison, the delegate from the territory of the United States, northwest of the Ohio; and making provision far his compensation.
+Resolved by the Senate and House of Representatives of the United States of America in Congress assembled,
 
-Jan. 2, 1800.
+Jan. 6, 1800.
 
-[Obsolete.]
+Relative to the death of General Washington.
 
-Be it enacted by the Senate and House o f Representatives of the United States of America in Congress assembled, That William Henry Harrison, the delegate to Congress from the territory of the United States northwest of the river Ohio, be entitled to the privilege of sending and receiving letters free of postage, on the same terms, and under the same restrictions, as are provided for the members of the Senate and of the House of Representatives of the United States, by the act, intituled “An act to establish the post-office and post roads within the United States.”
+That it be recommended to the people of the United States to assemble on the twenty-second day of February next, in such numbers and manner as may be convenient, publicly to testify their grief for the death of General George Washing-ton, by suitable eulogies, orations and discourses, or by public prayers.
 
-And be it further enacted, That the said William Henry Harrison shall receive for his travelling expenses and attendance in Congress, the same compensation as is or may be allowed by law, to the members of the House of Representatives of the United States, to be certified and paid in like manner.
+And it is further resolved,
 
-Approved, January 2, 1800.
+That the President be requested to issue a proclamation for the purpose of carrying the foregoing resolution into effect.
+
+Approved, January 6, 1800.
