@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Benjamin L. McAtee and Isaac N. Eastham, of Louisville, Kentucky.
+for the Relief of Enoch B. Talcott, late Collector of Customs at Oswego, New York.
 
-June 5, 1858.
+March 3, 1859.
 
-That the Secretary of the $6,000 extra to be paid Benjamin L. McAtee and I. N. Eastham for carrying mail.Treasury be, and he hereby is, directed, out of any money in the treasury not otherwise appropriated, to pay to Benjamin L. McAtee and I. N. Eastham the sum of six thousand dollars in full for transporting extra mail matter over routes number three thousand nine hundred and sixty, and number four thousand one hundred and sixty-nine, between the first day of July, eighteen hundred and forty-six, and the thirtieth day of June, eighteen hundred and fifty.
+That there shall be paid to Enoch B. Talcott, out of any money in the treasury not otherwise appropriated, $152.97 to be paid E. B. Talcott.four hundred and fifty-two dollars and ninety-seven cents, the amount lost by him by the robbery of the custom-house at Oswego, New York, on the night of December ninth, eighteen hundred and fifty-seven, whilst he was the collector of customs for that district.
 
-$6,000 extra to be paid Benjamin L. McAtee and I. N. Eastham for carrying mail.
+$152.97 to be paid E. B. Talcott.
 
-Approved, June 5, 1858.
+Approved, March 3, 1859.
