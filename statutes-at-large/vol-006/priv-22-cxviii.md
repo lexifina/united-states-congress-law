@@ -1,13 +1,13 @@
 ## An Act
 
-for the relief of Thomas and James Massingill.
+supplemental to an act entitled “An act for the relief of Alexander Claxton,” passed on the twenty-eighth day of May, one thousand eight hundred and thirty.
 
-May 31, 1832.
+March 2, 1833.
 
-That the Register and Receiver of the Land Office at Little Rock, in the Arkansas Territory, be, and they are hereby,Claim to be reconsidered, &c. authorized to reconsider, hear, and determine the claim of Thomas and James Massingill, assignees of Thomas Morrow, for a donation of three hundred and twenty acres of land, under and by virtue of the actAct of May 8, 1830, ch. 90. of Congress, approved the twenty-fourth [eighth] May, one thousand eight hundred and thirty; upon such proof as has, or may hereafter be adduced to them in support of the claim, dispensing with the affidavit of the said Thomas Morrow, the original claimant; and if, in their opinion, the said Thomas and James Massingill shall establish the right of the said Thomas Morrow, to a donation under the before mentioned act, of three hundred and twenty acres of land, by other testimony than the affidavit of the said Morrow, the Register and Receiver shall award to the said Massingill, their heirs or assigns, the right to enter the said three hundred and twenty acres of land, according to the provisions of the act aforesaid.
+Act of May 28, 1830, ch. 140.
 
-Claim to be reconsidered, &c.
+That the proper accounting officers of the treasury Further allowance for his expenses in the case of the ship James Mitchell. department be, and they hereby are, authorized and directed to allow to Alexander Claxton, a captain in the navy of the United States, in the settlement of his account, for his reasonable expenses incurred in and about the prosecution of his claim for salvage against the English merchant ship the James Mitchell, in the superior court of the district of East Florida, in addition to the sum provided by the act to which this is a supplement, the further sum of six hundred and thirty-seven dollars; and that the amount be paid to the said Alexander Claxton, out of any money in the treasury not otherwise appropriated.
 
-Act of May 8, 1830, ch. 90.
+Further allowance for his expenses in the case of the ship James Mitchell.
 
-Approved, May 31, 1832.
+Approved, March 2, 1833.
