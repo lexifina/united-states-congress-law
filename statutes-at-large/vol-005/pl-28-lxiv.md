@@ -1,37 +1,55 @@
 ## An Act
 
-making appropriations for certain objects of expenditure therein named in the year ending June thirty, eighteen hundred and forty-four.
+providing payment for certain military services in Florida.
 
-June 15, 1844.
+March 3, 1845.
 
-[Obsolete.]
+Militia forces to be paid.That the Secretary of War cause to be paid the following militia forces of the Territory of Florida for the periods of their respective service as hereinafter specified, to wit:
 
-That the following Appropriations. sums of money be, and the same are hereby appropriated, to be paid out of any money in the treasury for the respective objects of expenditure herein specified, being principally for arrearages or deficiencies arising in consequence of expenses improperly incurred beyond the amounts appropriated for the year ending the thirtieth of June, eighteen hundred and forty-four, or for objects not authorized by law:
+Militia forces to be paid.
 
-Appropriations.
+Col. Brown’s.Colonel Robert Brown’s command, from the sixth April to the twenty-second July, eighteen hundred and thirty-eight, except the company of Captain North, which shall only be paid to the twelfth July, eighteen hundred and thirty-eight.
 
-For the pay of superintendents, naval constructors and all the civil Superintendents, &c. establishments of the several yards, twelve thousand dollars;
+Col. Brown’s.
 
-Superintendents, &c.
+Maj. Garrison’s.Major Isaac Garrison’s command, from the nineteenth March to fifth July, eighteen hundred and thirty-eight.
 
-For the increase, repair, armament and equipment of the navy, including Increase, &c. of the navy. steamers on the lakes, and wear and tear of vessels in commission, one hundred and thirty-eight thousand five hundred dollars and sixty-two cents;
+Maj. Garrison’s.
 
-Increase, &c. of the navy.
+Capt. Robert’s.Captain Arthur Robert’s company, from September thirteenth, eighteen hundred and thirty-eight, to January thirteenth, eighteen hundred and thirty-nine.
 
-For contingencies enumerated, one hundred and fifty thousand dollars;Contingencies enumerated.
+Capt. Robert’s.
 
-Contingencies enumerated.
+Capt. Thigpen's.Captain J. L. Thigpen’s company, from first March to thirty-first August, eighteen hundred and thirty-eight.
 
-For contingencies not enumerated, one thousand five hundred dollars;Contingencies not enumerated.
+Capt. Thigpen's.
 
-Contingencies not enumerated.
+Copt. Willlama’.Captain William William’s company, from sixteenth August, eighteen hundred and thirty-eight, to February sixteenth, eighteen hundred and thirty-nine.
 
-For the building of an iron steamer at Pittsburg, Pennsylvania, on Lieutenant Hunter’s plan, and now in progress of construction there, Building iron steamer. one hundred thousand dollars;
+Copt. Willlama’.
 
-Building iron steamer.
+Captains Cone and Bryan's.Captains William Cone and John Bryan’s companies, from sixteenth August to fifteenth September, eighteen hundred and forty.
 
-For the purchase of clothing, including transportation and every other Clothing, &c. expense, to be reimbursed out of the sales of the clothing, one hundred and thirty thousand dollars.
+Captains Cone and Bryan's.
 
-Clothing, &c.
+Capt. Stewart’s.Captain J. L. Stewart’s company, from nineteenth August to thirtieth September, eighteen hundred and forty.
 
-Approved, June 15, 1844.
+Capt. Stewart’s.
+
+Capt. Daniel’a.Captain Stephen Daniel’s company, from October thirteenth to November twenty-sixth, eighteen hundred and forty-two.
+
+Capt. Daniel’a.
+
+And be it further enacted, Supplies to be paid for. That the Secretary of War also cause payment to be made for such supplies as were actually purchased for the use of any of said troops, and that to the extent to which they furnished themselves equitable allowance be made therefor.
+
+Supplies to be paid for.
+
+And be it further enacted, Muster rolls to be sworn to, &c. That the muster rolls according to which the above payments shall be made, shall be sworn to by the captain of each company, or senior living officer present in Florida, and approved by the Governor of Florida.
+
+Muster rolls to be sworn to, &c.
+
+And be it further enacted, Appropriation. That all balances remaining unexpended out of appropriations heretofore made for payment of Florida volunteers or militia, or for supplies furnished to militia serving in Florida, be and the same are hereby made applicable to the payment of the militia and supplies provided for in this act, so far as the same may be necessary; and if such balances be insufficient, the remainder of the amount required is hereby appropriated out of any money in the Treasury not otherwise appropriated.
+
+Appropriation.
+
+Approved, March 3, 1845.
