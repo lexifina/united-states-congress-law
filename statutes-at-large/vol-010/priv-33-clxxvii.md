@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of William G. Smith.
+granting a Pension to Joseph McCormick.
 
-Aug. 1, 1854.
+March 3, 1855.
 
-That the Secretary of the $500 to be paid to William G. Smith for recapturing a war vessel, &c., in 1812.Treasury be, and he is hereby, authorized and required to pay, out of any money in the treasury not otherwise appropriated, the sum of five hundred dollars to William G. Smith, for recapturing a vessel in the war of eighteen hundred and twelve, together with a midshipman and four seamen of the British Navy J which prisoners were delivered to Commodore Perry, at Newport, Rhode Island.
+Joseph McCormick to be placed on pension roll for life, at $4 per month, from Jan. 1, 1854.
 
-$500 to be paid to William G. Smith for recapturing a war vessel, &c., in 1812.
+That the Secretary of the Interior be, and he is hereby, directed to place the name of Joseph McCormick, of the State of Virginia, upon the invalid pension roll, at the rate of four dollars per month, to commence on the first day of THIRTY-THIRD CONGRESS. Sess. II. Ch. 178, 179, 180, 181. 1855. 863 January, one thousand eight hundred and fifty-four, and to continue during his natural life.
 
-Approved, August 1, 1854.
+Approved, March 3, 1855.
