@@ -1,13 +1,11 @@
 ## An Act
 
-for the relief of Francois Isidore Tuillier.
+for the relief of Joseph S. Cannon.
 
-May 28, 1830.
+March 3, 1831.
 
-That Francois Isidore Tuillier be, and he is hereby,Land claim confirmed. confirmed in his claim to a tract of land of six arpents in front, by forty in depth, situated on the River Mississippi, in the parish of. West Baton Rouge, and state of Louisiana, bounded above by lands of Joseph Grand, and below by lands of J. Charles Tuillier, and containing two hundred and forty superficial arpents, equal to two hundred and two acres and forty-two one-hundredths; and that the Commissioner of the General Land Office, upon the presentation of a plat and survey of the same, regularly made by competent authority, shall issue a patent therefor, to the said Francois Isidore Tuillier: Provided, That this actProviso shall amount only to a relinquishment on the part of the United States, and shall not affect, in any manner, the rights of third persons, or claims derived from the United States by donation or purchase.
+That the Secretary of the Navy be, and he is hereby, authorized and required toplace the name of Joseph S. CannonTo be placed on pension list. on the Navy Pension List, at the rate of ten dollars per month, payable from the first day of January, eighteen hundred and twenty-nine.
 
-Land claim confirmed.
+To be placed on pension list.
 
-Proviso
-
-Approved, May 28, 1830.
+Approved, March 3, 1831.
