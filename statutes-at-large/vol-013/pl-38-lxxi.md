@@ -1,11 +1,19 @@
 ## An Act
 
-to increase the Compensation of Inspectors of Customs in certain Ports.
+concerning the Collection District of Salem and Beverly, in Massachusetts.
 
-April 29, 1864.
+Feb. 28, 1865.
 
-That the Secretary of the 62THIRTY-EIGHTH CONGRESS. Sess. I. Ch. 72, 73, 74. 1864.Pay of inspectors of customs in certain ports may be increased until July 1, 1865, [Extended to July 1, 1866. Post, p. 460]Treasury be, and he hereby is, authorized to increase the compensation of inspectors of customs in such ports as he may think it advisable so to do, and may designate, by adding to the present compensation of said officers a sum not exceeding one dollar per day. But the increase hereby authorized shall not extend beyond July first, eighteen hundred and sixty-five.
+That the office of naval officer Naval officer at Salem and Beverly, Mass.for district of Salem and Beverly, in the State of Massachusetts, be, and the same is hereby, abolished.
 
-Pay of inspectors of customs in certain ports may be increased until July 1, 1865, [Extended to July 1, 1866. Post, p. 460]
+Naval officer at Salem and Beverly, Mass.
 
-Approved, April 29, 1864.
+Surveyor, residence.
+
+And be it further encoded, That the office of surveyor for said district, to reside at Beverly, be, and the same is hereby, abolished.
+
+And be it further enacted, That the salary of surveyor of said Salary.district shall hereafter be four hundred dollars per annum.
+
+Salary.
+
+Approved, February 28, 1865.
