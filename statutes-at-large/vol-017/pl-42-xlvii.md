@@ -1,13 +1,11 @@
 ## An Act
 
-to provide for the Designation of a chief medical Purveyor.
+to change the Name of the Pleasure-yacht Ellie, of Boston, Massachusetts.
 
-March 12, 1872.
+Jan. 22, 1873.
 
-ThatChief medical purveyor of the army to be designated.Pay not increased. the President of the United States be, and hereby is, authorized to appoint by selection from the present assistant medical purveyors, by and with the advice and consent of the Senate, a chief medical purveyor of the army, to fill the vacancy now existing. Nothing herein shall be construed to increase the pay of the officers appointed to till said vacancy.
+Name of the pleasure-yacht Ellie may be changed to that of Falcon.
 
-Chief medical purveyor of the army to be designated.
+That authority is hereby given to the owner of the schooner Ellie, a pleasure-yacht of the port of Boston, State of Massachusetts, to change the name of said vessel to that of Falcon, by which said pleasure-yacht shall be hereafter known and registered.
 
-Pay not increased.
-
-Approved, March 12, 1872.
+Approved, January 22, 1873.
