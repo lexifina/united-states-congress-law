@@ -1,15 +1,13 @@
 ## An Act
 
-concerning Spanish Steam-vessels.
+to relinquish the reversionary Interest of the United States in a certain Indian Reservation in the State of Alabama.
 
-May 31, 1848.
+Feb. 19, 1849.
 
-That all laws now in Spanish and American steam vessels placed on a footing of perfect reciprocity.force exacting higher duties on Spanish steam-vessels arriving in the United States than are exacted on steam-vessels of the United States arriving at Havana, or any other port in the Island of Cuba, be suspended, so as to place the said steam-vessels on a footing of perfect reciprocity, the suspension to continue so long as such reciprocity shall be thereby secured, or until otherwise provided for by law.
+That all the right, Reversionary interest of the U. S. in a certain tract of land relinquished to Stephen Steele and James Daniel.title, and interest, which might accrue or revert, or has accrued or reverted, to the United States, to a certain reservation confirmed to the heirs of William Jones, deceased, by the certificate from the United States, bearing date the twelfth day of April, one thousand eight hundred and twenty, being known and described as fractional section sixteen, and the south-east and south-west quarters of section nine, in township six, and range five, under a treaty made and concluded at Fort Jackson, on the ninth day of August, one thousand eight hundred and fourteen, and lying in the State of Alabama, be, and the same are hereby, relinquished and vested in Stephen Steele and James Daniel, respectively, according to the extent of their several interests therein Proviso.Provided, however, (and this relinquishment is made upon the condition,) that the said Steele and Daniel, or either of them, have fairly, and in good faith, and for a valuable and adequate consideration, purchased of the said heirs, by authentic and valid deeds, their respective rights in and to the said reservations: And provided, further, That no sale or conveyance of said reservation, or any part thereof, by the said reservees, or either of them, shall be deemed regular or valid, nor shall this act have effect, until the President of the United States, or some officer to be by him designated, shall have approved such conveyance, and endorsed his approval thereon.
 
-Spanish and American steam vessels placed on a footing of perfect reciprocity.
+Reversionary interest of the U. S. in a certain tract of land relinquished to Stephen Steele and James Daniel.
 
-Higher duties than those referred to, which may have been paid by Spanish vessels, to be refunded.
+Proviso.
 
-And be it further enacted, That if any higher duties than those before mentioned shall have been, or shall be, paid by any Spanish steamer arriving in the United States on or after the first day of May, one thousand eight hundred and forty-eight, the Secretary of the Treasury is hereby authorized to refund the same.
-
-Approved, May 31, 1848.
+Approved, February 19, 1849.
