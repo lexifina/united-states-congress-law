@@ -1,0 +1,91 @@
+## An Act
+
+to authorize a detachment from the Militia of the United States.(a)(a) A justice of the peace, in the District of Columbia, is an officer of the government of the United States, and is exempt from militia duty. Wise r. Withers, 3 Cranch, 331; 1 Cond. Rep. 552. The court martial has not exclusive jurisdiction of that question, and its sentence is not conclusive. Ibid. Trespass lies against a collector of militia fines, who distrains for a fine imposed by a court martial, upon a person not liable to be enrolled in the militia; the court martial having no jurisdiction in such cases. Ibid. The act of the state of Pennsylvania of 28th March, 1814, providing, by the 21st section, that the officers and privates of the militia of Pennsylvania, neglecting or refusing to serve when called into actual service, in pursuance of any order or requisition of the President of the United States, shall be liable to tho penalties defined in the act of Congress of 28th February, 1795, chap. 36, or to any penalty which may be imposed since the date of the act, or which may hereafter be prescribed by any law of the United States; and also providing Tor the trial of such delinquents by a state court martial, and that a list of the delinquents fined by such court, should be furnished to the marshal of the United States, and also to the comptroller of the treasury of the United States, in order that the further proceedings directed to be had thereon by the laws of the United States might be completed; is not repugnant to the laws and the constitution of the United States. Houston v. Moore, 5 Wheat. 1; 4 Cond. Rep. 589. The act of February 28, 1795, chap. 36, to provide for calling forth the militia to execute the laws of the Union, to suppress insurrections and repel invasions, is within the constitutional authority of Congress. Martin v. Mott, 12 Wheat. 19; 6 Cond. Rep. 410. The President is the sole and exclusive judge whether the exigency has arisen, in which he is authorized to call out the militia. Ibid. Where a party justifies, in an action against him, under the orders of the President calling out the militia, it is not necessary that he should aver in his pleadings, that the exigency had actually occurred; it is sufficient that the President has so decided, and has issued his orders; and if the fact of the existence of the exigency were averred, it might be traversed. Ibid. Nor is it necessary to set forth the orders of the President at large; it is sufficient to state that the call made by the governor of the state was in obedience to the orders of the President. Ibid. A requisition from the President upon the governor, is an order, in legal intendment. Ibid. A militia man who refuses to obey the order of the President, calling him into public service, is liable to be tried for the offence, under the 5th section of the act of 1795. Ibid. The 64th of the rules and articles of war, enacted by the act of April 10, 1806, chap. 20, which provides that general courts martial may consist of any number of commissioned officers, from five to thirteen inclusively, but they shall not consist of less than thirteen where that number can be convened without manifest injury to the service, being in a matter submitted to his sound discretion, is conclusive. Ibid, This article, however, is not obligatory in cases where the court martial is convened to try militia-men who have neglected to obey die orders of the President, calling them into public service. Ibid. Where there is no positive statutory regulation as to the number of persons of whom the court is to be constituted, reference must be had to the general usage of the military service, or what may be called the customary military law. Ibid. Courts martial, when duly organized, are bound to execute their duties, and regulate their modes of proceeding by this customary military law in the absence of positive enactment. Ibid. In a case out of the operation of the articles of war, the sentence of a court martial, which has been approved by the President, is sufficiently approved. Ibid. A court martial regularly called under the act of 1795, does not expire with the termination of the war then existing; nor is its jurisdiction to try offences in any way dependent upon the fact of war or peace. Ibid. Where, in an action of replevin, the defendant being a deputy marshal of the United States, avowed and justified the taking of the plaintiff’s goods, by virtue of a warrant issued to the marshal of the district, to collect a fine imposed by the judgment of a court martial, described as a general court martial, composed of officers of the militia of the state of New York, in the service of the United States, (six in number, and naming them,) duly organized and convened by general orders issued pursuant to the act of Congress of February 28, 1795, chap. 36, for the trial of those of the militia of the state of New York, ordered into the service of the United States, in the third military district, who had refused to rendezvous and enter into the service of the United States, in obedience to the order of the commander in chief of the state of New York, of the 4th and 29th of August, 1814, issued in compliance with the requisition of the President, made in pursuance of the same act of Congress; and alleging that the plaintiff being a private in the militia, neglected and refused to rendezvous, &c.; and was regularly tried by the said general court martial, and duly convicted of the said delinquency: Held, that the avowry was good. Ibid. Alien enemies, who had enrolled themselves as volunteers, and been accepted by the President, under the act of February 6th, 1812, chap. 21, arc not entitled to a discharge on the ground of such alienage; there being no law enjoining the President from accepting their services. Wilson et al. v. Izard et al., Paine’s C. C. R. 68. It seems that the President had a right to accept volunteers to serve at a particular post, as well as for general service; the act being silent on the subject: at any rate, he had a discretion on the subject, not to be controlled by a court of justice. Ibid. The insertion in the enrolment, of the officer’s name, under whom the volunteers were to serve, was meant merely to ascertain the post where they were to serve, by designating its commander; and not to attach them to his personal command, so that he could not be changed. Ibid.
+
+A justice of the peace, in the District of Columbia, is an officer of the government of the United States, and is exempt from militia duty. Wise r. Withers, 3 Cranch, 331; 1 Cond. Rep. 552.
+
+The court martial has not exclusive jurisdiction of that question, and its sentence is not conclusive. Ibid.
+
+Trespass lies against a collector of militia fines, who distrains for a fine imposed by a court martial, upon a person not liable to be enrolled in the militia; the court martial having no jurisdiction in such cases. Ibid.
+
+The act of the state of Pennsylvania of 28th March, 1814, providing, by the 21st section, that the officers and privates of the militia of Pennsylvania, neglecting or refusing to serve when called into actual service, in pursuance of any order or requisition of the President of the United States, shall be liable to tho penalties defined in the act of Congress of 28th February, 1795, chap. 36, or to any penalty which may be imposed since the date of the act, or which may hereafter be prescribed by any law of the United States; and also providing Tor the trial of such delinquents by a state court martial, and that a list of the delinquents fined by such court, should be furnished to the marshal of the United States, and also to the comptroller of the treasury of the United States, in order that the further proceedings directed to be had thereon by the laws of the United States might be completed; is not repugnant to the laws and the constitution of the United States. Houston v. Moore, 5 Wheat. 1; 4 Cond. Rep. 589.
+
+The act of February 28, 1795, chap. 36, to provide for calling forth the militia to execute the laws of the Union, to suppress insurrections and repel invasions, is within the constitutional authority of Congress. Martin v. Mott, 12 Wheat. 19; 6 Cond. Rep. 410.
+
+The President is the sole and exclusive judge whether the exigency has arisen, in which he is authorized to call out the militia. Ibid.
+
+Where a party justifies, in an action against him, under the orders of the President calling out the militia, it is not necessary that he should aver in his pleadings, that the exigency had actually occurred; it is sufficient that the President has so decided, and has issued his orders; and if the fact of the existence of the exigency were averred, it might be traversed. Ibid.
+
+Nor is it necessary to set forth the orders of the President at large; it is sufficient to state that the call made by the governor of the state was in obedience to the orders of the President. Ibid.
+
+A requisition from the President upon the governor, is an order, in legal intendment. Ibid.
+
+A militia man who refuses to obey the order of the President, calling him into public service, is liable to be tried for the offence, under the 5th section of the act of 1795. Ibid.
+
+The 64th of the rules and articles of war, enacted by the act of April 10, 1806, chap. 20, which provides that general courts martial may consist of any number of commissioned officers, from five to thirteen inclusively, but they shall not consist of less than thirteen where that number can be convened without manifest injury to the service, being in a matter submitted to his sound discretion, is conclusive. Ibid,
+
+This article, however, is not obligatory in cases where the court martial is convened to try militia-men who have neglected to obey die orders of the President, calling them into public service. Ibid.
+
+Where there is no positive statutory regulation as to the number of persons of whom the court is to be constituted, reference must be had to the general usage of the military service, or what may be called the customary military law. Ibid.
+
+Courts martial, when duly organized, are bound to execute their duties, and regulate their modes of proceeding by this customary military law in the absence of positive enactment. Ibid.
+
+In a case out of the operation of the articles of war, the sentence of a court martial, which has been approved by the President, is sufficiently approved. Ibid.
+
+A court martial regularly called under the act of 1795, does not expire with the termination of the war then existing; nor is its jurisdiction to try offences in any way dependent upon the fact of war or peace. Ibid.
+
+Where, in an action of replevin, the defendant being a deputy marshal of the United States, avowed and justified the taking of the plaintiff’s goods, by virtue of a warrant issued to the marshal of the district, to collect a fine imposed by the judgment of a court martial, described as a general court martial, composed of officers of the militia of the state of New York, in the service of the United States, (six in number, and naming them,) duly organized and convened by general orders issued pursuant to the act of Congress of February 28, 1795, chap. 36, for the trial of those of the militia of the state of New York, ordered into the service of the United States, in the third military district, who had refused to rendezvous and enter into the service of the United States, in obedience to the order of the commander in chief of the state of New York, of the 4th and 29th of August, 1814, issued in compliance with the requisition of the President, made in pursuance of the same act of Congress; and alleging that the plaintiff being a private in the militia, neglected and refused to rendezvous, &c.; and was regularly tried by the said general court martial, and duly convicted of the said delinquency: Held, that the avowry was good. Ibid.
+
+Alien enemies, who had enrolled themselves as volunteers, and been accepted by the President, under the act of February 6th, 1812, chap. 21, arc not entitled to a discharge on the ground of such alienage; there being no law enjoining the President from accepting their services. Wilson et al. v. Izard et al., Paine’s C. C. R. 68.
+
+It seems that the President had a right to accept volunteers to serve at a particular post, as well as for general service; the act being silent on the subject: at any rate, he had a discretion on the subject, not to be controlled by a court of justice. Ibid.
+
+The insertion in the enrolment, of the officer’s name, under whom the volunteers were to serve, was meant merely to ascertain the post where they were to serve, by designating its commander; and not to attach them to his personal command, so that he could not be changed. Ibid.
+
+April 10, 1812.
+
+[Expired.]
+
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That the President of the 706TWELFTH CONGRESS. Sess. I. Ch. 55. 1812.President authorized to call upon the executives Tor their quotas of militia to he equipped and armed.United States be, and he is hereby authorized to require of the executives of the several states and territories, to take effectual measures to organize, arm and equip, according to law, and hold in readiness to march at a moment’s warning, their respective proportions of one hundred thousand mililia, officers included, to be apportioned by the President of the United States, from the latest militia returns in the department of war; and, in cases where such returns have not been made, by such other data as he shall judge equitable.
+
+President authorized to call upon the executives Tor their quotas of militia to he equipped and armed.
+
+Detachment of militia, how to be officered: general officers to be apportioned.
+
+And be it further enacted, That the detachment of militia aforesaid, shall be officered out of the present militia officers, or others, al the option and discretion of the constitutional authority in the respective states and territories; the President of the United States apportioning the general officers among the respective states arid territories, as he Pay and rations of the commissioned officers.may deem proper: and the commissioned officers of the militia, when called into actual service, shall be entitled to the same pay, rations and emoluments as the officers of the army of the United States.
+
+Pay and rations of the commissioned officers.
+
+Term of service of the detachment not to exceed six months: non-commissioned officers, &c. Ac. their pay, emoluments, &c. &c.
+
+President may call out the whole or part of the detachment into actual service.
+
+And be it further enacted, That the said detachment shall not be compelled to serve a longer time than six mouths after they arrive at the place of rendezvous; and during the lime of their service the non-commissioned officers, musicians and privates, shall be entitled to the 707TWELFTH CONGRESS. Sess. I. Ch. 56. 1812.same pay and rations as is provided by law for the militia of the United States when called into actual service.
+
+And be it further enacted, That the President of the United States be, and he hereby is authorized to call into actual service any part, or the whole of said detachment, in all the exigencies provided by the constitution; and the officers, non-commissioned officers, musicians and privates of the said detachment shall be subject to the penalties of the act, entituled “An act for calling forth the militia to execute the laws of the Union, suppress insurrections and repel invasions, and to1795, ch. 36. repeal the act now in force for those purposes, passed the twenty-eighth day of February, one thousand seven hundred and ninety-five;” and if a part only of said detachment shall be called into actual service, they shall be taken from such part thereof, as the President of the United States shall deem proper.
+
+1795, ch. 36.
+
+And be it further enacted, That no non-commissioned officer,No officer or soldier shall be liable to punishment by whip, ping. musician or private belonging to the aforesaid detachment of militia, who shall be ordered into actual service by the President of the United States, shall be subject to corporal punishment by whipping, any thing contained in any act to the contrary notwithstanding.
+
+No officer or soldier shall be liable to punishment by whip, ping.
+
+And be it further enacted, That in lieu of whipping, as providedWhipping abolished, &c. other punishments substituted. by several of the rules and articles of war, as now used and practised, stoppage of pay, confinement and deprivation of part of the rations shall be substituted in such maimer as is herein after provided.
+
+Whipping abolished, &c. other punishments substituted.
+
+And be it further enacted, That any non-commissioned officerNon-commissioned officers, how punishable. or private belonging to the aforesaid detachment of militia, who shall, while in actual service, be convicted before any court martial of any offence, which before the passing of this act might or could have subjected such person to be whipped, shall, for the first offence, be put under such stoppages of pay as such court martial shall adjudge, not exceeding the one half of one mouth’s pay for any one offence; but suchStoppage of pay and confined. offender may, moreover, at the discretion of such court martial, be confined under guard, on allowance of half rations, any length of time, not exceeding ten days for any one offence, or may, at the discretion of such court martial, be publicly drummed out of the army.
+
+Non-commissioned officers, how punishable.
+
+Stoppage of pay and confined.
+
+And be it further enacted, That the sum of one million ofSpecific appropriation. dollars be, and the same is hereby appropriated, to be paid out of any monies in the treasury not otherwise appropriated, towards defraying any expense incurred by virtue of the provisions of this act.
+
+Specific appropriation.
+
+And be it further enacted, That this act shall continue and beCommencement and termination of this act. in force for the term of two years from the passing thereof, and no longer.
+
+Commencement and termination of this act.
+
+Approved, April 10, 1812.
