@@ -1,11 +1,15 @@
 ## An Act
 
-for the Relief of the Widow and other Heirs of William Higgins, deceased.
+for the Relief of Katherine K. Russell.
 
-June 9, 1860.
+March 2, 1861.
 
-That the Secretary of the Interior be, and he is hereby, authorized and directed to cancel bounty landBounty land-warrant to issue to William Higgins. warrant number thirty-one thousand four hundred and seventy-four, issued on the tenth day of July, eighteen hundred and fifty-six, to William Higginson, for services rendered as a seaman in the United States navy during the war with Mexico, and to reissue the same to William Higgins, the real party for whom the bounty was intended.
+That the name of KatherinePension to Katherine K. Russell. Kirby Russell be, and the same is hereby, placed upon the pension list of the United States of America.
 
-Bounty land-warrant to issue to William Higgins.
+Pension to Katherine K. Russell.
 
-Approved, June 9, 1860.
+And be it further enacted, That the Secretary of the InteriorAmount of pension and for widowhood. be, and he is hereby, directed to pay to said Katherine K. Russell the sum of twenty-five dollars per month, and this sum to commence and to be computed from and after the first day of January, eighteen hundred and fifty-five, and the same to continue during her widowhood.
+
+Amount of pension and for widowhood.
+
+Approved, March 2, 1861.
