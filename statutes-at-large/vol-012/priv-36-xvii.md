@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Thomas Fillebrown.
+for the Relief of the Children of the late Captain E. A. Capron.
 
-April 11, 1860.
+January 23, 1861.
 
-That the Secretary of the Treasury be, and he hereby is, directed, out of any money in the treasury not$430 to be paid Thomas Fillebrown as secretary, &c. otherwise appropriated, to pay to Thomas Fillebrown, the sum of four hundred and thirty dollars, in full for salary as secretary of the Board of Commissioners of the Navy Hospital Fund, from February seventh to May sixteenth, Anno Domini eighteen hundred and twenty-seven, and for commissions on the disbursements of said fund between the years eighteen hundred and twenty-five and eighteen hundred and twenty-nine.
+That the proper accounting officerChildren of E. A. Capron to have arrears of his pension. of the Treasury Department be, and he is hereby, directed to pay to the children of the late Captain E. A. Capron, out of any moneys not otherwise appropriated, the sum of three hundred dollars, the same being arrears due on a pension granted August twentieth, eighteen hundred and forty-seven.
 
-$430 to be paid Thomas Fillebrown as secretary, &c.
+Children of E. A. Capron to have arrears of his pension.
 
-Approved, April 11, 1860.
+Approved, January 23, 1861.
