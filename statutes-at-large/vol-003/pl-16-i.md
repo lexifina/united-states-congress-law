@@ -1,21 +1,15 @@
-## An Act
+## Resolution
 
-to alter the terms of the district court in Alabama.(a)(a) See notes to the “Act to establish a district court in the state of Alabama,” April 21, 1820, ch. 47 for a reference to the acts which have been passed relating to the district court of Alabama.
+providing for the admission of the state of Missouri into the Union, on a certain condition.(a) (a) See notes to the act of March 6, 1820, ch. 20.
 
-Nov. 27, 1820.
+March 2, 1821.
 
-That the first session of the First session to be holden at Mobile, 3d Monday of Feb. 1821.district court for the district of Alabama, shall be holden at Mobile, on the third Monday of February, eighteen hundred and twenty-one; and Stated sessions at Mobile and Cahawba.thereafter, the stated sessions of said court, instead of the times heretofore appointed, shall be holden, annually, as follows: At Mobile, on the first Mondays of January and June; and at Cahawba, on the first Mondays of April and November; any law to the contrary notwithstanding.
+Resolved by the Senate and House of Representatives of the United States of America, in Congress assembled,
 
-First session to be holden at Mobile, 3d Monday of Feb. 1821.
+That Missouri shall be admitted Missouri admitted into the Union on a certain condition, &c.into this union on an equal footing with the original states, in all respects whatever, upon the fundamental condition, that the fourth clause of the twenty-sixth section of the third article of the constitution submitted on the part of said state to Congress, shall never be construed to authorize the passage of any law, and that no law shall be passed in conformity thereto, by which any citizen, of either of the states in this Union, shall be excluded from the enjoyment of any of the privileges and immunities to which such citizen is entitled under the constitution of the United States: Provided, Proviso; the legislature of the state to declare its assent, &c.That the legislature of the said state, by a solemn public act, shall declare the assent of the said state to the said fundamental condition, and shall transmit to the President of the United States, on or before the fourth Monday in November next, an authentic copy of the said act; upon the receipt whereof, the President, by proclamation, shall announce the fact; whereupon, and without any further proceeding on the part of Congress, the admission of the said state into this Union shall be considered as complete.
 
-Stated sessions at Mobile and Cahawba.
+Missouri admitted into the Union on a certain condition, &c.
 
-Process returnable accordingly.
+Proviso; the legislature of the state to declare its assent, &c.
 
-And be it further enacted, That all process which may have issued, or may hereafter issue, returnable to the next succeeding terms, as heretofore established, shall be held returnable, and be returned, to those terms to which they are severally changed by this act.
-
-But one clerk and one set of records.
-
-And be it further enacted, That there shall be but one clerk for the district, who shall keep only one set of records, any law to the contrary notwithstanding.
-
-Approved, November 27, 1820.
+Approved, March 2, 1821.
