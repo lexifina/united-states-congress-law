@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to Elizabeth Harding.
+granting a Pension to Martin Zeeb.
 
-May 10, 1872.
+Feb. 17, 1873.
 
-That the Secretary of the InteriorPension to Elizabeth Harding. be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of Elizabeth Harding, mother of Jasper H. Harding, late a private in company A of the seventy-sixth regiment of Pennsylvania volunteers, to take effect from the passage of this act.
+That the Secretary of the InteriorPension to Martin Zeeb. be, and he is hereby, authorized and directed to place upon the pension roll, subject to the provisions and limitations of the pension laws, the name of Martin Zeeb, who was a private in company E, second regiment (Colonel Small’s) “Washington guards,” afterwards twenty-seventh Pennsylvania volunteers, to take effect from the passage of this act.
 
-Pension to Elizabeth Harding.
+Pension to Martin Zeeb.
 
-Approved, May 10, 1872.
+Approved, February 17, 1873.
