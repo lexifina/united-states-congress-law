@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Beck and Harvey.
+for the relief of John P. Becker.
 
-May 8, 1820.
+March 3, 1837.
 
-That there be refunded and paid to Beck and Certain duties to be refunded.Harvey, of Philadelphia, the sum of three thousand three hundred and seventy-six dollars and nine cents; the said sum of money having been paid, by the persons above-mentioned, to the collector of Philadelphia, on the importation into the United States of sundry copper bottoms, and bolts, or bars, the same not being, by law, subject to the payment of duties.
+That the Secretary of War be authorized andTo be placed on pension roll. directed to place the name of John P. Becker on the pension roll of the 700TWENTY-FOURTH CONGRESS. Sess. II. Res. 2, 3, 4. 1837.United States, and that he pay the said Becker the sum of twenty dollars per annum, to commence the fourth day of March, eighteen hundred and thirty-one, and to continue for and during his natural life.
 
-Certain duties to be refunded.
+To be placed on pension roll.
 
-Approved, May 8, 1820.
+Approved, March 3, 1837.
