@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Captain George E. Grisham, of Tennessee.
+granting a Pension to Abigail Dix.
 
-May 4, 1870.
+Feb. 27, 1871.
 
-That the paymaster-generalPayment to Captain George E. Grisham. be, and he is hereby, required to allow and pay George E. Grisham, late captain of company I, of the eighth Tennessee volunteer cavalry, the sum due as captain of cavalry for the period of six months’ services as such immediately preceding the twenty-first day of April, eighteen hundred and sixty-four.
+That the Secretary of the InteriorPension to Abigail Dix. be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of Abigail Dix, foster-mother of Elijah R. Dix, who was late a private in company E, fifteenth United States infantry, and to pay her a pension at the rate of eight dollars per month from and after the passage of this act.
 
-Payment to Captain George E. Grisham.
+Pension to Abigail Dix.
 
-Approved, May 4, 1870.
+Approved, February 27, 1871.
