@@ -1,11 +1,13 @@
 ## An Act
 
-for the Relief of Jose Carxillo.
+for the Relief of Job Hawkins.
 
-Aug. 8, 1846.
+March 3, 1847.
 
-Patent for certain land in Augusts, Mississippi, land district, to be issued to Jose Carxillo.
+Job Hawkins to be placed on the revolutionary pension roll.
 
-That the Commissioner of the General Land Office be, and he is hereby, authorized and required to issue to Jose Carxillo, of the county of Hancock and State of Mississippi, a patent to the north-west quarter of section twenty-six, of township nine, range sixteen west, in the Augusta land district of Mississippi.
+1832, ch. 126.
 
-Approved, August 8, 1846.
+That the Secretary of War be authorized, and he is hereby required, to place Job Hawkins, of the State of Massachusetts, on the roll of revolutionary pensioners, in conformity with the act of the seventh day of June, eighteen hundred and thirty-two, allowing pensions to the surviving officers and soldiers of the revolution; and that the pension hereby allowed to him be paid as other pensions are, and so as to include any amount which was due to him when he was dropped from the rolls on the fourth of March, eighteen hundred and thirty-eight, at which time the pension now allowed is to commence.
+
+Approved, March 3, 1847.
