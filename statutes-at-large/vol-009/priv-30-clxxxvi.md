@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Richard Reynolds.
+for the Relief of Daniel Wilson.
 
-Aug. 14, 1848.
+March 3, 1849.
 
-A pension of $8 per month allowed to Richard Reynolds.
+A pension of $8 per month allowed Daniel Wilson.
 
-That the Secretary of War be, and he is hereby, directed to place upon the pension list of invalid pensioners of the United States, Corporal Richard Reynolds; and that he be allowed a pension of eight dollars per month, to commence on the first day of January, eighteen hundred and forty-eight.
+That the Secretary of War be, and he is hereby, directed to place the name of Daniel Wilson, of the county of Kane, and the State of Illinois, on the roll of invalid pensions, and pay him a pension at the rate of eight dollars per month, from the first day of January, in the year of our Lord eighteen hundred and forty-seven, to continue during his natural life.
 
-Approved, August 14, 1848.
+Approved, March 3, 1849.
