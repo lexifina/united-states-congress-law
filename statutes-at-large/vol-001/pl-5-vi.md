@@ -1,11 +1,11 @@
 ## An Act
 
-for allowing a compensation to the Doorkeeper of the Senate, and his assistant, for their services during the late Session of Congress.
+to authorize the reimbursement of monies expended in rendering aid to sick and destitute American Seamen, in foreign countries.
 
-Jan. 20, 1798.
+Feb. 19, 1799.
 
 [Obsolete.]
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That there be allowed to James Mathers, the doorkeeper of the Senate, two hundred dollars, and to Cornelius Maxwell, his assistant, one hundred and eighty dollars, as a compensation for their services during the late session of Congress.
+That the Secretary of State be, and hereby is authorized, under the direction of the President of the United States, to reimburse such reasonable advances of money, as have been made, or, during the present year, may be made, by the consuls of the United States, in affording relief to sick and destitute American seamen, in foreign countries, or in aiding them to return to their homes, beyond the sum allowed by law for that purpose.
 
-Approved, January 20, 1798.
+Approved, February 19, 1799.
