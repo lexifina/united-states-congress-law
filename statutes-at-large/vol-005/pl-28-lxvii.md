@@ -1,27 +1,11 @@
 ## An Act
 
-making appropriations for certain improvements in the Territory of Florida.
+to continue the harbor improvement already commenced at the town of Southport, in the town of Southport, in the Territory of Wisconsin.
 
-June 15, 1844.
+March 3, 1845.
 
-That the following To be expended under direction of Secretary of War. sums be, and they are hereby appropriated for improvements in the Territory of Florida, to be expended under the direction of the Secretary of War, to wit:
+Appropriation.That the sum of fifteen thousand dollars be, and the same is hereby appropriated, out of any money in the treasury not otherwise appropriated, for the purpose of aiding in the completion of the harbor already commenced at the town of Southport, in the Territory of Wisconsin; and that the same be expended under the direction of the War Department.
 
-To be expended under direction of Secretary of War.
+Appropriation.
 
-For removal of obstructions to the navigation of the rivers Choctawhatchie, Choctawhatchie and Holmes rivers. and Holmes, ten thousand dollars;
-
-Choctawhatchie and Holmes rivers.
-
-For survey of routes for a railroad across the peninsula of Florida, Survey for railroad. three thousand dollars;
-
-Survey for railroad.
-
-For connecting the waters of Indian river and Mosquito lagoon, at Connecting Indian river and Mosquito lagoon. the Hanlover, one thousand five hundred dollars;
-
-Connecting Indian river and Mosquito lagoon.
-
-For removal of obstructions in the navigation of the river St. Mark’s, St. Mark’s river. above its confluence with the Wakulla river, two thousand five hundred dollars.
-
-St. Mark’s river.
-
-Approved, June 15, 1844.
+Approved, March 3, 1845.
