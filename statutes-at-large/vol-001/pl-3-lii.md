@@ -1,25 +1,21 @@
 ## An Act
 
-in addition to the “Act for making further and more effectual provision for the protection of the frontiers of the United States.”
+to regulate the Compensation of Clerks.
 
-June 7, 1794.
-
-Be it enacted by the Senate and House of Representatives Allowance to widows and orphans of officers dying in service.of the United States of America in Congress assembled,[Obsolete.], That if any commissioned officer in the troops of the United States shall, while in the service of the United States, die by reason of wounds received in 1792, ch. 9.actual service of the United States, and shall leave a widow, or if no 1802, ch. 9, sec. 14, 15.widow, shall leave a child or children, under age, such widow, or if no widow, such child or children, shall be entitled to, and receive the half of the monthly pay, to which the deceased was entitled at the time of his death, for and during the term of five years: And in case of the death or intermarriage of such widow, before the expiration of the said term of five years, the half pay, for the remainder of the term, shall go to the child or children of such deceased officer, while under the age of sixteen years, and, in like manner, the allowance to the child or children of such deceased, where there is no widow, shall be paid no longer than while there is a child or children under the age aforesaid. Provided, That no greater sum shall be allowed in any case, to the widow or to the child or children of any officer, than the half pay of a lieutenant colonel.
-
-Allowance to widows and orphans of officers dying in service.
+March 3, 1795.
 
 [Obsolete.]
 
-1792, ch. 9.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That theCompensations of clerks in the departments may be varied for the present year. Secretary of the Treasury, the Secretary of the department of State and the Secretary of the department of War, be authorized to vary, for the present year, the compensations heretofore established for clerks in their respective departments, in such manner as the services to be performed THIRD CONGRESS. Sess. II. Ch. 53. 1795.444shall in their judgment require; so however that no principal clerk shall Increase of compensation to one of the clerks of the director of the mint.receive more than at the rate of one thousand dollars per annum, and that the aggregate of the compensations for clerks in either of the said departments shall not for the said year exceed the aggregate of the compensations allowed for clerks in the same department for the year one thousand seven hundred and ninety-four; and that an additional1796, ch. 40. compensation not exceeding the rate of two hundred dollars per annum be allowed for one clerk employed by the. director of the mint during the present year.
 
-1802, ch. 9, sec. 14, 15.
+Compensations of clerks in the departments may be varied for the present year.
 
-Army how paid in future.
+Increase of compensation to one of the clerks of the director of the mint.
 
-And be it further enacted, That the army be in future paid in such manner that the arrears shall at no time exceed two months.
+1796, ch. 40.
 
-President of United States may increase rations of certain troops.
+Clerk hire of the commissioners of loans, &c.
 
-And be it further enacted, That to such of the troops as are or may be employed on the frontiers, and under such special circumstances as in the opinion of the President of the United States, may require an augmentation of some parts of their rations, the President be authorized to direct such augmentation as he may judge necessary, not exceeding four ounces of beef, two ounces of flour and half a gill of rum or whiskey in addition to each ration, and half a pint of salt to one hundred rations.
+And be it further enacted, That there be allowed for the year one thousand seven hundred and ninety-five, to the commissioners of loans in the states of Massachusetts and New York respectively not exceeding five clerks at the rate of five hundred dollars each; to the com missioner of loans in the state of Connecticut not exceeding two clerks at the rate of four hundred dollars each; and to the commissioner of loans in the states of Pennsylvania, Virginia and South Carolina respectively not exceeding two clerks at the rate of five hundred dollars each. The aggregate of the compensations for clerks employed by either of the said commissioners to be apportioned among them at his discretion. That there be allowed for the year aforesaid in lieu of clerk hire to the commissioner of loans in the state of New Hampshire three hundred and fifty dollars; to the commissioner of loans in the state of Rhode Island four hundred dollars; to the commissioner of loans in the state of New Jersey three hundred dollars; and to the commissioner of loans in the state of Maryland two hundred and fifty dollars.
 
-Approved, June 7, 1794.
+Approved, March 3, 1795.
