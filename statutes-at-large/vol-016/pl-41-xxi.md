@@ -1,11 +1,11 @@
 ## An Act
 
-to repeal an Act of the Legislature of New Mexico imposing a Capitation Tax on bovine Cattle.
+making an Appropriation to defray the Expenses of Witnesses in the Investigation by the Military Committee in Reference to the Sale of Cadetships.
 
-April 10, 1869.
+Feb. 24, 1870.
 
-Laws of the legislature of New Mexico, imposing a capitation tax on certain bovine cattle, repealed.
+That the sum of three thousandAppropriation for expenses of investigation as to sale of cadetships. dollars, or as much thereof as may be necessary, is hereby appropriated, out of any money in the treasury not otherwise appropriated, to defray the expenses incurred by the committee on military affairs in conducting the investigation ordered by the House of Representatives by resolution of February fourth, eighteen hundred and seventy.
 
-That the act of the legislature of the Territory of New Mexico, of February third, eighteen hundred and sixty-nine, and all other laws and parts of laws of said legislature imposing a capitation tax on bovine cattle introduced into the said Territory from other Territories or States, or the Republic of Mexico, be, and the same are hereby, disapproved and repealed.
+Appropriation for expenses of investigation as to sale of cadetships.
 
-Approved, April 10, 1869.
+Approved, February 24, 1870.
