@@ -1,11 +1,19 @@
 ## An Act
 
-to continue in force certain laws to the close of the next session of Congress.
+making a partial appropriation for the suppression of Indian hostilities for the year eighteen hundred and thirty-eight.
 
-Oct. 12, 1837.
+Jan. 30, 1838.
 
-All acts, &c. made to expire at close of the 1 sess. 25 Con. continued to end of that session which shall commence or be in session on the 1st Monday in Dec., 1837.
+[Obsolete.]
 
-That all acts and parts of acts, or provisions contained within any act, which, by the terms thereof, are made to expire at the termination of the first session of the twenty-fifth Congress, be, and the same are hereby, declared to continue in force to the end of that session of Congress which shall commence, or shall be in session, on the first Monday of December, eighteen hundred and thirty-seven.
+That the sum of one million Appropriation. of dollars shall be, and the same is hereby, appropriated, out of any money in the Treasury not otherwise appropriated, to defray any expenses To be expended under direction of Sec. War, conformably, &c. 1836, ch. 44. 1836, ch. 254. which have been, or may be, incurred, in preventing or suppressing the hostilities of any Indians, in the year eighteen hundred and thirty-eight; to be expended under the direction of the Secretary of War, conformably to the acts of Congress of the nineteenth of March and the second of July, eighteen hundred and thirty-six, and of the acts therein referred to.
 
-Approved, October 12, 1837.
+Appropriation.
+
+To be expended under direction of Sec. War, conformably, &c.
+
+1836, ch. 44.
+
+1836, ch. 254.
+
+Approved, January 30, 1838.
