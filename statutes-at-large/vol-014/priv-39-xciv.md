@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Martha J. Willey.
+granting a Pension to Mrs. Josephine Slocum.
 
-May 22, 1866.
+Feb. 25, 1867.
 
-Pension to Martha J. Willey.
+Pension to Josephine Slocum.
 
-That the Secretary of the Interior be, and is hereby, authorized and directed to place the name of Martha J. Willey, widow of George W. Willey, late a corporal in company F, seventh regiment New Hampshire volunteers, on the pension rolls, at the rate of eight dollars per month, said pension to commence on the eighteenth day of April, eighteen hundred and sixty-five, and to continue during her widowhood; and in the event of the marriage or death of said Martha J. Willey, then to the minor children of George W. Willey, subject to the limitations and restrictions of the pension laws.
+That the Secretary of the Interior be, and be is hereby, authorized and directed to place the name of Mrs. Josephine Slocum, widow of Martin N. Slocum, late a second lieutenant in the Sixty-fifth regiment United States colored infantry, on the pension roll at the rate of fifteen dollars per month, to commence from the thirtieth day of May, eighteen hundred and sixty-five, and to continue during her widowhood.
 
-Approved, May 22, 1866.
+Approved, February 25, 1867.
