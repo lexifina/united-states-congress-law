@@ -1,11 +1,13 @@
 ## An Act
 
-for the relief of Ichabod Ward.
+in aid of an act, entitled “An Act for the relief of James Barnett.”
 
-June 15, 1832.
+March 2, 1833.
 
-Paid for a certificate of revolutionary debt.
+That the Secretary of the Treasury be, and he Interest on commutation allowed him. Act of May 28, 1830, ch. 119. hereby is, authorized and required to pay to James Barnett, such interest on his commutation, provided for in an “Act for the relief of said James Barnett,” as he would have been entitled to receive if said commutation had been subscribed to the loan provided for by the several acts of Congress establishing the funding system, and the interest and principal had been paid under the several provisions of the said acts; and that the same be paid out of any money in the treasury not otherwise appropriated.
 
-That the proper accounting officers of the treasury department be, and they are hereby, authorized and required to pay to Ichabod Ward, of Connecticut, one certain certificate given for interest due from the United States, signed by William Imlay, Commissioner of the Loan Office of the state of Connecticut, numbered four thousand one hundred and seventy-four, for the sum of twenty dollars and forty-five ninetieths, payable to James Shelden, or bearer, and dated the twentieth day of December, seventeen hundred and eighty-five, with three per centum interest per annum thereon from its date, out of any moneys in the treasury, not otherwise appropriated.
+Interest on commutation allowed him.
 
-Approved, June 15, 1832.
+Act of May 28, 1830, ch. 119.
+
+Approved, March 2, 1833.
