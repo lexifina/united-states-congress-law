@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of the heirs and, legal representatives of Dr. Samuel J. Axson, deceased.
+for the relief of Raphael Paine, and Elias Arnold.
 
-June 15, 1832.
+March 2, 1833.
 
-That the proper accounting officers of the treasuryFive years’ full pay as surgeon allowed. be, and they are hereby, authorized and directed to pay, out of any money in the treasury not otherwise appropriated, to the heirs and legal representatives of Dr. Samuel J. Axson, five years’ full pay as a surgeon in the revolutionary war; which five years’ full pay is the commutation of half pay for life; together with such interest thereon as would now be due if a certificate for such commutation had been issued at the close of the war, and subscribed under the principles of the funding act, and all dividends thereon were now remaining in the treasury unpaid.
+That the Secretary of the Treasury be, and he Land scrip to issue to them. is hereby, authorized to issue to Ralfel, alias Raphael Paine and Elias Arnold, one hundred acres of land scrip, receivable in any of the land offices in the United States, for so many acres of land, which are or may be offered for sale at the minimum price in lieu of lot number thirty-nine, in the first quarter of the eighth township, and eleventh range, of the tract appropriated for satisfying warrants for military services, which was patented to said Paine and Arnold on the fourth day of November, one thousand eight hundred and seventeen, but which is held by a prior grant.
 
-Five years’ full pay as surgeon allowed.
+Land scrip to issue to them.
 
-Approved, June 15, 1832.
+Approved, March 2, 1833.
