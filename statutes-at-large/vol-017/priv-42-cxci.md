@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Robert L. D. Burchfield.
+granting a Pension to Deborah Witham.
 
-May 21, 1872.
+Feb. 24, 1873.
 
-Payment to Robert L. D. Burchfield.
+That the Secretary of the InteriorPension to Deborah Witham. be, and he is hereby, authorized and directed to place upon the pension roll, subject to the provisions and limitations of the pension laws, the name of Deborah Witham, mother of Alvah C. Witham, late a private in company “K,” thirty-second regiment Maine volunteers.
 
-That the Paymaster-General is hereby directed to pay to Robert L. D. Burchfield, late second lieutenant of company D, third North Carolina mounted infantry, out of any money appropriated for the pay of the army the full pay and allowances of a second lieutenant of infantry from the first day of January, eighteen hundred and sixty-five, to the eighth day of August, eighteen hundred and sixty-five.
+Pension to Deborah Witham.
 
-Approved, May 21, 1872.
+Approved, February 24, 1873.
