@@ -1,17 +1,49 @@
 ## An Act
 
-supplementary to the act for the establishment and support of lighthouses, beacons, buoys, and public piers.
+to regulate the Claims to Invalid Pensions.
 
-April 12, 1792.
+Feb. 28, 1793.
 
-Be it enacted by the Senate and House ofExpenses of beacons, &c. to be borne till July 1793. Representatives of the United States of America in Congress assembled, That all expenses which shall accrue from the first day of July next, inclusively, for the necessary support, maintenance, and repairs of all lighthouses, beacons, buoys, the stakeage of channels, on the sea-coast, and public piers, shall continue to be defrayed by the United States, until the first day of July, in the year one thousand seven hundred and ninety-three,1793, ch. 27. notwithstanding such lighthouses, beacons, or public piers, with the lands and tenements thereunto belonging, and the jurisdiction of the same, shall not in the mean time be ceded to, or vested in the United States, by the state or states respectively, in which the same may be, and that the said time be further allowed, to the states respectively to make such cession.
+1792, ch. 11.
 
-Expenses of beacons, &c. to be borne till July 1793.
+Sections of certain former act repealed.
 
-1793, ch. 27.
+Evidence relative to invalids, how taken.All evidence relative to Invalids shall be taken upon oath or affirmation, before the judge of the district, in which such invalids reside, or before any three persons specially authorized by commission from the said judge.
 
-And be it further enacted, That the secretary of the treasuryFloating beacons to be placed at Charleston harbor and Chesapeak bay. be authorized to cause to be provided, erected, and placed, a floating beacon, and as many buoys, as may be necessary for the security of navigation, at and near the entrance of the harbor of Charleston, in the state of South Carolina. And also to have affixed three floating beacons in the bay of Chesapeak; one at the north end of Willoughby’s Spit, another at the tail of the Horse Shoe; and the third on the shoalest place of the middle ground.
+Evidence relative to invalids, how taken.
 
-Floating beacons to be placed at Charleston harbor and Chesapeak bay.
+Evidence.The evidence relative to any claimant must prove decisive disability to have been the effect of known wounds, received while in the actual line of his duty, in the service of the United States, during the late war. That this evidence must be the affidavits of the commanding officer or surgeon of the ship, regiment, corps or company, in SECOND CONGRESS. Sess. II. Ch. 18. 1793.325which such claimant served, or two other credible witnesses, to the sameEvidence how taken. effect, setting forth the time and place of such known wound.
 
-Approved, April 12, 1792.
+Evidence.
+
+Evidence how taken.
+
+Every claimant shall be examined upon oath or affirmation, by two physicians or surgeons, to be authorized by commission from the said judge, who shall report, in writing, their opinion, upon oath or affirmation, of the nature of the said disability, and, in what degree, it prevents the claimant from obtaining his livelihood, by labor.
+
+Every claimant shall produce evidence of the time of his leaving the service of the United States. He must also produce evidence of three reputable freeholders of the city, town or county, in which he usually resided for the two years immediately after he left the service, as aforesaid, of the existence of his disability, during that period; and ascertaining, of their own knowledge, the mode of life, employment, labour or means of support of the claimant.
+
+And the said claimant must produce the evidence of two credible witnesses, of the continuance of his disability, from the expiration of the said two years, to the time of his application.
+
+Each claimant must show a good and sufficient cause why he did not apply for a pension to the person or persons authorized to examine his claim, on or before the eleventh of December, one thousand seven hundred and eighty-eight, the time limited for applications of this nature.
+
+No evidence of any claimant shall be admitted whose claim has been examined and rejected, on or before the aforesaid eleventh of December, one thousand seven hundred and eighty-eight.
+
+And be it further enacted, That the judge of the district shallDistrict judge to transmit list of claims to Secretary at War, transmit a list of such claims, accompanied by the evidence herein directed, to the Secretary for the department of War, in order that the same may be compared with the muster-rolls, and other documents in his office; and the said Secretary shall make a statement of the cases of theby whom they are to be stated to Congress. said claimants to Congress, with such circumstances and remarks, as may be necessary, in order to enable them to take such order thereon, as they may judge proper.
+
+District judge to transmit list of claims to Secretary at War,
+
+by whom they are to be stated to Congress.
+
+And be it further enacted, That no person not on theHow persons shall be entitled to a pension under this act. pensionlist, before the twenty-third day of March, one thousand seven hundred and ninety-two, shall be entitled to a pension, who shall not have complied with the rules and regulations herein prescribed; saving however to all persons, all and singular their rights founded upon legal adjudications under the act, intituled “An act to provide for the settlement ofMarch 23, 1792, ch. 11. the claims of widows and orphans, barred by the limitations heretofore established, and to regulate the claims to invalid pensions:” But it shall be the duty of the Secretary at War, in conjunction with the Attorney General, to take such measures as may be necessary to obtain anDuty of Secretary at War, and Attorney General. adjudication of the Supreme Court of the United States, on the validity of any such rights claimed under the act aforesaid, by the determination of certain persons styling themselves commissioners.
+
+How persons shall be entitled to a pension under this act.
+
+March 23, 1792, ch. 11.
+
+Duty of Secretary at War, and Attorney General.
+
+And be it further enacted, That no claim to a pension shallLimitation of claims under this act. be allowed under this act, which shall not be presented within two years from the passing the same.
+
+Limitation of claims under this act.
+
+Approved, February 28, 1793.
