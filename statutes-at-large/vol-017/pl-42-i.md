@@ -1,17 +1,11 @@
 ## An Act
 
-to provide for a Deficiency in the Appropriations for the Expenses of taking the ninth Census of the United States.
+making an Appropriation for the Repairs, Furnishing, and Ornamentation of the United States Custom-house and Post-office at Bath, Maine.
 
-Dec. 16, 1871.
+Dec. 10, 1872.
 
-Deficiency appropriation for ninth census.
+Appropriation for custom-house and post-office, at Bath, Maine.
 
-ForMarshals, &c. the payment of marshals and assistant and deputy marshals, the sum of two hundred and ninety-three thousand dollars.
+That the sum of live thousand dollars be, and the same is hereby, appropriated ont of any money in the Treasury not otherwise appropriated, for the repair, furnishing, and heating of the United States custom-house and post-office at Bath, in the State of Maine, and for grading the grounds, to be expended in accordance with existing laws.
 
-Marshals, &c.
-
-ForClerks and miscellaneous. clerk-hire and miscellaneous expenses, the sum of one hundred and eighty-seven thousand dollars.
-
-Clerks and miscellaneous.
-
-Approved, December 16, 1871.
+Approved, December 10, 1872.
