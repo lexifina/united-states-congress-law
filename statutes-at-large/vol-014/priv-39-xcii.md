@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to John Hoffman, of Madison County, in the State of New York.
+granting a Pension to Mrs. Ernestine Becker.
 
-May 22, 1866.
+Feb. 25, 1867.
 
-Pension to John Hoffman.
+Pension to Ernestine Becker.
 
-That the Secretary of the Interior be, and is hereby, directed to place the name of John Hoffman, of Madison county, in the State of New York, on the pension roll, at the rate of eight dollars per month, to commence from and after the passage of this act, and to continue during his natural life.
+That the Secretary of the Interior be, and he is hereby, authorized and directed to place the name of Mrs. Ernestine Becker, widow of Leopold Becker, late captain of company D, twenty-fourth regiment Illinois infantry volunteers, on the pension roll, at the rate of twenty dollars per month, to commence from the fifth day of May, eighteen hundred and sixty-five, and to continue during her widowhood.
 
-Approved, May 22, 1866.
+Approved, February 25, 1867.
