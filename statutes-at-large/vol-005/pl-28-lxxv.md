@@ -1,13 +1,57 @@
 ## An Act
 
-for the relief of persons residing within the reputed limits of the States of Arkansas or Louisiana, and beyond the boundary line between the United States and the Republic of Texas, as established by the commissioners appointed to ascertain the same.
+supplemental to the act for the admission of Florida and Iowa into the Union, and for other purposes.
 
-June 15, 1844.
+March 3, 1845.
 
-That it shall and may be lawful Persons formerly in the reputed limits of the U. S., but now in Texas, allowed to remove with all their property into the U. S. for any person who, on the twenty-first day of May, which was in the year of our Lord one thousand eight hundred and forty, resided within the reputed limits of the States of Arkansas or Louisiana, as the same were then known and understood, and who, since the demarcation of the boundary line between the United States and the Republic of Texas, by the commissioners of the respective Governments, has been found to reside within the limits of Texas, to remove within the limits of the United States; and to bring with such person, into the United States, all his or her moveable property of every kind and description whatever, any law to the contrary notwithstanding: Provided, always, That any Proviso. person desirous of availing him or herself of the provisions of this act, shall present a petition in writing to the district judge of the district of Arkansas or Louisiana, as the case may be, setting forth the facts necessary to entitle him or her to the benefit of the same, and containing a descriptive list of the property which he or she is desirous of bringing with him or her into the United States; which petition shall be verified by the oath of the petitioner, and on due proof of the facts therein set forth, by competent witnesses, to the satisfaction of the said judge, it shall and may be lawful for him, and he is hereby required, to grant to such petitioner a certificate thereof, and that such petitioner has complied, in all respects, with the provisions of this act, and is entitled to bring into the United States the property specified and described in the said petition and certificate.
+Act of June 3, 1845, ch. 48.
 
-Persons formerly in the reputed limits of the U. S., but now in Texas, allowed to remove with all their property into the U. S.
+Grant of lands for seat of government, public schools, &c.That in consideration of the concessions made by the State of Florida in respect to the public lands, there be granted to the said State eight entire sections of land for the purpose of fixing their seat of Government; also, section number sixteen in every township, or other lands equivalent thereto, for the use of the inhabitants of such township, for the support of public schools; also, two entire townships of land, in addition to the two townships already reserved, for the use of two seminaries of learning—one to be located east, and the other west of the Suwannee river; also, five per centum of the net proceeds of the sale of lands within said State, which shall be hereafter sold by Congress, after deducting all expenses incident to the same; and which said net proceeds shall be applied by said State for the purposes of education.
 
-Proviso.
+Grant of lands for seat of government, public schools, &c.
 
-Approved, June 15, 1844.
+And be it further enacted, Application of U. S. laws to Florida.That all the laws of the United States which are not locally inapplicable, shall have the same force and effect within the said State of Florida, as elsewhere within the United States.
+
+Application of U. S. laws to Florida.
+
+And be it further enacted, Florida to compose one district.District court.Judge.Jurisdiction.That the said State shall compose one district, to be called the district of Florida. And a district court shall be held in said district, to consist of one judge who shall reside within the district to which he is appointed, and be called a district judge; and shall in all things have and exercise the same jurisdiction Act of Sept. 24, 1789, ch. 20, sec. 10.Clerk.and powers which were by law given to the judge of the Kentucky district under an act entitled An act to establish the judicial courts of the United States, the said judge shall appoint a clerk at the place at which a court is holden within the district, who shall reside and keep the records of the court at the place of holding the same; and shall receive, for the services he may perform, the same fees to which the clerk of the Kentucky district is entitled for similar services.
+
+Florida to compose one district.
+
+District court.
+
+Judge.
+
+Jurisdiction.
+
+Act of Sept. 24, 1789, ch. 20, sec. 10.
+
+Clerk.
+
+And be it further enacted, Extra sessions of the court.That the judge of the district of Florida shall hold extra sessions at any time when the public interest may, in his opinion, require the same.
+
+Extra sessions of the court.
+
+And be it further enacted, Annual sessions.That the judge of the district of Florida shall hold one session annually at the following places, to wit: at Tallahassee, on the first Monday of January; at St. Augustine, on the first Monday of April; and at Key West, on the first Monday in August.
+
+Annual sessions.
+
+And be it further enacted, Compensation of the judge.That there shall be allowed to the judge aforesaid, an annual compensation of two thousand dollars, to commeuce from the date of his appointment, to be paid quarter-yearly at the treasury of the United States.
+
+Compensation of the judge.
+
+And be it further enacted, U. S. attorney to be appointed.Compensation.That there shall be appointed in said district a person learned in the law, to act as attorney for the United States; who shall in addition to his stated fees, be paid by the United States, two hundred dollars, as a full compensation for all extra services.
+
+U. S. attorney to be appointed.
+
+Compensation.
+
+And be it further enacted, U. S. marshal to be appointed.That a marshal shall be appointed in said district, who shall perform the same duties, be subject to the same regulations and penalties, and be entitled to the same fees Compensation.as are prescribed to marshals in other districts; and shall moreover, be entitled to the sum of two hundred dollars annually as a compensation for all Salary of district judges of Ohio, Indiana, Illinois and Missouri.extra services. And that the salary of the district judges of the district courts of the districts of Ohio, Indiana, Illinois and Missouri, shall hereafter be, one thousand five hundred dollars per annum.
+
+U. S. marshal to be appointed.
+
+Compensation.
+
+Salary of district judges of Ohio, Indiana, Illinois and Missouri.
+
+Approved, March 3, 1845.
