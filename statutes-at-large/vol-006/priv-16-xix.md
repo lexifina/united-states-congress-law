@@ -1,13 +1,15 @@
 ## An Act
 
-for the relief of James Brady.
+for the relief of Andrew Dodge.
 
-March 2, 1821.
+Feb. 17, 1836.
 
-That the Secretary of War cause to be issued to Duplicate of military land warrant No. 577, to be issued.Location.James Brady a duplicate of military land warrant number five hundred and seventy-seven, for two hundred acres, which, on the twenty-eighth of March, one thousand eight hundred and twelve, issued to him as assignee of John Barclay, a lieutenant of the Pennsylvania line in the revolutionary war, and has been lost, which duplicate may be located on any vacant parts of the fifty quarter townships, and fractional quarter townships, reserved by law for the holders of military warrants, in lieu and satisfaction of said warrant number five hundred and seventy-seven, which is hereby declared to be null, void, and of none effect.
+That the Third Auditor of the Treasury settle and adjust the claim of Andrew Dodge, for expenses incurred duringClaim for expenses, &c. in the late war, to be settled. the late war with Great Britain in marching the men under his command to join his regiment, and for the transportation of artillery and artillery apparatus, and for the use of his own and other horses necessarily hired or employed by him, and for their keeping, on such satisfactory evidence as the said Andrew Dodge shall be enabled to give, and the said Third Auditor prescribe.
 
-Duplicate of military land warrant No. 577, to be issued.
+Claim for expenses, &c. in the late war, to be settled.
 
-Location.
+And be it further enacted, That the Secretary of the TreasuryAppropriation. pay to the said Andrew Dodge, out of any money not otherwise appropriated, such sum as the said Third Auditor shall certify he has allowed on the claims aforesaid.
 
-Approved, March 2, 1821.
+Appropriation.
+
+Approved, February 17, 1836.
