@@ -1,13 +1,17 @@
 ## An Act
 
-to transfer to the trustees of Centre College, in Kentucky, the lands heretofore granted to the Kentucky Asylum for teaching the deaf and dumb.
+for the relief of Marcay Olds.
 
-March 3, 1843.
+June 17, 1844.
 
-That all grants of lands heretofore made, andLands granted to the Kentucky Asylum, transferred to Centre College. patents issued by virtue of any act, to “ the incorporated Kentucky Asylum for the education of the deaf and dumb,” shall enure to, and be accepted and construed to have enured to, “ the trustees of the Centre College of Kentucky and the said trustees of the Centre College of Kentucky are hereby vested with all faculties and functions, privileges, powers, and rights, that any grant or patent for lands may have, or been supposed to have, vested and conferred upon “ the incorporated Ken- TWENTY-SEVENTH CONGRESS. Sess. III. Ch. 140, 141, 142, 143. 1843. 897 tucky Asylum for the education of the deaf and dumb:” Provided, however,Proviso. That nothing herein contained shall be construed to divert the funds the proceeds of said lands, or the lands, from the purposes and intention of the original grants.
+That the Secretary of War be, and he is hereby, authorized to place the name of Marcay Olds, of Chenango county,To be placed on pension roll.Act of July 7, 1838, ch. 189. New York, on the pension roll, under the act of July seven, eighteen hundred and thirty-eight, entitled “ An act granting half-pay and pensions to certain widows,” at the rate of eighty dollars per annum from the fourth of March, eighteen hundred and thirty-six, to the fourth of March, eighteen hundred and forty-one, and also from the fourth of March, eighteen hundred and forty-three, to the fourth of March, eighteen hundred and forty-four, for the services of her first husband, John Stewart, during the revolutionary war.
 
-Lands granted to the Kentucky Asylum, transferred to Centre College.
+To be placed on pension roll.
 
-Proviso.
+Act of July 7, 1838, ch. 189.
 
-Approved, March 3, 1843.
+And be it further enacted, That said Marcay Olds shall beEntitled to benefit of all laws affecting act of July 7, 1838. entitled to the full benefit of all laws and resolves which shall hereafter be passed, continuing in force the said act of July seven, eighteen hundred and thirty-eight, and the several acts and resolves amendatory thereof.
+
+Entitled to benefit of all laws affecting act of July 7, 1838.
+
+Approved, June 17, 1844.
