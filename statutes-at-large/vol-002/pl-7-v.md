@@ -1,17 +1,33 @@
 ## An Act
 
-extending the privilege of franking and receiving letters, free of postage, to any person admitted, or to be admitted to take a seat in Congress, as a delegate; and providing compensation for such delegate.
+to provide for the granting of Clearances to ships or vessels owned by citizens of the United Stales, lying in the river Mississippi, south of the southern boundary of the United States, and therein to amend an act, intituted “An act to regulate the collection of duties on imposts and tonnage,” and for other purposes.
 
-Feb. 18, 1802.
+Feb. 19, 1803.
 
-Privilege of sending and receiving letters free of postage to be enjoyed by delegates from territories to Congress.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That whenever articles of theAct of February 24, 1804, ch. 13.In what manner goods to be exported from the Mississippi are to be identified. growth, produce, or manufacture of the United States, shall be intended to be exported from any of the ports of the United States within the Mississippi, by the way of New Orleans, to any foreign port, the identity of such articles shall be ascertained and certified in the same manner by the proper officers as has been or hereafter may be provided, for the transportation of the same articles to any of the ports of the United States, without the Mississippi.
 
-Travelling ex-
+Act of February 24, 1804, ch. 13.
 
-That any person admitted, or who may hereafter be admitted to take a seat in Congress, as a delegate, shall enjoy the privilege of sending and receiving letters, free of postage, on the same terms, and under the. same restrictions, as are provided for the members of the Senate and of the House of Representatives of the United States, by the act, intituled “An act to estab-131 SEVENTH CONGRESS. Sess. I. Ch. 6. 1802. lish the post-office of the United States;” and that every such delegatepenses and attendance on Congress to be the same as members of the Senate and House of Representatives.1799, ch. 43, sec. 17. so admitted to a seat, be, and he is hereby authorized to receive, free of postage, under the said restrictions, any letters directed to him, and which shall have arrived at the seat of government prior to the passage of this act: and that every such delegate shall receive for his travelling expenses and attendance in Congress, the same compensation as is or may be allowed, by law, to the members of the Senate and House of Representatives of the United States, to be certified and paid in the same manner.
+In what manner goods to be exported from the Mississippi are to be identified.
 
-penses and attendance on Congress to be the same as members of the Senate and House of Representatives.
+That it shall be lawful for theCertificate to be granted by the collector of the Mississippi district. collector of the customs for the district of Mississippi, to grant to any ship or vessel owned by citizens of the United States, laden with articles of the growth, produce, or manufacture of the said states, and actually lying in some part of the river Mississippi, south of the southern boundary of the United States, a clearance in the same manner as if such ship or vessel was lying within the said district, which clearance shall be of the form following, to wit:
 
-1799, ch. 43, sec. 17.
+Certificate to be granted by the collector of the Mississippi district.
 
-Approved, February 18, 1802.
+“District of Mississippi, to
+
+Port of Adams,
+
+These are to certify to all whom it doth concern, that master or commander of the burthen tons or thereabouts, mounted with guns (if any) navigated with men built, now lying in the river Mississippi, out of the limits of the United States, and bound for having on board (here specify the articles if required) being of the growth, produce, or manufacture of the United States, or (if no specification be required) being laden with articles of the growth, produce, or manufacture of the United States, hath here cleared his said vessel according to law:
+
+Given under my hand and seal, at the custom-house of Fort Adams, this day of one thousand eight hundred and and in the year of the independence of the United States of America.”
+
+Provided nevertheless, That such clearance shall not be granted untilNot to be given till it is ascertained that the goods are of the growth, & c. of the U. States. the identity of the articles laden on board such ship or vessel, as being of the growth, produce, or manufacture of the United States, shall be established to the satisfaction of the said collector, either by the exhibition of a certificate to that effect, from the consul, vice-consul, or other authorized agent of the United States, residing at or near New Orleans on the said river or otherwise: And provided also, that before the departure of such ship or vessel for any foreign port or place without the Certificate to be exhibited to the Consul of the U. States. said river, it shall be the duty of the master or commander thereof, to exhibit such clearance to the said consul, vice-consul, or other authorized agent of the United States, who shall certify thereon under his consular seal, if he be satisfied that the state of the cargo at the time of such exhibition correspond therewith, that such is the case; or if the whole or any part thereof shall have been unladen, or otherwise changed, so as not to agree with the tenor of such clearance, he shall accordingly state the same.
+
+Not to be given till it is ascertained that the goods are of the growth, & c. of the U. States.
+
+Certificate to be exhibited to the Consul of the U. States.
+
+And be it further enacted, That the consul, vice-consul, or other authorized agent of the United States, residing at New Orleans, or at such other place or deposit on the banks of the Mississippi, south of the southern boundary of the United States, as may be assigned by virtue of the treaty of San Lorenzo, shall be entitled to receive from theSEVENTH CONGRESS. Sess. II. Ch. 6, 7. 1803.201 captains or owners of American vessels, two dollars for each certificate he shall sign, certifying that the articles contained in such certificate, are of the growth, produce, or manufacture of the United States; and he shall also be authorized to employ a proper person to attend to the landing and loading such articles, whose duty therein, and compensation, shall be the same as those of an inspector of customs in one of the ports of the United States, which compensation shall be considered as a charge against the revenue, and defrayed by the collector for the district of Mississippi, out of the monies received by him on account of the duties on tonnage and merchandise.
+
+Approved, February 19, 1803.
