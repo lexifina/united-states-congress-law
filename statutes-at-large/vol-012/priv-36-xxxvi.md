@@ -1,13 +1,11 @@
 ## An Act
 
-for the Relief of Stewart McGowan.
+for the Relief of the Parish of Saint Matthew’s Church, of the City of Washington.
 
-May 3, 1860.
+February 16, 1861.
 
-Post, p. 874.
+That Charles J. White, parishParish priest of St. Matthew’s Church may sell certain lots in Washington. priest of Saint Matthew’s Church, in the City of Washington, District of Columbia, be, and he is hereby, authorized and empowered to sell certain lots of ground deeded to the priest of said parish by the late William Easby, Commissioner of Public Buildings and Grounds, and known in the plat of said Washington city as lots numbered five, six, seven, eight, nine, ten, eleven, twelve, thirteen, and fourteen, in square numbered two hundred and thirty-six; the proceeds of such sale to be applied to the uses and benefit of the said parish.
 
-That the Secretary of the Interior be, and he is hereby, authorized and directed to place the name ofPension to Stewart McGowan of $20 a month, from Jan. 1, 1859. Stewart McGowan on the roll of invalid pensioners, and cause him to be paid the sum of twenty dollars per month, to commence from and after the first day of January, one thousand eight hundred and fifty-nine, and to continue during his natural life.
+Parish priest of St. Matthew’s Church may sell certain lots in Washington.
 
-Pension to Stewart McGowan of $20 a month, from Jan. 1, 1859.
-
-Approved, May 3, 1860.
+Approved, February 16, 1861.
