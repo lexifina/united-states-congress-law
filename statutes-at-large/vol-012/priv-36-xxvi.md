@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Mariano G. Vallejo.
+granting an increase of Pension to William G. Bernard, late a Soldier in the United States Army.
 
-April 11, 1860.
+February 5, 1861.
 
-That the Secretary of the Treasury be, and he hereby is, directed, out of any money in the treasury not$8,800 to be paid Mariano G. Vallejo, for use of a building in Sonoma, Cal. otherwise appropriated, to pay to Mariano G. Vallejo, in full for the occupation by the troops of the United States of a building on the square of Sonoma, in California, from May thirtieth, eighteen hundred and forty-eight, to August, eighteen hundred and fifty-three, the sum of eight thousand and eight hundred dollars.
+That the Secretary of the Interior be, and he is hereby, authorized and directed to place the name ofPension of William G. Bernard increased. William G. Bernard, of the State of New York, on the roll of invalid pensions, at the rate of twenty-five dollars per month, commencing on the eleventh day of June, Anno Domini, eighteen hundred and fifty-nine, in lieu of the pension he now receives.
 
-$8,800 to be paid Mariano G. Vallejo, for use of a building in Sonoma, Cal.
+Pension of William G. Bernard increased.
 
-Approved, April 11, 1860.
+Approved, February 5, 1861.
