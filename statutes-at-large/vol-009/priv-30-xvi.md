@@ -1,11 +1,13 @@
 ## An Act
 
-granting the Franking Privilege to Louisa Catharine Adams.
+for the Relief of Anthony Bessee.
 
-March 9, 1848.
+Jan. 10, 1849.
 
-Franking privilege granted to Mrs. Adams.
+Surveyor-general of Louisiana to locate for Anthony Bessee 610 acres of public land.
 
-That all letters and packets carried by post to and from Louisa Catharine Adams, widow of the late John Quincy Adams, be conveyed free of postage during her natural life.
+That the surveyor-general of the State of Louisiana is hereby authorized and directed to locate for Anthony Bessee, in full satisfaction of his six hundred and forty acre confirmed settlement claim, in the parish of East Baton Rouge, Louisiana, the like area, according to the lines of the public surveys, upon any unappropriated land belonging to the United States in the Greensburgh land district, Louisiana, and, upon the return of a certificate of such location to the General Land Office, a patent shallPatent to issue. issue to the said Bessee.
 
-Approved, March 9, 1848.
+Patent to issue.
+
+Approved, January 10, 1849.
