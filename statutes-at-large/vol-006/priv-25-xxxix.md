@@ -1,13 +1,17 @@
 ## An Act
 
-for the relief of Philip Riviere and his legal representatives.
+for the relief of William W. Stevenson and Joseph Henderson.
 
-March 28, 1838.
+March 2, 1839.
 
-That the claim and title of Philip Riviere and his legalLand claim confirmed. representatives to a tract of land containing about four hundred and fifty arpens, French measure, situated in the county of St. Louis, state of Missouri, formerly granted to said Philip Riviere and his heirs, by the Spanish Government, by concession, bearing date the fourteenth of October, eighteen hundred, and located and surveyed by virtue of and under said concession, on the thirtieth of November, eighteen hundred, as appears by said survey, duly recorded in the office of the Surveyor-General at St. Louis, in the “Register d’Arpentagc A,” page thirty-nine, be, and are hereby, confirmed to said Philip Riviere and his Proviso.legal representatives: Provided, That this confirmation does not interfere with any right or title arising under any grant, concession, or survey, made by the authority of the former Spanish or French Governments in Upper Louisiana, and heretofore confirmed by Congress, or with any right or title to said land, or any part thereof, acquired by any individual or individuals by entry and purchase, in the land office of the United States, or which the United States may have acquired by purchase under any sale held in pursuance of any order of court, or decree in chancery; and that a resurvey be made of the land hereby confirmed, subject to the above proviso, under the order and direction of the Surveyor-General of the United States, at St. Louis, and at the expense of the said Philip Riviere, or his legal representatives.
+That in lieu and full consideration of seventy-sixIn lieu of certain land to which W. W. Stevenson had established his right of preemption, authorized to enter, &c. acres, part of the south-west quarter of section two, township one north, and range twelve west, in the territory of Arkansas, to which the said’ William W. Stevenson had established his right of preemption, but which was embraced in the location of a thousand-acre tract granted by Congress for the erection of a court-house and jail at Little Rock, in said territory, the said Stevenson is hereby authorized to enter at the proper land office, a quarter section of any of the unappropriated and unimproved land in said territory; and upon making such entry, a patent1832, ch, 129. shall issue as in other cases, conveying to the said Stevenson a fee simple title to the same.
 
-Land claim confirmed.
+In lieu of certain land to which W. W. Stevenson had established his right of preemption, authorized to enter, &c.
 
-Proviso.
+1832, ch, 129.
 
-Approved, March 28, 1838.
+And be it further enacted, That in lieu and in full considerationIn lieu of certain land to which J. Henderson had established his right of preemption, authorized to enter, &c. of the southwest quarter of section one, in township one north, in range twelve west, (south of the Arkansas river,) in the territory of Arkansas, to which Joseph Henderson had established his right of preemption, but which was enclosed in the location of a thousand-acre tract granted by Congress for the erection of a court-house and jail at Little Rock, in said territory, the said Henderson, his heirs or assigns, is hereby authorized to enter at the proper land office a quarter section of any of the unappropriated and unimproved land in said territory; and upon making such entry, a patent shall issue as in other cases, conveying to said Henderson, his heirs or assigns, a fee-simple title to the same.
+
+In lieu of certain land to which J. Henderson had established his right of preemption, authorized to enter, &c.
+
+Approved, March 2, 1839.
