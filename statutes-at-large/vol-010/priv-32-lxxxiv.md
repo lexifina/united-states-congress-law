@@ -1,15 +1,15 @@
 ## An Act
 
-for the Relief of the Heirs of Semoice, a friendly Creek Indian.
+for the Relief of Josiah P. Pilcher, late a private in Company F, second Kentucky regiment Volunteers, in the war with Mexico, and for other purposes.
 
-August 16, 1852.
+Feb. 26, 1853.
 
-That the children and A certain tract of land to vest in fee-simple in the heirs of Semoice.heirs of Semoice, deceased, a Creek Indian, to wit.; Hetty Deas, Vicy Foxy, and Elizabeth Semoice, be and are hereby vested with a title in fee-simple, to fractional section twenty-three, township four, range two east, containing six hundred and two acres and fifty-three hundredths of an acre, being the same land selected and entered by the said Semoice, under and by virtue of an act approved second July, eighteen hundred 1836, ch. 833.and thirty-six, entitled “An Act for the relief of Samuel Smith, Lynn Mac Ghee, and Semoice, friendly Creek Indians:” Provided, That this Proviso.act shall not be construed to defeat or prejudice the legal claim, if there be any, of other persons to the said tract of land.
+That the proper officers of Payment to Josiah P. Pilcher.the government allow and pay to Josiah P. Pilcher, late a private in company F, second Kentucky regiment volunteers, his regular pay from the seventh of July, eighteen hundred and forty-six, until the date of the discharge of Ins company; and also, that he be paid his mileage from New Orleans home, as others of his company were paid; also, that he be paid his clothing pay; also, that he be paid three months’ extra pay; also, that the proper officers issue to him a land warrant for one hundred and sixty acres.
 
-A certain tract of land to vest in fee-simple in the heirs of Semoice.
+Payment to Josiah P. Pilcher.
 
-1836, ch. 833.
+And be it further enacted, That five years’ half-pay be granted Payment to Christine Barnard.to Christine Barnard, the widow of the late Brevet Major Moses J. Barnard, captain in company H, regiment of Voltigeurs, who rendered gallant services in the Mexican war, and who died of a disease greatly enhanced by the hardship, exposure and fatigue of the campaign; said half-pay to commence with the day of his death, the fourth July, eighteen hundred and fifty-two, and to be held by her or by her children, according to the provisions of the general laws now in force, made in reference to the widows and children of those who died from wounds or disease received or contracted during said war.
 
-Proviso.
+Payment to Christine Barnard.
 
-Approved, August 16, 1852.
+Approved, February 26, 1853.
