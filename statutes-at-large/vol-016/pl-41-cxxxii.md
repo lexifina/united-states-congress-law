@@ -1,25 +1,17 @@
 ## An Act
 
-to provide for furnishing artificial Limbs to disabled Soldiers.
+to amend an Act to revise, consolidate, and amend the Statutes relating to Patents and Copyrights.
 
-June 17, 1870.
+March 3, 1871.
 
-See Post, pp. 174, 222.
+In applications by assignees for reissues of letters-patent issued, &c. prior to July 8, 1870, the inventor, &c.
 
-Disabled soldiers heretofore furnished with artificial limbs, &c. to be supplied anew now, and every five years hereafter;
+That that part of section thirty-three of an act entitled “An act to revise, consolidate, and amend the statutes relating to patents and copyrights,” approved July eight, eighteen hundred and seventy, which requires that, in case of application by assignee or assignees for reissue of letters-patent, the application shall be584FORTY-FIRST CONGRESS. Sess. III. Ch. 132–136. 1871. need not make application or swear to specification.1870, ch. 230, § 33.Ante, p. 202.made and the specification sworn to by the inventor or discoverer, if living, shall not be construed to apply to patents issued and assigned prior to July eight, eighteen hundred and seventy.
 
-That every soldier who was disabled during the late war for the suppression of the rebellion, and who was furnished by the War Department with an artificial limb, or apparatus for resection, shall be entitled to receive a new limb or apparatus as soon after the passage of this act as the same can be practically [practicably] furnished, and at the expiration of every five years thereafter, under such regulations as may be prescribed by the surgeon general of the army: Provided, That the soldier may, if he so elect,or may receive money value thereof. receive, instead of said limb or apparatus, the money value thereof, at the following rates, viz.: For artificial legs, seventy-five dollars; for arms,Commutation rates. fifty dollars; for feet, fifty dollars; for apparatus for resection, fifty dollars.
+need not make application or swear to specification.
 
-or may receive money value thereof.
+1870, ch. 230, § 33.
 
-Commutation rates.
+Ante, p. 202.
 
-And be it further enacted, That the surgeon-general shall certifyMoney commutation how to be paid. to the commissioner of pensions a list of all soldiers who have elected to receive money commutation instead of limbs or apparatus, with the amount due to each, and the commissioner of pensions shall cause the same to be paid to such soldiers in the same manner as pensions are now or hereafter may be paid.
-
-Money commutation how to be paid.
-
-And be it further enacted, That every soldier who lost a limbDisabled soldiers who cannot use an artificial limb, to receive money value. during the late war, but from the nature of his injury was not able to use an artificial limb, and consequently received none from the government, shall be entitled to the benefits of this act and shall receive money commutation as hereinbefore provided.
-
-Disabled soldiers who cannot use an artificial limb, to receive money value.
-
-Approved, June 17, 1870.
+Approved, March 3, 1871.
