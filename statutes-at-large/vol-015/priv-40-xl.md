@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of William Shunk.
+for the Relief of William Grant Powers.
 
-March 30, 1868.
+Feb. 19, 1869.
 
-That there be paid to WilliamPayment to William Shunk of amount due E. C. Shunk. Shunk, out of any money in the treasury not otherwise appropriated, the sum of six hundred and twenty-five dollars, being that amount due from the United States to E. C. Shunk, late postmaster at Cardington, Ohio, for salary as postmaster from January first, eighteen hundred and sixty-four, to March thirty-first, eighteen hundred and sixty-five.
+That the Secretary of the InteriorWilliam Grant Powers may be admitted into the hospital for the insane in the District of Columbia. be, and he is hereby, authorized to admit into the government hospital for the insane, in the District of Columbia, William Grant Powers, an insane person, son of Mrs. Eliza H. Powers, widow, an employee of the government in the Post-Office Department.
 
-Payment to William Shunk of amount due E. C. Shunk.
+William Grant Powers may be admitted into the hospital for the insane in the District of Columbia.
 
-Approved, March 30, 1868.
+Approved, February 19, 1869.
