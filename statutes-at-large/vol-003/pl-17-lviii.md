@@ -1,45 +1,29 @@
 ## An Act
 
-to amend an act, entitled “An act to regulate trade and intercourse with the Indian tribes, and to preserve peace on the frontiers,” approved thirtieth March, one thousand eight hundred and two.
+to amend an act, entitled “And [An] act further to regulate the entry of merchandise imported into the United States from any adjacent territory.”
 
-May 6, 1822.
+March 3, 1823.
 
-The seventh section of the act of March 30, 1802, ch. 13, repealed.
+That, from and after the passagePenalty of the act of March 2, 1821, ch. 14, for regulating the entry of merchandise from any foreign territory, altered. of this act, every master or other person having charge of a vessel, boat, canoe, or raft, or the conductor or driver of any carriage, or sleigh, or other person bringing merchandise, from any foreign territory adjacent to the United States, who shall neglect or refuse to deliver a manifest, as is required in and by the act, entitled “An act further to regulate the entry of merchandise imported into the United States from any adjacent territory,” passed the second day of March, one thousand eight hundred and twenty-one, shall be subject to pay, instead of the penalty of four hundred dollars imposed by the first section of said act, four times the value of the merchandise so imported.
 
-Superintendents and agents may grant licenses.
+Penalty of the act of March 2, 1821, ch. 14, for regulating the entry of merchandise from any foreign territory, altered.
 
-Licenses to be granted only to citizens who are to give bond with securities, &c.
+And be it further enacted, That if any person or persons 782 SEVENTEENTH CONGRESS. Sess. II. Ch . 59. 1823. Persons receiving, &c. goods illegally imported and liable to seizure., to forfeit double the amount.shall receive, conceal, or buy, any goods, wares, or merchandise, knowing them to have been illegally imported into the United States, and liable to seizure by virtue of any act in relation to the revenue, such person or persons shall, on conviction thereof, forfeit and pay a sum double the amount or value of the goods, wares, or merchandise, so received, concealed, or purchased.
 
-Licenses for 7 years for trade with remote tribes, and 2 years with others.
+Persons receiving, &c. goods illegally imported and liable to seizure., to forfeit double the amount.
 
-Superintendents and agents to return abstract of licenses to be laid before Congress.
+Persons forcibly resisting, &c. an officer of the customs, to be fined.
 
-The President may direct Indian agents, &c. to cause the stores and packages of goods of traders to be searched for ardent spirits, &c.
+And be it further enacted, That if any person shall forcibly resist, prevent, or impede, any officer of the customs or their deputies, or any person assisting them in the execution of their duty, such person, so offending, shall, for every such offence, be fined a sum not exceeding four hundred dollars.
 
-That the seventh section of the act, entitled “An act to regulate trade and intercourse with the Indian tribes and to preserve peace on the frontiers,” shall be, and the same is hereby, repealed; and from and after the passing of this act, it shall be lawful for the superintendents of Indian affairs in the territories and Indian agents, under the direction of the President of the United States, to grant licenses to trade with Indian tribes; which licenses shall be granted to citizens of the United States, and to none others, taking from them bonds with securities in the penal sum not exceeding five thousand dollars, proportioned to the capital employed, and conditioned for the due observance of the laws regulating trade and intercourse with the Indian tribes; and said licenses may be granted for a term not exceeding seven years for the trade with the remote tribes of Indians beyond the Mississippi, and two years for the trade with all the other tribes. And the superintendents and agents shall return to the Secretary of War, within each year, an abstract of all licenses granted, showing by and to whom, when, and where, granted, with the amount of the bonds and capital employed, to be laid before Congress, at the next session thereof.
+And be it further enacted, That the provisions of the forty-sixthProvisions of the 46th section of the act of March 2, 1799, ch. 22, sec. 46, extended. section of the act, entitled “An act to regulate the collection of duties on imports and tonnage,” passed the second day of March, Anno Domini one thousand seven hundred and ninety-nine, be, and they are hereby, extended to the case of goods, wares, and merchandise, imported into the United States from an adjacent territory.
 
-And be it further enacted, That it shall and may be lawful for the President of the United States, in execution of the power vested in him by the twenty-first section of the act of the thirtieth of March, one thousand eight hundred and two, aforesaid, to which this is an amendment, to direct Indian agents, governors of territories acting as superintendents of Indian affairs, and military officers, to cause the stores and packages of goods of all traders to be searched, upon suspicion or information that ardent spirits are carried into the Indian countries by said traders in violation of the said twenty-first section of the act to whichSEVENTEENTH CONGRESS. Sess. I. Ch. 61. 1822.683 this is an amendment; and if any ardent spirits shall be so found, all theIf ardent spirits are found, the goods are forfeited. goods of the said traders shall be forfeited, one half to the use of the informer, the other half to the use of the government, his license cancelled, and bond put in suit.
+Provisions of the 46th section of the act of March 2, 1799, ch. 22, sec. 46, extended.
 
-If ardent spirits are found, the goods are forfeited.
+And be it further enacted, That all penalties and forfeitures, Penalties to be sued for, &c.Act of March 2, 1799, ch. 22, sec. 89.incurred by force of this act, shall be sued for, recovered, distributed, and accounted for, in the manner prescribed by an act, entitled “An act to regulate the collection of duties on imports and tonnage, passed on the second day of March, Anno Domini one thousand seven hundred and ninety-nine.
 
-And be it further enacted, That all purchases for and on accountAll purchases of annuities, &c. for Indians, to be made by agents and governors of territories acting, &c.Accounts annually settled at the War Department, &c. of Indians, for annuities, presents, and otherwise, shall be made by the Indian agents and governors of territories acting as superintendents, within their respective districts; and all persons whatsoever, charged or trusted with the disbursement or application of money, goods, or effects, of any kind, for the benefit of Indians, shall settle their accounts annually, at the War Department, on the first day of September; and copies of the same shall be laid before Congress at the commencement of the ensuing session, by the proper accounting officers, together with a list of the names of all persons to whom money, goods, or effects, had been delivered within the said year, for the benefit of the Indians, specifying the amount and object for which it was intended, and showing who are delinquent, if any, in forwarding their accounts according to the provisions of this act.
+Penalties to be sued for, &c.
 
-All purchases of annuities, &c. for Indians, to be made by agents and governors of territories acting, &c.
+Act of March 2, 1799, ch. 22, sec. 89.
 
-Accounts annually settled at the War Department, &c.
-
-And be it further enacted, That, in all trials about the right ofTrials about the right of property, where Indians are parties, &c. property, in which Indians shall be party on one side and white persons on the other, the burthen of proof shall rest upon the white person, in every case in which the Indian shall make out a presumption of title in himself from the fact of previous possession and ownership.
-
-Trials about the right of property, where Indians are parties, &c.
-
-And be it further enacted, That it shall and may be lawfulAdditional security, &c. from persons intrusted with the disbursement of money, &c. for the President of the United States, from time to time, to require additional security, and in larger amounts, from all persons charged or trusted, under the laws of the United States, with the disbursement or application of money, goods, or effects, of any kind, for the benefit of the Indians.
-
-Additional security, &c. from persons intrusted with the disbursement of money, &c.
-
-And be it further enacted, That the President of the UnitedA superintendent of Indian affairs, to reside at St. Louis, &c.And an agent in East and West Florida. States, by and with the advice and consent of the Senate, may appoint a superintendent of Indian affairs, to reside at St. Louis, whose powers shall extend to all Indians frequenting that place, whose salary shall be fifteen hundred dollars per annum; and one agent for tribes within the limits of East and West Florida, with a salary of fifteen hundred dollars.
-
-A superintendent of Indian affairs, to reside at St. Louis, &c.
-
-And an agent in East and West Florida.
-
-Approved, May 6, 1822.
+Approved, March 3, 1823.
