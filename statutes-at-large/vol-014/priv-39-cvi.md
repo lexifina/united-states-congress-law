@@ -1,11 +1,11 @@
 ## An Act
 
-granting [a] Pension to Mrs. Sally Andrews.
+for the Relief of James Tetlow.
 
-June 6, 1866.
+Feb. 28, 1867.
 
-That the Secretary of the InteriorPension to Sally Andrews. be, and is hereby, authorized and directed to place the name of Sally Andrews, of Buxton, York county, Maine, widow of the late Elisha Andrews, quarter gunner on board the “Levetta Adams,” on the pension list of invalid pensioners, and pay or cause to be paid to her the sum of eight dollars per month during her widowhood, the pension to commence from and after the passage of this act.
+Payment to James Tetlow.
 
-Pension to Sally Andrews.
+That the Secretary of the Navy be, and he is hereby, authorized to pay James Tetlow, contractor with the navy department, for building the four steam tug-boats called “Fortune,” “Speedwell,” “Standish,” and “Mayflower,” respectively, the sum of eighty-six thousand and four hundred dollars, and that the same be paid from any money heretofore appropriated for constructing vessels or machinery therefor, and not otherwise already expended.
 
-Approved, June 6, 1866.
+Approved, February 28, 1867.
