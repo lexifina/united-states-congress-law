@@ -1,11 +1,27 @@
 ## An Act
 
-for altering the times for holding the sessions of the circuit court of the United States for the district of Georgia, at the places provided by law.
+for closing certain accounts, and making appropriations for arrearages in the Indian department.
 
-Jan. 21, 1829.
+Jan. 27, 1831.
 
-Circuit court of the United States, for Georgia district, to be holden at Milledgeville in November, and at Savannah in May.
+[Obsolete.]
 
-That the sixth circuit court of the United States for the district of Georgia, which is by law appointed to be holden on the fourth Monday in November, annually, at Savannah, in the said state, shall hereafter be holden on the Thursday after the first Monday in November, annually, at Milledgeville, in the said state; and that the session of the said court, which is now required by law to be holden on the sixth day of May annually, at Milledgeville, in the said state, shall hereafter be holden on the Thursday after the first Monday in May annually, at Savannah, in the said state: and that all process, which shall have been issued, and all recognisances returnable, and all suits and other proceedings, which have been continued to the said courts respectively, on the days, and at the places heretofore provided by law for their meeting, shall be returned, and held to be continued to the said courts, at the times and places herein provided for the meeting of the said courts respectively.
+That the sum of sixty-oneArrearages. thousand dollars be, and the same is hereby, appropriated, to be paid out of any money in the treasury, not otherwise appropriated, for arrearages in the Indian department, the same to be applied to the payment of balances on accounts presented and settled by the proper accounting officer, and now actually due, which accrued previous to the first day of January, one thousand eight hundred and twenty-nine, and to no other purpose.
 
-Approved, January 21, 1829.
+Arrearages.
+
+And be it further enacted, That for the purpose of settling andTransfers of balances. closing the accounts in the office of the second auditor, relating to Indian affairs, prior to the date of January, one thousand eight hundred and twenty-nine, the President of the United States is hereby authorized to direct transfers to be made from such balances of moneys heretofore appropriated to carry into effect certain Indian treaties as are no longer required for their several objects, to the credit of certain other heads of Indian expenditure, under which balances accruing previously to the above date, remain due to certain individuals, and appear upon the books of the second auditor; also, to direct similar transfers to be made to and from the several specific heads of contingencies of the Indian department, pay of agents, sub-agents, and presents to Indians; and, also, ofOther transfers. the sum of five thousand and fourteen dollars and fifteen cents from the head of subsistence of the army, to the head of Indian expenditure, under which that amount was actually applied and expended: Provided,Proviso. always, That no such transfer shall be made unless it satisfactorily appear that the specific expenditure was actually made for the service of Indian affairs, in good faith, by an authorized agent of the government, and before the date aforesaid, and that the balances from which such transfers are authorized to be made are not necessary for the specific purpose of their original appropriation.
+
+Transfers of balances.
+
+Other transfers.
+
+Proviso.
+
+And be it further enacted, That the Secretary of the TreasuryTo Mark and R. H. Bean. be, and is hereby, authorized to pay to Mark and R. H. Bean, of Arkansas, out of any money in the treasury, not otherwise appropriated, eight thousand seven hundred and forty-eight dollars and twenty-five cents, for supplies furnished to the emigrant Creek Indians by direction of former Indian agents: Provided, That the said Beans shall first presentProviso. sufficient evidence to the proper accounting officer, that credit was originally given by them to the government of the United States, and that no part of the amount has been received by them, or satisfied, directly or indirectly, from the agents through whom, they sold or contracted.
+
+To Mark and R. H. Bean.
+
+Proviso.
+
+Approved, January 27, 1831.
