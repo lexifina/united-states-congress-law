@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Richard Busteed, Jr.
+for the Relief of John H. Osler, of Guernsey County, Ohio.
 
-March 30, 1867.
+Feb. 9, 1869.
 
-That the Secretary of the InteriorPayment to Richard Busteed, Jr. is hereby authorized and directed to cause to be paid to Richard Busteed, Jr., late captain of Battery C, Chicago Light Artillery, the sum of twelve hundred and forty-seven dollars and sixty-six cents, being the pension of a captain from the seventh day of November, eighteen hundred and sixty-one, the date of his honorable discharge from the service, until the thirtieth day of January, eighteen hundred and sixty-seven, the date from which a pension has been granted him.
+Payment to John H. Osler.
 
-Payment to Richard Busteed, Jr.
+That there be paid to John H. Osler, late first lieutenant twenty-sixth regiment O. V. I., the pay of a first lieutenant of infantry from the thirty-first of July to the fourth of October, eighteen hundred and sixty-five.
 
-Approved, March 30, 1867.
+Approved, February 9, 1869.
