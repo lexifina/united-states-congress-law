@@ -1,11 +1,17 @@
 ## An Act
 
-for the Relief of Doctor Charles D. Maxwell, a Surgeon in the United States Navy.
+authorizing the Issue of Registers to the Steamships America and Canada, and to change the Hames of said Steamships.
 
-March 20, 1858.
+Jan. 19, 1859.
 
-That the accounting officers of 528 THIRTY-FIFTH CONGRESS. Sess. I. Ch. 15, 16, 17, 18. 1858.the treasury be, and are hereby, required to allow and pay to Doctor Charles Difference between pay of passed assistant surgeon and that of surgeon to be paid Dr. Maxwell.D. Maxwell, surgeon in the navy of the United States, the difference of pay between that of a passed assistant surgeon and a surgeon, from the twenty-second day of December, eighteen hundred and forty-five, to the seventh day of July, eighteen hundred and forty-eight, being the period during which he performed the duties of a surgeon and assistant surgeon on board the United States Ship Cyane, and that the same be paid out of any money in the treasury not otherwise appropriated.
+That the Secretary of the Treasury be, and he is hereby authorized and directed to issue registers for the steamships “America” and “Canada,” now lying in the port of New Names changed.York, and that the names of said ships be changed to the “Mississippi” and “Coatzacoalcos;” and said ships shall hereafter be considered and deemed to be ships or vessels of the United States, and entitled to all Rights and privileges. Proviso.the rights and privileges accorded by law to ships or vessels built in the United States: Provided, That this act shall not go into effect until due proof shall be made to the satisfaction of said Secretary that said vessels Proof of ownership.are wholly owned by citizens of the United States or by an incorporated company entitled to receive registers for ships or vessels under the pro visions of existing laws.
 
-Difference between pay of passed assistant surgeon and that of surgeon to be paid Dr. Maxwell.
+Names changed.
 
-Approved, March 20, 1858.
+Rights and privileges.
+
+Proviso.
+
+Proof of ownership.
+
+Approved, January 19, 1859.
