@@ -1,17 +1,15 @@
 ## An Act
 
-making further provision for the maintenance of pauper lunatics in the District of Columbia.
+to provide for the early disposition of the lands lying in the State of Alabama, acquired from the Cherokee Indians by the treaty of twenty-ninth of December, eighteen hundred and thirty-five.
 
-Aug. 3, 1841.
+March 4, 1842.
 
-Act of Feb. 2, 1841, ch. 4.
+That all that part of Said lands to be added to the Huntsville and Coosa districts.the territory acquired from the Cherokee Indians by the treaty of New Echota of twenty-ninth December, eighteen hundred and thirty-five, within the State of Alabama, which lies west of the line dividing ranges two and three east of the basis meridian of Huntsville, shall be added to and form a part of said district; and all the territory acquired by the said treaty within the said State not attached to the Huntsville district, as above described, shall be annexed to and form a part of the Coosa land district, in said State.
 
-That so much of the act entitled So much of former act as limits the appropriation repealed, and a further appropriation made.“An act making temporary provision for lunatics in the District of Columbia,” approved February second, one thousand eight hundred and forty-one, as limits the appropriation to three thousand dollars, be, and the same is hereby, repealed, and the further sum of three thousand five hundred dollars is hereby appropriated out of any money in the Treasury not otherwise appropriated, to make immediate provision for the maintenance of pauper lunatics as provided for in the said act.
+Said lands to be added to the Huntsville and Coosa districts.
 
-So much of former act as limits the appropriation repealed, and a further appropriation made.
+Land office for the Coosa dist. to be removed.
 
-And be it further enacted, That the marshal of the District Marshal, not restricted to the asylum at Baltimore.of Columbia shall not be restricted to the asylum at Baltimore, but may provide for pauper lunatics at any public lunatic asylum in the United States, consulting economy in the selection.
+And be it further enacted, That the land office for the Coosa land district, at present located at Mardisville, shall be removed to Lebanon in the county of De Kalb.
 
-Marshal, not restricted to the asylum at Baltimore.
-
-Approved, August 3, 1841.
+Approved, March 4, 1842.
