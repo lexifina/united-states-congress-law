@@ -1,13 +1,11 @@
 ## An Act
 
-for the Relief of the Administrators and Securities of Almon W. Babbitt, late Secretary of Utah.
+for the Relief of Alexander F. Pratt.
 
-April 17, 1866.
+Feb. 18, 1867.
 
-Preamble.
+Payment to Alexander F. Pratt.
 
-That the administrators, heirs,Administrators, &c., of Almon W. Babbitt released. and securities of said Babbitt be, and they are hereby, released and discharged from the payment of said balance, and from all liability on account of the same and of said moneys received from the Treasury Depart-ment, as aforesaid.
+That the Secretary of the Treasury be, and he is hereby, directed to pay to Alexander F. Pratt three hundred dollars, in full for pursuing and capturing one Elijah K. Jauner, convicted of counterfeiting United States coin, out of any money in the treasury not otherwise appropriated.
 
-Administrators, &c., of Almon W. Babbitt released.
-
-Approved, April 17, 1866.
+Approved, February 18, 1867.
