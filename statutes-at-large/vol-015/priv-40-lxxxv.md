@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of James L. Dickerson.
+granting a Pension to Martha E. McKinney.
 
-June 25, 1868.
+March 1, 1869.
 
-That the Secretary of the InteriorPension to James L. Dickerson. be, and is hereby, authorized and directed to place on the pension roll the name of James L. Dickerson, late a private in company D, first West Virginia artillery, in the war of eighteen hundred and sixty-one, and that he be paid a pension the same as allowed privates, subject to the provisions and limitations of the general pension laws, to commence on the twenty-seventh day of June, anno Domini one thousand eight hundred and sixty-five.
+That the Secretary of the InteriorPension to Martha E. McKinney. be, and he is hereby, authorized and directed to place on the pension 448 FORTIETH CONGRESS. Sess. III. Ch. 85, 86, 87, 88, 89, 90. 1869. roll, subject to the provisions and limitations of the pension laws, the name of Martha E. McKinney, widow of Edwin McKinney, late company B, one hundred and twenty-ninth regiment of Illinois volunteers, commencing September twentieth, eighteen hundred and sixty-four, to be paid out of the naval pension fund.
 
-Pension to James L. Dickerson.
+Pension to Martha E. McKinney.
 
-Approved, June 25, 1868.
+Approved, March 1, 1869.
