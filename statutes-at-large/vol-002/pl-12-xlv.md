@@ -1,23 +1,25 @@
 ## An Act
 
-to alter the times of holding the Circuit Courts of the first district.(a)(a) See notes to act of April 29, 1802, chap. 23.
+to alter the times of holding the District Court in the respective districts of New York and Massachusetts.
 
-See notes to act of April 29, 1802, chap. 23.
+March 3, 1813.
 
-March 26, 1812.
+Act of April 9, 1814, ch. 49.
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, Terms of the court changed.At Portsmouth on the first day of May, and Exeter on the first day of October; at Newport on the fifteenth of June; at Providence on the fifteenth of November; at Boston on the fifteenth of May, and the fifteenth of October.Proceedings to conform therewith. That in lieu of the terms now established by law, the circuit court of the first circuit shall annually be holden as follows: at Portsmouth, on the first day of May, and at Exeter, on the first day of October, within and for the district of New Hampshire; at Newport, on the fifteenth day of June, and at Providence, on the fifteenth day of November, within and for the district of Rhode Island; and at Boston, on the fifteenth day of May, and the fifteenth day of October, within and for the district of Massachusetts. And whenever any of the said days shall happen on a Sunday, then the said court, hereby directed to be holden on said day, shall be holden on the next day thereafter.
+Act of March 3, 1815, ch. 94.
 
-Terms of the court changed.
+Terms of the courts changed to second Tuesday in May and fourth Tuesday of September, at Utica.
 
-At Portsmouth on the first day of May, and Exeter on the first day of October; at Newport on the fifteenth of June; at Providence on the fifteenth of November; at Boston on the fifteenth of May, and the fifteenth of October.
+Process returnable accordingly.
 
-Proceedings to conform therewith.
+That instead of the first Tuesdays of April and October, the district court for the district of New York, directed by law to be holden at Utica, shall be holden on the- second Tuesday of May, and the fourth Tuesday of September, yearly.
 
-And be it further enacted, That all actions, suits, writs, processes and other proceedings which now are pending, in said court, or which now are or may hereafter be commenced for, or be returnable to the said court at the proper term thereof, now established by law, Act of March 3, 1797, ch. 27.within and for the respective districts aforesaid, shall depend, have day, be returnable to, heard, tried and determined in the said court at the first term thereof, which shall hereafter be holden within and for the 1802, ch. 23, sec. 4.respective districts aforesaid, according to the provisions of this act, any thing in any former act or acts to the contrary notwithstanding.
+And be it further enacted, That all actions, suits, process, and proceedings, commenced or to be commenced, or now pending in said district court, and liable to be discontinued, or suffer prejudice from the foregoing alterations, may be returned to, and shall be continued to the district court, to be holden in pursuance of this act, in such manner as that the same shall suffer no discontinuance or prejudice by virtue of this act.
 
-Act of March 3, 1797, ch. 27.
+Boston substituted for Salem, for the sessions of the court.
 
-1802, ch. 23, sec. 4.
+Writs and process returnable to the court at Salem, to be returned to the court at Boston.
 
-Approved, March 26, 1812.
+And be it further enacted, That the respective terms of the district court of Massachusetts district, which are now required by law to be holden at Salem, within said district, shall hereafter be holden at Boston, within said district, at the respective times now prescribed by law, and that all writs and processes, of whatsoever nature or kind, that have been or may be issued, and made returnable to the said court at Salem, shall be returnable and returned to the said court at Boston, any thing in any former law to the contrary notwithstanding.
+
+Approved, March 3, 1813.
