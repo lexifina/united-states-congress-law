@@ -1,11 +1,11 @@
 ## An Act
 
-confirming the Title of Joseph Ford to certain Lands in Rice County, in the State of Minnesota.
+for the Relief of Mary Shircliff.
 
-April 19, 1864.
+Feb. 25, 1865.
 
-That the title of Joseph FordTitle of Joseph Ford to certain lands in Minnesota confirmed, and patent to issue therefor. in and to the following described lands, to wit: the south half of the northeast quarter, and the southeast quarter of the northwest quarter, and the northwest quarter of the southeast quarter of section six, in township one hundred and eleven, of range nineteen, in Rice County, in the State of Minnesota, containing one hundred and sixty acres, be, and the same is hereby, fully and absolutely confirmed, and that a patent be issued to the said Joseph Ford for the same.
+That the Secretary of the InteriorPension to Mary Shircliff. be, and he is hereby, authorized and directed to place the name of Mary Shircliff, widow of John Shircliff, on the pension roll, and pay her a pension, at the rate of eight dollars per month, during her widowhood, from the passage of this act.
 
-Title of Joseph Ford to certain lands in Minnesota confirmed, and patent to issue therefor.
+Pension to Mary Shircliff.
 
-Approved, April 19, 1864.
+Approved, February 25, 1865.
