@@ -1,11 +1,13 @@
 ## An Act
 
-for the relief of Stephen Hook.
+for the relief of the heirs of Jean Baptiste Saucier.
 
-Jan. 23, 1832.
+Jan. 30, 1833.
 
-That the Secretary of the Treasury be, and he is hereby, authorized to pay unto Stephen Hook, of New Hampshire,Payment for services in arresting criminals. the sum of four hundred dollars, out of any money in the treasury, not otherwise appropriated, in full for moneys expended and services rendered in the apprehension, at Louisburgh, Cape Breton Island, of Charles Marchant and Winslow Curtis, charged with the commission of piracy and murder on board the American schooner Fairy.
+That the heirs of Jean Baptiste Saucier be, and they are hereby, confirmed in their title to a tract of land of six hundred Land title confirmed. and forty acres, situated in the parish of Plaquemine, state of Louisiana, on both sides of the river Aux Chenes, to be located in such manner as to embrace the improvements made by the said J. B. Saucier, in his life-time: Provided, That this act shall only be considered Proviso. as a relinquishment of title on the part of the United States, and not to prejudice the rights of third persons.
 
-Payment for services in arresting criminals.
+Land title confirmed.
 
-Approved, January 23, 1832.
+Proviso.
+
+Approved, January 30, 1833.
