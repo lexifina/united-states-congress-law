@@ -1,15 +1,15 @@
 ## An Act
 
-authorizing the Appropriation for the Employment of Surfmen at alternate Life-saving Stations on the New Jersey Coast, for the fiscal Year ending June thirtieth, eighteen hundred and seventy-two, to be expended in employing Crews at such Stations, and for such Periods, and at such Compensation, as the Secretary of the Treasury may deem reasonable, not to exceed forty Dollars per Month for each Person employed.
+prohibiting Gift Enterprises in the District of Columbia.
 
-May 9, 1872.
+Feb. 17, 1873.
 
-ThatAppropriation for pay of surtmen at Life-saving stations on the New-Jersey coast.1871, ch. 114.Vol. xvi. p. 496. the Secretary of the Treasury be authorized to expend the sum of ten thousand and eighty dollars, or so much thereof as may be necessary, appropriated by “An act making appropriations for sundry civil expenses of the government for the fiscal year ending June thirtieth, eighteen hundred and seventy-two, and for other purposes,” approved March third, eighteen hundred and seventy-one, for the “pay of six experienced surfinen to man each of the boats at alternate Life-saving stations on the New Jersey coast, from December fifteenth to March fifteenth,” in employing crews of experienced surfinen at such stations, and for such periods as he may deem necessary and proper, and at such compensation as he may deem reasonable, not to exceed forty dollar’s per month for each person to be employed.
+Gift enterprises prohibited in the District of Columbia.
 
-Appropriation for pay of surtmen at Life-saving stations on the New-Jersey coast.
+That so much of the act of the legislative assembly of the District of Columbia, entitled “An act imposing a license on trades, business, and professions practiced or carried on in the District of Columbia,” approved August twenty-third, eighteen hundred and seventy-one, as authorizes gift enterprises therein and licenses to be issued therefor, is disapproved and repealed; and hereafter it shall be unlawful for any person or persons to engage in said business in any manner as defined in said act or otherwise; and any person or persons Penalty.so doing, on conviction thereof in the police court of said District, on information tiled for and on behalf of said District, in the manner provided for in the sixteenth section of the act creating the police court in said District, for the enforcement of laws or ordinances of the late corporations of Washington, Georgetown, and the levy court, shall pay a fine of not exceeding one thousand dollars, or be imprisoned in the jail of said District for a period of not less than one nor more than six months, Appeal.or both, in the discretion of the court: Provided, That any party deeming himself aggrieved by the judgment of said court may appeal therefrom to the criminal court of said District, in the manner provided for in other cases of convictions in the said police court, and the judgment of said criminal court shall be final.
 
-1871, ch. 114.
+Penalty.
 
-Vol. xvi. p. 496.
+Appeal.
 
-Approved, May 9, 1872.
+Approved, February 17, 1873.
