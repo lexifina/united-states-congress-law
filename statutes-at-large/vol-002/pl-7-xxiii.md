@@ -1,11 +1,11 @@
 ## An Act
 
-declaring the assent of Congress to an act of the General Assembly of Virginia therein mentioned.
+concerning the insurance of buildings, goods and furniture, in the county of Alexandria, in the territory of Columbia.
 
-April 14, 1802.
+March 3, 1803.
 
-Act relative to the improvement of the Appomatox, assented to.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That the two incorporatedJurisdiction to the circuit court of the county of Alexandria, in suits by certain insurance companies. bodies of the state of Virginia, the one known by the name of “The Mutual Assurance Society against fire on buildings, in the state of Virginia;” the other called “A Mutual Insurance Company against fire, on goods and furniture, in the state of Virginia,” or either of them hereafter making insurances on buildings, goods or furniture, situated in the county of Alexandria, in the district of Columbia, according to the laws, rules and regulations, by which the said societies are or may be respectively governed in their insurances in that state, may have the same right and mode of recovery, in the circuit court of the county of Alexandria, in the district of Columbia, against any person so insuring his building, furniture, or property, as the case may be, situated in the county aforesaid, with either of the said societies, which might have been had against him or her, if the person so insuring was resident, and the building, furniture, or property, so insured, was situated in the state of Virginia.
 
-That the assent of Congress is hereby given and declared to an act of the general assembly of Virginia, intituled “ An act to amend and reduce into one, the several acts of assembly for improving the navigation of Appomatox river, from Broadway to Pocahontas bridge.”
+Jurisdiction to the circuit court of the county of Alexandria, in suits by certain insurance companies.
 
-Approved, April 14, 1802.
+Approved, March 3, 1803.
