@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Beda Hayes, Widow of Dudley Hayes, of Granby, Hartford County, Connecticut.
+granting an Invalid Pension to Charles Appleton.
 
-June 9, 1860.
+March 2, 1861.
 
-That the Secretary of the Interior be directed to place the name of Beda Hayes, widow of DudleyBeda Hayes to have pension. Hayes, of Granby, Hartford county, Connecticut, on the pension roll, at the rate of sixty dollars per annum, to commence from the first of January, eighteen hundred and sixty, and to continue during her natural life.
+That the Secretary of the InteriorInvalid pension to Charles Appleton. be, and he is hereby, authorized and directed to place the name of Charles Appleton on the invalid pension rolls of the United States, at the rate of eight dollars per month, to commence on the first day of January, eighteen hundred and sixty, and to continue during his lifetime.
 
-Beda Hayes to have pension.
+Invalid pension to Charles Appleton.
 
-Approved, June 9, 1860.
+Approved, March 2, 1861.
