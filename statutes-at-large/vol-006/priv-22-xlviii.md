@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Nathan Towson, Paymaster-General of the Army of the United States.
+for the relief of Josiah P. Creesy, and others.
 
-March 15, 1832.
+Feb. 27, 1833.
 
-That the Quartermaster-General be authorized and directed to pay to Nathan Towson, Paymaster-General of the armyQuarters and fuel allowed him. of the United States, his accounts for quarters and fuel for such time as he has not received the allowance, since his appointment to that office.
+That the Collector of the Customs for the District of Marblehead, in Massachusetts, is hereby authorized to pay to Allowance to a fishing schooner lost at sea. Josiah P. Creesy, and the heirs and representatives of the persons who composed the crew of the schooner Panther, of fifty-four eighty ninety-fifths tons burden, lost at sea, and not having been heard from since, such allowance or bounty, to be distributed according to law, as they would have been entitled to receive, had the said schooner completed her fishing term, and returned into port.
 
-Quarters and fuel allowed him.
+Allowance to a fishing schooner lost at sea.
 
-Approved, March 15, 1832.
+Approved, February 27, 1833.
