@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to L. Adelia Foster.
+for the Relief of Thomas Hollis, of Morgan County, Georgia.
 
-June 10, 1872.
+March 3, 1873.
 
-That the Secretary of the InteriorPension to L. Adelia Foster. be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of L. Adelia Foster, widow of George Foster, late acting major of the sixty-seventh regiment New York volunteers, and to pay her a pension as the widow of a major, in lieu of the pension of the widow of a captain which she is now receiving.
+That there be paid to Thomas Payment to Thomas Hollis.Hollis, of Morgan county, Georgia, out of any money in the treasury not otherwise appropriated, the sum of two hundred and twenty-four dollars and fourteen cents, due him for earning the mails of the United States in the year eighteen hundred and sixfy-one, according to the records of the Post-office Department.
 
-Pension to L. Adelia Foster.
+Payment to Thomas Hollis.
 
-Approved, June 10, 1872.
+Approved, March 3, 1873.
