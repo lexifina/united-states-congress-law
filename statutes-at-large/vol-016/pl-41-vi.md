@@ -1,23 +1,33 @@
 ## An Act
 
-in Addition to the Act entitled “An Act to incorporate the Washington, Alexandria, and Georgetown Steam Packet Company.”
+to amend an Act entitled “An Act to reduce internal Taxes, and for other Purposes,” approved July fourteenth, eighteen hundred and seventy.
 
-Jan. 15, 1870.
+Dec. 22, 1870.
 
-Act incorporating the Washington, &c. Steam Packet Company, extended.
+1870, ch. 255, § 21.
 
-1829, ch. 56. Vol. vi. p. 398.
+Ante, p. 262.
 
-1849, ch. 73. Vol. ix. p. 766.
+Customs duties on sugar.
 
-Act may be repealed, &c.
+That so much of section twenty-one of the act to reduce internal taxes, and for other purposes, approved July fourteen, eighteen hundred and seventy, as relates to sugar, be amended so [that] it will read—
 
-That the act entitled “An act to incorporate the Washington, Alexandria, and Georgetown Steam Packet Company,” approved third March, eighteen hundred and twenty-nine, and continued for twenty years by the act of twenty-sixth February, eighteen hundred and forty-nine, be, and the same is hereby, extended and continued in full force and effect for another period of twenty years, commencing with the first day of January, eighteen hundred and sixty-nine : Provided, nevertheless, That Congress may at any time hereafter modify or repeal the same.
+On all sugar not above number seven, Dutch standard in color, one and three quarter cents per pound.
 
-And be it further enacted, That no suit or action depending inNo suit, &c. by or against the corporation, to be abated, &c. any court whatsoever, in which the said corporation is plaintiff or defendant, shall abate or be discontinued by reason of the expiration of the charter of said corporation, but the same shall continue and be prosecuted in all respects as if said charter had not expired ; and the presidentOfficers to continue. and directors who were in office at the time it expired shall continue in office under and by virtue of this act until others shall be duly chosen in their places.
+On all sugar above number seven, and not above number ten, Dutch standard in color, two cents per pound.
 
-No suit, &c. by or against the corporation, to be abated, &c.
+On all sugar above number ten, and not above number thirteen, Dutch standard in color, two and one quarter cents per pound.
 
-Officers to continue.
+On all sugar above number thirteen, and not above number sixteen, Dutch standard in color, two and three quarter cents per pound.
 
-Approved, January 15, 1870.
+On all sugar above number sixteen, and not above number twenty, Dutch standard in color, three and one quarter cents per pound.
+
+On all sugar above number twenty, Dutch standard in color, and on all refined loaf, lump, crushed, powdered, and granulated sugar, four cents per pound : Provided, That the Secretary of the Treasury shall, byProvision as to samples. regulation, prescribe and require that samples from packages of sugar shall be taken by the proper officers, in such manner as to ascertain the true quality of such sugar; and the weights of sugar imported in casksWeights how to be marked. or boxes shall be marked distinctly by the custom-house weigher, by scoring the figures indelibly on each package: And provided further, That allSirups, &c. entered as molasses to be forfeited. sirup of sugar, sirup of sugar-cane juice, melada, concentrated melada, or concentrated molasses, entered under the name of molasses, shall be forfeited to the United States.
+
+Provision as to samples.
+
+Weights how to be marked.
+
+Sirups, &c. entered as molasses to be forfeited.
+
+Approved, December 22, 1870.
