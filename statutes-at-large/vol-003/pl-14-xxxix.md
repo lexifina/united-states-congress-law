@@ -1,19 +1,19 @@
 ## An Act
 
-to limit the right of appeal from the Circuit Court of the United States for the District of Columbia.(a)(a) No appeal or writ of error lies, in a criminal case, from the judgment of the Circuit Court of the District of Columbia to the Supreme Court of the United States. The appellate jurisdiction given by the act of Congress, is confined to civil cases. United States v. Moore, 3 Cranch, 159; 1 Cond. Rep. 480.
+to regulate the trade in plaster of Paris.
 
-April 2, 1816.
+March 3, 1817.
 
-No appeal unless the matter in dispute is of the value of $1,000, &c.
+[Obsolete.]
 
-That no cause shall hereafter be removed from the Circuit Court of the United States for the District of Columbia to the Supreme Court of the United States, by appeal or writ of error, unless the matter in dispute in such cause shall be of the value of one thousand dollars or upwards, exclusive of costs.
+That, from and after Importation of plaster prohibited in foreign vessels from countries whence vessels of the United States are not allowed to bring it. the fourth day of July next, no plaster of Paris, the production of any country, or its dependencies, from which the vessels of the United States are not permitted to bring the same article, shall be imported into the United States in any foreign vessel. And all plaster of Paris imported, or attempted to be imported, into the United States, contrary to the true intent and meaning of this act, and the vessel in which the same may be imported, or attempted to be imported, together with the cargo, tackle, apparel, and furniture, shall be forfeited to the United States; and such plaster of Paris, vessel and cargo, shall be liable to be seized, prosecuted, and condemned, in like manner, and under the same regulations, restrictions, and provisions, as have been heretofore established for the recovery, collection, and distribution, and remission, of forfeitures to the United States by the several revenue laws.
 
-And be it further enacted, That when any Appeals may be allowed in particular and important cases where the matter in dispute is $100 in value on petition to a judge of the Supreme Court, &c. person or persons, body politic or corporate, shall think him, her, or themselves, aggrieved by any final judgment, order, or decree, of the said Circuit Court, where the matter in dispute, exclusive of costs, shall be of the value of one hundred dollars, and of less value than one thousand dollars, and shall have prayed an appeal, or shall desire to sue out a writ of error to the Supreme Court of the United States, such person or persons, body politic or corporate, may exhibit a petition, in writing, accompanied by a copy of the proceedings complained of, and an assignment of the errors relied on, to any judge of the said Supreme Court, who, if he should be of opinion that such errors, or any of them, involve questions of law of such extensive interest and operation as to render the final decision of them by the said Supreme Court desirable, may thereupon, at his discretion, and upon the terms and conditions prescribed by law, by his order, to be directed to the clerk of the county in which the proceedings shall have been had, direct such appeal to be allowed, or writ of error to be issued; which shall be done accordingly.
+Importation of plaster prohibited in foreign vessels from countries whence vessels of the United States are not allowed to bring it.
 
-Appeals may be allowed in particular and important cases where the matter in dispute is $100 in value on petition to a judge of the Supreme Court, &c.
+And be it further enacted, That this act shall continue and This act to be in force for five years. Proviso; a foreign nation discontinuing prohibitory regulations, the restrictions imposed by the act to cease with respect to that nation. be in force five years from the thirty-first day of January, one thousand eight hundred and seventeen: Provided, nevertheless, That if any foreign nation or its dependencies, which have now in force regulations on the subject of the trade in plaster of Paris, prohibiting the exportation there-362FOURTEENTH CONGRESS. Sess. II. Ch. 40, 41. 1817.of to certain ports of the United States, shall discontinue such regulations, the President of the United States is hereby authorized to declare that fact by his proclamation, and the restrictions imposed by this act shall, from the date of such proclamation, cease and be discontinued in relation to the nation, or its dependencies, discontinuing such regulations.
 
-And be it further enacted, That when any appeal or writ of When appeals on petition, &c. have been directed, and the order of the judge has been filed, &c. the writ of error is to operate as a supersedeas. error shall have been directed in the manner prescribed by the second section of this act, and the order of the judge of the Supreme Court aforesaid thereon shall have been filed in the office of the clerk of the proper county, within thirty days after the end of the term at which the judgment, order, or decree, to be affected by such writ of error or appeal, shall have been rendered or made, such writ of error or appeal shall operate as a supersedeas of all proceedings under such judgment, order, or decree.
+This act to be in force for five years.
 
-When appeals on petition, &c. have been directed, and the order of the judge has been filed, &c. the writ of error is to operate as a supersedeas.
+Proviso; a foreign nation discontinuing prohibitory regulations, the restrictions imposed by the act to cease with respect to that nation.
 
-Approved, April 2, 1816.
+Approved, March 3, 1817.
