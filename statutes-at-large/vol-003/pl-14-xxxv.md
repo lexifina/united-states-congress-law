@@ -1,39 +1,51 @@
 ## An Act
 
-relating to settlers on the lands of the United States.(a)(a) Public lands of the United States, notes of the acts of Congress, vol. i. 464.
+making provision for the support of the military establishment for the year one thousand eight hundred and seventeen.
 
-March 25, 1816.
+March 3, 1817.
 
-[Expired.]
+[Obsolete.]
 
-Persons occupying lands ceded to the United States allowed, on application to a register, recorder, or marshal, to remain thereon, &c.
+Sums appropriated for specific objects, connected with the military establishment, for 1817.
 
-Act of March 3, 1817, ch. 105.
+That, for defraying the expenses of the military establishment of the United States for the year one thousand eight hundred and seventeen; for the Indian department; for fortifications; for the ordnance department; for armories; for arsenals and magazines; for the expenses of the public buildings at West Point; and for the purchase of maps, plans, books, and instruments, for the military academy at said place, the following sums be, and the same are hereby, respectively, appropriated; that is to say:
 
-Act of April 20, 1818, ch. 90.
+For the pay of the army of the United States, one million four hundred and thirty-three thousand eight hundred and seventy-two dollars.
 
-That any person or persons who, before the first day of February, one thousand eight hundred and sixteen, had taken possession of, occupied or made a settlement on, any lands ceded or secured to the United States, by any treaty made with a foreign nation, or by a cession from any state to the United States, which lands had not been previously sold, ceded, or leased, by the United States, or the claim to which lands had not been previously recognised or confirmed by the United States, and who, at the time of passing this act, does or do actually inhabit and reside on such lands, may, at any time prior to the first day of September next, apply to the proper register or recorder, as the case may be, of the land office established for the disposal, registering, or recording, of such lands; and where there is no register or recorder, to the marshal, or to such person or persons as may be, by the registers, recorders, or marshals, respectively, appointed for Applicant for permits of settlement to give description of the land. the purpose of receiving such applications, stating the tract or tracts of land thus occupied, settled, and inhabited, by such applicant or applicants, and requesting permission to continue thereon; and it shall thereupon be lawful for such register, recorder, or marshal, respectively, to permit, Permits to be given. in conformity with such instructions as may be given by the Secretary of the Treasury, with the approbation of the President of the United States, for that purpose, such applicant or applicants to remain on such tract or tracts of land, provided the same shall at that time remain unsold by the United States, not exceeding three hundred and twenty acres for each Quantity not exceeding 320 acres for each applicant, &c. applicant, as tenants at will, on such terms and conditions as shall prevent any waste or damage on such lands, and on the express condition that such applicant or applicants shall, whenever such tract or tracts of land may be sold or ceded by the United States, or whenever, from any The applicant to give quiet possession when required, &c. other cause, he or they may be required, under the authority of the United States, so to do, give quiet possession, of such tract or tracts of land to the purchaser or purchasers, or to remove altogether from the land, as the case may be: Provided, however, That such permission shall Proviso: the applicant previously to sign a declaration that he lays no claim, &c. not be granted to any such applicant unless he shall previously sign a declaration, stating that he does not lay any claim to such tract or tracts of land, and that he does not occupy the same by virtue of any claim, or pretended claim, derived, or pretended to be derived, from any other person or persons; And provided also, That in all cases where the tract of Proviso; as to lead mines and salt springs. land applied for includes either a lead mine or salt spring, no permission to work the same shall be granted without the approbation of the President of the United States.
+For subsistence, including the sum of four hundred thousand dollars, already appropriated to that object by an act of this session, one million one hundred and twenty-three thousand seven hundred and ninety-eight dollars.
 
-Applicant for permits of settlement to give description of the land.
+For forage for officers, sixty-eight thousand three hundred and twenty-four dollars.
 
-Permits to be given.
+For bounties and premiums, thirty-two thousand dollars.
 
-Quantity not exceeding 320 acres for each applicant, &c.
+For clothing, six hundred and seventy thousand eight hundred and eighty-one dollars.
 
-The applicant to give quiet possession when required, &c.
+For the medical and hospital department, one hundred thousand dollars.
 
-Proviso: the applicant previously to sign a declaration that he lays no claim, &c.
+For the ordnance department, one hundred and ninety-one thousand seven hundred and thirty-eight dollars.
 
-Proviso; as to lead mines and salt springs.
+For fulfilling contracts already entered into for cannon and shot, sixty thousand dollars.
 
-And be it further enacted, That all the applications made, 261FOURTEENTH CONGRESS. Sess. I. Ch. 39, 40. 1816. and permissions granted, by virtue of the preceding section, shall be duly Applications and permission to be entered on books, &c. Fees, &c. entered on books, to be kept for that purpose by the registers, recorders, and marshals aforesaid, respectively; and they shall be entitled to receive, from the party, for each application, fifty cents, and for each permission, one dollar.
+For completing arsenals already commenced, including that at Pittsburg, and not including that at Frankford, one hundred and thirty-four thousand five hundred dollars.
 
-Applications and permission to be entered on books, &c.
+For purchasing materials for carriages for cannon and caissons, thirty-nine thousand dollars.
 
-Fees, &c.
+For fulfilling a contract for saltpetre with John P. Boyd, a sum not exceeding forty-three thousand seven hundred and sixty dollars.
 
-And be it further enacted, That this act shall continue and Limitation of this act to the 25th March, 1817. be in force for the term of one year, any law to the contrary notwithstanding.
+For armories, three hundred and seventy-seven thousand three hundred and sixty-seven dollars.
 
-Limitation of this act to the 25th March, 1817.
+For the quartermaster’s department, four hundred and sixty thousand dollars.
 
-Approved, March 25, 1816.
+For fortifications, eight hundred and thirty-eight thousand dollars.
+
+For contingencies of the army, one hundred thousand dollars.
+
+For the Indian department, two hundred thousand dollars.
+
+For the purchase of maps, plans, books, and instruments for the war office, two thousand five hundred dollars.
+
+For the purchase of maps, plans, books, instruments, fuel and stationery, for the military academy; repairing buildings at West Point, and for transportation and two boats, sixteen thousand five hundred and seventy dollars.
+
+And be it further enacted, That the sums herein appropriated be paid out of any money in the treasury, not otherwise appropriated.
+
+Approved, March 3, 1817.
