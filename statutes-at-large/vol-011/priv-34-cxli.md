@@ -1,13 +1,15 @@
 ## An Act
 
-for the Relief of Brevet Brigadier-General John B. Wallach, of the United States Army.
+for the Relief of Emilie R. Hooe, of Prairie du Chien, Wisconsin.
 
-August 18, 1856.
+March 3, 1857.
 
-ThatExtra compensation to be made to John B. Walbach. the Secretary of War be, and he is hereby authorized and directed to pay to Brevet Brigadier General John B. Walbach, United States Army, out of any money in the treasury not otherwise appropriated, such extra compensation as he may consider just and reasonable tor the extra services performed by the said Walbach, as aiddecamp to General Wilkinson, commissioner of the United States to treat with Western Indians, in the years one thousand eight hundred and one, and one thousand eight hundred and two: Pro-470THIRTY-FOURTH CONGRESS. Sess. I. Ch. 142, 143, 144, 145, 146. 1856.vided,Proviso The per diem allowance shall not exceed that paid to General Wilkinson, nor be less than that of the secretary to the commission for their extra services while they were engaged in the same service.
+That there is hereby granted Certain land at Prairie da Chieu granted to Mrs. Emilie R. Hooe.to Mrs. Emilie R. Hooe, of Prairie du Chien, Wisconsin, the widow of the late Alex. S. Hooe, a tract of land, at said Prairie du Chien, containing about sixteen acres, it being the same tract of land conveyed for a specific purpose and without consideration, by Joseph Rolittle, the father of said Emilie R, Hooe, to the United States, on the nineteenth of March, eighteen hundred and twenty-nine, the same being no longer used or wanted for the purpose for which it was conveyed.
 
-Extra compensation to be made to John B. Walbach.
+Certain land at Prairie da Chieu granted to Mrs. Emilie R. Hooe.
 
-Proviso
+And be it further enacted, That this act shall only operate as a This act to operate only as a release of title.release of the United States from all claim to the premises hereby granted.
 
-Approved, August 18, 1856.
+This act to operate only as a release of title.
+
+Approved, March 3, 1857.
