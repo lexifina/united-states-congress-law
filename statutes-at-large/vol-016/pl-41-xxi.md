@@ -1,11 +1,13 @@
 ## An Act
 
-making an Appropriation to defray the Expenses of Witnesses in the Investigation by the Military Committee in Reference to the Sale of Cadetships.
+making an additional Appropriation for the Improvement of the Louisville and Portland Canal for the fiscal Year ending June thirty, eighteen hundred and seventy-one, and for other Purposes.
 
-Feb. 24, 1870.
+Jan. 18, 1871.
 
-That the sum of three thousandAppropriation for expenses of investigation as to sale of cadetships. dollars, or as much thereof as may be necessary, is hereby appropriated, out of any money in the treasury not otherwise appropriated, to defray the expenses incurred by the committee on military affairs in conducting the investigation ordered by the House of Representatives by resolution of February fourth, eighteen hundred and seventy.
+Appropriation for Louisville and Portland canal;
 
-Appropriation for expenses of investigation as to sale of cadetships.
+That the additional sum of two hundred thousand dollars be, and the same is hereby, appropriated out of any money in the treasury not otherwise appropriated, for the improvement of the Louisville and Portland canal during the current fiscal year, to be expended in accordance with existing laws; and for the completionfor work at the Des Moines rapids. of the section work at the Des Moines rapids, three hundred and forty-one thousand dollars.
 
-Approved, February 24, 1870.
+for work at the Des Moines rapids.
+
+Approved, January 18, 1871.
