@@ -1,39 +1,71 @@
 ## An Act
 
-to regulate the Transportation of Nitro-Glycerine, or Glynoin Oil, and other Substances therein named.
+to incorporate the Howard University in the District of Columbia.
 
-July 3, 1866.
+March 2, 1867.
 
-That hereafter it shall not beThe transportation, &c., of nitro-glycerine, &c., forbidden. lawful to transport, carry or convey, ship, deliver on board, or cause to be delivered on board, the substance or article known or designated as nitro-glycerine, or glynoin oil, nitroleum or blasting oil, or nitrated oil, or powder mixed with any such oil, or fibre saturated with any such [article] or substance upon or in any ship, steamship, steamboat, vessel, car, wagon, or other vehicle, used or employed in transporting passengers by land or water between a place or places in any foreign country and a place or places within the limits of any State, territory, or district of the United States, or between a place in one State, territory, or district of the United States, and a place in any other State, territory, or district thereof; andPenalty.One half of fine to the informer. any person, company, or corporation who shall knowingly violate the provisions of this section, shall be liable to a fine of not less than one thousand nor more than ten thousand dollars, at the discretion of the court, one half to the use of the informer.
+The Howard University incorporated in the District of Columbia.
 
-The transportation, &c., of nitro-glycerine, &c., forbidden.
+That there be established, ands is hereby established, in the District of Columbia, a university for the education of youth in the liberal arts and sciences, under the name, style, and title of “The Howard University.”
 
-Penalty.
+Corporators.
 
-One half of fine to the informer.
+And be it further enacted, That Samuel C. Pomeroy, Charles B. Boynton, Oliver O. Howard, Burton C. Cook, Charles H. Howard, James B. Hutchinson, Henry A. Brewster, Benjamin F. Morris, Danforth B. Nichols, William G. Finney, Roswell H. Stevens, E. M. Cushman, Hiram Barbour, E. W. Robinson, W. F. Bascom, J. B. Johnson, and Silas L. Loomis, be, and they are hereby, declared to be a body politic Corporate name and powers.and corporate, with perpetual succession in deed or in law to all intents and purposes whatsoever, by the name, style, and title of “The Howard University,” by which name and title they and their successors shall be competent, at law and in equity, to take to themselves and their successors, for the use of said university, any estate whatsoever in any messuage, lands, tenements, hereditaments, goods, chattels, moneys, and other effects, by gift, devise, grant, donation, bargain, sale, conveyance, assurance, or will; and the same to grant, bargain, sell, transfer, assign, convey, assure, demise, declare, to use and farm let, and to place out on interest, for the use of said university, in such manner as to them, or a majority of them, shall be deemed most beneficial to said institution; and to receive the same, their rents, issues, and profits, income and interest, and to apply the same for the proper use and benefit of said university; and by the same name to sue and be sued, to implead and be imple[a]ded, in any courts of law and equity, in all manner of suits, actions, and proceedings whatsoever, and generally by and in the same name to do and transact all and every Net annual income not to exceed $50,000 over, &c.the business touching or concerning the premises: Provided, That the same do not exceed the value of fifty thousand dollars net annual income, over and above and exclusive of the receipts for the education and support of the students of said university.
 
-And be it further enacted, That in case the death of any personIf the death of any person is caused by the explosion of nitro-glycerine, &c., while transported, &c., persons knowingly concerned therein to be guilty of manslaughter. shall be caused, directly or indirectly, by an explosion of any quantity of said substances or articles, or either of them, while the same is being placed upon or in any such ship, steamship, steamboat, vessel, car, wagon or other vehicle, to be transported, carried, or conveyed thereon or therein in violation of the foregoing section, or while the same is being so trans-82THIRTY-NINTH CONGRESS. Sess. I. Ch. 162, 163, 164. 1866.ported, carried, or conveyed, or while the same is being removed from such ship, steamship, steamboat, vessel, car, wagon, or other vehicle, every person who knowingly placed or aided, or permitted the placing of the said substance upon or in such ship, steamship, steamboat, vessel, car, wagon, or other vehicle, to be so transported, carried, or conveyed, shall be deemed guilty of manslaughter, and on conviction thereof shall suffer imprisonmentPunishment. for a period not less than two years.
+Corporate name and powers.
 
-If the death of any person is caused by the explosion of nitro-glycerine, &c., while transported, &c., persons knowingly concerned therein to be guilty of manslaughter.
+Net annual income not to exceed $50,000 over, &c.
 
-Punishment.
+And be it further enacted, That the first meeting of said corporatorsFirst meeting of corporators. shall be holden at the time and place at which a majority of the persons herein above named shall assemble for that purpose; and six days’ notice shall be given each of said corporators, at which meeting said corporatorsNotice. may enact by-laws not inconsistent with the laws of the UnitedBy-laws. States regulating the government of the corporation.
 
-And be it further enacted, That it shall not be lawful to ship, send, or forward any quantity of the said substances or articles, or toThose substances not to be carried, unless enclosed, &c. transport, convey, or carry the same by a ship, boat, vessel, vehicle, or conveyance, of any description, upon land or water, between a place in a foreign country and a place within the United States, or between a place in one State, Territory, or district of the United States, and a place in any other State, Territory, or district thereof, unless the same shall be securely enclosed, deposited or packed in a metallic vessel surrounded by plaster of paris, or other material that will be non-explosive when saturated with such oil or substance, and separate from all other substances, and the outside of the package containing the same, be marked, printed,Package, how to be marked. or labelled in a conspicuous manner with the words “Nitro-Glycerine, Dangerous”; and any person, company, or corporation, who shall knowingly violate the provisions of this section, shall be liable to a fine of not less than one thousand nor more than five thousand dollars, at the discretionPenalty.One half of fine to the informer. of the court, one half to the use of the informer.
+First meeting of corporators.
 
-Those substances not to be carried, unless enclosed, &c.
+Notice.
 
-Package, how to be marked.
+By-laws.
 
-Penalty.
+And be it further enacted, That the government of the universityBoard of trustees, how elected; their powers and duties. shall be vested in a board of trustees, of not less than thirteen members, who shall be elected by the corporators at their first meeting. Said board of trustees shall have perpetual succession in deed or in law, and in them shall be vested the power hereinbefore granted to the corporation. They shall adopt a common seal, which they may alter at pleasure, underCommon seal. and by which all deeds, diplomas, and acts of the university shall pass and be authenticated. They shall elect a president, a secretary, and aPresident, secretary, treasurer.Bond of treasurer.Professors, tutors, and other officers. treasurer. The treasurer shall give such bonds as the board of trustees may direct. The said board shall also appoint the professors and tutors, prescribing the number, and determining the amount of their respective salaries. They shall also appoint such other officers, agents, or employees, as the wants of the university may from time to time demand, in all cases fixing their compensation. All meetings of said board may beMeetings of board; how called.Quorum. called in such manner as the trustees shall prescribe, and nine of them so assembled shall constitute a quorum to do business, and a less number may adjourn from time to time.
 
-One half of fine to the informer.
+Board of trustees, how elected; their powers and duties.
 
-And be it further enacted, That the district court of the UnitedDistrict court to have jurisdiction of offences under this act. States within the district in which any offence against this act shall be committed, or if committed in or upon any ship, boat, vessel, or vehicle, beyond the territorial limits of any district, then within the district from which the same departed, or that in which it shall first arrive, shall have jurisdiction to try and punish the offender under the provisions of this act.
+Common seal.
 
-District court to have jurisdiction of offences under this act.
+President, secretary, treasurer.
 
-And be it further enacted, That this act shall not be so construed as to prevent any State, Territory, District, city, or town withinRights of States, &c., to regulate or prohibit traffic or transportation thereof not affected. the United States from regulating or from prohibiting the traffic in or transportation of the said substances between persons and places lying or being within their respective territorial limits, or from prohibiting its introduction into such limits for sale, use, or consumption therein.
+Bond of treasurer.
 
-Rights of States, &c., to regulate or prohibit traffic or transportation thereof not affected.
+Professors, tutors, and other officers.
 
-Approved, July 3, 1866.
+Meetings of board; how called.
+
+Quorum.
+
+And be it further enacted, That the university shall consist ofUniversity to consist of what departments. the following departments, and such others as the board of trustees may establish: First, normal; second, collegiate; third, theological; fourth, law; fifth, medicine; sixth, agriculture.
+
+University to consist of what departments.
+
+And be it further enacted, That the immediate governmentEach department to be governed by its faculty, subject, &c.Trustees to regulate course of study, &c. confer degrees, &c.; of the several departments, subject to the control of the trustees, shall be intrusted to their respective faculties, but the trustees shall regulate the course of instruction, prescribe, with the advice of the professors, the necessary text-books, confer such degrees, and grant such diplomas as are usually conferred and granted in other universities.
+
+Each department to be governed by its faculty, subject, &c.
+
+Trustees to regulate course of study, &c. confer degrees, &c.;
+
+And be it further enacted, That the board of trustees shallmay remove any professor or officer; have power to remove any professor or tutor or other officers connected with the institution, when, in their judgment, the interest of the university shall require it.
+
+may remove any professor or officer;
+
+And be it further enacted, That the board of trustees shallto publish an annual report. publish an annual report, making an exhibit of the affairs of the university.
+
+to publish an annual report.
+
+And be it further enacted, That no misnomer of the said corporationGifts, clevises, &c. not affected by a mistake in name. shall defeat or annul any donation, gift, grant, devise, or bequest to or from the said corporation.
+
+Gifts, clevises, &c. not affected by a mistake in name.
+
+And be it further enacted, That the said corporation shall notFunds not to be employed in banking operations.Act may be altered or repealed. employ its funds or income, or any part thereof in banking operations or for any purpose or object other than those expressed in the first section of this act; and that nothing in this act contained shall be so construed as to prevent Congress from altering, amending, or repealing the same.
+
+Funds not to be employed in banking operations.
+
+Act may be altered or repealed.
+
+Approved, March 2, 1867.
