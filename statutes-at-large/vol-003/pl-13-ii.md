@@ -1,29 +1,11 @@
-## An Act
+## Resolution,
 
-making certain partial appropriations for the year one thousand eight hundred and fourteen.
+expressive of the sense of Congress relative to the victory of the Peacock over the Epervier.
 
-January 11, 1814.
+Resolved by the Senate and House of Representatives of the United States of America, in Congress assembled,
 
-[Obsolete.]
+A gold medal to Captain Warrington, &c.
 
-That a sum of one millionAppropriation of one million five hundred thousand dollars. five hundred thousand dollars be, and the same is hereby appropriated towards defraying the expenses of the military establishment of the United States during the year one thousand eight hundred and fourteen.
+That the President of the United States be requested to present to Captain Lewis Warrington, of the sloop of war Peacock, a gold medal, with suitable emblems and devices, and a silver medal, with like emblems and devices, to each of the commissioned officers, and a sword to each of the midshipmen, and to the sailing master of the said vessel, in testimony of the high sense entertained by Congress of the gallantry and good conduct of the officers and crew, in the action with the British brig Epervier, on the twenty-ninth day of April, in the year one thousand eight hundred and fourteen, in which action the decisive effect and great superiority of the American gunnery were so signally displayed.
 
-Appropriation of one million five hundred thousand dollars.
-
-And be it further enacted, That the following sums be appropriatedCompensation to the Senate and House of Representatives. for the purposes herein recited, that is to say: Towards defraying the compensation granted by law to the members of the Senate and House of Representatives, their officers and attendants, during the year one thousand eight hundred and fourteen, the sum of fifty thousand dollars.
-
-Compensation to the Senate and House of Representatives.
-
-Contingent expenses of the Senate and the House of Representatives.Towards defraying the contingent expenses of the House of Representatives, during the year one thousand eight hundred and fourteen, ten thousand dollars:
-
-Contingent expenses of the Senate and the House of Representatives.
-
-Towards defraying the contingent expenses of the Senate, during the year one thousand eight hundred and fourteen, three thousand dollars:
-
-Navy.Towards defraying the expenses of the navy of the United States, for the year one thousand eight hundred and fourteen, the sum of one million of dollars.
-
-Navy.
-
-And be it further enacted, That the several appropriations herein before made, shall be paid and discharged out of any moneys in the treasury not otherwise appropriated.
-
-Approved, January 11, 1814.
+Approved, October 21, 1814.
