@@ -1,85 +1,31 @@
 ## An Act
 
-to authorize the Issue of United States Notes, and for the Redemption or Funding thereof, and for Funding the Floating Debt of the United States.
+to incorporate the National Association for the Relief of destitute Colored Women and Children.
 
-February 25, 1862.
+Feb. 14, 1863.
 
-That the Secretary of the Treasury$150,000,000 treasury notes authorized. is hereby authorized to issue, on the credit of the United States, one hundred and fifty millions of dollars of United States notes, not bearing interest, payable to bearer, at the Treasury of the United States, and ofDenominations how payable, interest.$50,000,000, to be in lieu of demand notes. such denominations as he may deem expedient, not less than five dollars each: Provided, however, That fifty millions of said notes shall be in lieu of the demand Treasury notes authorized to be issued by the act of July seventeen, eighteen hundred and sixty-one; which said demand notes shall be taken up as rapidly as practicable, and the notes herein providedAnte, p. 259. for substituted for them: And provided further, That the amount of the two kinds of notes together shall at no time exceed the sum of one hundred and fifty millions of dollars, and such notes herein authorized shallTreasury notes receivable in payment of dues to United States, except duties imports, and interest on federal bonds and notes which shall be paid in coin, and to be legal tender except for duties and interest.To be convertible in sums of not less than $50, &c, into United States 6 per cent stock, &c. be receivable in payment of all taxes, internal duties, excises, debts, and demands of every kind due to the United States, except duties on imports, and of all claims and demands against the United States of every kind whatsoever, except for interest upon bonds and notes, which shall be paid in coin, and shall also be lawful money and a legal tender in payment of all debts, public and private, within the United States, except duties on imports and interest as aforesaid. And any holders of said United States notes depositing any sum not less than fifty dollars, or some multiple of fifty dollars, with the Treasurer of the United States, or either of the Assistant Treasurers, shall receive in exchange therefor duplicate certificates of deposit, one of which may be transmitted to the Secretary of the Treasury, who shall thereupon issue to the holder an equal amount of bonds of the United States, coupon or registered, as may by said holder be desired, bearing interest at the rate of six per centum per annum, payable semiannually, and redeemable at the pleasure of the United States after five years, and payable twenty years from the date thereof! And such United States notes shall be received the same as coin, at their par value, in payment for any loans that may be hereafter sold or negotiated by the Secretary of the Treasury, and may be re-issued from time to time as the exigencies of the public interests shall require.
+That Sayles J. Bowen, Daniel“National association for the relief of destitute colored women and children” incorporated. Breed, George E. Baker, their associates and successors, being members of said society, by paying into its treasury the sum of two dollars annually, or life members by paying fifty dollars at one time, are hereby incorporated and made a body politic by the name of “The National Association for the Relief of Destitute Colored Women andPurposes. Children,” for the purpose of supporting such aged or indigent and destitute colored women and children as may properly come under the charge of such association; to provide for them a suitable home, board, clothing, and instruction, and to bring them under Christian influence; and by that name shall have perpetual succession, with power to use a common seal, to sue and be sued,Powers. to plead and be impleaded in any court of the United States, to collect subscriptions, make by-laws, rules, and regulations needful for the government of said corporation, not inconsistent with the laws of the United States; to have, hold, and receive real and personal estate by purchase, gift, or devise; to use, sell, or convey the same for the purposes and benefit of said corporation, and to choose such officers and teachers as may be deemed necessary, prescribe their duties, and fix the rate of their compensation.
 
-$150,000,000 treasury notes authorized.
+“National association for the relief of destitute colored women and children” incorporated.
 
-Denominations how payable, interest.
+Purposes.
 
-$50,000,000, to be in lieu of demand notes.
+Powers.
 
-Ante, p. 259.
+And be it further enacted, That the officers of said associationOfficers. shall consist of a president, vice-president, secretary, treasurer, and a board of managers to be composed of nine members, the whole to constitute an651THIRTY-SEVENTH CONGRESS. Sess. III. Ch. 33, 34. 1863. executive committee, whose duty it shall be to carry into effect the plans and purposes for which said association was formed, all of which officers shall be elected on the fifteenth day of March next, and hold their offices till the second Tuesday of January, eighteen hundred and sixty-four, on which day, and annually on the second Tuesday of January in each succeeding year, at the annual meeting of said association, which shall be held on said day, their successors shall be elected and hold their offices for the term of one year, and until their successors shall be duly elected. And in case of a vacancy it shall be filled by the other members of the executive committee.
 
-Treasury notes receivable in payment of dues to United States, except duties imports, and interest on federal bonds and notes which shall be paid in coin, and to be legal tender except for duties and interest.
+Officers.
 
-To be convertible in sums of not less than $50, &c, into United States 6 per cent stock, &c.
+And be it further enacted, That said society may receive intoSociety may receive destitute children. a house or building to be provided by it, any destitute child or children at the request of the parents or guardians, or next friend, or the mother, if the father be dead, or has abandoned his family, or does not provide for their support, or is an habitual drunkard, such parents, guardians, or next friend, or mother, making a written surrender of such child or children. The superintendent or other officer in immediate charge may, with the concurrence of the executive committee, or of a board of trustees to be appointed by said committee, and to consist of three persons, citizens of Washington City, govern the inmates, preserve order, enforce discipline,Government of the institution. impart instruction in useful knowledge and some regular course of labor, and establish rules for the preservation of health, and for their proper physical, intellectual, and moral improvement. The trustees may, with the consent of the executive committee, bind out by indenture, such childrenChildren may be bound out. as may be deemed capable of learning trades or of becoming useful in other occupations to such persons as will give them the benefit of good examples, wholesome instruction, and other means of improvement in virtue and knowledge, and the opportunity of becoming intelligent, moral, and useful members of society.
 
-And be it further enacted, That to enable the Secretary of theFunding treasury notes and floating debt, provisions for Treasury to fund the Treasury notes and floating debt of the United States, he is hereby authorized to issue, on the credit of the United States, coupon bonds, or registered bonds, to an amount not exceeding five346THIRTY-SEVENTH CONGRESS. Sess. II. Ch. 33. 1862. hundred millions of dollars, redeemable al the pleasure of the United States after five years, and payable twenty years from date, and bearing interest at the rate of six per centum per annum, payable semi-aunually. And the bonds herein authorized shall be of such denominations, not less than fifty dollars, as may be determined upon by the Secretary of the Treasury. And the Secretary of the Treasury may dispose of such bonds at any time, at the market value thereof, for the coin of the United States, or for any of the Treasury notes that have been or may hereafter be issued under any former act of Congress, or for United States notes that United States stocks held within the United States, to be exempt from State taxes.may be issued under the provisions of this aet; and all stocks, bonds, and other securities of the United States held by individuals, corporations, or associations, within the United States, shall be exempt from taxation by or under State authority.
+Society may receive destitute children.
 
-Funding treasury notes and floating debt, provisions for
+Government of the institution.
 
-United States stocks held within the United States, to be exempt from State taxes.
+Children may be bound out.
 
-And be it further enacted, That the United States notes and the Form of treasury notes and coupon or registered bonds,coupon or registered bonds authorized by this act shall he in such form as the Secretary of the Treasury may direct, and shall bear the written or engraved signatures of the Treasurer of the United States and the Register of the Treasury, and also, as evidence of lawful issue, the imprint of a copy of the seal of the Treasury Department, which imprint shall be made under the direction of the Secretary, after the said notes or bonds how signed, countersigned, and sealed.shall be received from the engravers and before they are issued; or the said notes and bonds shall be signed by the Treasurer of the United States, or for the Treasurer by such persons as may be specially appointed by the Secretary of the Treasury for that purpose, and shall be countersigned by the Register of the Treasury, or for the Register by such persons as the Secretary of the Treasury may specially appoint for Provisions of act of 1857, ch. i. (vol. xi. p. 257,) revived; appropriation.that purpose; and all the provisions of the act entitled “An act to authorize the issue of Treasury notes,” approved the twenty-third day of December, eighteen hundred and fifty-seven, so far as they, can be applied to this act, and not inconsitent therewith, are hereby revived and reënacted; and the sum of three hundred thousand dollars is hereby appropriated, out of any money in the Treasury not otherwise appropriated, to enable the Secretary of the Treasury to carry this act into effect.
+And be it further enacted, That it shall be lawful for said association,What lands association may occupy. by and with the advice and consent of the Secretary of War, to occupy for the objects of said association any lands, not exceeding one hundred acres, and the improvements thereon, which the Government may now own or may hereafter acquire, contiguous to the city of Washington, by confiscation or purchase, such occupation to continue for such a number of years as the Secretary of War may, in writing, prescribe.
 
-Form of treasury notes and coupon or registered bonds,
+What lands association may occupy.
 
-how signed, countersigned, and sealed.
-
-Provisions of act of 1857, ch. i. (vol. xi. p. 257,) revived; appropriation.
-
-And be it further enacted, That the Secretary of the Treasury may receive from any person or persons, or any corporation, United States notes on deposit for not less than thirty days, in sums of not less than one Notes in sums of not less than $100 may be received on deposit, &c.hundred dollars, with any of the Assistant Treasurers or designated depositaries of the United States authorized by the Secretary of the Treasury to receive them, who shall issue therefor certificates of deposit, made in such form as the Secretary of the Treasury shall prescribe, and said Interest on deposits.Deposits, how withdrawn.Interest to cease, &c.certificates of deposit shall bear interest at the rate of five per centum per annum; and any amount of United States notes so deposited may be withdrawn from deposit at any time after ten days’ notice on the return of said certificates: Provided, That the interest on all such deposits shall cease and determine al the pleasure of the Secretary of the Treasury: Aggregate not to exceed, &c.Post, p. 370.And provided further, That the aggregate of such deposit shall at no time exceed the amount of twenty-five millions of dollars.
-
-Notes in sums of not less than $100 may be received on deposit, &c.
-
-Interest on deposits.
-
-Deposits, how withdrawn.
-
-Interest to cease, &c.
-
-Aggregate not to exceed, &c.
-
-Post, p. 370.
-
-Duties on imports to be paid in coin or in demand notes.
-
-Coin, how to be applied.To the payment in coin of the interest on the bonds and notes of the United States.
-
-Coin, how to be applied.
-
-To the purchase or payment of one per centum of the entire debt of the United States, to be made within each fiscal year after the first day of July, eighteen hundred and sixty-two, which is to be set apart Sinking fund.as a sinking fund, and the interest of which shall in like manner be applied to the purchase or payment of the public debt as the Secretary of the Treasury shall from time to time direct.
-
-Sinking fund.
-
-The residue thereof to be paid into the Treasury of the United States.
-
-And be it further enacted, That if any person or persons shallPenalty for forging, &c., treasury notes, &c., falsely make, forge, counterfeit, or alter, or cause or procure to be falsely made, forged, counterfeited, or altered, or shall willingly aid or assist in falsely making, forging, counterfeiting, or altering, any note, bond, coupon, or other security issued under the authority of this act, or heretofore issued underacts to authorize the issue of Treasury notes or bonds; or shall pass, utter, publish, or sell, or attempt to pass, utter, publish, or sell,for uttering on attempting to utter, &c., such notes, &c., or bring into the United States from any foreign place with intent to pass, utter, publish, or sell, or shall have or keep in possession or conceal, with intent to utter, publish, or sell, any such false, forged, counterfeited, or altered note, bond, coupon, or other security, with intent to defraud any body corporate or politic, or any other person or persons whatsoever, every person so offending shall be deemed guilty of felony, and shall, on conviction thereof, be punished by fine not exceeding five thousand dollars, and by imprisonment and confinement to hard labor not exceeding fifteen years, according to the aggravation of the offence.
-
-Penalty for forging, &c., treasury notes, &c.,
-
-for uttering on attempting to utter, &c., such notes, &c.,
-
-And be it further enacted, That if any person, having the custodyfor using, &c., plates, without authority, of any plate or plates from which any notes, bonds, coupons, or other securities mentioned in this act, for any part thereof, shall have been printed, or which shall have been prepared for the purpose of printing any such notes, bonds, coupons, or other securities, or any part thereof, shall use such plate or plates, or knowingly permit the same to be used for the purpose of printing any notes, bonds, coupons, or other securities, or any part thereof, except such as shall be printed for the use of the United States by order of the proper officer thereof; or if any person shall engrave, or cause or procure to be engraved, or shall aid in engraving,for engraving, &c., plates in similitude, &c., with intent, &c., any plate or plates in the likenes or similitude, of any plate or plates designed for the printing of any such notes, bonds, coupons, or other securities, or any part thereof, or shall vend or sell any such plate or plates, or shall bring into the United States from any foreign place anyfor selling such plates, or bringing them into the United States, with intent, &c., such plate or plates, with any other intent or for atty purpose, in either case, than that such plate or plates shall be used for printing of such notes, bonds, coupons, or other securities, or some part or parts thereof for the use of the United States, or shall have in his custody or possession any metallic plate engraved after the similitude of any plate from whichfor having plates in possession, with intent, &c., any such notes, bonds, coupons, or other securities, or any part or parts thereof, shall have been printed, with intent to use such plate or plates, or cause or suffer the same to be used, in forging or counterfeiting any such notes, bonds, coupons, or other securities, or any part or parts thereof, issued as aforesaid, or shall have in his custody or possession any blank note or notes, bond or bonds, coupon or coupons, or other security or securities,for having in possession blank notes, &c., with intent to sell, &c., engraved and printed after the similitude of any notes, bonds, coupons, or other securities, issued as aforesaid, with intent to sell or otherwise use the same; or if any person shall print, photograph, or in anyfor printing or photographing, &c., other manner execute or cause to be printed, photographed, or in any manner executed, or shall aid in printing, photographing, or executing any engraving, photograph, or other print, or impression, in the likeness or similitude of any such notes, bonds, coupons, or other securities, or any part or parts thereof, except for the use of the United States and by order of the proper officer thereof, or shall vend or sell any such engraving, photograph,for selling on bringing into the United States, with intent, &c., print, or other impression, except to the United States, or shall bring into the United States from any foreign place any such engraving, photograph, print, or other impression for the purpose of vending or selling the same, except by the direction of some proper officer of the United States, or shall have in his custody or possession any paper adapted tofor having paper for printing such notes, &c., with intent, &c. the making of such notes, bonds, coupons, or other securities, and similar to the paper upon which any such notes, bonds, coupons, or other securi-348THIRTY-SEVENTH CONGRESS. Sess. II. Ch. 34. 1862.ties shall have been issued, with intent to use such paper, or cause or suffer the same to be used, in forging or counterfeiting any of the notes, bonds, coupons, or other securities, issued as aforesaid, every such person so offending shall be deemed guilty of a felony, and shall, on conviction thereof, be punished by fine not exceeding five thousand dollars, and by imprisonment and confinement, to hard labor not exceeding fifteen years, according to the aggravation of the offence.
-
-for using, &c., plates, without authority,
-
-for engraving, &c., plates in similitude, &c., with intent, &c.,
-
-for selling such plates, or bringing them into the United States, with intent, &c.,
-
-for having plates in possession, with intent, &c.,
-
-for having in possession blank notes, &c., with intent to sell, &c.,
-
-for printing or photographing, &c.,
-
-for selling on bringing into the United States, with intent, &c.,
-
-for having paper for printing such notes, &c., with intent, &c.
-
-Approved, February 25, 1862.
+Approved, February 14, 1863.
