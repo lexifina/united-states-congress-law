@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of George W. Gibson.
+to provide a Pension for Oliver Brown, of Chemung County, New York.
 
-July 17, 1854.
+Feb. 13, 1855.
 
-That the Secretary of the Interior George W. Gibson to no placed on the pension roll at $6 per month, from March 9, 1852, for his life.be, and is hereby, authorized and directed to place the name of George W. Gibson, of Boone county, Indiana, on the roll of invalid pensioners; and that the said Gibson be allowed a pension of six dollars per month from the ninth day of March, one thousand eight hundred and fifty-two, to continue during his natural life.
+Oliver Brown t be placed on pension roll, at $4 per month, from March 1, 1854.
 
-George W. Gibson to no placed on the pension roll at $6 per month, from March 9, 1852, for his life.
+That Oliver Brown, of the county of Chemung, in the State of New York, be, and he is hereby, required to be placed upon the pension roll, at the rate of four dollars per month, from the first day of March, eighteen hundred and fifty-four.
 
-Approved, July 17, 1854.
+Approved, February 13, 1855.
