@@ -1,11 +1,31 @@
 ## An Act
 
-to authorize the President of the United States to cause the public vessels to cruise upon the coast in the winter season and to relieve distressed navigators.
+making appropriations, in part, for the support of Government, for the years eighteen hundred and thirty-eight and eighteen hundred and thirty-nine.
 
-Dec. 22, 1837.
+Dec. 22, 1838.
 
-The President authorized to cause the public vessels to cruise upon the coast in the winter for the relief of distressed navigators.
+[Obsolete.]
 
-That the President of the United States be, and hereby is, authorized to cause any suitable number of public vessels, adapted to the purpose, to cruise upon the coast, in the severe portion of the season, when the public service will allow of it, and to afford such aid to distressed navigators as their circumstances and necessities may require; and such public vessels shall go to sea prepared fully to render such assistance.
+That the following Appropriations.sums be, and the same are hereby, appropriated, to be paid out of any unappropriated money in the Treasury, viz:
 
-Approved, December 22, 1837.
+Appropriations.
+
+Pay and mileage of members of Congress.For pay and mileage of members of Congress and Delegates, three hundred and seventy thousand nine hundred and forty-four dollars;
+
+Pay and mileage of members of Congress.
+
+Pay of officers of Congress.For pay of the officers and clerks of the Senate and House of Representatives, forty-three thousand four hundred dollars;
+
+Pay of officers of Congress.
+
+Cont. exp. of Senate.For stationery, fuel, printing, and all other incidental and contingent expenses of the Senate, thirty-five thousand dollars;
+
+Cont. exp. of Senate.
+
+Cont. exp. of House of Representatives.For stationery, fuel, printing, and all other incidental and contingent expenses of the House of Representatives, one hundred thousand dollars.
+
+Cont. exp. of House of Representatives.
+
+The said two sums last mentioned to be applied to the payment of the ordinary expenditures of the Senate and House of Representatives, severally, and to no other purpose.
+
+Approved, December 22, 1838.
