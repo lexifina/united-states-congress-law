@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to Caroline and Margaret Swartwout.
+granting a Pension to Charlotte Webster, Widow of Timothy Webster, deceased.
 
-June 19, 1868.
+March 1, 1869.
 
-That the Secretary of the InteriorPension to Caroline and Margaret Swartwout. is hereby authorized and directed to place upon the pension rolls the names of Caroline and Margaret Swartwout, sisters of Samuel Swartwout, late a commodore in the navy of the United States, and to pay to them, or the survivor of them, a pension at the rate of thirty dollars per month from the fifteenth day of February, in the year eighteen hundred and sixty-seven, during their joint lives and the life of the survivor.
+That the Secretary of the InteriorPension to Charlotte Webster. be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of Charlotte Webster, widow of Timothy Webster, deceased, who was in the secret service of the United States, arrested by the rebels and executed at Richmond on the thirteenth of April, eighteen hundred and sixty-two, and that she be paid out of the pension fund during her widowhood the sum of eight dollars per month, to commence on the thirteenth of April, eighteen hundred and sixty-two.
 
-Pension to Caroline and Margaret Swartwout.
+Pension to Charlotte Webster.
 
-Approved, June 19, 1868.
+Approved, March 1, 1869.
