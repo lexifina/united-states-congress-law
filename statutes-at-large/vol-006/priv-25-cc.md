@@ -1,15 +1,11 @@
 ## An Act
 
-for the relief of M. Gelston, executor of David Gelston.
+for the relief of had Kelly and Datus Kelly.
 
-July 7, 1838.
+March 3, 1839.
 
-That the Secretary of the Treasury credit, on the accountTo be credited with amount of judgment against David Gelston. of David Gelston, the amount of a judgment recovered against him in die state of New York, in favor of Charles Baldwin, as of the time said judgment was so recovered; the same being for a debt incurred by the said David Gelston, by direction of the Secretary of the Treasury, in defending the suit of Gould Hoit, for seizing his vessel called the American Eagle: arid that the said Secretary further credit on said account such reasonable sum as the said David Gelston may have paid, or have been liable to pay, in consetpience of defending said suit in favor of said Baldwin, by order of the Secretary of the Treasury.
+That the Secretary of the Treasury pay to Irad Kelly and to Datus Payment for stone delivered.Kelly, out of any money in the treasury not otherwise appropriated, for thirty-four pieces of stone delivered at the wharf at the river.Roque, in Michigan, for the arsenal at Dearbornville: their value to be ascertained by the price agreed upon by the parties to the 785 TWENTY-FIFTH CONGRESS. Sess. III. Ch. 201, 202, 203. 1839. contract; to be paid for each foot of stone delivered, and the quantity of feet to be ascertained by the best evidence that can be produced; the. person having deceased who was to have measured said pieces.
 
-To be credited with amount of judgment against David Gelston.
+Payment for stone delivered.
 
-And be it further enacted, That the Secretary of the TreasuryCosts paid by D. Gelston to be allowed, &c. allow to said executor, on the account of said David Gelston, such costs as the said David Gelston paid in prosecuting a suit in favor of the United States against Henry K. Toler; and the costs so credited being deducted from the money collected of said Toler, or from any debt assigned by him to the United States, the proportion of the balance of said money, so collected, (subject only to reasonable costs and charges for collection,) whether the same has been paid into the Treasury, or is in the hands of the attorney who received it, which by law belongs to the estate of said David Gelston, shall be credited by said Secretary on the account of said Gelston, as of the time the costs were paid, and as of the time the money was so collected of said Toler, or on any debt assigned by him.
-
-Costs paid by D. Gelston to be allowed, &c.
-
-Approved, July 7, 1838.
+Approved, March 3, 1839.
