@@ -1,15 +1,15 @@
 ## An Act
 
-for the relief of the representative of Thomas Clemmons.
+for the relief of Albert Pawling, a colonel in the revolutionary war.
 
-March 3, 1835.
+June 14, 1836.
 
-That the proper accounting officers of the treasuryAccount for services as an artificer to be adjusted, &c. audit and adjust the account of the representative of Thomas Clemmons, for his services as an artificer in the brigade of Kentucky mililia in the service of the United States, in the year eighteen hundred and twelve, and allow him such reasonable compensation as he is entitled to as such representative for the services of said Thomas Clemmons as such artificer, and for expenses in removing the gunsmith tools of the said Thomas Clemmons from his residence, until they were transported at public expense, and for the expense of returning them again from the place the said Thomas Clemmons was discharged, to his residence, and for the use of said tools during the term he so had them in the public service.
+That the benefits of the provisions of the act Act of May 15, 1828, ch. 53, to be extended to. her.entitled “An act for the relief of certain surviving officers and soldiers of the army of the revolution,” passed May fifteenth, eighteen hundred and twenty-eight, be extended to Albert Pawling, a colonel in the revolutionary war; and that he be paid and accounted with, in the same manner as if he had already complied with the requisitions of the fourth section thereof, to be paid out of any money in the treasury not otherwise Proviso.appropriated: Provided, That in paying and accounting with the said Albert Pawling, any sums paid to him under the act of June seventh, eighteen hundred and thirty-two, entitled “An act supplementary Act of June 7, 1832, ch. 126.to the ‘act for the relief of certain surviving officers and soldiers of the revolution,’ ” be first deducted, and any further payments under the last mentioned act shall cease and be discontinued.
 
-Account for services as an artificer to be adjusted, &c.
+Act of May 15, 1828, ch. 53, to be extended to. her.
 
-And be it further enacted, That the sums so found due beAppropriation. paid to said representative, out of any money in the treasury, by the Secretary of the Treasury, not otherwise appropriated.
+Proviso.
 
-Appropriation.
+Act of June 7, 1832, ch. 126.
 
-Approved, March 3, 1835.
+Approved, June 14, 1836.
