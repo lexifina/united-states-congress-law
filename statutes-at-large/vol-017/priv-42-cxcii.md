@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Fannie M. Jackson, of Tennessee.
+granting a Pension to Thomas Dunney.
 
-May 21, 1872.
+Feb. 24, 1873.
 
-Payment to Fannie M. Jackson.
+That the Secretary of the InteriorPension to Thomas Lunney. be, and he is hereby, authorized and directed to place upon the pen- 736 FORTY-SECOND CONGRESS. Sess. III. Ch. 193–196. 1873. sion roll, subject to the provisions and limitations of the pension laws, the name of Thomas Lunney, late a private in company G, one hundred and twenty-eighth Indiana volunteers.
 
-That the Secretary of the Treasury be, and he is hereby, directed to pay to Fannie M. Jackson, of the State of Tennessee, the sum of fourteen hundred dollars, being in full for twelve bales of cotton seized by agents of the Treasury Department, sold, and the proceeds covered into the treasury of the United States.
+Pension to Thomas Lunney.
 
-Approved, May 21, 1872.
+Approved, February 24, 1873.
