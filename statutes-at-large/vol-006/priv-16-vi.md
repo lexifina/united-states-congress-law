@@ -1,15 +1,15 @@
 ## An Act
 
-allowing Sarah Allen the bounty land and pay which would have been due to her son, Samuel Drew, had he lived, for his services as a private in the late war.
+for the relief of the heirs of Guiseppe Franzoni, and the heirs of Francis Jaraella.
 
-Jan. 19, 1820.
+Feb. 9, 1836.
 
-A warrant for the bounty land due S. Drew to be issued.
+That the Secretary of the Treasury pay, out of Allowance to Virginia Franzoni as administratrix, &c.any money in the treasury not otherwise appropriated, the sum of four hundred dollars, to Virginia Franzoni, as administratrix of Guiseppe Franzoni, as an allowance to close a contract with him to return his family to Italy, their native country.
 
-That the Secretary of War be authorized to issue, in the name of Sarah Allen, a land warrant for the bounty land to which Samuel Drew, a soldier in the army of the United States, deceased, would have been entitled, had he lived.
+Allowance to Virginia Franzoni as administratrix, &c.
 
-And be it further enacted, That whatever sum shall be foundAny sum due S. Drew to be paid to Sarah Allen. due to the said Samuel Drew, for his service as a private soldier, on settlement of his account, be paid to the said Sarah Allen, out of any money in the treasury not otherwise appropriated.
+And be it further enacted, That the Secretary of the TreasuryPayment for services of F. Jardella. pay, out of any money in the treasury not otherwise appropriated, the sum of one thousand and fifty dollars, to Virginia Franzoni, as guardian of the children and heirs of Francis Jardella, being the amount due said Jardella for services on the Capitol, in executing the ornamental fine carving, and superintending the same, in addition to what he received in his life-time.
 
-Any sum due S. Drew to be paid to Sarah Allen.
+Payment for services of F. Jardella.
 
-Approved, January 19, 1820.
+Approved, February 9, 1836.
