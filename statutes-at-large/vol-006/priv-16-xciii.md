@@ -1,11 +1,11 @@
 ## An Act
 
-to authorize the Secretary of State to issue letters patent to James Jones.
+for the relief of Joseph Gresham.
 
-March 3, 1835.
+June 14, 1836.
 
-Letters patent to issue for certain improvements in the making of rovings, &c.That the Secretary of State be, and he is hereby, authorized and required to issue letters patent, in the usual form, to James Jones, for his invention of “certain improvements in the making of rovings, spinning and doubling of cotton, silk, flax, and other fibrous substances,” upon his complying with all the provisions of the existing laws, except so far as they require on the part of aliens a residence of two years in the United States.
+That the Secretary of the Treasury pay to Joseph Gresham, out of any money in the treasury not otherwise appropriated,Payment to him of a certain forfeiture. one hundred and five dollars, being the forfeiture retained on a contract made between the United States and William Foushee, which was as-signed to John Head, the said John Head having drawn an order in favor of the said Joseph Gresham, covering the amount contained in this act: and when the aforesaid sum is paid, the proper accounting officers are directed to charge the same, to balance the account of the said John Head.
 
-Letters patent to issue for certain improvements in the making of rovings, &c.
+Payment to him of a certain forfeiture.
 
-Approved, March 3, 1835.
+Approved, June 14, 1836.
