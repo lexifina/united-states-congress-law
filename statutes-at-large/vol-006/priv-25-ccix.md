@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of the heirs at law of Joshua Fanning, deceased.
+for the relief of Samuel McComb.
 
-July 7, 1838.
+March 3, 1839.
 
-That the proper accounting officers of the treasury be,Allowed seven years’ half pay of a first lieutenant of a frigate. and they are hereby, required to pay to the heirs at law of Joshua Fanning, an officer in the navy, killed in the service of the United States during the revolutionary war, the aggregate amount of . the half pay of a first lieutenant of a frigate, for seven years, to be paid out of any money in the treasury not otherwise appropriated.
+That the Secretary of the Treasury allow to Samuel McComb, out of any money in the treasury not otherwise appropriated,Allowed for services in superintending erection of a branch mint. the sum of one thousand dollars per annum, from the period of his appointment as commissioner to superintend the erection of a Branch Mint, at Charlotte, North Carolina, in May, eighteen hundred thirty-five, till the completion of the same in eighteen hundred and thirty-seven, when his accounts were presented for settlement, in full compensation for his services as commissioner or otherwise.
 
-Allowed seven years’ half pay of a first lieutenant of a frigate.
+Allowed for services in superintending erection of a branch mint.
 
-Approved, July 7, 1838.
+Approved, March 3, 1839.
