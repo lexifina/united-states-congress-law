@@ -1,13 +1,11 @@
 ## An Act
 
-for the Relief of Mary Campbell, Widow of John Campbell.
+for the Relief of the Estates of Benjamin Metoyer and Français Gaiennie, deceased.
 
-Aug. 8, 1846.
+March 3, 1847.
 
-Mary Campbell to receive a pension of $30 per annum.
+Secretary of the Treasury to examine and adjust the claim of the United States upon B. Metoyer and F. Gaiennie.
 
-That Mary Campbell, of the county of Philadelphia, in the State of Pennsylvania, widow of John Campbell, late a soldier of the revolutionary war, be placed upon the pension roll under the provisions of the act of Congress passed July four, eighteen hundred and thirty-six, and that she1836, ch. 362. be paid a pension at the rate of thirty dollars annually, in accordance with the provisions of said act, to commence the ninth day of February, one thousand eight hundred and forty-two.
+That the Secretary of the Treasury be, and he is hereby, authorized to examine into the circumstances of the estates of Benjamin Metoyer and François Gaiennie, deceased, and to adjust and settle the claim upon the said estates aforesaid, in behalf of the United States, and to discharge such claims upon such terms as he shall think most for the interest of the United States.
 
-1836, ch. 362.
-
-Approved, August 8, 1846.
+Approved, March 3, 1847.
