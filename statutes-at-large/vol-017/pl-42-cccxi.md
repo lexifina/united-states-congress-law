@@ -1,15 +1,11 @@
 ## An Act
 
-to provide for the Restoration of the Records of the Proceedings of the Court of Inquiry concerning the Operations of the Army under the Command of General Don Carlos Buell, in Kentucky and Tennessee.
+to pnrehnse a Site for a public Building in Pittsburgh
 
-June 5, 1872.
+March 3, 1873.
 
-Preamble.
+ThatSite for a public building in Pittsburgh, Pa., &c. the Secretary of the Treasury be, and he is hereby, authorized and directed to purchase, at private sale, or if necessary, by condemnation, in pursuance of the statutes of the State of Pennsylvania, a suitable piece of ground, in the city of Pittsburgh, in the State of Pennsylvania, for the erection of a building to be used for a courthouse, Customhouse, post-office, United States marsbafs office, and other government offices, the cost of the same not to exceed three hundred thousand dollars: Provided, That no money to be appropriated under this act shall be available until a valid title to such land is vested in the United States, nor until the State of Pennsylvania shall duly release and relinquish jurisdiction over the same, and exempt from taxation such property and the buildings to be hereafter erected thereon, while the same are in the possession of the United States.
 
-Complete transcript of phonographic notes of the court of inquiry in the case of General Don Carlos Buell to be made and filed.
+Site for a public building in Pittsburgh, Pa., &c.
 
-See Post, p. 367.
-
-That the Secretary of War be directed to employ at once Benn Pitman, the reporter for the court of inquiry in the said matter, to make a full and complete transcript of the phonographic notes taken by him during the said investigation, and to put the same on file among the records of the War Department, and to furnish a copy of the same to Congress.
-
-Approved, June 5, 1872.
+Approved, March 3, 1873.
