@@ -1,11 +1,13 @@
 ## An Act
 
-for the remission of the duties on certain distilled spirits destroyed by fire.
+authorizing the exportation of Arms, Cannon and Military Stores in certain cases.
 
-June 7, 1794.
+March 3, 1795.
 
-Remission of certain duties to Jabez Rogers.Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That the duties payable to the United States on all such distilled spirits, as shall be proved, to the satisfaction of the supervisor of the district of Vermont, to have been destroyed by fire in the distilleries lately burnt at Middlebury in the state of Vermont, be and are hereby remitted.
+[Obsolete.]
 
-Remission of certain duties to Jabez Rogers.
+President may in certain cases permit the exportation of arms, &c.Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That in cases connected with the security of the commercial interest of the United States, and for public purposes only, the President of the United States be, and hereby is authorized to permit the exportation of arms, cannon and military stores, the law prohibiting the exportation of the same to the contrary notwithstanding.
 
-Approved, June 7, 1794.
+President may in certain cases permit the exportation of arms, &c.
+
+Approved, March 3, 1795.
