@@ -1,11 +1,15 @@
 ## An Act
 
-authorizing the President of the United States to lease the saline, near the Wabash river, for a term not exceeding seven years.
+making an appropriation for opening and cutting out a road therein described.
 
-April 24, 1816.
+March 3, 1817.
 
-The President authorized to lease the United States’ saline.
+[Obsolete.]
 
-That the President of the United States be, and he is hereby authorized to lease the United States’ saline, near the Wabash river, for a term not exceeding seven years, from and after the end of the present term, on such conditions as will ensure the working the same most extensively and most advantageously to the United States.
+4,000 dolls. appropriated for cutting out a road agreeably to the survey, &c. of Johnson and Dickson.
 
-Approved, April 24, 1816.
+That the sum of four thousand dollars be, and the same is hereby appropriated, and payable out of any moneys in the treasury not otherwise appropriated, for the purpose of opening and cutting out a road from Reynoldsburgh, on Tennessee river, in the state of Tennessee, through the Chickasaw nation, to intersect the Natchez road near the south end of the Chickasaw old town, agreeable to the survey and marked lines heretofore made by Messrs. Johnson and Dickson, commissioners, appointed by the President of the Under direction of the Secretary of War. United States; and that the opening of said road shall be under the direction of the Secretary of War.
+
+Under direction of the Secretary of War.
+
+Approved, March 3, 1817.
