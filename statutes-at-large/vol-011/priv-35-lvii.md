@@ -1,13 +1,11 @@
 ## An Act
 
-for the Relief of the legal Representatives of Marie Malines.
+for the Relief of John F. Cannon.
 
-May 24, 1858.
+Feb. 23, 1859.
 
-That the legal representatives Representatives of Marie Malines confirmed in the title of the United States to certain land in Louisiana.of Marie Malines, born Rillieux, be, and they are hereby, confirmed in all the right, title, and interest now held or possessed by the United States in and to a certain tract of land in the State of Louisiana, containing about thirty-two hundred arpents, being a part of a grant made by the French government, in the year one thousand seven hundred and sixty-four, to Marie Rillieux, according to a survey and plat made by the royal surveyor, Don Carlos Trudeau, and of record in the land-office at New Orleans; and upon a proper survey, duly approved, being returned to the General Land-Office, a patent shall issue: Provided, That this act shall Proviso.only be construed to vest in the said legal representatives of Marie Malines, born Rillieux, the rights, title, and interest in said land now held and possessed by the United States, and shall not be construed in any way to impair the bond fide rights, interests, or claims acquired by any other person under adverse grants, concessions, or purchases made prior to the passage of this act.
+That the Postmaster-General John F. Cannon to be paid extra for extra service, &c., in carrying the mail.be, and he is hereby, authorized and required to pay to John F. Cannon, at the rate of one hundred and twenty dollars per annum, for and during THIRTY-FIFTH CONGRESS. Sess. II. Ch. 61, 62, 63, 67, 69. 1859. 565the time he carried said mail, according to his contract, in addition to the amount already paid to him, for additional expense incurred and extra service performed by him on mail route number two thousand six hundred and twenty-seven.
 
-Representatives of Marie Malines confirmed in the title of the United States to certain land in Louisiana.
+John F. Cannon to be paid extra for extra service, &c., in carrying the mail.
 
-Proviso.
-
-Approved, May 24, 1858.
+Approved, February 23, 1859.
