@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of the Widow and Children of Henry E. Morse.
+granting a Pension to John R. Ray.
 
-June 25, 1868.
+March 1, 1869.
 
-That the Secretary of the InteriorPension to widow and children of Henry E. Morse. be, and he is hereby, directed to place on the pension rolls the names of the widow and minor children under sixteen years of age of Henry E. Morse, late a private in company G, ninth regiment Vermont volunteers, subject to the provisions and limitations of the pension laws.
+That the Secretary of the InteriorPension to John R. Ray. be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of John R. Ray, a resident of Caldwell county, Missouri, who was wounded while serving in an organization known as the six months militia of Missouri, and pay him a pension of a private from January first, eighteen hundred and sixty-two.
 
-Pension to widow and children of Henry E. Morse.
+Pension to John R. Ray.
 
-Approved, June 25, 1868.
+Approved, March 1, 1869.
