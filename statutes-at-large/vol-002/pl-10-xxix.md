@@ -1,27 +1,23 @@
 ## An Act
 
-in further addition to an act intituled “An act to amend the judicial system of the United States.”
+making a further appropriation towards completing the two wings of the Capitol at the city of Washington, and for other purposes.
 
-March 9, 1808.
+March 3, 1809.
 
-That the circuit court of Act of April 29, 1802, ch. 31. Of what judges the circuit court of the second circuit shall be composed.the United States, in the second circuit, shall consist of the justice of the supreme court residing within said circuit, and the district judge of the district in which such court may be holden.
+[Obsolete.]
 
-Act of April 29, 1802, ch. 31.
+That the following sums of money be, and the same are hereby appropriated, to be applied under the direction of the President of the United States, that is to say:
 
-Of what judges the circuit court of the second circuit shall be composed.
+For improvements and repairs of the House of Representatives, sixSpecific appropriations. thousand dollars.
 
-And be it further enacted, That within the district of Georgia, the circuit court to be holden in the month of December, annually, shall December term of circuit court for Georgia district to be held at Milledgeville.hereafter be holden at Milledgeville, instead of Louisville.
+Specific appropriations.
 
-December term of circuit court for Georgia district to be held at Milledgeville.
+For completing the work in the interior of the north wing, comprising the Senate chamber, court room, &c. &.c. twenty thousand dollars.
 
-And be it further enacted, That instead of the times heretofore established by law for holding the fall terms of the district court for the district of North Carolina, the same be commenced and holden Act of Feb. 4, 1807, ch. 5. Terms of the district court of N. Carolina changed. Act of Jan. 23, 1812, ch. 17.in future on the following days, that is to say: at Wilmington, in and for the district of Cape Fear, on the third Monday of October; at Newbern, in and for the district of Pamptico, on the Friday next after the third Monday of October, and at Edenton, in and for the district of Albemarle, on the first Tuesday which shall follow the Friday next after the third Monday of October, annually. And that all actions, suits, writs, process, pleadings, and other proceedings commenced, or to be commenced, or which shall be now pending in any of the district courts of the district of North Carolina, for the terms aforesaid, shall be continued Causes, fee. &c. continued over, accordingly.over and have day according to the alterations hereby made and established, any thing in any former act or acts to the contrary notwithstanding.
+For completing the staircase, and providing temporary and adequate accommodations for the library, in the room now used for that purpose, and in the one in which the Senate now sit, five thousand dollars.
 
-Act of Feb. 4, 1807, ch. 5.
+For improvements and repairs of the President’s house and square, including a carriage house, twelve thousand dollars.
 
-Terms of the district court of N. Carolina changed.
+And be it further enacted, That the several sums of money hereby appropriated shall be paid out of any money in the treasury not otherwise appropriated.
 
-Act of Jan. 23, 1812, ch. 17.
-
-Causes, fee. &c. continued over, accordingly.
-
-Approved, March 9, 1808.
+Approved, March 3, 1809.
