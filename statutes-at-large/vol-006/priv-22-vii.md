@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Charles Cassedy.
+for the relief of Joseph Eaton, an assistant surgeon in the army of the United States.
 
-Jan. 19, 1832.
+Jan. 14, 1833.
 
-That the Secretary of the Treasury pay to Charles Payment for his services as secretary, &c.Cassedy, four hundred and ten dollars, out of any money not otherwise appropriated, for his services as Secretary and Clerk to a Commission appointed by the United States to ascertain the boundary lines of cession made by the Creek Indians to the United States.
+That the sum of seven hundred and eighty-five dollars and twenty-one cents be paid to Joseph Eaton, an Assistant Allowed for quarters. Surgeon in the army, out of any moneys in the treasury not otherwise appropriated, to reimburse him for expenditures made by him for quarters not furnished to him when he was on duty at Fort Preble, in the state of Maine, from the first of September, one thousand eight hundred and twenty-one, to twenty-second of July, one thousand eight hundred and twenty-seven.
 
-Payment for his services as secretary, &c.
+Allowed for quarters.
 
-Approved, January 19, 1832.
+Approved, January 14, 1833.
