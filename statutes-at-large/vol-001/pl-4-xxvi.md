@@ -1,21 +1,19 @@
 ## An Act
 
-declaring the consent of Congress to a certain Act of the State of Maryland, and to continue an act declaring the assent of Congress to certain Acts of the States of Maryland, Georgia, and Rhode Island and Providence Plantations, so far as the same respects the States of Georgia, and Rhode Island and Providence Plantations.
+to revive and continue the act, passed the thirtieth of May, one thousand seven hundred and ninety-six, intituled “An act to regulate the compensation of Clerks.”
 
-May 12, 1796.
+March 3, 1797.
 
-[Expired.]
+[Obsolete.]
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That the con-Consent of Congress to a certain act of Maryland empowering the wardens of the port of Baltimore to levy and collect the duty therein mentioned.FOURTH CONGRESS. Sess. I. Ch. 27, 29. 1796.464sent of Congress be, and is hereby granted and declared to the operation of an act of the General Assembly of Maryland, made and passed at a session begun and held at the city of Annapolis, on the first Monday of November, in the year one thousand seven hundred and ninety-one, intituled “An act empowering the wardens of the port of Baltimore to levy and collect the duty therein mentioned.”
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,Act continued. That the act, intituled “An act to regulate the compensation of clerks,” passed theAnte, p. 486. thirtieth of May, one thousand seven hundred and ninety-six, be and the same is hereby revived and continued until the first day of January next.
 
-Consent of Congress to a certain act of Maryland empowering the wardens of the port of Baltimore to levy and collect the duty therein mentioned.
+Act continued.
 
-Part of the act declaring the assent of Congress to certain acts of the states of Maryland, Georgia, and Rhode Island and Providence Plantations continued in force.
+Ante, p. 486.
 
-And be it further enacted, That the act, intituled “An act declaring the assent of Congress to certain acts of the states of Maryland, Georgia and Rhode Island and Providence Plantations,” shall be continued, and is hereby declared to be in full force, so far as the same respects the states of Georgia and Rhode Island and Providence Plantations.
+And be it further enacted, That the sum of one hundredAdditional allowance to clerks, sergeant, at-arms and doorkeepers. dollars be allowed and paid to each of the principal and engrossing clerks in the office of the Secretary of the Senate, in addition to the sums allowed them by law, for the year one thousand seven hundred and ninety-six: And also, that the further sum of one hundred dollars to each of the principal and engrossing clerks employed by the Secretary of the Senate, and the clerk of the House of Representatives, be allowed and paid, for the year one thousand seven hundred and ninety-seven; also, the like sum to the sergeant-at-arms of the House of Representatives, and to each of the doorkeepers and assistant doorkeepers of the two Houses of Congress, in addition to the sums heretofore allowed by law.
 
-And be it further enacted, That this act shall be, and continue in force for the term of three years, and from thence to the end 1800, ch. 15.of the next session of Congress thereafter, and no longer.
+Additional allowance to clerks, sergeant, at-arms and doorkeepers.
 
-1800, ch. 15.
-
-Approved, May 12, 1796.
+Approved, March 3, 1797.
