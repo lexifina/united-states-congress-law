@@ -1,11 +1,17 @@
 ## An Act
 
-for the relief of Daniel Converse and George Miller.
+for the relief of Joseph Gilbert.
 
-May 8, 1820.
+March 3, 1835.
 
-That the Secretary of the Treasury cause to be paid to Daniel Converse one hundred and forty dollars, the value ofTo be paid for horses taken for the public use. two horses taken from him for the use of the United States; and to George Miller thirty-five dollars, for one horse taken from him at the same time, for the use aforesaid; and that the said sums be paid out of any money in the treasury not otherwise appropriated.
+That the Secretary of War be authorized to pay to Joseph Gilbert, of the state of Virginia, who is now a pensionerTo receive $8 per month from March 4, 1819, &c.Act of March 18, 1818, ch. 18. under the act entitled “An act to provide for certain persons engaged in the land and naval service of the United States in the revolutionary war,” at the rate of eight dollars per month from the fourth day of March, eighteen hundred and nineteen, when his name was dropped from the roll, up to the fourth day of March, eighteen hundred and twenty; and that he also pay him the like sum per month from the said fourth day of March, eighteen hundred and twenty, to the second day of November, eighteen hundred and thirty, when his pension was re-stored: Provided, That the Secretary of War be satisfied, from theProviso.Act of May 2, 1820, ch. 51. usual proof, that the said Gilbert was embraced by the provisions of the act of May one, eighteen hundred and twenty.
 
-To be paid for horses taken for the public use.
+To receive $8 per month from March 4, 1819, &c.
 
-Approved, May 8, 1820.
+Act of March 18, 1818, ch. 18.
+
+Proviso.
+
+Act of May 2, 1820, ch. 51.
+
+Approved, March 3, 1835.
