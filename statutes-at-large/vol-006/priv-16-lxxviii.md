@@ -1,13 +1,11 @@
 ## An Act
 
-for the relief of Stephen Barter, late paymaster of the third regiment of New York volunteers.
+granting a pension to Amasa A. Tifft.
 
-May 8, 1820.
+March 3, 1835.
 
-That the proper accounting officers of the treasury department be, and they are hereby, authorized and empoweredAccounts to be settled. to settle the accounts of Stephen Baxter, late paymaster of the third regiment of New York volunteers, upon the principles of justice and equity; and to allow him such credits as may appear due for moneys advanced to the troops in the service of the United States: Provided, however,Proviso. That the allowance as aforesaid shall not exceed the amount advanced to him by the government of the United States.
+To be placed on list of invalid pensioners. That the Secretary of War be, and he is hereby, required to place the name of Amasa A. Tilft, of the county of Ontario, in the state of New York, upon the roll of invalid pensioners, and to pay him at the rate of tour dollars a month during his natural life, commencing on the first day of March, eighteen hundred and thirty-three.
 
-Accounts to be settled.
+To be placed on list of invalid pensioners.
 
-Proviso.
-
-Approved, May 8, 1820.
+Approved, March 3, 1835.
