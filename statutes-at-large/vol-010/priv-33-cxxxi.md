@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Thomas D. Jennings.
+granting Bounty Land to Susan Palmer.
 
-July 27, 1854.
+Feb. 28, 1855.
 
-That Thomas D. Jennings, of Thomas D. Jennings to enter 160 acres of land on certain condition.Florida, be, and he is hereby, authorized to enter, at the minimum price of the public lands, a quantity of land not exceeding one hundred and sixty acres, comprising the improvement on which his late father, Lawrence D. Jennings, resided before his death, on due proof being presented to the register of the proper land-office that he would have been entitled to a preemption but for the removal of the family after the death of the father.
+That the Secretary of the Susan Palmer, grant of bounty land to.Interior be, and he is hereby, authorized to issue unto Susan Palmer, widow of Lieutenant Innis B. Palmer, deceased, a land-warrant certificate for one hundred and sixty acres of land, in consideration of his services during the war of eighteen hundred and twelve, in the same manner as if the said Innis B. Palmer’s name had been enrolled as a lieutenant, and not as a deputy wagon-master.
 
-Thomas D. Jennings to enter 160 acres of land on certain condition.
+Susan Palmer, grant of bounty land to.
 
-Approved, July 27, 1854.
+Approved, February 28, 1855.
