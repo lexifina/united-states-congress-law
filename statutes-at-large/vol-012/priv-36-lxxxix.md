@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to Adelaide Adams, Widow of Commander George Adams, United States Navy.
+for the Relief of Richard Chenery.
 
-June 9, 1860.
+March 2, 1861.
 
-That the Secretary of the Interior be, and he is hereby, authorized and directed to place the name ofPension to Adelaide Adams. Adelaide Adams, widow of the late Commander George Adams, of the United States navy, on the pension roll, at the rate of thirty dollars per month, and to pay her a pension at that rate from the ninth day of June, Anno Domini eighteen hundred and fifty-eight, and continue during her widowhood.
+That the Commissioner of Customs be, and he is hereby, directed to settle the account of RichardPayment to Richard Chenery, assignee of Horace P. Russ. Chenery, assignee of Horace P. Russ, for the construction by the latter of the granite paving on Battery street, in front of the United States custom-house, at San Francisco, and to pay him such sum as may be shown to be legally and equitably due out of any moneys in the treasury not otherwise appropriated: Provided, The said sum shall not exceed three thousand eight hundred and ninety dollars.
 
-Pension to Adelaide Adams.
+Payment to Richard Chenery, assignee of Horace P. Russ.
 
-Approved, June 9, 1860.
+Approved, March 2, 1861.
