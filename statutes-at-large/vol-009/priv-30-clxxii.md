@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Gustavus Dorr.
+for the Relief of William H. Wilson.
 
-Aug. 12, 1848.
+March 3, 1849.
 
-A pension of $20 per month allowed to Gustavus Dorr.
+A pension of $4 per month allowed William H. Wilson.
 
-That the Secretary of War be, and he is hereby, directed to place the name of Gustavus Dorr, late captain in the sixth regiment of United States infantry, on the roll of invalid pensioners, and pay to him the sum of twenty dollars per month, during his natural life, commencing on the eighteenth day of November, eighteen hundred and forty-seven.
+That the Secretary of War be directed to place the name of William H. Wilson, of the State of Virginia, on the roll of invalid pensioners, and pay to him, from the first day of January, eighteen hundred and forty, four dollars per month, during his natural life, out of any money in the treasury not otherwise appropriated.
 
-Approved, August 12, 1848.
+Approved, March 3, 1849.
