@@ -1,11 +1,15 @@
 ## An Act
 
-for the relief of Jervis Cutler.
+for the relief of Thomas Sprigg.
 
-April 18, 1814.
+March 3, 1815.
 
-That the proper accounting officers be, and theyAllowed pay of a captain. are hereby authorized to settle and adjust the account of Jervis Cutler, late a captain in the army of the United States, and to allow him the pay and emolument of a captain, from the third of March until the fifteenth of June, one thousand eight hundred and nine.
+That the proper accounting officers of the navyClaim for destruction of ropewalk, &c. to be settled. department be, and they are hereby authorized and directed to audit and settle the claim of Thomas Sprigg, on account of the destruction of a quantity of hempen yarns, in the ropewalk, in the vicinity of Baltimore, which were destroyed by order of General Foreman, by ascertaining, or causing to be ascertained, the value of the yarns, in such manner and upon such terms as may be just and reasonable.
 
-Allowed pay of a captain.
+Claim for destruction of ropewalk, &c. to be settled.
 
-Approved, April 18, 1814.
+And be it further enacted, That the amount of the said valuation,Appropriation. when ascertained as aforesaid, shall be paid to the said Thomas Sprigg, out of any money in the treasury not otherwise appropriated.
+
+Appropriation.
+
+Approved, March 3, 1815.
