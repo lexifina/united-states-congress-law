@@ -1,11 +1,13 @@
 ## An Act
 
-for the relief of John Proctor.
+for the relief of Sylvester Havens.
 
-Feb. 18, 1832.
+Feb. 5, 1833.
 
-That John Proctor, of the county of Perry, in the state Authorized to surrender land certificate, &c.of Alabama, be, and he is hereby authorized to surrender the certificate issued to him from the Land Office at Cahawba, in said state, for the east half of the north-west quarter section twenty-six, township twenty, range seven, east of the meridian, which was entered by him through mistake; and on filing his relinquishment to all right and title thereto, said John Proctor is authorized to enter in said Land Office at Cahawba, the east half of the north-west quarter section twenty-seven, in township twenty, and range seven; and in payment therefor, shall be credited with the amount of money which was paid for the tract first named.
+That the Secretary of the Treasury pay to Sylvester Havens, out of any money in the treasury not otherwise appropriated, Payment to him. the sum of one hundred and thirty-one dollars and twenty-five cents, together with any amount of interest computed thereon and paid since the twenty-third of October, one thousand eight hundred and twenty-nine; being the date of a note on interest, given by the said Havens to the United States, and on which the accounting officers of the treasury were directed, by a law passed at the late session, to give Act of March 22, 1832, ch. 54. a credit of one hundred and thirty-one dollars and twenty-five cents, as at the date of said note; but which law has been defeated by the payment of the note before said law was passed.
 
-Authorized to surrender land certificate, &c.
+Payment to him.
 
-Approved, February 18, 1832.
+Act of March 22, 1832, ch. 54.
+
+Approved, February 5, 1833.
