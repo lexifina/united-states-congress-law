@@ -1,15 +1,25 @@
 ## An Act
 
-to amend the fret Section of an Act entitled “An Act to provide for the Disposition of useless military Reservations,” approved February twenty-fourth, eighteen hundred and seventy-one.
+to authorize the Construction of eight Steam Vessels of War, and for other Purposes.
 
-April 29, 1872.
+Feb. 10, 1873.
 
-That1871, ch. 68.Vol. xvi. p. 430.Patent to issue to John C. Smith for portion of the military hay reserve of Fort Walla-Walla. the first section of an act entitled “An act to provide for the disposition of useless military reservations,” approved February twenty-fourth, eighteen hundred and seventy-one, be amended by adding thereto the following proviso: “And provided further, That upon payment of the appraised value by John C. Smith, or his heirs, a patent shall be issued to said Smith, or Ids heirs, for so much of the military hay reserve of Fort Walla-Walla, Washington Territory, as is embraced in the north half of section twenty-six, township number eight north, of range number thirty-five east of the Willamette meridian, so soon after such payment as the said Smith shall prove to the satisfaction of the register and the receiver of the proper land-office that he was in the lawful possession of said land under the preemption laws of the58FORTY-SECOND CONGRESS. Sess. II. Ch. 126, 129, 180. 1872. United States at the time said land was taken by the military authorities for a hay reserve as aforesaid.
+Eight steam vessels of war to be constructed and in what manner.
 
-1871, ch. 68.
+That the Secretary of the Navy be authorized to construct eight steam vessels of war with auxiliary sail-power, and of such class or classes as, in his judgment will best subserve the demands of the service, each carrying six or more guns of large caliber; the hulls to be built of iron or wood, as the Secretary may determine: Provided, That the aggregate tonnage of the whole numberTonnage and cost. shall not exceed eight thousand tons, and that the cost of building the same shall not exceed three million two hundred thousand dollars: And provided, That four of said vessels shall be built in whole or in part, inFour vessels to be built in private yards, and by contract, &c. private yards, upon contract with the lowest responsible bidder therefor, upon public competition and proposals, due notice thereof being given by advertisement, upon models, specifications, and drawings furnished by the Navy Department and under its direction and supervision, if, upon full examination and consideration, the same shall be deemed practicable, by the Secretary of the Navy; or the hulls of any portion of said vesselsHulls. may be built upon private contract in the government yards upon like proposals, models, specifications, drawings, and supervision, and upon like examination and consideration, the government in either case furnishing such materials as may be deemed practicable by the Secretary of the Navy.
 
-Vol. xvi. p. 430.
+Tonnage and cost.
 
-Patent to issue to John C. Smith for portion of the military hay reserve of Fort Walla-Walla.
+Four vessels to be built in private yards, and by contract, &c.
 
-Approved, April 29, 1872.
+Hulls.
+
+That neither of said vessels shall be commenced until full andVessels not to be commenced until, &c.Models, &c., not to be changed except, &c.; complete models, specifications, and drawings shall be made for its construction in all its parts. And after such models and drawings are approved by the proper authority, they shall not be changed in any respect when the cost will exceed one hundred dollars, except upon the recommendation of a board of survey composed of not less than five officers of the navy, and approved by the Secretary of the Navy; and if changes are thusif changes are made. made, the actual cost of, and damage caused by, such change shall be estimated by such board of survey; and the terms of the contract shall provide that the contractors shall be bound by the estimate of said board as to the amount of increased or diminished compensation they are to receive, if any, in consequence of any such changes.
+
+Vessels not to be commenced until, &c.
+
+Models, &c., not to be changed except, &c.;
+
+if changes are made.
+
+Approved, February 10, 1873.
