@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Margaret Perry.
+for the relief of Tuffs and Clark.
 
-Jan. 17, 1821.
+Jan. 27, 1835.
 
-That the Secretary of the Department of War be, and he is hereby, directed to issue to Margaret Perry, a land warrantWarrant for bounty land to be issued to her. for the bounty land to which her son, William Valiant, a soldier, who died in the service of the United States, would have been entitled had he lived.
+That the Secretary of the Treasury is hereby Payment for sugars seized by U. S., &c.authorized and directed to pay unto Tuffs and Clark, of New Orleans, out of any money in the treasury not otherwise appropriated, the sum of one thousand and seventy-five dollars and three cents, beinrr the amount of a parcel of sugars seized at New Orleans, and paid into the United States treasury, but afterwards restored by the decision of the United States Supreme Court.
 
-Warrant for bounty land to be issued to her.
+Payment for sugars seized by U. S., &c.
 
-Approved, January 17, 1821.
+Approved, January 27, 1835.
