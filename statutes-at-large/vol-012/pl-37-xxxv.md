@@ -1,19 +1,15 @@
 ## An Act
 
-to increase the Consular Representation of the United States during the present Insurrection.
+to authorize the Secretary of the Treasury to issue Certificates of Indebtedness to Public Creditors.
 
-August 2, 1861.
+March 1, 1862.
 
-1862, ch. 17, § 1. Post, p. 336.
+Certificates of indebtedness to public creditors.
 
-That the President of the UnitedConsuls may be appointed for certain foreign ports.Salary. States may, by and with the advice and consent of the Senate, appoint consuls at any foreign ports where he shall deem it advisable, for the purpose of preventing piracy, with such compensation, not exceeding fifteen hundred dollars per annum, as he shall think proper; to hold their offices, respectively, during the pleasure of the President, and in every ease such compensation to cease with the restoration of internal peace within the United States. And the President may, during the present insurrection,Pay of certain consuls may be increased. increase the compensation of any consuls in foreign ports, if he shall deem it necessary, so as not, however, to exceed the sum of fifteen hundred dollars in any case. But this power shall cease with the re-establishment ofPower, when to cease. internal peace as aforesaid.
+That the Secretary of the Treasury he, and he is hereby authorized, to cause to be issued to any public creditor who may he desirous to receive the same, upon requisition Post, p. 370.of the Head of the proper Department in satisfaction of audited and settled demands against the United States, certificates for the whole amount due or parts thereof not less than one thousand dollars, signed by the Denominations; when payable; rate of interest.Treasurer of the United States, and countersigned as may be directed by the Secretary of the Treasury; which certificate shall be payable in oneTHIRTY-SEVENTH CONGRESS. Sess. II. Ch. 35, 36, 37. 1862.353 year from date or earlier, at the option of the Government, and shall bear interest at the rate of six per centum per annum.
 
-Consuls may be appointed for certain foreign ports.
+Post, p. 370.
 
-Salary.
+Denominations; when payable; rate of interest.
 
-Pay of certain consuls may be increased.
-
-Power, when to cease.
-
-Approved, August 2, 1861.
+Approved, March 1, 1862.
