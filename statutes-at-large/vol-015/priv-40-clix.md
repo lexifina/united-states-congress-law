@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to Harriet W. Pond.
+granting a Pension to Madge K. Guthrie and Robert B. Guthrie.
 
-July 13, 1868.
+March 3, 1869.
 
-That the Secretary of the InteriorPension to Harriet W.Pond. is hereby authorized and directed to place on the pension rolls the name of Harriet W. Pond, wife of —— Pond, formerly Harriet W. Stinson, and to allow and pay to her as in her own right, and not subject to the claim or control of her said husband, a pension at the rate of seventeen dollars per month, to commence on the twenty-first day of August, in the year eighteen hundred and sixty-four, and to continue during her natural life.
+That the Secretary of the InteriorPension to Madge K. Guthrie and Robert B. Guthrie. be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the names of Madge K. Guthrie and Robert B. Guthrie, children of Presley N. Guthrie, late a captain in the United States army, and pay them, or their authorized guardian or guardians, a pension of twenty dollars per month, commencing May second, eighteen hundred and sixty-seven, and continuing until November eleven, eighteen hundred and sixty-eight, and afterwards to the said Robert, or his guardian or guardians, until October twenty-three, eighteen hundred and seventy-one, when he will attain the age of sixteen years.
 
-Pension to Harriet W.Pond.
+Pension to Madge K. Guthrie and Robert B. Guthrie.
 
-Approved, July 13, 1868.
+Approved, March 3, 1869.
