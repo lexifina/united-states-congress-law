@@ -1,11 +1,11 @@
 ## An Act
 
-for the benefit of Alfred Moore and Sterling Orgain, assignees of Morris Linsey.
+for the relief of Thomas L. Ogden and others.
 
-May 5, 1824.
+March 3, 1825.
 
-That the proper accounting officers of the treasuryPayment to them as assignees for blacksmith work during the Seminole war. department be directed to adjust and settle the account of Alfred Moore and Sterling Orgain, assignees of Morris Linsey, and allow to them the sum of one hundred and twenty dollars; being the amount of the account of Morris Linsey, for work and labor done by him as a blacksmith in furnishing horse-shoes for the mounted volunteers of Tennessee, employed in the Seminole war; and which account was assigned to said Moore and Orgain for valuable consideration.
+That there be paid to Thomas L. Ogden, and others, proprietors of grounds contiguous to the village of Sackett’sPayment to them for wood consumed by the U. States’ army in the late war. Harbor, for wood consumed by the army of the United States, during the late war, the sum of three thousand seven hundred and ten dollars, being in full of the claim made by the said Ogden, on behalf of himself and others, for property taken for public use, as aforesaid, out of any moneys in the treasury not otherwise appropriated.
 
-Payment to them as assignees for blacksmith work during the Seminole war.
+Payment to them for wood consumed by the U. States’ army in the late war.
 
-Approved, May 5, 1824.
+Approved, March 3, 1825.
