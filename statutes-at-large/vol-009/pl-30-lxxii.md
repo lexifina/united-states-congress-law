@@ -1,13 +1,15 @@
 ## An Act
 
-to amend the Act entitled “An Act for the Regulation of Seamen on board the public and private Vessels of the United States,” passed the third of March, eighteen hundred and thirteen.
+to extend the Provisions of an act Approved the third of March, eighteen hundred and forty-seven, for carrying into Effect the existing compacts with the States of Alabama and Mississippi, with Regard to the five per cent. Fund and School Reservations.
 
-June 26, 1848.
+Feb. 26, 1849.
 
-1813, ch. 42.
+1847, ch. 64.
 
-That the last clause Repeal of clause requiring a continued residence of five years in the United States previous to naturalization.of the twelfth section of the act hereby amended, consisting of the following words, to wit, “without being at any time during the said five years out of the territory of the United States,” be, and the same is hereby, repealed.
+That the provisions THIRTIETH CONGRESS. Sess. II. Ch. 77, 78, 79. 1849. 349of “An Act to amend an act entitled ‘An Act to carry into effect, in Three years allowed to State of Alabama to make selection of lands authorized by previous acts. 1847, ch. 64.the States of Alabama and Mississippi, the existing compacts with those States with regard to the five per cent, fund and the school reservations,’ approved March third, eighteen hundred and forty-seven,” be, and the same are hereby extended, so as to enable the State of Alabama to have three years from the passage of this act in which to make the selections of land authorized by the preceding acts to which this is an amendment.
 
-Repeal of clause requiring a continued residence of five years in the United States previous to naturalization.
+Three years allowed to State of Alabama to make selection of lands authorized by previous acts.
 
-Approved, June 26, 1848.
+1847, ch. 64.
+
+Approved, February 26, 1849.
