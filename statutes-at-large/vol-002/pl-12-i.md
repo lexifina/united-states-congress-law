@@ -1,13 +1,15 @@
-## An Act
+## Resolution
 
-to authorize the transportation of certain documents free of postage.
+relative to the brilliant achievements of Captains Hull, Decatur, Jones, and Lieutenant Elliott.
 
-Nov. 12, 1812.
+Jan. 29, 1813.
 
-[Obsolete.]
+Resolved by the Senate and House of Representatives of the United States of America in Congress assembled,
 
-The message of the President and documents to be transmitted free of postage.
+Brilliant achievements of Captains Hull, Decatur, Jones, and Lieutenant Elliott.
 
-That the members of Congress, the secretary of the Senate, and clerk of the House of Representatives be, and they are hereby respectively authorized to transmit, free of postage, the message of the President of the United States, of the fourth of November, one thousand eight hundred and twelve, and the documents accompanying the same, printed by order of the Senate, and by order of the House of Representatives, to any post-office within the United States and territories thereof, to which they may direct, any law to the contrary notwithstanding.
+That the President of the United States be, and he is hereby requested to present to Captain Hull of the frigate Constitution, Captain Decatur of the frigate United States, and Captain Jones of the sloop of war Wasp, each a gold medal, with suitable emblems and devices; and a silver inedal, with like emblems and devices, to each commissioned officer of the aforesaid vessels, in testimony of the high sense entertained by Congress of the gallantry, good conduct, and services of the captains, officers, and crews of the aforesaid vessels in their respective conflicts with the British frigates the Guerriere and the Macedonian, and sloop of war Frolic: and the President is also requested to present a silver medal, with like emblems and devices, to the nearest male relative of Lieutenant Bush, and one to the nearest male relative of Lieutenant Funk, in testimony of the gallantry and merit of those deceased officers, in whom their country has sustained a loss much to be regretted.
 
-Approved, November 12, 1812.
+And be it further resolved, That the President of the United States be, and he hereby is requested to present to Lieutenant Elliott of the navy of the United States, an elegant sword, with suitable emblems and devices, in testimony of the just sense entertained by Congress of his gallantry and good conduct in boarding and capturing the British brigs Detroit and Caledonia, while anchored under the protection of Fort Erie.
+
+Approved, January 29, 1813.
