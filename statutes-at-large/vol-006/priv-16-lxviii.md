@@ -1,13 +1,11 @@
 ## An Act
 
-for the relief of Elkanah Finney, and others.
+for the relief [of] Benjamin Holland.
 
-May 7, 1820.
+March 3, 1835.
 
-That the collector for the district of Plymouth, To be paid the amount of allowance under act of 29th July 1813, as if the vessel had returned to port.in the state of Massachusetts, be, and he is hereby, directed to pay to Elkanah Finney and others, owners of a fishing vessel called the Juno, of forty-five seventy-three ninety-fifths tons, and the legal representatives of the persons composing the late crew of said vessel, the amount of the allowance to which said vessel would have been entitled had she returned into port, after completing the term required bylaw; to be distributed in the manner prescribed in the fifth section of the act, entitledAct of July 29, 1813, ch. 35. “An act laying a duty on imported salt, granting a bounty on pickled fish exported, and allowances to certain vessels employed in the SIXTEENTH CONGRESS. Sess. I. Ch. 69, 70, 71, 72, 73. 1820. 245 fisheries,” passed on the twenty-ninth of July, one thousand eight hundred and thirteen.
+To be placed on pension roll. That the Secretary of War be, and he is hereby, directed to place the name of Benjamin Holland on the invalid pension roll of the United States, at the rate of eight dollars per month, to commence on the first of January, eighteen hundred and thirty-five, and to continue during his natural life.
 
-To be paid the amount of allowance under act of 29th July 1813, as if the vessel had returned to port.
+To be placed on pension roll.
 
-Act of July 29, 1813, ch. 35.
-
-Approved, May 7, 1820.
+Approved, March 3, 1835.
