@@ -1,11 +1,11 @@
 ## An Act
 
-to place the Name of Josephine K. Bugher on the Pension Rolls.
+granting a Pension to Sarah A. Wilcox.
 
-June 25, 1868.
+March 1, 1869.
 
-That the Secretary of the InteriorPension to Josephine K. Bugher. be authorized and directed to place the name of Josephine K. Bugher, of Missouri, on the pension rolls, at the rate of twenty dollars per month, commencing on the first day of August, eighteen hundred and sixty-one, as the widow of Captain William J. Bugher, subject to the limitations and provisions of the pension laws.
+Pension to Sarah A. Wilcox.
 
-Pension to Josephine K. Bugher.
+That the Secretary of the Interior be, and he is hereby, authorized and directed to place on the pension roll the name of Sarah A. Wilcox, late a nurse in the United States hospitals, now a resident of Cincinnati, Ohio, and pay her a pension at the rate of eight dollars per month during her disability, commencing July first, eighteen hundred and sixty-five.
 
-Approved, June 25, 1868.
+Approved, March 1, 1869.
