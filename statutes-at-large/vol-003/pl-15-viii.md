@@ -1,15 +1,17 @@
-## An Act
+## Resolution
 
-making further provision for repairing the public buildings.
+directing the publication and distribution of the journal and proceedings of the convention which formed the present constitution of the United States.
 
-Jan. 27, 1818.
+March 27, 1818.
 
-[Obsolete.]
+Resolved by the Senate and House of Representatives of the United States of America, in Congress assembled,
 
-That for the purpose of re pairing Act of March 3, 1817, ch. 91. 200,000 dollars appropriated, to be applied by the commissioner of public buildings under the direction of the President of the United States.the public buildings, a sum, not exceeding two hundred thousand dollars, be, and the same is hereby, appropriated, to be paid out of any moneys in the treasury not otherwise appropriated, and to be applied by the commissioner, under the direction of the President of the United States.
+That the journal of the convention Journal, &c. of the convention which formed the constitution of the United States, to be published under the direction of the President. Secret journals of acts and proceedings, and foreign correspondence, of Congress, prior to the peace of 1783, to be also published. Distribution.which formed the present constitution of the United States, now remaining in the office of the Secretary of State, and all acts and proceedings of that convention, which are in the possession of the government of the United States, be published under the direction of the President of the United States, together with the secret journals of the acts and proceedings, and the foreign correspondence of the Congress of the United States, from the first meeting thereof down to the date of the ratification of the definitive treaty of peace between Great Britain and the United States, in the year seventeen hundred and eighty-three, except such parts of the said foreign correspondence as the President of the United States may deem it improper at this time to publish. And that one thousand copies thereof be printed, of which one copy shall be furnished to each member of the present Congress, and the residue shall remain subject to the future disposition of Congress.
 
-Act of March 3, 1817, ch. 91.
+Journal, &c. of the convention which formed the constitution of the United States, to be published under the direction of the President.
 
-200,000 dollars appropriated, to be applied by the commissioner of public buildings under the direction of the President of the United States.
+Secret journals of acts and proceedings, and foreign correspondence, of Congress, prior to the peace of 1783, to be also published.
 
-Approved, January 27, 1818.
+Distribution.
+
+Approved, March 27, 1818.
