@@ -1,11 +1,15 @@
 ## An Act
 
-for the relief of Joseph Anderson.
+directing the discharge of John Ricaud from imprisonment.
 
-Jan. 22, 1816.
+Jan. 22, 1817.
 
-That the sum of three hundred and twenty-two Payment to be placed to his credit, and patent to issue.dollars and sixty-eight cents, paid by Joseph Anderson, on the fifth day of November, one thousand eight hundred and five, on account of the purchase money of the north-west quarter of section of land number eleven, in township seven, and range four, in the Steubenville district, shall, by the register and receiver of public moneys of the land office 156 FOURTEENTH CONGRESS. Sess. I. Ch. 8, 11, 12, 13, 15. 1816. 157 for the district aforesaid, be placed to the credit of the said Joseph Anderson, and be considered as the fourth instalment of the purchase money due for said quarter section; and that the said Joseph Anderson, his heirs or assigns, shall be entitled to a patent for the same.
+That John Ricaud, late paymaster of the thirty-sixthTo be discharged from imprisonment. regiment of infantry, now, and for some time past, confined in the jail of Baltimore, upon a judgment at the suit of the United States, which he is wholly unable to pay, be discharged and remain free from imprisonment and arrest, on account of the said judgment: Provided always,Proviso. That the said John Ricaud shall, before he be discharged as aforesaid, secure, to the satisfaction of the district attorney of the proper district, all and any property or credits he may now have, or be entitled to, for the payment of said judgment, and all property he hereafter may have or acquire shall be and remain liable for the payment of the said judgment, costs, and charges, in the same manner as if this act Proviso.had not been passed: And provided, further, That nothing in this act contained shall be construed to impair the right of the United States to any estate which the said John Ricaud has assigned or conveyed to any person or persons whatever; nor shall affect the liability of any person who may have been bound with the said John Ricaud for the payment of any sum of money to the United States.
 
-Payment to be placed to his credit, and patent to issue.
+To be discharged from imprisonment.
 
-Approved, January 22, 1816.
+Proviso.
+
+Proviso.
+
+Approved, January 22, 1817.
