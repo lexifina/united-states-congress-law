@@ -1,25 +1,43 @@
 ## An Act
 
-to provide for the Defence of certain Ports and Harbors in the United States.
+to regulate the pay of the non-commissioned officers, musicians and privates of the Militia of the United States, when called into actual service, and for other purposes.
 
-March 20, 1794.
+Jan. 2, 1795.
 
 [Obsolete.]
 
-Be it enacted by the Senate and House of RepresentativesCertain ports and harbors to be fortified. of the United States of America in Congress assembled, That the following ports and harbors be fortified under the direction of the President THIRD CONGRESS. Sess. I. Ch. 10. 1794.346of the United States, and at such time or times, as he may judge necessary, to wit: Portland in the district of Maine; Portsmouth in the state of New Hampshire; Gloucester, Salem, Marblehead and Boston, in the Act of May 9, 1794, authorizes the fortification of the city of Annapolis.state of Massachusetts; Newport in the state of Rhode Island; New London in the state of Connecticut; New York; Philadelphia; Wilmington in the state of Delaware; Baltimore in the state of Maryland; Norfolk and Alexandria in the state of Virginia; Cape Fear river and Ocracock inlet in the state of North Carolina; Charleston and Georgetown in the state of South Carolina; and Savannah and Saint Mary’s in the state of Georgia.
+Monthly pay of non-commissioned officers, &c.
 
-Certain ports and harbors to be fortified.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That from and after the passing of this act, the allowance of bounty, clothing and pay to the non-commissioned officers, musicians and privates of the infantry, artillery and cavalry of the militia of the United States, when called into actual service, shall be at the rate per month, as follows:—Each serjeant-major and quartermaster-serjeant, nine dollars; each drum and fife-major, eight dollars and thirty-three cents; each serjeant, eight dollars; each corporal, drummer, fifer and trumpeter, seven dollars and thirty-three cents; each farrier, saddler and artificer (included as a private) eight dollars; each gunner, bombardier and private, six dollars and sixty-six cents.
 
-Act of May 9, 1794, authorizes the fortification of the city of Annapolis.
+Certain allowance to the cavalry.
 
-President of U.S. may employ, as garrisons, troops on military establishment.
+And be it further enacted, That in addition to the monthly pay, there shall be allowed to each officer, non-commissioned officer, musician and private of the cavalry, for the use of his horse, arms and accoutrements, and for the risk thereof, except of horses killed in action, forty cents per day; and to each non-commissioned officer, musician and private, twenty-five cents per day, in lieu of rations and forage, when they shall provide the same.
 
-And be it further enacted, That it shall be lawful for the President of the United States to employ, as garrisons in the said fortifications, or any of them, such of the troops on the military establishment of the United States, as he may judge necessary; and to cause to be provided one hundred cannon, of a caliber each to carry a ball of Cause cannon to be purchased.thirty-two pounds weight, and one hundred other cannon, of a caliber each to carry a ball of twenty-four pounds weight, together with the carriages and implements necessary for the same, and carriages with the necessary implements for one hundred and fifty other cannon, with two hundred and fifty tons of cannon-shot.
+Pay, when to commence.
 
-Cause cannon to be purchased.
+And be it further enacted, That whenever the militia shall be called into the actual service of the United States, their pay shall be deemed to commence from the day of their appearing at the places of battalion, regimental or brigade rendezvous; allowing to each non-comissioned officer, musician and private soldier, a day’s pay and rations, Allowance for travelling.for every fifteen miles from his home to such place of rendezvous, and the same allowance for travelling home from the place of discharge.
 
-And receive cessions of certain lands.
+Allowance for travelling.
 
-And be it further enacted, That it shall be lawful for the President of the United States to receive from any state (in behalf of the United States) a cession of the lands, on which any of the fortifications aforesaid, with the necessary buildings, may be erected, or intended to be erected; or where such cessions shall not be made, to purchase such lands, on behalf of the United States: Provided, that no purchase shall be made, where such lands are the property of a state.
+Additional pay to the militia called forth in the expedition to Fort Pitt.
 
-Approved, March 20, 1794.
+And be it further enacted, That in addition to the pay heretofore authorized by law, there shall be allowed and paid to the non-commissioned officers, musicians and privates of the militia lately called forth into the actual service of the United States, on an expedition to Fort Pitt, such sums as shall, with the pay heretofore by law established, be equal to the allowances respectively provided in the first and second sections of this act. Provided nevertheless, That the compensations made by any state, to the militia called forth from such state, shall be deemed to be included in the additional allowance authorized by this States to be reimbursed a certain sum.act; and such state shall be entitled to receive from the treasury of the United States, such sums as they shall have paid, or allowed to the non-commissioned officers, musicians and privates, over and above the pay heretofore allowed by law, and not exceeding the additional allowance granted by this act.
+
+States to be reimbursed a certain sum.
+
+And be it further enacted, That for the completing and better THIRD CONGRESS. Sess. II. Ch. 10, 11. 1795.409supporting the military establishment of the United States, as providedAdditional pay of enlisted troops. by the act, intituled “An act making further and more effectual provision for the protection of the frontiers of the United States,” there1792, ch. 9. shall be allowed and paid, from and after the first day of January, one thousand seven hundred and ninety-five, to each non-commissioned officer, musician and private now in service, or hereafter to be enlisted, the additional pay of one dollar per month, during the terms of their respective enlistments; and to each soldier now in the service of the United States, or discharged therefrom, subsequent to the third day of MarchAdditional bounty on re-enlistment. last, who shall re-enlist after the first day of January next, an additional bounty of eight dollars, making the entire bounty sixteen dollars; and to each person not now in the army of the United States, or discharged, as above, who shall enlist after the said first day of January next, an additional bounty of six dollars, making the entire bounty fourteen dollars : but the payment of four dollars of each additional bounty herebyPart of the additional bounty to be deferred. granted, shall be deferred until the soldier enlisting shall join the regiment or corps, in which he is to serve.
+
+Additional pay of enlisted troops.
+
+1792, ch. 9.
+
+Additional bounty on re-enlistment.
+
+Part of the additional bounty to be deferred.
+
+And be it further enacted, That to those in the militaryIncrease of rations to those employed in the military service of the U. States on the western frontiers. service of the United States, who are, or shall be employed on the western frontiers, there shall be allowed, during the time of their being so employed, two ounces of flour or bread, and two ounces of beef or pork, in addition to each of their rations, and half a pint of salt, in addition to every hundred of their rations.
+
+Increase of rations to those employed in the military service of the U. States on the western frontiers.
+
+Approved, January 2, 1795.
