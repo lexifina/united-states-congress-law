@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Oliver C. Harris.
+for the Relief of Robert Ramsay.
 
-Aug. 11, 1848.
+March 3, 1849.
 
-Letters patent granted to Oliver C. Harris for improvement in paint mills, extended for seven years.
+Robert Ramsay to be paid a pension of $8 per month, in lieu of the pension now allowed him.
 
-That letters patent granted to Oliver C. Harris on the fifteenth day of March, eighteen hundred and thirty-two, for his improvement in paint mills, or manner of grinding paints, indigo, &c., &c., be, and the same are hereby, extended for the term of seven years from and after the passage of this act; and the Commissioner of Patents is hereby directed to renew and extend said patent by making certificate thereon, or upon a certified copy thereof, of such extension; and the Commissioner is hereby directed to cause the same to be entered on record in the Patent Office, and the said patent so extended shall have the same effect in law as if originally granted for twenty-one years, in the form herein provided.
+That the Secretary of the Navy be, and he is hereby, required to pay to Robert Ramsay, whose name is now on the roll of navy pensioners, the sum of eight dollars per month, from the first day of January, anno Domini eighteen hundred and forty-eight, instead of the sum which the said Ramsay has heretofore received, and that the same be continued during his natural life.
 
-Approved, August 11, 1848.
+Approved, March 3, 1849.
