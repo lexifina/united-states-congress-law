@@ -1,13 +1,17 @@
 ## An Act
 
-for the relief of Robert Brotherton.
+for the relief of Colonel William Duane.
 
-May 19, 1824.
+March 3, 1825.
 
-That Robert Brotherton, of the county of Erie, To be released from the payment of a judgment.in the state of Pennsylvania, be, and he is hereby, released from the payment of a judgment obtained against him in the District Court of the United States for the Western District of Pennsylvania, held at Pittsburg, as one of the sureties of John Crabb, formerly collector of the direct tax and internal duties of the United States, in the year one thousand seven hundred and ninety-eight, at Pittsburg aforesaid; and from all claims and demands arising, or that may arise, to the United Proviso.States, on account of his being surety as aforesaid: Provided, That nothing herein shall release or discharge the said John Crabb from his liability to the United States.
+That the proper accounting officers of the treasury department be, and they are hereby, authorized and directed toAccount to be settled, and allowance to him. settle the claim of Colonel William Duane, and allow him at the rate of three dollars and fifty cents [per copy] for one thousand copies of the System of Infantry Discipline, prepared by him, under assurances given by the Secretary of War, deducting therefrom the price for which said copies were sold at auction by said Duane: Provided, nevertheless,Proviso. That, before the payment of any balance found due to the said Colonel William Duane, the amount or balance of any judgment or judgments obtained against him, by the United States, shall be deducted therefrom.
 
-To be released from the payment of a judgment.
+Account to be settled, and allowance to him.
 
 Proviso.
 
-Approved, May 19, 1824.
+And be it further enacted, That the balance, if any is foundAppropriation. in favor of Colonel William Duane, shall be paid out of any money in the treasury not otherwise appropriated.
+
+Appropriation.
+
+Approved, March 3, 1825.
