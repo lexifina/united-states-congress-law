@@ -1,15 +1,11 @@
 ## An Act
 
-for the Relief of the Legal Representatives of Betsey Nash.
+for the Relief of Caroline McGee, of Greene County, Tennessee, Widow of Lemuel McGee, deceased.
 
-May 22, 1866.
+Feb. 25, 1867.
 
-Payment to representatives of Betsey Nash.
+Pension to Caroline McGee.
 
-1867, ch. 158.
+That the Secretary of the Interior be, and he is hereby, authorized to place the name of Mrs. Caroline McGee, of the county of Greene, and State of Tennessee, on the pension roll, at the rate of eight dollars per month, to commence on the twenty-seventh day of November, eighteen hundred and sixty-four, and to continue during her widowhood, upon satisfactory proof that she was and is the widow of Lemuel McGee, late of Tennessee, who died while imprisoned at Belle Island, or Richmond, Virginia, during the late rebellion.
 
-Vol. xi. p. 610.
-
-That the provisions of the act of Congress approved March three, eighteen hundred and fifty-seven, for the relief of Betsy Nash, are hereby extended to her legal representatives, and the amount appropriated by said act is hereby directed to be paid to them: Provided, That the sura paid by virtue of this act shall not exceed the amount due said Betsey Nash at the time of her death.
-
-Approved, May 22, 1866.
+Approved, February 25, 1867.
