@@ -1,11 +1,17 @@
 ## An Act
 
-for the Relief of the Society for the Reformation of Juvenile Delinquents in the City of New York.
+to grant the Right of Way to the Mobile and Ohio Railroad Company.
 
-July 25, 1848.
+March 3, 1849.
 
-Release of a judgment rendered against said society in favor of the United States.
+Right of way through the lands of the U. S. granted to the Mobile and Ohio Railroad Company.
 
-That the judgment rendered in the District Court of the United States for the southern district of New York, in the case of the United States against the managers of the Society for the Reformation of Juvenile Delinquents, so far as the same remains unpaid, be, and the same is hereby, forever728THIRTIETH CONGRESS. Sess. I. Ch. 123, 124, 125, 126. 1848. released and discharged; and that the proper law officer of the United States in said court cause satisfaction thereof to be entered of record.
+That the right of way is hereby granted to the Mobile and Ohio Railroad Company for the railroad contemplated by said company to be constructed from Mobile to its northern terminus on the Ohio or Mississippi Rivers, at or near the mouth of of the Ohio, and the said company is hereby authorized to locate said road through any of the public lands of the United States which may lie on the route which may be selected for the location of said road; and the said company is hereby authorized to survey and mark through the said public lands the track of said road one hundred feet in width, and, furthermore, an additional quantity of twenty-five feet in width on each side of said road along the same, which land shall be reserved from sale, and the title whereof shall be vested in the State wherein such land shall lie, for the use of said railroad company forever, and for no other use whatever.
 
-Approved, July 25, 1848.
+Said company may take from the public lands such materials as are necessary.And be it further enacted, That the said Mobile and Ohio Railroad Company shall have the privilege, and the same is hereby granted to them, to cut and use all such timber, and to use all earth, stone, sand, gravel, mineral, and other materials on the public lands of the United States, which may be necessary for the construction or repair of said road, and to build bridges, or construct buddings, truss work, or other erections, such as the same may require, and use such water as may be wanted, and cross such streams as shall be necessary Proviso, as to transportation of mails of the U.S.for the completion and use of said road: Provided, That the said railroad company, when the said railroad shall be completed, shall carry the mails of the United States on such terms as the Postmaster-General shall be able to contract, for similar services, with other railroad companies.
+
+Said company may take from the public lands such materials as are necessary.
+
+Proviso, as to transportation of mails of the U.S.
+
+Approved, March 3, 1849.
