@@ -1,11 +1,13 @@
 ## An Act
 
-for the Relief of Thomas Dennis.
+to amend an Act entitled “An Act for the Relief of Frederic Durrive,” approved August fourteen, eighteen hundred and forty-eight.
 
-March 29, 1850.
+Feb. 14, 1851.
 
-A pension of $30 per month granted to Thomas Dennis.
+1848, ch. 195.
 
-That there be, and hereby is, granted to Thomas Dennis, of the city of Philadelphia, in the Slate of Pennsylvania, who, whilst engaged in the discharge of his duty as a seaman, on board of the United States ship Princeton, on the fifth day of September, eighteen hundred and forty-seven, when at Gibraltar, and while in the act of firing a salute, had both his arms blown off, in lieu of any pension or allowance to which he may now be entitled by law, a pension of thirty dollars per month, to commence on the first day of August, eighteen hundred and forty-nine, and to continue during his natural life, to be paid out of the navy pension fund.
+Proviso in former act repealed.
 
-Approved, March 29, 1850.
+That the proviso contained in the first section of the above-entitled act be, and the same is hereby, repealed.(a)(a) The proviso thus repealed made it a condition to the confirmation of a purchase of a school lot, and the issuing of a patent therefor, that “the said Durrive shall first procure and file with the register of the district the assent in writing of the commissioners of schools, and a majority of the voters in the township in which said land is situated, to such confirmation.”
+
+Approved, February 14, 1851.
