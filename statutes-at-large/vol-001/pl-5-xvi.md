@@ -1,19 +1,19 @@
 ## An Act
 
-authorizing a Loan of Money.
+for the erection of a Lighthouse, and placing Buoys at the several places therein mentioned.
 
-July 8, 1797.
+March 14, 1798.
 
-[Obsolete.]
+Lighthouse to be erected on Eaton’s Neck.
 
-New loan of $800,000.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That as soon as the jurisdiction of so much of the head land of Eaton’s Neck on Nassau Island, in the state of New York, as the President of the United States shall deem sufficient and most convenient for the purpose of erecting a lighthouse, and its appurtenances, shall have been ceded to the United States, it shall be the duty of the Secretary of the Treasury, to provide, by contract, which shall be approved by the President of the United States, for building a lighthouse thereon, and furnishing the same with all necessary supplies; and also to agree for the salaries or wages of the person or persons who may be appointed by the President for the superintendence and care of building the said lighthouse: and the President is hereby authorized to make the said appointments.
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That the President of the United States be, and he is hereby empowered to borrow on the credit of the United States, a sum not exceeding eight hundred thousand dollars, at an interest not exceeding six per centum per annum, reimburseable at the pleasure of the United States, or at such period as may be stipulated by contract not exceeding five years from the time of obtaining the loan, to be applied to such public purposes as are or may How to be paid.be authorized by law, and to be repaid out of the revenues accruing to the end of the present year and such further revenues as have been, or may be provided during the present session of Congress; and it shall be lawful for the Bank of the United States to lend the said sum.
+Buoys to be placed near Sandy Hook, Goat Island and Nantucket.
 
-How to be paid.
+And be it further enacted, That the Secretary of the Treasury be authorized and directed to cause to be placed, six buoys on the shoals called the east and west banks, and the middle ground, near Sandy Hook off the harbor of New York, and two buoys on the north and south points of Goat Island, near the entrance of the harbor of Newport, in the state of Rhode Island: and also, to cause to be placed such number of buoys as may be necessary for the security of the navigation in and near the harbor of Nantucket, in the state of Massachusetts.
 
-In case of deficiency faith of the United States pledged to make provision for it.
+Appropriation therefor.
 
-And be it further enacted, That in case the existing revenues of the United States, together with such further revenues as have been, or may be provided, during the present session, shall be insufficient to discharge and reimburse the said loan, the faith of the United States is hereby pledged to make such further provision therefor, as may be necessary.
+And be it further enacted, That there be appropriated and paid, out of the monies arising from the duties on imports and tonnage, a sum not exceeding thirteen thousand two hundred and fifty dollars, for the purposes aforesaid.
 
-Approved, July 8, 1797.
+Approved, March 14, 1798.
