@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Solomon Prevost.
+for the relief of Nathan Branson.
 
-May 7, 1822.
+March 3, 1823.
 
-That there be paid to Solomon Prevost, out of any money in the treasury not otherwise appropriated, the sum of oneRemuneration for losses during the invasion of Louisiana. thousand nine hundred and sixty-six dollars, in full for losses sustained by him during the invasion of Louisiana by the British troops, in the years one thousand eight hundred and fourteen and one thousand eight hundred and fifteen.
+That there be paid to Nathan Branson, out of669 dollars and 3 cents restored to him. any money in the treasury not otherwise appropriated, the sum of six hundred and sixty-nine dollars and three cents, being the amount recovered from him in the District Court for the district of Alabama, on two bonds given by him for duties on goods, on which duty had already been paid, according to law, on their original importation into the United States.
 
-Remuneration for losses during the invasion of Louisiana.
+669 dollars and 3 cents restored to him.
 
-Approved, May 7, 1822.
+Approved, March 3, 1823.
