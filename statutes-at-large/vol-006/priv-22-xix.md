@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of James Lucius Sawyer.
+for the relief of Andrew Moore.
 
-Feb. 18, 1832.
+Feb. 5, 1833.
 
-That the Secretary of the Treasury pay, out of Payment for services as Judge Advocate, &c.any money in the treasury not otherwise appropriated, to James Lucius Sawyer, thirty dollars for his services as Recorder or Judge Advocate on the trial of Doctor Pendergrast, before a court-martial ordered by General Wilkinson, during the late war.
+That the Third Auditor of the Treasury adjust the claim of Andrew Moore, a mounted gunman of the Tennessee Payment for a horse lost. volunteers, for a horse of the value of seventy dollars, lost in the military service of the United States, on the eighth of November, one thousand eight hundred and fourteen, near Fort Montgomery, for the want of forage, on such principles as similar claims have been settled by him; and the amount so found due to him, the Secretary of the Treasury is directed to pay, out of any money not otherwise appropriated.
 
-Payment for services as Judge Advocate, &c.
+Payment for a horse lost.
 
-Approved, February 18, 1832.
+Approved, February 5, 1833.
