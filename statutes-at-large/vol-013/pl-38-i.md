@@ -1,17 +1,17 @@
 ## An Act
 
-declaring the Assent of Congress to an Act of the Legislature of the State, of Illinois, therein named.
+in Addition to the “Act respecting Quarantines and Health Laws,” approved February twenty-fifth, one thousand seven hundred and ninety-nine, and for the better Execution of the third Section thereof.
 
-Jan. 16, 1864.
+Dec. 15, 1864.
 
-1865, ch. 41.
+1799, ch. 12.
 
-Post, p. 431.
+Vol. i. p. 619.
 
-That the consent of congressThe city of Chicago may erect piers in the navigable waters of Luke Michigan, to protect aqueduct-pipes. is hereby given to the operation of the eleventh section, chapter fifteen, of the act. of the general assembly of the State of Illinois, approved February thirteenth, eighteen hundred and sixty-three, entitled “An act to reduce the charter of the city of Chicago, and the several acts amendatory thereof, into one act, and to revise the same,”—which section is as follows: “Said city shall have the power to extend aqueducts or inlet-pipes into Lake Michigan, so far as may be deemed necessary to insure a supply of pure water, and to erect a pier or piers in the navigable waters of said lake, for the making, preserving, and working of said pipes or aqueducts: Provided, That such piers shall be furnished with a beacon-light,Tiers to be lighted. which shall be lighted at all such seasons and hours as the light on the pier at the entrance of Chicago river.”
+That the Warehouses to be erected in New York for storage of imports in vessels subject to quarantine.Secretary of the Treasury be, and he is hereby, authorized to purchase or erect suitable warehouses and other conveniences for the storage of goods and merchandise imported in any vessel subject to quarantine or other restraint, pursuant to the health laws of the State of New York, at such convenient place or places within or near the port of New York as the safety of the public revenue and the observance of such health laws may require; and the sum of twenty thousand dollars is hereby appropriated, out of any money Appropriation.in the treasury not otherwise appropriated, to defray the expense thereof.
 
-The city of Chicago may erect piers in the navigable waters of Luke Michigan, to protect aqueduct-pipes.
+Warehouses to be erected in New York for storage of imports in vessels subject to quarantine.
 
-Tiers to be lighted.
+Appropriation.
 
-Approved, January 16, 1864.
+Approved, December 15, 1864.
