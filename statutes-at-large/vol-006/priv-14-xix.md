@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Jonathan Rogers, junior, of Waterford, in the State of Connecticut.
+granting a pension to Commodore Richard Taylor.
 
-Feb. 22, 1816.
+March 1, 1817.
 
-That the Secretary of the Treasury be, and he is To be released from imprisonment.hereby authorized and required to discharge from his imprisonment Jonathan Rogers, junior, of Waterford, Connecticut, now confined in prison at New Haven, in said state, for a debt due from him to the United States, on judgment obtained in their favor against him, before the district court for said district of Connecticut: Provided, however, That nothing contained in this act shall exonerate any property which the said Jonathan Rogers, junior, now has or hereafter may acquire from the judgment and execution obtained against him, by the United States, as aforesaid.
+That, from and after the third day of September, one thousand eight hundred and sixteen, a pension of three hundredA pension granted. dollars per annum be allowed to Commodore Richard Taylor, in consequence of a total disability arising from a wound received in a conflict with the enemy in the revolutionary war, while in the command of a 186 FOURTEENTH CONGRESS. Sess. II. Ch. 20, 26, 27, 28. 1817. flotilla in the waters of the Chesapeake, under a commission of captain in the navy from the state of Virginia; to be paid to him, the said Taylor, half yearly, out of any moneys in the treasury not otherwise appropriated by law.
 
-To be released from imprisonment.
+A pension granted.
 
-Approved, February 22, 1816.
+Approved, March 1, 1817.
