@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Cathron and Maguire, Bankers and Brokers, of the City of Rome, Georgia.
+granting a Pension to Mrs. Abigail Chaplin.
 
-April 23, 1872.
+Feb. 5, 1873.
 
-That the commissioner of internalCompromise offered by Cathron and Maguire, to be accepted. revenue be, and he is hereby, authorized and directed to accept the compromise offered by Messrs. Cathron and Maguire, bankers and brokers, of the city of Rome, in the State of Georgia, in full for all taxes levied against them on the amount of notes of the said city, paid out by them after the first day of May, eighteen hundred and sixty-seven, and prior to the first day of August, eighteen hundred and seventy-one.
+That the Secretary of the InteriorPension to Mrs. Abigail Chaplin. be, and he is hereby, authorized and directed to place upon the pen- 726 FORTY-SECOND CONGRESS. Sess. III. Ch. 117–119, 121. 1873. sion roll, subject to the provisions and limitations of the pension laws, the name of Abigail Chaplin, who was the widow of Josiah Snelling, junior, late a colonel in the United States army, to take effect from and after the first day of January, eighteen hundred and seventy.
 
-Compromise offered by Cathron and Maguire, to be accepted.
+Pension to Mrs. Abigail Chaplin.
 
-Approved, April 23, 1872.
+Approved, February 5, 1873.
