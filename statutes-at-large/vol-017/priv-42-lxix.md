@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to Elizabeth H. Morgan.
+for the Relief of Margaret Fillebrown.
 
-March 27, 1872.
+Jan. 24, 1873.
 
-Pension to Elizabeth H. Morgan.
+That the Secretary of the TreasuryPayment to Margaret Fillebrown. is hereby directed to pay Margaret Fillebrown, the widow of the late Henry C. Fillebrown, who lost his life by being drowned in the Coosa river, in the State of Alabama, while engaged in the service of the United States as an engineer, the salary the said Henry C. Fillebrown would have been entitled to have received, from the day of his death, viz.: August eleventh, eighteen hundred and seventy-one, to the end of the fiscal year in which his death occurred, had he remained in said service, being at the rate of two hundred dollars per month.
 
-That the Secretary of the Interior be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of Elizabeth H. Morgan, widow of Peleg W. Morgan, late an ensign in the United States navy, and to pay her a pension from and after the passage of this act, during her widowhood.
+Payment to Margaret Fillebrown.
 
-Approved, March 27, 1872.
+Approved, January 24, 1873.
