@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Lewis H. Guerlain.
+for the relief of John McDonell.
 
-March 2, 1821.
+Feb. 17, 1836.
 
-That there be paid to Lewis H. Guerlain, or his legal representatives, out of any money in the treasury not otherwiseTo be paid for injuries to his property by U.S. troops. appropriated, the sum of four hundred and twenty dollars, in full for injuries sustained by him, in consequence of his plantation and buildings having been occupied by the troops of the United States, during the invasion of New Orleans by the British, in the years eighteen hundred and fourteen—fifteen.
+That the Secretary of the Treasury pay to John McDonell, assignee of a claim of Pierre Le Blanc, out of any money inPayment for forage, fuel, &c. necessarily taken. the treasury not otherwise appropriated, the sum of three hundred and eighty dollars and twenty-five cents, for forage, fuel, provisions, and other articles, necessarily taken and used by a corps of mounted Kentucky volunteers, under the command of Col. R. M. Johnson, the property of said Pierre Le Blanc, and which were taken by order of said Johnson, at the river Ecorces, on his march into Canada, in the fall of the year eighteen hundred and thirteen.
 
-To be paid for injuries to his property by U.S. troops.
+Payment for forage, fuel, &c. necessarily taken.
 
-Approved, March 2, 1821.
+Approved, February 17, 1836.
