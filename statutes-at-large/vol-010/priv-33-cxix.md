@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Joseph Gonder, junior, and John Duff.
+for the Relief of Henry H. Marsh.
 
-July 27, 1854.
+Feb. 21, 1855.
 
-That the Secretary of the The suit against Joseph Gonder and John Duff to be discontinued.Navy be, and be is hereby, authorized and directed to cause to be discontinued the suit brought against Joseph Gonder, junior, and John Duff, in the District Court of the United States for the Eastern District of Pennsylvania, for the alleged violation of a contract made on the twentieth day of June, eighteen hundred and forty-six, to furnish stone for the dry-dock at the Brooklyn Navy-Yard.
+That Henry H. Marsh be, and he is hereby, authorized to relinquish to the United States the eastHenry H. Marsh authorized to relinquish certain land, and apply the purchase-money to other land. half of the northeast quarter of section number four, of township number eight south, of range number thirteen west, in the district of lands subject to sale at Kalamazoo, in the State of Michigan, entered by him by mistake, on or about the twenty-first day of July, eighteen hundred and thirty-six, and to apply the money paid for said tract to the purchase of any other lands that may be subject to entry at private sale, at the minimum price of one dollar and twenty-five cents per acre.
 
-The suit against Joseph Gonder and John Duff to be discontinued.
+Henry H. Marsh authorized to relinquish certain land, and apply the purchase-money to other land.
 
-Approved, July 27, 1854.
+Approved, February 21, 1855.
