@@ -1,333 +1,141 @@
 ## An Act
 
-making Appropriations for the Naval Service, for the Year ending the thirtieth June, one thousand eight hundred and forty-nine.
+to establish the Territorial Government of Minnesota.
 
-Aug. 3, 1848.
+March 3, 1849.
 
-That the following sums be appropriated for the naval service for the year ending June thirtieth, one thousand eight hundred and forty-nine, out of any unappropriated money in the treasury, in addition to the sum of one Part of unexpended balance of a former appropriation to be carried to the surplus fund.million five hundred thousand dollars of the unexpended balances of former appropriations for the naval service. The remainder of such unexpended balances, after deducting the said sum of one million five hundred thousand dollars, to be carried to the surplus fund.
+That from and Temporary government for Territory of Minnesota established. Boundaries.after the passage of this act, all that part of the territory of the United States which lies within the following limits, to wit: Beginning in the Mississippi River, at the point where the line of forty-three degrees and thirty minutes of north latitude crosses the same, thence running due west on said line, which is the northern boundary of the State of Iowa, to the north-west corner of the said State of Iowa, thence southerly along the western boundary of said State to the point where said boundary strikes the Missouri River, thence up the middle of the main channel of the Missouri River to the mouth of the White-earth River, thence up the middle of the main channel of the White-earth River to the boundary line between the possessions of the United States and Great Britain; thence east and south of east along the boundary line between the possessions of the United States and Great Britain to Lake Superior; thence in a straight line to the northernmost point of the State of Wisconsin in Lake Superior; thence along the western boundary line of said State of Wisconsin to the Mississippi River; thence down the main channel of said river to the place of beginning, be, and 404 THIRTIETH CONGRESS. Sess. II. Ch. 121. 1849.the same is hereby, erected into a temporary government by the name Power to divide said Territory, or to attach a portion of it to a State or Territory, reserved.of the Territory of Minnesota: Provided, That nothing in this act contained shall be construed to inhibit the government of the United States from dividing said Territory into two or more Territories, in such manner and at such times as Congress shall deem convenient and proper, or from attaching any portion of said Territory to any other State or Territory of the United States.
 
-Part of unexpended balance of a former appropriation to be carried to the surplus fund.
+Temporary government for Territory of Minnesota established.
 
-Pay of officers and seamen.
+Boundaries.
 
-For pay of commission, warrant, and petty officers, and seamen, including the engineer corps of the navy, two millions one hundred and eighty-nine thousand two hundred and eleven dollars.
+Power to divide said Territory, or to attach a portion of it to a State or Territory, reserved.
 
-Superintendent of Naval Observatory at Washington.
+The executive power vested in a governor; his tenure of office, powers, duties, and emoluments.
 
-For the pay of the superintendent of the Naval Observatory at Washington city, who shall be a captain, commander, or lieutenant in the navy, three thousand dollars, which shall be the salary per annum of said superintendent. And the provision in the act entitled “An Act making appropriations fur the naval service for the year ending the 1847, ch. 48.thirtieth of June, one thousand eight hundred and forty-eight,” which is in these words, viz.; “including three thousand dollars for pay of the superintendent, who shall be either a captain, commander, or lieutenant in the navy,” shall be construed to apply to the superintendent of said Naval Observatory, and shall take effect from and after the pas sage of that act.
+And be it further enacted, That the executive power and authority in and over said Territory of Minnesota shall be vested in a governor, who shall hold his office for four years, and until his successor shall be appointed and qualified, unless sooner removed by the President of the United States. The governor shall reside within said Territory, shall be commander-in-chief of the militia thereof, shall perform the duties and receive the emoluments of superintendent of Indian affairs; he may grant pardons for offences against the laws of said Territory, and reprieves for offences against the laws of the United States until the decision of the President can be made known thereon; he shall commission all officers who shall be appointed to office tinder the laws of the said Territory, and shall take care that the laws be faithfully executed.
 
-1847, ch. 48.
+Secretary: his powers and duties.
 
-Superintendents, constructors, &c., at yards.
+And be it further enacted, That there shall be a secretary of said Territory, who shall reside therein, and hold his office for four years, unless sooner removed by the President of the United States; be shall record and preserve all the laws and proceedings of the legislative assembly hereinafter constituted, and all the acts and proceedings of the governor in his executive department; he shall transmit one copy of the laws and one copy of the executive proceedings, on or before the first day of December in each year, to the President of the United States, and, at the same time, two copies of the laws to the Speaker of the House of Representatives, and the President of the In case of death, resignation, or removal of governor, the secretary to act as governor.Senate, for the use of Congress. And in case of the death, removal, resignation, or necessary absence of the governor from the Territory, the secretary shall be, and he is hereby, authorized and required to execute and perform all the powers and duties of the governor during such vacancy or necessary absence, or until another governor shall be duly appointed to fill such vacancy.
 
-For pay of superintendents, naval constructors, and all the civil establishments at the several navy-yards, seventy-four thousand two hundred and twenty dollars.
+In case of death, resignation, or removal of governor, the secretary to act as governor.
 
-Provisions.
+Legislative power: how vested.
 
-For provisions for commission, warrant, and petty officers, and seamen, including engineers and marines, attached to vessels for sea service, six hundred and seventy-seven thousand eight hundred and sixty dollars.
+Legislative assembly to consist of council and house of representatives.
 
-Surgeons’ necessaries, &c., for sick and wounded.
+And be it further enacted, That the legislative power and authority of said Territory shall be vested in the governor and a legislative assembly. The legislative assembly shall consist of a council and house of representatives. The council shall consist of nine members, having the qualifications of voters, as hereinafter prescribed, whose term of service shall continue two years. The house of representatives shall, at its first session, consist of eighteen members, possessing the same qualifications as prescribed for members of the council, and whose terra of service shall continue one year. The number of councillors and representatives may be increased by the legislative assembly, from time to time, in proportion to the increase of population; Proviso: number of councillors and representatives limited. Apportionment of representation.Provided, That the whole number shall never exceed fifteen councillors and thirty-nine representatives. An apportionment shall be made, as nearly equal as practicable, among the several counties or districts, for the election of the council and representatives, giving to each section of the Territory representation in the ratio of its population, Indians excepted, as nearly as may be. And the members of the council and of the house of representatives shall reside in, and be inhabitants of, the district for which they may be elected respectively. Census to he taken: when.Previous to the first election, the governor shall cause a census or enumeration of the inhabitants of the several counties and districts of the Territory to be taken, and the first election shall be held at such time and places, and be conducted in such manner, as the governor 405shall appoint and direct; and he shall, at the same time, declare the number of members of the council and house of representatives to which each of the counties or districts shall be entitled under this act. The number of persons authorized to be elected having the highest How elections shall be conducted.number of votes in each of said council districts for members of the council shall be declared by the governor to be duly elected to the council; and the person or persons authorized to be elected having the greatest number of votes for the house of representatives, equal to the number to which each county or district shall be entitled, shall be declared by the governor to be duly elected members of the house of representatives: Provided, That in case of a tie between two or more Proviso.persons voted for, the governor shall order a new election to supply the vacancy made by such tie. And the persons thus elected to the legislative assembly shall meet at such place, and on such day, as the governor shall appoint; but thereafter, the time, place, and manner of holding and conducting all elections by the people, and the apportioning the representation in the several counties or districts to the council and house of representatives according to the population, shall be prescribed by law, as welt as the day of the commencement of the regular Proviso as to terms of sessions of legislative assembly. sessions of the legislative assembly: Provided, That no one session shall exceed the term of sixty days.
 
-For surgeons’ necessaries and appliances for the sick and hurt of the navy, including the marine corps, twenty-eight thousand five hundred dollars.
+Proviso: number of councillors and representatives limited.
 
-For increase, repair, armament, and equipment for the navy, including Increase, repair, armament, &c., of vessels.wear and tear of vessels in commission, coal for steamers, purchase of hemp, and one million two hundred thousand dollars for completing four first-class steamers, two millions five hundred and thirty-one thousand four hundred and seventy-four dollars.
+Apportionment of representation.
 
-Increase, repair, armament, &c., of vessels.
+Census to he taken: when.
 
-For ordnance and ordnance stores, including incidental expenses, Ordnance and ordnance stores.two hundred and eighteen thousand four hundred and twenty dollars.
+How elections shall be conducted.
 
-Ordnance and ordnance stores.
+Proviso.
 
-For nautical books, maps, charts, instruments, binding and repairing Books, maps, charts, &c.the same, and all expenses of the hydrographical office, thirty-five thousand dollars. And the Secretary of the Navy is hereby directed to expend five thousand dollars, or so much thereof as may be necessary, in causing the observations to be made which have been recently Observations recommended by American Philosophical Society.recommended to him by the American Philosophical Society and the Academy of Arts and Sciences.
+Proviso as to terms of sessions of legislative assembly.
 
-Books, maps, charts, &c.
+And be it further enacted, That every free white male inhabitant Qualifications of voters.above the age of twenty-one years, who shall have been a resident of said Territory at the time of the passage of this act, shall be entitled to vote at the first election, and shall be eligible to any office within the said Territory; but the qualifications of voters and of holding office, at all subsequent elections, shall be such as shall be prescribed by the legislative assembly: Provided, That the right of suffrage Proviso.and of holding office shall be exercised only by citizens of the United States, and those who shall have declared, on oath, their intention to become such, and shall have taken an oath to support the Constitution of the United States and the provisions of this act.
 
-Observations recommended by American Philosophical Society.
+Qualifications of voters.
 
-For contingent expenses that may accrue for the following purposes, Miscellaneous expenses.viz.: freight and transportation; printing and stationery; advertising in newspapers; books, maps, models, and drawings; purchase and repair of fire engines and machinery; repair of and attending on steam engines in yards; purchase and support of horses and oxen, and driving teams; carts, timber wheels, and the purchase and repair of workmen’s tools; postage of public letters; furniture for government houses; fuel, oil and candles for navy-yards and shore stations; cleaning and clearing up yards; watchmen and incidental labor not chargeable to any other appropriation; labor attending the delivery of stores and supplies on foreign stations; wharfage, dockage, and rent; travelling expenses of officers; funeral expenses; store and office rent; stationery and fuel to navy agents and storekeepers; flags, awnings, and packing boxes; premiums and other expenses of recruiting; apprehending deserters; per diem pay to persons attending courts-martial, and courts of inquiry, or other service authorized by law; pay to judge advocates; pilotage and towage of vessels; assistance rendered to vessels in distress; seven hundred thousand dollars. And the Secretary Test of kiln dried flour and corn-meal.of the Navy is hereby authorized, from the sum aforesaid, without further notice or advertisement, out of the appropriation for provisions, to purchase, at his discretion, a sufficient quantity of flour and corn-meal prepared and dried by the process and machinery invented by J. R. Stafford, of Ohio, to be sent to different naval stations, to test its capacity to resist the influence of time and climate, and to ascertain what advantage there maybe in introducing the use of the same for the navy.
+Proviso.
 
-Miscellaneous expenses.
+And be it further enacted, That the legislative power of the Extent of legislative power.Territory shall extend to all rightful subjects of legislation, consistent with the Constitution of the United States and the provisions of this act; but no law shall be passed interfering with the primary disposal of the soil; no tax shall be imposed upon the property of the United States; nor shall the lands or other property of non-residents be taxed higher than the lands or other property of residents. All the laws Laws to be submitted to Congress.passed by the legislative assembly and governor shall be submitted to the Congress of the United States, and, if disapproved, shall be null and of no effect.
 
-Test of kiln dried flour and corn-meal.
+Extent of legislative power.
 
-For the transportation of the United States mail between New York Transportation of tho United States mail in steamships. 1847, ch. 62. Secretary of the Navy may make advances to contractors.and Liverpool, between New York and New Orleans, and Havana and Chagres, and between Panama and Astoria, under the act of the third of March, eighteen hundred and forty-seven, eight hundred and seventy-four thousand six hundred dollars. And the Secretary of the Navy is hereby directed to advance to the contractors for said service, or to their assignees, for the purpose of enabling them to finish the steamships contracted for under their respective contracts, the sum of twenty-five thousand dollars per month on each of said ships, after such ship shall have been launched; but the money so advanced under any one of said contracts shall not exceed the amount of one year’s compensation, stipulated for in such contract, to be secured in all cases by a lien on said ships, in such manner as the Secretary of the Navy may require; and the money so advanced shall be faithfully expended in finishing said ships to the satisfaction of the Secretary of the Navy; and compensation on the contract from Panama to Astoria When compensation on the contract from Panama to Astoria shall commence.shall commence from the time the ships are ready for service, and placed at the disposal of the United States; the said annual com-pensation, however, not to commence until first October, eighteen hundred and forty-eight: Provided, That the contractor for the line 268 Proviso for additional places of stopping.from Panama to Astoria, as the condition of this advance, be required to stop and deliver and take mails at San Diego, San Francisco, and Monterey, in California, if required so to do by the Secretary of the Navy, with the concurrence of the Postmaster-General: And provided further, That, in consideration of the foregoing advance, the line of steamers provided in the contract with A. S. Sloo shall stop, going and returning, at Charleston, if practicable, and Savannah.
+Laws to be submitted to Congress.
 
-Transportation of tho United States mail in steamships.
+And be it further enacted, That all township, district, and How township, district, and county officers shall be appointed.county officers, not herein otherwise provided for, shall be appointed or elected, as the case may be, in such manner as shall be provided by the governor and legislative assembly of the Territory of Minnesota. The governor shall nominate, and, by and with the advice and consent of the legislative council, appoint, all officers not herein otherwise provided for; and in the first instance the governor alone may appoint all said officers, who shall hold their offices until the end of the next No member of the legislative assembly to hold office created while he was a member, or for one year thereafter. Officers of the government of the United States, except postmasters, not to be members of the assembly.session of the legislative assembly.
 
-1847, ch. 62.
+How township, district, and county officers shall be appointed.
 
-Secretary of the Navy may make advances to contractors.
+No member of the legislative assembly to hold office created while he was a member, or for one year thereafter. Officers of the government of the United States, except postmasters, not to be members of the assembly.
 
-When compensation on the contract from Panama to Astoria shall commence.
+And be it further enacted, That no member of the legislative assembly shall hold or be appointed to any office which shall have been created, or the salary or emoluments of which shall have been increased, while he was a member, during the term for which he was elected, and for one year after the expiration of such term; and no person holding a commission or appointment under the United States, except postmasters, shall be a member of the legislative assembly, or shall hold any office under the government of said Territory.
 
-Proviso for additional places of stopping.
+Judicial power: how vested.
 
-Contingent expenses.
+And be it further enacted, That the judicial power of said Territory shall be vested in a Supreme Court, District Courts, Probate Courts, and in justices of the peace. The Supreme Court shall consist of a chief justice and two associate justices, any two of whom shall constitute a quorum, and who shall hold a term at the seat of government of said Territory annually, and they shall hold their offices during the period of four years. The said Territory shall be divided into District Courts.three judicial districts, and a District Court shall be held in each of said districts by one of the justices of the Supreme Court, at such times and places as may be prescribed by law; and the said judges shall, after their appointments, respectively, reside in the districts which shall Jurisdiction of the Supreme, District, and Probate Courts, and justices of the peace.be assigned them. The jurisdiction of the several courts herein provided for, both appellate and original, and that of the Probate Courts and of justices of the peace, shall be as limited by law: Provided, That the justices of the peace shall not have jurisdiction of any matter in controversy when the title or boundaries of land may be in dispute, or where the debt or sum claimed shall exceed one hundred dollars; and the said Supreme and District Courts, respectively, shall Clerks of District Courts.possess chancery as well as common law jurisdiction. Each District Court, or the judge thereof, shall appoint its clerk, who shall also be the register in chancery, and shall keep his office at the place where the court may be held. Writs of error, bills of exception and appeals, shall be allowed in all cases from the final decisions of said District Courts to the Supreme Court, under such regulations as may be prescribed by law, but in no case removed to the Supreme Court shall trial Clerk of Supreme Court.by jury be allowed in said court. The Supreme Court, or the justices thereof, shall appoint its own clerk, and every clerk shall hold his office at the pleasure of the court for which he shall have been appointed. Writs of error and appeals to Supreme Court of U. States.Writs of error and appeals from the final decisions of said Supreme Court shall be allowed, and may be taken to the Supreme Court of the United States, in the same manner and under the same regulations as from the Circuit Courts of the United States, where the value of the property, or the amount in controversy, to be ascertained by the oath or affirmation of either party, or other competent witness, shall exceed one thousand dollars; and each of the said District Courts shall have and exercise the same jurisdiction, in all cases arising under the Constitution and laws of the United States, as is vested in the Circuit and District Courts of the United States; and the first six days of every term of said courts, or so much thereof as shall be necessary, shall be appropriated to the trial of causes arising under the said Constitution and laws; and writs of error and appeal in all such cases shall be made to the Supreme Court of said Territory, the same as in other cases. The Fees of clerk.said clerk shall receive, in all such cases, the same fees which the clerks of the District Courts of the late Wisconsin Territory received for similar services.
 
-For contingent expenses for objects not hereinbefore enumerated, two thousand dollars.
+District Courts.
 
-Grading University Square.
+Jurisdiction of the Supreme, District, and Probate Courts, and justices of the peace.
 
-Depot for charts.
+Clerks of District Courts.
 
-To pay arrearages due for grading University Square, and other expenses, for the construction of the depot for charts and instruments, being a reappropriation in part of a sum carried to the surplus fund, heretofore appropriated for that purpose, ten thousand forty-three dollars and seventy-seven cents.
+Clerk of Supreme Court.
 
-Marine hospital, New Orleans.
+Writs of error and appeals to Supreme Court of U. States.
 
-For furnishing the marine hospital building at New Orleans, seven thousand five hundred dollars.
+Fees of clerk.
 
-Meteorological observations.
+Attorney and marshal: their fees and emoluments.
 
-For “meteorological observations,” to be conducted under the direction of the Secretary of the Navy, two thousand dollars.
+And be it further enacted, That there shall be appointed an attorney for said Territory, who shall continue in office for four years, unless sooner removed by the President, and who shall receive the same fees and salary as the attorney of the United States for the late Territory of Wisconsin received. There shall also be a marshal for the Territory appointed, who shall hold his office for four years, unless sooner removed by the President, and who shall execute all processes issuing from the said courts, when exercising their jurisdiction as Circuit and District Courts of the United States; he shall perform the duties, be subject to the same regulations and penalties, and he entitled to the same fees, as the marshal of the District Court of the United States for the late Territory of Wisconsin; and shall, in addition, be paid two hundred dollars annually as a compensation for extra services.
 
-Depot at New Orleans.
+And be it further enacted, That the governor, secretary, chief Governor, secretary, chief and associate justices, attorney, and marshal, how to be appointed. Each to take official oaths, &c.justice, and associate justices, attorney, and marshal, shall be nominated, and, by and with the advice and consent of the Senate, appointed by the President of the United States. The governor and secretary, to be appointed as aforesaid, shall, before they act as such, respectively take an oath or affirmation, before the district judge, or some justice of the peace in the limits of said Territory, duly authorized to administer oaths and affirmations by the laws now in force therein, or before the chief justice or some associate justice of the Supreme Court of the United States, to support the Constitution of the United States, and faithfully to discharge the duties of their respective offices; which said oaths, when so taken, shall be certified by the person by whom the same shall have been taken, and such certificates shall be received and recorded by the said secretary among the executive proceedings; and the chief justice and associate justices, and all other civil officers in said Territory, before they act as such, shall take a like oath or affirmation, before the said governor or secretary, or some judge or justice of the peace of the Territory, who may be duly commissioned and qualified, which said oath or affirmation shall be certified and transmitted, by the person taking the same, to the secretary, to be by him recorded as aforesaid; and afterwards, the like oath or affirmation shall be taken, certified, and recorded in such manner and form as may be prescribed by law. The governor shall receive an annual salary of Salary of governor. Salaries of chief and associate justices. Salary of secretary. Compensation of members of legislative assembly.fifteen hundred dollars as governor, and one thousand dollars as superintendent of Indian affairs. The chief justice and associate justices shall each receive an annual salary of eighteen hundred dollars. The secretary shall receive an annual salary of eighteen hundred dollars. The said salaries shall be paid quarter-yearly, at the treasury of the United States. The members of the legislative assembly shall be entitled to receive three dollars each per day during their attendance at the sessions thereof, and three dollars each for every twenty miles travel in going to and returning from the said sessions, estimated according to the nearest usually travelled route. There shall be appropriated, annually, the sum of one thousand dollars, to be expended Provision for contingent expenses, &c.by the governor to defray the contingent expenses of the Territory; and there shall also be appropriated, annually, a sufficient sum, to be ex pended by the Secretary of the Territory, and upon an estimate to be made by the Secretary of the Treasury of the United States, to defray the expenses of the legislative assembly, the printing of the laws, and other incidental expenses; and the Secretary of the Territory shall annually account to the Secretary of the Treasury of the United States for the manner in which the aforesaid sum shall have been expended.
 
-For the establishment of a depot for naval stores, which the Secretary of the Navy is hereby required to cause to be located at or near the city of New Orleans, twenty thousand dollars.
+Each to take official oaths, &c.
 
-Construction, &c., and current expenses at navy-yards.
+Salary of governor.
 
-For the construction, extension, and completion of the following objects, and for the current repairs at the several navy-yards, viz.:
+Salaries of chief and associate justices.
 
-At Portsmouth.— For completing quay wall and wharf, and wharf Portsmouth.number one; wall west side of ship-house number four, and filling in; timber shed opposite number seven, and addition to smithery I; brick powder magazine, engine, fixtures, &c., for biowing-fires to forges; and for repairs of all kinds, fifty thousand five hundred and fifty-one dollars.
+Salary of secretary.
 
-Portsmouth.
+Compensation of members of legislative assembly.
 
-Boston.
+Provision for contingent expenses, &c.
 
-At Boston.— For timber shed number thirty-seven, and pier wharf at angle number fifty-nine; coal-house near dry-dock, and pier wharf in reqr of carpenter’s and joiner’s shop; for eight knee docks, and tracks for stowage of guns in gun park; for completing brick barn; and repairs of all kinds, ninety-seven thousand three hundred and fifty-one dollars.
+And be it further enacted, That the inhabitants of the said Inhabitants to be entitled to all the rights and privileges secured to inhabitants of Wisconsin. Laws of Wisconsin to continue in force.Territory shall be entitled to all the rights, privileges, and immunities heretofore granted and secured to the Territory of Wisconsin and to its inhabitants; and the laws in force in the Territory of Wisconsin at the date of the admission of the State of Wisconsin shall continue to be valid and operative therein, so far as the same be not incompatible with the provisions of this act, subject, nevertheless, to be altered, modified, or repealed, by the governor and legislative assembly of the said Territory of Minnesota; and the laws of the United States are hereby extended over and declared to be in force in said Territory, so far as the same, or any provision thereof, may be applicable.
 
-New York.
+Inhabitants to be entitled to all the rights and privileges secured to inhabitants of Wisconsin.
 
-At New York.—For iron and copper store, cooperage, cob wharf, and filling in timber pond; dredging channels and wharf in front of hospital lands; steam engine in smithery, steam pipes, &c., and cistern for each reservoir; paving and flagging, and granite skids, and platforms for cannon, and for repairs of all kinds, one hundred and six thousand dollars.
+Laws of Wisconsin to continue in force.
 
-For the dry-dock, three hundred and fifty thousand dollars.
+And be it further enacted, That the legislative assembly of the Territory of Minnesota shall hold its first session at Saint Paul; and at said first session the governor and legislative assembly shall Seat of government for said Territory.locate and establish a temporary seat of government for said Territory at such place as they may deem eligible; and shall, at such time as they shall see proper, prescribe by law the manner of locating the 408permanent seat of government of said Territory by a vote of the people. Appropriation for public buildings. 1850, ch. 19.And the sum of twenty thousand dollars, out of any money in the treasury not otherwise appropriated, is hereby appropriated and granted to said Territory of Minnesota, to be applied, by the governor and legislative assembly, to the erection of suitable public buildings at the seat of government.
 
-For the purchase by the Secretary of the Navy of the land, above and under water, bounded by Flushing Avenue, in the city of Brooklyn, in the State of New York, the United States navy-yard, hospital grounds, and the Wallabout Bay to the channel, two hundred and eighty-five thousand dollars: Provided, That no part of said sum of money shall be applied to the payment of the purchase money until a good and perfect title is secured to the United States for the said land and its appurtenances.
+Seat of government for said Territory.
 
-Philadelphia.
+Appropriation for public buildings.
 
-At Philadelphia.— For removing and extending ship-house G; completing wharf number two; dredging machine; and repairs of all kinds, fourteen thousand five hundred dollars.
+1850, ch. 19.
 
-Washington.
+Delegate to Congress of the U. States to be elected.
 
-At Washington.—For chain-cable forges, and fitting part of number eleven for a boiler shop; steam hammer for smith’s shop, and alteration in hydraulic proving machine; converting joiner’s shop in number twelve to mould loft, and steam hammer in place of old tilt hammer; ordnance workshops, and extending brass foundry; extending blacksmith’s shop and iron store under N, and finishing shop for 269smithery; converting old foundry into stables, and for repairs of all kinds, thirty-two thousand four hundred and eighteen dollars.
+And be it further enacted, That a delegate to the House of Representatives of the United States, to serve for the term of two years, may be elected by the voters qualified to elect members of the legislative assembly, who shall be entitled to the same rights and privileges as are exercised and enjoyed by the delegates from the several other Territories of the United States to the said House of Representatives. The first election shall be held at such times and places, and be conducted in such manner, as the governor shall appoint and direct; and at all subsequent elections, the times, places, and manner of holding the elections shall be prescribed by law. The person having the greatest number of votes shall be declared by the governor to be duly elected, and a certificate thereof shall be given accordingly.
 
-At Norfolk.— For extension of quay walls; completing slip forty-eight, Norfolk.and for the storehouse number nineteen; brick stables; steam hammer and engine; brick gun place, coal-house, and landing wharf; culvert drill press; punching machine and cutting shears, and for repairs of all kinds, one hundred and forty-four thousand one hundred and thirty-six dollars.
+All suits, process, and proceedings at law, &c., pending in the courts of Wisconsin, within limits of said Territory, transferred to District Courts of said Territory.
 
-Norfolk.
+And be it further enacted, That all suits, process, and proceedings, civil and criminal, at law and in chancery, and all indictments and informations, which shall be pending and undetermined in the courts of the Territory of Wisconsin, within the limits of said Territory of Minnesota, when this act shall take effect, shall be transferred to be heard, tried, prosecuted, and determined in the District Courts hereby established, which may include the counties or districts where any such proceedings may be pending. All bonds, recognizances, and obligations, of every kind whatsoever, valid under the existing laws within the limits of said Territory, shall be valid under this act; and all crimes and misdemeanors against the laws in force within said limits may be prosecuted, tried, and punished in the courts established by this act; and all penalties, forfeitures, actions, and causes of action, may be recovered under this act, the same as they would have been under the laws in force within the limits composing said Territory at the time this act shall go into operation.
 
-At Pensacola.— For two third class officers’ houses; completing Pensacola.timber shed number twenty-six; dredge machine scows; four warrant officers’ houses, and guard-house; coal-house; paint shop and rail tracks; permanent wharf; drain in rear of officers’ quarters; wharf and rail track in front of storehouse number twenty-six; paving, grading, planting trees and levelling, and for repairs of all kinds, one hundred and fifty-nine thousand six hundred and twenty-five dollars.
+Justices of the peace, constables, &c., continued in office till others are appointed to succeed them.
 
-Pensacola.
+And be it further enacted, That all justices of the peace, constables, sheriffs, and all other judicial and ministerial officers, who shall be in office within the limits of said Territory, when this act shall take effect, shall be, and they are hereby, authorized and required to continue to exercise and perform the duties of their respective offices as officers of the Territory of Minnesota, temporarily, and until they, or others, shall be duly appointed and qualified to fill their places in the manner herein directed, or until their offices shall be abolished.
 
-For construction, in part, of a new timber shed at said navy-yard, fifty thousand dollars.
+Appropriation of $5000 for library.
 
-For payment of such arrearages as the Secretary of the Navy may in law and equity decide to be due to Jerrison and Foster, seven thousand dollars.
+And be it further enacted, That the sum of five thousand dollars be, and the same is hereby, appropriated, out of any moneys in the treasury not otherwise appropriated, to be expended by and under the direction of the said governor of the Territory of Minnesota, in the purchase of a library, to be kept at the seat of government, for the use of the governor, legislative assembly, judges of the Supreme Court, secretary, marshal, and attorney of said Territory, and such other persons and under such regulations as shall be prescribed by law.
 
-At Memphis.— For completing commandant’s house and storehouse; Memphis.tarring-house; engine and machinery for saw mill; timber shed, and boat-builder’s shop, and wall to enclose yard; embankment and excavations; machinery for ropewalk, and for repairs of all kinds, one hundred and seventy-four thousand and thirty-eight dollars.
+Reservation of lands for use of schools.
 
-Memphis.
+And be it further enacted, That when the lands in the said Territory shall be surveyed under the direction of the government of the United States, preparatory to bringing the same into market, sections numbered sixteen and thirty-six in each township in said Territory 1851, ch. 10.shall be, and the same are hereby, reserved for the purpose of being applied to schools in said Territory, and in the States and Territories hereafter to be erected out of the same.
 
-At Sackett’s Harbor.—For the completion of officers’ quarters, and Sackett’s Harbor.for repairs of all kinds, two thousand dollars.
+1851, ch. 10.
 
-Sackett’s Harbor.
+Until otherwise provided by law the governor may define the judicial districts, and assign the judges to them, &c.
 
-For Hospitals, viz.: At Boston.—For repairing hospital buildings Hospitals, viz.: Boston.and dependencies, fences and furnaces, painting, glazing, and white-washing, two thousand eight hundred dollars.
+And be it further enacted, That temporarily, and until otherwise provided by law, the governor of said Territory may define THIRTIETH CONGRESS. Sess. II. Ch. 122. 1849. 409the judicial districts of said Territory, and assign the judges who may be appointed for said Territory to the several districts, and also appoint the times and places for holding courts in the several counties or subdivisions in each of said judicial districts, by proclamation to be issued by him; but the legislative assembly, at their first or any subsequent session, may organize, alter, or modify such judicial districts, and assign the judges, and alter the times and places of holding the courts, as to them shall seem proper and convenient.
 
-Hospitals, viz.: Boston.
+And be it further enacted, That every bill which shall or How laws shall be enacted by legislative assembly and approved by the governor.may pass the council and house of representatives shall, before it becomes a law, be presented to the governor of the Territory; if he approve, he shall sign it, but if not, he shall return it, with his objections, to the house in which it originated; which shall cause the objections to be entered at large upon their journal, and proceed to reconsider it. If, after such reconsideration, two thirds of that house shall agree to pass the bill, it shall be sent, together with the objections, to the other house, by which it shall also be reconsidered, and if approved by two thirds of that house, it shall become a law; but in all such cases the votes of both houses shall be determined by yeas and nays, and the names of the persons voting for and against the bill shall be entered on the journal of each house, respectively. If any bill shall not be returned by the governor within three days (Sundays excepted) after it shall have been presented to him, the same shall be a law, in like manner as if he had signed it, unless the legislative assembly, by adjournment, prevent it; in which case it shall not become a law.
 
-For the completion of the marine hospitals now building, viz.: At Pittsburg.Pittsburg, ten thousand dollars; at Cleveland, ten thousand dollars; at Louisville, ten thousand dollars.
+How laws shall be enacted by legislative assembly and approved by the governor.
 
-Pittsburg.
-
-For the purpose of erecting marine hospitals on the sites owned by Erection of marine hospitals.the United States at the following places, viz.:
-
-Erection of marine hospitals.
-
-At St. Louis, ten thousaud dollars; at Natchez, ten thousand dollars; St. Louis.at Paducah, ten thousand dollars.
-
-St. Louis.
-
-At Napoleon, Arkansas, (so soon as the government title to the site Napoleon, Ark.selected and purchased shall be perfected,) ten thousand dollars.
-
-Napoleon, Ark.
-
-Also for the construction of a marine hospital on such site as shall Chicago.be selected by the Secretary of the Treasury, on the lands owned by the United States at Chicago, ten thousand dollars.
-
-Chicago.
-
-At New York.—For purchase from the city of New York of water New York.front to hospital lands; for surgeon’s house; paving, guttering, and completing sewer, and for current repairs, twenty thousand and fifty-seven dollars.
-
-New York.
-
-At Washington.—For current repairs, one hundred dollars.
-
-Washington.
-
-At Norfolk.—For repairs of galleries, cells, bath-house, fence, and Norfolk.surgeon’s house, one thousand four hundred dollars; and for making necessary repairs for the marine hospital at Norfolk, sixteen hundred dollars.
-
-Norfolk.
-
-At Pensacola.—For bricking up ponds and drain, repairs to hospital, Pensacola.and for current repairs, six thousand three hundred and seventy-eight dollars.
-
-Pensacola.
-
-At Mobile.—For necessary repairs of the marine hospital, one Mobile.thousand and ninety dollars.
-
-Mobile.
-
-Fur Magazines, viz.:—At Boston, five hundred dollars.
-
-Magazines, viz.: Boston.
-
-New York.
-
-Washington.
-
-At New York, five hundred dollars.
-
-At Washington, two hundred dollars.
-
-Norfolk.
-
-At Norfolk, one thousand nine hundred and thirty-eight dollars.
-
-Marine corps.
-
-Pay of officers, marines, &c.
-
-Marine Corps.—For pay of officers, non-commissioned officers, musicians, privates, and servants, serving on shore, subsistence of officers, and pay for undrawn clothing, two hundred and eighty-three thousand dollars.
-
-Provisions.
-
-For provisions for marines, serving on shore, sixty thousand dollars.
-
-Clothing.
-
-For clothing, eighty-one thousand four hundred and ninety-two dollars.
-
-Fuel.
-
-For fuel, eleven thousand three hundred and thirty-four dollars.
-
-Military stores.
-
-For military stores, repair of arms, pay of armorers, accoutrements, ordnance stores, dags, drums, fifes, and musical instruments, eight thousand dollars.
-
-Transportation.
-
-For transportation of officers and troops, and for expenses of recruiting, twelve thousand dollars.
-
-Contingencies.
-
-For contingencies, viz.:
-
-Miscellaneous expenses.
-
-Freight, ferriage, toll, cartage, wharfage, compensation to judges-advocate, per diem for attending courts-martial, courts of inquiry, and for constant labor; house-rent, in lieu of quarters; burial of deceased marines; printing, stationery, forage, postage, pursuit of deserters; candles, oil, straw, furniture, bed sacks, spades, axes, shovels, picks, carpenters' tools; keep of a horse for messenger, pay of the matron, washerwoman, and porter at hospital head-quarters, twenty-two thousand dollars.
-
-Relief and protection of American seamen.
-
-For the relief and protection of American seamen in foreign countries, further to supply deficiencies in appropriations made for the service of the fiscal year ending thirtieth June, eighteen hundred and forty-eight, twenty thousand dollars.
-
-Improvements &c., at the naval school at Annapolis, viz.:
-
-And be it further enacted, That the sum of seventeen thousand and three hundred dollars be, and the same is hereby, appropriated out of any money in the treasury not otherwise appropriated, for improvements and repairs at the naval school at Annapolis, to be Enclosing grounds.expended as follows: For enclosing the grounds embraced in the new purchase, repairing the houses thereon, docking, grading, and improving the grounds, six thousand eight hundred dollars.
-
-Enclosing grounds.
-
-Superintendent’s house.
-
-For repairing and tinning superintendent’s house, one thousand five hundred dollars.
-
-Building an arsenal.
-
-For building an arsenal, five hundred dollars.
-
-Houses for professors.
-
-For raising the row of houses occupied by professors, one story, six thousand dollars.
-
-For completing mess-room and lyceum, five hundred dollars.
-
-For painting outside of houses, and other necessary repairs, one thousand five hundred dollars.
-
-For fire engines and apparatus, complete, five hundred dollars.
-
-And be it further enacted, That in execution of the act 1847, ch. 48.approved March third, eighteen hundred and forty-seven, making appropriations for the naval service, &c., directing, among other things, the construction of floating dry-docks at the navy-yards at Philadelphia, Pensacola, and Kittery, and in pursuance of the reports in favor of the two plans hereinafter named as best adapted to naval purposes, made by a board of officers appointed to examine all the plans, and by the Secretary of the Navy to enter into a contract with S. D. Dakin and Rutherford Moody for the construction of a sectional floating dry-dock, &c., at Philadelphia navy-yard. Also to enter into a contract with John S, Gilbert and Zeno Secor for the construction of a balance floating dry-dock, &c., at Pensacola navy-yard.Bureau of Yards and Docks, the Secretary of the Navy is hereby directed forthwith to enter into a contract with Samuel D. Dakin and Rutherford Moody, for the complete construction, within a reasonable time from the date of the contract, of a sectional floating dry-dock, basin, and railways, at the navy-yard at Philadelphia, according to the plan and specifications submitted by them to the Navy Department; and also to enter into a contract with John S. Gilbert and Zeno Secor, for the complete construction, within a reasonable time from the date of the contract, of a balance floating dry-dock, basin, and railways, at 271the navy-yard at Pensacola, according to the plan and specifications submitted by them to the Navy Department; and also to enter into a contract with one or the other of the respective parties above named, for the complete construction, witbin a reasonable time from the date of the contract, at the navy-yard at Kittery, of a floating dry-dock, basin, and railways, upon either of the above-named plans that the said Secretary may prefer as best adapted to said yard; the said works at each yard to be of the largest dimensions proposed in said plans and specifications: Provided, That in each case such contract can be Proviso as to price.made at prices that shall not exceed by more than ten per cent. the prices which have been submitted by either of the said proprietors to the Navy Department for a floating dry-dock on either of said plans, and for the basins and railways, of the dimensions aforesaid, at any of the said navy-yards: And provided further, That the said Secretary Proviso as to enlarging dimensions.shall also, by further contract with said parties, enlarge the dimensions of said works at each yard to a capacity sufficient for docking war-steamers of the largest class, at least three hundred and fifty feet in length, if the dimensions above mentioned should not be found adequate for that purpose.
-
-1847, ch. 48.
-
-Secretary of the Navy to enter into a contract with S. D. Dakin and Rutherford Moody for the construction of a sectional floating dry-dock, &c., at Philadelphia navy-yard.
-
-Also to enter into a contract with John S, Gilbert and Zeno Secor for the construction of a balance floating dry-dock, &c., at Pensacola navy-yard.
-
-Proviso as to price.
-
-Proviso as to enlarging dimensions.
-
-And be it further enacted, That the sum of four hundred Appropriation for said docks.thousand dollars is hereby appropriated towards said works from any money in the treasury not otherwise appropriated, which sum, together with the sums that remain unexpended of the appropriations made by said act of March third, eighteen hundred and forty-seven, for floating dry-docks at the three navy-yards aforesaid, shall be applied towards How applied.the payments to be provided for in the said contracts, and be equally divided between the said contracts for the said works at the three navy-yards aforesaid.
-
-Appropriation for said docks.
-
-How applied.
-
-And be it further enacted, That hereafter the amount of Commutation for spirit ration increased. 1847, ch. 48.money commutation allowed by law in lieu of the spirit ration shall be increased to four cents.
-
-Commutation for spirit ration increased.
-
-1847, ch. 48.
-
-And be it further enacted, That when any master in the Pay allowed to masters and passed midshipmen acting as masters, when performing the duties of lieutenants.navy, or passed midshipman, holding an acting appointment as master from the Secretary of the Navy, has performed, or shall hereafter perform, the duty of a lieutenant, under an order of the commander of the vessel to which he was or shall be at the time attached, to supply a deficiency in the established complement of lieutenants of said vessels, whether belonging to a squadron or on separate service, which order shall have been subsequently approved by the Secretary of the Navy, [he] shall be allowed the pay of a master for the period or periods during which he shall have performed such duty.
-
-Pay allowed to masters and passed midshipmen acting as masters, when performing the duties of lieutenants.
-
-And be it further enacted, That in calculating for the pay Pay of surgeons in the navy.of surgeons in the navy, hereafter, the time upon the graduated scale of pay shall be reckoned from their original entry into the service.
-
-Pay of surgeons in the navy.
-
-And be it further enacted, That the Secretary of the Navy Secretary to report to Congress, annually, the number of persons flogged in the navy, &c.be, and he is hereby, directed to report to Congress, at the commencement of the next session, the number of persons in the naval service flogged in each of the years eighteen hundred and forty-six and eighteen hundred and forty-seven, specifying the name of the ship, the offence, the sentence, and the number of lashes inflicted; and it shall be his duty to make a similar report for each year thereafter.
-
-Secretary to report to Congress, annually, the number of persons flogged in the navy, &c.
-
-And be it further enacted, That, on the application of the Transfer of certain appropriations authorized. Secretary of the Navy, the President of the United States be authorized, when, in his opinion, the contingencies of the public service may require it, to transfer any portion of the sum of one million five hundred thousand dollars of unexpended balances of former appropriations, mentioned in the first section of this act, from one head of appropriation to any other head of the appropriations made for the naval service; and in all cases of such transfer, a special account of the moneys trans-272Report thereof to Congress.ferred, and their application, shall be laid before Congress at each session, previous to its adjournment.
-
-Report thereof to Congress.
-
-Net proceeds of postages collected in the several lines of steamers carrying the United Slates mails; how to be applied.
-
-And be it further enacted, That it shall be the duty of the Postmaster-General, under the direction of the President, to cause the net receipts of postages collected on the several lines of steamers from New York to Liverpool, from New York to Chagres, and from Panama to some point in the Territory of Oregon, stipulated for in contracts made with the Secretary of the Navy, to be deposited in the treasury to the credit of the appropriation for the annual compensation for the service to be rendered under said contracts, or otherwise apply the said postages in payment of the said annual compensation.
-
-The provision of the naval appropriation act of 3d March, 1843, ch. 83, requiring that all articles for use of the navy be furnished by contract with the lowest bidder, modified so far as relates to contracts for tobacco.
-
-And be it further enacted, That so much of the proviso of the act of third of March, one thousand eight hundred and forty-three, entitled “An Act making appropriations for the naval service for the half calendar year beginning the first of January, and ending the thirtieth of June, one thousand eight hundred and forty-four,” &c., as requires that materials of every name and nature for the use of the navy be furnished by contract with the lowest bidder, be, and the same is hereby, so far modified, that it shall be lawful for the Secretary of the Navy, hereafter, to enter into contract for tobacco, from time to time, as the service requires, for a period not exceeding four years; and in making such contracts, he shall not be restricted to the lowest bidder, unless, in his opinion, economy and the best interests of the service will be thereby promoted.
-
-Number of professors of mathematics in the navy not to exceed twelve.
-
-Their duties and pay.
-
-And be it further enacted, That the number of professors of mathematics in the navy shall not exceed twelve; that they shall be appointed and commissioned by the President of the United States, by and with the advice and consent of the Senate, and shall perform such duties as may be assigned them by order of the Secretary of the Navy, at the Naval School, the Observatory, and on board ships-of-war, in instructing the midshipmen of the navy, or otherwise. That when on duty, the pay of a professor of mathematics shall be at the rate of fifteen hundred dollars per annum, with a ration; and when on leave of absence or waiting orders, the pay shall be at the rate of eight hundred dollars per annum.
-
-And be it further enacted, That the Secretary of the Navy Insane persons in the naval service to be placed in such lunatic hospitals as the Secretary of the Navy may direct.be, and he is hereby, authorized to cause persons in the naval service or marine corps, who shall become insane while in the service, to be placed in such lunatic hospital as in his opinion will be most convenient and best calculated to promise a restoration of reason; and that in addition to the pay which may from time to time be due to such person, he may, from the annual appropriation for the naval service, under the head of contingent enumerated, pay any deficiency of a reasonable expense; provided, that in each case it does not exceed one hundred dollars per annum.
-
-Insane persons in the naval service to be placed in such lunatic hospitals as the Secretary of the Navy may direct.
-
-Number of midshipmen increased to 464.
-
-1812, ch. 121.
-
-And be it further enacted, That the proviso of the act of August fourth, eighteen hundred and forty-two, limiting the number of officers of the navy of the grade of midshipmen to the number that were in service on the first day of January, eighteen hundred and forty-one, be, and is hereby, so modified as to authorize the appointment of officers of that grade, to the number of four hundred and Proviso as to appointments. 1845, ch. 77.sixty-four: Prodded, That the appointments shall be made according to the directions of the fifth section of the act approved March third, eighteen hundred and forty-five, entitled “An Act making appropriations for the naval service for the year ending thirtieth June, eighteen hundred and forty-six;” and in appointing from each State, hereafter, its proportion of officers of that grade, the appointments shall be apportioned, as nearly as practicable, equally among the several congressional districts therein.
-
-Proviso as to appointments.
-
-1845, ch. 77.
-
-And be it further enacted, That from and after the passage Annual pay of boatswains, gunners, carpenters, and sail-makers, at Pensacola, established.of this act, the annual pay of boatswains, gunners, carpenters, and sail-makers at the navy-yard at Pensacola shall be the same as now allowed by law to the forward warrant officers at the navy-yards at Boston, New York, and Norfolk.
-
-Annual pay of boatswains, gunners, carpenters, and sail-makers, at Pensacola, established.
-
-And be it further enacted, That the restriction established Restriction in act of 3d March, 1845, ch. 77, relating to the number of passed midshipmen receiving pay, suspended.by the fourth section of the act approved March third, eighteen hundred and forty-five, whereby no more than one hundred and eighty passed midshipmen, and those senior in rank, shall at the same time receive the pay fixed by law for that class of officers, be suspended in its operation from the passage of this act, until the class of eighteen hundred and forty-one and eighteen hundred and forty-two shall have been examined, and the relative rank established among those who shall pass their examination.
-
-Restriction in act of 3d March, 1845, ch. 77, relating to the number of passed midshipmen receiving pay, suspended.
-
-Approved, August 3, 1848.
+Approved, March 3, 1849.
