@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Mrs. Mary A. Davis, Widow of Daniel W. Davis.
+for the Relief of Catharine Proctor Hayden, only child and heir of John White, deceased, late a Lieutenant-Colonel in the Fourth Georgia Battalion of the Revolutionary Army.
 
-August 30, 1852.
+March 3, 1853.
 
-That the Secretary of Mrs. Mary A. Davis to be paid $254.00.the Treasury be, and he is hereby directed to pay, out of any money in the treasury not otherwise appropriated, to Mrs. Mary A. Davis, widow of the late Daniel W. Davis, the sum of two hundred and fifty-four dollars, being the amount paid by her to employ a subs[t]itute for her late husband during his illness, and while he was a clerk in the paymaster’s department.
+That there be paid out of any Payment to Catharine P. Hayden.money in the Treasury not otherwise appropriated, to Catharine Proctor Hayden, only child and heir of John White, deceased, late a lieutenant-colonel in the fourth Georgia battalion of the revolutionary army, the sum of six thousand seven hundred and three dollars and fifty-seven cents, the said principal sum being the amount found due to said John White, by the proper accounting officers of the Treasury, for the seven years half pay of the said John White, and for advances made by him to the government during the revolutionary war, and for which treasury certificates were improperly issued to Susanna Richardson and John Richardson, in the year seventeen hundred and ninety-three.
 
-Mrs. Mary A. Davis to be paid $254.00.
+Payment to Catharine P. Hayden.
 
-Approved, August 30, 1852.
+Approved, March 3, 1853.
