@@ -1,17 +1,17 @@
 ## An Act
 
-Granting an increase of pension to William Wilson.
+Granting an increase of pension to J. Dillon Turner.
 
-January 31, 1906.
+December 20, 1906.
 
-[H. R. 2012.]
+[S. 4345.]
 
-[Private, No. 1.]
+[Private, No. 6.]
 
-That the Secretary of the Interior be, and lie is hereby, authorized and directed to place on the William Wilson. Pension increased.pension roll, subject to the provisions and limitations of the pension laws, the name of William Wilson, late of Company B, Thirty-first Regiment New Jersey Volunteer Infantry, and pay him a pension at the rate of thirty dollars per month in lieu of that he is now receiving.
+That the Secretary of the J. Dillon Turner.Pension increased.Interior be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of J. Dillon Turner, late of Company I, One hundred and fifth Regiment Ohio Volunteer Infantry, and pay him a pension at the rate of thirty dollars per month in lieu of that he is now receiving.
 
-William Wilson.
+J. Dillon Turner.
 
 Pension increased.
 
-Approved, January 31, 1906.
+Approved, December 20, 1906.
