@@ -1,13 +1,13 @@
-## An Act
+## An act
 
-for the relief of Theophilus P. Chandler.
+granting a pension to George Foster
 
-Feb. 11, 1882
+Dec. 27, 1882.
 
-Theophilus P. Chandler.
+George Foster.
 
-Relief of.
+Pension.
 
-That Theophilus P. Chandler, late assistant treasurer of the United States at Boston, is hereby relieved ami discharged from all liability for the acts of Julius F. Hartwell, late disbursing clerk and cashier in the office of said assistant treasurer, in loaning or advancing the moneys or funds of the United States to Mellen, Ward and Company, and from all liability to account 648 for any moneys or funds of the United States which were loaned or advanced by said Hartwell to said Mellen, Ward and Company, the same having been without the default or negligence of said Chandler.
+That the Secretary of the Interior be, and be is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of George Foster, late a private in Company C, Tenth United States Cavalry.
 
-Approved, February 11, 1882.
+Approved, December 27, 1882.
