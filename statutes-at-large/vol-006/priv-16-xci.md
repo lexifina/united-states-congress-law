@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Martha Flood.
+to authorize the sale of certain lands belonging to the University of Michigan.
 
-May 11, 1820.
+March 3, 1835.
 
-$122.04 to be paid to her, as administratrix, &c.
+That William Woodbridge, John Biddle, and theTrustees authorized to sell certain lands at public auction. Governor of the Territory of Michigan, trustees of the university of said Territory, be, and they are hereby, authorized to sell, at public auction, to the highest bidder, after sixty days’ previous notice of the time and place in three of the newspapers of said Territory, the following tracts of land belonging to said university, and lying near Toledo, on the Maumee river of Lake Erie, to wit: tracts number three and four, the south-west quarter of section number two, and the west half of section number three, in township number three within the “Twelve Mile Reservation,” at the foot of the rapids of the said Maumee river; and the said trustees are hereby authorized to make good and sufficient conveyance of said lands; and the product arising from the sale thereof shall be considered, and shall constitute a part of the general fund appropriated for the benefit of the university of Michigan.
 
-That there shall be paid, out of any money in the treasury not otherwise appropriated, to Martha Flood, administratrix of William Flood, late of Buckingham county, in the state of Virginia, the sum of one hundred and twenty-two dollars and four cents, being the amount paid by the said William Flood for the duty charged on a boiler used for the boiling of water only, which boiler was not legally subject to duty.
+Trustees authorized to sell certain lands at public auction.
 
-Approved, May 11, 1820.
+Approved, March 3, 1835.
