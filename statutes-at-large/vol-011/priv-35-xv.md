@@ -1,11 +1,13 @@
 ## An Act
 
-for the Relief of the legal Representatives or Assignees of James Lawrence.
+for the Relief of John Duncan.
 
-April 19, 1858.
+Jan. 25, 1859.
 
-That the assignees or legal representatives James Lawrence, or, &c. may relocate donation certificate.of James Lawrence, to whom was issued donation certificate number three hundred and six, (306,) under the eighth section of the aet of twenty-fourth of May, eighteen hundred and twenty-eight, entitled “An act to aid the State of Ohio in extending the Miami Canal from Dayton to Lake Erie, and to grant a quantity of land to said State to aid in the construction of the canals authorized by law, and for making donations of land to certain persons in Arkansas Territory,” shall be authorized to relocate the same upon any of the public lands in the State of Arkansas, subject to entry at a minimum of not more than one dollar and twenty-five cents per acre: Provided, The said certificate shall be found to have been issued in conformity with the said eighth section of the act of twenty-fourth of May, eighteen hundred and twenty-eight, and shall be located upon legal subdivisions of land of not less than one quarter section.
+That the Secretary of the Interior be, and he is hereby, authorized and required to place upon the list of navy pensioners, at the rate of sixteen dollars ($16) per month, the John Duncan to have life-pension at $19 a month, from Dec. 1, 1855.name of John Duncan, who was a landsman in the United States navy on board the United States ship-of-war Brandywine, and who has become totally blind in consequence of disease contracted and injuries received by him while in the line of his duty in the service of the United States; the said pension to commence on the first day of December, eighteen hundred and fifty-five, and continue during his natural life: Provided, That this Proviso.pension shall not be paid if the said John Duncan remains a beneficiary in the United States naval asylum.
 
-James Lawrence, or, &c. may relocate donation certificate.
+John Duncan to have life-pension at $19 a month, from Dec. 1, 1855.
 
-Approved, April 19, 1858.
+Proviso.
+
+Approved, January 25, 1859.
