@@ -1,13 +1,13 @@
 ## An Act
 
-to authorize the issuing of a Register to the Bark Monmouth.
+for the Relief of the Heirs and Legal Representatives of Bernard Hemkin.
 
-February 20, 1856.
+August 23, 1856.
 
-That,Register to issue to The St. Harlampy under the name of The Monmouth.Proviso. there be issued, under the direction of the Secretary of the Treasury, a register to the bark “ Monmouth,” a Russian vessel, lately called the “ St. Harlampy,” which vessel was sold to Daniel Draper and Son, of Boston, and Draper and Devlin, of New York, to pay for expenses and repairs incurred on her in the United States: Provided, it shall be proved to the satisfaction of said secretary, that the cost of the repairs, put upon said vessel in the United States, constitute three fourths of her present value.
+That the heirs and legal representatives Heirs and representatives of Bernard Hemkin authorized to locate certain land in Louisiana.of Bernard Hemkin be and they are hereby authorized to locate two hundred arpens of land on any of the unreserved and unappropriated public lands of the Ouachita land district in the State of Louisiana, it being in lieu of so much of the lot number four, recommended by the register and receiver of said land-office for confirmation, in their report made in July, eighteen hundred and fifty-two, in compliance with an act of Congress, as has been awarded to John B. Eddins: Provided, That by said location they shall not interfere with the preemptive Proviso.or other valid rights of third persons.
 
-Register to issue to The St. Harlampy under the name of The Monmouth.
+Heirs and representatives of Bernard Hemkin authorized to locate certain land in Louisiana.
 
 Proviso.
 
-Approved, February 20, 1856.
+Approved, August 23, 1856.
