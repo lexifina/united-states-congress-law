@@ -1,21 +1,35 @@
 ## An Act
 
-to revive and continue in force for a further time, the first section of the act entituled “An act further to protect the commerce and seamen of the United States, against the Barbary powers.”
+for the appointment of an additional judge, and extending the right of suffrage to the citizens of Madison county, in the Mississippi territory.
 
-Jan. 12, 1810.
+March 2, 1810.
 
-Act of March 26, 1804, ch. 46.
+[Obsolete.]
 
-That so much of the act passed on the twenty-fifth day of March,** There is a misrecital of the act of 1804. It was passed on the 26th March, 1804.Revival and continuance in force of the first section of the act creating the Mediterranean fund.Act of April 21, 1806,ch. 38.Act of Jan. 31, 1812, ch. 18.Proviso. one thousand eight hundred and four, eutituled “An act further to protect the commerce and seamen of the United States, against the Barbary powers,” as is contained in the first section of the said act, (and which was revived and continued in force, for the time therein mentioned, by an act, entituled “An act to revive and continue in force, for a further time, the first section of the act, entituled An act further to protect the commerce and seamen of the United States, against the Barbary powers,” passed the tenth day of January, one thousand eight hundred and nine,) be, and the same hereby is revived and continued in force, until the fourth day of March, one thousand eight hundred and eleven: Provided however, that the additional duty laid by the said section, shall be collected on all such goods, wares and merchandise, liable to pay the same, as shall have been imported previous to that day.
+The citizens of Madison county to elect one representa-
 
-* There is a misrecital of the act of 1804. It was passed on the 26th March, 1804.
+That the citizens of Madison county, in the Mississippi territory, qualified according to law, be and 564 ELEVENTH CONGRESS. Sess. II. Ch. 17. 1810. tive and to vote for one delegate from the territory to Congress.they are hereby authorized to elect one representative to the general assembly of said territory, and also to vote for one delegate from said territory, to the Congress of the United States, which election shall be held at the same time, and in the same manner as is or may be provided by law for the elections in the several counties of said territory.
 
-Revival and continuance in force of the first section of the act creating the Mediterranean fund.
+tive and to vote for one delegate from the territory to Congress.
 
-Act of April 21, 1806,ch. 38.
+Additional judge to be appointed to reside in Madison county.
 
-Act of Jan. 31, 1812, ch. 18.
+And be it further enacted, That an additional judge shall be appointed for the Mississippi territory, who shall reside in said county of Madison, and have the same compensation, which is by law allowed to the other judges of said territory, and shall possess and exercise the same powers and jurisdiction within said county, which are possessed and exercised in the county of Washington in said territory, by the 1804, ch. 59.judge appointed by virtue of an act, entituled “An act for the appointment of an additional judge for the Mississippi territory and for other purposes,” passed the twenty-seventh of March, one thousand eight hundred and four.
 
-Proviso.
+1804, ch. 59.
 
-Approved, January 12, 1810.
+Superior court of Adams county may re-examine, and reverse or affirm the judgments of Washington and Madison courts.
+
+And be it further enacted, That all final judgments and decrees, rendered in the superior courts of said counties of Washington and Madison, may be re-examined and reversed or affirmed, by the superior court of Adams county in said territory, upon a writ of error issued from said superior court; which said superior court is hereby empowered, upon the reversal of any judgment or decree of said courts of Washington and Madison counties, to render such judgment as the court from whence the cause may have been removed ought to have rendered; except where a jury may be requisite to try issues or assess damages. When acting as an appellate cowIn which cases the cause shall be remanded to the court where it originated; there to be proceeded in. And said superior court of Adams county, when sitting on the trial of any cause removed as aforesaid, shall be composed of not less than two judges.
+
+When acting as an appellate cow
+
+And be it further enacted, That the legislature of said territory shall have power and is hereby authorized, to establish a superior court in each county, which has been or may be formed within the bounds which compose the former district or county of Washington, to be holden by the judge who holds the superior court of Washington county in said territory, which courts and the courts of Madison county to be holden at such times and places as said legislature may direct. And all final judgments and decrees to be rendered by any superior court so established, may be re-examined and reversed or affirmed in the manner prescribed by the third section of this act, and the conditions on which any writ of error shall be obtained, and all other proceedings relative thereto, may be regulated by said legislature.
+
+Part of a former act repealed.
+
+And be it further enacted, That so much of the act, entituled “An act for the appointment of an additional judge for the Mississippi territory, and for other purposes,” passed the twenty-seventh day of 1804, ch. 59.March, one thousand eight hundred and four, as comes within the purview of this act, be, and the same is hereby repealed.
+
+1804, ch. 59.
+
+Approved, March 2, 1810.
