@@ -1,33 +1,97 @@
 ## An Act
 
-to confirm the Apportionment and amend certain Laws of the Territory of Arizona.
+making Appropriations for the Payment of invalid and other Pensions of the United States for the Year ending June thirty, eighteen hundred and seventy-two.
 
-March 23, 1870.
+Jan. 30, 1871.
 
-Apportionment of members of certain assemblies in Arizona declared legal.
+Pensions appropriation.
 
-That the apportionment of members of the legislative assemblies of the Territory of Arizona, elected and convened in the years eighteen hundred and sixty-six, eighteen hun-77FORTY-FIRST CONGRESS. Sess. II. Ch. 29, 30, 31. 1870.dred and sixty-seven, and eighteen hundred and sixty-eight, made by the governor in accordance with the laws of said Territory, be, and is hereby, declared legal and valid under the organic act.
+That the following sums be, and the same are hereby, appropriated out of any money in the treasury not otherwise appropriated, for the payment of pensions for the year ending the thirtieth of June, eighteen hundred and seventy-two:—
 
-And be it further enacted, That an election for members of theElection to be held in November, 1870; next legislative assembly, and for all township, county, and district officers, and for delegate to the Forty-second Congress of the United States, shall be held upon the Tuesday after the first Monday of November, in the year eighteen hundred and seventy, and the governor shall orderhow ordered and conducted. such election by proclamation to be issued not less than two months previous to said day. In said proclamation he shall declare the number of members of each branch of the legislature to which each county or district of said Territory shall be entitled, and such apportionment shall be based upon the population as shown by the census to be taken in the year eighteen hundred and seventy, under the law of the United States, and if such census is not completed in time, then the apportionment shall beApportionment. made according to the population as shown by the best information to be obtained. Said election shall be conducted in conformity to the laws of the Territory and of Congress; and the term of office of all townshipTerm of office. county, and district officers shall expire upon the thirty-first day of December, eighteen hundred and seventy, and that of all officers elected as herein provided shall begin upon the first day of January, eighteen hundred and seventy-one.
+Army invalid pensions.1816, ch. 68.1846, ch. 16.1862, ch. 166.1866, ch. 106.1868, ch. 264.1870, ch. 132.For army invalid pensions, and for furnishing artificial limbs or apparatus for resection, or commutation therefor, as provided by acts of April twenty-four, eighteen hundred and sixteen; May thirteen, eighteen hundred and forty-six; July fourteen, eighteen hundred and sixty-two; June six, eighteen hundred and sixty-six; July twenty-seven, eighteen hundred and sixty-eight; and July eleven, eighteen hundred and seventy, nine million five hundred and fifty thousand dollars.
 
-Election to be held in November, 1870;
+Army invalid pensions.
 
-how ordered and conducted.
+1816, ch. 68.
 
-Apportionment.
+1846, ch. 16.
 
-Term of office.
+1862, ch. 166.
 
-And be it further enacted, That the persons thus elected to theNext legislative assembly, where to meet. next legislative assembly shall meet at the Capitol on the second Wednesday in January, eighteen hundred and seventy-one.
+1866, ch. 106.
 
-Next legislative assembly, where to meet.
+1868, ch. 264.
 
-And be it further enacted, That the governor shall fill by appointmentGovernor may fill certain vacancies and make removals. all vacancies in township, county, or district offices in said Territory, until the thirty-first day of December, eighteen hundred and seventy ; and until the same time he may remove township, county, and district officers, and fill their places whenever in his judgment the public interest will be promoted thereby.
+1870, ch. 132.
 
-Governor may fill certain vacancies and make removals.
+Revolutionary, pension agents, and expenses of agencies.1818, ch. 191828, ch. 53.1832, ch. 126.1836, ch. 362.1838, ch. 1891843, ch. 102.1844, ch. 102.1847, ch. 13.1848, ch. 8, 108, 120.1853, ch. 411858, ch. 851862, ch. 166, 201.1864, ch. 183.1866, ch. 106.1868, ch. 264.For revolutionary pensions, and pensions of widows, children, and mothers, fathers, brothers, and sisters of soldiers, as provided by acts of March eighteen, eighteen hundred and eighteen; May fifteen, eighteen hundred and twenty-eight; June seven, eighteen hundred and thirty-two; July four, eighteen hundred and thirty-six; July seven, eighteen hundred and thirty-eight; March three, eighteen hundred and forty-three; June seventeen, eighteen hundred and forty-four; February twenty, eighteen hundred and forty-seven; February two, July twenty-one, and July twenty-nine, eighteen hundred and forty-eight; February three, eighteen hundred and fifty-three; June three, eighteen hundred and fifty-eight; July fourteen and seventeen, eighteen hundred and sixty-two; June thirty, eighteen hundred and sixty-four; July twenty-five, eighteen hundred and sixty-six; and July twenty-seven, eighteen hundred and sixty-eight; and for compensation to the pension agents and expenses of the agencies, and fees for preparing vouchers and administering oaths, nineteen million dollars.
 
-And be it further enacted, That justices of the peace in saidJurisdiction of justices of the peace in Arizona limited. Territory of Arizona shall not have jurisdiction of any matter in controversy where the title or boundaries of land may be in dispute, or where the debt or sum claimed shall exceed three hundred dollars.
+Revolutionary, pension agents, and expenses of agencies.
 
-Jurisdiction of justices of the peace in Arizona limited.
+1818, ch. 19
 
-Approved, March 23, 1870.
+1828, ch. 53.
+
+1832, ch. 126.
+
+1836, ch. 362.
+
+1838, ch. 189
+
+1843, ch. 102.
+
+1844, ch. 102.
+
+1847, ch. 13.
+
+1848, ch. 8, 108, 120.
+
+1853, ch. 41
+
+1858, ch. 85
+
+1862, ch. 166, 201.
+
+1864, ch. 183.
+
+1866, ch. 106.
+
+1868, ch. 264.
+
+Navy invalid pensions.1800, ch. 83.1847, ch. 13.1848, ch. 155.1856, ch. 14.1862, ch. 166, 201.1864, ch. 183.1866, ch. 106, 235.1868, ch. 264.1870, ch. 132, 179, 225, 238.For navy invalid pensions, including the compensation to pension agents, expenses of the several agencies, and fees for preparing vouchers and administering oaths, and for furnishing artificial limbs or apparatus for resection, or commutation therefor, as provided by acts of April twenty-three, eighteen hundred; February twenty, eighteen hundred and forty-seven; August eleven, eighteen hundred and forty-eight; April five, eighteen hundred and fifty-six; July fourteen and seventeen, eighteen hundred and sixty-two; June thirty, eighteen hundred and sixty-four; June six and July twenty-five, eighteen hundred and sixty-six; July twenty-seven, eighteen hundred and sixty-eight; June seventeen, June thirty, July eight and July eleven, eighteen hundred and seventy, one hundred and fifty thousand dollars.
+
+Navy invalid pensions.
+
+1800, ch. 83.
+
+1847, ch. 13.
+
+1848, ch. 155.
+
+1856, ch. 14.
+
+1862, ch. 166, 201.
+
+1864, ch. 183.
+
+1866, ch. 106, 235.
+
+1868, ch. 264.
+
+1870, ch. 132, 179, 225, 238.
+
+Navy pensions.1848, ch. 155.1862, ch. 166.1866, ch. 235.1868, ch. 264.For navy pensions of widows, children, mothers, fathers, brothers, and sisters of sailors and marines, as provided by acts of August eleven, eighteen hundred and forty-eight; July fourteen, eighteen hundred and sixty-two; July twenty-five, eighteen hundred and sixty-six; and July twenty-seven, eighteen hundred and sixty-eight, three hundred and fifty thousand to be paid from navy pension fund.dollars: Provided, That the appropriations for navy pensions be paid out of the navy pension fund.
+
+Navy pensions.
+
+1848, ch. 155.
+
+1862, ch. 166.
+
+1866, ch. 235.
+
+1868, ch. 264.
+
+to be paid from navy pension fund.
+
+Approved, January 30, 1871.
