@@ -1,13 +1,11 @@
 ## An Act
 
-for the Relief of Henry Greathouse and Samuel Kelly.
+granting a Pension to Daniel Hauser, a Citizen of North Carolina, and a Soldier of the War of eighteen hundred and twelve.
 
-March 30, 1868.
+Feb. 19, 1869.
 
-That the Postmaster-GeneralClaim of Henry Greathouse and Samuel Kelly for carrying mails may be adjusted. be, and he is hereby, authorized and directed to adjust and settle the claim of Henry Greathouse and Samuel Kelly, for carrying the mails of the United States on route numbered sixteen thousand and one, from Placerville to Idaho City, and route sixteen thousand and two, from Payetterville to Placerville, in the Territory of Idaho, from July first, eighteen hundred and sixty-four, to July first, eighteen hundred and sixty-five, and to award and pay to the said Henry Greathouse and Samuel Kelly for said service such sum as may be in accordance with the principles of equity and justice: Provided, That the amount to be so allowed shall notProviso. exceed eight thousand dollars.
+That the Secretary of the InteriorPension to Daniel Hauser. be, and he is hereby, required to place the name of Daniel Hauser, now a citizen of Forsyth county, North Carolina, a soldier of the war of eighteen hundred and twelve, who served in the fifth regiment of North Carolina militia, upon the pension roll; and that the said Daniel Hauser be paid out of the pension fund the sum of eight dollars per month from the first day of January, eighteen hundred and sixty-nine, during the remainder of his natural life.
 
-Claim of Henry Greathouse and Samuel Kelly for carrying mails may be adjusted.
+Pension to Daniel Hauser.
 
-Proviso.
-
-Approved, March 30, 1868.
+Approved, February 19, 1869.
