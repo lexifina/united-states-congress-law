@@ -1,25 +1,11 @@
 ## An Act
 
-declaring the consent of Congress to a certain Act of the State of Maryland, and to continue for a longer time, an Act declaring the assent of Congress to certain Acts of the States of Maryland, Georgia, and Rhode Island and Providence Plantations, so far as the same respects the States of Georgia, and Rhode Island and Providence Plantations.
+to repeal part of a resolution of Congress of the twenty-ninth of August, one thousand seven hundred and eighty-eight, respecting the inhabitants of Post Saint Vincents.
 
-March 19, 1792.
+Feb. 21, 1793.
 
-[Expired.]
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That so much of the resolution Inhabitants of Post St. Vincents relieved from expense of certain surveys.of Congress of the twenty-ninth of August, one thousand seven hundred and eighty-eight, as requires the French and Canadian inhabitants, and other settlers at Post Saint Vincents, to pay for the survey of the several tracts, which they rightfully claimed, and which had been allotted to them, according to the laws and usages of the government, under which they had settled, be, and hereby is repealed : And that such surveys thereof, as may have been made, be paid for by the United States, not exceeding the rates hitherto established by Congress for making surveys.
 
-Act of May 12, 1796, ch. 26.
+Inhabitants of Post St. Vincents relieved from expense of certain surveys.
 
-Be it enacted by the Senate and House of RepresentativesConsent of Congress to operation of a certain act of Maryland; and of the United States of America in Congress assembled, That the consent of Congress be, and is hereby granted and declared to the operation of an act of the general assembly of Maryland, made and passed at a session begun and held at the city of Annapolis, on the first Monday in November last, intituled “An act empowering the wardens of the port of Baltimore to levy and collect the duty therein mentioned.”
-
-Consent of Congress to operation of a certain act of Maryland; and
-
-And be it further enacted, That the act, intituled “An actassent to certain acts, Maryland &c. continued as to Georgia and R. Island. declaring the assent of Congress to certain acts of the states of Maryland, Georgia, and Rhode Island and Providence Plantations,” shall be continued, and is hereby declared to be in full force, so far as the same respects the states of Georgia, and Rhode Island and Providence1790, ch. 43. Plantations.
-
-assent to certain acts, Maryland &c. continued as to Georgia and R. Island.
-
-1790, ch. 43.
-
-And be it further enacted, That this act shall be and continueLimitation. in force for the term of three years, and from thence to the end of the next session of Congress, and no longer.
-
-Limitation.
-
-Approved, March 19, 1792.
+Approved, February 21, 1793.
