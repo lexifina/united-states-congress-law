@@ -1,21 +1,19 @@
-## Joint Resolution
+## An Act
 
-Permitting Anson Mills, Colonel of Third Regiment United States Cavalry, to accept and exercise the functions of boundary commissioner on the part of the United States.
+Granting a pension to Mary Martin.
 
-December 12, 1893
+December 10, 1894
 
-Resolved by the Senate and House of Representatives of the United States of America in Congress assembled,
+That the Secretary of theMary Martin. Interior be, and he is hereby, authorized and directed to place onPension. the pension roll, subject to the provisions and limitations of the Act ofVol. 26, p. 182. June twenty-seventh, eighteen hundred and ninety, the name of Mary Martin, widow of William Martin, late of Company I, Fourth Regiment of Rhode Island Volunteers: Provided, That in the event theProviso. soldier returns thisCondition. pension shall cease.
 
-Anson Mills.
+Mary Martin.
 
-Appointment authorized as commissioner Mexican boundary.
+Pension.
 
-Vol. 26, p. 1512.
-
-That Anson Mills, Colonel Third Regiment United States Cavalry, having been nominated by the President and confirmed by the Senate as a commissioner of the United States under the convention between the United States of America and the United States of Mexico concluded and signed by the contracting parties at the city of Washington March first, eighteen hundred and eighty-nine, is hereby permitted to accept and exercise the functions of said office of commissioner: Provided, Said officer shall continue toProviso.Allowance for pay. receive his emoluments in pay and allowances as Colonel in the Army while holding said office of commissioner the same as he would receive were he performing such duty under military orders and no other or additional pay or emoluments for his services as such commissioner.
+Vol. 26, p. 182.
 
 Proviso.
 
-Allowance for pay.
+Condition.
 
-Approved, December 12, 1893.
+Approved, December 10, 1894.
