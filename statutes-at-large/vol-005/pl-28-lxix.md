@@ -1,17 +1,59 @@
 ## An Act
 
-to authorize the Legislature of the several Territories to regulate the apportionment of representation, and for other purposes.
+to provide for the transportation of the mail between the United States and foreign countries, and for other purposes.
 
-June 15, 1844.
+March 3, 1845.
 
-That it shall be com-671TWENTY-EIGHTH CONGRESS. Sess. I. Ch. 70, 71. 1844.petent to the Legislatures of the several Territories, to readjust and apportion Legislatures to apportion the representation from time to time. Proviso. the representation in the two branches of their respective bodies in such manner from time to time as may seem to them just and proper: Provided, That the numbers of said bodies as authorized by existing laws shall not be increased.
+Postmaster General to make contracts.That the Postmaster General of the United States be, and he is hereby authorized, under the restrictions and provisions of the existing laws, to contract for the trans-TWENTY-EIGHTH CONGRESS. Sess. II. Ch. 69. 1845.749portation of the United States’ mail between any of the ports of the United StatesTo report the same to Congress. and a port or ports of any foreign power, whenever, in his opinion, the public interest will thereby be promoted; and it shall be his duty to report to the next ensuing Congress a copy of each of said contracts, with a statement of the amount of postage derived under the same, as farTime for which they may be made. as the returns of the department will enable him to do. And such contracts may be made, if it shall appear to the Postmaster General to be required by the public interest, for any greater period than four years, and not exceeding ten years.
 
-Legislatures to apportion the representation from time to time.
+Postmaster General to make contracts.
 
-Proviso.
+To report the same to Congress.
 
-And be it further enacted, That justices of the peace, and Justices of the peace, &c. to be elected by the people. all general officers of the militia in the several Territories shall be elected by the people in such manner as the respective Legislatures thereof may provide by law.
+Time for which they may be made.
 
-Justices of the peace, &c. to be elected by the people.
+And be it further enacted, Contracts to be made with American citizens, &c.May be discontinued by joint resolutions of Congress.That all such contracts shall be made with citizens of the United States, and the mail to be transported in American vessels, by American citizens. Each contract entered into under the provisions of this act, besides the usual stipulations for the right of the Postmaster General to discontinue the same, shall contain the further stipulation that it may, at any time, be terminated by a joint resolution of the two houses of Congress.
 
-Approved, June 15, 1844.
+Contracts to be made with American citizens, &c.
+
+May be discontinued by joint resolutions of Congress.
+
+And be it further enacted, Rates of postage.That the rates of postage to be charged and collected on all letters, packages, newspapers, and pamphlets, or other printed matter, between the ports of the United States and the ports of foreign governments enumerated herein, transported in the United States mail under the provisions of this act, shall be Between the U. S. and England or France.as follows: Upon all letters and packets not exceeding one-half ounce in weight, between any of the ports of the United States and the ports of England or France, or any other foreign port not less than three thousand miles distant, twenty-four cents, with the inland postage of the United States added, when sent through the United States mail to or from the post office at a port of the United States; upon letters and packets over one-half an ounce in weight, and not exceeding oneBetween the U. S. and the West India islands and Gulf of Mexico. ounce, forty-eight cents; and for every additional half ounce or fraction of an ounce, fifteen cents; upon all letters and packets not exceeding one-half ounce, sent through the United States mail between the ports of the United States and any of the West India islands, or islands in the gulf of Mexico, ten cents; and twenty cents upon letters and packets not exceeding one ounce; and five cents for every additional half ounce or fraction of an ounce; upon each newspaper, pamphlet and price current, sent in the mail between the United States and any of the ports and places above enumerated, three cents, with inland United States postage added when the same is transported to or from said port of the United States in the United States mail.
+
+Rates of postage.
+
+Between the U. S. and England or France.
+
+Between the U. S. and the West India islands and Gulf of Mexico.
+
+And be it further enacted, Persons not allowed to carry letters, &c. in vessels employed to transport the mail.That it shall not be lawful for any person to carry or transport any letter, packet, newspaper, or printed circular or price current, (except newspapers in use, and not intended for circulation in the country to which such vessel may be bound,) on board the vessels that may hereafter transport the United States mail, as provided for in this act; and for every violation of this provision, a penalty of five hundred dollars is hereby imposed, to be recovered by presentment, by information, orPenalty. qui tam action—one half for the use of the informer, and the other half for the use of the Post Office Department.
+
+Persons not allowed to carry letters, &c. in vessels employed to transport the mail.
+
+Penalty.
+
+And be it further enacted, Penalty for counterfeiting the post office stamp.That if any person or persons shall forge or counterfeit, or shall utter or use knowingly, any counterfeit stamp of the Post Office Department of the United States issued by authority of this act, or by any other act of Congress, within the United States, or the post office stamp of any foreign Government, he shall be adjudged guilty of felony, and, on conviction thereof in any court having jurisdiction of the same, shall undergo a confinement at hard labor for any length of time not less than two years, nor more than ten, at the discretion of the court.
+
+Penalty for counterfeiting the post office stamp.
+
+And be it further enacted, That the Postmaster General, or 750TWENTY-EIGHTH CONGRESS. Sess. II. Ch. 70. 1845.Consuls in foreign countries to pay postage on letters for the U. S.the Secretary of State, be, and he is hereby, authorized to empower the consuls of the United States to pay the foreign postage of such letters, destined for the United States, as may be detained at the ports of foreign countries for To be collected in U. S., and repaid to said consuls.the non-payment of postage; which postage shall be by the consul marked as paid by him, and the amount thereof shall be collected in the United States, as other postage, on the delivery of the letters, and repaid to said consul, or credited on his account at the State Department.
+
+Consuls in foreign countries to pay postage on letters for the U. S.
+
+To be collected in U. S., and repaid to said consuls.
+
+And be it further enacted, Preference to be given to steamships in making contracts.Steamships to be delivered on demand to the United States.The owners to receive full value therefor.Value, how to be ascertained.That the Postmaster General shall, in all cases of offers to contract for carrying the mail between any of the ports of the United States and any foreign port or place, give the preference to such bidder for the contract as shall propose to carry the mail in a steam ship or ships, and the said contractor stipulating to deliver said ship or ships to the United States, or to their proper officer, upon demand made, for the purpose of being converted into a vessel or vessels of war; the United States being bound, on their part, to pay to said owner or owners the fair full value of every such ship or vessel at the time of such delivery; said value to be ascertained by four appraisers to be appointed two by the President of the United States, and two by the owner or owners; and in case of disagreement among said appraisers, the President of the United States to select and appoint an umpire, who shall fix the value.
+
+Preference to be given to steamships in making contracts.
+
+Steamships to be delivered on demand to the United States.
+
+The owners to receive full value therefor.
+
+Value, how to be ascertained.
+
+And be it further enacted, Transportation of the mail in the Gulf of Mexico, in steamers.That the Postmaster General may, if he shall deem it to be for the public interest, make contracts to continue not exceeding ten years, for the transportation of the mail from place to place in the United States in steamboats by sea and on the Gulf of Mexico and on the Mississippi river from the mouth thereof up to the city of New Orleans, on the conditions specified in the last preceding section of this act.
+
+Transportation of the mail in the Gulf of Mexico, in steamers.
+
+Approved, March 3, 1845.
