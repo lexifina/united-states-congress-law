@@ -1,13 +1,11 @@
 ## An Act
 
-for the Relief of the legal Representatives of James Brown, deceased.
+for the Relief of John Hibbert.
 
-June 26, 1848.
+Feb. 26, 1849.
 
-Such portion of the sum of $4149 66, appropriated for their relief, as remains unpaid, to be paid the legal representatives of James Brown.
+A pension of $8 per month allowed John Hibbert.
 
-1834, ch. 201.
+That the Secretary of War be, and he is hereby, directed to place the name of John Hibbert, of Wiscasset, in the State of Maine, upon the roll of invalid pensions, and pay to the said Hibbert the sum of eight dollars per month, from the first day of January, anno Domini eighteen hundred and forty-six, during his natural life.
 
-That the Secretary of the Treasury be, and he hereby is, authorized to pay to the legal representatives of James Brown, deceased, such portion of the sum of four thousand one hundred and forty-nine dollars and sixty-six cents, appropriated by an act of Congress, approved June thirtieth, eighteen hundred and thirty-four, entitled “An Act for the relief of the legal representatives of James Brown,” as remains due and unpaid; such payment to be made to such of the legal representatives of said James Brown as shall prove to the satisfaction of the Secretary of the Treasury that they, as such representatives, are entitled under such act.
-
-Approved, June 26, 1848.
+Approved, February 26, 1849.
