@@ -1,29 +1,19 @@
 ## An Act
 
-making appropriations for the support of the Military Academy for the fiscal year ending on the thirtieth day of June, eighteen hundred and forty-five.
+for the purchase of certain copies of the History of Oregon, California, and the other Territories on the Northwest coast of America.
 
-April 12, 1844.
+Feb. 20, 1845.
 
-[Obsolete.]
+That the Secretary TWENTY-EIGHTH CONGRESS. Sess. II. Ch. 14. 1845. 723of State be, and he hereby is, authorized to purchase from RobertPurchase of 1500 copies authorized. Greenhow one thousand five hundred copies of the History of Oregon, California, and the other Territories on the northwest coast of America, published by him: Provided, That the said copies be furnished at a rate not exceeding two dollars per copy.
 
-That the following Appropriations for the fiscal year ending June 30, 1845. sums, in addition to unexpended balances, be, and the same are hereby appropriated, to be paid out of any money in the Treasury not otherwise appropriated, for the support of the Military Academy for the fiscal year commencing on the first day of July, eighteen hundred and forty-four, and ending on the thirtieth day of June, eighteen hundred and forty-five.
+Purchase of 1500 copies authorized.
 
-Appropriations for the fiscal year ending June 30, 1845.
+And be it further enacted, Appropriation therefor.That the sum of three thousand dollars, or so much thereof as may be necessary for the purchase of said books, be, and the same hereby is appropriated, out of any moneys in the Treasury not otherwise appropriated.
 
-For pay of officers, instructors, cadets and musicians, fifty-one thousand Pay of officers, &c. Commutation, &c. Commutation, of forage, &c. five hundred and thirty-eight dollars and thirty-three cents; for commutation of subsistence, thirty-three thousand one hundred and fifty dollars and forty-eight cents; for commutation of forage for officers’ horses, two thousand nine hundred and sixty-seven dollars and sixty-656TWENTY-EIGHTH CONGRESS. Sess. I. Ch. 14, 15. 1844.nine cents—Provided, That forage shall be allowed only for horses actually Proviso. mustered; for commutation of clothing for their servants, four Commutation of clothing. Increase of library. Other expenses. hundred and twenty dollars; for increase and expense of library, one thousand three hundred dollars; for the other various current and ordinary expenses, twenty-seven thousand four hundred and sixty-nine dollars.
+Appropriation therefor.
 
-Pay of officers, &c.
+And be it further enacted, Distribution thereof.That from the said copies, so purchased, one shall be furnished to the President and one to the Vice President of the United States; one to the attorney general, and one to each of the heads of the departments; one to each of the judges of the Supreme Court of the United States; one to each member of the present Congress; one to the Governor and one to the Secretary of State of each State and Territory in the Union; and that twenty copies shall be deposited in the library of Congress, twenty copies in the office of the Secretary of the Senate, and thirty copies in the library of the House of Representatives; and that the Secretary of State be, and he is hereby, authorized to distribute copies of said work to ministers and diplomatic agents of this government, and of such foreign governments as are in the habit of furnishing to this government works published by them; and to universities, colleges and literary institutions now entitled to receive congressional documents printed by order of either House, allowing one copy to each; and the remaining copies, if any, to be kept by the Secretary of State, in his department, subject to the order of Congress.
 
-Commutation, &c.
+Distribution thereof.
 
-Commutation, of forage, &c.
-
-Proviso.
-
-Commutation of clothing.
-
-Increase of library.
-
-Other expenses.
-
-Approved, April 12, 1844.
+Approved, February 20, 1845.
