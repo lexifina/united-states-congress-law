@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to Amos Witham.
+granting a Pension to Lorenzo Day.
 
-June 25, 1868.
+March 1, 1869.
 
-That the Secretary of the InteriorPension to Amos Witham. be, and he is hereby, authorized and directed to place on the pension rolls, subject to the provisions and limitations of the pension laws, the name of Amos Witham, father of Amos O. Witham, late a member of company A, thirtieth Maine volunteers, commencing August third, eighteen hundred and sixty-four.
+Pension to Lorenzo Day.
 
-Pension to Amos Witham.
+That the Secretary of the Interior be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pensions laws, the name of Lorenzo Day, late a private in company H, of the twenty-seventh regiment of Maine volunteer infantry, and pay him a pension, commencing January first, eighteen hundred and sixty-three.
 
-Approved, June 25, 1868.
+Approved, March 1, 1869.
