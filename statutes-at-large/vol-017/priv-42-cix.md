@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Peck, Van Hook, and Company.
+granting a Pension to Elizabeth Black.
 
-April 17, 1872.
+Feb. 5, 1873.
 
-Certain internal revenue tax remitted to Peck, Van Hook & Company.
+Pension to Elizabeth Black.
 
-That the Secretary of the Treasury be, and he is hereby, authorized and directed to remit and release to Peck, Van Hook, and Company, of Harrison county, State of Kentucky, the internal-revenue tax of fifty cents a gallon assessed on twenty-three FORTY-SECOND CONGRESS. Sess. II. Ch. 109, 110, 116, 117. 1872. 653 thousand one hundred and twenty-nine gallons of whiskey, in bond in their warehouse, at Cynthiana, Kentucky, and before sale destroyed by fire on the twenty-fourth day of June, eighteen hundred and sixty-nine.
+That the Secretary of the Interior be, and he is hereby, authorized and directed to place upon the pension roll, subject to the provisions and limitations of the pension laws, the name of Elizabeth Black, widow of William L. Black, late a private in company “K,” seventy-sixth regiment of Pennsylvania volunteers, from the passage of this act.
 
-Approved, April 17, 1872.
+Approved, February 5, 1873.
