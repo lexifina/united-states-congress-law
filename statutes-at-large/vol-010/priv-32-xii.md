@@ -1,29 +1,11 @@
 ## An Act
 
-to extend the Time for selling the Lands granted to the Kentucky Asylum for teaching the Deaf and Dumb.
+for the Relief of Margaret L. Worth.
 
-March 11, 1852.
+Jan. 7, 1853.
 
-That the further time Time for selling the lands granted to the Kentucky Asylum for the deaf and dumb extended. 1826, ch. 24. 1827, ch. 8, § 3. 1830, ch. 88. 1836, ch. 61. 1838, ch. 81. 1840, ch. 89. 1842, ch. 19. 1843, ch. 139. 1847, ch. 11.of five years, from and after the expiration of the time heretofore allowed, be, and the same is hereby allowed and permitted “The trustees of the Centre College of Kentucky,” who are also trustees of the Kentucky Asylum for teaching the deaf and dumb, to sell the lands heretofore granted said asylum, and confirmed to said trustees, for the use of said asylum, by acts of Congress heretofore passed.
+That the Secretary of the Interior Margaret L. Worth, to be placed on pension roll at $60 per month from May 7, 1849, for life.be directed to place the name of Margaret L. Worth, widow of the late Brevet Major-General Worth, on the pension roll, at the rate of fifty dollars a month, from the seventh day of May, eighteen hundred and forty-nine, for and during her natural life.
 
-Time for selling the lands granted to the Kentucky Asylum for the deaf and dumb extended.
+Margaret L. Worth, to be placed on pension roll at $60 per month from May 7, 1849, for life.
 
-1826, ch. 24.
-
-1827, ch. 8, § 3.
-
-1830, ch. 88.
-
-1836, ch. 61.
-
-1838, ch. 81.
-
-1840, ch. 89.
-
-1842, ch. 19.
-
-1843, ch. 139.
-
-1847, ch. 11.
-
-Approved, March 11, 1852.
+Approved, January 7, 1853.
