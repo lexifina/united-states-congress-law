@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of the Heirs of John Jackson.
+for the Relief of the Legal Representatives of Bernard Todd, deceased.
 
-July 3, 1852.
+Feb. 5, 1853.
 
-That the Secretary Payment to the legal representatives or John Jackson.of the Treasury be, and he hereby is, authorized and required to pay to the legal representatives of John Jackson, deceased, the pilot on board the Bon Homme Richard, during her brilliant action with the British frigate Serapis, in which action the said Jackson lost an arm, such a sum as will equal a pension at the rate of six dollars per month, from the fifteenth day of November, seventeen hundred and seventy-nine, to the day of said Jackson’s death, agreeably to the pledge given by the captain of the said Bon Homme Richard, and the report of the committee of the Continental Congress, made on the twenty-eighth day of September, seventeen hundred and eighty-five.
+That the Secretary of the Representatives of Bernard Todd to be paid $4,315 00.Treasury be, and he is hereby authorized and directed to pay, out of any unappropriated money in the Treasury, to the legal representatives of Bernard Todd, late of Baltimore County, Maryland, deceased, the sum of four thousand three hundred and fifteen dollars, the same being the appraised value of the buildings of the said Bernard Todd, which were THIRTY-SECOND CONGRESS. Sess. II. Ch. 57, 58. 1853. 751burnt by the British forces in September eighteen hundred and fourteen, in consequence of their being used and occupied by troops in the service of the United States for military purposes.
 
-Payment to the legal representatives or John Jackson.
+Representatives of Bernard Todd to be paid $4,315 00.
 
-Approved, July 3, 1852.
+Approved, February 5, 1853.
