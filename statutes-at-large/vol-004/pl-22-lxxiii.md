@@ -1,21 +1,27 @@
 ## An Act
 
-to amend an act, entitled “An act to extend the time for locating Virginia military land warrants, and returning surveys thereon to the general land office,” approved the twentieth day of May, one thousand eight hundred and twenty-six.
+in addition to, and in alteration of, an act entitled “An act vesting in the corporation of the city of Washington all the rights of the Washington Canal Company,” and for other purposes.
 
-April 23, 1830.
+March 2, 1833.
 
-[Expired.]
+Secretary of the Treasury to pay $150,000 to city of Washington.
 
-Act of May 20, 1826, ch. 138.
+That the Secretary of the Treasury is hereby authorized to pay, out of any moneys in the treasury not otherwise appropriated, unto the mayor, aldermen, and common council of the city of Washington, the sum of one hundred and fifty thousand dollars, to aid them in fulfilling the objects and requirements of an act entitled “An act vesting in the corporation of the city of Washington allAct of May 31, 1832, ch. 113. the rights of the Washington Canal Company, and for other purposes; approved May thirty-first, one thousand eight hundred and thirty-two: Provided, That the said mayor, aldermen, and common council, relinquishProviso. all title to the land vested in them by the eighth section of the act above named, and, also, relinquish all rights and privileges granted by the eighth, tenth, eleventh, twelfth, thirteenth, and fourteenth sections of said act: And provided, also, That the sum herein granted shall be applied toProviso. pay and extinguish any debt which has been, or may be contracted in the purchase either of the Washington City Canal, or in the completion of the same, and shall not be applicable to any other object or purpose until said debts be extinguished.
 
-Officers and soldiers of the Virginia line, &c., allowed, &c.
+Act of May 31, 1832, ch. 113.
 
-That the officers and soldiers of the Virginia line, on the continental establishment, their heirs or assigns, entitled to bounty land within the tract of country reserved by the state of Virginia, between the Little Miami and Sciota rivers, shall be allowed until the first day of January, one thousand eight hundred and thirty-two, to obtain warrants, subject, however, to the conditions, restrictions, and limitations, relating to locations, surveys, and patents contained in the act of which this is an amendment.
+Proviso.
 
-And be it further enacted, That no location shall be made byNo location to be made, &c. virtue of any warrant obtained after the said first day of January, one 396 TWENTY-FIRST CONGRESS. Sess. I. Ch. 74, 78. 1830. thousand eight hundred and thirty-two; and no patent shall issue in consequenceCertain proviso in part repealed. of any warrant obtained after that time. And that the second proviso, inserted in the first section of the above recited act, except only that part thereof which requires “a certificate of the register of the land office of Virginia, that no warrant has issued from the said land office for the same services,” be, and the same is hereby, repealed.
+Proviso.
 
-No location to be made, &c.
+And be it further enacted, That the commissioner of the publicPublic walks to be enclosed and improved. buildings is hereby authorized to cause all the open grounds belonging to the United States which, in the original plan of the city, were reserved for public walks, lying between the Maryland and Pennsylvania Avenues, to be enclosed with a wooden fence, and to lay down the same, according to such plan for the improvement thereof as the President of the United States may approve, in grass, and intersect it by suitable paths and roads for intercourse and recreation: Provided, That thereProviso. shall not be more than three streets or roads across the same to connect the streets on the north and south sides of said public grounds.
 
-Certain proviso in part repealed.
+Public walks to be enclosed and improved.
 
-Approved, April 23, 1830.
+Proviso.
+
+And be it further enacted, That there be paid out of any unappropriatedAppropriation. money in the treasury, for the purposes of the second section of this act, the sum of five thousand dollars.
+
+Appropriation.
+
+Approved, March 2, 1833.
