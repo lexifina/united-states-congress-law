@@ -1,17 +1,11 @@
 ## An Act
 
-to amend an Act entitled “An Act to provide for the prompt Settlement of public Accounts,” approved March three, eighteen hundred and seventeen.
+to enable the Holly, Wayne, and Monroe Railway Company, in the State of Michigan, to have the Subscription to its Capital Stock duly stamped.
 
-March 30, 1868.
+Feb. 19, 1869.
 
-1817, ch. 46.
+That the president of the board Holly, Wayne, and Monroe Railway Co. to have subscriptions to capital stock stamped.of directors of the Holly, Wayne, and Monroe Railway Company, in the State of Michigan, or any director of said company, may appear before the collector of the revenue of the first congressional district of the State of Michigan at any time prior to the first day of May, eighteen hundred and sixty-nine, with the subscriptions to the capital stock of said com pany, and the said collector shall, upon the payment of the proper stamps required by law, affix the proper stamps to said subscriptions to said capital stock, and note upon the margin thereof the time of his so doing; and he shall also cancel and note upon the margin thereof as aforesaid all such stamps as have already been affixed and not duly can celled; and the said subscriptions to the capital stock of said company shall thereupon be held good and valid to all intents and purposes, and may be used in all courts and places in the same manner and with like effects as if they had been originally duly stamped.
 
-Vol. iii. p. 366.
+Holly, Wayne, and Monroe Railway Co. to have subscriptions to capital stock stamped.
 
-Heads of departments not to modify balances certified to them by, &c. That the act of March three, eighteen hundred and seventeen, entitled “An act to provide for the prompt settlement of public accounts,” shall not be construed to authorize the heads of departments to change or modify the balances that may be certified to them by the commissioner of customs or the comptroller of the treasury, but that such balances, when stated by the auditor and properly certified by the comptroller as provided by that act, shall be taken and considered as final and conclusive upon the executive branch of the government, and be subject to revision only by Congress or the proper courts: Proviso.Provided, That the head of the proper department, before signing a warrant for any balance certified to him by a comptroller, may submit to such comptroller any facts in his judgment affecting the correctness of such balance, but the decision of the comptroller thereon shall be final and conclusive as hereinbefore provided.
-
-Heads of departments not to modify balances certified to them by, &c.
-
-Proviso.
-
-Approved, March 30, 1868.
+Approved, February 19, 1869.
