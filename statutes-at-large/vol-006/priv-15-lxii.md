@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Michael Jones.
+for the relief of Henry Batman.
 
-April 16, 1818.
+March 3, 1819.
 
-That there shall be paid to Michael Jones, of the $1500 to be paid him for extra services, &c.Illinois territory, out of any moneys in the treasury not otherwise appropriated, the sum of one thousand five hundred dollars, in full compensation for extra services performed, and clerk hire expended, by him while acting as register of the land office and commissioner of claims to land in the district of Kaskaskia.
+That a patent shall be granted to Henry Batman, A patent for a tract of land to be granted to him.for the north-east quarter of section thirty, of township four south, and range six east, of the second principal meridian, in the Jeffersonville district, on the final settlement certificate which has been returned to the general land office, for the payment of the principal of the purchase money on the said quarter section of land.
 
-$1500 to be paid him for extra services, &c.
+A patent for a tract of land to be granted to him.
 
-Approved, April 16, 1818.
+Approved, March 3, 1819.
