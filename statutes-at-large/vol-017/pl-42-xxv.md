@@ -1,13 +1,13 @@
 ## An Act
 
-to constitute Shreveport, in the State of Louisiana, a Port of Delivery.
+for the Extension of Time to the Winona and Saint Peter Railroad Company for the Completion of its Road.
 
-March 1, 1872.
+Jan. 10, 1873.
 
-ThatShreveport made a port of delivery.Deputy-collector, salary, &c. Shreveport, in the State of Louisiana, shall be, and is hereby, constituted a port of delivery, within the collection district of New Orleans; and there shall be appointed a deputy-collector of customs, to reside at said port, who shall receive a salary, to be determined by the Secretary of the Treasury, not exceeding fifteen hundred dollars per annum.
+Time for completion of the Winona and St. Peter Railroad extended.
 
-Shreveport made a port of delivery.
+1868, ch. 105, Vol. xiii. p. 828.
 
-Deputy-collector, salary, &c.
+That the time for the completion of the railroad from Winona, in the State of Minnesota, via Saint Peter, to a point on the Big Sioux River, south of the forty-fifth parallel of north latitude, us limited in the act entitled “An act extending the time for the completion of certain land-grant railroads in the States of Iowa and Minnesota,” approved March third, eighteen hundred and sixty-five, be extended for six months from the expiration of the time limited in the said act; and if completed within said six mouths, the said railroad shall be entitled to the benefit of the several provisions of said act, in the same maimer as if said road had been fully completed within the time therein mentioned
 
-Approved, March 1, 1872.
+Approved, January 10, 1873.
