@@ -1,13 +1,9 @@
-## An Act
+## Resolution,
 
-authorizing the Secretary of the Treasury to appoint a clerk in the office of the commissioner of the revenue, with power to sign licenses.
+for furnishing the American Antiquarian Society with a copy of the journals of Congress, and of the documents published under their order.
 
-Nov. 22, 1814.
+Resolved by the Senate and House of Representatives of the United States of America, in Congress assembled,
 
-[Obsolete.]
+That one copy of the public journals of the Senate and of the House of Representatives, and of the documents published under the orders of the Senate and House of Representatives respectively, which have been, or shall be published by virtue of a resolution of the Senate and House of Representatives, passed at the last session of Congress, be transmitted to the executive of the commonwealth of Massachusetts, for the use and benefit of the American Antiquarian Society of said commonwealth.
 
-The Secretary of the Treasury to appoint a clerk, &c.
-
-That the head of the treasury department shall be, and he is hereby authorized, from time to time, as may be requisite, to designate a clerk in the office of the commissioner of the revenue, to assist in the signing of the licenses issuing from that office; and the clerk so designated shall have power to sign his own name to such licenses; which signature shall be as valid as that of the said commissioner of the revenue.
-
-Approved, November 22, 1814.
+Approved, December 1, 1814.
