@@ -1,13 +1,13 @@
 ## An Act
 
-for the relief of Clarissa Turney.
+for the relief of John E. Hunt and others.
 
-July 9, 1842.
+March 1, 1843.
 
-That the Secretary of War be authorized and requiredTo be placed on pension roll.Act of July 4, 1836, ch. 362. to place Clarissa Turney on the roll of revolutionary pensions, under the act of eighteen hundred and thirty-six, allowing pensions to certain widows; and that she be paid at the rate of eighty dollars a year during her life, or remaining a widow, to commence on the fourth of March, eighteen hundred and thirty-one.
+That the Commissioner of Indian Affairs be, and he hereby is, authorized to pay to Forsyth and Hull, one thousand fourCertain payments to be made out of moneys due from U. S. to Ottowa-Indians. hundred and fifty-five dollars and thirty-eight cents; to R. A. Forsyth, two thousand five hundred and twenty-nine dollars; to Elisha Mack, eighty-four dollars and fifty-seven cents; to Isaac Hull, one hundred and ninety-five dollars; to James II. Forsyth, nine hundred and thirty-five dollars and forty-eight cents; to R. F. Hollister, fifty dollars; to James Wilkeson, thirty-five dollars; and to John E. Hunt, two thousand eighteen dollars and thirty-five cents, out of any moneys due, or that may hereafter become due, from the United States to the Ottowa tribe of Indians, by existing treaties, on account of an order drawn by nineteen of the chiefs, headmen, and warriors of said tribe, dated Ottowa Indian Reserve, Osage river, September two, one thousand eight hundred and thirty-nine, requesting the payment of said several sums of money, as herein directed: Provided, That each individual to whom payment isProviso. herein directed to be made shall only receive such proportion of his respective claim, out of any sum that may be due to said tribe, less than the whole amount of said claims, as his claim bears to the whole amount of said claims.
 
-To be placed on pension roll.
+Certain payments to be made out of moneys due from U. S. to Ottowa-Indians.
 
-Act of July 4, 1836, ch. 362.
+Proviso.
 
-Approved, July 9, 1842.
+Approved, March 1, 1843.
