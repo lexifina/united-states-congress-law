@@ -1,11 +1,15 @@
 ## An Act
 
-for the relief of Riddle, Becktle, and Headington, and their representatives.
+for the relief of the widow of Samuel Gibbs.
 
-March 3, 1835.
+June 15, 1836.
 
-Payment to them.That the Secretary of the Treasury pay, out of any money in the treasury not otherwise appropriated, to Riddle, Beck-tie, and Headington, and their representatives, the sum of two hundred and fifty dollars and sixty-two cents, to carry into full effect the act passed for their relief at the last Congress.
+That the Secretary of War be, and he hereby is, directed to allow and pay to the widow of Samuel Gibbs, deceased, lateAllowance to be made to her. a pensioner on the revolutionary invalid pension roll, the amount which would have become due to the said Samuel as an invalid pensioner, from the fifteenth of May, eighteen hundred and twenty-six, to the timeAct of May 15, 1828, ch. 53.Act of June 7, 1832, ch. 126. of his death, if he had not taken the benefit of any act of Congress which required him to relinquish such invalid pension as a condition of his being placed on the list of revolutionary pensioners.
 
-Payment to them.
+Allowance to be made to her.
 
-Approved, March 3, 1835.
+Act of May 15, 1828, ch. 53.
+
+Act of June 7, 1832, ch. 126.
+
+Approved, June 15, 1836.
