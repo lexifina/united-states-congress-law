@@ -1,17 +1,27 @@
 ## An Act
 
-to provide a place for the holding of the Courts of the United States in the Southern District of New York, and for other purposes.
+to provide for the extinguishment of the title of the Chippewa Indians to the Lands owned and claimed by them in the Territory of Minnesota, and State of Minnesota, and for their Domestication and Civilization.
 
-Feb. 2, 1854.
+Dec. 19, 1854.
 
-Court rooms in the Southern District of New York.
+Negotiations authorized to extinguish Chippewa titles in Wisconsin and Minnesota.
 
-That it shall be lawful for the Secretary of the Interior to provide by lease from year to year, or for a term of years, at his discretion, rooms in the city of New York for holding the courts of the United States for the southern district of New Post, p. 383.York, and for the accommodation of the judges of the said courts, and of the district attorney and marshal of the United States for the southern district of New York, and for the clerks of the circuit and district courts of said district.
+Granting to each head of a family, in fee simple, a reservation of eighty acres of land, to be selected in the territory ceded, so soon as Terms of treaties authorized.surveys shall be completed, by those entitled, which said reservations shall be patented by the President of the United States, and the patent therefor shall expressly declare that the said lands shall not be alienated or leased by the reservees, or their heirs and legal representatives, until otherwise ordered by Congress, and no change of location shall be made without the assent of the President of the United States.
 
-Post, p. 383.
+Terms of treaties authorized.
 
-Returns of process.And be it further enacted, That all orders, venires, writs, process, and recognizances in the circuit or district court of the United States for the southern district of New York, may be dated, tested and made returnable at the United States’ court-room in the city of New York, and whether made returnable at the United States’ court-room, or at the City Hall of the city of New York, shall be in fact returnable at, and shall be returned to the court-room in the city of New York, where, at the time of such return, the court shall be actually held: and that the said circuit and district courts for the southern district of New York shall be held and trials in actions therein had, at the court-rooms that may from time to time be provided for that purpose.
+The annuities to which said Indians are entitled, under existing treaties, with the consent of said Indians, together with such as may be allowed them for the cession, or cessions, under the provisions of this act, shall be equally distributed and paid them at their villages, or settlements, within the limits of the ceded territory; but the President shall be invested with THIRTY-THIRD CONGRESS. Sess. II. Ch. 10, 15. 1854.599power to cause said annuities to be commuted, from time to time, for such articles of goods, provisions, stock, cattle, implements of agriculture, the clearing and fencing of land, and the erection of buildings and other improvements, as, in bis discretion, will conduce most to promote their comfort, civilization, and permanent welfare.
 
-Returns of process.
+All the benefits and privileges granted to said Indians shall be extended to and enjoyed by the mixed bloods belonging to or connected with the tribe, and who shall permanently reside on the ceded lands.
 
-Approved, February 2, 1854.
+The laws of the United States and the Territory of Minnesota shall be extended over the Chippewa territory in Minnesota whenever the same may be ceded, and the same shall cease to be “Indian country,” except that the lands reserved to said Indians, or other property owned by them, shall be exempt from taxation and execution; and that the act 1884, ch. 161.passed thirtieth June, eighteen hundred and thirty-four, “to regulate trade and intercourse with the Indian tribes,” etc., be inoperative over the said ceded territory, except the twentieth section, which prohibits the intro duction and sale of spirituous liquors to Indians.
+
+1884, ch. 161.
+
+The President shall have power to prescribe and enforce such rules and regulations, not inconsistent with the foregoing provisions, as he may deem necessary for the effectual execution of the purposes of this act, which said rules and regulations shall be annually reported to Congress.
+
+And be it further enacted, That, for the purpose of defraying Appropriation.the expenses of said negotiations, the sum of ten thousand dollars be, and the same is hereby, appropriated out of any money in the treasury not otherwise appropriated.
+
+Appropriation.
+
+Approved, December 19, 1854.
