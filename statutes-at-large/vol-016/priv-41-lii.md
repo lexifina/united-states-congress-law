@@ -1,13 +1,11 @@
 ## An Act
 
-for the Relief of Samuel F. Butterworth and Others.
+for the Relief of Mrs. Caroline G. Gardner, Widow of Brevet Brigadier-General John L. Gardner.
 
-April 12, 1870.
+Feb. 14, 1871.
 
-That Samuel F. Butterworth,Samuel F. Butterworth and the heirs, &c. of Arnold Harris to be released from liability as sureties of William G. Kendall. and the heirs and representatives of Arnold Harris, sureties of William G. Kendall, formerly deputy-postmaster of New Orleans, Louisiana, be, and they hereby are, released from all claim which the United States may have against them as such sureties; and the Secretary of the Treasury is hereby directed to cause any judgment now or hereafter rendered, which affects said Butterworth, or said heirs and representatives of Arnold Harris, as sureties on the bond of said Kendall, to be cancelledJudgments to be discharged. and satisfied, of record; and any such judgment is hereby satisfied and discharged.
+That there be paid to Mrs.Payment to Mrs. Caroline G. Gardner. Caroline G. Gardner, widow of Brevet Brigadier-General John L. Gardner, out of any money in the treasury not otherwise appropriated, the sum of one thousand five hundred and fifty-four dollars; being two and a half per centum on sixty-two thousand one hundred and sixty-one dollars and ninety-one cents, assessed and collected by said John L. Gardner while exercising a civil duty, by order of Major-General Scott, during the time the city of Mexico was in possession of the troops of the United States.
 
-Samuel F. Butterworth and the heirs, &c. of Arnold Harris to be released from liability as sureties of William G. Kendall.
+Payment to Mrs. Caroline G. Gardner.
 
-Judgments to be discharged.
-
-Approved, April 12, 1870.
+Approved, February 14, 1871.
