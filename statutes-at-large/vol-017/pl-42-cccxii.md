@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of George A. Stevens, of the United States Navy.
+providing for the Completion of the, military Road from Santa Fé to Taos, in the Territory of Neto Mexico.
 
-June 5, 1872.
+March 3, 1873.
 
-George A. Stevens to be re-appointed in the navy.
+ThatAppropriation to complete Military road from Santa Fé to Taos. the sum of twenty-five thousand dollars be, and the same is hereby, appropriated, out of any money in the treasury of the United States not otherwise appropriated, for the completion of the military road from the city of Sarita he to Pernandez de Taos, in the Territory of New Mexico, to be expended under the direction of the Secretary of War.
 
-That the President of the United States is hereby authorized to appoint, and, with the advice and consent of the Senate, to commission, George A. Stevens to such rank in the United States navy as the circumstances of said Stevens’ case may, in his judgment, seem to justify: Provided, That the appointment hereby authorized shall not entitle the said Stevens to a position above that formerly occupied by him in the navy.
+Appropriation to complete Military road from Santa Fé to Taos.
 
-Approved, June 5, 1872.
+Approved, March 3, 1873.
