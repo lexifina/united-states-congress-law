@@ -1,11 +1,13 @@
 ## An Act
 
-for the Relief of Harriet R. Clinton.
+to relieve John Williamson, of Savannah, Georgia, of legal and political Disabilities imposed by the fourteenth Amendment of the Constitution of the United States, and for other Purposes.
 
-April 28, 1870.
+Feb. 23, 1871.
 
-Payment to Harriet R. Clinton.
+(two-thirds of each House concurringJohn Williamson relieved of legal, &c. disabilities.Vol. xv. p. 709. therein,) That all legal and political disabilities imposed by the fourteenth amendment of the Constitution of the United States, by reason of participation in the late rebellion, be, and they hereby are, removed from John Williamson, of Savannah, Georgia.
 
-That the paymaster-general of the army pay to Harriet R. Clinton, widow of Charles W. Clinton, late second lieutenant of the first regiment of Wisconsin cavalry, out of any money appropriated for the use of the pay department, the sum of seven hundred and twenty-four dollars, for military service of her said husband, from the first October, eighteen hundred and sixty-three, to the twenty-ninth of March, eighteen hundred and sixty-four, and who died in the field, without having been mustered into the United States service.
+John Williamson relieved of legal, &c. disabilities.
 
-Approved, April 28, 1870.
+Vol. xv. p. 709.
+
+Approved, February 23, 1871.
