@@ -1,11 +1,11 @@
 ## An Act
 
-for the benefit of Christopher Miller.
+concerning Thomas Shields and others.
 
-May 2, 1820.
+March 3, 1821.
 
-That Christopher Miller, of Hardin county, and Authorized to enter a tract of land without payment.state of Kentucky, be authorized to enter, without payment, at any land office of the United States north-west of the river Ohio, six hundred and forty acres of land, on any lands subject to entry at private sale; and, on return being made to the Commissioner of the General Land Office, a patent shall issue as in other cases.
+That the Secretary of the Treasury shall be, and he is hereby, authorized and required to pay to Thomas Shields, and to$3850 to be paid them for 77 prisoners, &c. the persons associated with him in capturing and delivering to the Marshal of the Louisiana district, seventy-seven prisoners, during the late 262 SIXTEENTH CONGRESS. Sess. II. Ch. 60, 61, 62. 1821. war between the United States and Great Britain, the sum of three thousand eight hundred and fifty dollars; it being fifty dollars a head, one half the bounty allowed to private armed vessels for prisoners delivered by them as aforesaid; the said money to be paid to the said Thomas Shields and his associates aforesaid, or to their legal representatives, out of any money in the treasury not otherwise appropriated, and to be divided among the said Thomas Shields and his associates aforesaid, upon the principles regulating the distribution of prize money.
 
-Authorized to enter a tract of land without payment.
+$3850 to be paid them for 77 prisoners, &c.
 
-Approved, May 2, 1820.
+Approved, March 3, 1821.
