@@ -1,21 +1,17 @@
 ## An Act
 
-making further provision for the extinguishment of the debt due to the United States, by the purchasers of public lands.
+supplementary to “An act to perfect certain locations and sales of the public lands in Missouri,” passed April the twenty-six, [sixth,] one thousand eight hundred and twenty-two.
 
-May 4, 1826.
+March 2, 1827.
 
-The provisions of the act of May 18, 1824, ch. 88, and the act explanatory thereof, May 26, 1824, ch. 176, revived and continued in force until July 4, 1827.
+Act of April 26, 1822, ch. 40.
 
-That the provisions of the act, entitled “An act to provide for the extinguishment of the debt due to the United States by the purchasers of public lands,” approved May the eighteenth, one thousand eight hundred and twenty-four, and the provisions of the act, entitled “An act explanatory of an act entitled an act to provide for the extinguishment of the debt due to the United States by the purchasers of public lands,” approved May the twenty-sixth, one thousand eight hundred and twenty-four, be, and the same are hereby, severally revived and continued in force, in all respects whatsoever, until the fourth day of July, one thousand eight hundred and twenty-seven.
+The location of lands for the relief of the inhabitants of the late county of New Madrid, to be perfected into grants.
 
-Lands forfeited under the acts of March 2, 1821, ch. 12, April 20, 1822, ch. 30, and May 10, 1800,ch. 55, sec. 5, may be redeemed.
+Act of Feb. 17, 1815, ch. 45.
 
-And be it further enacted, That the legal holder of any certificate of lands purchased from the United States, which land has reverted by virtue of the provisions of the act of the second of March, eighteen hundred and twenty-one, or the several acts supplementary thereto; or which, by virtue of the fifth section of the act of tenth of May, one thousand eight hundred, is subject to be sold for the balance due thereon NINETEENTH CONGRESS. Sess. I. Ch. 35. 1826. 159 with interest, or which, under the provisions of the said act, has become forfeited to the United States, since the first day of July, eighteen hundred and twenty, and which has not been sold, shall be permitted to redeem the same at any time previous to the first day of May, one thousand eight hundred and twenty-seven, on paying the amount of the purchase money due, exclusive of interest, with a deduction of thirty-seven and a half per cent.
+Act of July 9, 1832, ch. 180, and notes.
 
-And be it further enacted, That if the legal holder of anyIf the legal holder of any certificate shall, prior to July 1, 1827, discharge the amount due thereon, he is entitled to a remission of interest due at the day of such discharge, &c.1821, ch. 12. certificate of further credit extended to purchasers of public lands by the act of the second of March, eighteen hundred and twenty-one, entitled “An act for the relief of the purchasers of public lands, prior to the first day of July, eighteen hundred and twenty,” shall, previous to the fourth day of July, eighteen hundred and twenty-seven, discharge the amount due on such certificate, by relinquishment, or payment, or both, such holder shall be entitled to a remission of all interest due thereon at the day of such discharge, together with a deduction of thirty-seven and a half per cent, on the amount actually paid in cash.
+That the locations of lands heretofore made according to law, by virtue of warrants issued under the act of Congress, passed the seventeenth day of February, one thousand eight hundred [and] fifteen, for the relief of the inhabitants of the late county of New Madrid, in the Missouri territory, who suffered by earthquakes, in lieu of lots and out lots, in and adjacent to the villages of New Madrid and Little Prairie, and not exceeding six hundred and forty acres in the whole to any one sufferer, shall be perfected into grants in the manner prescribed by the last mentioned act of Congress, any construction thereof to the contrary notwithstanding.
 
-If the legal holder of any certificate shall, prior to July 1, 1827, discharge the amount due thereon, he is entitled to a remission of interest due at the day of such discharge, &c.
-
-1821, ch. 12.
-
-Approved, May 4, 1826.
+Approved, March 2, 1827.
