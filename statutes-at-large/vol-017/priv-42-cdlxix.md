@@ -1,13 +1,11 @@
 ## An Act
 
-for the Relief of Dwight J. McCann.
+granting a Pension to Eliza J. Humphrey, Widow of James H. Humphrey.
 
-June 10, 1872.
+March 3, 1873.
 
-That the Secretary of the InteriorClaim of Dwight J. McCann to be examined, &c. be, and he is hereby, authorized and directed to examine the claim of Dwight J. McCann, on account of losses sustained by breach of contract for the transportation of Indian supplies at Omaha, Nebraska, in May eighteen hundred and sixty-six, and to adjust and settle the same, not to exceed theAppropriation. sum of four thousand eight hundred and ninety dollars and seventy-five cents, to be paid out of any money in the treasury not otherwise appropriated, in full satisfaction thereof.
+That the Secretary of the Interior Pension to Eliza J. Humphrey.be, and he is hereby authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of Eliza J. Humphrey, widow of James H. Humphrey, late a private in company H, in the eighty-first regiment Indiana volunteer infantry, and to pay her a pension from the passage of this act as a private’s widow, and in respect to her minor children under sixteen years of age.
 
-Claim of Dwight J. McCann to be examined, &c.
+Pension to Eliza J. Humphrey.
 
-Appropriation.
-
-Approved, June 10, 1872.
+Approved, March 3, 1873.
