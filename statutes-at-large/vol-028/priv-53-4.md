@@ -1,17 +1,15 @@
-## An Act
+## Joint Resolution
 
-To authorize the Secretary of the Interior to issue a duplicate of a certain land warrant to Emma A. Ripley.
+Authorizing Rear-Admiral S. B. Luce, United States Navy, to accept a decoration from the King of Spain.
 
-December 13, 1894
+January 16, 1895
 
-Emma A. Ripley.
+Resolved by the Senate and House of Representatives of the United States of America in Congress assembled,
 
-That the Secretary of the Interior be, and he is hereby, authorized to issue to Emma A. RipleyLand warrant to issue to. duplicate of one Porterfield land warrant issued in pursuance of the Act of Congress approved April eleventh, eighteen hundred and sixty,Vol. 12, p. 836. numbered sixty, for forty acres, upon satisfactory proof of ownership and loss of same, and the execution of a bond, with good and sufficientBond. sureties, in double the market value of the warrant so to be issued, to be approved by the Secretary of the Interior, conditioned to indemnify the United States against the presentation by an innocent holder of the alleged lost warrant; and that said duplicate shall have all the legal force and effect as had the original.
+S. B. Luce, U. S. N.
 
-Land warrant to issue to.
+May accept decoration from King of Spain.
 
-Vol. 12, p. 836.
+That Rear-Admiral S. B. Luce, of the United States Navy, be, and is hereby, authorized to accept the grand cross of naval merit with the white distinction mark, conferred upon him by the King of Spain in recognition of the services rendered by that officer as a delegate of his Government in the commemoration of the fourth century of the discovery of America, and his active cooperation toward the brilliancy of the acts with which the event has been celebrated.
 
-Bond.
-
-Approved, December 13, 1894.
+Approved, January 16, 1895.
