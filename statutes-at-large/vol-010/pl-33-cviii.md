@@ -1,37 +1,19 @@
 ## An Act
 
-making Appropriations for the Payment of Invalid and other Pensions of the United States for the year ending the thirtieth of June, one thousand eight hundred and fify-five.
+making an Appropriation for completing the Public Buildings of Oregon Territory, and Minnesota.
 
-July 27, 1854.
+Feb. 17, 1855.
 
-Appropriation.
+That the sum of sixty-seven thousand dollars be, and the same is hereby, granted and appropriated, Appropriation for public buildings in Oregon and Minnesota.out of any unappropriated money in the treasury, to defray the expenses of completing the public buildings in the Territory of Oregon, which are now commenced and partially completed.
 
-That the following sums be, and the same are hereby, appropriated, out of any money in the treasury not otherwise appropriated, for the payment of pensions for the year ending the thirtieth of June, one thousand eight hundred and fifty-five;
+Appropriation for public buildings in Oregon and Minnesota.
 
-For invalid pensions, under various acts, three hundred and twelve thousand five hundred dollars;
+And be it further enacted, That of the said sum of sixty-seven thousand dollars the sum of forty thousand dollars shall be expended, How to be expended.according to the provisions of the act of the legislative assembly relating to the public buildings of the territory, in completing the penitentiary; and the sum of twenty-seven thousand dollars shall be expended, according to the provisions of said act, in completing the state-house, or house for the meeting of the legislative assembly: Provided, The commissioners elected to superintend the erection of said buildings shall cause the said money to be so expended as to insure the completion of said buildings without additional expense to the United States.
 
-1685, oh. 362.For pensions to widows and orphans, under acts of the fourth of July, one thousand eight hundred and thirty-six, and twenty-first of July, 1848, ch. 108.one thousand eight hundred and forty-eight, ninety-six thousand dollars;
+How to be expended.
 
-1685, oh. 362.
+And be it further enacted, That the sum of eleven thousand five hundred dollars be, and the same is hereby, appropriated to complete Appropriation for capitol and workshop in Minnesota.the territorial capitol and build a workshop for the territorial prison in the Territory of Minnesota, in accordance with estimates made by the agent appointed by the Secretary of the Treasury, said sum to be expended under the direction of the Secretary of the Treasury.
 
-1848, ch. 108.
+Appropriation for capitol and workshop in Minnesota.
 
-1836, ch. 189.For pensions to widows, under acts of the seventh of July, one thousand eight hundred and thirty-eight, third of March, one thousand eight 1843, ch. 102.1844, oh. 102.hundred and forty-three, and seventeenth of June, one thousand eight hundred and forty-four, ten thousand dollars;
-
-1836, ch. 189.
-
-1843, ch. 102.
-
-1844, oh. 102.
-
-1848, ch. 8.For pensions to widows, under acts of the second of February, one 1848, oh. 120.thousand eight hundred and forty-eight, and twenty-ninth of July, one thousand eight hundred and forty-eight, fifty-six thousand dollars;
-
-1848, ch. 8.
-
-1848, oh. 120.
-
-1863, ch. 41.For pensions and half-pay to widows and orphans, under act of the third of February, one thousand eight hundred and fifty-three, three hundred and seventy-six thousand two hundred dollars.
-
-1863, ch. 41.
-
-Approved, July 27, 1854.
+Approved, February 17, 1855.
