@@ -1,13 +1,11 @@
 ## An Act
 
-for the Relief of Abraham R. Fannin.
+for the Relief of Francis Sommerauer.
 
-July 29, 1846.
+March 3, 1847.
 
-That the SecretaryAccounts of A. B. Fannin to be audited and settled. of the Treasury be, and he is hereby, authorized to settle, upon principles of justice and equity, the accounts of Abraham B. Fannin, formerly collector of the customs for the district of Savannah, in the State of Georgia: Provided, That the credits which may be given inProviso. such settlement on account of expenses incurred by and allowed to him per annum, as collector aforesaid, shall not exceed the expenses incurred by and allowed per annum to his successor in said office, nor make any balance due from or payable by the United States to said Fannin.
+Pension of $8 per month allowed to Francis Sommerauer.
 
-Accounts of A. B. Fannin to be audited and settled.
+That the Secretary of War place the name of Francis Sommerauer on the invalid pension roll, and pay him at the rate of eight dollars per month, for and during his natural life, commencing from and after the twenty-fifth February, eighteen hundred and forty-six.
 
-Proviso.
-
-Approved, July 29, 1846.
+Approved, March 3, 1847.
