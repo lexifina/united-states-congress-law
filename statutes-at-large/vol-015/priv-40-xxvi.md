@@ -1,15 +1,13 @@
 ## An Act
 
-supplementary to an Act for the Relief of Hiram Paulding, Rear-Admiral of the United States Navy.
+to confirm the Title to certain Land to the Pueblo of Santa Ana, in the Territory of New Mexico.
 
-March 30, 1867.
+Feb. 9, 1869.
 
-That there be appropriated, outAppropriation to pay claim of Rear-Admiral Hiram Paulding.1867, ch. 109.Vol. xiv. p. 626. of any money in the treasury not otherwise appropriated, a sufficient sum to pay the claim of Rear-Admiral Hiram Paulding, as provided for by an act of Congress at the last session, the said sum not to exceed three thousand six hundred and fifty-three dollars and ninety-two cents.
+Title to certain lands in New Mexico, confirmed to the pueblo of Santa Ana.
 
-Appropriation to pay claim of Rear-Admiral Hiram Paulding.
+That the lands claimed by and belonging to the pueblo of Santa Ana, in the Territory of New Mexico, lying upon the Jernez or Santa Ana river, and not exceeding four square leagues in extent, as reported by the surveyor-general of said Territory in his report to the Secretary of the Interior, of January fifth, eighteen hundred and sixty-seven, be, and the same is hereby, confirmed, and the commissioner of the general land office shall issue the necessary instructions for the survey of said claim, and upon the return and filing in his office of such survey and plot, said commissioner shall issue a Proviso.patent therefor: Provided, however, That the confirmation shall only be construed as a relinquishment of title on the part of the United States, and shall not affect any adverse valid right, should any such exist.
 
-1867, ch. 109.
+Proviso.
 
-Vol. xiv. p. 626.
-
-Approved, March 30, 1867.
+Approved, February 9, 1869.
