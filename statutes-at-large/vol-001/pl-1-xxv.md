@@ -1,19 +1,19 @@
 ## An Act
 
-for giving effect to an act intituled “An act providing for the enumeration of the Inhabitants of the United States,” in respect to the state of Rhode Island and Providence Plantations.
+supplementary to the act making provision for the reduction of the Public Debt.
 
-July 5, 1790.
+March 3, 1791.
 
-[Obsolete.]
+Loans in Holland of 3,000,000 florins, at 5 percent. Per annum,
 
-Be it enacted by the Senate and House of RepresentativesAct for enumeration declared in force as to R. Island. of the United States of America in Congress assembled, That the act passed the present session of Congress, intituled “An act providing for the enumeration of the inhabitants of the United States,” shall be deemedAct of March 1, 1790, ch. 2. to have the like force and operation within the state of Rhode Island and Providence Plantations, as elsewhere within the United States; and all the regulations, provisions, directions, authorities, penalties, and other matters whatsoever, contained or expressed in the said act, and which are not locally inapplicable, shall have the like force and effect within the said state, as if the same were repeated and re-enacted in and by this present act.
+1790, ch. 47.
 
-Act for enumeration declared in force as to R. Island.
+whereon the charges are four and a half per cent.
 
-Act of March 1, 1790, ch. 2.
+Be it enacted and declared by the Senate and House of Representativesdeclared to be within the meaning of the act providing for the reduction of the public debt, and also further loans on the like terms. of the United States of America in Congress assembled, That the loan aforesaid shall be deemed and construed to be within the true intent and meaning of the said act, intituled “An act making provision for the reduction of the public debt,” and that any farther loan, to the extent of the principal sum authorized to be borrowed by the said act, the interest whereof shall be five per centum per annum, and the charges whereof shall not exceed the said rate of four and a half per centum,1790, ch. 47. shall, in like manner, be deemed and construed to be within the true intent and meaning of the said act.
 
-And be it further enacted, That the marshal of the district ofSalary of the marshal. Rhode Island shall receive, in full compensation for the performance of all the duties and services confided to, and enjoined upon him by this act, one hundred dollars.
+declared to be within the meaning of the act providing for the reduction of the public debt, and also further loans on the like terms.
 
-Salary of the marshal.
+1790, ch. 47.
 
-Approved, July 5, 1790.
+Approved, March 3, 1791.
