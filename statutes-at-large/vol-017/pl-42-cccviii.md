@@ -1,67 +1,49 @@
 ## An Act
 
-to provide for the Removal of the Flathead and other Indians from the Bitter Root Valley, in the Territory of Montana.
+to amend an Act entitled “An Act governing the colored Schools of the District of Columbia.
 
-June 5, 1872.
+March 3, 1873.
 
-That it shall be the duty of theFlathead and other Indians to be removed from Bitter Root valley to the Jocko reservation. President, as soon as practicable, to remove the Flathead Indians, (whether of full or mixed bloods,) and all other Indians connected with said tribe, and recognized as members thereof, from Bitter Root valley, in the Territory of Montana, to the general reservation in said Territory, (commonly known as the Jocko reservation,) which by a treaty concluded at Hell Gate, in the Bitter Root valley, July sixteenth, eighteen hundredVol. xii. pp. 975, 976 and fifty-five, and ratified by the Senate March eighth, eighteen hundred and fifty-nine, between the United States and the confederated tribes of227FORTY-SECOND CONGRESS. Sess. II. Ch. 308. 1872. Flathead, Kootenai, and Pend d’Oreille Indians, was set apart and reserved for the use and occupation of said confederated tribes.
+ThatTrustees of schools for colored children in Washington and Georgetown, their appointment, number and residence; the board of trustees of schools for colored children in the cities of Washington and Georgetown, District of Columbia, shall consist of nine trustees, seveu of whom shall be citizens of Washington, and two shall be citizens of Georgetown, who shall be appointed by the governor of the District of Columbia.
 
-Flathead and other Indians to be removed from Bitter Root valley to the Jocko reservation.
+Trustees of schools for colored children in Washington and Georgetown, their appointment, number and residence;
 
-Vol. xii. pp. 975, 976
+Thatterm of office, the trustees appointed under the provisions of this act shall be appointed in the manner following, namely: Of the seven to be appointed from the city of Washington, two shall be appointed for the term of tliree years, three for the term of two years, and twofor the term of one year from the date of their appointments, respectively; and of the two to be appointed from the city of Georgetown, one shall be appointed for the term of tliree years and one for the term of one year from the date of their appointments respectively; and in case of vacanciesvacancies. occasioned by death, resignation, or any other cause, the governor of the District of Columbia shall fill the same for the unexpired term of any such trustee.Report of board of trustees. And the said board of trustees shall be required to furnish annually, on or before the first day of April, a correct report of their transaction, to the governor of said District, who shall transmit one copy each to the council and house of delegates of the legislative assembly of said District, with suchsuggestions as he may think proper relating to said schools;Answer to requests. and any additional information that the said legislative assembly, or either branch thereof, shall, from time to time, request by resolution shall be transmitted by said board of trustees to the governor of said District, to be by him transmitted to said legislative assembly.
 
-That as soon as practicable after the passage of this act, theCertain lands in Bitter Root valley, Montana Territory, to be surveyed and open to settlement;may be sold to whom, &c. surveyor-general of Montana Territory shall cause to be surveyed, as other public lands of the United States are surveyed, the lands in the Bitter Root valley lying above the Lo-Lo fork of the Bitter Root river; and said lands shall be open to settlement, and shall be sold in legal subdivisions to actual settlers only, the same being citizens of the United States, or having duly declared their intention to become such citizens, said settlers being heads of families, or over twenty-one years of age, in quantities not exceeding one hundred and sixty acres to each settler, atQuantity and price. the price of one dollar and twenty-five cents per acre, payment to be made in cash within twenty-one months from the date of settlement, or of the passage of this act. The sixteenth and thirty-sixth sections ofSchool sections. said lands shall be reserved for school purposes in the manner provided by law. Town-sites in said valley may be reserved and entered as provided by law: Provided, That no more than fifteen townships of the landsTown sites. so surveyed shall be deemed to be subject to the provisions of this act: And provided further, That none of the lands in said valley above theProvisos. Lo-Lo fork shall be open to settlement under the homestead and pre-emption laws of the United States. An account shall be kept by the SecretaryAccount of sales to be kept, and proceeds how applied. of the Interior of the proceeds of said lands, and out of the first moneys arising therefrom there shall be reserved and set apart for the use of said Indians the sum of fifty thousand dollars, to be by the President expended, in annual instalments, in such manner as in his judgment shall be for the best good of said Indians, but no more than five thousand dollars shall be expended in any one year.
+term of office,
 
-Certain lands in Bitter Root valley, Montana Territory, to be surveyed and open to settlement;
+vacancies.
 
-may be sold to whom, &c.
+Report of board of trustees.
 
-Quantity and price.
+Answer to requests.
 
-School sections.
+ThatSecretary and treasurer, appointment, term of office.Duty of treasurer. the governor of the District of Columbia shall appoint annually, a secretary and a treasurer of the said board of trustees, whose term of office shall be for one year from the date of appointment. It shall be the duty of the treasurer to disburse the funds under the control of said board, in accordance with the provisions of the acts of Congress and the legislative assembly of the District of Columbia governing the disbursment of moneys appropriated for the support of the public schools of Washington and Georgetown, as he may be directed by a vote of a majority thereof, and to keep accurate and full accounts of all620FORTY-SECOND CONGRESS. Sess. III. Ch. 309. 310. 1873. moneys received by said board, and present proper vouchers for all expenditures, and prepare, annually, a full and correct statement of the financial transactions of said board; a copy of which statement, after being approved by the board, shall be transmitted to the governor aforesaid, whose duty it shall be to Forward copies thereof to the council and house of delegates of the District of Columbia, if requested by resolution.Pay and bond of treasurer. As compensation for his services, the treasurer shall receive five hundred dollars per annum, and he shall be required to give bond in the sum of tweuty thousand dollars, with good and sufficient securities, to be approved by the governor of the District of Columbia.Duty of Secretary. It shall be the duty of the secretary of said board to keep an accurate account of all proceedings of the board in a journal to be kept for that purpose, and to perform such other duties as appertain to his office or may be required of him by said board, and shall also act as secretary to the superintendent and perform such clerical service as may be required by said superintendent,Pay.Treasurer and secretary to attend meetings, but not to vote. and for his services he shall receive the sum of twelve hundred dollars per annum. It shall also be the duty of the treasurer and the secretary to attend all meetings of the board, but they shall not be entitled to a vote.
 
-Town sites.
+Secretary and treasurer, appointment, term of office.
 
-Provisos.
+Duty of treasurer.
 
-Account of sales to be kept, and proceeds how applied.
+Pay and bond of treasurer.
 
-That any of said Indians, being the head of a family, or twenty-oneCertain Indians may remain in the valley and pre-empt 160 acres. years of age, who shall, at the passage of this act, be actually residing upon and cultivating any portion of said lands, shall be permitted to remain in said valley and pre-empt without cost the land so occupied and cultivated, not exceeding in amount one hundred and sixty acres for each of such Indians, for which he shall receive a patent without powerPatent. of alienation: Provided, That such Indian shall, prior to August first,Notice of intent to be given before, &c. eighteen hundred and seventy-two, notify the superintendent of Indian affairs for Montana Territory that he abandons his tribal relations with said tribe, and intends to remain in said valley: And provided further,Notice to Indians. That said superintendent shall have given such Indian at least one month’s notice prior to the date last above mentioned of the provisions of this act and of his right so to remain as provided in this section of this act.
+Duty of Secretary.
 
-Certain Indians may remain in the valley and pre-empt 160 acres.
+Pay.
 
-Patent.
+Treasurer and secretary to attend meetings, but not to vote.
 
-Notice of intent to be given before, &c.
+ThatRemoval of trustees, &c. the governor of the District of Columbia shall be, and is hereby, empowered to remove any member or members, secretary or treasurer, of said board of trustees.
 
-Notice to Indians.
+Removal of trustees, &c.
 
-That in case John Owen, an actual settler in said valley, aboveJohn Owen may obtain title to certain lands, if, &c.1850, ch. 76.Vol. ix. p. 496.1853, ch. 69.Vol. x. p. 158.1854, ch. 84.Vol. x. p. 305.1864, ch. 154.Vol. xiii. p. 184.1871, ch. 131.Vol. xvi. p. 583.Disputes as to titles;how to be decided. the Lo-Lo fork, shall come within the provisions of the act of Congress of September twenty-seventh, eighteen hundred and fifty, entitled “An act to create the office of surveyor-general of the public lands in Oregon, and to provide for the survey, and to make donations to settlers of the said public lands,” and the acts amendatory thereof, he shall be permitted to establish such fact in the land-office in the said Territory of Montana, and, upon proof of compliance with the provisions of said act or acts, shall be permitted to obtain title, in the manner provided therein, to such quantity of land as he may be entitled to under the same. All disputes as to title to any lands mentioned in this act shall be decided according to the rules governing the decision of disputes in ordinary cases under the pre-emption laws of the United States.
+ThatSuperintendent of schools for colored children, appointment, term of office, and pay.Terms of office when to begin. the governor of the District of Columbia shall appoint a superintendent of schools for colored children, who shall receive the sum of two thousand five hundred dollars annually, and shall hold his office during the pleasure of the governor of the District of Columbia: Provided, That the terms of office for the several persons hereby authorized to be appointed shall begin on the first day of April, eighteen hundred and seventy-three, on which day the governor of the District of Columbia shall make the appointment herein provided for.No additional offices nor change of salaries.Proportion of school-money to be paid to treasurer. And provided also, That said board of trustees shall not create any additional offices, or change or fix the salaries of the officers connected with said board: And provided further, That the proportion of school-money now due, or that may become due, to said board from the cities of Wasliington and Georgetown shall be paid to the treasurer of said board, and not to the trustees, as now provided.
 
-John Owen may obtain title to certain lands, if, &c.
+Superintendent of schools for colored children, appointment, term of office, and pay.
 
-1850, ch. 76.
+Terms of office when to begin.
 
-Vol. ix. p. 496.
+No additional offices nor change of salaries.
 
-1853, ch. 69.
+Proportion of school-money to be paid to treasurer.
 
-Vol. x. p. 158.
-
-1854, ch. 84.
-
-Vol. x. p. 305.
-
-1864, ch. 154.
-
-Vol. xiii. p. 184.
-
-1871, ch. 131.
-
-Vol. xvi. p. 583.
-
-Disputes as to titles;
-
-how to be decided.
-
-Approved, June 5, 1872.
+Approved, March 3, 1873.
