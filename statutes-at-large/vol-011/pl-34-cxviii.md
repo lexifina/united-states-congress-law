@@ -1,11 +1,13 @@
 ## An Act
 
-to authorize and direct the Settlement of the Acconnt of the Bank of the State of Missouri for Money advanced for the Subsistence and Transportation of Volunteers.
+to construct a Building for a Custom-House and Post-Office at Perth Amboy, New Jersey.
 
-Aug. 16, 1856.
+March 3, 1857.
 
-That the proper accountingAccount of the Bunk of Missouri for moneys advanced to volunteers to be audited and settled. officers of the Treasury Department be and they are hereby authorized and directed to audit the account of the Bank of the State of Missouri against the United States, for moneys advanced in the year eighteen hundred and forty-six, for subsistence and transportation of certain companies of volunteers which, by order of General E. P. Gaines, assembled at St. Louis, Missouri, in the months of May and June of that year, with the view of being mustered into the service of the United States, in the same manner as if the said companies had been regularly received into the said service; and that the balance which may be found to be due to the said bank be paid out of any money in the Treasury not otherwise appropriated: Provided, That the amount herein authorized to be paid shall not exceed the sum of six hundred and sixty-three dollars and seventy-eight cents, and that the account be sustained by such vouchers as are required in similar cases.
+That the sum of twenty thousand dollars, with ten per cent, thereon to cover contingencies, and so much as may be required to purchase a suitable site, be and the same are hereby appropriated, out of any money in the treasury not otherwiseAppropriation for a building for a custom-house and post-office at Perth Amboy. appropriated, for the construction, in the city of Perth Amboy, in the State of New Jersey, for the accommodation of a custom-house and post-office, of a brick building perfectly fire-proof, with floors constructed of iron beams and brick arches, and an iron roof of forty-five by thirty-two feet, and thirty-two feet high: Provided, That no money herebyProviso as to site and taxes. appropriated shall be used or applied for the purpose mentioned until a valid title to the land for the site of said building shall be vested in the United States, and until the State of New Jersey shall also duly relinquish and release to the United States the right to tax or in any way assess said site, or the property of the United States that, may be thereon during the time that the United States shall be or remain the owner thereof.
 
-Account of the Bunk of Missouri for moneys advanced to volunteers to be audited and settled.
+Appropriation for a building for a custom-house and post-office at Perth Amboy.
 
-Approved, August 16, 1856.
+Proviso as to site and taxes.
+
+Approved, March 3, 1857.
