@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Benjamin B. Ferguson.
+for the relief of Joseph Simmons.
 
-June 4, 1844.
+March 3, 1845.
 
-That the Secretary of War be, and he is hereby,To be placed on pension roll. required to place the name of Benjamin B. Ferguson, of the state of Pennsylvania, on the roll of invalid pensioners, at the rate of five dollars and fifty cents per month; said pension to commence on the first day of January, one thousand eight hundred and thirty-eight, and to continue during his natural life.
+That the Secretary of War he, and he hereby is,To be placed on pension roll. directed to put the name of Joseph Simmons, of North Brookfield, in Massachusetts, upon the pension roll as an invalid pensioner, to receive at the rate of eight dollars a month, from and after the fourth day of March last.
 
 To be placed on pension roll.
 
-Approved, June 4, 1844.
+Approved, March 3, 1845.
