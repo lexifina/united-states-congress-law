@@ -1,45 +1,51 @@
 ## An Act
 
-for an amicable settlement of limits with the state of Georgia, and authorizing the establishment of a government in the Mississippi territory.
+making additional appropriations for the year one thousand seven hundred and ninety-nine.
 
-April 7, 1798.
+March 2, 1799.
 
-Act of May 10, 1800, ch. 50.
+[Obsolete.]
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,President authorized to appoint Commissioners to adjust the interfering claims to certain territory; That the President of the United States be, and he hereby is authorized to appoint three commissioners; any two of whom shall have power to adjust and determine with such commissioners as may be appointed under the legislative authority of the state of Georgia, all interfering claims of the United States and that state, to territory situate west of the river Chatahouchee, north of the thirty-first degree of north latitude, and south ofand to receive proposals for the cession of other territory claimed by Georgia. the cession made to the United States by South Carolina: And also to receive any proposals for the relinquishment or cession of the whole or any part of the other territory claimed by the state of Georgia, and out of the ordinary jurisdiction thereof.
+Specific appropriations.
 
-President authorized to appoint Commissioners to adjust the interfering claims to certain territory;
+For further expenses in carrying into effect the fifth article of the treaty of amity, commerce and navigation between the United States and Great Britain, twenty-five thousand dollars.
 
-and to receive proposals for the cession of other territory claimed by Georgia.
+For the salaries, office rent, clerk hire, and contingencies of the commissioners under the sixth article of the said treaty, and for the salary of their secretary, sixteen thousand dollars.
 
-Be it further enacted, That all the lands thus ascertainedLands ascertained to be the property of the United States how to be disposed of. as the property of the United States, shall be disposed of in such manner as shall be hereafter directed by law; and the nett proceeds thereof shall be applied to the sinking and discharging the public debt of the United States, in the same manner as the proceeds of the other public lands in the territory northwest of the river Ohio.
+For enabling the President of the United States to defray the expenses which have been and may be incurred under the act passed June the thirtieth, one thousand seven hundred and ninety-seven, intituled “An act1797, ch. 6. directing the appointment of agents in relation to the sixth article of the treaty of amity, commerce and navigation, between the United States and Great Britain,” a sum not exceeding ten thousand dollars in addition to the sum already appropriated for that purpose.
 
-Lands ascertained to be the property of the United States how to be disposed of.
+1797, ch. 6.
 
-Be it further enacted, That all that tract of country boundedCertain territory constituted a district, to be called the Mississippi territory. on the west by the Mississippi; on the north by a line to be drawn due east from the mouth of the Yasous to the Chatahouchee river; on the east by the river Chatahouchee; and on the south by the FIFTH CONGRESS. Sess. II. Ch. 28. 1798.550thirty-first degree of north latitude, shall be, and hereby is constituted President authorized to establish a government and appoint officers therein.one district, to be called the Mississippi Territory; and the President of the United States is hereby authorized to establish therein a government in all respects similar to that now exercised in the territory northwest of the river Ohio, excepting and excluding the last article of the ordinance made for the government thereof by the late Congress on the thirteenth day of July one thousand seven hundred and eighty-seven, and by and with the advice and consent of the Senate to appoint all the necessary officers therein, who shall respectively receive the same compensations for their services; to be paid in the same manner as by law established for similar officers in the territory northwest of the river Ohio; and the powers, duties and emoluments of a superintendent of Indian affairs for the southern department, shall be united with those of governor: Provided always, that if the President of the United States should find it most expedient to establish this government in the recess of Congress, he shall nevertheless have full power to appoint and commission all officers herein authorized; and their commissions shall continue in force until the end of the session of Congress next ensuing the establishment of the government.
+For the salaries of the commissioners, under the seventh article of the said treaty, sixteen thousand, six hundred and sixty-six dollars, and sixty-seven cents.
 
-Certain territory constituted a district, to be called the Mississippi territory.
+For the salaries, clerk hire, office rent, and other contingencies of the two agents residing in England, on business relative to the said seventh article, nine thousand, eight hundred and thirty-three dollars, and thirty-three cents.
 
-President authorized to establish a government and appoint officers therein.
+For further expenses in carrying into effect the treaty of amity, navigation and limits between the United States and Spain, twenty thousand dollars.
 
-Congress may hereafter divide it into two districts.
+For making good deficiencies in former appropriations for carrying into effect the engagements of the United States with the Mediterranean powers, two hundred thousand dollars.
 
-Be it further enacted, That the territory hereby constituted one district for the purposes of government, may at the discretion of Congress be hereafter divided into two districts, with separate territorial governments in each, similar to that established by this act.
+For satisfying claims, other than for registered debt, which may be allowed at the treasury of the United States, pursuant to the act,1798, ch. 51. intituled “An act respecting loan office and final settlement certificates” (in addition to former appropriations) the sum of thirty thousand dollars.
 
-Saving of the right of Georgia and of individuals to the jurisdiction of soil thereof.
+1798, ch. 51.
 
-Be it further enacted, That the establishment of this government shall in no respect impair the right of the state of Georgia, or of any person or persons either to the jurisdiction or the soil of the said territory, but the rights and claims of the said state and of all persons interested, are hereby declared to be as firm and available, as if this act had never been made.
+For the expenses of intercourse with foreign nations during the present year, in addition to the sum of forty thousand dollars appropriated by law, for that purpose, the sum of twenty-one thousand dollars.
 
-The people of this territory to be entitled to certain rights, &c.
+For the contingent expenses of intercourse with foreign nations, the sum of seventy-eight thousand, seven hundred dollars.
 
-And be it further enacted, That from and after the establishment of the said government, the people of the aforesaid territory, shall be entitled to and enjoy all and singular the rights, privileges and advantages granted to the people of the territory of the United States, northwest of the river Ohio, in and by the aforesaid ordinance of the thirteenth day of July, in the year one thousand seven hundred and eighty-seven, in as full and ample a manner as the same are possessed and enjoyed by the people of the said last mentioned territory.
+For the reimbursement of such reasonable advances of money, as have been, or during the present year, may be made by the consuls of the United States, in affording relief to sick and destitute American seamen in foreign countries, or in aiding them to return to their homes, twenty thousand dollars.
 
-Penalty on the importation of slaves from foreign parts.
+For the expenses already arisen, or which, during the present year, may be incurred, for the support and safe keeping of persons captured in French ships and vessels, eighteen thousand dollars.
 
-And be it further enacted, That from and after the establishment of the aforesaid government, it shall not be lawful for any person or persons to import or bring into the said Mississippi territory, from any port or place, without the limits of the United States, or to cause or procure to be so imported or brought, or knowingly to aid or assist in so importing or bringing any slave or slaves, and that every person so offending, and being thereof convicted before any court within the said territory, having competent jurisdiction, shall forfeit and pay, for each and every slave so imported or brought, the sum of three hundred dollars; one moiety for the use of the United States, and the other moiety for the use of any person or persons who shall sue for the same; and that every slave, so imported or brought, shall thereupon become entitled to, and receive his or her freedom.
+And be it further enacted, That the President of the UnitedCertain subjects of Algiers and Tunis to be indemnified. States shall be, and hereby is authorized to cause to be paid to certain subjects of Algiers and Tunis, the damages sustained by them from the capture or loss of certain merchandise freighted on board of vessels sailing under the flag of the United States; and that fifty-one thousand FIFTH CONGRESS. Sess. III. Ch. 29, 30. 1799.724nine hundred and eighty-seven dollars be appropriated for that purpose.
 
-$10,000 appropriated for carrying the act into effect.
+Certain subjects of Algiers and Tunis to be indemnified.
 
-And be it further enacted, That the sum of ten thousand dollars be, and hereby is appropriated, for the purpose of enabling the President of the United States to carry into effect the provisions of this act; and that the said sum be paid out of any monies in the treasury not otherwise appropriated.
+Damages and costs to be paid to the owner of the ship Niger.
 
-Approved, April 7, 1798.
+And be it further enacted, That the President of the United States shall be, and hereby is authorized and empowered to cause to be paid to the master and owner of the armed ship Niger, such costs and damages as have been, or may be awarded against the United States, pursuant to the decree of the circuit court of the United States for the district of Virginia, for the capture and detention of the said ship, by the Constitution frigate; and that eleven thousand dollars be appropriated for that purpose.
+
+How the appropriations are to be paid.
+
+And be it further enacted, That the said appropriations shall be paid out of any monies in the treasury of the United States, not otherwise appropriated.
+
+Approved, March 2, 1799.
