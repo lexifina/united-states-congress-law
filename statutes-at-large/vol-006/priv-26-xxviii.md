@@ -1,17 +1,27 @@
 ## An Act
 
-to confirm the title to a certain trad of land in the county if Mobile, in the state of Alabama.
+for the relief of the heirs of Miguel Eslava.
 
-May 27, 1840.
+March 3, 1841.
 
-That the claim of William E. Kennedy, filed Land claim confirmed.before William Crawford, commissioner, for the confirmation of the title to a piece of land claimed under Benjamin Dubroca, for eight hundred arpens, by virtue of a Spanish permit, dated the second of February, one thousand eight hundred and three, lying in the county of Mobile, and state of Alabama, and which claim is numbered one hundred and three, in the report numbered six, of said William Crawford, commissioner, and which claim was placed by said commissioner in the list of claims which “ought not to be confirmed,” be recognized as a valid May 27, 1840.claim, and that the same be confirmed, and stand in the same situation precisely as if the said claim had not been reported upon unfavorably, but, on the contrary, had been reported as a claim which ought to be confirmed, and as if said claim had been placed by said commissioner on the list of those which ought to be confirmed, whereby the said claim would have stood confirmed by the act of Act of March 3, 1819, ch. 100.Congress of the third day of March, one thousand eight hundred and nineteen, entitled “An act for adjusting the claims to land, and establishing land offices in the district east of the island of New Orleans;” and the said title is hereby confirmed accordingly for said land, for which a patent shall issue according to such survey thereof, as shall be approved by the Surveyor-General Proviso.of the United Stales for the state of Alabama: Provided, however, That this act shall be so construed as to operate as a relinquishment of the title of the United States only.
+That the decision of the register and receiver of Decision of the register, &c. respecting a land claim, confirmed.the land office for the district of St. Stephen’s, in the state of Alabama, as contained in their report bearing date the third day of May, one thousand eight hundred and thirty-two, confirming a claim of the heirs of Miguel Eslava, deceased, (being claim number three in report Act of March 2, 1829, ch. 40.number two,) and made in pursuance of the act of Congress, approved the second day of March, one thousand eight hundred and twenty-nine, entitled “ An act confirming the reports of the register and receiver for the district of St. Stephen’s, in the state of Alabama, and for other Proviso.purposes,” be, and the same is hereby, confirmed; Provided, That the confirmation provided to be made by this act shall amount only to a relinquishment, for ever, on the part of the United States, of all right Proviso.and title whatever to the land so confirmed or granted: Provided, also, That the survey and location hereafter to be made of said claims, which are hereby confirmed, shall be made in conformity with the original Spanish title-papers, unless the surveys of said claims be found variant from the grants, according to the usages of the Spanish Government; in which case, the grants are to govern.
 
-Land claim confirmed.
+Decision of the register, &c. respecting a land claim, confirmed.
 
-May 27, 1840.
-
-Act of March 3, 1819, ch. 100.
+Act of March 2, 1829, ch. 40.
 
 Proviso.
 
-Approved, May 27, 1840.
+Proviso.
+
+After the location, patents shall issue, &c.
+
+And be it further enacted, That after the proper location of the claims hereby confirmed, it shall be the duty of the Commissioner of the General Land Office to issue patents for the same, containing aProviso. reservation of the rights of all third persons: Provided, That the said patents shall be construed to convey to the claimants all such legal and equitable rights only, as may exist under the laws of nations, or under the constitution and laws of the United States, or treaties applicable to Patents to be issued to J. Hunt and A. H, Gazzam.the said grants, under and by virtue of the said Spanish grants. And it shall be also the duty of the Commissioner of the Gentyal Land Office, forthwith to issue patents to Jonathan Hunt and Audley H. Gazzam, for all such portion of said lands, for which they now hold receipts issued by the receiver of the land office at St. Stephen’s, in the state of Alabama; which patents shall contain an exception and reservation of all the rights of the said Spanish grantees, their heirs or assigns, under the titles Proviso.claimed by them under the Spanish Government: Provided, That the patents issued to the said Hunt and Gazzam shall be construed to convey to them all such rights only, as are not inconsistent with the legal or equitable rights of the said Spanish grantees, their heirs or assigns, TWENTY-SIXTH CONGRESS. Sess. II. Ch. 29, 30, 31, 32. 1841. 823 under the laws of nations, or under the constitution and laws of the United States, or treaties applicable to said grants, under and by virtue of the Spanish grants hereby confirmed.
+
+Proviso.
+
+Patents to be issued to J. Hunt and A. H, Gazzam.
+
+Proviso.
+
+Approved, March 3, 1841.
