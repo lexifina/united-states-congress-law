@@ -1,47 +1,39 @@
 ## An Act
 
-supplementary to an Act entitled “An Act to authorize the Extension, Construction, and Use of a lateral Branch of the Baltimore and Potomac Railroad into and within the District of Columbia,” approved February 5, 1867.
+granting to the Utah Central Railroad Company a Right of Way through the public Lands for the Construction of a Railroad and Telegraph.
 
-March 18, 1869.
+Dec. 15, 1870.
 
-1867, ch. 39.
+Right of way through public lands granted to Utah Central Railroad Company for railroad and telegraph,
 
-Vol. xiv. p. 387. 1870, ch. 32, 142. Post, pp. 78,161.
+That the right of way through the public lands be, and the same is hereby, granted to the Utah Central Railroad Company, a corporation created under the laws of the legislative assembly of the Territory of Utah, its successors and assigns, for the construction of a railroad and telegraph from a point at or near Ogden City, in the Territory of Utah, to Salt Lake City, in said Territory; and the right, power, and authority is [are] hereby given to said corporation to take from the public lands adjacent to the line of said road material ofmaterials for construction;extent of grant. earth, stone, timber, and so forth, for the construction thereof. Said way is granted to said railroad to the extent of two hundred feet in width on396FORTY-FIRST CONGRESS. Sess. III. Ch. 2, 3. 1870. each side of said railroad where it may pass through the public domain, including all necessary ground for station-buildings, work-shops, depots, machine-shops, switches, side-tracks, turn-tables, and water-stations : Provided, Company to file map of location with Secretary of the Interior within three months.Rates for transportation.That within three months from the passage of this act the said Utah Central Railroad Company shall file with the Secretary of the Interior a map to be approved by him, exhibiting the line of the railroad of said company, as the same has been located and constructed: Provided further, That said company shall not charge the government higher rates than they do individuals for like transportation and telegraphic service. And it shall be the duty of the Utah Central Railroad Company Running connections with certain other roads.to permit any other railroad, which has been or shall be authorized to be built by the United States, or by the legislature of the Territory of Utah, to form running connections with its road on fair and equitable terms.
 
-Baltimore and Potomac R. R. Co. may enter Washington, &c. by either of two routes.
+materials for construction;
 
-Baltimore and Potomac R. R. Co.
+extent of grant.
 
-First route.Beginning at the intersection of Boundary Street and North Carolina Avenue; thence southwestwardly along said North Carolina Avenue to South D Street; thence along South D Street westwardly to Virginia Avenue ; thence along Virginia Avenue northwestwardly to the intersection of South C Street and West Ninth Street; or,
+Company to file map of location with Secretary of the Interior within three months.
 
-First route.
+Rates for transportation.
 
-Second route.Beginning at some point on the northern shore of the eastern branch of the Potomac river between South L and South M streets; thence westwardly between said streets to the intersection of Virginia Avenue with South L and East Twelfth streets; thence along said Virginia Avenue northwestwardly to South K Street; thence along said South K Street westwardly to South Fourth Street; thence by a line curving to the right, to the north bank of the canal; and thence along the said bank of the canal northwestwardly to Virginia Avenue ; thence along Virginia Avenue northwestwardly to the intersection of South C and West Ninth streets.
+Running connections with certain other roads.
 
-Second route.
+And be it further enacted, That the United States make Express conditions of making and accepting grant.the grants herein, and that the said Utah Central Railroad Company accepts the same, upon the express condition that the said company shall not exercise the power given by section ten of chapter sixteen of the laws of the Territory of Utah, approved February nineteenth, eighteen Congress may enforce conditions.hundred and sixty-nine; and upon the further express condition that if the said company make any breach of the conditions hereof, then in such case, at any time hereafter, the United States, by its Congress, may do any and all acts and things which may be needful and necessary for the enforcement of such conditions.
 
-Settlement of land and other damages.And be it further enacted, That in all cases where the parties owning land or other property required by the said Baltimore and Potomac Railroad Company cannot agree with said company on the amount of damage claimed, either for said land or materials in the construction of its aforesaid road, and a condemnation and valuation shall have been made as provided in the act approved February five, eighteen hundred and sixty-seven, and to which this act is amendatory, either party may appeal to the supreme court of the District of Columbia within thirty Provision in cases of appeals by the company;days from the rendition of the verdict of the jury; and in all cases where the said company shall take an appeal they shall give bond to the party or parties claiming and entitled to damages in a penalty at least double the sum found by the jury, with a condition that the said company shall pay or cause to be paid such amount of damages and costs as the party may be entitled to receive on the judgement of the said supreme court, without delay, and on which bond ample and sufficient sureties shall be given, to be approved by the supreme court; and in all cases where the by the claimants.party or parties claimant shall appeal, the said company, if it shall require the immediate use of the property condemned and valued as aforesaid, before an appeal can be heard and decided, it shall be lawful for the said company to execute and tender a bond to the party aforesaid in at least double the sum found by the jury, with sureties to be approved by the supreme court, and with a condition to pay without delay such sum and costs as may be awarded by the said court without further delay; and upon the delivery or tender of such bond the said company The company may proceed to construct the road, pending the appeal, upon, &c.Where price is agreed, amount to be paid before property is taken.may proceed to the construction of their said road as if the parties claimant and the said company had agreed upon the compensation to be paid for the property to be used ; and that in all cases where the said company shall appeal and give bond as aforesaid, they may have the power to proceed in the construction of the road and appropriation of the property for the uses thereof, as if no appeal had been taken and the parties had agreed upon compensation for the property required; in all cases where the company and parties agree upon the price to be paid for land and materials, the same shall be paid before the property shall be taken and used.
+Express conditions of making and accepting grant.
 
-Settlement of land and other damages.
+Congress may enforce conditions.
 
-Provision in cases of appeals by the company;
+Railroad to be a post route and military road.And be it further enacted, That said Utah Central Railroad shall be a post route and a military road, subject to the use of the United States for postal, military, naval, and all other government service, and also subject to such regulations as Congress may impose, restricting the charges for such government transportation.
 
-by the claimants.
+Railroad to be a post route and military road.
 
-The company may proceed to construct the road, pending the appeal, upon, &c.
+Acceptance of grant by the railroad to be in writing and in three months.And be it further enacted, That the acceptance of the terms, conditions, and impositions of this act, by the said Utah Central Railroad Company, shall be signified in writing under the corporate seal of said company, duly executed pursuant to the direction of its board of directors first had and obtained, which acceptance shall be made within three months after the passage of this act, and shall be served on the President of the United States; and if such acceptance and service shall not be so made, this grant shall be void.
 
-Where price is agreed, amount to be paid before property is taken.
+Acceptance of grant by the railroad to be in writing and in three months.
 
-And be it further enacted, That the said Baltimore and Potomac Appeal to the supreme court of the District.Jurisdiction of the court.Railroad Company and any other party or parties interested, and who may consider themselves aggrieved by the verdict of the jury, shall have the right to appeal to the supreme court of the District of Columbia, which shall have jurisdiction of all such cases, and shall hear and deter-3FORTY-FIRST CONGRESS. Sess. I. Ch. 2, 3, 5. 1869.mine the same, after notice to all parties, without the intervention of a jury, and the judgement of the said court shall be final.Judgment.
+Act may be altered, &c.And be it further enacted, That Congress may at any time, having due regard for the rights of said Utah Central Railroad Company, add to, alter, amend, or repeal this act.
 
-Appeal to the supreme court of the District.
+Act may be altered, &c.
 
-Jurisdiction of the court.
-
-Judgment.
-
-And be it further enacted, That this act shall take effect fromWhen act takes effect. the date of its passage.
-
-When act takes effect.
-
-Approved, March 18, 1869.
+Approved, December 15, 1870.
