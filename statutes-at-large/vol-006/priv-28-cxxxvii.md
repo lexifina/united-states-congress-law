@@ -1,11 +1,13 @@
 ## An Act
 
-for the relief of John Wolfenden.
+for the relief of Margaret Dougherty.
 
-March 3, 1843.
+June 17, 1844.
 
-That there be paid to John Wolfenden, out of theTo be paid, annually, a sum not exceeding 8108. treasury, from any moneys not otherwise appropriated, a sum of money, annually, equal to the amount paid at the naval asylum, at Philadelphia, for the support of a seaman in the service of the United States, but not exceeding one hundred and eight dollars; said payment to be made semi-yearly, and to continue during the life of said John Wolfenden.
+That the sum of twenty dollars and eighty-five centsPayment for prize money. be, and the same is hereby, appropriated, to be paid out of any moneys in the treasury not otherwise appropriated, for the benefit of Margaret Dougherty, widow and representative of Owen Dougherty, deceased; it being the amount due to the said Owen Dougherty underAct of April 27, 1816, ch. 119. the provisions of an act entitled “An act providing for the distribution of one hundred thousand dollars among the captors of the Algerine vessels captured and restored to the Dey of Algiers,” approved April twenty-seventh, eighteen hundred and sixteen.
 
-To be paid, annually, a sum not exceeding 8108.
+Payment for prize money.
 
-Approved, March 3, 1843.
+Act of April 27, 1816, ch. 119.
+
+Approved, June 17, 1844.
