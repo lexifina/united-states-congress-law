@@ -1,15 +1,33 @@
 ## An Act
 
-relating to the Limitation of Steam Pressure on towing and freight Boats on the Mississippi Riser and its Tributaries.
+to authorize the Issuance of College Scrip to the State of Arkansas, and for other Purposes.
 
-Dec. 20, 1871.
+Dec. 13, 1872.
 
-ThatStandard steam pressure upon certain standard boilers modified.1871, ch. 100, § 11.Vol. xvi. p. 445. the provisions of an act entitled “An act to provide for the better security of life on vessels propelled in whole or in part by steam,” &c., approved February twenty-eighth, eighteen hundred and seventy-one, so far as they relate to the limitation of steam pressure of steamboats used exclusively for towing and carrying freight on the Mississippi river and its tributaries, are hereby so far modified as to substitute for such boats one hundred and fifty pounds of steam pressure in place of one hundred and ten pounds, as provided in said act for the standard pressure upon standard boilers of forty-two inches diameter, and of plates of one quarter of an inch in thickness; and such boats may, on the written permit of the supervising inspector of the district in which such boats shall carry on their business, for a period of six months from and after the passage of this joint resolution, be permitted to carry steam above the standard pressure of one hundred and ten pounds, but not exceeding the standard pressure of one hundred and fifty pounds to the square inch.
+Preamble.
 
-Standard steam pressure upon certain standard boilers modified.
+1862, ch. 130, vol. xii. p. 503.
 
-1871, ch. 100, § 11.
+1866, ch. 209, vol. xiv. p. 208.
 
-Vol. xvi. p. 445.
+1868, ch. 256, vol. xv. p. 227.
 
-Approved, December 20, 1871.
+1870, ch. 81. vol. xvi. p. 116.
+
+College scrip to be issued to the State of Arkansas and to the Florida State Agricultural College.
+
+That the Secretary of the Department of the Interior be, and he is hereby, authorized and directed to issue at once, and deliver to the secretary of the State of Arkansas, the full amount of college scrip, to wit, one hundred and fifty thousand acres, and ninety thousand acres to the secretary of the board of trustees of the Florida State Agricultural College of the State of Florida, as provided for in said act, to be used and appropriated to and for the purposes and objects in said act specified, and none other: Provided, That no scrip as aforesaid shall be delivered to the authorities of theState of Arkansas to first fund certain old bonds. State of Arkansas until said State shall have made some satisfactory arrangement by which the bonds of said State, principal and interest, now held by the United States as Indian trust funds, shall be funded in new bonds authorized to be issued by said State for this purpose.
+
+State of Arkansas to first fund certain old bonds.
+
+That the time within which the State of Indiana may complyTime within which the State of Indiana may with the provisions of the act of July twenty-third, eighteen hundred and sixty-six, entitled “An act to amend the fifth section of an act entitled398FORTY-SECOND CONGRESS. Sess. III. Ch. 4. 1872. provide an agricultural college, extended.1866, ch, 209.Vol. xiv. p, 208.‘An act donating public lands to the several States and Territories which may provide colleges for the benefit of agriculture and the mechanic arts,’ approved July second, eighteen hundred and sixty-two, so as to extend the time within which the provisions of said act shall be accepted and such colleges established,” is hereby extended so that the State of Indiana shall have the period of two years after the first day of July, eighteen hundred and seventy-two, within which to provide at least one college, as described in the fourth section of an act entitled “An act donating public lands to the several States and Territories which may provide colleges for the benefit of agriculture and the mechanic arts,” approved July second, eighteen hundred and sixty-two.
+
+Time within which the State of Indiana may
+
+provide an agricultural college, extended.
+
+1866, ch, 209.
+
+Vol. xiv. p, 208.
+
+Approved, December 13, 1872.
