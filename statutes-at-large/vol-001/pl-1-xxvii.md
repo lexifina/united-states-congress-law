@@ -1,13 +1,51 @@
 ## An Act
 
-further to provide for the Payment of the Invalid Pensioners of the United States.
+for granting lands to the Inhabitants and settlers at Vincennes and the Illinois country, in the territory northwest of the Ohio, and for confirming them in their possessions.
 
-July 16, 1790.
+March 3, 1791.
 
-Be it enacted by the Senate and House of Representatives of the UnitedMilitary pensions to be paid from 4th March, for one year, and under what regulations. States of America in Congress assembled, That the military pensions which have been granted and paid by the states respectively, in pursuance of former acts of the United States in Congress assembled, and such as by acts passed in the present session of Congress, are or shallAct of March 3, 1791, ch. 24. be declared to be due to invalids who were wounded and disabled during FIRST CONGRESS. Sess. II. Ch. 28. 1790.130the late war, shall be continued and paid by the United States from the fourth day of March last, for the space of one year, under such regulations as the President of the United States may direct.
+Be it enacted by the Senate and House of400 acres of land granted to each head of a family, and Representatives of the United States of America in Congress assembled, That four hundred acres of land be given to each of those persons, who in the year one thousand seven hundred and eighty-three, were heads of families at Vincennes or in the Illinois country, on the Mississippi, and who since that time have removed from one of the said places to the other.1804, ch. 35, sec. 3. And the governor of the territory northwest of the Ohio is hereby directed, to cause the same to be laid out for them, at their own expense,1807, ch. 34.1793, ch. 10. either at Vincennes or in the Illinois country, as they shall severally elect.
 
-Military pensions to be paid from 4th March, for one year, and under what regulations.
+400 acres of land granted to each head of a family, and
 
-Act of March 3, 1791, ch. 24.
+1804, ch. 35, sec. 3.
 
-Approved, July 16, 1790.
+1807, ch. 34.
+
+1793, ch. 10.
+
+And be it further enacted and declared, That the heads ofalso to those who have removed from said territory, families at Vincennes or in the Illinois country in the year one thousand seven hundred and eighty-three, who afterwards removed without the limits of the said territory, are notwithstanding, entitled to the donation of four hundred acres of land made by the resolve of Congress of the twenty-ninth of August, one thousand seven hundred and eighty-eight; and the governor of the said territory, upon application to him for that purpose, is hereby directed to cause the same to be laid out for such heads of families or their heirs; and shall also cause to be laid off and confirmed to such persons the several tracts of land which they may have possessed, and which before the year one thousand seven hundred and eighty-three may have been allotted to them according to the laws and usages of the government under which they had respectively settled: Provided nevertheless, That if such persons or their heirs do not returnif they return within five years. and occupy the said lands within five years, such lands shall be considered as forfeited to the United States.
+
+also to those who have removed from said territory,
+
+if they return within five years.
+
+And be it further enacted, That one hundred and fifty acresLands formerly possessed by Piankeshaw Indians confirmed to present possessors. of land, heretofore in possession of the Piankeshaw Indians, and now under actual improvement, and constituting a part of the village of Vincennes, be given to the persons who are severally in possession of the said land.
+
+Lands formerly possessed by Piankeshaw Indians confirmed to present possessors.
+
+And be it further enacted, That where lands have beenImprovers of lands claiming under a supposed grant, to have their claims confirmed. actually improved and cultivated at Vincennes, or in the Illinois country, under a supposed grant of the same, by any commandant or court claiming authority to make such grant, the governor of the said territory be, and he hereby is empowered to confirm to the persons who made such improvements, their heirs or assigns, the lands supposed to have been granted as aforesaid, or such parts thereof as he, in his discretion, may1806, ch. 40. judge reasonable, not exceeding to any one person, four hundred acres.
+
+Improvers of lands claiming under a supposed grant, to have their claims confirmed.
+
+1806, ch. 40.
+
+And be it further enacted, That a tract of land, containingLands heretofore used as a common to be appropriated thereto about five thousand four hundred acres, which for many years has been fenced and used by the inhabitants of Vincennes as a common, also a tract of land including the villages of Cohos and Prairie du Pont, and heretofore used by the inhabitants of the said villages as a common, be, and the same are hereby appropriated to the use of the inhabitants of FIRST CONGRESS. Sess. III. Ch. 28. 1791.222Vincennes and of the said villages respectively, to be used by them as a common, until otherwise disposed of by law.
+
+Lands heretofore used as a common to be appropriated thereto
+
+Militia men who have not obtained any donation of land, to receive 100 acres.
+
+And be it further enacted, That the governor of the said territory be authorized to make a grant of land not exceeding one hundred acres, to each person who hath not obtained any donation of land from the United States, and who, on the first day of August, one thousand seven hundred and ninety, was enrolled in the militia at Vincennes or in the Illinois country, and has done militia duty, the said land to be laid out at the expense of the grantees, and in such form and place as Appropriation of a tract for the Kaskaskia Indians.the said governor shall direct. Provided nevertheless, That no claim founded upon purchase or otherwise, shall be admitted within a tract of land heretofore occupied by the Kaskaskia nation of Indians, and including their village, which is hereby appropriated to the use of the said Indians.
+
+Appropriation of a tract for the Kaskaskia Indians.
+
+Grant of to P. Gibault and St. Jam Beouvais.
+
+And be it further enacted, That two lots of land heretofore in the occupation of the priests at Cahokia, and situated near that village, be, and the same is hereby granted in fee to P. Gibault; and that a tract of land at Kaskaskia, formerly occupied by the Jesuits, be laid off and confirmed to St. Jam Beouvais, who claims the same in virtue of a purchase thereof.
+
+Donation lands to be laid out according to act of Congress of June 20th, 1788.
+
+And be it further enacted, That so much of the act of Congress of the twenty-eighth of August, one thousand seven hundred and eighty-eight, as refers to the locations of certain tracts of land directed to be run out and reserved for donations, to the ancient settlers in the Illinois country, be, and the same is hereby repealed, and the governor of the said territory is directed to lay out the same, agreeably to the act of Congress of the twentieth of June, one thousand seven hundred and eighty-eight.
+
+Approved, March 3, 1791.
