@@ -1,13 +1,27 @@
-## Resolution
+## An Act
 
-concerning the recording of patents for useful inventions.
+making appropriations for the revolutionary and other pensioners of the United States, for the year one thousand eight hundred and thirty-three.
 
-March 7, 1832.
+Jan. 14, 1833.
 
-Resolved by the Senate and House of Representatives of the United States of America, in Congress assembled,
+[Obsolete.]
 
-Patents to be recorded.
+Appropriations for pensioners.
 
-That the Secretary of State, out of the proceeds arising from the fees on patents for useful inventions, discoveries, and improvements, procure the necessary books, stationery, and other accommodations for recording the patents issued and unrecorded, as well as those hereafter to be issued, and that he employ, and pay at a rate not exceeding twelve and a half cents for every hundred words, so many clerks as may be requisite, with convenient despatch, to record the same.
+That the following sums be appropriated, to be paid out of any money in the treasury not otherwise appropriated, for the pensioners of the United States, for the year one thousand eight hundred and thirty-three.
 
-Approved, March 7, 1832.
+Revolutionary pensioners.1832, ch. 126.For the revolutionary pensioners, under the several acts prior to that of the seventh June, one thousand eight hundred and thirty-two, six hundred and twenty-four thousand six hundred and eighty-five dollars, in addition to an unexpended balance of three hundred and six thousand five hundred and forty dollars.
+
+Revolutionary pensioners.
+
+1832, ch. 126.
+
+Invalid pensions.For the invalid pensions, in addition to the sum of two hundred and one thousand nine hundred and forty-two dollars in the treasury, ninety-eight thousand seven hundred and thirty-two dollars.
+
+Invalid pensions.
+
+Pensions to widows and orphans.For pensions to widows and orphans, five thousand five hundred dollars.
+
+Pensions to widows and orphans.
+
+Approved, January 14, 1833.
