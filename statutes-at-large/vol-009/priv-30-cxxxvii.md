@@ -1,11 +1,13 @@
 ## An Act
 
-for the Relief of the Heirs of Matthew Stewart.
+for the Relief of George Center.
 
-Aug. 5, 1848.
+March 3, 1849.
 
-$118 48 to be paid heirs of Matthew Stewart in full of all demands under the claims of the deceased against the United States.
+The Secretary of War to ascertain the value of the buildings of George Center at Micanopy, Fla., destroyed by order of Lieut. Col. Peirce, &c.
 
-That the Secretary of the Treasury be, and he hereby is, authorized and directed to pay to the heirs of Matthew Stewart one hundred and forty-eight dollars and forty-eight cents, in full of all demands, under his claims as set forth in the report of Colonel Totten, of the engineer corps, dated nineteenth of January, eighteen hundred and forty-six, and directed to the Hon. John W. Davis; the said sum to be paid out of any moneys in the treasury not otherwise appropriated.
+That the Secretary of War be, and he is hereby, directed to ascertain, by the best evidence which the nature of the case will admit of, the value of the houses and other property of George Center, destroyed at Micanopy, Florida, in the year eighteen hundred and thirty-six, by order of Lieutenant-Colonel B. K. Peirce, the commanding officer at that post, to prevent them from falling into the hands of the enemy; and that the amount so ascertainedAmount so ascertained to be paid him. be paid out of any money in the treasury not otherwise appropriated: Provided, That the sum so to be paid shall not exceed five thousand five hundred and sixty-nine dollars and eighty cents.
 
-Approved, August 5, 1848.
+Amount so ascertained to be paid him.
+
+Approved, March 3, 1849.
