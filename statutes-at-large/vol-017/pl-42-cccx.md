@@ -1,29 +1,21 @@
 ## An Act
 
-to confirm to the Great and Little Osage Indians a Reservation in the Indian Territory.
+to authorize the Secretary of War to survey, plat, and sell the present Cemetery Grounds upon the Fort Gratiot Military Reservation in Michigan, ana for other Purposes.
 
-June 5, 1872.
+March 3, 1873.
 
-See Post, p. 538.
+ThatPortion of Fort Gratiot military reservation granted to Port Huron for a cemetery, to be, upon request, surveyed and platted into streets, &c. and sold at public auction. so much of the Fort Gratiot military reservation, in the State of Michigan, as has heretofore been granted to the city of Port Huron for a cemetery, shall be, upon the request of said city, duly certified miller the seal thereof, surveyed and platted into streets, blocks, and lots, under the direction of the Secretary of War, in conformity to the plat of that portion of said military reservation surrounding said cemetery, lately made by Major O. M. Foe, UnitedFORTY-SECOND CONGRESS. Sess. III. Ch. 311–313. 1873.621 States engineer, and now on file in the office of the register of deeds of Saint Clair county, and shall be sold under the direction of the Secretary of WarProceeds of sale. at public vendue, and the proceeds of such sale, after paying the expenses of such survey and sale, shall be paid over to the city of Port Huron, to be used by said city for the purchase or improvement, or both, of such lands as the city may acquire for another cemetery, and for removing the remains of those buried in the present to the new cemetery, and for such other purposes as may be necessary in the change of burial-places:Lots in new cemetery. Provided, That suitable and proper lots in the new cemetery shall be granted to those having lots in the present cemetery, with like improvements, or their value, to a reasonable extent, and that reinterments not otherwise provided for shall be made at the expense of said citj, and that the city of Port Huron, shall hold such moneys in trust for the purposes herein specified, and for no other whatever;Conveyances and conveyances of the blocks and lots sold by the Secretary of War, as herein provided for, shall be made to purchasers by the said Secretary of War under such rules and regulations as be shall prescribe, and the survey and plat,Survey and plat to be recorded.Majority of citizens to consent to removal of cemetery. or a copy thereof, herein provided for, shall he recorded in the office of the register of deeds in Saint Clair county, and the same, or duly certified copies thereof, shall be evidence in all courts for all lawful purposes connected therewith; And provided further, That said city shall obtain the consent of a majority of the citizens thereof, Owning or occupying lots in said cemetery, to such removal.
 
-Preamble.
+Portion of Fort Gratiot military reservation granted to Port Huron for a cemetery, to be, upon request, surveyed and platted into streets, &c. and sold at public auction.
 
-Vol. xiv. pp. 799, 804.
+Proceeds of sale.
 
-1870, ch. 296, § 12.
+Lots in new cemetery.
 
-Vol. xvi. p. 362.
+Conveyances
 
-Reservation of the Great and Little Osage Indians.
+Survey and plat to be recorded.
 
-That in order to provide saidA tract of land west of the 96th meridian set apart as a reservation for the Great and Little Osage Indians.Boundaries. Osage tribe of Indians with a reservation, and secure to them a sufficient quantity of land suitable for cultivation, the following-described tract of country, west of the established ninety-sixth meridian, in the Indian Territory, be, and the same is hereby, set apart for and confirmed as their reservation, namely: Bounded on the east by the ninety-sixth meridian, on the south and west by the north line of the Creek country and the main channel of the Arkansas river, and on the north by the south line of the State of Kansas: Provided, That the location as aforesaid shall beLocation. made under the provisions of article sixteen of the treaty of eighteen hundred and sixty-six, so far as the same may be applicable thereto: And provided further, That said Great and Little Osage tribe of IndiansKansas Indians may be settled on the tract of the Great and Little Osage tribes. shall permit the settlement within the limits of said tract of land [of] the Kansas tribe of Indians, the lands so settled and occupied by said Kansas Indians, not exceeding one hundred and sixty acres for each member of said tribe, to be paid for by said Kansas tribe of Indians out of the proceeds of the sales of their lands in Kansas, at a price not exceeding that paid by the Great and Little Osage Indians to the Cherokee nation of Indians.
+Majority of citizens to consent to removal of cemetery.
 
-A tract of land west of the 96th meridian set apart as a reservation for the Great and Little Osage Indians.
-
-Boundaries.
-
-Location.
-
-Kansas Indians may be settled on the tract of the Great and Little Osage tribes.
-
-Approved, June 5, 1872.
+Approved, March 3, 1873.
