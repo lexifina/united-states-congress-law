@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Daniel T. Patterson.
+for the relief of the representatives of Ann Levacher De Van Brun.
 
-July 7, 1838.
+March 3, 1839.
 
-That the Secretary of the. Treasury pay to CaptainPayment for certain expenses. Daniel T. Patterson, of the navy of the United States, out of any money not otherwise appropriated, three thousand three hundred and ninety-one dollars, for extraordinary expenses incurred when he commanded the United States’ squadron in the Mediterranean, in the years eighteen hundred and thirty-two, eighteen hundred and thirty-three, eighteen hundred and thirty-four, and eighteen hundred and thirty-five, in receiving and entertaining on board of his ship the head officers of the governments of the countries where the presence of said squadron was required for the general protection of the commercial interests of his government, and for his extraordinary expenses in visiting the courts of those governments.
+That the proper accounting officers of the Treasury be, and they are hereby, authorized and directed to settle the accountAllowed seven years’ half pay of a lieutenant of Ann Levacher De Van Brun, and to allow her seven years’ half pay, to which she is entitled on account of the services of her husband, John Levacher De Van Brun, deceased, who was a lieutenant in the revolutionary war, in the Maryland continental line, and died before the close of the war; and that the sum found to be due be paid out of any motley in the treasury not otherwise appropriated, to the representatives of Ann Levacher De Van Brun.
 
-Payment for certain expenses.
+Allowed seven years’ half pay of a lieutenant
 
-Approved, July 7, 1838.
+Approved, March 3, 1839.
