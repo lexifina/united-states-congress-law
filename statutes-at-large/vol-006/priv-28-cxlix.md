@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of John Skirving.
+for the relief of the legal representatives of John Baker, deceased.
 
-March 3, 1843.
+June 17, 1844.
 
-That the Secretary of the Treasury is hereby authorized and directed to pay to John Skirving the sum of six hundred dollars,Payment far services on the public buildings. out of any moneys in the treasury not otherwise appropriated, it being for services by him performed upon the public buildings, in the years eighteen hundred and thirty-nine, eighteen hundred arid forty, and eighteen hundred and forty-one.
+That an entry of five hundred and seven acres of land, made at the land office at St. Stephens, in the state of Alabama,Land entry confirmed. by the legal representatives of John Baker, on the ninth of July, one thousand eight hundred and thirty-nine, be, and the same is hereby’, confirmed; and the said legal representatives shall be entitled to a patent therefor, as in other cases.
 
-Payment far services on the public buildings.
+Land entry confirmed.
 
-Approved, March 3, 1843.
+Approved, June 17, 1844.
