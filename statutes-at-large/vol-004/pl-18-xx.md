@@ -1,15 +1,13 @@
 ## An Act
 
-to revive and continue in force an act, entitled “An act fixing the compensations of the secretary of the Senate and clerk of the House of Representatives, if the clerks employed in their offices, and if the librarian.”
+declaring the assent of Congress to an act of the general assembly of Virginia, therein mentioned.
 
-February 20, 1824.
+March 3, 1825.
 
-[Expired.]
+Assent of Congress given to the act of Dec. 8, 1824.
 
-ThatAct of April 18, 1818, ch. 69.Compensations of the secretary of the Senate, and clerk of the House of Representatives, &c. an act, passed the eighteenth of April, one thousand eight hundred and eighteen, entitled “An act fixing the compensations of the secretary of the Senate and clerk of the House of Representatives, of the clerks employed in their offices, and of the librarian,” be, and the same is hereby, declared to be revived, and continued in force, until the first day of January, eighteen hundred and twenty-six.
+Navigation of the Appomattox.
 
-Act of April 18, 1818, ch. 69.
+That the assent of Congress is hereby given and declared to an act of the general assembly of Virginia, entitled “An act incorporating a company for the purpose of improving the navigation of the Appomattox river, from Pocahontas bridge to Broadway,” passed on the eighth day of December, one thousand eight hundred and twenty-four.
 
-Compensations of the secretary of the Senate, and clerk of the House of Representatives, &c.
-
-Approved, February 20, 1824.
+Approved, March 3, 1825.
