@@ -1,0 +1,33 @@
+## An Act
+
+to provide for designating, surveying and granting the Military Bounty Lands.(a)(a) The acts relating to the Military Bounty Lands, appropriated for services in the war between the United States and Great Britain, which commenced in 1812, are:— An act for completing the existing military establishment, December 24, 1811, chap. 10, sec. 2. An act to raise an additional military force, January 11, 1812, chap. 14, sec. 12. An act to provide for designating, surveying, and granting the military bounty lands, May 6, 1812, chap. 77. An act making provision for military services during the late war, and for other purposes, April 16, 1816, chap. 55. An act providing for cases of lost military land warrants, and discharges for faithful services, April 27, 1816, chap. 127. An act to authorize the survey of two millions of acres of the public lands in lieu of that quantity heretofore authorized to be surveyed in the territory of Michigan, as military bounty lands, April 29, 1816, chap. 164. An act to amend an act entitled, “An act making further provision for military services during the late war, and for other purposes,” March 3, 1817, chap. 107, sec. 3. An act for extending the time for obtaining military land warrants in certain cases, March 27, 1818, chap. 22. An act allowing further time to complete the issuing and locating military land warrants, February 24, 1819, chap. 41. An act to allow further time to complete the issuing and locating military land warrants, May 22, 1824, chap. 177. An act to revive an act authorizing certain soldiers in the late war to surrender the bounty lands drawn by them, and to locate others in lieu thereof, and for other purposes, May 27, 1840, chap. 9.
+
+May 6, 1812.
+
+That the President of the 729 TWELFTH CONGRESS. Sess. I. Ch. 77. 1812. United States be, and he is hereby authorized to cause to be surveyedLands set apart for satisfying military bounty claims not exceeding six millions of acres in Michigan, Illinois and Louisiana. a quantity of the public lands of the United States, fit for cultivation, not otherwise appropriated, and to which the Indian title is extinguished, not exceeding in the whole six millions of acres, two millions to be surveyed in the territory of Michigan, two millions in the Illinois territory, north of the Illinois river, and two millions in the territory of Louisiana, between the river St. Francis and the river Arkansas; the said lands to be divided into townships, and subdivided into sections and quarter sections, (each quarter section to contain, as near as possible, one hundred and sixty acres,) in the manner prescribed by law for surveying and subdividing the other public lands of the United States; the same price to be allowed for surveying as is fixed for surveying the other public lands in the same territory. And the lands thus surveyed, with theSalt springs to be excepted. exception of the salt springs and lead mines therein, and of the quantities of land adjacent thereto, as may be reserved for the use of the same by the President of the United States, and the section number sixteen in every township to be granted to the inhabitants of such township for the use of public schools, shall be set apart and reserved for the purpose of satisfying the bounties of one hundred and sixty acres, promised to the non-commissioned officers and soldiers of the United States, their heirs and legal representatives, by the act, entituled “An act for completingAct of Dec. 24, 1811, ch. 10, sec. 2.1812, ch. 14. the existing military establishment,” approved the twenty-fourth day of December, one thousand eight hundred and eleven, and by the act, entituled “An act to raise an additional military force,” approved the eleventh day of January, one thousand eight hundred and twelve.
+
+Lands set apart for satisfying military bounty claims not exceeding six millions of acres in Michigan, Illinois and Louisiana.
+
+Salt springs to be excepted.
+
+Act of Dec. 24, 1811, ch. 10, sec. 2.
+
+1812, ch. 14.
+
+And be it further enacted, That the Secretary for the departmentWarrants to be issued by the Secretary of War.Proviso. of War, for the time being, shall, from time to time, issue warrants for the military land bounties to the persons entitled thereto by the two last mentioned acts, or either of them: Provided always, that such warrants shall be issued only in the names of the persons thus entitled, and be by them or their representatives applied for within five years after the said persons shall have become entitled thereto; and the said warrants shall not be assignable or transferable in any manner whatever.
+
+Warrants to be issued by the Secretary of War.
+
+Proviso.
+
+And be it further enacted, That every person in whoseClaims to be determined by lot. favour such warrants shall have been issued, shall, on delivery of the same at the office of the Secretary of the Treasury, or of such other officer as may at the time have, by law, the superintendence of the general land-office of the United States at the seat of government, be entitled to draw by lot in such manner as the officer, at the head of the land-office, under the direction of the President of the United States, may prescribe, one of the quarter sections surveyed by virtue of the first section of this act, in either of the said territories which the person in whose favour such warrant has issued may designate. And a patentA patent to be granted. shall thereupon be granted to such person, for such quarter section, without requiring any fee therefor.
+
+Claims to be determined by lot.
+
+A patent to be granted.
+
+And be it further enacted, That no claim for the militaryClaims for military land bounties not assignable as such. land bounties aforesaid shall be assignable or transferable in any manner whatever, until after a patent shall have been granted in the manner aforesaid. All sales, mortgages, contracts, or agreements, of any nature whatever, made prior thereto, for the purpose, or with intent of alienating, pledging or mortgaging any such claim, are hereby declared and shall be held null and void; nor shall any tract of land, granted as aforesaid, be liable to be taken in execution or sold on account of any such sale, mortgage, contract or agreement, or on account of any debt contracted 730 TWELFTH CONGRESS. Sess. I. Ch. 78, 79, 80. 1812. prior to the date of the patent, either by the person originally entitled to the land or by his heirs or legal representatives, or by virtue of any process, or suit at law, or judgment of court against a person entitled to receive his patent as aforesaid.
+
+Claims for military land bounties not assignable as such.
+
+Approved, May 6, 1812.
