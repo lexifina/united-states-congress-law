@@ -1,19 +1,27 @@
 ## An Act
 
-to supply a Deficiency in the Appropriation for Compensation and Mileage of Members of the House of Representatives and Delegates from Territories, for the fiscal Year ending June thirty, in the Year eighteen hundred and seventy, and for other Purposes.
+to renew certain Grants of Land to the State of Alabama.
 
-June 6, 1870.
+March 3, 1871.
 
-Deficiency appropriation for year ending June 30, 1870.
+Former land grant to Alabama for rail-roads renewed.
 
-Compensation and mileage of members and delegates.
+1856, ch. 41.
 
-That the sum of five hundred thousand dollars, or so much thereof as may be necessary, be, and the same is hereby, appropriated for the compensation and mileage of members of the House of Representatives and delegates from Territories, to supply deficiency of appropriations for the fiscal year ending June thirtieth, eighteen hundred and seventy.
+Vol. xi. p. 17.
 
-Collection of revenue from customs.And be it further enacted, That the sum of one million four hundred thousand dollars be, and the same is hereby, appropriated to supply a deficiency in the appropriation for the expenses of collecting the revenue from customs for the fiscal year ending June thirty, eighteen hundred and seventy; and that the sum of twenty thousand dollars be appropriated for the payment of fees to special counsel in such cases wherein Special counsel.the United States are parties in interest, as the Secretary of the Treasury may deem it necessary and proper to employ the same, to be disbursed under his direction.
+See ante, p. 45.
 
-Collection of revenue from customs.
+That the grant of lands made to the State of Alabama by the act of Congress approved June three, eighteen hundred and fifty-six, entitled “An act granting public lands, in alternate sections, to the State of Alabama, to aid in the construction of certain railroads in said State,” to assist in the building of a railroad from the city of Montgomery, Alabama, to some point on the Alabama and Tennessee State line, in the direction of Nashville, is hereby revived and renewed for the use and benefit of the South and North Alabama Railroad Company, subject to all the conditions and restrictions contained in If road is not completed in three years, lands unsold to revert.Proviso.the act referred to, and subject to the further limitation, that if the said railroad is not completed within three years from the passage of this act no further sale shall be made for the benefit of said road, and the lands unsold shall revert to the United States : Provided, That the lands granted by the act hereby revived, except mineral lands, shall be sold to actual settlers only, in quantities not greater than one quarter section to any one purchaser, and for a price not exceeding two dollars and fifty cents per acre.
 
-Special counsel.
+If road is not completed in three years, lands unsold to revert.
 
-Approved, June 6, 1870.
+Proviso.
+
+Right granted to take materials from adjacent public lands.Right of way, with grounds for stations.That the right, power, and authority is hereby given to the company building the aforesaid railroad to take from the public land, adjacent to the lines of said railroad, earth, stone, and other materials for the construction thereof; and the right of way is hereby granted to the extent of one hundred feet in width on each side of said railroad where it may pass over the public lands, including all necessary grounds for stations and structures connected therewith, not exceeding forty acres at any one station.
+
+Right granted to take materials from adjacent public lands.
+
+Right of way, with grounds for stations.
+
+Approved, March 3, 1871.
