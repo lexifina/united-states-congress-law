@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of John E. Wool.
+for the relief of the legal representatives of John McCarty, deceased.
 
-Feb. 9, 1837.
+Feb. 22, 1838.
 
-That so much of the thirteenth section of the act of June thirtieth, eighteen hundred and thirty-four, entitled “An act toPart of act of June 30, 1834, ch. 162, dispensed with, so far as regards him, &c. provide for the organization of the Department of Indian Affairs,” as prescribes “that all merchandise required by any Indian treaty for the Indians payable after making of such treaty, shall be purchased under the direction of the Secretary of War, upon proposals to be received to be based on notices previously to be given,” be dispensed with so far as it may affect the purchases made by Brigadier General J. E. Wool under the eighteenth article of the treaty with the Cherokee Indians of December twenty-ninth, eighteen hundred and thirty-five, prior to the second day of November, eighteen hundred and thirty-six, and that the sums expended by him previous to that date be passed to his credit in the settlement of his accounts, and the drafts drawn by him on the Department of War on account thereof, be paid without reference to the said provisions of the said act.
+That the Secretary of the Treasury pay to the legal representatives of John McCarty, deceased, out of any money inPayment for a house destroyed. the treasury not otherwise appropriated, one thousand dollars, in full payment for his house, burnt by the enemy, at Farnham, Virginia, in the year eighteen hundred and fourteen, in consequence of said house having been occupied as a place of deposite for military stores and am-munition during the late war.
 
-Part of act of June 30, 1834, ch. 162, dispensed with, so far as regards him, &c.
+Payment for a house destroyed.
 
-Approved, February 9, 1837.
+Approved, February 22, 1838.
