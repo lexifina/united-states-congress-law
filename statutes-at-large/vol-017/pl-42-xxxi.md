@@ -1,17 +1,27 @@
 ## An Act
 
-authorizing the Secretary of the Treasury to convey the United States Branch Mint at Dahlonega, Georgia, to IM Trustees of the North Georgia Agricultural College for educational Purposes.
+supplementary to the Act entitled “An Act to prevent the Extermination of fur-bearing Animals in Alaska.”
 
-April 20, 1871.
+March 5, 1872.
 
-ThatBuilding and lands known as the United States, &c. mint at Dahlonega, Ga. to be conveyed to the North Georgia Agricultural College, when, &c.1862, Ch. 130.Vol. xii. p. 503.Conditions of conveyance. the Secretary of the Treasury be, and he is hereby, authorized and directed to convey to the trustees of the North Georgia Agricultural College, located in the town of Dahlonega, Georgia, the building known as the United States branch mint at Dahlonega, and the ten acres of land connected therewith, located on lot of land number nine hundred and forty-nine, in the twelfth district and first section of Lumpkin county; said conveyance to be made by the Secretary of the Treasury so soon as he is assured that said trustees have been properly incorporated by the laws of Georgia, and on the express condition that said building shall be used exclusively for educational purposes, and in conformity with the provisions of the act entitled “An act donating public lands to the several States and Territories which may provide colleges for the benefit of agriculture and the mechanic arts.”
+That1870, ch. 189.Vol. xvi. p. 180.Secretary of Treasury to appoint agent and assistante to manage the seal fisheries in Alaska; the Secretary of the Treasury be, and he is hereby, authorized to appoint one agent and three assistant agents, who shall be charged with the management of the seal fisheries in Alaska, and the performance of such other duties as may be assigned to them by the Secretary of the Treasury; and the eaid agent shall receive the sum of ten dollars each day, one assistant agent the eum of eight dollars each day, and two assistant agents the sum of six dollars each day while so employed;their pay and travelling expenses.Agents not to be into rested in right to take seals. and they shall also be allowed their necessary travelling expenses in going to and returning from Alaska, for which expenses vouchers shall be presented to the proper accounting officers of the treasury, and such expenses shall not exceed in the aggregate six hundred dollars each in any one year: Provided, That such agents shall never be interested, directly or indirectly, in any lease of the right to take seals, nor in any proceeds nor profits thereof, neither as owner, agent, partner, or otherwise.
 
-Building and lands known as the United States, &c. mint at Dahlonega, Ga. to be conveyed to the North Georgia Agricultural College, when, &c.
+1870, ch. 189.
 
-1862, Ch. 130.
+Vol. xvi. p. 180.
 
-Vol. xii. p. 503.
+Secretary of Treasury to appoint agent and assistante to manage the seal fisheries in Alaska;
 
-Conditions of conveyance.
+their pay and travelling expenses.
 
-Approved, April 20, 1871.
+Agents not to be into rested in right to take seals.
+
+ThatDwelling-houses for agents. the Secretary of the Treasury be, and he is hereby, authorized to erect a dwelling-house upon each of the islands of St. Paul and St. George, for the use of said agents, the cost of both not to exceed six thousand dollars.
+
+Dwelling-houses for agents.
+
+ThatAgents may administer certain oaths and take testimony. the said agents be, and they are hereby, empowered to administer oaths in all cases relating to the sendee of the United States, and to take testimony in Alaska for the use of the government in any matter concerning the public revenues.
+
+Agents may administer certain oaths and take testimony.
+
+Approved, March 5, 1872.
