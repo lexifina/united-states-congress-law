@@ -1,79 +1,69 @@
 ## An Act
 
-to incorporate a Fire Insurance Company in the city of Washington.
+to incorporate a company to build a bridge over the eastern branch of [the] Potomac, between Eleventh and Twelfth streets east, in the city of Washington.
 
-April 9, 1818.
+Feb. 24, 1819.
 
-That the subscribers to this company, their successors and assigns, shall be, and they are hereby, created a body politic,Subscribers incorporated by the name of the Franklin Insurance Company. by the name and style of the Franklin Insurance Company, and shall, by that name, have succession, and shall be able to sue and be sued, implead and be impleaded, in all courts of law in the United States.
+That the following persons, viz: William Prout, William Marbury, Samuel N. Smallwood, Timothy Winn, and AdamW. Prcut and others constituted a board of commissioners to receive subscriptions.Capital. Lindsay, or any three of them, be, and are hereby, constituted a board of commissioners, with full power and authority to open, or cause to be opened, books for receiving and entering subscriptions, for raising a capital stock, not exceeding twenty-five thousand dollars, in shares of one hundred dollars each, for the purpose of erecting a bridge between Eleventh and Twelfth streets east, in the city of Washington, over the eastern branch, to the most convenient landing on the opposite shore, and making such other incidental works, and defraying such other incidental expenses, as shall be required by this act, or deemed necessary or expedient by the company, hereinafter named; the time, place, and manner, of receiving and entering such subscriptions, to be ascertainedNotice by advertisement.Proviso. by the said board of commissioners, and duly advertised in such newspapers as they may deem expedient: Provided, That the time [to] be fixed upon, by the said board of commissioners, for opening books for receiving said subscriptions, shall be on or before the second Monday in March next; and that no subscription shall be received, unless the sum of ten dollars be first paid into the hands of the person authorized to receive the same, on each share subscribed for.
 
-Subscribers incorporated by the name of the Franklin Insurance Company.
-
-And be it further enacted, That a subscription be openedSubscription to be opened in Washington. in the city of Washington, under the direction of John Davidson, Satterlee Clark, Alexander Kerr, R. C. Weightman, Benjamin G. Orr, William Brent, Samuel Miller, and William Doughty, or a majority of them, for raising a capital stock of two hundred and fifty thousand dollars,Capital.Terms of subscription. in shares of twenty-five dollars each; and that each person, upon subscribing, pay to the persons above mentioned, five dollars upon each share so subscribed for; and that the remainder of the said twenty-five dollars shall be secured by negotiable notes, signed and endorsed to the satisfaction of the aforesaid John Davidson, Satterlee Clark, Alexander Kerr, R. C. Weightman, Benjamin G. Orr, William Brent, Samuel Miller, and William Doughty, or a majority of them, and payment thereof may be thereafter demanded, at such times, and in such proportions, as the president and directors, hereafter mentioned, shall judge adviseable, giving six weeks’ notice in at least three of the gazettes printed in the District of Columbia.
-
-Subscription to be opened in Washington.
+W. Prcut and others constituted a board of commissioners to receive subscriptions.
 
 Capital.
 
-Terms of subscription.
-
-And be it further enacted, That every subscriber shall beSubscribers may vote in person or by proxy. entitled to vote by himself, his agent, or proxy, appointed under his hand and seal, attested by two witnesses, at all elections made by virtue of this act; and shall have as many votes as he holds shares, as far as ten shares; one vote for every five shares, which he may hold over ten shares, as far as fifty other shares; and one vote for every thirty shares, which he may hold over sixty shares; and every stockholder, (not in debt to the company,) may, with the assent of the president and directors,Stockholders may transfer their stock, &c. in person, or by power of attorney, assign and transfer his stock in the company, in the books of the same, or any part thereof, not being less than a whole share; but no stockholder, indebted to the company, shall be permitted to make a transfer, or receive a dividend, until such debt is paid, or secured to the satisfaction of the president and directors.
-
-Subscribers may vote in person or by proxy.
-
-Stockholders may transfer their stock, &c.
-
-And be it further enacted, That as soon as five thousandA meeting to be called, when. shares shall be subscribed, the persons hereby authorized to receive subscriptions shall call a meeting of the subscribers, giving two weeks’ notice in two of the papers printed within the district; and the subscribers who shall assemble in person, or by proxy, shall choose by ballot, from 204 FIFTEENTH CONGRESS. Sess. I. Ch. 44. 1818. Twelve directors to be chosen by ballot, &c.among the stockholders, by a majority of votes, twelve directors, who shall continue in office until the first Monday in June, in the year one thousand eight hundred and nineteen; on which Monday in June, in every succeeding year thereafter, an election shall be held for twelve directors, as aforesaid, who shall continue in office for one year from the time of their election, and until others be chosen in their stead. And A president to be chosen, &c.the said directors, at their first meeting, shall choose, from among themselves, or from the stockholders at large, a president, and allow him a reasonable compensation for his services; and in case of death, removal, resignation, or other disqualification, of the president, or any of the directors, the remaining directors may elect others to supply their places during the remainder of the term for which they were chosen; and in every case where one of the directors shall be chosen president, the vacancy shall be supplied, as in the case of death, removal, or resignation.Committee of elections, &c. That the persons hereby authorized to receive subscriptions, or any three of them, be a committee to superintend the first election of directors, and a committee of three stockholders, not being directors, be appointed by the directors to superintend every succeeding election.
-
-A meeting to be called, when.
-
-Twelve directors to be chosen by ballot, &c.
-
-A president to be chosen, &c.
-
-Committee of elections, &c.
-
-President and directors may make by-laws, &c.
-
-And be it further enacted, That the president and directors shall have power to ordain and make such by-laws, ordinances, and regulations, as shall appear necessary for regulating and conducting the concerns of the company, not being contrary to this act or the laws and Funds of the company may be vested, &c.constitution of the United States. And the funds of the company, as they shall arise, may be vested in the funded stock of the United States, or of any individual state, or in the stock of any incorporated bank.
-
-Funds of the company may be vested, &c.
-
-Members of the company not liable further than property in the capital, &c.
+Notice by advertisement.
 
 Proviso.
 
-And be it further enacted, That the members of the company shall not be liable for any loss, damage, or responsibility, other than the property they have in the capital or funds of the company, to the amount of the shares respectively held by them, and any profits arising therefrom not divided: Provided, The said corporation shall, from time to time, apply all sums of money received by them for premiums, to the payment of losses in the first instance, and to make up the amount of their original capital, whenever it shall have suffered any diminution by losses.
+And be it further enacted, That whenever two hundred of theSubscribers shall be incorporated, when. said shares shall be subscribed for, all persons who may then be, or thereafter may become, the actual holders or proprietors of shares in the said capital stock, either as subscribers for the same, or as the legal representatives, successors, or assignees, of such subscribers, shall be, and they are hereby, made and created a body politic and corporate, by the 226 FIFTEENTH CONGRESS. Sess. II. Ch. 44. 1819. name and style of “The Navy Yard Bridge Company;” and by that name may sue and be sued, implead and be impleaded, and do and suffer all acts, matters, and things, which a body politic and corporate may lawfully do and suffer; and may have a common seal, and the same may break and alter at pleasure, and may make all by-laws, rules, and regulations, and ordinances, for the good government of said company, and for carrying into effect the objects of their institution, so that such bylaws, rules, regulations, and ordinances, be not repugnant to the laws of the United States, in force within the District of Columbia.
 
-President and directors empowered to dispose of unsold shares, &c.
+Subscribers shall be incorporated, when.
 
-And be it further enacted, That the president and directors, for the time being, shall have power to dispose of, according to the provisions of the second section of this act, the shares which may remain unsold at the formation of the company; and they shall have power, also, to provide, by purchase, or otherwise, a suitable place for an office, to make all rules and regulations for conducting the business of insurance and the concerns of the company, not provided for by this act; to appoint a secretary, and such other officers as they may find necessary; and to make such compensation for their services as they may deem proper; that they shall have full power and authority to make insurances against Policies signed by the president, &c. obligatory.fire, on any and every description of property. All policies of insurance and other contracts, made by said company, signed by the president and countersigned by the secretary, shall be obligatory on said company, and have the same effect as if the said policies and contracts had been attested by corporate seal.
+Rules of voting.
 
-Policies signed by the president, &c. obligatory.
+And be it further enacted, That at all elections for directors and officers of said company, each and every member of the said company shall be entitled to as many votes as he or she may hold shares of Election of officers.the capital stock of said company, and may vote by proxy, executed under their hands and seals, in the presence of two witnesses; and that when two hundred of the said shares shall be subscribed for, as aforesaid, or as soon after as may be, the said board of commissioners shall call a meeting of the company, at some convenient place in the city of Washington, giving at least three weeks’ notice thereof, by public advertisement, in one or more newspapers published in the District of Columbia; and the said company shall then and there elect, by ballot, five directors and a treasurer, and such other officers, agents, and servants, as the company may think fit to appoint; and as soon thereafter Power of the board of commissioners to cease, when.as a board of directors shall be formed, they shall elect one of their body to be president of the said board of directors; and all the powers, authority, and duties, whatsoever, by this act vested in the said board of commissioners, shall cease and determine, and thenceforward become vested in the president and directors for the time being of the said company; and the said board of commissioners shall account to the president and directors of the said company, at their first meeting, for all moneys received by them or their agents, on account of subscriptions, and shall immediately pay over the same to the treasurer of said company.Directors, &c. to hold their offices until a new election.Annual meeting for election of officers. And the said directors and treasurer shall hold their offices until the first Tuesday in October next, and until a new election shall be made by the company. And there shall be holden on that day, and, annually thereafter, on every first Tuesday in October, a meeting of the said company, for the purpose of electing five directors and a treasurer, and other officers and agents, as aforesaid.
 
-Business to be conducted in Washington, &c.
+Election of officers.
 
-Half yearly dividends, &c.
+Power of the board of commissioners to cease, when.
 
-And be it further enacted, That the said president and directors shall conduct business in the city of Washington; that they shall keep proper books, and record their proceedings therein; that, on the first Monday of May, and the first Monday of November, in every year, after the first year, they shall declare a dividend of so much of the clear profits as they may deem advisable, and within ten days thereafter shall Restrictions as to dividends.pay the same to the stockholders; but it shall not be lawful for the said president and directors to include, in such dividend, the premiums of any risk which has not actually terminated, nor to divide more than two-thirds of the clear profits, until, by the half yearly appropriation of the FIFTEENTH CONGRESS. Sess. I. Ch.46, 48. 1818. 205 other third thereof, a contingent fund of twenty thousand dollars shall be formed; and as often as the fund shall be impaired by losses, the said president and directors shall continue the half yearly appropriation aforesaid, until it be returned to the amount before mentioned.
+Directors, &c. to hold their offices until a new election.
 
-Restrictions as to dividends.
+Annual meeting for election of officers.
 
-And be it further enacted, That every director who shall beLiability of directors. present at the declaration of any dividend in violation of the eighth section of this act, shall be individually answerable to the stockholders for the injury resulting therefrom, unless his protest be recorded in the books of the corporation.
+Shares transferable, &c.
 
-Liability of directors.
+And be it further enacted, That the said shares shall be negotiable and transferable from one to another, by assignments in writing, executed before two witnesses, at least, and authenticated and registered, as the said company may prescribe and direct in their bylaws and regulations, and shall be deemed personal, and not real, property; and that the shares held by any individual shall be liable to be attached, or taken by fieri facias, to satisfy the debts due from such individual, in like manner as other personal property may be.
 
-And be it further enacted, That in case any action shallService of process in case of action on any insurance, &c. be prosecuted on any insurance made by virtue of this act, it shall be deemed sufficient service of such process to leave a copy thereof with the president or secretary for the time being, and all recoveries had in any such action or actions shall be conclusive on the company, so far as to render the stock and property of the company liable, and no further.
+A meeting may be called at any time, &c.
 
-Service of process in case of action on any insurance, &c.
+And be it further enacted, That a meeting of the said company may, at any time, be called, at some convenient place in the City of Washington, by a majority of the directors of the company for the time being, and by one-third of the members of the said company, or by the proprietors of one-third of the shares actually subscribed for, or Proviso.the legal representatives or proprietors: Provided, however, That no meeting of the said company shall be legal or valid, unless a quorum shall be formed, consisting of the majority of the members of said company, or of the proprietors of at least two-thirds of the number of shares actually subscribed for, their legal representatives, successors, or proxies, nor unless the time of such meeting be previously advertised, for three weeks successively, in one or more gazettes in the District of Columbia; and the said company shall have power, at any meeting legally called and constituted in pursuance of this act, to displace any of their direc- FIFTEENTH CONGRESS. Sess. II. Ch. 44. 1819. 227 tors or officers, and to supply, by a new election, all vacancies that may happen among the directors or officers of the company; and a majority of the said directors may provisionally supply, by their own election, any vacancies that may happen among the number of directors, or among the number of the officers of the company; and the person so elected, by the said directors, may continue in office till the next legal meeting of the company.
 
-And be it further enacted, That this act shall be and continueThis act to continue in force for 20 years, &c. in force for and during the term of twenty years from and after the passing thereof, and until the end of the next session of Congress; and on the dissolution or expiration of this charter, the president and directors, for the time being, shall take prompt and effectual measures for closing all its concerns; but no such dissolution or expiration shall operate, so as to prevent any suits to be brought or continued, by or against the said corporation, for any debt or claim due by or to the same, and which arose previously to said dissolution or expiration; but, for the purpose of closing its concerns, its corporate powers shall remain unimpaired.Corporation not to issue bank notes.Congress may repeal the charter.
+Proviso.
 
-This act to continue in force for 20 years, &c.
+And be it further enacted, That the amount of each shareThe amount of each share to be paid by instalments, &c. shall be paid by instalments of ten dollars, at such time as the said company shall direct; and in case any instalment or instalments shall not be paid at the time appointed by the said company, or within ten days thereafter, the same may be recovered in the name of the said company, by warrant from a justice of the peace, if the amount due shall not exceed twenty dollars, and if the sum so due shall exceed twenty dollars, the same may be recovered by motion in the name of the said company, on ten days’ notice, in any court of record in the county or district where the debtor should be found; and in all such warrants and motions, the certificate of the clerk of the said company, authenticated by the president, under the common seal of the said company, shall be conclusive evidence of the defendant’s being a member of the company, and prima facie evidence of the amount due on the shares held by such defendant; and if such instalment be not paid withinInstalments not paid within 60 days, may be forfeited. sixty days after the time limited for the payment of the same, and advertisement for four weeks, successively, in one or more newspapers published in the District of Columbia, the president and directors of the said company may proceed to forfeit, for the use of the company, the share or shares of the person or persons so failing to pay.
 
-Corporation not to issue bank notes.
+The amount of each share to be paid by instalments, &c.
 
-Congress may repeal the charter.
+Instalments not paid within 60 days, may be forfeited.
 
-And be it further enacted, That this corporation shall not issue any promissory note in the way of banking; and that Congress may, at any time during the period for which this charter is granted, repeal and amend the same.
+And be it further enacted, That the said company be, andThe company authorized to build a bridge. they are hereby, authorized and empowered to erect and build, or cause to be erected and built, over the Eastern branch, between Eleventh and Twelfth streets East, in the City of Washington, and the land of William Marbury, on the opposite shore of the said Eastern Branch, a good and sufficient bridge, at least twenty-five feet wide, of sound and suitable materials, and in all respects adequate for the passage of travellers, horses, cattle, and carriages, with a secure railing on each side, at least four feet high.
 
-Approved, April 9, 1818.
+The company authorized to build a bridge.
+
+And be it further enacted, That the said company shall causeA draw in the bridge. to be built, and kept and maintained in good repair, a convenient and sufficient draw, or passage way, at least thirty feet wide, in the said bridge, over the main channel of the Branch, for the passing and repassing of vessels, by day and by night. And the said company shall, at their own cost, and without toll, cause the said draw or passage way to be hoisted, or removed, without delay, for the passage of all vessels with masts, that are unable to pass under the same; and if, through theCompany liable for damages in case of detention of vessels at the draw. unskilfulness or negligence of the person or persons employed by the said company, to hoist or remove the said draw, any vessel shall be unjustly or unreasonably hindered or delayed, or shall be damaged in her hull, spars, or rigging, in passing the said draw, the said company shall be liable to the master, or the owner or owners, of such vessel, for damages, at the rate of six cents per ton of such vessel, for each and every hour such vessel shall be hindered or delayed, and for all damages in her hull, masts, and rigging, as aforesaid, to be ascertained and recovered, in a special action on the case, in any court of competent jurisdiction.
+
+A draw in the bridge.
+
+Company liable for damages in case of detention of vessels at the draw.
+
+And be it further enacted, That as soon as the said bridgeThe company may demand tolls when the bridge is completed.Rates of toll. shall be erected and built, and completed as required by this act, the said company shall be entitled to demand and receive, by their proper agents, servants, or officers, tolls at the following rates, viz: For each foot passenger, three cents; for each person and a horse, six and one 228 FIFTEENTH CONGRESS. Sess. II. Ch. 50, 51, 53. 1819. quarter of a cent; for carriages, wagons, or carts, seven cents for each wheel, and three cents for each horse, mule, or ox, drawing the same; for every other horse or mule, three cents; for cattle, three cents per Proviso.head; for hogs and sheep, two cents each: Provided, That no toll shall be exacted at the said bridge, for the passage of any wagon or carriage laden with the property of the United States, or for the drivers thereof, or for the passage of any troops of the United States, or the militia of any state, or of the District of Columbia, marching in a body, or any Proviso.cannon, or military equipments, belonging to the United States: Provided also, That if the number of two hundred shares shall not be subscribed within one year from the time of opening subscription books by the commissioners, as hereinbefore directed; or if the said bridge be not erected and built, and finished and completed, by this act, within three years from and after the first day of October next; or if it should remain, at any. time thereafter, so out of repair, for two years, as to be unsafe for travelling; then, and in that case, all the powers, authority, privileges, emoluments, and immunities, whatsoever, by this act granted to the said company, shall cease and determine, and shall become absolutely forfeited.
+
+The company may demand tolls when the bridge is completed.
+
+Rates of toll.
+
+Proviso.
+
+Proviso.
+
+Approved, February 24, 1819.
