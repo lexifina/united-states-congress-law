@@ -1,13 +1,11 @@
-## An Act
+## Resolution,
 
-to amend the seventh section of the act, entitled “An act to lay and collect a direct tax within the United States.”
+expressive of the sense of Congress relative to the capture of the British sloop Reindeer, by the American sloop Wasp.
 
-Jan. 17, 1814.
+Resolved by the Senate and House of Representatives of the United States of America, in Congress assembled,
 
-[Obsolete.]
+Captain Blakely and others.
 
-Where the legislature of a state shall not meet before January 1, 1814, such state to be allowed until February to make payment of the quota of the state of the direct tax.
+That the President of the United States be requested to present to Captain Johnston Blakely, of the THIRTEENTH CONGRESS. Sess. III. Resolutions. 1815. 247 sloop Wasp, a gold medal, with suitable devices, and a silver medal, with like devices, to each of the commissioned officers, and also a sword to each of the midshipmen and the sailing master of the aforesaid vessel, in testimony of the high sense entertained by Congress of the gallantry and good conduct of the officers and crew, in the action with the British sloop of war Reindeer, on the twenty-eighth of June, in the year one thousand eight hundred and fourteen; in which action determined bravery and cool intrepidity, in nineteen minutes, obtained a decisive victory by boarding.
 
-That in every case where the legislature of a state shall not convene prior to the first day of January, one thousand eight hundred and fourteen, no notice of the assumption of the quota of such state of the direct tax shall be deemed necessary; and such state shall be allowed until the twentieth of February next for making payment, and shall receive thereon the same deduction as if such payment had been made on the tenth day of February.
-
-Approved, January 17, 1814.
+Approved, November 3, 1814.
