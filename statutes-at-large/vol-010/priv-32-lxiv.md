@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Brands Tribou.
+for the Relief of the Widow of the late John A. Lynch.
 
-July 12, 1852.
+Feb. 11, 1853.
 
-That the Secretary of Francis Tribou to be placed on the pension-roll, at $4 per month, from Jan. 1, 1848.the Interior be, and he is hereby required to place the name of Francis Tribou, of Monroe, in the county of Waldo, and State of Maine, on the roll of invalid pensions, and pay to him the sum of four dollars per month, from the first day of January, Anno Domini, eighteen hundred and forty-eight, to continue during his natural life.
+That the Secretary of the John A. Lynch, payment to widow of.Treasury be, and he is hereby directed to pay to the widow of the late THIRTY-SECOND CONGRESS. Sess. II. Ch. 65, 67. 1853. 753John A. Lynch, for his services as a clerk in that department, from the tenth day of August to the seventh day of December, in the year eighteen hundred and forty-six, at the rate of three dollars per day.
 
-Francis Tribou to be placed on the pension-roll, at $4 per month, from Jan. 1, 1848.
+John A. Lynch, payment to widow of.
 
-Approved, July 12, 1852.
+Approved, February 11, 1853.
