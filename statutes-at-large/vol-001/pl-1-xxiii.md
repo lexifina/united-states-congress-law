@@ -1,15 +1,21 @@
 ## An Act
 
-making Appropriations for the Service of the present year.
+to continue in force for a limited time, an act intituled “An act for the temporary establishment of the Post-Office.”
 
-Sept. 29, 1789.
+March 3, 1791.
 
-Be it enacted by the Senate and House of[Expired.] Representatives of the United States of America in Congress assembled, That thereSpecific appropriations of money for expenses of civil list and war department; be appropriated for the service of the present year, to be paid out of the monies which arise, either from the requisitions heretofore made upon the several states, or from the duties on impost and tonnage, the following sums, viz. A sum not exceeding two hundred and sixteen thousand dollars for defraying the expenses of the civil list, under the late and present government; a sum not exceeding one hundred and thirty-seven thousand dollars for defraying the expenses of the department of war: aalso to discharge warrants of late board of treasury, and for pensions to invalids. sum not exceeding one hundred and ninety thousand dollars for discharging the warrants issued by the late board of treasury, and remaining unsatisfied; and a sum not exceeding ninety-six thousand dollars for paying the pensions to invalids.
+Former act for temporary establishment of post-office continued.
 
-[Expired.]
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That the act passed the first session of Congress, intituled “An act for the temporary establishment of the post-office,” be, and the same is hereby continued 1789, ch. 16.in full force until the end of the next session of Congress, and no longer.
 
-Specific appropriations of money for expenses of civil list and war department;
+1789, ch. 16.
 
-also to discharge warrants of late board of treasury, and for pensions to invalids.
+Letters on public service to officers of the treasury to be conveyed free of postage.
 
-Approved, September 29, 1789.
+And be it further enacted, That all letters to and from the treasurer, comptroller and auditor of the treasury, and the assistant to the secretary of the treasury, on public service, shall be received and conveyed by the post, free of postage.
+
+Mail to be extended from Albany to Bennington.
+
+And be it further enacted, That the postmaster general shall be and he is hereby authorized to extend the carrying the mail from Albany, in the state of New York, to Bennington in the state of Vermont.
+
+Approved, March 3, 1791.
