@@ -1,11 +1,11 @@
 ## An Act
 
-to repeal in part the fourth section of an act entitled “An act to authorize a grant of lands to the French inhabitants of Galliopolis, and for other purposes therein mentioned.”
+for the relief of the sufferers by fire, in the town of Portsmouth, New Hampshire.
 
-Feb. 21, 1806.
+Feb. 10, 1807.
 
-That so much of theRepeal of 4th sec. of act of June 25, 1798, ch. 59. fourth section of an act entitled “An act to authorize a grant of lands to the French inhabitants of Galliopolis, and for other purposes therein mentioned,” as imposes the condition of an actual settlement on the said inhabitants, or any of them, their heirs or assigns, be, and the same is hereby repealed. And in every case where a patent has issued, in conformity with the said fourth section, to any of the inhabitants aforesaid, their heirs or assigns, the conditions aforesaid, inserted in any such patent, shall be considered null and void; and the fee simple be vested, to all intents and purposes, in the person to whom such patent has been issued, his or her heirs or assigns.
+That all persons, who, being indebted to the United States for duties on merchandise, have given bond therefor, with 63 64 NINTH CONGRESS. Sess. 11. Ch. 10, 11. 1807. Sufferers by the late fire in Portsmouth allowed a further time for the payment of bonds for duties.one, or more sureties, payable to the collector for the district of Portsmouth, in the State of New Hampshire, or to the collector of the district of Boston and Charlestown, and who have suffered a loss of property by the late conflagration at Portsmouth, shall be and hereby are allowed to take up, or have cancelled, all bonds heretofore given for duties as aforesaid, upon giving to the said collector or collectors new bonds, with one or more sureties, to the satisfaction of the said collector or collectors, for the sums of their former bonds respectively, payable in twelve months from and after the day of payment specified in the bonds to be taken up and cancelled, as aforesaid; and the said collectors are hereby authorized to give up or cancel all such bonds, upon the receipt of others, as described in this act; which last mentioned bonds shall be proceeded with, in all respects, like other bonds which are taken by collectors for duties due to the United States: Provided, however, That nothing in this act contained shall extend to bonds which had fallen due prior to the twenty-fourth day of December last.
 
-Repeal of 4th sec. of act of June 25, 1798, ch. 59.
+Sufferers by the late fire in Portsmouth allowed a further time for the payment of bonds for duties.
 
-Approved, February 21, 1806.
+Approved, February 10, 1807.
