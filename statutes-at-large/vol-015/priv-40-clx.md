@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to Elizabeth Steepleton, Widow of Harrison W. Steepleton, deceased.
+granting a Pension to Lemuel Bartholow.
 
-July 13, 1868.
+March 3, 1869.
 
-That the Secretary of the InteriorPension to Elizabeth Steepleton. is hereby authorized and directed to place upon the pension rolls, subject to the provisions and limitations of the pension laws, the name of Elizabeth Steepleton, widow of Harrison W. Steepleton, late a private in company E, sixth regiment, Indiana legion, and allow and pay her a pension at the rate of eight dollars per month, to commence on the ninth day of July, eighteen hundred and sixty-three, and to continue during her widowhood.
+Pension to Lemuel Bartholow.
 
-Pension to Elizabeth Steepleton.
+That the Secretary of the Interior be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of Lemuel Bartholow, late a private in company G, of the one hundred and twenty-sixth regiment of Ohio volunteers, and pay him a pension, commencing January third, eighteen hundred and sixty-three.
 
-Approved, July 13, 1868.
+Approved, March 3, 1869.
