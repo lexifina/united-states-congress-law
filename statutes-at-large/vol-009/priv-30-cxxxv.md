@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Benjamin White.
+for the Relief of the Owners of the Schooner Ticonic.
 
-Aug. 5, 1848.
+March 3, 1849.
 
-Land warrant to issue to Benjamin White for 160 acres of land for military services in the late war with Great Britain.
+$3800 to be paid owners of the Ticonic for the loss of their schooner while in service of the U. S.
 
-That the Secretary of War is hereby directed and authorized to give to Benjamin White a land warrant for one hundred and sixty acres of land for military services rendered by him in the late war with Great Britain, which warrant may be located on any quarter section of public laud now open to private entry.
+That the Secretary of the Treasury be, and he is hereby, authorized and required to pay to Henry Williams, Benjamin A. G. Fuller, and George Williams, owners of the schooner Ticonic, or their legal representatives, the sum of thirty-eight hundred dollars, out of any moneys in the treasury not otherwise appropriated, as compensation for the loss of said schooner, while employed in the service of the United States, during the attack on Vera Cruz, in March, eighteen hundred and forty-seven.
 
-Approved, August 5, 1848.
+Approved, March 3, 1849.
