@@ -1,23 +1,47 @@
 ## An Act
 
-for the Relief of the Widows and Orphans of the Officers, Seamen, and Marines of the United States Vessel of War Oneida, and for other Purposes.
+authorizing Terms of the United States District Courts to be held at Helena, Arkansas, and for other Purposes.
 
-May 18, 1870.
+March 3, 1871.
 
-Widows, children, &c. of officers, seamen, or marines lost in the U. S. ship Oneida, to receive twelve months’ additional sea pay, &c.;
+That in addition to the terms ofTwo additional terms of the district court for the western district of Arkansas at Helena. the district court of the United States for the western district of Arkansas, required by existing laws to be held at Van Buren, in the State of Arkansas, there shall be held by the judge of said district two terms of said court in each year at the city of Helena, in said State, on the second Mondays of March and September.
 
-That the widow or child or children, and in case there be no widow or child or children, then the parent, or parents, and if there be no parents, the brothers and sisters of the officers, seamen, marines, and others in service who were lost in the United States vessel of war Oneida, on the twenty-fourth day of January, eighteen hundred and seventy, shall be entitled to and receive, out of any money in the treasury not otherwise appropriated, a sum equal to twelve months’ sea pay of their respective deceased relations aforesaid, in addition to the pay due to the said deceased at the date of the loss of said vessel, and the proper accounting officers of the Treasury Departmenthow to be computed. are hereby authorized to compute said pay up to and including the said twenty-fourth day of January, eighteen hundred and seventy, the day upon which said vessel was sunk in Yokohama bay, Japan; and the said accounting officers are hereby authorized, in adjusting the accounts of suchPay of officers entitled to examination for promotion. of the officers who were lost on board the Oneida as were entitled by law or regulation to examination for promotion, to allow them the increased pay from the date they became entitled to examination, and the Secretary of the Navy is authorized to issue the commissions of those who were confirmed by the Senate.
+Two additional terms of the district court for the western district of Arkansas at Helena.
 
-how to be computed.
+That such number of jurors shall be summoned by the marshalGrand and petit jurors. at every term of such court to be at Helena as may have been ordered at a previous term or by the district judge in vacation. And a grand jury may be summoned to attend any such term of said court when ordered by the court or by the judge thereof in vacation. In case of a deficiency of jurors, talesmen may be summoned by order of the court.
 
-Pay of officers entitled to examination for promotion.
+Grand and petit jurors.
 
-And be it further enacted, That the proper accounting officersAccounts to be justly and equitably settled. of the treasury be, and they are hereby, authorized and directed to settle upon the principles of justice and equity the accounts of the officers, sailors, marines, and others, including captain’s clerk, on board the said vessel of war Oneida, and to assume the last quarterly return of the paymaster of124FORTY-FIRST CONGRESS. Sess. II. Ch. 107, 108. 1870. said vessel as the basis of computation of the subsequent credits to those on board to the date of such loss, if there be no official evidence to the contrary.
+That the district judge may adjourn any of the terms of theAdjournments; court provided for in this act, from time to time, to suit the convenience of litigants and to meet the necessities of the business of such terms; andnot affected by intervening terms, &c. the intervention of a term of such court at any other place shall not preclude the power to adjourn over to a future day.
 
-Accounts to be justly and equitably settled.
+Adjournments;
 
-Accounts of paymaster Thomas L. Tullock, junior, how to be settled.And be it further enacted, That the proper accounting officers of the Treasury Department be, and are hereby, authorized and directed to settle the accounts of Thomas L. Tullock, junior, late paymaster in the navy, who was lost in the said vessel of war Oneida, with all his accounts and vouchers, for expenditures and payments made by him. and with all the money, stores, and supplies, procured for the use of said vessel, and to allow him a credit for whatever sum appears to be due from him on the books of the department.
+not affected by intervening terms, &c.
 
-Accounts of paymaster Thomas L. Tullock, junior, how to be settled.
+That a clerk of said court shall be appointed in like manner asClerk, office, duties. other clerks of the district courts of the United States are appointed, who shall keep his office in said city, and who shall be subject to all the duties enjoined by law on clerks of the district courts aforesaid: Provided, however,No court to be held at Helena, until, &c. That no court shall be held at Helena in pursuance of this act until an instrument in writing, duly executed by the proper authorities of the county of Phillips, agreeing to furnish suitable rooms for the holding of said court, for the term of ten years, without any charge to the government of the United States, shall first be filed in the office of the clerk of said court at Little Rock.
 
-Approved, May 18, 1870.
+Clerk, office, duties.
+
+No court to be held at Helena, until, &c.
+
+That the counties of Phillips, Crittenden, Mississippi, Craighead,Counties composing the western district. Greene, Randolph, Lawrence, Sharp, Poinsett, Cross, Saint Francis, Monroe, Woodruff, Jackson, Independence, Izzard, Marion, Fulton, and Boone, in said State, shall hereafter be deemed and be a part of the western district of Arkansas, and there shall be appointed by the PresidentDistrict judge to be appointed. of the United States, by and with the advice and consent of the Senate, a district judge for the western district aforesaid, who shall, from and after the time of his appointment, hold the terms of court at the times and places required by law. Said district judge shall be paid the sameSalary. salary and in the same manner as the judge of the eastern district of said State. And the terms of the court, now required to be held at VanTerms now required to be held at Van Buren to be at Fort Smith.Judge of eastern district to continue. Buren, shall hereafter be held at Fort Smith in said district, and the present district judge of the said State shall be and remain the district judge of the United States for the eastern district thereof, as if originally appointed thereto.
+
+Counties composing the western district.
+
+District judge to be appointed.
+
+Salary.
+
+Terms now required to be held at Van Buren to be at Fort Smith.
+
+Judge of eastern district to continue.
+
+That so much of an act entitled “An act to divide the districtRepeal of part of act of1851, ch. 24.Vol. ix. p. 594. of Arkansas into two judicial districts,” approved March three, eighteen hundred and fifty-one, as gives the judge of the district of Arkansas jurisdiction over the western district of said State, and all laws inconsistent herewith, are hereby repealed.
+
+Repeal of part of act of
+
+1851, ch. 24.
+
+Vol. ix. p. 594.
+
+Approved, March 3, 1871.
