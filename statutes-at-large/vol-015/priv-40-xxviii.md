@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of the legal Representatives of the late Philip R. Fendall.
+granting a Pension to the Widow and Child of Martin Whitt, deceased.
 
-March 12, 1868.
+Feb. 16, 1869.
 
-That the Secretary of thePayment to representatives of Philip R. Fendall. Treasury be, and he is hereby, authorized and directed to pay to the legal representatives of the late Philip R. Fendall, for labor performed in editing the writings of James Madison, out of any moneys in the treasury not otherwise appropriated, the sum of twenty-one hundred dollars.
+That the Secretary of the InteriorPension to Margaret Whitt. is hereby authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of Margaret Whitt, widow of Martin Whitt, late a private in company B, fourth regiment Kentucky volunteers, and allow and pay her a pension, commencing September nineteenth, eighteen hundred and sixty-three.
 
-Payment to representatives of Philip R. Fendall.
+Pension to Margaret Whitt.
 
-Approved, March 12, 1868.
+Approved, February 16, 1869.
