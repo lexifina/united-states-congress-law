@@ -1,15 +1,11 @@
 ## An Act
 
-for the relief of Edward Weld, Samuel Beebee, and John Davidson.
+for the relief of Jacob Barnitz.
 
-March 11, 1808.
+March 3, 1809.
 
-That the Secretary of the Treasury be, and he hereby is authorized and directed to pay out of any moneys in the treasuryTo be paid for certain certificates. not otherwise appropriated, to Edward Weld, the sum of one hundred dollars; to Samuel Beebee, the sum of fifty dollars; and to John Davidson, the sum of fifty dollars, together with interest on each of the said sums at the rate of eight per centum per annum, agreeably to the terms of the loan of five millions of dollars, proposed under a treasury regulation, pursuant to an act of Congress, passed on the sixteenth day of July, one thousand seven hundred and ninety-eight, entitled “An actAct of July 16, 1798, ch. 79. to enable the President of the United States to borrow money for the public service,” being the amount of three certificates issued at the bank of the United States, as part of the said loan; one of which, being number two hundred and twenty-seven, issued in the name of the said Edward Weld, for one hundred dollars, and has been since lost by him, not having been funded; one other, being number eight hundred and ninety, issued in the name of John Fox, for one hundred dollars, the one moiety of which has been funded, and the other moiety remaining still unfunded, has been regularly assigned the said Samuel Beebee; and the remaining one of said certificates, being the unfunded moiety of number seventeen hundred and twenty-seven, for one hundred dollars, issued in the name of George Willis, and regularly assigned to the said’ John Davidson; upon which certificates all the instalments have been paid conformably to the terms of the said loan: Provided, That theProviso. said Edward Weld shall, previous to the said sum being paid to him, give bond with sufficient security, to the satisfaction of the Secretary of the Treasury, to indemnify the United States against any future claim made on them, on account of the said lost certificate.
+That there be allowed to Jacob Barnitz, formerly Allowance on account of sufferings, &c.an ensign in Captain Christian Stoke’s company, in Colonel Swope’s battalion of the Pennsylvania flying camp, the sum of one thousand dollars, on account of sufferings, and expenses in procuring medical and surgical aid, incurred by wounds received in the revolutionary war with Great Britain, and that the same be paid to him out of any money remaining in the treasury not otherwise appropriated.
 
-To be paid for certain certificates.
+Allowance on account of sufferings, &c.
 
-Act of July 16, 1798, ch. 79.
-
-Proviso.
-
-Approved, March 11, 1808.
+Approved, March 3, 1809.
