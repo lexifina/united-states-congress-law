@@ -1,49 +1,17 @@
 ## An Act
 
-making further provision for settling claims to land in the territory of Illinois.
+to authorize the extension of the Columbia Turnpike Road within the district of Columbia.
 
-April 27, 1816.
+March 3, 1817.
 
-Further time allowed to certain settlers on the public lands of the United States for making good their pre-emption right.
+The company authorized to extend the road from the line of the District to Rock Creek, &c.
 
-Act of April 16, 1814, ch.61.
+That the Columbia Turnpike Road Company, incorporated by an act of the general assembly of Maryland, passed the sixth day of January, one thousand eight hundred and ten, entitled “An act to incorporate a company to make a turnpike road from near Ellicott’s lower mills towards Georgetown, in the district of Columbia,” be, and they are hereby, authorized and empowered to extend the said road from its intersection with the line of the district of Columbia to Rock Creek, near Georgetown, and to locate and complete the same in the nearest and most practicable direction, and in the manner required by the twelfth section of the act of assembly of Maryland hereinbefore mentioned.
 
-That every person, and the legal representatives of every person, who, before the fifth day of February, one thousand eight hundred and thirteen, settled on and improved any tract of land reserved for the use of schools or seminaries of learning, and who, had not the same been reserved, would have had the right of pre-emption within the tract of country set apart by the third section of the act of the sixteenth day of April, one thousand eight hundred and fourteen, entitled “An act confirming certain claims to land in the Illinois territory, and providing for their location,” to satisfy the unlocated claims to land in the said territory, shall be, and they hereby are authorized and allowed, until the first day of October, one thousand eight hundred and sixteen, to enter the same, for purchase, with the register and receiver of public moneys of the land office at Kaskaskia; and it shall be the duty of the register and receiver to enter the same for purchase, according to the provisions of this and the said recited act: Provided, That such person or persons shall not have entered, in right of pre-emption, other lands in lieu thereof, in virtue of the third section Act of Feb. 27, 1815, ch. 63. of an act to amend the aforesaid act, passed the twenty-seven day of February, one thousand eight hundred and fifteen.
+And be it further enacted, That the said company may demand, Tolls. and receive, the same tolls as are allowed for a like distance by the act of assembly of the state of Maryland, incorporating the said company, and shall possess and enjoy the same privileges, and be subject to the same limitations, pains, and penalties, as by the said act are prescribed, enjoined and directed: Provided always, and be it further enacted, That if Proviso; the road to be extended within five years, &c. the said company shall fail or neglect to extend, locate, and improve, the said road in the direction, and in the manner, authorized and required by this act, within five years, to commence from the first day of May next ensuing the passage of this act, then, and in that case, the authority and privileges hereby granted shall be, and they are hereby declared to be, forfeited and withdrawn, and this act shall cease and be of no effect.
 
-Act of Feb. 27, 1815, ch. 63.
+Tolls.
 
-And be it further enacted, That the register and receiver of Register and receiver of public lands authorized to select other lands than those settled upon and reserved for the use of schools, &c., for satisfying the preemption. Proviso. public money shall have power, and they are hereby authorized to select any other vacant and unappropriated lands within the tract set apart to satisfy confirmed claims as aforesaid, in lieu of such of the lands formerly reserved for a seminary of learning, and for the support of schools, as have been appropriated in satisfaction of ancient grants or confirmed improvement claims, or as shall be entered in right of pre-emption, according to the provisions of the preceding section of this act: Provided, That the lands thus to be selected shall be taken as near adjacent to those in lieu of which they are selected as an equal quantity of land of like quality can be obtained, and shall be reserved and appropriated for the same purpose.
+Proviso; the road to be extended within five years, &c.
 
-Register and receiver of public lands authorized to select other lands than those settled upon and reserved for the use of schools, &c., for satisfying the preemption.
-
-Proviso.
-
-And be it further enacted, That the provisions of the second Provisions of second section of act of 1815, ch. 63, to extend to settlers on a fractional section within the Kaskaskia district. section of an act passed the twenty-seventh day of February, one thousand eight hundred and fifteen, respecting the settlers on the fractional sections and quarter sections within the aforesaid reserved tract, shall extend to all other settlers on the fractional section or quarter sections within the Kaskaskia district.
-
-Provisions of second section of act of 1815, ch. 63, to extend to settlers on a fractional section within the Kaskaskia district.
-
-And be it further enacted, That all the claims filed in the name of the original claimants, or their heirs, not exceeding four hundred acres, contained in a list transmitted to the commissioner of the 308FOURTEENTH CONGRESS. Sess. I. Ch. 102. 1816. General Land-office, by Michael Jones, register, and S. Bond, receiver Claims reported by Michael Jones, register, and S. Bond, receiver, confirmed. Proviso. of public moneys of the land office of the district of Kaskaskia, bearing date the twenty-ninth day of March, one thousand eight hundred and fifteen, be, and they hereby are confirmed to the original claimants or their heirs: Provided, That the said claims, hereby confirmed, be, and they hereby are deemed and taken to be unlocated claims, and they shall not in any wise defeat or interfere with locations made in virtue of other authorized claims on lands improved by the said claimants or others.
-
-Claims reported by Michael Jones, register, and S. Bond, receiver, confirmed.
-
-Proviso.
-
-And be it further enacted, That the claimants whose claims Further time allowed to claimants to register their claims. 1814, ch. 61. are confirmed by virtue of the fourth section of this act, and all others lawfully holding confirmed unlocated claims for lands within the tract reserved by the before-recited act of the sixteenth day of April, one thousand eight hundred and fourteen, be allowed until the first day of October, one thousand eight hundred and sixteen, to register the same: and the said claims shall be receivable in payment for public lands, within the said reserved tract, conformably with the provisions of the last above-mentioned act, and of the present act, any time prior to the first day of October, one thousand eight hundred and sixteen.
-
-Further time allowed to claimants to register their claims.
-
-1814, ch. 61.
-
-And be it further enacted, That all persons, or their legal representatives, Further time allowed for making entries with the register of land office. 1814, ch. 61. entitled to the right of pre-emption of lands within the boundary specified in the before-recited act of the sixteenth day of April, one thousand eight hundred and fourteen, which lands have not been surveyed under the authority of the United States, shall be, and they hereby are allowed, a further time for making their entries with the register of the land office, until the lands upon which they have respectively settled and improved shall be surveyed by the United States, and until the expiration of six months next thereafter.
-
-Further time allowed for making entries with the register of land office.
-
-1814, ch. 61.
-
-And be it further enacted, That every person and the legal Persons whose claims are perfected to receive certificates to that effect. representative of every person, whose claim to a tract of land within the Illinois territory is confirmed by this or any former act, and who has not previously obtained a patent for the same from the governor either of the territory north-west of the Ohio, or of the Indiana territory, shall, whenever his claim shall have been located and surveyed, be entitled to receive from the register of the land office at Kaskaskia a certificate stating that the claimant is entitled to receive a patent for such tract of land by virtue of this act, for which certificate the register shall receive one Fee of office to the register. dollar; and which certificate shall entitle the party to a patent for the said tract, which shall issue in like manner as is provided by law, for lands purchased of the United States.
-
-Persons whose claims are perfected to receive certificates to that effect.
-
-Fee of office to the register.
-
-Approved, April 26, 1816.
+Approved, March 3, 1817.
