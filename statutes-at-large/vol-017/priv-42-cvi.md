@@ -1,13 +1,11 @@
 ## An Act
 
-to confirm the Title of John Boyer to certain Lands therein described.
+granting a Pension to Abigail Stukey.
 
-April 17, 1872.
+Feb. 5, 1873.
 
-Title of John Boyer to certain land in Missouri confirmed.
+Pension to Abigail Stukey.
 
-That the title of John Boyer to the south half of northwest quarter and northeast quarter of southwest quarter of section thirty-four, township thirty-three, range twenty-eight west, one hundred and twenty acres, in the district of lands subject to location at Springfield, Missouri, be, and is hereby, confirmed; and the Secretary of the Interior shall cause to be issued to the said John Boyer a patent for said land on bounty-land warrant location thirty-nine thousand five hundred and twenty-six, one hundred and twenty acres, act 1855, ch. 207. Vol. x. p. 701.March third, eighteen hundred and fifty-five, first correcting the location papers and records to cover the aforesaid tracts.
+That the Secretary of the Interior be, and he is hereby, authorized and directed to place upon the pension roll, subject to the provisions and limitations of the pension laws, the name of Abigail Stukey, of Bingham, Monroe county, Ohio, at the rate of eight dollars per month, to take effect from the passage of this act.
 
-1855, ch. 207. Vol. x. p. 701.
-
-Approved, April 17, 1872.
+Approved, February 5, 1873.
