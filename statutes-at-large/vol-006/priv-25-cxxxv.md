@@ -1,11 +1,11 @@
 ## An Act
 
-granting a pension to Bradley True Jipson.
+for the relief of John and Samuel Rowe, heirs and legal representatives of Ludwick Rowe, deceased.
 
-June 28, 1838.
+March 3, 1839.
 
-That the Secretary of War be directed to place To be placed on pension roll. 1339, ch. 5.Bradley True Jipson on the pension roil, at the rate of six dollars per month during his natural life; to commence on the first day of January, one thousand eight hundred and thirty-six.
+That the Secretary of War be, and he is hereby, directed to issue duplicate warrant number four hundred and four, forDuplicate land warrant to be issued. one hundred acres of land, issued the fourth of April, eighteen hundred and eight, in the names of John Rowe and Samuel Rowe, legal heirs and representatives of Ludwick Rowe, who was a private in the Pennsylvania line in the revolution; the original warrant having been lost.
 
-To be placed on pension roll. 1339, ch. 5.
+Duplicate land warrant to be issued.
 
-Approved, June 28, 1838.
+Approved, March 3, 1839.
