@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of the children and heirs at law of John Chilton, deceased.
+for the relief of Dudley Walker.
 
-July 7, 1838.
+March 3, 1839.
 
-That the proper accounting officers of the treasury be, and they are hereby, directed and required to pay to the childrenFive years’ half pay of a captain of in, fantry allowed to them. and heirs at law of John Chilton, deceased, who was a captain in the Virginia line on continental establishment, during the war of the Revolution, and who was slain in the battle at Brandywine, in September, seventeen hundred and seventy-seven, the aggregate amount of the half pay of a captain of infantry for seven years, to be paid out of any money in the treasury not otherwise appropriated.
+That there be paid to Dudley Walker, a purser in the navy, out of any money not otherwise appropriated, the sum ofPayment for advances made to certain seamen. one hundred and fifty-eight dollars, and fifty-two cents, for advances made by him under authority of his commanding officer, to seamen who afterwards deserted front the United Stales sloop of war St. Louis.
 
-Five years’ half pay of a captain of in, fantry allowed to them.
+Payment for advances made to certain seamen.
 
-Approved, July 7, 1838.
+Approved, March 3, 1839.
