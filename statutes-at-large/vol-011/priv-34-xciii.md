@@ -1,0 +1,13 @@
+## An Act
+
+for the Relief of Robert Mitchell.
+
+August 11, 1856.
+
+ThatRobert Mitchell authorized to enter certain lots, in Alabama, on proof of occupancy, &c., and paying the usual price. Robert Mitchell be, and he is hereby, authorized to enter lots B, C, and D, of fractional section nineteen, in township sixteen, of range twenty-one east, in the district of lands subject to sale at Montgomery, Alabama, upon his producing proof, satisfactory to the land officers for said district, and subject to the approval of the Commissioner of the General Land-Office, of the occu-THIRTY-FOURTH CONGRESS. Sess. I. Ch. 94, 95, 96, 97. 1856.461pancy and improvement of said lands, and paying therefor the minimum price of one dollar and twenty-five cents per acre; and, upon such proof andPatent to issue. payment being made, a certificate and patent shall issue for said lots as in other cases of sales of public lands.
+
+Robert Mitchell authorized to enter certain lots, in Alabama, on proof of occupancy, &c., and paying the usual price.
+
+Patent to issue.
+
+Approved, August 11, 1856.
