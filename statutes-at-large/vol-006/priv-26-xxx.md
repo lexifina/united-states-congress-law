@@ -1,15 +1,11 @@
 ## An Act
 
-for the relief of Joseph Cochran.
+to authorize the Secretary of the Treasury to refund the duties collected on the French ship Alexandre.
 
-May 27, 1840.
+March 3, 1841.
 
-That Joseph Cochran be, and he is hereby, entitled to a preference in becoming the purchaser, according to the provisionsEntitled to a preference in purchasing, according to act of July 9, 1832, ch. 180. of the third section of the act entitled “An act for the final adjustment of private land claims in Missouri,” approved ninth July, one thousand eight hundred and thirty-two, of a certain tract of land, lying in the Palmyra district, Missouri, (for which proof of his right has heretofore been made by him to the land officers of said district, and his claim rejected by them on account of the conveyance to him by Albert Tison, the Spanish claimant, bearing date subsequent to the ninth July, one thousand eight hundred and thirty-two,) in the same manner, and under the same restrictions, as to quantity and location, as he would have been entitled to, had said conveyance been made preceding the date of said act: Provided, That the entry hereby authorizedProviso. shall be made within one year from the date of this act: And provided, further,Proviso. 1 hat this act shall be considered only as a relinquishment of the rights of the United States, and not to prejudice the rights of third persons.
+That the Secretary of the Treasury is hereby authorized to refund, out of any money in the treasury not otherwise Certain duties to be refunded.appropriated, such amount of duty as may have been collected at the port of Newport, upon the French ship Alexandre, and her cargo, brought into the United States by mutineers. The vessel being bound, at the time the mutiny occurred, to the port of Bordeaux, in France, and no part of the cargo having been consumed in the United States.
 
-Entitled to a preference in purchasing, according to act of July 9, 1832, ch. 180.
+Certain duties to be refunded.
 
-Proviso.
-
-Proviso.
-
-Approved, May 27, 1840.
+Approved, March 3, 1841.
