@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of J. Throckmorton.
+for the Relief of William L. Wigent.
 
-Aug. 5, 1848.
+March 3, 1849.
 
-The claim of J. Throckmorton for loan sustained by rescinding of a certain contract to be audited and adjusted.
+William L. Wigent authorized to enter and purchase a certain tract of land in Illinois.
 
-That the Secretary of War be, and he hereby is, authorized and directed to audit and adjust the claim of J. Throckmorton against the United States, for any damage or loss sustained by him in consequence of the rescinding of a certain contract on the twentieth August, one thousand eight hundred and forty, without any fault and against the wish of the said Throckmorton; which contract was entered into between him and Major McRae, a quartermaster of the army of the United States, on the sixteenth day of August, A. D. one thousand eight hundred and forty, who was duly authorized to make the said contract; and by the terms of which contract the said Throckmorton, as master of the steamer Chippewa, was required to transport Brigadier-General Atkinson, together with eight companies of the infantry of the United States army, from Jefferson barracks, near St. Louis, to Fort Crawford, in Wisconsin, and to furnish two keel boats of the first class, in addition to the steamer, for the use of the said troops; for which he was toTHIRTIETH CONGRESS. Sess. I. Ch. 134, 135, 136, 137. 1848.731 receive as compensation the sum of two hundred dollars per day, to commence on the twenty-first of the same August; and that, upon an adjustment of the said claim, the sum found due to the said Throck-morton, not to exceed one thousand dollars, be paid to him out of any money in the treasury not otherwise appropriated.
+That William L. Wigent be, and he is hereby, authorized to enter and purchase, at the minimum price of the public lands, the south-east quarter of section numbered twelve, in township numbered thirty-five north, range numbered eleven east, of the third principal meridian, in the north-eastern land district of Illinois; it being the same tract of land on which the said Wigent resides, and has improved and cultivated: Provided, The said Wigent, at the time of said entry and purchase, shall satisfy the register and receiver of said land district that there are no adverse or other claimants to said tract of land, or to any part of the same.
 
-Approved, August 5, 1848.
+Approved, March 3, 1849.
