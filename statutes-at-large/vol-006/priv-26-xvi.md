@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Meigs D. Benjamin and Company.
+for the relief of John Carter.
 
-May 2, 1840.
+March 2, 1841.
 
-That there be allowed and paid, out of any money in the treasuryDuties on leather gloves to be refunded. not otherwise appropriated, to Meigs D. Benjamin and Company, of the city of New York, two hundred dollars and forty-six cents, for duties paid by them on ten cases of leather gloves imported by them in the month of January, eighteen hundred and thirty-nine.
+That John Carter, of Georgetown, in the District Authorized to bring a slave into the District of Columbia.of Columbia, be, and he is hereby, authorized to bring into the District of Columbia, from the state of Alabama, his slave man William, and the said slave to hold in the said district, in the same manner as if the said man William had been always resident in the said district; any law or usage to the contrary notwithstanding.
 
-Duties on leather gloves to be refunded.
+Authorized to bring a slave into the District of Columbia.
 
-Approved, May 2, 1840.
+Approved, March 2, 1841.
