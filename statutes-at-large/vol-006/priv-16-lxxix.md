@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Charles S. Jones, and Richard Buckner, jun., administrators of William Jones.
+the relief of John Cullins, a soldier of the revolutionary war.
 
-May 8, 1820.
+March 3, 1835.
 
-That Charles S. Jones and Richard Buckner,Released from liability for stamps lost. jun., administrators of William Jones, late collector of the direct tax for the twenty-third district of Virginia, be, and they are hereby, released and discharged from any liability for the sum of seven hundred and forty-seven dollars and forty-five cents; this sum being for stamps for which the estate of William Jones, deceased, stands charged on the books of the commissioner of the revenue, which stamps were lost during the absence and detention of the said William Jones from home, occasioned by an accident that deprived him of his life.
+To be placed on pension roll.That the Secretary of War be, and he hereby is, directed to place the name of John Cullins, of the state of Ohio, on the invalid pension roll, at the rate of eight dollars per month, to commence on the first day of January, eighteen hundred and thirty-four, and to continue during his said Cuilins’s natural life.
 
-Released from liability for stamps lost.
+To be placed on pension roll.
 
-Approved, May 8, 1820.
+Approved, March 3, 1835.
