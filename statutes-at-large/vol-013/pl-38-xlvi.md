@@ -1,11 +1,13 @@
 ## An Act
 
-to increase the Pension of the Revolutionary Pensioners note on the Rolls of the Pension Office.
+to provide fir the Payment of the Value of certain Lands and Improvements of private Citizens, appropriated by the United States for Indian Reservations, in the Territory of Washington.
 
-April 1, 1864.
+Feb. 23, 1865.
 
-That there shall be paid, outPension to surviving soldiers of the Revolution. of any money in the treasury not otherwise appropriated, the sum of one hundred dollars per annum to each of the surviving soldiers of the Revolution, now on the pension rolls, during their natural lives, in addition to the pensions to which they are now entitled under former acts of Congress; said payment to date from, and commence on, the first day of January, eighteen hundred and sixty-four, and to cease at their death.
+That the sum of eighteen thousand Appropriation to pay for lands, &c., taken for Indian reservations in Washington Territory.six hundred and eleven dollars and sixty-two cents, or so much thereof as may be necessary, is hereby appropriated, out of any money in the treasury not otherwise appropriated, for the purpose of paying for the lands and improvements of private citizens, taken and appropriated, by order of the Department of the Interior, for Indian reservations and uses in the Territory Claims, how allowed, &c.of Washington; and the claims herein provided to be paid shall be allowed and paid in such manner and upon such proofs of the value of the property as shall be prescribed by the Secretary of the Interior.
 
-Pension to surviving soldiers of the Revolution.
+Appropriation to pay for lands, &c., taken for Indian reservations in Washington Territory.
 
-Approved, April 1, 1864.
+Claims, how allowed, &c.
+
+Approved, February 23, 1865.
