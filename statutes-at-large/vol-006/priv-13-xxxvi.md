@@ -1,19 +1,13 @@
 ## An Act
 
-concerning Shawneetown.
+to extend the time of Oliver Evans’s patent for his improvement on steam engines.
 
-March 28, 1814.
+Feb. 7, 1815.
 
-Site for a town to be laid out.
+That all the rights and privileges of OliverPatent right extended for seven years. Evans, under a patent issued from the department of state, on the fourteenth day of February, one thousand eight hundred and four, for his improvements on steam engines, be, and hereby are, extended to the said Oliver Evans, his heirs, administrators or assigns, for and during the term of seven years, to commence from, and immediately after, the expiration of the term of fourteen years, granted by said patent as aforesaid; subject to all the provisions of the act, entitled “An act to promoteAct of Feb. 21, 1793, ch. 11. the progress of the useful arts, and to repeal the act heretofore made for that purpose,” excepting so far as regards the extension of the term of his said patent herein authorized: Provided, That it shall not be lawful for the said Oliver Evans, his heirs, administrators or assigns, to charge or receive from any person or persons a greater sum for the privilege of constructing or using his said improvements on steam engines, during the term for which his said patent is hereby extended, than he has hitherto charged and received for a like privilege under his said patent as now in force.
 
-That a tract of land not exceeding two sections, in the Illinois territory, adjoining Shawneetown, shall, under the directions of the surveyor-general, be laid off into town lots, streets, and avenues, and out-lots, in the same manner, under the same restrictions, Act of April 30, 1810, ch. 35.as are prescribed by the sixth section of the act entitled “An act providing for the sale of certain lands in the Indiana territory, and for other purposes,” approved the thirtieth day of April, one thousand eight hundred and ten. And it shall be the duty of the surveyor-general, or the person by him authorized to carry this act into effect, to select the two sections so as to extend the said town to the high lands in the rear of the town as it is now laid out.
+Patent right extended for seven years.
 
-Act of April 30, 1810, ch. 35.
+Act of Feb. 21, 1793, ch. 11.
 
-Lots to be offered for sale.
-
-Act of April 30, 1810, ch. 35.
-
-And be it further enacted, That the lots in said town shall be offered for sale at the same time, and on the same terms and conditions as are provided by the sixth section of the before recited act.
-
-Approved, March 28, 1814.
+Approved, February 7, 1815.
