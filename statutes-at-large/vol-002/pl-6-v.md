@@ -1,31 +1,21 @@
 ## An Act
 
-for the preservation of peace with the Indian tribes.(a)(a) Act of March 3, 1799, chap. 46, sec. 106; act of March 30, 1802, chap. 13; act of April 29, 1816; act of March 3, 1817, chap. 43; act of May 6, 1822, chap. 58.
+regulating the grants of land appropriated for the refugees from the British provinces of Canada and Nova Scotia.(a)(a) Act of April 7, 1798, chap. 26; act of March 3, 1803, chap. 38; act of April 29, 1816, chap. 153.
 
-Jan. 17, 1800.
+Feb. 18, 1801.
 
-[Expired.]
+Survey of lands for the refugees from Canada, &c. to be made.
 
-Penalty on correspondence with the Indians, to produce infraction of treaties, or disturb the peace of the United States.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That the surveyor-general be, and he is hereby directed to cause those fractional townships of the sixteenth, seventeenth, eighteenth, nineteenth, twentieth, twenty-first and twenty-second ranges of townships, which join the southern boundary line of the military lands, to be subdivided into half sections, containing three hundred and twenty acres each; and to return a survey and description of the same to the Secretary of the Treasury, on or before the first Monday of December next; and that the said lands be, and they are hereby set apart and reserved for the purpose of satisfying the claims of persons entitled to lands under the act, intituled 101 SIXTH CONGRESS. Sess. II. Ch. 6, 7. 1801. “An act for the relief of the refugees from the British provinces of Canada and Nova Scotia.”
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That if any citizen or other person residing within the United States, or the territory thereof, shall send any talk, speech, message or letter to any Indian nation, tribe, or chief, with an intent to produce a contravention or infraction of any treaty or other law of the United States, or to disturb the peace and tranquillity of the United States, he shall forfeit a sum not exceeding two thousand dollars, and be imprisoned not exceeding two years.
+And be it further enacted, That the Secretary of the TreasuryHow locations shall be made. shall, within thirty days after the survey of the lands shall have been returned to him as aforesaid, proceed to determine, by lot to be drawn in the presence of the secretaries of state and of war, the priority of location of the persons entitled to lands as aforesaid. The persons, thus entitled, shall severally make their locations on the second Tuesday of January next, and the patents for the lands thus locatedPatents to be granted. shall be granted in the manner directed for military lands, without requiring any fee whatever.
 
-Penalty on the bearers of such correspondence.
+How locations shall be made.
 
-And be it further enacted, That if any citizen or other person shall carry or deliver any such talk, speech, message or letter, to or from any Indian nation, tribe, or chief, from or to any person or persons whatsoever, residing within the United States; or from or to any subject, citizen or agent of any foreign power or state, knowing the con-tents thereof, he shall forfeit a sum not exceeding one thousand dollars, and be imprisoned not exceeding twelve months.
+Patents to be granted.
 
-Penalty on certain correspondence with a foreign power, in relation to the Indians—and on attempting to alienate their confidence.
+And be it further enacted, That the following persons, claimingQuantities of land assigned to the refugees, nominally. lands under the above-mentioned act, shall respectively be entitled to the following quantities of land; that is to say: Martha Walker, widow of Thomas Walker, John Edgar, P. Francis Cazeau, John Allan, and Seth Harding, respectively, two thousand two hundred and forty acres each; Jonathan Eddy, Colonel James Livingston, and Parker Clark, respectively, one thousand two hundred and eighty acres each; and the heirs of John Dodge, one thousand two hundred and eighty acres; Thomas Faulkner, Edward Faulkner, David Gay, Martin Brooks, Lieutenant-colonel Bradford, Noah Miller, Joshua Lamb, Atwood Fales, John Starr, William How, Ebenezer Gardner, Lewis F. Delesdernier, John McGown, and Jonas C. Minot, respectively, nine hundred and sixty acres each; and the heirs of Simeon Chester, nine hundred and sixty acres; Jacob Vander Heyden, John Livingston, James Crawford, Isaac Danks, Major B. Von Heer, Benjamin Thompson, Joseph Bindon, Joseph Levittre, Lieutenant William Maxwell, John D. Mercier, James Price, Seth Noble, Martha Bogart, relict of Abraham Bogart, and formerly relict of Daniel Tucker, and John Halsted, respectively, six hundred and forty acres each; David Jenks, Ambrose Cole, James Cole, Adam Johnson, the widow and heirs of Colonel Jeremiah Duggan, Daniel Earl, junior, John Paskell, Edward Chinn, Joseph Cone, and John Torreyre, respectively, three hundred and twenty acres each; Samuel Fales, one hundred and sixty acres; which several tracts of land shall, except the last, be located in half sections by the respective claimants.
 
-And be it enacted, That if any citizen or other person, residing or being among the Indians, or elsewhere, within the territory of the United States, shall carry on a correspondence, by letter or other-wise, with any foreign nation or power, with an intent to induce such foreign nation or power to excite any Indian nation, tribe, or chief, to war against the United States, or to the violation of any existing treaty; or in case any citizen or other person shall alienate, or attempt to alien-ate the confidence of the Indians from the government of the United States, or from any such person or persons as are, or may be employed and entrusted by the President of the United States, as a commissioner or commissioners, agent or agents, or in any capacity whatever, for facilitating or preserving a friendly intercourse with the Indians, or for managing the concerns of the United States with them, he shall forfeit a sum not exceeding one thousand dollars, and be imprisoned not exceeding twelve months.
+Quantities of land assigned to the refugees, nominally.
 
-Certain provisions of a former act applied to this.
-
-Vol. i. 743.
-
-And be it further enacted, That the provisions of the act, intituled “An act to regulate trade and intercourse with the Indian tribes, and to preserve peace on the frontiers,” passed the third day of March, one thousand seven hundred and ninety-nine, be, and the same are hereby extended to carry into effect this act, and for the trial and punishment of offences against it, in the same manner as if they were herein specially recited.
-
-Limitation.
-
-And be it further enacted, That this act shall continue and 7 SIXTH CONGRESS. Sess. 1. Ch. 6, 8, 9, 10. 1800. be in force until the third day of March, in the year one thousand eight hundred and two, and no longer.
-
-Approved, January 17, 1800.
+Approved, February 18, 1801.
