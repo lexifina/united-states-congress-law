@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Robert Swartwout.
+for the relief of the representatives of Thomas Beacham.
 
-April 5, 1820.
+Feb. 17, 1836.
 
-That the proper accounting officers of the treasury department be, and they are hereby, authorized to audit and settle theAccount for loss in sale of treasury notes to be settled. account of Robert Swartwout, and to allow him such sum as may appear equitable and just, in consequence of the loss sustained in the sale of certain treasury notes, for and on account of the United States.
+That the Secretary of the Treasury pay to the Payment for properly destroyed.legal representatives of Thomas Beacham, six hundred dollars, the value of a barn, the property of the late Captain Thomas Beacham, of the county of Northumberland, and state of Virginia, which was burnt TWENTY-FOURTH CONGRESS. Sess. 1. Ch. 34, 35, 36, 37, 38. 1836.627by the British in the late war, and that the value thereof be paid to the legal representatives of said Beacham, out of any money in the treasury, not otherwise appropriated.
 
-Account for loss in sale of treasury notes to be settled.
+Payment for properly destroyed.
 
-Approved, April 5, 1820.
+Approved, February 17, 1836.
