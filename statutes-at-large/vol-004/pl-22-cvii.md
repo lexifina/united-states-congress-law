@@ -1,29 +1,21 @@
 ## An Act
 
-for the distribution of certain books therein mentioned.
+to amend an act, entitled “An act to enlarge the powers of the several corporations of the District of Columbia.”
 
-May 26, 1830.
+May 25, 1832.
 
-Distribution of diplomatic correspondence.
+Act of May 26, 1828, ch. 87.
 
-Resolution of March 27, 1818.
+Power to collect tax of one and thirteen hundredths of one per cent.
 
-That the copies of the diplomatic correspondence of the American revolution, published in pursuance of a resolution of Congress of twenty-seventh March, one thousand eight hundred and eighteen, which have been or may hereafter be received at the Department of State, be distributed and disposed of in manner following, to wit:
+That the corporation of Washington be, and it is hereby, empowered to collect, annually, the tax at the rate of one per centum and thirteen hundredths of one per centum, on the assessed value of the real and personal estates within the city of Washington, assessed and laid by the fifth section of said act, or any part thereof, for the purposes and objects designated in said act, by the same officers, process, and means by which said corporation is now, or may here-TWENTY-SECOND CONGRESS. Sess. I. Ch. 109. 1832.519after be, empowered to collect any other taxes; and to pay over said money, when so collected as aforesaid, to the treasury of the United States, in the manner, and within the times, prescribed by the acts to which this act is a supplement: and that, in default made by the said corporation, either inIn default of corporation, President may exercise powers reposed in, &c. collecting or paying over as aforesaid, that then, and in such case, the President of the United States may proceed to exercise the powers reposed in, and conferred on, him, in and by the said fifth section.
 
-To the President and Vice President of the United States, one copy each; to the heads of department, five copies each; to the Postmaster General, the commissioner of the general land office, and the superintendent of the patent office, one copy each; to each member and delegate of the present Congress, one copy; to the library of the Senate, five copies; to the library of the House of Representatives, ten copies; to the attorney general, the judges of the Supreme Court, and of the other courts of the United States, each one copy; to each governor of a state or territory, for the public library of the state or territory, one copy; to the military academy at West Point, and to each incorporated university, college, historical or antiquarian society and athenaeum, one copy; to the Secretary of State, one copy for each American legation in foreign countries; to the Secretary of the Navy, five copies for the naval commanders on different stations; and to each person who has been President of the United States, one copy.
+In default of corporation, President may exercise powers reposed in, &c.
 
-And be it further enacted, That of the edition of the journalsDistribution of the journals of the House. of the House, ordered to be printed by a resolution of this House, of eighteenth May, one thousand eight hundred and twenty-six, the copies be distributed in manner following, to wit:
+And be it further enacted, That the common council of AlexandriaInspectors of tobacco in Alexandria. shall have power to appoint one or more inspectors of tobacco for the town of Alexandria; and the said inspectors shall take an oath before a justice of the peace of the county of Alexandria, or the mayor of the corporation, for the faithful discharge of the duties of office of inspector, a certificate of which he shall return to the clerk of the common council: And the said common council shall have power to pass all needful laws for the due and proper inspection of tobacco, and for regulating the conduct of the said inspectors; and the said common council shall have power to remove, for just cause, any inspector, and appoint another in his place.
 
-Distribution of the journals of the House.
+Inspectors of tobacco in Alexandria.
 
-To the President and Vice President of the United States, one copy each; to the heads of department, five copies each; to each member and delegate of the present Congress, one copy; to the library of the Senate, five copies; to the library of the House of Representatives, ten copies; to the Attorney and Postmaster General, one copy each; to each governor of a state or territory, for the public library of the state or territory, one copy; to the military academy at West Point, and to each incorporated university, college, historical, or antiquarian society, and athenaeum, one copy; and to each person who has been President of the United States, one copy; and that the residue remain in the custody of the clerk of the House of Representatives, till otherwise ordered by the House.
+And be it further enacted, That this act shall commence and be in force from the passage thereof.
 
-And be it further enacted, That the books hereby directed toTo be made by clerk of House of Representatives. be distributed, be properly prepared for transmission, under the direction of the clerk of the House of Representatives; and that they be forwarded free of postage, by mail, to the persons hereby authorized to receive them; or delivered to the order of said persons in the city of Washington.
-
-To be made by clerk of House of Representatives.
-
-And be it further enacted, That, of the copies of the diplomaticFurther distribution of diplomatic corre. spomlence. correspondence of the revolution, which shall remain after the distribution aforesaid, one copy shall be distributed to each new member of each Congress succeeding the present, until all the copies shall have been distributed, with the exception of twenty-five, which shall be retained for the library of Congress.
-
-Further distribution of diplomatic corre. spomlence.
-
-Approved, May 26, 1830.
+Approved, May 25, 1832.
