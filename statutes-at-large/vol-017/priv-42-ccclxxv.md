@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Mary M. Clark, Widow of Leonard Clark, deceased.
+for the Relief of J. W. Holliday.
 
-June 8, 1872.
+March 3, 1873.
 
-That there be, and is hereby,Payment to Mary M. Clark, widow of Leonard Clark. appropriated to Mary M. Clark, widow of Leonard Clark, late of Harrison county, West Virginia, deceased, out of any money in the treasury not otherwise appropriated, one thousand two hundred and two dollars, in full payment for services rendered by said Leonard Clark as a scout in the employ of General J. J. Reynolds, and for the period of his captivity in the rebel prisons from July thirtieth, eighteen hundred and sixty-one, until his exchange March eighteen, eighteen hundred and sixty-three.
+That the paymaster-general of Payment to J. W. Holliday.the army be, and he is hereby, directed to pay to J. W. Holliday, late of company B, eighth regiment of Iowa volunteer cavalry, the pay and allowances of a second lieutenant of cavalry, from the twenty-second day of February, eighteen hundred and sixty-five, to the date of his master-out of the service, deducting whatever pay he received as an enlisted man during such period, and that such payment shall be made out of any money appropriated for pay of the army.
 
-Payment to Mary M. Clark, widow of Leonard Clark.
+Payment to J. W. Holliday.
 
-Approved, June 8, 1872.
+Approved, March 3, 1873.
