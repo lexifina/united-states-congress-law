@@ -1,13 +1,11 @@
 ## An Act
 
-to authorize the issuing of a Register or Enrolment to the Barque Cabargo.
+for the Relief of William B. Cozzens.
 
-March 5, 1856.
+August 23, 1856.
 
-ThatRegister to issue to The Cabargo. there be issued, under the direction of the Secretary of the Treasury, a register or enrolment for the barque Cabargo, formerly a British vessel, but now owned by Thomas Rigney, a citizen of the State of New York, which said vessel having been dismantled on a voyage to New York, was purchased by him, and which he has caused to be repaired and refitted for sea again:Proviso. Provided, it shall be proved, to the satisfaction of the Secretary of the Treasury, that the cost of repairing and refitting said vessel in the United States, exceeds three fourths of the original cost of building a vessel of the same tonnage in the United States.
+That the Secretary of the Wm. B. Cozzena to be paid $1000.Treasury pay to William B. Cozzens the sum of one thousand dollars, in full compensation for his storehouse, taken from him for the use of the United States, in January, eighteen hundred and forty-seven, by Captain L. H. Webb, by order of Quartermaster General Jesup.
 
-Register to issue to The Cabargo.
+Wm. B. Cozzena to be paid $1000.
 
-Proviso.
-
-Approved, March 5, 1856.
+Approved, August 23, 1856.
