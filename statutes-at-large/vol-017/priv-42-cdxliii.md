@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of J. S. Underhill.
+granting a Pension to William D. Tomlinson.
 
-June 10, 1872.
+March 3, 1873.
 
-That there be paid to J. S.Payment to J. S. Underhill. Underhill, out of any money in the treasury not otherwise appropriated, the sum of twenty-three thousand three hundred and ten dollars and seventy-five cents, in full payment and discharge of the claim of said Underhill for work done and material furnished in the construction of the iron-clad vessel Keokuk.
+That the Secretary of the Interior Pension to William D. Tomlinson.be, and he is hereby, authorized and directed to place upon the pension roll, subject to the provisions and limitations of the pension laws, the name of William D. Tomlinson, only minor child of John A. Tomlinson, late a private in company D, second Illinois cavalry volunteers, to take effect from the passage of this act.
 
-Payment to J. S. Underhill.
+Pension to William D. Tomlinson.
 
-Approved, June 10, 1872.
+Approved, March 3, 1873.
