@@ -1,25 +1,19 @@
 ## An Act
 
-in addition to an act, intituled “An act supplementary to the act providing for a naval peace establishment, and for other purposes.”
+making appropriations for carrying into effect a treaty between the United States and the Chickasaw tribe of Indians; and to establish a land-office in the Mississippi territory.
 
-April 21, 1806.
+March 3, 1807.
 
-Second and fourth sections of the act of March 3, 1801, ch. 20, repealed.
+That for the purpose of carrying into effect a treaty, made on the twenty-third day of July, one thousand eight hundred and five, between the United States and the Chickasaw nation of Indians, the following sums, to be paid out of any Appropriations.monies in the treasury not otherwise appropriated, be, and the same hereby are appropriated, in conformity with the stipulations contained Surveyor general of the public lands south of Tennessee to cause lands ceded by the Cherokees and Chickasaws, and lying in Mississippi, to be surveyed and laid out.in the said treaty, that is to say; to the said Chickasaw nation, twenty thousand dollars; to George Colbert and O’Koy, each, one thousand dollars; and to Chinubbe Mingo, chief of the nation, an annuity of one hundred dollars, during his natural life.
 
-That the second and fourth sections of “An act providing for a naval peace establishment, and for other purposes,” be, and the same are hereby repealed.
+Appropriations.
 
-And be it further enacted, That the President of the United President to keep in actual service, in time of peace, as many frigates as he may think proper. Rest to be laid up. States be, and he is hereby authorized to keep in actual service, in time of peace, so many of the frigates and other public armed vessels of the United States, as in his judgment the nature of the service may require, and to cause the residue thereof to be laid up in ordinary in convenient ports.
+Surveyor general of the public lands south of Tennessee to cause lands ceded by the Cherokees and Chickasaws, and lying in Mississippi, to be surveyed and laid out.
 
-President to keep in actual service, in time of peace, as many frigates as he may think proper.
+And be it further enacted, That it shall be the duty of the surveyor-general of the public lands, south of Tennessee, to cause to be surveyed and laid out, in the same manner as is provided by law for the other public lands in the Mississippi territory, so much of the lands ceded to the United States by the Cherokees and Chickasaws, as lies President authorized to have a land-office for the sale of them; to appoint a register and a receiver of public monies, &c. Their emoluments.within the said territory; and the President of the United States is hereby authorized, whenever he shall think it proper, to establish a land office for the sale of the said lands, and to appoint a register of the same, and a receiver of the public monies accruing from the sale of the said lands, whose respective emoluments and duties shall be the same as those of the registers and receivers of the other land-offices in the said territory.
 
-Rest to be laid up.
+President authorized to have a land-office for the sale of them; to appoint a register and a receiver of public monies, &c.
 
-And be it further enacted, That the public armed vessels of the United States, in actual service, in time of peace, shall be officered Armed vessels to be officered and armed as the President chooses. Number of officers. Half pay to officers not under orders. and manned, as the President of the United States shall direct; provided that the officers shall not exceed the following numbers and grades, that is to say; thirteen captains, nine masters commandant, seventy-two lieutenants, and one hundred and fifty midshipmen: but the said officers shall receive no more than half their monthly pay, during the time when they shall not be under orders for actual service; and provided further, that the whole number of able seamen, ordinary seamen and boys shall not exceed nine hundred and twenty-five; but the President may appoint, for the vessels in actual service, so many surgeons, surgeon’s mates, sailing masters, chaplains, pursers, boatswains, gunners, sail makers, and carpenters, as may in his opinion be necessary and proper.
+Their emoluments.
 
-Armed vessels to be officered and armed as the President chooses.
-
-Number of officers.
-
-Half pay to officers not under orders.
-
-Approved, April 21, 1806.
+Approved, March 3, 1807.
