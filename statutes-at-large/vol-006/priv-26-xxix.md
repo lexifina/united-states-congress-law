@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief if John H. Sheppard, administrator of Abiel Wood.
+for the relief of Joseph Bogy.
 
-May 27, 1840.
+March 3, 1841.
 
-That the attorney of the United States for the districtSatisfaction of a certain judgment against him to be entered. of Maine be, and he hereby is, authorized to enter satisfaction of a judgment rendered in the first circuit court of the United States, in and for the district of Maine, to the use of the United States, in the name of Abraham F. Howe and Benjamin Howard, against John H. Sheppard, administrator of Abiel Wood, on a judgment recovered by the said Howe and Howard against Abiel Wood in January, eighteen hundred and twenty-one, in the Boston court of common pleas, in the state of Massachusetts, and assigned to the United States by the said Howe, with the assent and authority of the said Howard, on the twenty-second of September, eighteen hundred and thirty.
+That Joseph Bogy, to whom was confirmed a concession of three hundred and twenty arpens of land in Arkansas, by Authorized to locate a tract of land.mistake for eight hundred arpens, be, and he is hereby, empowered to locate four hundred and eighty arpens of land on any land subject to sale at private entry, in the state of Arkansas.
 
-Satisfaction of a certain judgment against him to be entered.
+Authorized to locate a tract of land.
 
-Approved, May 27, 1840.
+Approved, March 3, 1841.
