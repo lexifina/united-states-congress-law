@@ -1,11 +1,19 @@
 ## An Act
 
-granting a pension to Justus Cobb.
+for the relief of Henry Lee.
 
-March 3, 1835.
+March 3, 1837.
 
-That the Secretary of War be directed to place the name of Justus Cobb, of the county of Addison, in the state ofTo be placed on pension roll. Vermont, on the roll of invalid pensioners, and to pay him six dollars per month, during his natural life, commencing on the first day of January, one thousand eight hundred and thirty-five.
+That the accounting officers of the treasury A credit to be allowed to John Ricaud.department be, and they are hereby, directed and required to admit and pass to the credit of John Ricaud, the sum of two thousand dollars heretofore suspended front his credit, in the settlement of the said John Ricaud’s account, as paymaster to the thirty-sixth regiment of United States infantry, commanded at a separate post, by Colonel William Carberry.
 
-To be placed on pension roll.
+A credit to be allowed to John Ricaud.
 
-Approved, March 3, 1835.
+Henry Lee released from a judgment as surety of John Ricaud.
+
+And be it further enacted, That Henry Lee be, and he is hereby, released and fully exonerated from the force and effect of a judgment obtained against him in the district court of the United States, at Richmond, Virginia, as surety of the aforesaid John Ricaud, late paymaster of the thirty-sixth regiment of United States infantry.
+
+Act when to be in force.
+
+And be it further enacted, That this act shall commence and be in force from and after the passage thereof.
+
+Approved, March 3, 1837.
