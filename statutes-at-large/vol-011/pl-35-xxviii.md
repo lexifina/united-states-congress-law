@@ -1,17 +1,15 @@
 ## An Act
 
-to alter the Times of holding the Circuit and District Courts of the United States for the District of Vermont.
+to authorize the Attorney-General to represent the United States in the Proceeding in Equity, now pending in the Supreme Court between the Commonwealth of Massachusetts and the State of Rhode Island and Providence Plantations.
 
-May 4, 1858.
+Feb. 9, 1859.
 
-That the circuit court of the United States now directed to be holden at Windsor, in and for the districtCircuit Court at Windsor. of Vermont, on the twenty-first day of May, shall, after the first day of JulyDistrict Court at Windsor. next, be holden on the fourth Tuesday of July annually at said place, and the district court of the United States, within and for said district, instead of the twenty-seventh day of May, shall, after the first day of July next, be holden on the Monday next after the fourth Tuesday in July annually.
+That the Attorney-General isThe Attorney-General authorized to intervene, and to consent, &c. hereby authorized and directed to intervene and represent the United States in the proceeding in equity now pending in the Supreme Court between the Commonwealth of Massachusetts and the State of Rhode Island and Providence Plantations, and to consent on behalf of the United States, to the adjustment of said suit by a conventional line to be agreed upon by the parties, and confirmed by a decree of said court, if, in his judgment, the rights and interests of the United States will not be prejudiced thereby.
 
-Circuit Court at Windsor.
+The Attorney-General authorized to intervene, and to consent, &c.
 
-District Court at Windsor.
+And be it further enacted, That in case such suit shall be adjustedConventional line to be true boundary line. as aforesaid and a conventional line shall be agreed upon, and confirmed by a decree of the court as aforesaid, such line shall be taken 383THIRTY-FIFTH CONGRESS. Sess. II. Ch. 28, 33. 1859. and deemed to be, for all purposes affecting the jurisdiction of the United States, or of any department of the government thereof, the true line of boundary between said Commonwealth of Massachusetts and the State of Rhode Island and Providence Plantations.
 
-And be it further enacted, That all indictments, informations, suits, or actions, and proceedings of any kind, whether civil or criminal,Suits, &c. now pending to have day at the new terms. now pending in said courts respectively, shall have day in court and be heard, tried, and determined on the days herein appointed for the holding of said courts respectively, in the same manner that might and ought to have been done had the said courts respectively been holden on the twenty-first and twenty-seventh days of May.
+Conventional line to be true boundary line.
 
-Suits, &c. now pending to have day at the new terms.
-
-Approved, May 4, 1858.
+Approved, February 9, 1859.
