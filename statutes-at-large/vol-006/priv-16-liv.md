@@ -1,11 +1,11 @@
 ## An Act
 
-granting a pension to Thomas Morton.
+for the relief of Alexander Gibson.
 
-March 3, 1835.
+March 3, 1837.
 
-Certain names to be placed on pension roll. That the Secretary of War be, and he is hereby, directed to place the name of Thomas Morton, of the county of Gibson, in the state of Tennessee, on the roll of invalid pensioners, and to pay him eight dollars per month during his natural life, commencing on the first day of January, one thousand eight hundred and thirty-four.
+That the Secretary of War cause the name of To be replaced on pension roll.Alexander Gibson, of Kentucky, to be restored to the roll of revolutionary pensioners, and that he be paid all arrears due him for his pension, since he was last paid, and that he be paid for and during his natural life a pension at the rate of eighty dollars per annum.
 
-Certain names to be placed on pension roll.
+To be replaced on pension roll.
 
-Approved, March 3, 1835.
+Approved, March 3, 1837.
