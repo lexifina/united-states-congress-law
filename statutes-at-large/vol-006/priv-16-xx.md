@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Silas D. Fisher.
+for the relief of Lieutenant Washington Seawell.
 
-Feb. 13, 1835.
+Feb. 17, 1836.
 
-That Silas D. Fisher, alias Silas Fisher, be, andAuthorized to locate a section of land. he is hereby, authorized to locate the reservation of one section of land granted to him by the second article of the supplement to the treaty of Dancing Rabbit Creek, made and entered into on the twenty-seventh day of September, in the year of our Lord one thousand eight hundred and thirty, between the United States of America and the Mingoes, chiefs, captains, and warriors of the Choctaw tribe of Indians, on any of the unimproved and unoccupied lands within the limits of that tract of country ceded by the said Indians to the United States by the treaty aforesaid, on such terms and conditions, and under such rules and regulations, as may be prescribed by the proper department of the Government in similar cases arising under said treaty.
+That the Secretary of the Treasury be authorized To be credited with money lost.and directed to credit Lieutenant Washington Seawell, any sum of money he may prove to the satisfaction of said Secretary, he had in his possession that belonged to the United States, and which he lost, without his fault, by the explosion of the steamboat Lioness, on Red river, on the nineteenth of May, eighteen hundred and thirty-three; not to exceed, in all, the sum of seven hundred and forty-nine dollars and seventy-eight cents.
 
-Authorized to locate a section of land.
+To be credited with money lost.
 
-Approved, February 13, 1835.
+Approved, February 17, 1836.
