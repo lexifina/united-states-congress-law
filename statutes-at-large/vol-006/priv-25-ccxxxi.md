@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Henry Barton.
+for the relief of John Jones and Charles Souder and Robinson Carr and. Company.
 
-July 7, 1838.
+March 3, 1839.
 
-That the Secretary of War be required to place the nameTo be placed on pension rail. of Henry Barton on the roll of invalid pensioners, and pay him at the rate of two dollars and sixty-six cents per month, to commence on the first day of January, one thousand eight hundred and thirty-eight, in addition to the pension he now receives.
+That the Secretary of the Treasury pay, out ofPayment for expenses in unloading stone at tho Pea patch. any money not otherwise appropriated, to John Jones and Charles Souder, one hundred and eight dollars fifteen cents, and to Robinson Carr 792 TWENTY-FIFTH CONGRESS. Sess. III. Ch. 232, 233, 234, 235, 236. 1839. and Company, one hundred and nineteen dollars twenty cents, for expenses incurred by them, respectively, in unloading stone at Peapatch Island, which was to have been incurred by the United States.
 
-To be placed on pension rail.
+Payment for expenses in unloading stone at tho Pea patch.
 
-Approved, July 7, 1838.
+Approved, March 3, 1839.
