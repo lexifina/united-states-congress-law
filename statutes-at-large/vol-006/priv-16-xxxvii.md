@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Anthony S. Delisle, Edward B. Dudley, and John M. Van Cleef.
+for the relief of Daniel Homans.
 
-April 7, 1820.
+Feb. 17, 1836.
 
-Forfeiture of brig Sally remitted.
+That the Secretary of the Treasury is hereby authorized and required to adjust the claim of Daniel Homans arisingClaim for damages under a contract to be settled. under a contract with him to build a marine hospital at Charleston in the State of South Carolina, in consequence of the delay occasioned by the difficulty of fixing a foundation on the lot first selected for that building; and the amount of damages of such delay, found to be justly due said Homans on the adjustment of said claim, is hereby directed to be paid him out of any money in the treasury not otherwise appropriated.
 
-That the forfeiture of the brig Sally, of Wilmington, in North Carolina, by reason of the importation of six persons of color from Martinique into the United States, and the condemnation of the said brig for that cause, adjudged by the District Court of North Carolina, be, and the same is hereby, remitted, so far as the United States are interested therein.
+Claim for damages under a contract to be settled.
 
-Approved, April 7, 1820.
+Approved, February 17, 1836.
