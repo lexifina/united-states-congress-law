@@ -1,13 +1,11 @@
 ## An Act
 
-for the relief of Mraham Woodall.
+for the relief of Philip Catner.
 
-June 28, 1838.
+March 3, 1839.
 
-That Abraham Woodall, of St. Clair county, Alabama,land certificate, and receive another therefor. be, and he is hereby, authorized to surrender the certificate which heretofore issued to him, for the north-east quarter of the north east quarter of section eighteen, township fourteen, range one east of the basis meridian of the Huntsville land district in said state, which was purchased and paid for by him through mistake; and upon such surrender by him of said certificate, or, if a patent shall have issued therefor, upon the surrender of such patent, and filing his relinquishment in said land office, the said Abraham Woodall shall be entitled to a certificate for the amount paid for said land, from the officers in said land office; which shall be received in payment for any land which may be Proviso.subject to private entry in said land district: Provided, That said tract of land so entered shall not have been sold and transferred, or shall not be subject to be disposed of by execution for the payment of the debts of the said Woodall.
+That Philip Catner be, and he is hereby, authorized to relinquish toAuthorized to relinquish certain land, and enter another tract. the United States, in such form as the Commissioner or the General Land Office may prescribe, the north-east quarter of the south-east quarter of section number twenty-one, in township number eleven south, of range number three west, in the district of land offered for sale at Kaskaskia, Illinois; and upon such relinquishment being made, as aforesaid, the said Philip Catner shall be, and he is TWENTY-FIFTH CONGRESS. Sess. III. Ch. 127, 128, 129, 130. 1839. 767 hereby, authorized to enter any other quarter-quarter section, containing not more than forty acres, in the district of lands subject to sale at Kaskaskia, in the state of Illinois, subject to private entry.
 
-land certificate, and receive another therefor.
+Authorized to relinquish certain land, and enter another tract.
 
-Proviso.
-
-Approved, June 28, 1838.
+Approved, March 3, 1839.
