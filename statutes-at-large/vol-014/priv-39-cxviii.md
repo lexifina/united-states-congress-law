@@ -1,13 +1,11 @@
 ## An Act
 
-to confirm the Title of José Serafin Ramirez to certain Lands in New Mexico.
+for the Relief of Ann I. Duchman.
 
-June 12, 1866.
+Feb. 28, 1867.
 
-Land grant to José Serafin Ramirez confirmed.
+Pension to Ann I. Duchman.
 
-That the grant to José Serafin Ramirez of the Canon del Agua, as approved by the surveyor-general of New Mexico January twenty, eighteen hundred and sixty, and designated as number seventy in the transcript of private land claims in New Mexico, transmitted to Congress by the Secretary of the Interior January eleven, eighteen hundred and sixty-one, is hereby confirmed: Provided, however, That this confirmation shall only be construed as a relinquishment Claim of the United States only released.on the part of the United States, and shall not affect the adverse rights of any persons whomsoever.
+That the Secretary of the Interior be, and he is hereby, authorized and directed to place the name of Ann I. Duchman on the pension list, and pay, or cause to be paid to her, the pension to which she would have been entitled had her late hu-band, Lieutenant-Colonel John N. Duchman, of the seventy-ninth Pennsylvania volunteers, been killed in battle instead of having died from disease contracted while in service; the payment of said pension to be under the restrictions and limitations of the general pension laws.
 
-Claim of the United States only released.
-
-Approved, June 12, 1866.
+Approved, February 28, 1867.
