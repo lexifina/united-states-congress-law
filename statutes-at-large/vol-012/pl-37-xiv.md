@@ -1,11 +1,19 @@
 ## An Act
 
-to pay the Expenses of the special Committee of the House of Representatives, appointed July eighth, eighteen hundred and sixty-one, to ascertain and report in regard to Contracts with any Department of the Government for Provisions, Supplies, Transportation, &c.
+to provide for the Printing of the Annual Report of the Banks of the United States.
 
-January 31, 1862.
+January 30, 1863.
 
-Appropriation for special committee on contracts.
+That it shall be the duty of theAnnual report upon the banks when to be completed, Secretary of the Treasury to cause the annual report upon the Banks of the United States to be completed at as early a day before the first Monday in October in each year as is practicable.
 
-That there be appropriated, out of any moneys in the Treasury not otherwise appropriated, the sum of ten thousand dollars, or so much thereof as may be necessary, to pay the expenses of the special committee of the House of Representatives appointed on the eighth day of July, eighteen hundred and sixty-one, to ascertain and report in regard to contracts made with any Department of the Government for provisions, supplies, transportation, &c.; and said sum shall be drawn from the Treasury upon the order of the Sergeant-at-Arms of the House of Representatives, as the same shall be required, from time to time by the committee having such investigation in charge.
+Annual report upon the banks when to be completed,
 
-Approved, January 31, 1862.
+And be it further enacted, That when completed, or in thewhen to be printed. course of its progress towards completion, if that will give dispatch to the business, the work of printing, under the superintendence of said Secretary, shall be commenced, and the whole shall be printed and ready for delivery, on or before the first day of December next ensuing the close of the year to which the report relates.
+
+when to be printed.
+
+And be it further enacted, That until Congress shall otherwiseNumber of copies. direct, the Secretary of the Treasury shall cause to be printed five thousand copies of said report for the use of Congress and of the Treasury Department.
+
+Number of copies.
+
+Approved, January 30, 1863.
