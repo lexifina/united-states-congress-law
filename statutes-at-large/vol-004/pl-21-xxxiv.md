@@ -1,105 +1,29 @@
 ## An Act
 
-making additional appropriations for the support of the navy of the United States, for the year one thousand eight hundred and twenty-nine.
+supplemental to an act, passed on the thirty-first March, one thousand eight hundred and thirty, entitled “An act far the relief of purchasers of public lands, and for the suppression of fraudulent practices at the public sales of lands of the United States.”
 
-March 2, 1829.
+Feb. 25, 1831.
 
-[Obsolete.]
+Act of March 31, 1830, ch. 48.
 
-Additional appropriation for support of navy.
+That all purchasers, their heirs446TWENTY-FIRST CONGRESS. Sess. II. Ch. 36. 1831. Certain purchasers entitled, in certain cases, to patents.or assignees of such of the public lands as were sold on a credit for a less price than fourteen dollars per acre, and on which a further credit has been taken under any of the laws passed for the relief of purchasers of public lands, and which lands have reverted to the United States on account of the balance due thereon not having been paid or discharged, agreeably to said relief laws, shall be entitled to patents, without further payment, in all instances where one dollar and twenty-five cents, or a In other cases to pre-emption.greater sum, per acre, shall have been paid; or where payment to that amount shall not have been heretofore made, such purchasers, their heirs or assignees, shall have the right of pre-emption until the fourth day of July, one thousand eight hundred and thirty-one, by paying into the proper land office such sum in addition to the amount heretofore paid, as will, together, amount to the minimum price of the lands of the United States at the time of such payment.
 
-That for defraying the expenses of the navy for the year one thousand eight hundred and twenty-nine, the following sums be, and the same are hereby, respectively appro- 354 TWENTIETH CONGRESS. Sess. II. Ch. 34. 1829. priated, in addition to the several sums appropriated by the act of the 1828, ch. 117.twenty-fourth of May, one thousand eight hundred and twenty-eight, to wit:
+Certain purchasers entitled, in certain cases, to patents.
 
-1828, ch. 117.
+In other cases to pre-emption.
 
-Pay and subsistence of officers.For the pay and subsistence of the officers, and pay of the seamen, other than those at navy yards, shore stations, and in ordinary, nine hundred and eighteen thousand five hundred and fourteen dollars.
+Certain occupants to have pre-emption until July 4, 1831.And be it further enacted, That all such occupants of relinquished land as are contemplated and described in the second section of the above recited act, to which this is a supplement, as are-in possession of land which was sold on credit for a less sum than fourteen dollars per acre, shall have the right of pre-emption of the same lands, according to the legal subdivisions of sections, not exceeding the quantity of two quarter sections, in contiguous tracts or contiguous to other lands held by such occupants respectively, until the fourth day of July, one Prices.thousand eight hundred and thirty-one, upon their paying into a proper office for all land originally sold for a price not exceeding five dollars per acre, one dollar and twenty-five cents per acre; and for all lands which originally sold for more than five dollars, and not exceeding fourteen Proof of possession.dollars per acre, the amount of the first instalment heretofore paid; such occupants first proving their possession, respectively in conformity to the provisions of the said act, to which this is a supplement, in the manner which has been prescribed by the commissioner of the general land office, Proviso.pursuant to the provisions thereof: Provided, however, That in all cases where proof of possession has been already made under said recited act, proof shall not again be required, unless the applicant choose to take other land than that to which such proof applies.
 
-Pay and subsistence of officers.
+Certain occupants to have pre-emption until July 4, 1831.
 
-For pay, subsistence, and allowances of officers, and pay of the seamen at navy yards, shore stations, hospitals and in ordinary, one hundred and sixty-two thousand nine hundred and thirty-three dollars.
+Prices.
 
-Superintendents, naval constructors, &c.For pay of superintendents, naval constructors, and all the civil establishment, at the several yards and stations, forty-four thousand seven hundred and seventy-seven dollars.
+Proof of possession.
 
-Superintendents, naval constructors, &c.
+Proviso.
 
-Provisions.For provisions, three hundred and twenty-four thousand three hundred dollars.
+Town property.And be it further enacted, That the provisions of this act shall extend to all town property of which the government has been proprietors, and not subsequently sold, when full payment has not been made: Provided, The original purchasers, or their assignees, pay into the proper land office, on or before the fourth of July, one thousand eight hundred and thirty-two, one half of the original purchase money without interest.
 
-Provisions.
+Town property.
 
-Repairs of vessels, &c.For repairs of vessels in ordinary, and for wear and tear of vessels in commission, three hundred and fifty-six thousand two hundred and fifty dollars.
-
-Repairs of vessels, &c.
-
-Medicines, &c.For medicines, surgical instruments, and hospital stores, twenty thousand two hundred and fifty dollars.
-
-Medicines, &c.
-
-Ordnance, &c.For ordnance and ordnance stores, thirty-seven thousand five hundred dollars.
-
-Ordnance, &c.
-
-Repairs, &c., at navy yards.For repairs and improvements at navy yards, one hundred and seventy-eight thousand seven hundred and fifty dollars.
-
-Repairs, &c., at navy yards.
-
-Miscellaneous expenditures.For defraying the expenses that may accrue during the year one thousand eight hundred and twenty-nine, to wit: for freight and transportation of materials and stores of every description; for wharfage and dockage, storeage and rent, travelling expenses of officers, and transportation of seamen, house rent, chamber money, and fuel, and candles to officers, other than those attached to the navy yards and stations, and for officers in sick quarters, where there is no hospital, and for funeral expenses; for commissions, clerk hire, office rent, stationery, and fuel to navy agents; for premiums and incidental expenses of recruiting: for apprehending deserters; for compensation to judge advocates, for per diem allowance for persons attending courts martial and courts of inquiry, and to officers engaged on extra service beyond the limits of their stations; for printing and for stationery of every description, and for books, maps, and charts, nautical and mathematical instruments, chronometers, models and drawings; for purchase and repair of steam and fire engines, and for machinery; for purchase and maintenance of oxen and horses, and for carts, wheels, and workmen’s tools of every description ; for postage of letters on public service ; for pilotage ; for cabin furniture of vessels in commission, and furniture for officers’ houses at navy yards; fortaxes on navy yards and public property; for assistance rendered to vessels in distress; for incidental labour at navy yards not applicable to any other appropriation; for coal and other fuel for forges, foundries, and steam engines; for candles, oil, and fuel for vessels in commission and in ordinary; for repairs of magazines and powder houses ; for preparing moulds for ships to be built; and for no other object or purpose whatever, one hundred and ninety-five thousand dollars.
-
-Miscellaneous expenditures.
-
-Other contingent expenses.For contingent expenses for objects arising during the year one thousand eight hundred and twenty-nine, and not hereinbefore enumerated, three thousand seven hundred and fifty dollars.
-
-Other contingent expenses.
-
-Reimbursement of marshal of Florida, expenses of certain Africans,For the reimbursement of the marshal of Florida, for expenses incurred in the case of certain Africans who were wrecked on the coast of the United States, and for the expense of exporting them to Africa, sixteen thousand dollars.
-
-Reimbursement of marshal of Florida, expenses of certain Africans,
-
-The following sums transferred to the surplus fund:
-
-Gradual increase of navy.For the gradual increase of the navy, forty-seven thousand six hundred and nineteen dollars, eighty-eight cents.
-
-Gradual increase of navy.
-
-For survey of Savannah, by act of fourteenth March, eighteen hundredSurvey of Savannah.1826, ch. 12. and twenty-six, three thousand four hundred and sixty-seven dollars and twenty-seven cents.
-
-Survey of Savannah.
-
-1826, ch. 12.
-
-For captors of Algerine vessels, by acts of twenty-seventh April, oneCaptors of Algerine vessels.1816, ch. 119.1826, ch. 67. thousand eight hundred and sixteen, and eighteenth of May, one thousand eight hundred and twenty-six, fourteen thousand six hundred and ninety dollars, seventy-five cents.
-
-Captors of Algerine vessels.
-
-1816, ch. 119.
-
-1826, ch. 67.
-
-For pay and subsistence of the marine corps, ninety-one thousandPay and subsistence marine corps. seven hundred and eighty-two dollars.
-
-Pay and subsistence marine corps.
-
-For clothing for the same, twenty-five thousand one hundred andClothing. twenty-three dollars.
-
-Clothing.
-
-For fuel for the same, six thousand seven hundred and thirty-nineFuel. dollars.
-
-Fuel.
-
-For contingencies for the same, twelve thousand two hundred andContingencies. fifteen dollars.
-
-Contingencies.
-
-For military stores for the same, two thousand two hundred and fiftyMilitary stores. dollars.
-
-Military stores.
-
-For medicines for the same, one thousand seven hundred and seventy-sevenMedicines. dollars.
-
-Medicines.
-
-And be it further enacted, That the several sums, herebyAppropriations to be paid out of treasury. appropriated, shall be paid out of any money in the treasury not otherwise appropriated.
-
-Appropriations to be paid out of treasury.
-
-Approved, March 2, 1829.
+Approved, February 25, 1831.
