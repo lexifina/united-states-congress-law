@@ -1,11 +1,11 @@
 ## An Act
 
-granting a Pension to Sarah Whiting.
+granting a Pension to Catherine Ross.
 
-April 9, 1872.
+Feb. 1, 1873.
 
-Pension to Sarah Whiting.
+That the Secretary of the InteriorPension to Catherine Ross. be, and he is hereby, authorized and directed to place upon the pension roll, subject to the provisions and limitations of the pension laws, the name of Catherine Ross, mother of John Ross, late a private in the twenty-third regiment of Illinois infantry volunteers, to take effect from the passage of this act.
 
-That the Secretary of the Interior be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of Sarah Whiting, widow of Joseph B. Whiting, late a second lieutenant in the twenty-sixth regiment Massachusetts volunteers.
+Pension to Catherine Ross.
 
-Approved, April 9, 1872.
+Approved, February 1, 1873.
