@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Ashbel Mason.
+for the relief of Joseph Ellery.
 
-March 3, 1839.
+March 3, 1843.
 
-That the Secretary of War is hereby authorized and required to cause to be issued to Ashbel Mason, or his legal representatives,A bounty land warrant to be issued. a bounty land warrant for one hundred acres of land, to which he is entitled for his services during the revolutionary war.
+That the Secretary of War be, and he is hereby,To be placed on pension roll. authorized and directed to place the name of Joseph Ellery, of the state of New York, on the roll of invalid pensioners; who shall be entitled to and receive a pension, at the rate of six dollars a month, from the first day of July, one thousand eight hundred and forty-two, and to continue during his natural life.
 
-A bounty land warrant to be issued.
+To be placed on pension roll.
 
-Approved, March 3, 1839.
+Approved, March 3, 1843.
