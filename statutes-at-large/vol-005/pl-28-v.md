@@ -1,15 +1,23 @@
 ## An Act
 
-to repeal the act entitled “An act to amend the act of the tenth of March, one thousand eight hundred and thirty-eight, entitled ‘An act to change the time of holding the circuit and district courts in the district of Ohio.’”
+to repeal “An act for the better organization of the district court of the United States within the State of Louisiana,” and for other purposes.(a)(a) Notes of the acts relating to the District Court of Louisiana, vol. 3, 774.
 
-March 26, 1844.
+Feb. 13, 1845.
 
-Act of June 1, 1842, ch. 31.
+1815, ch. 19.
 
-Act of 1st June 1842 repealed.
+Act of March 3, 1823. ch. 44, repealed.That the act entitled “An act for the better organization of the district court of the United States within the State of Louisiana,” approved on the third of March, one thousand eight hundred and twenty-three, be, and the same is hereby, repealed.
 
-That the act entitled “An act to amend the act of the tenth of March, one thousand eight hundred and thirty-eight, entitled ‘An act to change the time of holding the circuit and district courts in the district of Ohio,’” approved June 1st, one thousand eight hundred and forty-two, be, and the same is hereby, repealed: Provided, That this act shall not take effect until from and Proviso. after the next July term of said court at Cincinnati.
+Act of March 3, 1823. ch. 44, repealed.
 
-Proviso.
+And be it further enacted, Actions or suits pending, &c. to be transferred to Dist. Court at New Orleans.1845, ch. 19.That all criminal actions or civil suits which have arisen in the district court of the United States for the western district of the State of Louisiana, and which are now pending therein, together with all process, writs, recognizances, and records, belonging thereto, shall be transferred to New Orleans, and there disposed of by the district court of the United States for the eastern district of Louisiana, as suits are disposed of originating in the eastern district of said State.
 
-Approved, March 26, 1844.
+Actions or suits pending, &c. to be transferred to Dist. Court at New Orleans.
+
+1845, ch. 19.
+
+And be it further enacted, One term to be held annually for the business of the western district.That the district court of the United States for the State of Louisiana shall hold one term of said court in each and every year, in the city of New Orleans, which shall commence on the first Monday of January, and continue unless the business shall be disposed of, for the trial of all criminal actions and civil suits which have arisen, or which may hereafter arise, within the present limits of the said western district of the State of Louisiana.
+
+One term to be held annually for the business of the western district.
+
+Approved, February 13, 1845.
