@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Sweeny, Rittenhouse, Fant and Company.
+for the Relief of Captain Alexander V. Frazer.
 
-May 22, 1860.
+February 23, 1861.
 
-That the Secretary of the Treasury be, and he is hereby, directed to refund to Sweeny, Rittenhouse, FantPortion of preliminary deposit on bid for stock to be refunded. and Company so much of their preliminary deposit of one per centum made with the Treasurer of the United States upon their bid for three millions of dollars of the stock of the United States, under the advertisement of the Secretary of the Treasury, dated December seventeenth, eighteen hundred and fifty-eight, on the amount of stock unissued to them, being one per centum on the difference awarded to them of three millions and the actual amount of stock issued to them.
+That the Secretary of the Treasury be, and he is hereby, authorized and directed, out of any money in thePayment to Alexander V. Frazer. treasury not otherwise appropriated, to allow and pay to Alexander V. Frazer the sum of three thousand nine hundred and twenty dollars, being an allowance of thirty-five cents a ration upon eleven thousand two hundred rations furnished by him to the government for the crew of the United States revenue cutter Lawrence in the year eighteen hundred and forty-nine.
 
-Portion of preliminary deposit on bid for stock to be refunded.
+Payment to Alexander V. Frazer.
 
-Approved, May 22, 1860.
+Approved, February 23, 1861.
