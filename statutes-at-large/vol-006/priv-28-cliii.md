@@ -1,13 +1,13 @@
 ## An Act
 
-for the relief of Thomas Weaver and Jacob Heyberger, sureties of the Norristown and Talley Railroad Company.
+for the relief of François Christ ten and widow Baptiste Berard.
 
-March 3, 1843.
+June 17, 1844.
 
-That the time for actually and permanently laying upon any railroad the railroad iron imported into the port of PhiladelphiaTime for laying certain rail road iron, extended. by the Norristown and Valley Railroad Company during the 900 TWENTY-SEVENTH CONGRESS. Sess. III. Ch. 154, 155, 156, 157. 1843. year one thousand eight hundred and thirty-nine, to entitle the same toProceedings against sureties for duties thereon, stayed, &c. a drawback of duties, is hereby extended one year; and the Secretary of the Treasury is authorized and required to cause all proceedings upon the judgments obtained against the sureties on bonds given for the duties upon the importation of said railroad iron, to stay for and during the said term of one year; and if, at or before the expiration of the said one year, it shall be proved to his satisfaction that the whole or any part of the said railroad iron has been actually and permanently laid upon any railroads in the United States, then to order and direct the whole, or a proportionate part, of the said judgments to be marked satisfied, upon the defendant paying the costs.
+That the claims, by right of ancient settlementLand claims confirmed. of Madame Baptiste Berard, widow of Baptiste Berard, deceased, and François Christien, respectively, on the east side of the bayou Teche—the Berard claim for eleven arpens front by forty deep, and the other for twelve arpens front by forty deep, be, and the same are hereby, confirmed to the aforesaid claimants, respectively, or their legal representatives, to embrace the original improvements of the claimants; and on the return to the General Land Office of plats of survey, duly approved by the surveyor-general of Louisiana, for the aforesaid claims patentsProviso. shall issue: Provided, however, That this act, and the patents that may issue in pursuance hereof, shall only be held to be a relinquishment of the title of the United States, and shall in no manner affect the rights of third persons, or preclude a judicial decision in favor of any other title, if such exist, to the same tracts.
 
-Time for laying certain rail road iron, extended.
+Land claims confirmed.
 
-Proceedings against sureties for duties thereon, stayed, &c.
+Proviso.
 
-Approved, March 3, 1843.
+Approved, June 17, 1844.
