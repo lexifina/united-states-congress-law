@@ -1,21 +1,19 @@
 ## An Act
 
-to amend the laws now in force as to the issuing of original writs and final process in the circuit courts of the United States within the state of Tennessee.(a)(a) See notes to the act of September 29, 1789, ch. 21, vol. i. 93, for the decisions of the courts of the United States in relation to process.
+to revive, and continue in force, the seventh section of an act, entitled “An act supplementary to the several acts for the adjustment of land claims in the state of Louisiana,” approved the eleventh May, eighteen hundred and twenty, and for other purposes.(a)(a) See notes to the act of May 11, 1820, ch. 87.
 
-March 30, 1822.
+Feb. 28, 1823.
 
-That in each and every case where a citizen of any one of the United States shall wish to commence a suit in the circuit court of the United States, for either the district of east or of west Tennessee, against two or more citizens of the state of Tennessee, some of whom reside in east and some in west Tennessee, it shall and may be lawful for such citizen to cause the clerk of the circuit court in which he may elect to commence his suit, to issue duplicate writs; one directed to the marshal of east, and the other to the marshal of west, Tennessee; which writs it shall be the duty of the respective marshals to execute and return, and when returned they shall be docketted and proceeded in to judgment as one case only.
+[Expired.]
 
-And be it further enacted, Act of May 8, 1792, ch. 36.Act of March 3, 1797, ch. 27.Act of May 19, 1828, ch.68.Duplicate writs may be issued, from the circuit courts where defendants reside, in East and West Tennessee, &c.That in each and every case where aWhere judgment has been recovered in either circuit court, the plaintiff may issue his execution, and the marshal of either East or West Tennessee must do the execution thereof, &c. judgment has been recovered, or may be hereafter recovered, in either of said circuit courts, it shall and may be lawful for the plaintiff in any such action, to cause his writ of fieri facias, alias fieri facias, or other process of execution, to be directed and delivered to the marshal of either east or west Tennessee, at his election; and it shall be the duty of such marshal to whom the same may be directed, to do execution thereof, in the same manner, and under the same penalties, that he would be if the judgment had been rendered in the court of the district of which he is marshal.
+Seventh section of Louisiana land claim law continued in force for eighteen months.
 
-Act of May 8, 1792, ch. 36.
+Act of May 11, 1820, ch. 87.
 
-Act of March 3, 1797, ch. 27.
+That the seventh section of an act, entitled “An act supplementary to the several acts for the adjustment of land claims in the state of Louisiana,” approved the eleventh of May, one thousand eight hundred and twenty, in relation to back concessions, be, and the same is hereby, revived, and continued in full force and effect, for the term of eighteen months from and after the passing of this act.
 
-Act of May 19, 1828, ch.68.
+And be it further enacted, That so much of the lot of land on which is situated the navy store-house, in New Orleans, as may bePart of navy store-house lot in New Orleans, granted to the corporation of that city. necessary to continue the street now commenced, leading from Condi street to Market-hall, is hereby granted to, and vested in, the corporation of the city of New Orleans, for the purpose of continuing the said street.
 
-Duplicate writs may be issued, from the circuit courts where defendants reside, in East and West Tennessee, &c.
+Part of navy store-house lot in New Orleans, granted to the corporation of that city.
 
-Where judgment has been recovered in either circuit court, the plaintiff may issue his execution, and the marshal of either East or West Tennessee must do the execution thereof, &c.
-
-Approved, March 30, 1822.
+Approved, February 28, 1823.
