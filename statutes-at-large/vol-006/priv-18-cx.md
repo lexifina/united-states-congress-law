@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Jonas Duncan.
+for the relief of Michael McKewen.
 
-May 19, 1824.
+March 3, 1825.
 
-That there be paid to Jonas Duncan, or to his legal representative, out of any money in the treasury, not otherwisePayment to him for use of a house, &c. appropriated, the sum of sixty dollars, in full compensation for the use of a house owned by the said Duncan, and occupied by the officers of the United States during the late war with Great Britain.
+That the Attorney General of the United StatesSatisfaction to be entered upon certain judgments. be authorized and directed to cause satisfaction in full to be entered upon certain judgments of the United States against Michael McKewen, upon condition that the said Michael McKewen, or his legal represent- 336 EIGHTEENTH CONGRESS. Sess. II. Ch. 115, 116, 117, 118, 119. 1825. atives, execute a full release of all claims of the said Michael McKewen for an assignment of an account of John Morris, a ward-master in the revolutionary war, for one hundred and seven dollars, and forty-four ninetieths, and also for two final settlement certificates, the one of them numbered eighty-one thousand seven hundred and fifty-four, for eighty dollars, and the other of them numbered eighty-two thousand one hundred and fifty-four, for forty-three dollars and thirty ninetieths, as well as for all other claims of the said Michael McKewen against the United States.
 
-Payment to him for use of a house, &c.
+Satisfaction to be entered upon certain judgments.
 
-Approved, May 19, 1824.
+Approved, March 3, 1825.
