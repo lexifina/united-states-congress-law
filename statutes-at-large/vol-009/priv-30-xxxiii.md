@@ -1,13 +1,13 @@
 ## An Act
 
-to authorize the issuing of a Register to the Brig Palmetto.
+for the Relief of G. F. de la Roche and William P. S. Sanger.
 
-April 19, 1848.
+Jan. 26, 1849.
 
-That there be issued,A register to be issued. under the direction of the Secretary of the Treasury, a register for the brig Palmetto, formerly a vessel called the Roger Bonteinps, but now owned by Moses D. Hyams, S. B. Barnard, James Vidal, and A. H. Abraham, of the State of South Carolina; and which said vessel, having been condemned at Charleston, in said State, in consequence of injuries sustained at sea, was purchased by them, and which they have repaired and refitted for sea again: Provided, It shall be provedProviso as to cost of repairs. to the satisfaction of the Secretary of the Treasury that the cost of the repairs made in the United States, after the purchase of the said vessel by the present owners, exceeds three fourths of the original cost of building a vessel of the same tonnage in the United States.
+The amounts paid by W. P. S. Sanger and Geo. F. de la Roche, for expenses incurred in obedience to a certain order of the Navy Department, to be paid them.
 
-A register to be issued.
+1843, ch. 83.
 
-Proviso as to cost of repairs.
+That the proper accounting officers of the Treasury Department be, and they are hereby, authorized and required to allow to William P. S. Sanger and George F. de la Roche the amounts paid by them for expenses incurred, in obedience to an order from the Navy Department, dated October thirty, eighteen hundred and forty-three, directing them to make the surveys and examinations required by the act of third March, eighteen hundred and forty-three, in reference to the construction of a dry dock at New York; which expenses the Secretary of the Navy expressly stipulated should be paid.
 
-Approved, April 19, 1848.
+Approved, January 26, 1849.
