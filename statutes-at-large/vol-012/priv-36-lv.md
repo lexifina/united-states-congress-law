@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Samuel A. West, George McCullough, Hiram McCullough, and Charles Pendergrast.
+for the Relief of Samuel Perry.
 
-May 22, 1860.
+February 23, 1861.
 
-That Samuel A. West, George McCullough, Hiram McCullough, and Charles Pendergrast be, and theyRelease from contract to deliver stone at Gosport, Va. are hereby, released from their liability on a contract entered into with the United States on the seventeenth day of November, eighteen hundred and fifty-six, for the delivery of stone at the navy yard at Gosport, in the State of Virginia.
+That the Secretary of the Treasury be, and he is hereby, directed to pay to Samuel Perry out of anyPayment to Samuel Perry. money in the treasury not otherwise appropriated, the sum of six hundred and thirty-eight dollars and ninety-eight cents, it being the amount which was improperly deducted from his freight for the transportation of Indian887THIRTY-SIXTH CONGRESS. Sess. II. Ch. 62, 63, 64, 65, 66. 1861. supplies in the year eighteen hundred and thirty-seven, a portion of which were lost by the sinking of a flat boat.
 
-Release from contract to deliver stone at Gosport, Va.
+Payment to Samuel Perry.
 
-Approved, May 22, 1860.
+Approved, February 23, 1861.
