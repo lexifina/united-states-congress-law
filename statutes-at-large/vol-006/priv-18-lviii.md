@@ -1,13 +1,11 @@
 ## An Act
 
-for the relief of Elijah Vansyckel, of Philadelphia.
+for the relief of Richard Cain and Isaac Baldwin, of Ohio.
 
-May 5, 1824.
+March 3, 1825.
 
-That the credit allowed by the existing laws upon the duties due, and remaining unpaid, to the United States, at the custom-houseThe payment of $4217 to be prolonged for four years. at Philadelphia, on three hundred and fifty-two cases of sugar, the property of Elijah Vansyckel, which were destroyed by fire on the night of the fifteenth of December, one thousand eight hundred and twenty-two, and not insured against fire, which duties amounted to four thousand two hundred and seventeen dollars, be, and the same is hereby, prolonged, for four years, from the respective times when said duties may be payable: Provided, That the said bonds be renewed, with sufficientProviso. surety, to the satisfaction of the collector of the said district of Philadelphia.
+That the President of the United States be, and he is hereby, authorized to issue a patent to Richard Cain andPatent to be issued to them for the east half of a fractional section No. 15, in the Marietta district, Ohio. Isaac Baldwin, for the east half of the southeast quarter of a fractional section number fifteen, in township number three, of range number three, in the Marietta land district, in the state of Ohio, which was purchased of the United States at a sale thereof, made under a circular 328 EIGHTEENTH CONGRESS. Sess. II. Ch. 59, 60, 61, 62. 1825. of the late Commissioner of the General Land Office, issued by mistake, dated January second, one thousand eight hundred and twenty-three.
 
-The payment of $4217 to be prolonged for four years.
+Patent to be issued to them for the east half of a fractional section No. 15, in the Marietta district, Ohio.
 
-Proviso.
-
-Approved, May 5, 1824.
+Approved, March 3, 1825.
