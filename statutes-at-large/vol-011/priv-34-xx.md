@@ -1,15 +1,11 @@
 ## An Act
 
-authorizing the Legal Representatives of Manuel Gonzales Moro to enter certain Lands in Missouri.
+for the Relief of Thomas J. Churchill, late a Lieutenant in the first Kentucky Regiment of Volunteers.
 
-August 23, 1856.
+Jan. 26, 1857.
 
-That the legal representatives Representatives of Manuel Gonzales Moro authorized to outer certain land in Missouri.of Manuel Gonzales Moro be and they are hereby authorized to enter, without payment, at any land-office in the State of Missouri, in such quantities, agreeably to the United States surveys, as the claimants may desire, a quantity of land subject to private entry, not exceeding seven thousand and fifty-six arpens of land, at a price not exceeding one dollar and twenty-five cents per acre, in lieu of and in compensation for a claim of that quantity allowed to them by the board of commissioners appointed 1836, ch. 361. Vol. v. p. 126.for the final adjustment of private land claims in the State of Missouri, and confirmed to them by “An act confirming claims to land in the State of Missouri, and for other purposes,” approved July fourth, eighteen hundred and thirty-six. And the register and receiver of the land-offices aforesaid shall receive the proper applications and proofs, and shall issue the necessary certificate or certificates; on return of which to the General Land-Office, with proof sufficient, in the opinion of the Secretary of the Interior, to establish the right of the claimants as such legal representatives, a patent or patents shall issue as in other cases.
+That the proper accounting officers of the treasury be and they are hereby authorized and directed, Settlement of accounts of Thos. J. Churchill.in settling the accounts of Thomas J. Churchill, late a lieutenant in the first Kentucky regiment of volunteers, and acting commissary and quartermaster during the war with Mexico, to allow him a credit in full for whatever amount may be charged against him upon the books of the Treasury Department, as such commissary and quartermaster, in the same manner' as if he had presented vouchers therefor, all his accounts and vouchers having been lost or destroyed during his imprisonment by the Mexicans in the year eighteen hundred and forty-seven.
 
-Representatives of Manuel Gonzales Moro authorized to outer certain land in Missouri.
+Settlement of accounts of Thos. J. Churchill.
 
-1836, ch. 361.
-
-Vol. v. p. 126.
-
-Approved, August 23, 1856.
+Approved, January 26, 1857.
