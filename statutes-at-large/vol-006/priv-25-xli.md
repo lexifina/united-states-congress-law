@@ -1,11 +1,13 @@
 ## An Act
 
-for the relief of Samuel Sanderson.
+for the relief of John Wiley and Jefferson Greer.
 
-March 28, 1838.
+March 2, 1839.
 
-That the Secretary of the Treasury pay to Samuel Sanderson, out of any money not otherwise appropriated, the sum of Payment for taking Africans from a Spanish vessel.three thousand and twenty-five dollars, in full compensation for all the costs, services, and charges of taking one hundred and twenty-one Africans from the Spanish brig Guerrero, on the Florida reef, and delivering them to the collector at Key West, in the month of December, one thousand eight hundred and twenty-seven.
+Preamble.
 
-Payment for taking Africans from a Spanish vessel.
+That John Wiley and Jefferson Greer, of the county of Calloway and state of Missouri, or the legal representatives TWENTY-FIFTH CONGRESS. Sess. III. Ch. 42, 43, 44, 45. 1839. 753 of each, be allowed to enter, without further payment, the quantity ofAuthorized to enter land,without payment. three hundred and twenty acres each, of any of the unappropriated public lands of the United States that have been offered for sale, as a full compensation for the loss of the improvements which each had made upon lands which each had purchased of the Government, but which said lands so purchased by them had been previously disposed of by the Government to other individuals.
 
-Approved, March 28, 1838.
+Authorized to enter land,without payment.
+
+Approved, March 2, 1839.
