@@ -1,11 +1,13 @@
 ## An Act
 
-for the Relief of William B. Herrick.
+for the Relief of William A. Linn’s Estate.
 
-March 8, 1860.
+Dec. 22, 1860.
 
-That the Secretary of the Interior be directed to place the name of William B. Herrick, late a surgeonPension to William B. Herrick of $30 a month, from May 14, 1858. in the first regiment of Illinois volunteers, on the pension roll at the rate of thirty dollars per month, to commence on the fourteenth day of May, eighteen hundred and fifty-eight, and to continue during his life.
+That the Secretary of the TreasuryJudgment against estate of William A. Linn to be satisfied. is hereby directed to satisfy, out of any money in the treasury not otherwise appropriated, a judgment rendered by the Circuit Court, in and for the County of Saint Louis, State of Missouri, at its October term of the year eighteen hundred and fifty-seven, in favor of Thomas C. Reynolds and against the late William A. Linn, for services in defending said Linn in a suit brought against him by William H. Belcher and Charles Belcher, on account of acts done by said Linn as an officer of the United States; and also to pay to said Reynolds a like additional sum, in satisfactionThomas C. Reynolds to be paid. of his demand in another suit brought by him in the Saint Louis Court of Common Pleas in and for said County of Saint Louis, against said Linn, and now pending against said Linn’s administrator for other like services in defending said Linn.
 
-Pension to William B. Herrick of $30 a month, from May 14, 1858.
+Judgment against estate of William A. Linn to be satisfied.
 
-Approved, March 8, 1860.
+Thomas C. Reynolds to be paid.
+
+Approved, December 22, 1860.
