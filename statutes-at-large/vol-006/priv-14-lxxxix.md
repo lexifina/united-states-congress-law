@@ -1,11 +1,15 @@
 ## An Act
 
-for the relief of William Hamon.
+for the relief of Mary Wells, executrix of William Wells.
 
-April 26, 1816.
+March 3, 1817.
 
-That there be paid to William Hamon, of theCertain duties to be refunded. city of Philadelphia, out of any money in the treasury of the United States not otherwise appropriated, the sum of three hundred and eighty-four dollars and forty-three cents, in full of the sum of money which has been paid into the treasury by the said William Hamon, for duties 166 FOURTEENTH CONGRESS. Sess. I. Ch. 90, 91, 92, 93. 1816. on thirty-six boxes of white sugar, imported by him on the twenty-sixth day of August, one thousand eight hundred and five, from Havanna, which sugar he exported to Bordeaux, in the ship Missouri, about the last of September then next following: Provided, That prior to the payment of the above sum of money to the said William Hamon, satisfactory proof be exhibited to the Comptroller of the Treasury, that the said thirty-six boxes of white sugar were landed in some foreign port or place.
+That the accountant of the war department be, and he is hereby, authorized and directed to audit and settle the claimClaim for a quantity of corn to be settled. of Mary Wells, executrix of William Wells, for a quantity of corn taken, by order of General William H. Harrison, for the use of the army of the United States, and that he allow her, in the settlement thereof, the value of the corn at the time it was taken as aforesaid.
 
-Certain duties to be refunded.
+Claim for a quantity of corn to be settled.
 
-Approved, April 26, 1816.
+And be it further enacted, That the amount thereof, whenAppropriation. so ascertained, shall be paid to the said Mary Wells, executrix as aforesaid, out of any money in the treasury not otherwise appropriated.
+
+Appropriation.
+
+Approved, March 3, 1817.
