@@ -1,15 +1,15 @@
 ## An Act
 
-to alter the times of holding the District Court in North Carolina.
+supplementary to an act, intituled “An act to divide the territory of the United States northwest of the Ohio, into two separate governments.”
 
-March 19, 1800.
+March 2, 1801.
 
 [Obsolete.]
 
-Act of March 3, 1797, ch. 27. Act of Feb. 13, 1801, ch. 4. Act of March 3, 1801, ch. 32.
+Act of May 7, 1800, ch. 41.
 
-Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That the sessions of the district court for the district of North Carolina, shall hereafter be holden on the first Monday in February, May, August and November annually.
+Certain suits revived.
 
-And be it farther enacted, That all process which shall 19 SIXTH CONGRESS. Sess. I. Ch. 18, 19. 1800. have been issued, and all recognizances returnable, and all suits and other proceeding, which have been continued to the said district court on the first Monday in April next, shall be returned and held continued to the said court on the first Monday of May next.
+That all suits, and process and proceedings, which, on the third day of July, one thousand eight hundred, were pending in any court of either of the counties, which by the act intituled “An act to divide the territory of the United States northwest of the Ohio, into two separate governments,” has been included within the Indiana territory; and that all suits, process and proceedings, which, on the aforesaid third day of July, were pending in the general court of the territory of the United States northwest of the Ohio, in consequence of any writ of removal or order for trial at bar, had been removed from either of the counties now within the limits of the Indiana territory aforesaid, shall be and they are hereby revived and continued; and the same proceedings, before the rendering of final judgment and thereafter, may and shall be had, in the same courts, in all suits and process aforesaid, and in all things concerning the same, as by law might have been had in case the said territory of the United States northwest of the Ohio had remained undivided.
 
-Approved, March 19, 1800.
+Approved, March 2, 1801.
