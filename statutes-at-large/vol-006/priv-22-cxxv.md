@@ -1,11 +1,11 @@
 ## An Act
 
-for the benefit of Doctor Eliakim Crosby.
+for the relief of Algernon S. Thruston.
 
-June 4, 1832.
+March 2, 1833.
 
-That a patent or patents shall be issued to Doctor Land patent to issue.Eliakim Crosby, formerly of the province of Upper Canada, now a citizen of the United States, for a quantity of land equal to two sections of land; which may be located on any of the unappropriated lands of the United States which have been hitherto offered for sale, and which are now subject to entry.
+That the Secretary of the Treasury be, and he To be credited with the difference between the amount allowed and the intrinsic value of doubloons. is hereby, authorized to credit the account of Algernon S. Thruston, late collector of the customs at Key West, with the sum of eight hundred and twenty-eight dollars and forty-five cents; being the difference between seven hundred and fifty Spanish doubloons, transferred principally to him by his predecessor, at sixteen dollars each, which was the current value of the same at that port, and the amount allowed, of eleven thousand one hundred and seventy-one dollars and fifty-five cents, at the Bank of the United States, in Charleston, considered as the intrinsic value of the said doubloons.
 
-Land patent to issue.
+To be credited with the difference between the amount allowed and the intrinsic value of doubloons.
 
-Approved, June 4, 1832.
+Approved, March 2, 1833.
