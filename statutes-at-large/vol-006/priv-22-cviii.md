@@ -1,29 +1,13 @@
 ## An Act
 
-supplementary to “An act to incorporate the Trustees of the Female Orphan Asylum of Georgetown, and the Washington City Asylum, in the District of Columbia.”
+for the relief of the heirs of Colonel John Ely, deceased.
 
-May 25, 1832.
+March 2, 1833.
 
-1828, ch. 88.
+That there be allowed to the legal heirs of Colonel Sixty dollars per month, and interest, allowed to heirs of Col. J. Ely. John Ely, deceased, who was a Colonel in the Connecticut line of the army of the revolution, the sum of sixty dollars per month for his services, expenses, and travel, in discharging the duties of physician and surgeon to sick and wounded prisoners of the American army, dispersed on various parts of Long Island, from the ninth day of December, one thousand seven hundred and seventy-seven, to the twenty-fifth day of December, one thousand seven hundred and eighty; and that the amount herein allowed be paid to the said heirs, together with such interest thereon as would now be due had a certificate therefor been issued on the said twenty-fifth day of December, one thousand seven hundred and eighty, and said certificate been subscribed to the debt of the United States, and funded under the act of August the fourth, Act of August 4, 1790, ch. 34. one thousand seven hundred and ninety, and all dividends thereon were now outstanding and unpaid; to be paid out of any money in the treasury not otherwise appropriated.
 
-That the Directresses and Managers of the FemaleDirectresses to have sole control, &c. Orphan Asylum of Georgetown, in the District of Columbia, shall have sole power, direction, management, and control, in all matters concerning the government, rule, order, direction, and management of the Powers, &c. of trustees not impaired.affairs of the said asylum: but nothing herein contained shall be construed as abrogating or impairing the duties or powers vested in the trustees by the act of incorporation, with the exception of the appointment and fixing the compensation of all officers immediately attached to the asylum and the internal police and regulation of the same, which shall be under the immediate control of the directresses and managers.
+Sixty dollars per month, and interest, allowed to heirs of Col. J. Ely.
 
-Directresses to have sole control, &c.
+Act of August 4, 1790, ch. 34.
 
-Powers, &c. of trustees not impaired.
-
-Reception of children.
-
-And be it further enacted, That any destitute child or children may, with the consent and approbation of the parent, guardian, or friends, who may have the care of any such child or children, or where a child may be destitute of any friend or protector, be received into the said asylum under such regulations as may be made by the by-laws thereof, and there protected, instructed, and supported; and they shall not be thereafter withdrawn, or be at liberty themselves to withdraw from the asylum, without the consent or dismissal of the said directresses and managers, or a majority of them, until the attainment of the age of eighteen; but up to said age they shall remain subject to the direction Power to bind out.of the said board, unless exonerated as aforesaid; and the said board shall have power to bind out any child under their care, for the age aforesaid, for the purpose of acquiring a knowledge of some useful trade, occupation, or profession, under such conditions as may be determined on, and which shall be expressed in an indenture to be signed by the first and second directresses, on behalf of said institution, and the person to whom bound, and recorded in the Orphans’ Court of Washington county, district aforesaid, within thirty days after the execution thereof.
-
-Power to bind out.
-
-Managers, &c.
-
-And be it further enacted, That, instead of ten managers, as heretofore provided, there shall be twelve, to be elected at the next annual election, and so to be continued forever thereafter; and instead of the mode of appointing the Treasurer and Secretary of said asylum, heretofore used, said officers shall henceforth be elected at the time and place, and in the same manner, by the contributors, that the managers have been, or shall hereafter be, elected.
-
-Examination of treasurer’s books.
-
-And be it further enacted, That it shall be the duty of the said trustees to examine the Treasurer’s books of accounts at some time before the annual meeting aforesaid, and to make a report thereof, to be submitted at the said meeting for the inspection of such of the said contributors as shall desire it.
-
-Approved, May 25, 1832.
+Approved, March 2, 1833.
