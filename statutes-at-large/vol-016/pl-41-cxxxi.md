@@ -1,19 +1,19 @@
 ## An Act
 
-exempting from Taxes certain Property in the District of Columbia and to amend the “Act to provide for the Creation of Corporations in the District of Columbia by general Law.”
+to extend the Benefits of the Donation Law of September twenty-seven, eighteen hundred and fifty, to certain Persons.
 
-June 17, 1870.
+March 3, 1871.
 
-Churches and school-houses in the District of Columbia exempt from taxation.
+1860, ch. 76.
 
-That from and after the passage of this act all churches and school-houses, and all buildings, grounds, and property appurtenant thereto, and used in connection therewith in the District of Columbia, shall be exempt from any and all taxes or assessments, national, municipal, or county.
+Vol. ix. p. 496.
 
-And be it further enacted, That savings banks may be organizedSavings banks may be organized in the District of Columbia under act of 1870, ch. 80, § 4.Ante, p. 102.Life insurance. within the District of Columbia under the provisions of section four of an act “to provide, for the creation of corporations in the District of Columbia by general law,” and the limitation of twenty years provided for in said section for the existence of corporations created under and by virtue of the provisions of said section shall not apply to corporations formed only for the purpose of life insurance.
+Bona fide settlers upon the lands of Puget Sound Agricultural Company entitled to benefit of act.
 
-Savings banks may be organized in the District of Columbia under act of 1870, ch. 80, § 4.
+That all persons who, at the time of settlement, possessed the qualifications prescribed in the fourth and fifth sections of “An act to create the office of surveyor-general of the public lands in Oregon, and to provide for the survey, and to make donations to settlers of the said public lands,” approved September twenty-seven, eighteen hundred and fifty, and who made bona fide settlement upon the lands claimed by the Puget Sound Agricultural Company, in Washington Territory, within the time limited for settlement by said act and the amendments thereto, shall be, and are hereby declared to be, entitled to all the privileges and benefits of said act and amendments.
 
-Ante, p. 102.
+Privileges extended to their heirs and assigns.That the rights and privileges of heirs and assigns under the said donation law, and the amendments thereto, shall be, and are hereby, extended to the heirs and assigns of the settlers named in the first section of this act.
 
-Life insurance.
+Privileges extended to their heirs and assigns.
 
-Approved, June 17, 1870.
+Approved, March 3, 1871.
