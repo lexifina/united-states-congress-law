@@ -1,15 +1,11 @@
 ## An Act
 
-for the relief of the legal representatives of Robert A. Kelly.
+for the relief of John Sands.
 
-March 3, 1843.
+June 17, 1844.
 
-That the Secretary of the Treasury be, and he hereby is, authorized to cause the claim of the legal representatives ofPayment for services as register of land office at Opelousas. Robert A. Kelly, for the services of said Kelly as register of the land office at Opelousas, in the state of Louisiana, in making a report to the Secretary of the Treasury, in one thousand eight hundred and forty, in obedience to an order of the Commissioner of the General Land Office, and in conformity to “An act for the final adjustment of claims to lands in the state of Louisiana,” approved February six, one thousandAct of Feb. 6, 1835, ch. 17. eight hundred and thirty-five, and for money paid by the said Kelly for translating instruments of writing filed among the papers of claimants under said law, to be audited, settled, and paid out of any money in the treasury not otherwise appropriated: Provided, That the sum so paid toProviso. the representatives of said Kelly shall not exceed five hundred dollars for his services, and one hundred dollars for money paid for translations.
+That the Secretary of the Treasury be, and he Is hereby, authorized and directed to pay to John Sands, of Fredericksburg,Payment to him on account of certain lines remitted. in the state of Virginia, (master mariner,) or his attorney, the sum of one hundred dollars, being the one moiety of two fines remitted by the Secretary of the Treasury on the twenty-seventh day of Novem- 932 TWENTY-EIGHTH CONGRESS. Sess. I. Ch. 168. Res. 7, 8. 1844. ber, one thousand eight hundred and forty, and which fines were paid by the said Sands before the remission of the same could take effect.
 
-Payment for services as register of land office at Opelousas.
+Payment to him on account of certain lines remitted.
 
-Act of Feb. 6, 1835, ch. 17.
-
-Proviso.
-
-Approved, March 3, 1843.
+Approved, June 17, 1844.
