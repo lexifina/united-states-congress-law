@@ -1,11 +1,9 @@
 ## An Act
 
-for the Relief of Abner Dickson, a Soldier in the War of eighteen hundred and twelve.
+Jan. 13, 1857.
 
-August 23, 1856.
+That the Secretary of the Treasury be and he is hereby authorized and directed to pay unto $3,000 to be paid to Haunah F. Niles.Hannah F. Niles, or to her legal representatives, out of any money in the treasury not otherwise appropriated, the sum of three thousand dollars, in consideration of the meritorious services of her father, Captain Robert Niles, during the war of the Revolution.
 
-That the name of Abner Dickson Abner Dickson to be placed on the pension roll at $16 per month from Dec. 1, 1836, for life.be placed on the roll of invalid pensions at the rate of sixteen dollars per month, commencing on the first day of December, eighteen hundred and thirty-five, and to continue during his natural life, instead of the pension heretofore allowed him.
+$3,000 to be paid to Haunah F. Niles.
 
-Abner Dickson to be placed on the pension roll at $16 per month from Dec. 1, 1836, for life.
-
-Approved, August 23, 1856.
+Approved, January 13, 1857.
