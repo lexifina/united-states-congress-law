@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of the legal Representatives of five deceased Clerks in the Philadelphia Custom-House.
+for the Relief of Henry Rice.
 
-June 9, 1860.
+March 2, 1861.
 
-That the Secretary of the TreasuryPayment to legal representatives of certain deceased clerks. be, and he is hereby, directed to pay, out of any money in the treasury not otherwise appropriated, to the legal representatives of David850THIRTY-SIXTH CONGRESS. Sess. I. Ch. 101, 102, 103, 104. 1860. Gibson, John B. Shull, Eli Valette, William Bryant, and C. G. Treichel, deceased, late clerks in the Philadelphia custom-house, the sums due them, respectively, for arrears of compensation, amounting, in the aggregate, to nine thousand eight hundred and ninety-five dollars and seventeen cents, as per certified statement of said custom-house, payable out of the balance of the surplus emoluments of the collector, erroneously deposited and still remaining in the treasury, in like manner as the other eight surviving clerks in said custom-house were paid their arrears of compensation accruing during the same period, and under the same circumstances, as per report of the First Comptroller, dated seventh March, eighteen hundred and forty-six, approved by the Secretary of the Treasury.
+That the Secretary of thePayment to Henry Rice. Treasury be, and he is hereby, directed to pay, out of any money in the treasury not otherwise appropriated, to Henry Rice, the sum of ten thousand five hundred and thirty-nine dollars and eighty-eight cents, being a repayment to him of that sum paid by him into the treasury as and for duties upon goods imported into Castine, while in possession of the British forces; the same not being by law subject to the payment of duty, under the decision of the Supreme Court of the United States.
 
-Payment to legal representatives of certain deceased clerks.
+Payment to Henry Rice.
 
-Approved, June 9, 1860.
+Approved, March 2, 1861.
