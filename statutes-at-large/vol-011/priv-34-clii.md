@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Nathan M. Lounsbury.
+for the Relief of Leonard Lilly.
 
-August 18, 1856.
+March 3, 1857.
 
-ThatNathan M. Lounsbury to be paid $756 for arrears of pension. the Secretary of the Interior be, and he is hereby, required and authorized to pay to Nathan M. Lounsbury, of Rutland county, Vermont, the sum of seven hundred and fifty-six dollars, being at the rate of eight dollars per month, for arrears of pension, from the eighteenth day of March, eighteen hundred and eighteen, to the fourth day of February, eighteen hundred and twenty-six, out of any money in the treasury not otherwise appropriated.
+That the Secretary of the Treasury be and he is hereby authorized and directed to place the name of Leonard Lilly, of New York, upon the pension list, at the rate of four Leonard Lilly to be placed on pension roll at 34 per month, from Jan. 5, 1838, to Sept. 8, 1851.dollars per month, commencing on the fifth day of January, eighteen hundred and thirty-eight, and continuing until the eighth day of September, eighteen hundred and fifty-one, the date of the commencement of his present pension.
 
-Nathan M. Lounsbury to be paid $756 for arrears of pension.
+Leonard Lilly to be placed on pension roll at 34 per month, from Jan. 5, 1838, to Sept. 8, 1851.
 
-Approved, August 18, 1856.
+Approved, March 3, 1857.
