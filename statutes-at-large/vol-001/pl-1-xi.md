@@ -1,25 +1,31 @@
 ## An Act
 
-to prescribe the mode in which the public Acts, Records, and judicial Proceedings in each State, shall be authenticated so as to take effect in every other State.
+supplementary to the act intituled “An act to incorporate the subscribers to the Bank of the United States.”
 
-May 26, 1790.
+March 2, 1791.
 
-Act of March 27, 1804, ch. 56.Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That the acts of the Legislative acts, records and judicial proceedings of the several states how to be authenticated; andlegislatures of the several states shall be authenticated by having the seal of their respective states affixed thereto: That the records and judicial proceedings of the courts of any state, shall be proved or admitted in any other court within the United States, by the attestation of the clerk, and the seal of the court annexed, if there be a seal, together with a certificate of the judge, chief justice, or presiding magistrate, as the effect thereof.the case may be, that the said attestation is in due form. And the said records and judicial proceedings authenticated as aforesaid, shall have such faith and credit given to them in every court within the United States, as they have by law or usage in the courts of the state from whence the said records are or shall be taken.(a)(a)Art. 4, sec. 1, Constitution of the United States.—The decisions of the courts of the United States upon this statute, and on the introduction in evidence of the “acts, records, and judicial proceedings of the States,” have been: Under the fourth article and 1st section of the constitution of the United States, and the act of 26th May, 1790 if a judgment has the effect of record evidence in the courts of the State from which it is taken, it has the same effect in the courts of every other State; and the plea of nil debet is not a good plea to an action brought upon such judgment in a court of another State. Mills v. Duryee, 7 Cranch, 483; 2 Cond Rep. 578. See Leland v. Wilkinson, 6 Peters, 317. United States v. Johns, 4 Dall. 412. Ferguson v. Harwood, 7 Cranch, 408; 2 Cond. Rep. 548. Drummond’s adm'rs v. Magruder’s trustees, 9 Cranch, 122; 3 Cond. Rep. 303. Under the act of May 26, 1790, prescribing the mode in which the public records in each State shall be authenticated, so as to take effect in every other State, copies of the legislative acts of the several States, authenticated by having the seal of the State affixed thereto, are conclusive evidence of such acts in every other State. No other formality is required, than the annexation of the seal, and in the absence of all contrary proof, it must be presumed to have been done by an officer having the custody thereof, and competent authority to do the act. United States v. Amedy, 11 Wheat. 392; 6 Cond. Rep. 362. The record of a judgment in one State is conclusive in another, although it appears that the suit in which it was rendered was commenced by an attachment of property, the defendant having afterwards appeared and taken defence. Mayhew v. Thatcher, 6 Wheat. 129; 5 Cond. Rep. 34. In an action upon a judgment, in another State, the defendant cannot plead any fact in bar which contradicts the record on which the suit is brought. Field v. Gibbs, Peters' C. C. R. 155. See Green v. Sarmiento, Peters' C. C. R. 74. Blount v. Darrah, 4 Wash. C. C. R. 657. Turner v. Waddington, 3 Wash. C. C. R. 126.
+Subscriptions to bank stock prolonged.
 
-Act of March 27, 1804, ch. 56.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That the subscriptions to the stock of the bank of the United States, as provided by the act, intituled “An act to incorporate the subscribers to the bank 1791, ch. 10.of the United States,” shall not be opened until the first Monday in July next.
 
-Legislative acts, records and judicial proceedings of the several states how to be authenticated; and
+1791, ch. 10.
 
-the effect thereof.
+Time of first payment.
 
-Art. 4, sec. 1, Constitution of the United States.—The decisions of the courts of the United States upon this statute, and on the introduction in evidence of the “acts, records, and judicial proceedings of the States,” have been:
+And be it further enacted, That so much of the first payment as by the said act is directed to be in the six per cent, certificates of the United States, may be deferred until the first Monday in January next.
 
-Under the fourth article and 1st section of the constitution of the United States, and the act of 26th May, 1790 if a judgment has the effect of record evidence in the courts of the State from which it is taken, it has the same effect in the courts of every other State; and the plea of nil debet is not a good plea to an action brought upon such judgment in a court of another State. Mills v. Duryee, 7 Cranch, 483; 2 Cond Rep. 578. See Leland v. Wilkinson, 6 Peters, 317. United States v. Johns, 4 Dall. 412. Ferguson v. Harwood, 7 Cranch, 408; 2 Cond. Rep. 548. Drummond’s adm'rs v. Magruder’s trustees, 9 Cranch, 122; 3 Cond. Rep. 303.
+Not more than thirty shares to
 
-Under the act of May 26, 1790, prescribing the mode in which the public records in each State shall be authenticated, so as to take effect in every other State, copies of the legislative acts of the several States, authenticated by having the seal of the State affixed thereto, are conclusive evidence of such acts in every other State. No other formality is required, than the annexation of the seal, and in the absence of all contrary proof, it must be presumed to have been done by an officer having the custody thereof, and competent authority to do the act. United States v. Amedy, 11 Wheat. 392; 6 Cond. Rep. 362.
+And be it further enacted, That no person, corporation, or body politic, except in behalf of the United States, shall, for the space FIRST CONGRESS. Sess. III. Ch. 12. 1791.197of three months after the said first Monday in July next, subscribe inbe subscribed at one time. any one day, for more than thirty shares.
 
-The record of a judgment in one State is conclusive in another, although it appears that the suit in which it was rendered was commenced by an attachment of property, the defendant having afterwards appeared and taken defence. Mayhew v. Thatcher, 6 Wheat. 129; 5 Cond. Rep. 34.
+be subscribed at one time.
 
-In an action upon a judgment, in another State, the defendant cannot plead any fact in bar which contradicts the record on which the suit is brought. Field v. Gibbs, Peters' C. C. R. 155. See Green v. Sarmiento, Peters' C. C. R. 74. Blount v. Darrah, 4 Wash. C. C. R. 657. Turner v. Waddington, 3 Wash. C. C. R. 126.
+And be it further enacted, That every subscriber shall, at theSpecie proportion, when to be paid, and failure in future payments to forfeit sum first paid. time of subscribing, pay into the hands of the persons who shall be appointed to receive the same, the specie proportion required by the said act to be then paid. And if any such subscriber shall fail to make any of the future payments, he shall forfeit the sum so by him first paid, for the use of the corporation.
 
-Approved, May 26, 1790.
+Specie proportion, when to be paid, and failure in future payments to forfeit sum first paid.
+
+And be it further enacted, That such part of the public debt,In what manner public debt funded at 3 per cent, may be paid to the bank. including the assumed debt, as is funded at an interest of three per cent, may be paid to the bank, in like manner with the debt funded at six per cent, computing the value of the former at one half the value of the latter, and reserving to the subscribers who shall have paid three per cent, stock, the privilege of redeeming the same with six per cent. stock, at the above rate of computation, at any time before the first day of January, one thousand seven hundred and ninety-three; unless the three per cent. stock shall have been previously disposed of by the directors.
+
+In what manner public debt funded at 3 per cent, may be paid to the bank.
+
+Approved, March 2, 1791.
