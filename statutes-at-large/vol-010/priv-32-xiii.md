@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Rufus Dwinel.
+for the Relief of John T. Sullivan.
 
-March 11, 1852.
+Jan. 13, 1853.
 
-That the Secretary of Rufus Dwinel to be paid $13,037.72.the Treasury be, and he is hereby authorized and directed to cause to be THIRTY-SECOND CONGRESS. Sess. I. Ch. 14, 16, 17. 1852. 727paid to Rufus Dwinel, the sum of thirteen thousand and thirty-seven dollars and seventy-two cents, the same to be paid out of any money in the treasury not otherwise appropriated.
+That the Postmaster-General John T. Sullivan to be paid $1,370.is hereby authorized and required to pay to John T. Sullivan, the sum of one thousand six hundred and seventy dollars, out of the funds of the Post-Office Department, for folding, cutting, and quarter-binding, seventeen thousand five hundred copies of laws and instructions to postmasters, under a contract made with him by the Postmaster-General, dated twenty-seventh of April, eighteen hundred and thirty-nine; and also for folding, stitching, and binding, other laws and regulations sub sequent to said contract, and for the storage of said laws.
 
-Rufus Dwinel to be paid $13,037.72.
+John T. Sullivan to be paid $1,370.
 
-Approved, March 11, 1852.
+Approved, January 13, 1853.
