@@ -1,11 +1,11 @@
 ## An Act
 
-for the Relief of Friend A. Brainard.
+granting a Pension to Edwin Woodson.
 
-May 4, 1870.
+Feb. 27, 1871.
 
-That the Secretary of the TreasuryPayment to Friend A. Brainard. be, and he is hereby, directed to pay to Friend A. Brainard, of Bridport, Vermont, the sum of three hundred dollars, out of any money in the treasury not otherwise appropriated; said sum of money having been improperly exacted of him, as commutation money, in eighteen hundred and sixty-three, while he was still suffering from wounds received in battle while a soldier in the army of the United States.
+That the Secretary of the InteriorPension to Edwin Woodson. be, and he is hereby, authorized and directed to place on the pension roll, subject to the provisions and limitations of the pension laws, the name of Edwin Woodson, late a private in company G, twenty-third regiment Maine volunteers, and to pay him a pension from and after the passage of this act.
 
-Payment to Friend A. Brainard.
+Pension to Edwin Woodson.
 
-Approved, May 4, 1870.
+Approved, February 27, 1871.
