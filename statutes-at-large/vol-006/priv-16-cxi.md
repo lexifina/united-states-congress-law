@@ -1,11 +1,11 @@
 ## An Act
 
-for the relief of Stephen Bohannan.
+for the relief of David Browning.
 
-June 15, 1836.
+June 23, 1836.
 
-That the Secretary of War be, and he is hereby, directedTo be placed on pension roll. to place the name of Stephen Bohannan, of Bristol, in New Hampshire, on the invalid pension list, and to pay him at the rate of four dollars a month, during his natural life, commencing on the fourth day of March, eighteen hundred and thirty-six.
+That David Browning be, and he is hereby, authorized to relinquish to the United States, in such form as the CommissionerMay relinquish a tract of land, and enter another in lieu thereof. of the General Land Office shall prescribe, the south-east quarter of the north-east quarter of section number twenty, and town-ship number forty-nine, north of the base line, range number two, east of the fifth principal meridian, in the district of lands now offered for sale at Palmyra, in the state of Missouri; and upon such relinquishment being made as aforesaid, the said Browning shall be, and he is hereby, authorized to enter any other quarter quarter section of laud in the said district, which shall be liable to entry at private sale.
 
-To be placed on pension roll.
+May relinquish a tract of land, and enter another in lieu thereof.
 
-Approved, June 15, 1836.
+Approved, June 23, 1836.
