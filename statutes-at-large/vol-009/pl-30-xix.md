@@ -1,11 +1,13 @@
 ## An Act
 
-concerning the Courts of the United States in and for the District of Michigan.
+supplemental to the Act approved the sixth Day of July, eighteen hundred, and forty-two, entitled “An Act confirming certain Land Claims in Louisiana.”
 
-March 14, 1848.
+Jan. 19, 1849.
 
-That the Circuit and The courts of the United States in Michigan to be held al Detroit on the third Monday in June and second Monday in October, annually.District Courts of the United States for the district of Michigan shall continue to be held in the city of Detroit on the third Monday of June and the second Monday of October in every year, any provision in any act of Congress, heretofore passed, to the contrary notwithstanding; and that all writs, pleas, suits, recognizances, indictments, and all other proceedings, civil and criminal, shall be heard, tried, and proceeded with by the said courts in the same manner and at the same place as heretofore.
+1842, ch. 50.
 
-The courts of the United States in Michigan to be held al Detroit on the third Monday in June and second Monday in October, annually.
+That a further term Further time allowed to locate a certain land claim in Louisiana.of two years, from and after the passage of this act, be, and the same is hereby, conceded to locate the claim named and alluded to in the third and sixth sections of the act to which this act is supplemental, and therein designated as claim number eight.
 
-Approved, March 14, 1848.
+Further time allowed to locate a certain land claim in Louisiana.
+
+Approved, January 19, 1849.
