@@ -1,11 +1,15 @@
 ## An Act
 
-for the Relief of Semington Buffenbarger.
+confirming the Claim of the Heirs and legal Representatives of Pierre Dufresne to a Tract of Land.
 
-July 15, 1846.
+March 2, 1847.
 
-That the sum of$50, wrongfully received of S. Buffencharger, to be refunded. fifty dollars, out of any moneys in the treasury not otherwise appropriated, to be paid to Semington Buffenbarger, of South Charleston, in the county of Clark, in the State of Ohio, it being for money wrongfully received by the receiver of the land office at Waupaukonetta district, in said State of Ohio, for the north-east quarter of the north-east quarter of section four, in township number six south, of range number eight east.
+That the claim of Claim of heirs of Pierre Dufresne to a tract of land confirmed.the heirs and legal representatives of Pierre Dufresne to a tract of land situate on the Bayou Siard, in the State of Louisiana, containing six acres in front, with a depth of forty acres, bounded on the west by the lands of Francis Duval, be, and the same is hereby, confirmed: Proviso.Provided, That the said confirmation shall amount only to a relinquishment of all the right and claim of the United States to the Proviso.said tract of land: And provided, also, That nothing herein contained shall be construed to affect the claim or claims of any individual or individuals, or of any body politic or corporate.
 
-$50, wrongfully received of S. Buffencharger, to be refunded.
+Claim of heirs of Pierre Dufresne to a tract of land confirmed.
 
-Approved, July 15, 1846.
+Proviso.
+
+Proviso.
+
+Approved, March 2, 1847.
