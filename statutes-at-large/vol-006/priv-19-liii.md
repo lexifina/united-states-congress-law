@@ -1,13 +1,11 @@
 ## An Act
 
-for the relief of William Hambly and Edmund Doyle.
+concerning a Seminary of Learning in the Territory of Arkansas.
 
-May 16, 1826.
+March 2, 1827.
 
-That there be granted to William Hambly and Edmund Doyle, each, a tract of land of six hundred and forty acres, inA tract of land granted to them in lieu of, &c. one body, in lieu of tracts of the same quantity, which they respectively claimed, and were entitled to by the opinion of the commissioners for ascertaining claims and titles to land in West Florida, situated on the Appalachicola river, and which, by a late treaty with the Indians of the territory of Florida, were reserved for chiefs, to be located on uninhabited lands, under the direction of the receiver and register of the land office of West Florida, within twelve months from the passage of this act; and that they be, respectively, entitled to patents for the same, upon the presentation of certificates of survey thereof, to the Commissioner of the General Land Office; and that, if the location be not made before the survey of the public lands, the said tract shall be bounded by sectional lines: Provided, That this act shall only be considered as a relinquishmentProviso. of title on the part of the United States.
+That the Secretary of the Treasury be, and he is A quantity of land to be set apart for the use of an university.hereby, authorized to set apart and reserve from sale, out of any of the public lands within the Territory of Arkansas, to which the Indian title has been, or may be, extinguished, and not otherwise appropriated, a quantity of land not exceeding two entire townships, for the use and support of an University within the said territory, and for no other use or purpose whatsoever; to be located in tracts of land of not less than an entire section, corresponding with any of the legal divisions into which the public lands are authorized to be surveyed, one of which said townships, so set apart and reserved from sale, shall be in lieu of an entire township of land directed to be located on the waters of the Arkansas river in said territory, for the use of a Seminary of Learning therein, by an act of Congress, entitled “An act making provision for the establishment of additional land offices in the Territory of Missouri,” approved February the seventeenth, one thousand eight hundred and eighteen.
 
-A tract of land granted to them in lieu of, &c.
+A quantity of land to be set apart for the use of an university.
 
-Proviso.
-
-Approved, May 16, 1826.
+Approved, March 2, 1827.
