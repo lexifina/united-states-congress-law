@@ -1,0 +1,13 @@
+# H.Con.Res. 106: JOHN LEWIS—FUNERAL SERVICES—CATAFALQUE AUTHORIZATION
+
+July 27, 2020[H. Con. Res. 106]JOHN LEWIS—FUNERAL SERVICES—CATAFALQUE AUTHORIZATION
+
+July 27, 2020
+
+[H. Con. Res. 106]
+
+Resolved by the House of Representatives (the Senate concurring),
+
+That the Architect of the Capitol is authorized and directed to transfer the catafalque which is situated in the Exhibition Hall of the Capitol Visitor Center to the Rotunda of the Capitol so that such catafalque may be used in connection with services to be conducted there for the Honorable John Lewis, late a Representative from the State of Georgia.
+
+Agreed to July 27, 2020.
